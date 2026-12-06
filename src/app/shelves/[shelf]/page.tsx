@@ -4,6 +4,8 @@ import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
+import { getAllArtworks } from "@/lib/art";
+import { ArtGallery } from "@/components/Art";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -32,7 +34,14 @@ export default async function ShelfPage({ params }: Props) {
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <ShelfNav current={shelf.id} />
-        <ShelfGrid books={books} label={shelf.name} />
+        {shelf.id === "art" ? (
+          <>
+            {books.length > 0 && <ShelfGrid books={books} label={shelf.name} />}
+            <ArtGallery artworks={await getAllArtworks()} label="لوحات عالمية" />
+          </>
+        ) : (
+          <ShelfGrid books={books} label={shelf.name} />
+        )}
       </main>
       <SiteFooter />
     </>

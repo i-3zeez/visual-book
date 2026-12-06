@@ -1,0 +1,118 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { commonsImage, commonsPage, getAllArtworks, getArtSlugs, getArtwork } from "@/lib/art";
+import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { ArtImage } from "@/components/Art";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return (await getArtSlugs()).map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const art = await getArtwork((await params).slug);
+  if (!art) return {};
+  return {
+    title: `${art.title} — ${art.artist.name}`,
+    description: art.summary,
+    openGraph: { images: [commonsImage(art.image.commons, 1200)] },
+  };
+}
+
+export default async function ArtworkPage({ params }: Props) {
+  const { slug } = await params;
+  const art = await getArtwork(slug);
+  if (!art) notFound();
+  const all = await getAllArtworks();
+  const i = all.findIndex((a) => a.slug === slug);
+  const prev = all[i - 1];
+  const next = all[i + 1];
+
+  return (
+    <>
+      <SiteHeader />
+      <main className="container">
+        <nav className="art-hero" aria-label="مسار التصفح">
+          <Link href="/shelves/art" className="btn">→ رفّ الرسم</Link>
+        </nav>
+
+        <figure className="art-stage">
+          <a href={commonsImage(art.image.commons)} target="_blank" rel="noopener" title="فتح اللوحة بأعلى دقة">
+            <ArtImage art={art} width={1400} eager />
+          </a>
+          <figcaption>اضغط على اللوحة لفتحها بأعلى دقة متاحة</figcaption>
+        </figure>
+
+        <header className="art-title">
+          <h1>{art.title}</h1>
+          {art.originalTitle && <div className="original">{art.originalTitle}</div>}
+          <div className="by">{art.artist.name} · {art.date}</div>
+          <p className="lead">{art.summary}</p>
+          <div className="ornament" aria-hidden>✦</div>
+        </header>
+
+        <div className="art-body">
+          <div>
+            <section className="section">
+              <h2>اللوحة</h2>
+              <div className="prose">{art.description.map((p, k) => <p key={k}>{p}</p>)}</div>
+            </section>
+            <section className="section">
+              <h2>قصتها وتاريخها</h2>
+              <div className="prose">{art.context.map((p, k) => <p key={k}>{p}</p>)}</div>
+            </section>
+            {!!art.details?.length && (
+              <section className="section">
+                <h2>تأمّل في التفاصيل</h2>
+                <div className="art-details">
+                  {art.details.map((d) => (
+                    <div key={d.title} className="cast-item"><strong>{d.title}</strong><p>{d.text}</p></div>
+                  ))}
+                </div>
+              </section>
+            )}
+            {art.artistNote && (
+              <section className="section">
+                <h2>عن الرسّام</h2>
+                <div className="prose"><p>{art.artistNote}</p></div>
+              </section>
+            )}
+            <section className="section">
+              <h2>المصدر والحقوق</h2>
+              <p className="source-note">
+                اللوحة في الملكية العامة لمرور أكثر من سبعين عاماً على وفاة الفنان، والصورة نسخة فوتوغرافية أمينة
+                لعمل ثنائي الأبعاد، فهي في الملكية العامة كذلك وفق سياسة ويكيميديا كومنز.
+                المصدر: <a href={commonsPage(art.image.commons)} target="_blank" rel="noopener">صفحة الملف في ويكيميديا كومنز</a>.
+              </p>
+            </section>
+          </div>
+
+          <aside className="art-facts" aria-label="بطاقة اللوحة">
+            <dl>
+              <div><dt>الرسّام</dt><dd>{art.artist.name}<span className="latin">{art.artist.nameLatin}</span></dd></div>
+              <div><dt>حياته</dt><dd>{art.artist.dates} · {art.artist.origin}</dd></div>
+              <div><dt>تاريخ الرسم</dt><dd>{art.date}</dd></div>
+              <div><dt>الخامة</dt><dd>{art.medium}</dd></div>
+              <div><dt>الأبعاد</dt><dd>{art.dimensions}</dd></div>
+              <div><dt>مكانها اليوم</dt><dd>{art.location.museum}، {art.location.city}</dd></div>
+              <div><dt>المدرسة الفنية</dt><dd>{art.movement}</dd></div>
+            </dl>
+            {!!art.tags?.length && (
+              <div className="stats" style={{ margin: "1rem 0 0" }}>{art.tags.map((t) => <span key={t} className="badge">{t}</span>)}</div>
+            )}
+          </aside>
+        </div>
+
+        <nav className="art-nav" aria-label="لوحات أخرى">
+          {prev && <Link href={`/art/${prev.slug}`}><small>الأقدم</small>{prev.title}</Link>}
+          {next && <Link href={`/art/${next.slug}`} className="next"><small>الأحدث</small>{next.title}</Link>}
+        </nav>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

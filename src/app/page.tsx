@@ -5,10 +5,14 @@ import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES } from "@/lib/shelves";
+import { getAllArtworks } from "@/lib/art";
+import { ArtGallery } from "@/components/Art";
+import { arabicNumber } from "@/lib/text";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
   const featured = books[0];
+  const artworks = await getAllArtworks();
   return (
     <>
       <SiteHeader />
@@ -44,7 +48,14 @@ export default async function LibraryPage() {
                 <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
                 <p>{s.description}</p>
               </div>
-              <ShelfGrid books={items} label={s.name} />
+              {s.id === "art" && artworks.length ? (
+                <>
+                  <ArtGallery artworks={artworks} label={s.name} limit={8} />
+                  <div className="art-more"><Link href="/shelves/art" className="btn">كل اللوحات ({arabicNumber(artworks.length)})</Link></div>
+                </>
+              ) : (
+                <ShelfGrid books={items} label={s.name} />
+              )}
             </div>
           );
         })}

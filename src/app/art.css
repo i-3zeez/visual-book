@@ -1,0 +1,52 @@
+/* ——— رفّ الرسم: معرض اللوحات وصفحة اللوحة ——— */
+.art-gallery { columns: 4 230px; column-gap: 2rem; padding: 1rem 0 4rem; }
+.art-card { break-inside: avoid; margin: 0 0 2.4rem; display: flex; flex-direction: column; gap: 0.8rem; }
+.art-frame {
+  display: block; padding: 10px; background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow); border-radius: 3px;
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.art-frame img { width: 100%; height: auto; background: var(--surface-2); }
+.art-card:hover .art-frame { transform: translateY(-5px); }
+.art-card h3 { font-size: 1.2rem; margin: 0; line-height: 1.4; }
+.art-card .meta { color: var(--muted); font-size: 0.92rem; }
+.art-more { text-align: center; margin: -2rem 0 3rem; }
+
+.art-hero { padding: 2.5rem 0 1rem; }
+.art-stage {
+  display: grid; place-items: center; padding: 2rem; border-radius: var(--radius);
+  background: var(--surface-2);
+}
+.art-stage a { display: block; cursor: zoom-in; }
+.art-stage img {
+  width: auto; height: auto; max-width: 100%; max-height: 78vh;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 30px 60px -20px rgba(0, 0, 0, 0.55);
+  outline: 10px solid var(--surface); background: var(--surface);
+}
+.art-stage figcaption { margin-top: 1.6rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+.art-title { text-align: center; padding: 2rem 0 1rem; }
+.art-title h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.1rem, 5vw, 3.2rem); margin: 0; line-height: 1.35; }
+.art-title .original { color: var(--muted); font-size: 1rem; margin-top: 0.2rem; direction: ltr; unicode-bidi: isolate; }
+.art-title .by { color: var(--accent); font-size: 1.25rem; margin-top: 0.5rem; }
+.art-title .lead { max-width: 40rem; margin: 1rem auto 0; font-size: 1.2rem; color: var(--ink-soft); line-height: 1.9; }
+
+.art-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 3rem; align-items: start; padding-bottom: 2rem; }
+.art-facts {
+  position: sticky; top: calc(var(--header-h) + 1rem);
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 1.2rem 1.3rem;
+}
+.art-facts dl { margin: 0; display: grid; gap: 0.75rem; }
+.art-facts dt { color: var(--muted); font-size: 0.85rem; }
+.art-facts dd { margin: 0; font-size: 1.02rem; line-height: 1.6; }
+.art-facts .latin { direction: ltr; unicode-bidi: isolate; color: var(--muted); font-size: 0.85rem; display: block; }
+.art-details { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.art-nav { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0 1rem; border-top: 1px solid var(--line); }
+.art-nav a { max-width: 48%; }
+.art-nav small { display: block; color: var(--muted); }
+.art-nav .next { text-align: left; margin-inline-start: auto; }
+
+@media (max-width: 860px) {
+  .art-body { grid-template-columns: minmax(0, 1fr); }
+  .art-facts { position: static; order: -1; }
+  .art-stage { padding: 1rem; }
+}

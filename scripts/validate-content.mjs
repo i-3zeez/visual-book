@@ -20,6 +20,8 @@ for (const slug of await listBooks()) {
   catch (e) { errors.push(where(`book.json غير صالح (${e.message})`)); continue; }
   if (book.slug !== slug) errors.push(where(`slug في book.json (${book.slug}) لا يطابق اسم المجلد`));
   for (const f of ["title", "author", "description", "cover", "pages"]) if (!book[f]) errors.push(where(`الحقل ${f} مفقود`));
+  const SHELF_IDS = ["books", "poetry", "reflections", "art"]; // يطابق src/lib/shelves.ts
+  if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
   if (book.cover?.src && !(await exists(publicPath(book.cover.src)))) errors.push(where(`الغلاف غير موجود: ${book.cover.src}`));
   for (const id of book.pages ?? []) {
     const at = (m) => where(`صفحة ${id}: ${m}`);

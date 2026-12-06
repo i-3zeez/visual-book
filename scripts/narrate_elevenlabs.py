@@ -93,7 +93,7 @@ def main():
     ap.add_argument("slug")
     ap.add_argument("--voice-name", default="الفيلسوف")
     ap.add_argument("--voice-id")
-    ap.add_argument("--model", default="eleven_multilingual_v2")
+    ap.add_argument("--model", default="eleven_v3")
     ap.add_argument("--pages", default="")
     ap.add_argument("--stability", type=float, default=0.75)
     ap.add_argument("--similarity", type=float, default=0.8)
@@ -158,6 +158,11 @@ def main():
                 "voice_settings": {"stability": args.stability, "similarity_boost": args.similarity,
                                    "style": args.style, "use_speaker_boost": True, "speed": args.speed},
             }
+            if args.model == "eleven_v3":
+                # v3: لا يدعم السياق المجاور ولا السرعة؛ الثبات من 0 أو 0.5 أو 1
+                body.pop("previous_text", None)
+                body.pop("next_text", None)
+                body["voice_settings"] = {"stability": 0.5, "similarity_boost": args.similarity}
             body = {a: b for a, b in body.items() if b is not None}
             res = cached_tts(key, voice_id, body)
             audio = decode_mp3(base64.b64decode(res["audio_base64"]))

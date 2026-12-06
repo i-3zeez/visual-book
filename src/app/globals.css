@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Visual Book — نظام التصميم
+   مرقوم (Marqom) — نظام التصميم
    ألوان وخطوط ومسافات موحّدة عبر متغيرات CSS. السمات: light / sepia / dark
    ========================================================================== */
 
@@ -684,3 +684,68 @@ button { font: inherit; color: inherit; }
   .upcoming { grid-template-columns: 1fr; gap: 0.7rem; }
   .upcoming-card { padding: 1rem 1.1rem; }
 }
+
+/* ==========================================================================
+   هوية «مرقوم» — حبر داكن وذهب المخطوطات، ونجمة ثمانية مع نقطة القلم
+   ========================================================================== */
+:root {
+  --ink-deep: #1c1712;
+  --ink-deep-2: #2a221a;
+  --gold: #c9a45c;
+  --gold-soft: #e8cf96;
+  /* نقشة نجوم ثمانية خفيفة (تُلوَّن بالقناع لتأخذ لون السمة) */
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* الشعار في الترويسة */
+.brand { align-items: center; gap: 0.55rem; }
+.logo-mark { color: var(--accent); flex: none; transition: transform 0.6s var(--ease); }
+.brand:hover .logo-mark { transform: rotate(45deg); }
+.site-header .brand-mark { font-size: 1.75rem; font-weight: 700; }
+.brand-sub { letter-spacing: 0.22em; font-size: 0.72rem; }
+@media (max-width: 420px) { .site-header .brand-sub { display: none; } }
+
+/* الواجهة: اسم المنصّة فوق نقشة نجوم تتلاشى نحو الأطراف */
+.hero { padding: 3.5rem 0 2rem; }
+.hero::after {
+  content: ""; position: absolute; z-index: -2; inset-block: 0; inset-inline: calc(50% - 50vw); pointer-events: none;
+  background: var(--accent);
+  -webkit-mask: var(--pattern) center / 56px 56px, radial-gradient(ellipse 60% 70% at 50% 40%, #000, transparent);
+  -webkit-mask-composite: source-in;
+          mask: var(--pattern) center / 56px 56px intersect, radial-gradient(ellipse 60% 70% at 50% 40%, #000, transparent);
+  opacity: 0.13;
+}
+.hero .logo-mark { margin: 0 auto 0.6rem; display: block; }
+.hero h1 { font-size: clamp(3.2rem, 9vw, 5.5rem); line-height: 1.15; color: var(--ink); }
+.hero-tag { font-family: var(--font-display); color: var(--accent); font-size: clamp(1.2rem, 2.6vw, 1.6rem); margin-top: 1.1rem; }
+html, body { overflow-x: clip; }
+.hero p { font-size: 1.1rem; }
+
+/* الكتاب المختار: لوح من الحبر الداكن بذهب المخطوطات في كل السمات */
+.featured {
+  position: relative; isolation: isolate; overflow: hidden;
+  background: radial-gradient(120% 140% at 85% 0%, var(--ink-deep-2), var(--ink-deep) 60%);
+  border-color: color-mix(in srgb, var(--gold) 35%, transparent);
+  color: #efe6d3;
+  box-shadow: 0 30px 60px -30px rgba(28, 23, 18, 0.55);
+}
+.featured::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: var(--gold);
+  -webkit-mask: var(--pattern) 0 0 / 56px 56px; mask: var(--pattern) 0 0 / 56px 56px;
+  opacity: 0.07;
+}
+.featured .eyebrow { color: var(--gold); letter-spacing: 0.04em; }
+.featured h2, .featured h2 a { color: var(--gold-soft); }
+.featured .meta { color: #b9ab93; }
+.featured p { color: #ddd2bd; }
+.featured .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--ink-deep); }
+.featured .btn:not(.btn-primary) { background: transparent; color: var(--gold-soft); border-color: color-mix(in srgb, var(--gold) 50%, transparent); }
+@media (hover: hover) and (pointer: fine) {
+  .featured:hover { border-color: color-mix(in srgb, var(--gold) 60%, transparent); box-shadow: 0 34px 70px -30px rgba(28, 23, 18, 0.7); }
+  .featured h2 a:hover { color: #fff3d6; }
+}
+
+/* التذييل */
+.footer-logo { display: inline-flex; }
+.footer-logo .brand-mark { font-size: 1.6rem; }

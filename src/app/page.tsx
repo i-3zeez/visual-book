@@ -5,6 +5,7 @@ import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES } from "@/lib/shelves";
+import { LogoMark } from "@/components/Logo";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -14,8 +15,10 @@ export default async function LibraryPage() {
       <SiteHeader />
       <main className="container">
         <section className="hero">
-          <h1>المكتبة</h1>
-          <p>نصوص أدبية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
+          <LogoMark size={56} />
+          <h1>مرقوم</h1>
+          <div className="hero-tag">نصوصٌ خالدة، تُقرأ وتُرى وتُسمع</div>
+          <p>أدب عربي كما كُتب بلا اختصار ولا تحريف، تصحبه لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 

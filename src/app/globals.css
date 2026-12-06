@@ -431,3 +431,115 @@ button { font: inherit; color: inherit; }
   .player .timeline { order: -1; flex-basis: 100%; }
   .player .time.total { display: inline; }
 }
+
+/* ==========================================================================
+   تأثيرات التمرير (hover) — ناعمة وهادئة
+   تعمل فقط على الأجهزة التي فيها مؤشّر حقيقي (الفأرة)، فلا «تعلق» على الجوال،
+   وتُختصر إلى تغيّر لوني فقط لمن فعّل «تقليل الحركة» في نظامه.
+   ========================================================================== */
+:root { --hover-dur: 0.35s; --lift: -2px; }
+[data-theme="light"], [data-theme="sepia"] { --shadow-hover: 0 2px 4px rgba(60, 40, 20, 0.08), 0 22px 44px -18px rgba(60, 40, 20, 0.38); }
+[data-theme="dark"] { --shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.5), 0 24px 48px -18px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(201, 164, 92, 0.12); }
+
+/* خطّ سفلي ينساب من اليمين إلى اليسار تحت الروابط النصّية */
+.book-card h3 a, .featured h2 a, .shelf-title a, .source-note a {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat; background-position: 100% 100%; background-size: 0% 1px;
+  padding-bottom: 0.08em;
+  transition: background-size 0.45s var(--ease), color 0.25s var(--ease);
+}
+.source-note a { border-bottom-color: color-mix(in srgb, currentColor 35%, transparent); transition: background-size 0.45s var(--ease), border-color 0.25s; }
+
+/* لمعة خفيفة تعبر الغلاف */
+.book-cover::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 244, 220, 0.16) 50%, transparent 65%);
+  transform: translateX(110%); opacity: 0;
+  transition: transform 0.9s var(--ease), opacity 0.4s var(--ease);
+}
+
+/* إطار مستطيل ناعم حول القسم أو البطاقة تحت المؤشّر.
+   يُرسم بظلّ ممتدّ (box-shadow) فلا يحرّك التخطيط ولا يزيح ما حوله. */
+.book-card, .shelf-block, .section {
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 var(--frame-pad, 14px) transparent, 0 0 0 calc(var(--frame-pad, 14px) + 1px) transparent;
+  transition: box-shadow var(--hover-dur) var(--ease), background-color var(--hover-dur) var(--ease), border-color var(--hover-dur) var(--ease);
+}
+.shelf-block, .section { border-radius: 0; position: relative; --frame-pad: 18px; --frame-fill: color-mix(in srgb, var(--surface) 60%, var(--bg)); }
+.book-card { --frame-fill: var(--surface); }
+.toc a { box-shadow: inset 0 0 0 1px transparent; transition: background 0.25s, box-shadow 0.25s; }
+
+.featured, .cast-item, .book-placeholder, .shelf-soon {
+  transition: border-color var(--hover-dur) var(--ease), box-shadow var(--hover-dur) var(--ease),
+              transform var(--hover-dur) var(--ease), color var(--hover-dur) var(--ease);
+}
+.shelf-nav a { transition: border-color 0.25s, background 0.25s, color 0.25s, transform 0.25s var(--ease); }
+.btn { transition: background 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.3s var(--ease), transform 0.25s var(--ease), filter 0.25s; }
+.icon-btn { transition: background 0.25s, border-color 0.25s, color 0.25s; }
+.icon-btn svg { transition: transform 0.3s var(--ease); }
+.brand-mark, .brand-sub { transition: color 0.3s var(--ease), letter-spacing 0.5s var(--ease); }
+.toc .num, .toc .title { transition: transform 0.3s var(--ease), color 0.25s; display: inline-block; }
+.player .play { transition: transform 0.25s var(--ease), box-shadow 0.3s var(--ease); }
+.player .rate, .segmented button { transition: border-color 0.25s, background 0.25s, color 0.25s; }
+
+@media (hover: hover) and (pointer: fine) {
+  /* الروابط */
+  .book-card h3 a:hover, .featured h2 a:hover, .shelf-title a:hover { background-size: 100% 1px; color: var(--accent); }
+  .source-note a:hover { background-size: 100% 1px; border-bottom-color: transparent; }
+  .book-card:hover h3 a { color: var(--accent); }
+
+  /* بطاقة الكتاب: يرتفع الغلاف ويتعمّق ظلّه وتعبره لمعة */
+  .book-card:hover .book-cover, .featured a:hover .book-cover, .book-hero .book-cover:hover { box-shadow: var(--shadow-hover); }
+  .featured a:hover .book-cover { transform: translateY(-4px); }
+  .book-card:hover .book-cover::before, .featured a:hover .book-cover::before, .book-hero .book-cover:hover::before {
+    transform: translateX(-110%); opacity: 1;
+  }
+
+
+  /* الإطار المستطيل */
+  .shelf-block:hover, .section:hover {
+    background-color: var(--frame-fill); border-top-color: transparent;
+    border-radius: var(--radius); z-index: 1;
+    box-shadow: 0 0 0 var(--frame-pad) var(--frame-fill),
+                0 0 0 calc(var(--frame-pad) + 1px) var(--line);
+  }
+  .book-card:hover {
+    background-color: var(--frame-fill);
+    box-shadow: 0 0 0 var(--frame-pad, 14px) var(--frame-fill),
+                0 0 0 calc(var(--frame-pad, 14px) + 1px) color-mix(in srgb, var(--accent) 55%, var(--line));
+  }
+  .toc a:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, var(--line)); }
+
+  /* الكتاب المختار وبطاقات الشخصيات */
+  .featured:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); box-shadow: var(--shadow); }
+  .cast-item:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); transform: translateY(var(--lift)); box-shadow: var(--shadow); }
+  .book-placeholder:hover, .shelf-soon:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); color: var(--ink-soft); }
+
+  /* أقسام الموقع (الرفوف) */
+  .shelf-nav a:not([aria-current="page"]):hover { background: color-mix(in srgb, var(--accent) 8%, transparent); transform: translateY(-1px); }
+
+  /* الأزرار */
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -14px color-mix(in srgb, var(--accent) 80%, transparent); color: var(--accent); }
+  .btn-primary:hover { color: var(--accent-ink); filter: brightness(1.08); box-shadow: 0 12px 26px -12px var(--accent); }
+  .btn:active { transform: translateY(0) scale(0.98); }
+  .icon-btn:not(:disabled):hover { color: var(--accent); }
+  .icon-btn:not(:disabled):hover svg { transform: scale(1.08); }
+  .player .play:hover { transform: scale(1.05); box-shadow: 0 10px 24px -8px var(--accent); }
+  .player .rate:hover, .segmented button:hover { border-color: var(--accent); }
+  .segmented button:not([aria-pressed="true"]):hover { background: var(--surface-2); }
+
+  /* الشعار */
+  .brand:hover .brand-mark { color: color-mix(in srgb, var(--accent) 80%, var(--ink)); }
+  .brand:hover .brand-sub { color: var(--accent); letter-spacing: 0.14em; }
+
+  /* فهرس الصفحات: الرقم والعنوان يتقدّمان قليلاً باتجاه القراءة */
+  .toc a:hover .num, .toc a:hover .title { transform: translateX(-4px); }
+  .toc a:hover .title { color: var(--accent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-card:hover .book-cover, .featured a:hover .book-cover, .cast-item:hover, .shelf-nav a:hover,
+  .btn:hover, .player .play:hover, .icon-btn:hover svg, .toc a:hover .num, .toc a:hover .title { transform: none !important; }
+  .book-cover::before { display: none; }
+  .brand:hover .brand-sub { letter-spacing: 0.08em; }
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "slug": "animal-farm",
+  "title": "مزرعة الحيوان",
+  "subtitle": "حكاية خرافية",
+  "author": "جورج أورويل",
+  "authorDates": "1903–1950",
+  "language": "ar",
+  "era": "إنجلترا، 1945",
+  "description": "حكاية رمزية عن حيوانات مزرعة إنجليزية تثور على صاحبها السكّير وتحلم بعالم بلا سادة، ثم ترى الحلم يتحوّل شيئاً فشيئاً إلى ما ثارت عليه. من أشهر روايات القرن العشرين في نقد السلطة والدعاية.",
+  "longDescription": [
+    "الرواية كاملة بفصولها العشرة في 84 صفحة: من ليلة يقصّ فيها ميجر العجوز حلمه على حيوانات مزرعة مانور، إلى الثورة وطرد السيد جونز، وبناء الطاحونة وهدمها، وصعود نابليون وكلابه، حتى المشهد الأخير الذي لا تعود فيه الحيوانات تميّز الخنزير من الإنسان.",
+    "ترجمة عربية جديدة خاصة بالمنصة عن الأصل الإنجليزي، كاملة غير مختصرة. كل صفحة تأتي بلوحة تصوّر مشهدها، وأول عشر صفحات بإلقاء صوتي يُظلَّل فيه النص كلمةً كلمة."
+  ],
+  "cover": {
+    "src": "/books/animal-farm/cover.svg",
+    "alt": "غلاف مزرعة الحيوان: حظيرة خشبية تحت قمر شاحب وفانوس معلّق، وظلال حيوانات مجتمعة على أرضية حمراء داكنة",
+    "overlayTitle": true
+  },
+  "accentColor": "#b5523b",
+  "tags": [
+    "رواية رمزية",
+    "أدب إنجليزي",
+    "نقد السلطة"
+  ],
+  "source": {
+    "name": "Animal Farm: A Fairy Story — George Orwell (1945)، نسخة Project Gutenberg Australia (eBook 0100011h)",
+    "url": "https://gutenberg.net.au/ebooks01/0100011h.html",
+    "retrieved": "2026-12-06",
+    "sha256": "91beeaeca864300958f7c1f494e8444176f8ec8d61e8ed18be4a73b1efcf2ab1",
+    "license": "الأصل الإنجليزي في الملكية العامة في السعودية وفي الدول التي تحمي المؤلف 50 أو 70 سنة بعد وفاته (توفي أورويل سنة 1950). ما زال محمياً في الولايات المتحدة حتى 1 يناير 2041.",
+    "translation": "ترجمة عربية خاصة بمنصة الكتاب المرئي عن الأصل الإنجليزي، 2026.",
+    "fidelityNote": "الترجمة كاملة غير مختصرة: كل فقرة في الأصل لها فقرة مقابلة (285 فقرة في الفصول العشرة). الأسماء منقولة بنطقها الإنجليزي، والأناشيد مترجمة شعراً مع الحفاظ على معاني الأبيات، وما اقتضى التكييف (كالحروف الأبجدية والخطأ الإملائي في «صديق») مشروح في ملاحظات الصفحة."
+  },
+  "status": "sample",
+  "shelf": "books",
+  "pageCount": 84,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77",
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84"
+  ],
+  "artDirection": {
+    "style": "لوحات زيتية واقعية بروح الرسم الريفي الإنجليزي في أربعينيات القرن العشرين، بإضاءة ليلية دافئة من فانوس واحد، ألوان ترابية (بني الخشب، أحمر الطوب، قش ذهبي) مع ظلال زرقاء عميقة. الحيوانات حيوانات حقيقية بتشريح واقعي وتعبير متحفّظ في العيون ووضعيات الجسد، لا أنسنة كرتونية ولا ملابس. نبرة قاتمة ساخرة موجّهة للكبار.",
+    "promptPrefix": "1940s English rural oil painting, realistic farm animals with true anatomy and restrained expressive eyes, warm single-lantern light against deep blue night shadows, earth palette of weathered wood, brick red and golden straw, painterly brushwork, fine canvas grain, mature satirical literary tone, no text, 3:2 landscape composition",
+    "negativePrompt": "cartoon, anime, Disney, cute, chibi, big eyes, anthropomorphic clothing, animals standing like humans, smiling animals, text, letters, watermark, modern objects, neon, oversaturated, 3D render, gore",
+    "aspectRatio": "3:2",
+    "seedPolicy": "مرجع ثابت لكل شخصية (character reference) وبذرة ثابتة لكل ظهور، خصوصاً ميجر العجوز وبوكسر وكلوفر، حتى يبقى شكلها واحداً عبر الكتاب كله."
+  },
+  "characters": [
+    {
+      "id": "major",
+      "name": "ميجر العجوز",
+      "spoken": "مِيجَرُ الْعَجُوز",
+      "role": "خنزير عجوز مهيب، صاحب الحلم والنبوءة",
+      "visual": "Massive aged Middle White boar, twelve years old, stout, white bristles yellowed with age, long uncut tushes, wise benevolent heavy-lidded eyes, lying on a straw bed on a raised platform under a lantern hanging from a beam"
+    },
+    {
+      "id": "jones",
+      "name": "السيد جونز",
+      "spoken": "السَّيِّدُ جُونْز",
+      "role": "صاحب مزرعة مانور، سكّير مهمل",
+      "visual": "Heavy-set English farmer in his fifties, red drink-flushed face, stubble, collarless shirt and braces, carrying a lantern unsteadily; seen mostly as silhouette or from behind"
+    },
+    {
+      "id": "boxer",
+      "name": "بوكسر",
+      "spoken": "بُوكْسَر",
+      "role": "حصان جرّ ضخم، قوي وطيّب ومحدود الذكاء",
+      "visual": "Enormous bay shire carthorse, nearly eighteen hands, white stripe down the nose, shaggy feathered hooves, steady gentle expression"
+    },
+    {
+      "id": "clover",
+      "name": "كلوفر",
+      "spoken": "كْلُوفَر",
+      "role": "فرس جرّ أمومية في منتصف العمر",
+      "visual": "Stout motherly bay mare approaching middle age, thickened figure, kind eyes"
+    },
+    {
+      "id": "benjamin",
+      "name": "بنجامين",
+      "spoken": "بِنْجَامِين",
+      "role": "حمار عجوز متجهّم قليل الكلام",
+      "visual": "Old grey donkey, grizzled muzzle, long ears, sardonic half-closed eyes"
+    },
+    {
+      "id": "mollie",
+      "name": "مولي",
+      "spoken": "مُولِي",
+      "role": "فرس بيضاء حمقاء مغرمة بالزينة",
+      "visual": "Pretty white mare with plaited mane threaded with red ribbons, chewing a lump of sugar"
+    },
+    {
+      "id": "muriel",
+      "name": "موريل",
+      "spoken": "مْيُورِيل",
+      "role": "عنزة بيضاء",
+      "visual": "White nanny goat"
+    },
+    {
+      "id": "moses",
+      "name": "موسى",
+      "spoken": "مُوسَى",
+      "role": "غراب أليف للسيد جونز",
+      "visual": "Glossy tame black raven asleep on a perch behind the back door"
+    },
+    {
+      "id": "cat",
+      "name": "القطة",
+      "role": "تبحث عن أدفأ مكان",
+      "visual": "Tabby cat curling between Boxer and Clover"
+    },
+    {
+      "id": "dogs",
+      "name": "الكلاب: بلوبيل وجيسي وبنشر",
+      "role": "أول من يدخل الحظيرة",
+      "visual": "Three farm dogs, two collies and a terrier"
+    },
+    {
+      "id": "napoleon",
+      "name": "نابليون",
+      "spoken": "نَابُلْيُون",
+      "role": "خنزير بيركشاير ضخم، يستولي على السلطة",
+      "visual": "Large fierce-looking black Berkshire boar with white points, heavy jowls, small hard eyes; later wears medals, finally walks upright with a whip"
+    },
+    {
+      "id": "snowball",
+      "name": "سنوبول",
+      "spoken": "سْنُوبُول",
+      "role": "خنزير ذكي متّقد، قائد معركة حظيرة الأبقار ومصمّم الطاحونة",
+      "visual": "Vivacious white pig, alert bright eyes, quick movements, chalk often on his trotter"
+    },
+    {
+      "id": "squealer",
+      "name": "سكويلر",
+      "spoken": "سْكْوِيلَر",
+      "role": "خنزير صغير بدين، لسان النظام",
+      "visual": "Small fat pig with very round cheeks, twinkling little eyes, nimble, whisking tail; grows very fat over the years"
+    },
+    {
+      "id": "minimus",
+      "name": "مينيموس",
+      "spoken": "مِينِيمُوس",
+      "role": "خنزير شاعر ينظم أناشيد التمجيد",
+      "visual": "Plump pig with a dreamy expression"
+    },
+    {
+      "id": "whymper",
+      "name": "السيد ويمبر",
+      "spoken": "وِيمْبَر",
+      "role": "محامٍ وسيط بين المزرعة والعالم",
+      "visual": "Sly-looking little man with side whiskers in a cheap suit"
+    },
+    {
+      "id": "pilkington",
+      "name": "السيد بلكنغتون",
+      "spoken": "بِلْكِنْغْتُون",
+      "role": "صاحب مزرعة فوكسوود، سيّد ريفي كسول",
+      "visual": "Easy-going red-faced English gentleman farmer in tweeds, several chins"
+    },
+    {
+      "id": "frederick",
+      "name": "السيد فريدريك",
+      "spoken": "فْرِيدْرِيك",
+      "role": "صاحب مزرعة بنشفيلد، صلب داهية",
+      "visual": "Tough, shrewd lean farmer with a hard face and leather gaiters"
+    },
+    {
+      "id": "sheep",
+      "name": "الأغنام",
+      "role": "تثغو بالشعارات",
+      "visual": "Flock of English sheep"
+    }
+  ],
+  "settings": [
+    {
+      "id": "manor-farm",
+      "name": "مزرعة مانور",
+      "visual": "Ramshackle English farmyard at night: farmhouse, hen-houses, five-barred gate, pump, lantern light bobbing across yard"
+    },
+    {
+      "id": "big-barn",
+      "name": "الحظيرة الكبيرة",
+      "visual": "Cavernous timber barn, raised straw platform at one end, a single lantern hung from a beam, animals gathered on straw, deep shadows in rafters"
+    },
+    {
+      "id": "england-vision",
+      "name": "رؤيا إنجلترا",
+      "visual": "Golden imagined English countryside of fertile fields and orchards with no human figures, rendered soft and dreamlike"
+    },
+    {
+      "id": "farmhouse",
+      "name": "البيت",
+      "visual": "Victorian farmhouse interior: feather beds, mirrors, horsehair sofa, Brussels carpet, kitchen with Windsor chair"
+    },
+    {
+      "id": "hayfield",
+      "name": "حقل الدريس",
+      "visual": "Golden English hayfield in summer"
+    },
+    {
+      "id": "pasture",
+      "name": "المرعى الطويل",
+      "visual": "Long green pasture sloping to a hedge and the road"
+    },
+    {
+      "id": "incubator-shed",
+      "name": "سقيفة الحاضنات",
+      "visual": "Shed with smooth wooden floor covered in chalk drawings"
+    },
+    {
+      "id": "quarry",
+      "name": "المقلع",
+      "visual": "Limestone quarry with steep slope and scattered boulders"
+    },
+    {
+      "id": "windmill-knoll",
+      "name": "ربوة الطاحونة",
+      "visual": "Highest knoll on the farm with the stone windmill, built, ruined and rebuilt"
+    },
+    {
+      "id": "store-shed",
+      "name": "المخزن",
+      "visual": "Store-shed with grain bins"
+    },
+    {
+      "id": "henhouse",
+      "name": "قنّ الدجاج",
+      "visual": "Henhouse with nesting boxes and rafters"
+    },
+    {
+      "id": "willingdon",
+      "name": "ولينغدون",
+      "visual": "English market town with the Red Lion pub"
+    },
+    {
+      "id": "pinchfield",
+      "name": "بنشفيلد",
+      "visual": "Smaller hard-kept neighbouring farm"
+    },
+    {
+      "id": "road",
+      "name": "الطريق العام",
+      "visual": "Country road beyond the five-barred gate"
+    },
+    {
+      "id": "dining-room",
+      "name": "غرفة الطعام",
+      "visual": "Farmhouse dining room at night, long table with cards and beer mugs, seen through the window"
+    }
+  ],
+  "narration": {
+    "voice": "جمانة — صوت نسائي عربي من مكتبة ElevenLabs الخاصة بصاحب المشروع",
+    "defaultRate": 1,
+    "status": "draft",
+    "note": "أول عشر صفحات مسجّلة بصوت جمانة من نص مشكول مراجَع (narration.vocalized)، وتوقيت الكلمات من محاذاة الحروف في ElevenLabs. بقية الصفحات نصّ وصورة دون صوت حتى الآن."
+  }
+}

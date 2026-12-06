@@ -1,24 +1,18 @@
 #!/usr/bin/env node
 /**
- * يولّد أصولاً مؤقتة (Placeholders) لـ«معلّقة امرئ القيس»:
- *  - عشر لوحات SVG رمزية بأسلوب موحّد (صحراء نجد، أُمغرة ونيلي وذهب) تُستبدل لاحقاً بلوحات مولّدة
+ * يولّد أصولاً مؤقتة (Placeholders) لقصائد رفّ الشعر (معلّقة امرئ القيس، معلّقة زهير):
+ *  - عشر لوحات SVG رمزية لكل قصيدة بأسلوب موحّد (صحراء نجد، أُمغرة ونيلي وذهب) تُستبدل لاحقاً بلوحات مولّدة
  *  - غلاف SVG
  *  - ملفات صوت MP3 هادئة بلا كلام بطول تقديري لإلقاء الأبيات (يتطلب ffmpeg)
  *  - توقيت تقديري لكل كلمة يراعي وقفة نهاية الشطر ونهاية البيت
  *
- * الاستخدام: npm run sample-assets:muallaqa
+ * الاستخدام: npm run sample-assets:poetry [-- <slug>]   (بلا slug: كل القصائد المعروفة هنا)
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { BOOKS_DIR, PUBLIC_DIR, pageFile, readJson, writeJson, tokenize, wordWeight } from "./lib.mjs";
 
-const SLUG = "muallaqat-imri-al-qays";
-const book = await readJson(path.join(BOOKS_DIR, SLUG, "book.json"));
-const outImg = path.join(PUBLIC_DIR, "books", SLUG, "images");
-const outAud = path.join(PUBLIC_DIR, "books", SLUG, "audio");
-await mkdir(outImg, { recursive: true });
-await mkdir(outAud, { recursive: true });
 
 const GOLD = "#d2a85e";
 const W = 1500, H = 1000;
@@ -119,7 +113,7 @@ function lightning(x, y, s, c = "#fff6d6") {
 }
 
 // لكل صفحة: [سماء علوية، سماء سفلية، بعيد، وسط، قريب، لون الجرم، نوع المشهد، ليل؟]
-const SCENES = [
+const IMRU_SCENES = [
   ["#c98a5a", "#f1d4a0", "#c4955f", "#a6744a", "#6e4a2e", "#fff1c4", "atlal", false],
   ["#6aa0b0", "#f0dcae", "#b48c58", "#8f6a40", "#5a4128", "#fff6d8", "juljul", false],
   ["#7a4a52", "#e79a5c", "#b1603a", "#8e4426", "#5e2c18", "#ffd08a", "dune", false],
@@ -227,14 +221,86 @@ function motif(kind, near, r) {
         <path d="M0,${H} L0,880 Q400,850 800,900 L900,${H} Z" fill="#0e0e12"/>
         ${person(300, 960, 0.85, "#050507", { cloak: "#3a0e0c" })}${person(380, 960, 0.8, "#050507")}${person(450, 962, 0.78, "#050507")}`;
     }
+    // ——— معلّقة زهير ———
+    case "z-ruins":
+      return `<path d="M200,880 q300,-30 600,0 q200,20 420,-10" stroke="#5a5a3a" stroke-width="3" fill="none" stroke-dasharray="6 10" opacity=".7"/>
+        <path d="M260,900 q260,-40 520,-6" stroke="#5a5a3a" stroke-width="2" fill="none" stroke-dasharray="3 8" opacity=".6"/>
+        ${[[640, 900], [690, 912], [665, 878]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="24" ry="15" fill="#1e1a12"/>`).join("")}
+        <ellipse cx="900" cy="915" rx="150" ry="26" fill="none" stroke="#4a4630" stroke-width="5" opacity=".8"/>
+        ${[0, 1, 2, 3, 4].map((k) => oryx(1000 + k * 95, 800 + (k % 2) * 16, 0.55, k % 2 ? "#efe6d6" : "#c9b08a", -1, false)).join("")}
+        ${oryx(1180, 840, 0.32, "#c9b08a", -1, false)}
+        ${person(430, 930, 1.15, "#3a3426", { cloak: "#cbbb98", arm: 2.2 })}<path d="M470,800 L486,930" stroke="#4a3a24" stroke-width="6"/>`;
+    case "z-caravan":
+      return `<path d="M0,620 C300,560 700,540 1000,600 C1200,640 1350,640 1500,620 L1500,700 L0,700 Z" fill="#7a7a52" opacity=".7"/>
+        <ellipse cx="1180" cy="880" rx="200" ry="38" fill="#4f8aa0"/><ellipse cx="1180" cy="872" rx="160" ry="18" fill="#a8d0d8" opacity=".5"/>
+        ${[0, 1, 2, 3, 4].map((k) => camel(300 + k * 150, 640 + k * 30, 0.62, "#3a2c1e", 1, howdah(0).replace(/#7a2420/g, k % 2 ? "#8a1c1c" : "#5a2a5a"))).join("")}
+        ${Array.from({ length: 24 }, () => `<circle cx="${f(250 + r() * 800)}" cy="${f(700 + r() * 120)}" r="3" fill="#a02020" opacity=".7"/>`).join("")}
+        ${person(180, 960, 1.0, "#3a3426", { cloak: "#cbbb98", arm: 0.5, dir: -1 })}${person(100, 965, 0.95, "#2a2418")}`;
+    case "z-peace":
+      return `<path d="M1110,640 l50,0 l0,-50 l-50,0 z" fill="#1a1410" opacity=".45"/>
+        ${[0, 1, 2, 3, 4, 5].map((k) => person(120 + k * 60, 900 + (k % 2) * 10, 0.8, "#2a2016", { arm: 1.57 })).join("")}
+        ${[0, 1, 2, 3, 4, 5].map((k) => person(1080 + k * 60, 900 + (k % 2) * 10, 0.8, "#2a2016", { arm: 1.57, dir: -1 })).join("")}
+        ${[0, 1, 2, 3, 4, 5].map((k) => `<path d="M${130 + k * 60},${760} l${k % 2 ? 40 : 30},-100" stroke="#3a2a1a" stroke-width="3"/><path d="M${1090 + k * 60},${760} l${k % 2 ? -40 : -30},-100" stroke="#3a2a1a" stroke-width="3"/>`).join("")}
+        ${person(690, 920, 1.2, "#2a2016", { cloak: "#24366a", arm: 0.3, dir: -1 })}${person(810, 920, 1.15, "#2a2016", { cloak: "#8a3a1a", arm: 0.3 })}
+        ${camel(560, 960, 0.6, "#5a4028", 1)}${camel(960, 960, 0.6, "#5a4028", -1)}`;
+    case "z-camels":
+      return `${Array.from({ length: 9 }, (_, k) => camel(160 + k * 140, 860 - Math.sin(k / 2) * 30, 0.42, "#6a4a2c", 1)).join("")}
+        ${person(250, 930, 0.9, "#2a2418", { arm: 1.2 })}${person(1250, 930, 0.9, "#2a2418", { arm: 1.2, dir: -1 })}
+        ${tent(150, 820, 150, "#2a1e14")}${tent(1360, 820, 150, "#2a1e14")}
+        ${camel(1050, 380, 0.4, "#2a2016", -1, `<g transform="translate(-10 -150)">${person(0, 0, 0.6, "#2a2016")}</g>`)}
+        <circle cx="750" cy="230" r="70" fill="none" stroke="${GOLD}" stroke-width="2" opacity=".5"/><circle cx="750" cy="230" r="10" fill="${GOLD}" opacity=".7"/>`;
+    case "z-millstone":
+      return `<path d="M0,820 C400,780 1100,800 1500,820 L1500,${H} L0,${H} Z" fill="#2a0e08"/>
+        ${Array.from({ length: 40 }, () => `<circle cx="${f(r() * W)}" cy="${f(700 + r() * 280)}" r="${(1 + r() * 3).toFixed(1)}" fill="#ffb04a" opacity="${(0.3 + r() * 0.6).toFixed(2)}"/>`).join("")}
+        <g transform="translate(760 640)"><ellipse rx="300" ry="90" fill="#1a1210"/><ellipse cy="-30" rx="300" ry="90" fill="#3a2e28"/>
+          <ellipse cy="-30" rx="44" ry="14" fill="#1a1210"/><path d="M0,-44 L0,-260" stroke="#2a201a" stroke-width="18"/>
+          ${Array.from({ length: 12 }, (_, k) => `<path d="M${f(Math.cos(k / 2) * 280)},${f(-30 + Math.sin(k / 2) * 84)} L${f(Math.cos(k / 2) * 200)},${f(-30 + Math.sin(k / 2) * 60)}" stroke="#1a1210" stroke-width="3"/>`).join("")}</g>
+        ${Array.from({ length: 10 }, (_, k) => `<g opacity="${(0.15 + k * 0.03).toFixed(2)}">${person(80 + k * 140, 860, 0.7, "#000")}</g>`).join("")}`;
+    case "z-lion":
+      return `<g opacity=".5"><ellipse cx="1050" cy="300" rx="260" ry="140" fill="#3a3238"/><circle cx="1220" cy="240" r="110" fill="#3a3238"/>
+          ${Array.from({ length: 16 }, (_, k) => `<path d="M1220,240 l${f(Math.cos(k / 2.5) * 170)},${f(Math.sin(k / 2.5) * 150)}" stroke="#3a3238" stroke-width="30" stroke-linecap="round"/>`).join("")}
+          <path d="M880,420 l-30,60 m60,-56 l-20,64 m300,-70 l10,66 m40,-70 l26,60" stroke="#3a3238" stroke-width="14" stroke-linecap="round"/></g>
+        ${tent(260, 820, 180, "#1a1410")}${tent(440, 830, 140, "#1a1410")}${tent(120, 830, 110, "#1a1410")}
+        ${horse(900, 900, 1.2, "#0e0a0a", -1, true)}
+        <g transform="translate(900 900) scale(-1.2 1.2)"><g transform="translate(-10 -128)">${person(0, 0, 0.62, "#0a0808", { bow: -20 })}</g></g>
+        <path d="M760,760 L620,700" stroke="#2a2420" stroke-width="4"/>`;
+    case "z-campfire":
+      return `${tent(300, 820, 260, "#120e0a")}${tent(1200, 820, 260, "#120e0a")}${tent(560, 790, 150, "#120e0a")}${tent(960, 790, 150, "#120e0a")}
+        <circle cx="750" cy="860" r="34" fill="#ffb04a"/><path d="M730,860 q20,-90 40,0 z" fill="#ffd27a"/><circle cx="750" cy="840" r="220" fill="url(#glow)"/>
+        ${[0, 1, 2, 3, 4, 5].map((k) => { const a = Math.PI + (k / 5) * Math.PI; return person(750 + Math.cos(a) * 170, 930 + Math.sin(a) * -30 + 10, 0.6, "#1a120c", { cloak: "#5a4a36" }); }).join("")}
+        ${Array.from({ length: 9 }, (_, k) => `<path d="M${560 + k * 48},${760} l${k % 2 ? 6 : -6},-160" stroke="#2a2016" stroke-width="3"/>`).join("")}
+        ${camel(1350, 660, 0.4, "#2a2016", -1)}${camel(1420, 650, 0.36, "#2a2016", -1)}`;
+    case "z-sunset":
+      return `${Array.from({ length: 7 }, () => { const x = 200 + r() * 1100, y = 800 + r() * 80; return `<path d="M${f(x - 30)},${f(y)} L${f(x)},${f(y - 40)} L${f(x + 30)},${f(y)} Z" fill="#3a2e20"/>`; }).join("")}
+        ${camel(1050, 860, 0.7, "#4a3622", 1)}<path d="M1090,738 l12,4" stroke="#fff" stroke-width="3" opacity=".6"/>
+        <path d="M1000,880 q40,-40 80,10 q50,-60 120,0" stroke="#6a5030" stroke-width="2" fill="none" stroke-dasharray="4 8"/>
+        <ellipse cx="420" cy="930" rx="80" ry="30" fill="#2a2016"/>
+        <g transform="translate(420 930)"><path d="M-40,-20 Q-50,-110 0,-120 Q40,-110 40,-20 Z" fill="#cbbb98"/><circle cx="0" cy="-130" r="17" fill="#3a3426"/>
+          <path d="M-14,-118 Q0,-90 14,-118" fill="#eee" /><path d="M-60,-30 L60,-60" stroke="#4a3a24" stroke-width="6"/></g>`;
+    case "z-ladder":
+      return `${pleiades(1100, 120, 1)}<g transform="translate(700 960) rotate(8)">
+          <path d="M-40,0 L-40,-900 M40,0 L40,-900" stroke="${GOLD}" stroke-width="7"/>
+          ${Array.from({ length: 16 }, (_, k) => `<path d="M-40,${-30 - k * 56} L40,${-30 - k * 56}" stroke="${GOLD}" stroke-width="5"/>`).join("")}
+          <g transform="translate(0 -480)">${person(0, 0, 0.5, "#0a0a12")}</g></g>
+        ${Array.from({ length: 5 }, (_, k) => `<path d="M${560 + k * 70},${150 + (k % 2) * 40} q30,-24 60,0 q30,-24 60,0" stroke="#000" stroke-width="5" fill="none" opacity=".7"/>`).join("")}
+        <rect x="1060" y="860" width="260" height="60" fill="#4a4a52"/><rect x="1070" y="866" width="240" height="22" fill="#6aa0c0"/>
+        ${horse(1280, 880, 0.75, "#2a1a10", -1, false)}<path d="M1240,700 L1330,560" stroke="#1a1410" stroke-width="4"/>`;
+    case "z-testament":
+      return `<path d="M300,${H} L360,560 Q750,420 1140,560 L1200,${H} Z" fill="#2a2018"/>
+        <path d="M380,${H} L420,600 Q750,500 1080,600 L1120,${H} Z" fill="#4a3424"/>
+        <rect x="420" y="900" width="660" height="60" fill="#7a2420" opacity=".8"/>
+        <circle cx="750" cy="870" r="12" fill="#ffd27a"/><circle cx="750" cy="860" r="200" fill="url(#glow)"/>
+        <g transform="translate(600 930)"><path d="M-40,0 Q-50,-110 0,-120 Q40,-110 40,0 Z" fill="#cbbb98"/><circle cx="0" cy="-132" r="18" fill="#3a3426"/>
+          <path d="M0,-150 L0,-114 A18,18 0 0 0 0,-150 Z" fill="#e8c890" opacity=".6"/><path d="M-14,-120 Q0,-92 14,-120" fill="#eee"/></g>
+        ${[0, 1, 2, 3, 4].map((k) => person(800 + k * 60, 950, 0.62, "#1a120c", { cloak: "#4a3a2a", dir: -1 })).join("")}`;
     default:
       return "";
   }
 }
 
-function scene(i) {
+function scene(SCENES, i, seed = 5300) {
   const [s1, s2, far, mid, near, orb, kind, night] = SCENES[i];
-  const r = rng(5300 + i * 131);
+  const r = rng(seed + i * 131);
   const orbX = { "camp-night": 1260, "night-sea": 1290, lamp: 980, storm: -999, hollow: 1260, "dawn-plain": 300 }[kind] ?? 260 + r() * 980;
   const orbY = kind === "dawn-plain" ? 600 : kind === "lamp" ? 470 : 150 + r() * 120;
   const dunes = !["night-sea"].includes(kind);
@@ -259,7 +325,7 @@ ${dunes && !["dune", "lamp", "storm", "hollow"].includes(kind) ? `<path d="${dun
 </svg>\n`;
 }
 
-function cover() {
+function imruCover() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0d1e"/><stop offset=".62" stop-color="#2a1e30"/><stop offset="1" stop-color="#5a3420"/></linearGradient>
@@ -279,40 +345,86 @@ ${(() => { const r = rng(77); return Array.from({ length: 70 }, () => `<circle c
 </svg>\n`;
 }
 
-await writeFile(path.join(PUBLIC_DIR, "books", SLUG, "cover.svg"), cover());
+const ZUHAYR_SCENES = [
+  ["#8aa0a0", "#ecdcb0", "#a8a070", "#8a845a", "#5a5636", "#fff4cc", "z-ruins", false],
+  ["#6a7a9a", "#f0c890", "#9a8a60", "#7a6e4a", "#4a4230", "#fff0c0", "z-caravan", false],
+  ["#6a3a40", "#e8a868", "#9a6a46", "#7a5236", "#4a3020", "#ffd08a", "z-peace", false],
+  ["#7a9ab0", "#eee0b8", "#a89a6e", "#8a7c54", "#5a5034", "#fff6d8", "z-camels", false],
+  ["#3a0a08", "#c0401a", "#5a1a10", "#3a120a", "#200806", "#ffb04a", "z-millstone", false],
+  ["#1a1620", "#7a4a3a", "#3a2a28", "#2a1e1c", "#140e0e", "#e8b070", "z-lion", false],
+  ["#05070f", "#1a1e30", "#1a1c26", "#14161e", "#0c0d12", "#ffb04a", "z-campfire", true],
+  ["#7a4a3a", "#f0b060", "#a07040", "#7a5230", "#4a3020", "#ffd890", "z-sunset", false],
+  ["#05070f", "#2a2a4a", "#1e1e30", "#16162a", "#0c0c18", "#f0e8d0", "z-ladder", true],
+  ["#2a2030", "#a0603a", "#4a3a30", "#3a2c24", "#201812", "#ffd27a", "z-testament", false],
+];
+
+function zuhayrCover() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2420"/><stop offset=".6" stop-color="#4a4a34"/><stop offset="1" stop-color="#8a6a3a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eadba8"/><stop offset=".5" stop-color="#b0a068"/><stop offset="1" stop-color="#7a6a3a"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#b0a068" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<circle cx="330" cy="190" r="120" fill="#f0c880" opacity=".18"/><circle cx="330" cy="190" r="44" fill="#f6d898" opacity=".75"/>
+<g transform="translate(300 820) rotate(6)"><path d="M-22,0 L-22,-640 M22,0 L22,-640" stroke="url(#gold)" stroke-width="3"/>
+  ${Array.from({ length: 18 }, (_, k) => `<path d="M-22,${-20 - k * 34} L22,${-20 - k * 34}" stroke="url(#gold)" stroke-width="2.4"/>`).join("")}</g>
+<path d="M0,720 C150,690 450,690 600,720 L600,900 L0,900 Z" fill="#3a3222"/>
+<path d="M150,860 L190,700" stroke="#1a140c" stroke-width="7" stroke-linecap="round"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width=".8"/>
+</svg>\n`;
+}
+
+const POEMS = {
+  "muallaqat-imri-al-qays": { scenes: IMRU_SCENES, seed: 5300, cover: imruCover, roots: [87.31, 98, 92.5, 82.41, 98, 103.83, 77.78, 110, 103.83, 87.31] },
+  "muallaqat-zuhayr": { scenes: ZUHAYR_SCENES, seed: 7100, cover: zuhayrCover, roots: [98, 92.5, 87.31, 98, 77.78, 82.41, 92.5, 87.31, 98, 82.41] },
+};
+
 
 // ——— الصوت المؤقت والتوقيت التقديري ———
 const LEAD_IN = 1.0, TAIL = 1.4, HEMISTICH_PAUSE = 0.55, VERSE_PAUSE = 1.1, POETIC_RATE = 1.25; // الشعر يُلقى أبطأ من النثر
-const ROOTS = [87.31, 98, 92.5, 82.41, 98, 103.83, 77.78, 110, 103.83, 87.31];
 let hasFfmpeg = true;
 try { execFileSync("ffmpeg", ["-version"], { stdio: "ignore" }); } catch { hasFfmpeg = false; console.warn("⚠ ffmpeg غير متوفر: سيتم تخطي توليد الصوت."); }
 const round = (n) => Math.round(n * 1000) / 1000;
 
-for (let i = 0; i < book.pages.length; i++) {
-  const id = book.pages[i];
-  await writeFile(path.join(outImg, `${id}.svg`), scene(i));
-  const file = pageFile(SLUG, id);
-  const page = await readJson(file);
-  const tokens = tokenize(page.text);
-  let t = LEAD_IN;
-  const words = tokens.map(([a, b], k) => {
-    const span = wordWeight(page.text.slice(a, b)) * POETIC_RATE;
-    const start = t;
-    t += span;
-    const gap = k < tokens.length - 1 ? page.text.slice(b, tokens[k + 1][0]) : "";
-    if (/\n\s*\n/.test(gap)) t += VERSE_PAUSE;
-    else if (gap.includes("\n")) t += HEMISTICH_PAUSE;
-    return [a, b, round(start), round(start + Math.max(0.15, span * 0.85))];
-  });
-  const duration = Math.round((t + TAIL) * 10) / 10;
-  if (hasFfmpeg) {
-    const fr = ROOTS[i];
-    const expr = `0.05*sin(2*PI*${fr}*t)*(0.65+0.35*sin(2*PI*0.05*t))+0.03*sin(2*PI*${(fr * 1.5).toFixed(2)}*t)*(0.6+0.4*sin(2*PI*0.04*t+1))+0.014*sin(2*PI*${(fr * 2).toFixed(2)}*t)`;
-    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `aevalsrc=${expr}:s=22050:d=${duration}`,
-      "-af", `afade=t=in:d=2,afade=t=out:st=${(duration - 2.5).toFixed(1)}:d=2.5`, "-ac", "1", "-b:a", "40k", path.join(outAud, `${id}.mp3`)]);
+const targets = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+for (const SLUG of targets.length ? targets : Object.keys(POEMS)) {
+  const cfg = POEMS[SLUG];
+  if (!cfg) { console.error(`✗ لا توجد مشاهد معرّفة لـ ${SLUG}`); process.exitCode = 1; continue; }
+  const book = await readJson(path.join(BOOKS_DIR, SLUG, "book.json"));
+  const outImg = path.join(PUBLIC_DIR, "books", SLUG, "images");
+  const outAud = path.join(PUBLIC_DIR, "books", SLUG, "audio");
+  await mkdir(outImg, { recursive: true });
+  await mkdir(outAud, { recursive: true });
+  await writeFile(path.join(PUBLIC_DIR, "books", SLUG, "cover.svg"), cfg.cover());
+  for (let i = 0; i < book.pages.length; i++) {
+    const id = book.pages[i];
+    await writeFile(path.join(outImg, `${id}.svg`), scene(cfg.scenes, i, cfg.seed));
+    const file = pageFile(SLUG, id);
+    const page = await readJson(file);
+    const tokens = tokenize(page.text);
+    let t = LEAD_IN;
+    const words = tokens.map(([a, b], k) => {
+      const span = wordWeight(page.text.slice(a, b)) * POETIC_RATE;
+      const start = t;
+      t += span;
+      const gap = k < tokens.length - 1 ? page.text.slice(b, tokens[k + 1][0]) : "";
+      if (/\n\s*\n/.test(gap)) t += VERSE_PAUSE;
+      else if (gap.includes("\n")) t += HEMISTICH_PAUSE;
+      return [a, b, round(start), round(start + Math.max(0.15, span * 0.85))];
+    });
+    const duration = Math.round((t + TAIL) * 10) / 10;
+    if (hasFfmpeg) {
+      const fr = cfg.roots[i];
+      const expr = `0.05*sin(2*PI*${fr}*t)*(0.65+0.35*sin(2*PI*0.05*t))+0.03*sin(2*PI*${(fr * 1.5).toFixed(2)}*t)*(0.6+0.4*sin(2*PI*0.04*t+1))+0.014*sin(2*PI*${(fr * 2).toFixed(2)}*t)`;
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "lavfi", "-i", `aevalsrc=${expr}:s=22050:d=${duration}`,
+        "-af", `afade=t=in:d=2,afade=t=out:st=${(duration - 2.5).toFixed(1)}:d=2.5`, "-ac", "1", "-b:a", "40k", path.join(outAud, `${id}.mp3`)]);
+    }
+    page.audio = { ...page.audio, duration };
+    page.timing = { source: "estimated", granularity: "word", words };
+    await writeJson(file, page);
+    console.log(`✓ ${id}: صورة + صوت + توقيت (${words.length} كلمة، ${duration} ث)`);
   }
-  page.audio = { ...page.audio, duration };
-  page.timing = { source: "estimated", granularity: "word", words };
-  await writeJson(file, page);
-  console.log(`✓ ${id}: صورة + صوت + توقيت (${words.length} كلمة، ${duration} ث)`);
 }

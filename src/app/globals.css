@@ -161,7 +161,7 @@ button { font: inherit; color: inherit; }
 }
 .book-cover img { width: 100%; height: 100%; object-fit: cover; }
 .book-card:hover .book-cover { transform: translateY(-6px) rotate(-0.6deg); }
-.book-card h2 { font-size: 1.3rem; margin: 0; line-height: 1.4; }
+.book-card h2, .book-card h3 { font-size: 1.3rem; margin: 0; line-height: 1.4; }
 .book-card .meta { color: var(--muted); font-size: 0.95rem; }
 .progress-track { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .progress-track > span { display: block; height: 100%; background: var(--accent); }
@@ -169,6 +169,27 @@ button { font: inherit; color: inherit; }
 .book-placeholder {
   aspect-ratio: 2 / 3; border: 1px dashed var(--line); border-radius: 10px;
   display: grid; place-items: center; text-align: center; color: var(--muted); padding: 1rem; font-size: 0.95rem;
+}
+
+/* ——— الرفوف (أقسام الموقع) ——— */
+.shelf-nav {
+  display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;
+  margin: 0 auto 2.5rem; padding: 0.35rem;
+}
+.shelf-nav a {
+  padding: 0.45rem 1.1rem; border-radius: 999px; border: 1px solid var(--line);
+  color: var(--ink-soft); font-size: 1rem; white-space: nowrap; transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.shelf-nav a:hover { border-color: var(--accent); color: var(--accent); }
+.shelf-nav a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.shelf-block { border-top: 1px solid var(--line); padding-top: 2.2rem; scroll-margin-top: calc(var(--header-h) + 1rem); }
+.shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.2rem; margin-bottom: 0.6rem; }
+.shelf-head .shelf-title { margin: 0; }
+.shelf-head p { margin: 0; color: var(--muted); font-size: 1rem; }
+.shelf-block .shelf { padding-bottom: 3rem; }
+.shelf-soon {
+  margin: 0.8rem 0 3rem; padding: 1.6rem; border: 1px dashed var(--line); border-radius: var(--radius);
+  text-align: center; color: var(--muted);
 }
 
 /* ——— صفحة الكتاب ——— */
@@ -213,6 +234,8 @@ button { font: inherit; color: inherit; }
   .book-hero > div:last-child { text-align: center; }
   .stats, .actions { justify-content: center; }
   .shelf { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.2rem; }
+  .shelf-nav { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; margin-inline: -1rem; padding-inline: 1rem; scrollbar-width: none; }
+  .shelf-head { justify-content: center; text-align: center; }
 }
 
 /* ==========================================================================

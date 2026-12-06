@@ -1,3 +1,5 @@
+import type { ShelfId } from "./shelves";
+
 /**
  * أنواع بيانات المحتوى. هذه هي "العقدة" بين ملفات JSON في content/books والواجهة.
  * أي تغيير هنا يجب أن ينعكس في README (قسم هيكل البيانات) وفي scripts/validate-content.mjs.
@@ -19,6 +21,8 @@ export interface BookSource {
   name: string;
   url?: string;
   retrieved?: string;
+  /** رقم مراجعة الصفحة في المصدر (مثل ويكي مصدر) */
+  revision?: number;
   sha256?: string;
   license: string;
   fidelityNote?: string;
@@ -41,6 +45,8 @@ export interface Book {
   tags?: string[];
   source: BookSource;
   status?: "sample" | "published";
+  /** القسم الذي يظهر فيه العمل (رفّ الكتب، الشعر، الخواطر، الرسم). الافتراضي "books" */
+  shelf?: ShelfId;
   pageCount: number;
   /** معرّفات ملفات الصفحات بالترتيب: pages/<id>.json */
   pages: string[];
@@ -106,4 +112,4 @@ export interface Page {
 export type BookSummary = Pick<
   Book,
   "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags"
-> & { pageIds: string[] };
+> & { pageIds: string[]; shelf: ShelfId };

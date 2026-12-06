@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { BookProgress, ReadActions } from "@/components/BookProgress";
+import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
-import { arabicNumber } from "@/lib/text";
+import { ShelfGrid, ShelfNav } from "@/components/Shelf";
+import { SHELVES } from "@/lib/shelves";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -17,6 +18,8 @@ export default async function LibraryPage() {
           <p>نصوص أدبية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+
+        <ShelfNav />
 
         {featured && (
           <section className="featured" aria-label="كتاب مختار">
@@ -33,25 +36,18 @@ export default async function LibraryPage() {
           </section>
         )}
 
-        <h2 className="shelf-title">جميع الكتب</h2>
-        <section className="shelf" aria-label="الكتب المتاحة">
-          {books.map((b) => (
-            <article key={b.slug} className="book-card">
-              <Link href={`/books/${b.slug}`} aria-label={`${b.title} — ${b.author}`}>
-                <BookCover book={b} />
-              </Link>
-              <div>
-                <h2><Link href={`/books/${b.slug}`}>{b.title}</Link></h2>
-                <div className="meta">{b.author}</div>
-                <div className="meta" style={{ fontSize: "0.85rem" }}>
-                  {arabicNumber(b.pageCount)} صفحات{b.status === "sample" ? " · نسخة تجريبية" : ""}
-                </div>
+        {SHELVES.map((s) => {
+          const items = books.filter((b) => b.shelf === s.id);
+          return (
+            <div key={s.id} id={s.id} className="shelf-block">
+              <div className="shelf-head">
+                <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
+                <p>{s.description}</p>
               </div>
-              <BookProgress slug={b.slug} pageIds={b.pageIds} />
-            </article>
-          ))}
-          <div className="book-placeholder" aria-hidden>كتب جديدة قريباً</div>
-        </section>
+              <ShelfGrid books={items} label={s.name} />
+            </div>
+          );
+        })}
       </main>
       <SiteFooter />
     </>

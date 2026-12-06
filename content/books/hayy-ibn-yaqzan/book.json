@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slug": "hayy-ibn-yaqzan",
+  "title": "حي بن يقظان",
+  "subtitle": "قصة الطفل الذي ربّته ظبية",
+  "author": "أبو بكر محمد بن طُفيل",
+  "authorDates": "ت. 581هـ / 1185م",
+  "language": "ar",
+  "era": "الأندلس، عصر الموحّدين",
+  "description": "رواية فلسفية أندلسية من القرن السادس الهجري، تحكي عن طفل نشأ وحيداً على جزيرة نائية تحت خط الاستواء، أرضعته ظبية وربّته، فأخذ يتأمّل الطبيعة والجسد والحياة والموت حتى بلغ بعقله وحده أسئلة الوجود الكبرى.",
+  "longDescription": [
+    "هذه النسخة التجريبية تضم الصفحات العشر الأولى من القصة: من وصف الجزيرة وعلّة اعتدال هوائها، إلى روايتَي مولد حيّ (التابوت الذي ألقته أمه في اليم، والطينة التي تخلّق منها)، ثم نشأته في كنف الظبية حتى صار فتى يكتسي جلد نسر ويرعى أمّه الظبية وقد شاخت.",
+    "النص منقول كاملاً كما هو في المصدر دون اختصار أو تعديل، وكل صفحة تأتي بلوحة فنية تصوّر مشهدها وبإلقاء صوتي يُظلَّل فيه النص كلمةً كلمة."
+  ],
+  "cover": {
+    "src": "/books/hayy-ibn-yaqzan/cover.svg",
+    "alt": "غلاف حي بن يقظان: قرص شمس ذهبي فوق جزيرة وبحر بزخارف أندلسية على أرضية خضراء داكنة",
+    "overlayTitle": true
+  },
+  "accentColor": "#6f9a7f",
+  "tags": [
+    "فلسفة",
+    "أدب أندلسي",
+    "رواية تأمّلية"
+  ],
+  "source": {
+    "name": "ويكي مصدر العربية — حي بن يقظان",
+    "url": "https://ar.wikisource.org/wiki/حي_بن_يقظان",
+    "retrieved": "2026-12-06",
+    "revision": 374590,
+    "sha256": "86de02a5513281c7d7f88ece86cd31d9a9418fe6541c34f3e9d63389037d85dc",
+    "license": "النص الأصلي في الملكية العامة (توفي المؤلف سنة 1185م). نسخة ويكي مصدر منشورة بترخيص CC BY-SA 4.0 لما قد يكون فيها من جهد تحريري.",
+    "fidelityNote": "النص المعروض مطابق حرفياً لنسخة ويكي مصدر (المراجعة 374590)، بما فيها من أخطاء نسخ وهمزات قطع محذوفة (مثل: ان، لان، اعدل). تبدأ هذه النسخة بالقصة مباشرة دون مقدّمة ابن طفيل. التصويبات المقترحة تظهر في ملاحظات كل صفحة ولا تُطبَّق على النص المعروض، بل تُستخدم فقط لتوجيه الإلقاء الصوتي."
+  },
+  "status": "sample",
+  "shelf": "books",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات مستوحاة من المخطوطات الأندلسية والمغربية في القرن السادس الهجري، بمعالجة سينمائية حديثة: ضوء استوائي ليّن، خضرة عميقة وزرقة بحرية، ألوان ترابية مع لمسات من ورق الذهب وزخارف هندسية خفيفة في الحواف. الصفحات الفلسفية (الشمس والطينة والقرارات) تُرسم رمزياً كرسوم المخطوطات العلمية، لا تشريحاً واقعياً. أسلوب ناضج موجّه للكبار، بلا رسوم كرتونية ولا عُري صريح: جسد حيّ يُستر دائماً بالأوراق أو الريش أو بزاوية التصوير.",
+    "promptPrefix": "12th-century Andalusian manuscript illumination reinterpreted as a cinematic oil painting, soft equatorial light, deep greens, sea blues and warm earth tones with restrained gold-leaf accents and faint geometric border motifs, fine paper grain, mature contemplative literary tone, no text, no cartoon, no cute features, 3:2 landscape composition with calm negative space",
+    "negativePrompt": "cartoon, anime, chibi, childish, cute, big eyes, nudity, explicit anatomy, gore, text, letters, watermark, modern objects, neon colors, oversaturated, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "استخدم نفس البذرة (seed) ومراجع الشخصيات (character reference images) لكل ظهور للشخصية لضمان الثبات، خصوصاً حيّ في مراحل عمره المختلفة والظبية من شبابها إلى هرمها."
+  },
+  "characters": [
+    {
+      "id": "hayy",
+      "name": "حي بن يقظان",
+      "spoken": "حَيُّ بْنُ يَقْظَان",
+      "role": "الطفل الذي نشأ وحيداً على الجزيرة",
+      "visual": "Lean sun-browned child with long tangled black hair and intent dark eyes, a small birthmark on the right shoulder; seen as newborn, as toddler (age 2) and as boy (age 7); modesty always kept by leaves, feathers or framing"
+    },
+    {
+      "id": "gazelle",
+      "name": "الظبية",
+      "role": "الأم المرضعة التي ربّت حيّاً",
+      "visual": "Mature sand-coloured gazelle doe with a dark flank stripe, white belly, a small pale blaze on the forehead, gentle black eyes; her muzzle greys as she ages"
+    },
+    {
+      "id": "mother",
+      "name": "أخت الملك",
+      "role": "أمّ حيّ في الرواية الأولى، ألقته في اليم خوفاً من أخيها",
+      "visual": "Young noblewoman, pale oval face, dark hair under a deep-blue silk veil, embroidered indigo robe, a thin silver bracelet"
+    },
+    {
+      "id": "king",
+      "name": "الملك",
+      "role": "أخوها الغيور الذي منعها الزواج",
+      "visual": "Stern king with a black beard and heavy crimson robe; appears only as a distant silhouette"
+    },
+    {
+      "id": "yaqzan",
+      "name": "يقظان",
+      "spoken": "يَقْظَان",
+      "role": "قريب الملك وزوج أخته سراً",
+      "visual": "Not depicted in the first ten pages"
+    }
+  ],
+  "settings": [
+    {
+      "id": "island",
+      "name": "جزيرة الوقواق",
+      "visual": "Lush equatorial island in the Indian Ocean ringed by surf, forested hills, temperate golden light"
+    },
+    {
+      "id": "cosmos",
+      "name": "الرؤية الفلكية",
+      "visual": "Celestial diagram on dark parchment: sun, spherical earth, armillary rings, concave mirror"
+    },
+    {
+      "id": "shore-night",
+      "name": "ساحل الجزيرة الأخرى ليلاً",
+      "visual": "Rocky moonlit shore, dark sea, shaded lamp light"
+    },
+    {
+      "id": "thicket",
+      "name": "الأجمة",
+      "visual": "Dense shaded grove of tangled trees with sweet soil, sealed from the sea by sand dunes"
+    },
+    {
+      "id": "clay-hollow",
+      "name": "تجويف الطينة",
+      "visual": "Hollow in the earth with dark fermenting clay, slow bubbles, a shaft of light"
+    },
+    {
+      "id": "pasture",
+      "name": "المرعى",
+      "visual": "Gentle pasture among fruit trees with a herd of gazelles, warm afternoon light"
+    }
+  ],
+  "narration": {
+    "voice": "صوت رجالي ناضج هادئ بإلقاء فصيح متأنٍّ، بنبرة الراوي المتأمّل",
+    "defaultRate": 1,
+    "status": "placeholder",
+    "note": "ملفات الصوت الحالية مؤقتة (نغمة هادئة بلا كلام) وتوقيت الكلمات تقديري، لإثبات عمل المشغّل والتظليل. عند التسجيل: تُنطق همزات القطع المحذوفة في المصدر على الصواب (أنّ، إنّ، لأنّ، أعدل)، وتُقرأ «المرأة» حيث يُقصد بها المرآة «المِرْآة»، وتُتبع narration.pronunciations في كل صفحة."
+  }
+}

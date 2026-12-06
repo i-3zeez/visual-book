@@ -82,6 +82,8 @@ export interface Page {
   schemaVersion: number;
   number: number;
   chapter?: string;
+  /** شكل النص: نثر (الافتراضي) أو شعر عمودي؛ في الشعر كل بيت فقرة، وشطراه مفصولان بسطر جديد واحد */
+  form?: "prose" | "verse";
   /** النص الأصلي حرفياً. الفقرات مفصولة بسطر فارغ */
   text: string;
   scene?: {

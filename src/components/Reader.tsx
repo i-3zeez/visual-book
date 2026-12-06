@@ -296,7 +296,7 @@ export function Reader({ slug, bookTitle, author, page, pageId, index, total, pr
           </figure>
         )}
 
-        <article className={`page-text${playing ? " playing" : ""}`} ref={textRef} aria-label={`نص الصفحة ${index + 1}`}>
+        <article className={`page-text${page.form === "verse" ? " verse" : ""}${playing ? " playing" : ""}`} ref={textRef} aria-label={`نص الصفحة ${index + 1}`}>
           {page.chapter && <div className="chapter">{page.chapter}</div>}
           <PageText
             text={page.text}

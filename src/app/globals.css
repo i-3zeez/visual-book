@@ -297,6 +297,10 @@ button { font: inherit; color: inherit; }
   text-align: justify; text-justify: inter-word; hyphens: none;
 }
 .page-text p { margin: 0 0 1.2em; }
+/* الشعر العمودي: كل بيت فقرة، والشطران في سطرين متتاليين يحفظ المتصفح فاصلهما */
+.page-text.verse .text { text-align: center; white-space: pre-line; line-height: 2; }
+.page-text.verse p { margin: 0 auto 1.5em; max-width: 30em; }
+.page-text.verse p::after { content: "◆"; display: block; font-size: 0.55em; color: var(--accent); opacity: 0.45; line-height: 1.6; }
 .page-text .w {
   border-radius: 4px; padding: 0.05em 0.04em; margin: -0.05em -0.04em;
   transition: background-color 0.18s, color 0.3s; cursor: pointer;

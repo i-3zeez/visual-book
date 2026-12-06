@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-imri-al-qays",
+  "title": "معلّقة امرئ القيس",
+  "subtitle": "قِفَا نَبْكِ مِنْ ذِكْرَى حَبِيبٍ ومَنْزِلِ",
+  "author": "امرؤ القيس بن حُجر الكِندي",
+  "authorDates": "ت. نحو 540م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "description": "أشهر قصائد العرب وأولى المعلّقات: يقف فيها الملك الضلّيل على أطلال الأحبّة، ثم يقصّ مغامرات صباه، ويصف ليلاً كموج البحر، وفرساً «قيدَ الأوابد»، وصيداً، ثم برقاً وسيلاً يختم به القصيدة.",
+  "longDescription": [
+    "هذه القصيدة كاملة في ثمانية وسبعين بيتاً، موزّعة على عشر لوحات بحسب أغراضها: الوقوف على الأطلال، أيام اللهو (دارة جلجل وخدر عنيزة)، عتاب فاطمة، المغامرة الليلية، صورة المحبوبة، الليل، الفرس، الصيد، ثم البرق والسيل.",
+    "النص منقول كما هو في المصدر بشكله الكامل، كل بيت بشطريه، دون اختصار أو تعديل. ما في المصدر من ضبط مخالف للمشهور أو أبيات تنفرد بها هذه الرواية مذكور في ملاحظات كل صفحة، ويُصوَّب في الإلقاء الصوتي فقط."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-imri-al-qays/cover.svg",
+    "alt": "غلاف معلّقة امرئ القيس: كثبان ذهبية تحت سماء ليلية عميقة، والثريّا مشدودة بخيوط ذهبية، وأثافيّ الأطلال في المقدمة، بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#c08a4e",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "البحر الطويل"
+  ],
+  "source": {
+    "name": "ويكي مصدر العربية — معلقة امرئ القيس",
+    "url": "https://ar.wikisource.org/wiki/معلقة_امرئ_القيس",
+    "retrieved": "2026-12-06",
+    "revision": 532024,
+    "sha256": "6b6b7938f5cb3d21f0f24708139ea8eda3dbcdab7c709fa261c002cfd433f201",
+    "license": "النص الأصلي في الملكية العامة (قيل قبل نحو خمسة عشر قرناً). نسخة ويكي مصدر منشورة بترخيص CC BY-SA 4.0 لما قد يكون فيها من جهد تحريري.",
+    "fidelityNote": "النص مطابق حرفاً وشكلاً لصفحة ويكي مصدر (المراجعة 532024، حالتها «مُصحَّحة»)، المحفوظة في source/wikisource-532024.txt، وقد طوبقت مع نسخة مستقلة من المعلقة في مدوّنة نصوص مفتوحة على GitHub فتطابقت بيتاً بيتاً. التعديل الوحيد تطبيع المسافات: حذف مسافة مكرّرة في البيت 69 ومسافة شاذّة قبل الكسرة في «جَنْدَلِ» (البيت 49). الهمزات والضبط المخالف للمشهور باقية كما هي، والتصويبات في ملاحظات كل صفحة وفي narration.vocalized فقط."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات مستوحاة من مدرسة الواسطي في تصوير المخطوطات العربية (القرن السابع الهجري) بمعالجة زيتية سينمائية حديثة: صحراء نجد بألوان الأُمغرة والزعفران والنيلي الليلي، ضوء منخفض للفجر والغسق، لمسات من ورق الذهب وإطار رفيع من زخارف هندسية. نبرة ملحمية وجدانية ناضجة، والمشاهد الغزلية تُرسم بإيحاء ورمز (أستار، ظلال، أثر) دون أي عُري أو ابتذال.",
+    "promptPrefix": "13th-century Arabic manuscript painting in the manner of the Baghdad school reinterpreted as a cinematic oil painting, pre-Islamic Najd desert, ochre saffron and deep indigo palette, low dawn or dusk light, restrained gold-leaf accents, thin geometric border, fine paper grain, mature epic literary tone, no text, no cartoon, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, cute, nudity, sensual pose, gore, blood splatter, text, letters, watermark, modern objects, Islamic-era architecture, mosques, oversaturated, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصور مرجعية للشاعر وللفرس الكميت تُستخدم في كل ظهور. المحبوبات لا تظهر وجوههن كاملة بل بخمار أو جانب الوجه، ليبقين صوراً شعرية لا أشخاصاً محدّدين."
+  },
+  "characters": [
+    {
+      "id": "poet",
+      "name": "امرؤ القيس",
+      "spoken": "امْرُؤُ الْقَيْسِ",
+      "role": "الشاعر، الملك الضلّيل، راوي القصيدة",
+      "visual": "Young Kindite prince in his late twenties, lean, sun-darkened skin, kohl-lined eyes, long black braided hair under a dark red headband, short beard, crimson wool cloak with gold border over a white tunic, a silver-hilted sword; same face, cloak and headband in every scene"
+    },
+    {
+      "id": "companions",
+      "name": "الصاحبان",
+      "role": "صاحبا الشاعر في الرحلة",
+      "visual": "Two Bedouin men in undyed camel-hair cloaks and grey head-wraps, on lean dun camels; one older with grey beard"
+    },
+    {
+      "id": "unayza",
+      "name": "عُنيزة",
+      "spoken": "عُنَيْزَة",
+      "role": "ابنة عمّ الشاعر، صاحبة الخدر يوم دارة جلجل",
+      "visual": "Young woman in a saffron robe and indigo veil, only eyes and hands visible, silver anklets, riding in a red-and-black striped wool howdah"
+    },
+    {
+      "id": "maidens",
+      "name": "العذارى",
+      "role": "فتيات الحيّ يوم دارة جلجل",
+      "visual": "Group of young women in indigo, saffron and madder-red robes and head-wraps, seen at a distance"
+    },
+    {
+      "id": "fatima",
+      "name": "فاطمة",
+      "spoken": "فَاطِمَة",
+      "role": "المحبوبة المتدلّلة",
+      "visual": "Proud young woman in a deep green robe and black veil with gold-thread edge, seen half-turned away"
+    },
+    {
+      "id": "beloved",
+      "name": "بيضة الخدر",
+      "role": "المحبوبة المصونة في المغامرة الليلية",
+      "visual": "Fair young woman with very long thick black braided hair, a patterned striped wrap (mirt) trailing behind her, pale veil; shown in profile or from behind only, luminous"
+    },
+    {
+      "id": "horse",
+      "name": "الفرس الكُميت",
+      "role": "فرس الشاعر «قيد الأوابد»",
+      "visual": "Powerful bay-chestnut Arabian stallion, short glossy coat, black mane and long full black tail almost reaching the ground, white-free legs"
+    },
+    {
+      "id": "oryx",
+      "name": "سرب بقر الوحش",
+      "role": "صيد الشاعر",
+      "visual": "White Arabian oryx with long straight horns and dark leg markings, moving in a tight herd"
+    }
+  ],
+  "settings": [
+    {
+      "id": "atlal",
+      "name": "الأطلال بين الدَّخول وحومل",
+      "visual": "Abandoned campsite between low dunes, blackened hearth stones, wind ripples, morning light"
+    },
+    {
+      "id": "juljul",
+      "name": "دارة جلجل",
+      "visual": "Shaded desert pool ringed by acacia and tamarisk, midday"
+    },
+    {
+      "id": "dune",
+      "name": "ظهر الكثيب",
+      "visual": "Crest of a tall red dune, late afternoon, distant tents"
+    },
+    {
+      "id": "camp-night",
+      "name": "الحيّ ليلاً",
+      "visual": "Sleeping tribal camp of black tents, Pleiades overhead, rippled sand hollows"
+    },
+    {
+      "id": "hollow",
+      "name": "بطن خبت",
+      "visual": "Soft sand hollow at first dawn"
+    },
+    {
+      "id": "lamp",
+      "name": "منارة الراهب",
+      "visual": "Dusk desert with a distant hermit cell lamp, lamplit tent interior"
+    },
+    {
+      "id": "night-sea",
+      "name": "الليل كموج البحر",
+      "visual": "Desert night sky rolling like ocean waves, stars tethered to Mount Yadhbul"
+    },
+    {
+      "id": "dawn-plain",
+      "name": "سهل الفجر",
+      "visual": "Gravel plain at first light, lone acacia with nesting birds"
+    },
+    {
+      "id": "hunt",
+      "name": "مرعى الوحش",
+      "visual": "Wide plain with oryx herd, cooking fire"
+    },
+    {
+      "id": "storm",
+      "name": "البرق والسيل",
+      "visual": "Thunderstorm over mountains Qatan, Yadhbul and Aban, flood in the valleys"
+    }
+  ],
+  "narration": {
+    "voice": "صوت رجالي عميق بإلقاء شعري متأنٍّ على البحر الطويل، يقف عند نهاية كل شطر وقفة قصيرة وعند نهاية البيت وقفة أطول، بنبرة الراوي الحزين في الأطلال ثم المتدفّق في وصف الفرس والسيل",
+    "defaultRate": 1,
+    "status": "placeholder",
+    "note": "ملفات الصوت الحالية مؤقتة (نغمة هادئة بلا كلام) وتوقيت الكلمات تقديري يراعي وقفات الأشطر والأبيات. النص مشكول بالكامل في narration.vocalized، جاهز للتسجيل بصوت ElevenLabs (يُقترح صوت «المعلّقة» أو «الفيلسوف»)."
+  }
+}

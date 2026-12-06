@@ -543,3 +543,30 @@ button { font: inherit; color: inherit; }
   .book-cover::before { display: none; }
   .brand:hover .brand-sub { letter-spacing: 0.08em; }
 }
+
+/* ==========================================================================
+   الانتقال بين الصفحات (View Transitions)
+   الصفحة القديمة تنزلق قليلاً إلى اليمين وتتلاشى بسرعة، والجديدة تدخل من اليسار
+   بهدوء — اتجاه التقدّم في القراءة العربية. المتصفحات غير الداعمة تنتقل فوراً كما كانت.
+   ========================================================================== */
+::view-transition-old(.page-out) {
+  animation: 180ms cubic-bezier(0.4, 0, 1, 1) both vb-fade-out, 260ms cubic-bezier(0.4, 0, 1, 1) both vb-slide-out;
+}
+::view-transition-new(.page-in) {
+  animation: 320ms cubic-bezier(0, 0, 0.2, 1) 120ms both vb-fade-in, 520ms var(--ease) 60ms both vb-slide-in;
+}
+/* الأشرطة الثابتة (الترويسة، شريط القارئ، مشغّل الصوت) لا تنزلق مع الصفحة:
+   لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
+.reader-bar { view-transition-name: reader-bar; }
+.player { view-transition-name: player; }
+::view-transition-old(site-header.page-out), ::view-transition-new(site-header.page-in) { animation: none; }
+::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.25s; }
+@keyframes vb-fade-out { to { opacity: 0; } }
+@keyframes vb-fade-in { from { opacity: 0; } }
+@keyframes vb-slide-out { to { transform: translateX(36px); } }
+@keyframes vb-slide-in { from { transform: translateX(-48px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(.page-out), ::view-transition-new(.page-in) { animation: 200ms ease both vb-fade-out; }
+  ::view-transition-new(.page-in) { animation-name: vb-fade-in; }
+}

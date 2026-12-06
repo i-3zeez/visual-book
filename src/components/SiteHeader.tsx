@@ -1,17 +1,21 @@
 import Link from "next/link";
+import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteHeader() {
   return (
-    <header className="site-header">
-      <div className="container">
-        <Link href="/" className="brand" aria-label="الكتاب المرئي — المكتبة">
-          <span className="brand-mark">الكتاب المرئي</span>
-          <span className="brand-sub">VISUAL BOOK</span>
-        </Link>
-        <ThemeToggle />
-      </div>
-    </header>
+    // الترويسة لا تنزلق مع الصفحة (انظر globals.css)
+    <ViewTransition name="site-header">
+      <header className="site-header">
+        <div className="container">
+          <Link href="/" className="brand" aria-label="الكتاب المرئي — المكتبة">
+            <span className="brand-mark">الكتاب المرئي</span>
+            <span className="brand-sub">VISUAL BOOK</span>
+          </Link>
+          <ThemeToggle />
+        </div>
+      </header>
+    </ViewTransition>
   );
 }
 

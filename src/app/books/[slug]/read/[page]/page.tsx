@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { getBook, getBookSlugs, getPage } from "@/lib/books";
+import { Reader } from "@/components/Reader";
+
+type Props = { params: Promise<{ slug: string; page: string }> };
+
+export async function generateStaticParams() {
+  const out: { slug: string; page: string }[] = [];
+  for (const slug of await getBookSlugs()) {
+    const book = await getBook(slug);
+    book?.pages.forEach((page) => out.push({ slug, page }));
+  }
+  return out;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug, page: id } = await params;
+  const [book, page] = await Promise.all([getBook(slug), getPage(slug, id)]);
+  if (!book || !page) return {};
+  return { title: `${page.scene?.title ?? `صفحة ${page.number}`} — ${book.title}` };
+}
+
+export default async function ReadPage({ params }: Props) {
+  const { slug, page: id } = await params;
+  const book = await getBook(slug);
+  const page = book ? await getPage(slug, id) : null;
+  if (!book || !page) notFound();
+  const index = book.pages.indexOf(id);
+  return (
+    <Reader
+      key={id}
+      slug={slug}
+      bookTitle={book.title}
+      author={book.author}
+      page={page}
+      pageId={id}
+      index={index}
+      total={book.pages.length}
+      prevId={book.pages[index - 1] ?? null}
+      nextId={book.pages[index + 1] ?? null}
+    />
+  );
+}

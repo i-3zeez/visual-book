@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "slug": "kalila-wa-dimna",
+  "title": "كليلة ودمنة",
+  "subtitle": "باب الأسد والثور",
+  "author": "عبد الله بن المقفع",
+  "authorDates": "ت. نحو 142هـ / 759م",
+  "language": "ar",
+  "era": "العصر العباسي الأول",
+  "description": "أشهر كتب الحكمة في النثر العربي، نقله ابن المقفع إلى العربية في القرن الثاني للهجرة. يبدأ باب الأسد والثور بسؤال الملك دبشليم للفيلسوف بيدبا عن المتحابَّين يفرّق بينهما الكذوب المحتال، فتنفتح الحكاية على بلاط الأسد، وعلى ابنَي آوى: كليلة الحكيم المتحفّظ، ودمنة الطامح الداهية.",
+  "longDescription": [
+    "هذه النسخة التجريبية تضم الصفحات العشر الأولى من «باب الأسد والثور»، وهو أول أبواب الكتاب بعد المقدّمات، منقولة بنصّها الكامل كما هو في المصدر دون اختصار أو تعديل.",
+    "كل صفحة تأتي بلوحة فنية تصوّر مشهدها، وبإلقاء صوتي يُظلَّل فيه النص كلمةً كلمة أثناء الاستماع."
+  ],
+  "cover": {
+    "src": "/books/kalila-wa-dimna/cover.svg",
+    "alt": "غلاف كليلة ودمنة: نجمة ثمانية وهلال ذهبيان على أرضية زرقاء داكنة",
+    "overlayTitle": true
+  },
+  "accentColor": "#b08d57",
+  "tags": [
+    "حكمة",
+    "أدب عباسي",
+    "حكايات على ألسنة الحيوان"
+  ],
+  "source": {
+    "name": "ويكي مصدر العربية — كليلة ودمنة/باب الأسد والثور وهو أول الكتاب",
+    "url": "https://ar.wikisource.org/wiki/كليلة_ودمنة/باب_الأسد_والثور_وهو_أول_الكتاب",
+    "retrieved": "2026-12-05",
+    "sha256": "d5017670d634e37c6c31b9a305cd79ae8c5883291b87b4926f41900ff7c818aa",
+    "license": "النص الأصلي في الملكية العامة (توفي المؤلف قبل أكثر من 1200 عام). نسخة ويكي مصدر منشورة بترخيص CC BY-SA 4.0 لما قد يكون فيها من جهد تحريري.",
+    "fidelityNote": "النص المعروض مطابق حرفياً للمصدر، بما في ذلك أخطاء النسخ الظاهرة فيه. التصويبات المقترحة مذكورة في editorialNotes لكل صفحة، ولا تُطبَّق على النص المعروض، بل تُستخدم فقط لتوجيه الإلقاء الصوتي."
+  },
+  "status": "sample",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات مستوحاة من المنمنمات العباسية والفارسية، بمعالجة سينمائية حديثة: إضاءة جانبية دافئة، ظلال عميقة، ألوان ترابية مطفأة مع لمسات من ورق الذهب. أسلوب ناضج موجّه للكبار، بلا رسوم كرتونية ولا ملامح طفولية.",
+    "promptPrefix": "Abbasid-era Arabic manuscript miniature reinterpreted as a cinematic oil painting, muted earth palette (ochre, umber, lapis, verdigris) with restrained gold-leaf accents, soft chiaroscuro side light, fine paper grain, mature literary tone, no text, no cartoon, no cute features, 3:2 landscape composition with calm negative space",
+    "negativePrompt": "cartoon, anime, chibi, childish, cute, big eyes, text, letters, watermark, modern objects, neon colors, oversaturated, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "استخدم نفس البذرة (seed) ومراجع الشخصيات (character reference images) لكل ظهور للشخصية لضمان الثبات."
+  },
+  "characters": [
+    {
+      "id": "dabshalim",
+      "name": "دبشليم",
+      "spoken": "دَبْشَلِيم",
+      "role": "ملك الهند الذي يطلب الأمثال",
+      "visual": "Middle-aged Indian king, trimmed black beard with silver threads, indigo silk robe, simple gold circlet, seated on low carved throne, contemplative gaze"
+    },
+    {
+      "id": "bidpai",
+      "name": "بيدبا",
+      "spoken": "بَيْدَبَا",
+      "role": "الفيلسوف، رأس البراهمة",
+      "visual": "Elderly Brahmin philosopher, long white beard, saffron and off-white wrapped garments, prayer beads, calm deep-set eyes, thin frame"
+    },
+    {
+      "id": "old-man",
+      "name": "الشيخ",
+      "role": "شيخ من أرض دستاوند، أبو الإخوة الثلاثة",
+      "visual": "Old merchant with weathered face, grey beard, brown wool cloak, leaning on a staff"
+    },
+    {
+      "id": "eldest-son",
+      "name": "الابن الأكبر",
+      "role": "تاجر مسافر إلى أرض ميون",
+      "visual": "Young merchant in his twenties, short dark beard, travel-worn ochre tunic and turban"
+    },
+    {
+      "id": "shatraba",
+      "name": "شتربة",
+      "spoken": "شَتْرَبَة",
+      "role": "الثور",
+      "visual": "Large cream-white bull with dark muzzle, short curved horns, a frayed red yoke cord around its neck, gentle heavy eyes; becomes sleeker and stronger after the meadow"
+    },
+    {
+      "id": "bandaba",
+      "name": "بندبة",
+      "spoken": "بَنْدَبَة",
+      "role": "الثور الآخر",
+      "visual": "Smaller dark-brown ox, same red yoke cord"
+    },
+    {
+      "id": "lion",
+      "name": "الأسد",
+      "role": "ملك السباع",
+      "visual": "Aging lion king, heavy dark mane streaked with grey, amber eyes, a faint old scar across the nose, regal yet uneasy posture"
+    },
+    {
+      "id": "kalila",
+      "name": "كليلة",
+      "spoken": "كَلِيلَة",
+      "role": "ابن آوى الحكيم المتحفّظ",
+      "visual": "Lean golden-grey jackal, slightly older, calm half-closed eyes, sits upright, sober bearing"
+    },
+    {
+      "id": "dimna",
+      "name": "دمنة",
+      "spoken": "دِمْنَة",
+      "role": "ابن آوى الطامح الداهية",
+      "visual": "Russet-red jackal with sharp alert ears, a notch in the left ear, bright cunning eyes, restless elegant movement"
+    },
+    {
+      "id": "monkey",
+      "name": "القرد",
+      "role": "صاحب المثل مع النجار",
+      "visual": "Grey langur monkey"
+    },
+    {
+      "id": "fox",
+      "name": "الثعلب",
+      "role": "صاحب المثل مع الطبل",
+      "visual": "Slim desert fox with large ears"
+    }
+  ],
+  "settings": [
+    {
+      "id": "court",
+      "name": "بلاط دبشليم",
+      "visual": "Hall of carved sandalwood columns, lattice windows, lamp light"
+    },
+    {
+      "id": "road",
+      "name": "طريق ميون",
+      "visual": "Muddy caravan road through misty lowlands"
+    },
+    {
+      "id": "meadow",
+      "name": "المرج الخصيب",
+      "visual": "Lush green meadow with streams, tall grass, morning haze"
+    },
+    {
+      "id": "thicket",
+      "name": "أجمة الأسد",
+      "visual": "Dense reed-and-tamarisk thicket with a shaded clearing used as the lion's court"
+    }
+  ],
+  "narration": {
+    "voice": "صوت رجالي عميق هادئ بإلقاء فصيح متأنٍّ",
+    "defaultRate": 1,
+    "status": "placeholder",
+    "note": "ملفات الصوت الحالية مؤقتة (نغمة هادئة بلا كلام) وتوقيت الكلمات تقديري، لإثبات عمل المشغّل والتظليل. استبدلها بتسجيل حقيقي ثم أعد توليد التوقيت (راجع README)."
+  }
+}

@@ -1,0 +1,109 @@
+/**
+ * أنواع بيانات المحتوى. هذه هي "العقدة" بين ملفات JSON في content/books والواجهة.
+ * أي تغيير هنا يجب أن ينعكس في README (قسم هيكل البيانات) وفي scripts/validate-content.mjs.
+ */
+
+export type AssetStatus = "final" | "draft" | "placeholder";
+
+export interface Character {
+  id: string;
+  name: string;
+  /** الاسم مضبوطاً بالشكل لتوجيه الإلقاء */
+  spoken?: string;
+  role: string;
+  /** وصف بصري ثابت (بالإنجليزية) يُستخدم في أوامر توليد الصور لضمان ثبات الشخصية */
+  visual: string;
+}
+
+export interface BookSource {
+  name: string;
+  url?: string;
+  retrieved?: string;
+  sha256?: string;
+  license: string;
+  fidelityNote?: string;
+}
+
+export interface Book {
+  schemaVersion: number;
+  slug: string;
+  title: string;
+  subtitle?: string;
+  author: string;
+  authorDates?: string;
+  language: string;
+  era?: string;
+  description: string;
+  longDescription?: string[];
+  /** overlayTitle: كتابة العنوان والمؤلف فوق صورة الغلاف بخطوط الموقع */
+  cover: { src: string; alt: string; overlayTitle?: boolean };
+  accentColor?: string;
+  tags?: string[];
+  source: BookSource;
+  status?: "sample" | "published";
+  pageCount: number;
+  /** معرّفات ملفات الصفحات بالترتيب: pages/<id>.json */
+  pages: string[];
+  artDirection?: {
+    style: string;
+    promptPrefix?: string;
+    negativePrompt?: string;
+    aspectRatio?: string;
+    seedPolicy?: string;
+  };
+  characters?: Character[];
+  settings?: { id: string; name: string; visual: string }[];
+  narration?: { voice?: string; defaultRate?: number; status?: AssetStatus; note?: string };
+}
+
+export interface MotionPoint {
+  /** مقياس التكبير (1 = بلا تكبير) */
+  scale: number;
+  /** إزاحة أفقية بالنسبة المئوية */
+  x: number;
+  /** إزاحة رأسية بالنسبة المئوية */
+  y: number;
+}
+
+/**
+ * توقيت كلمة: [من، إلى، بداية، نهاية]
+ * من/إلى: موضع الكلمة بالحروف داخل page.text (النص الأصلي لا يُعدَّل أبداً)
+ * بداية/نهاية: بالثواني داخل ملف الصوت عند السرعة 1×
+ */
+export type WordTiming = [from: number, to: number, start: number, end: number];
+
+export interface Page {
+  schemaVersion: number;
+  number: number;
+  chapter?: string;
+  /** النص الأصلي حرفياً. الفقرات مفصولة بسطر فارغ */
+  text: string;
+  scene?: {
+    title: string;
+    description: string;
+    characters?: string[];
+    setting?: string;
+    mood?: string;
+  };
+  image?: {
+    src: string;
+    alt: string;
+    status?: AssetStatus;
+    prompt?: string;
+    motion?: { from: MotionPoint; to: MotionPoint; origin?: string };
+  };
+  audio?: { src: string; duration: number; status?: AssetStatus };
+  narration?: { pronunciations?: { word: string; spoken: string; reason?: string }[] };
+  editorialNotes?: { original: string; suggested: string; note: string }[];
+  timing?: {
+    source: "estimated" | "aligned" | "manual" | "tts";
+    granularity: "word";
+    words: WordTiming[];
+  };
+}
+
+/** نسخة مختصرة من الكتاب لصفحة المكتبة */
+export type BookSummary = Pick<
+  Book,
+  "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags"
+> & { pageIds: string[] };

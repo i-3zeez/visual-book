@@ -1,0 +1,26 @@
+import Link from "next/link";
+import { ThemeToggle } from "./ThemeToggle";
+
+export function SiteHeader() {
+  return (
+    <header className="site-header">
+      <div className="container">
+        <Link href="/" className="brand" aria-label="الكتاب المرئي — المكتبة">
+          <span className="brand-mark">الكتاب المرئي</span>
+          <span className="brand-sub">VISUAL BOOK</span>
+        </Link>
+        <ThemeToggle />
+      </div>
+    </header>
+  );
+}
+
+export function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      <div className="container">
+        نموذج أولي — النصوص من الملكية العامة، والصور والأصوات الحالية مؤقتة لأغراض العرض.
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14213d"/><stop offset="1" stop-color="#0a1022"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8cf96"/><stop offset=".5" stop-color="#b08d57"/><stop offset="1" stop-color="#8a6a3c"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#b08d57" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width=".8"/>
+<g transform="translate(300 330)">
+  <circle r="128" fill="none" stroke="url(#gold)" stroke-width="1.2"/>
+  <circle r="118" fill="none" stroke="url(#gold)" stroke-width=".5" stroke-dasharray="2 5"/>
+  <rect x="-78" y="-78" width="156" height="156" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <rect x="-78" y="-78" width="156" height="156" fill="none" stroke="url(#gold)" stroke-width="2" transform="rotate(45)"/>
+  <circle r="44" fill="url(#gold)"/>
+  <circle cx="16" cy="-8" r="38" fill="#101a33"/>
+  <path d="M30,6 l5,-12 l5,12 l-5,12 Z" fill="url(#gold)"/>
+  <g fill="url(#gold)">
+    <circle cx="0" cy="-128" r="3" transform="rotate(0)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(22.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(45)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(67.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(90)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(112.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(135)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(157.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(180)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(202.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(225)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(247.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(270)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(292.5)"/><circle cx="0" cy="-128" r="3" transform="rotate(315)"/><circle cx="0" cy="-128" r="1.6" transform="rotate(337.5)"/>
+  </g>
+</g>
+</svg>

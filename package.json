@@ -12,7 +12,8 @@
     "validate": "node scripts/validate-content.mjs",
     "timings": "node scripts/estimate-timings.mjs",
     "sample-assets": "node scripts/generate-sample-assets.mjs",
-    "sample-assets:hayy": "node scripts/generate-hayy-assets.mjs"
+    "sample-assets:hayy": "node scripts/generate-hayy-assets.mjs",
+    "sample-assets:reflections": "node scripts/generate-reflections-assets.mjs"
   },
   "dependencies": {
     "@fontsource/amiri": "^5.3.0",

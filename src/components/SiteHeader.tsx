@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
+import { SHELVES } from "@/lib/shelves";
 
 export function SiteHeader() {
   return (
@@ -12,7 +13,14 @@ export function SiteHeader() {
             <span className="brand-mark">الكتاب المرئي</span>
             <span className="brand-sub">VISUAL BOOK</span>
           </Link>
-          <ThemeToggle />
+          <div className="header-end">
+            <nav className="site-nav" aria-label="أقسام الموقع">
+              {SHELVES.map((s) => (
+                <Link key={s.id} href={`/shelves/${s.id}`}>{s.short}</Link>
+              ))}
+            </nav>
+            <ThemeToggle />
+          </div>
         </div>
       </header>
     </ViewTransition>
@@ -22,7 +30,19 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <div className="container">
+      <div className="container footer-grid">
+        <div className="footer-brand">
+          <Link href="/" className="brand-mark">الكتاب المرئي</Link>
+          <p>نصوص أدبية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي متزامن.</p>
+        </div>
+        <nav className="footer-nav" aria-label="الرفوف">
+          <Link href="/">المكتبة</Link>
+          {SHELVES.map((s) => (
+            <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
+          ))}
+        </nav>
+      </div>
+      <div className="container footer-note">
         نموذج أولي — النصوص من الملكية العامة، والصور والأصوات الحالية مؤقتة لأغراض العرض.
       </div>
     </footer>

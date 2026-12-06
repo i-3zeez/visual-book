@@ -573,3 +573,114 @@ button { font: inherit; color: inherit; }
   ::view-transition-old(.page-out), ::view-transition-new(.page-in) { animation: 200ms ease both vb-fade-out; }
   ::view-transition-new(.page-in) { animation-name: vb-fade-in; }
 }
+
+/* ==========================================================================
+   تحسينات التصميم العامة — ترويسة بأقسام، تذييل، رفوف قادمة، فهرس بنقاط إرشادية،
+   وتصحيحات الجوال
+   ========================================================================== */
+
+/* الترويسة: روابط الرفوف بجانب زر السمة */
+.header-end { display: flex; align-items: center; gap: 0.5rem; }
+.site-nav { display: flex; gap: 0.15rem; }
+.site-nav a {
+  padding: 0.3rem 0.85rem; border-radius: 999px; color: var(--ink-soft); font-size: 1rem;
+  transition: color 0.25s, background 0.25s;
+}
+.site-nav a:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+@media (max-width: 720px) { .site-nav { display: none; } }
+
+/* الواجهة: زخرفة خفيفة خلف العنوان */
+.hero { position: relative; isolation: isolate; padding: 4rem 0 2rem; }
+.hero::before {
+  content: ""; position: absolute; z-index: -1; inset-inline: 0; top: 1.5rem; margin-inline: auto;
+  width: min(520px, 90%); aspect-ratio: 2 / 1;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 14%, transparent), transparent);
+  pointer-events: none;
+}
+.hero h1 { letter-spacing: 0; }
+.hero .ornament { margin-bottom: 0.5rem; }
+
+/* شريط الرفوف على الجوال: تلاشٍ عند الطرفين يوحي بإمكانية التمرير */
+@media (max-width: 720px) {
+  .shelf-nav {
+    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 1.2rem, #000 calc(100% - 2.2rem), transparent);
+            mask-image: linear-gradient(to left, transparent 0, #000 1.2rem, #000 calc(100% - 2.2rem), transparent);
+  }
+  .shelf-nav::-webkit-scrollbar { display: none; }
+}
+
+/* الرفوف القادمة: صفّ بطاقات مدمجة بدل ثلاث مساحات فارغة */
+.upcoming {
+  display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  padding: 0.6rem 0 3rem;
+}
+.upcoming-card {
+  position: relative; display: flex; flex-direction: column; gap: 0.35rem;
+  padding: 1.3rem 1.4rem 1.2rem; border: 1px dashed var(--line); border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  transition: border-color var(--hover-dur, 0.3s) var(--ease), background var(--hover-dur, 0.3s) var(--ease), transform var(--hover-dur, 0.3s) var(--ease);
+}
+.upcoming-name { font-family: var(--font-display); font-size: 1.4rem; color: var(--accent); line-height: 1.4; }
+.upcoming-desc { color: var(--muted); font-size: 0.98rem; line-height: 1.8; flex: 1; }
+.upcoming-soon {
+  align-self: flex-start; margin-top: 0.4rem; padding: 0.05rem 0.75rem; border-radius: 999px;
+  font-size: 0.8rem; color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line));
+}
+@media (hover: hover) and (pointer: fine) {
+  .upcoming-card:hover { border-style: solid; border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: var(--surface); transform: translateY(-2px); }
+}
+
+/* الرفّ: بطاقة «أعمال جديدة قريباً» لا تأخذ صفاً كاملاً وحدها على الجوال */
+@media (max-width: 720px) {
+  .shelf .book-placeholder { aspect-ratio: auto; min-height: 5rem; grid-column: 1 / -1; }
+}
+
+/* فهرس الصفحات: نقاط إرشادية بين العنوان والمدة كفهارس الكتب المطبوعة */
+.toc { max-width: 46rem; }
+.toc a { align-items: baseline; gap: 0.8rem; }
+.toc .title { flex: 0 1 auto; }
+.toc .leader {
+  flex: 1; min-width: 1.5rem; align-self: center; height: 0.5em;
+  border-bottom: 1px dotted color-mix(in srgb, var(--muted) 55%, transparent);
+  transform: translateY(-0.15em);
+}
+.toc .dur { font-variant-numeric: tabular-nums; }
+
+/* عناوين الأقسام في صفحة الكتاب مع زخرفة صغيرة */
+.section h2 { display: flex; align-items: center; gap: 0.6rem; }
+.section h2::before { content: "✦"; font-family: var(--font-body); font-size: 0.7em; opacity: 0.7; }
+
+/* الشخصيات: عمودان على الجوال بدل عمود طويل */
+@media (max-width: 720px) {
+  .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+  .cast-item { padding: 0.8rem 0.9rem; }
+  .cast-item strong { font-size: 1.05rem; }
+  .cast-item p { font-size: 0.88rem; }
+  .book-hero h1 { font-size: 2.4rem; }
+  .book-hero .lead { font-size: 1.1rem; text-align: start; }
+  .prose { font-size: 1.05rem; }
+}
+
+/* القارئ: شارة «لوحة مؤقتة» لا تنكسر على سطرين */
+.scene figcaption .badge { white-space: nowrap; flex: none; }
+
+/* التذييل */
+.site-footer { text-align: start; padding: 2.8rem 0 2.2rem; background: color-mix(in srgb, var(--surface-2) 45%, transparent); }
+.footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; align-items: flex-start; }
+.footer-brand { max-width: 26rem; }
+.footer-brand .brand-mark { font-size: 1.5rem; }
+.footer-brand p { margin: 0.5rem 0 0; line-height: 1.9; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
+.footer-nav a { color: var(--ink-soft); transition: color 0.25s; }
+.footer-nav a:hover { color: var(--accent); }
+.footer-note { margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: 0.85rem; }
+@media (max-width: 720px) {
+  .site-footer { text-align: center; }
+  .footer-grid { flex-direction: column; align-items: center; }
+  .footer-nav { justify-content: center; }
+}
+@media (max-width: 720px) {
+  .shelf-head { flex-direction: column; align-items: center; }
+  .upcoming { grid-template-columns: 1fr; gap: 0.7rem; }
+  .upcoming-card { padding: 1rem 1.1rem; }
+}

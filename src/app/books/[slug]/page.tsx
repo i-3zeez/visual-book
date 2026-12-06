@@ -65,6 +65,7 @@ export default async function BookPage({ params }: Props) {
                 <Link href={`/books/${slug}/read/${p.id}`}>
                   <span className="num">{arabicNumber(p.number)}</span>
                   <span className="title">{p.title}</span>
+                  <span className="leader" aria-hidden />
                   <CurrentMarker slug={slug} pageId={p.id} />
                   {p.duration > 0 && <span className="dur">{formatTime(p.duration)}</span>}
                 </Link>

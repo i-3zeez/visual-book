@@ -93,7 +93,11 @@ export interface Page {
     motion?: { from: MotionPoint; to: MotionPoint; origin?: string };
   };
   audio?: { src: string; duration: number; status?: AssetStatus };
-  narration?: { pronunciations?: { word: string; spoken: string; reason?: string }[] };
+  narration?: {
+    pronunciations?: { word: string; spoken: string; reason?: string }[];
+    /** النص المشكول المستخدم في الإلقاء، عنصر لكل كلمة معروضة (قد يكون فارغاً أو أكثر من كلمة عند التصويب) */
+    vocalized?: string[];
+  };
   editorialNotes?: { original: string; suggested: string; note: string }[];
   timing?: {
     source: "estimated" | "aligned" | "manual" | "tts";

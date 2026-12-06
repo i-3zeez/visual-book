@@ -463,9 +463,9 @@ button { font: inherit; color: inherit; }
 .book-card, .shelf-block, .section {
   border-radius: var(--radius);
   box-shadow: 0 0 0 var(--frame-pad, 14px) transparent, 0 0 0 calc(var(--frame-pad, 14px) + 1px) transparent;
-  transition: box-shadow var(--hover-dur) var(--ease), background-color var(--hover-dur) var(--ease), border-color var(--hover-dur) var(--ease);
+  transition: box-shadow var(--hover-dur) var(--ease), background-color var(--hover-dur) var(--ease), border-color var(--hover-dur) var(--ease), transform var(--hover-dur) var(--ease);
 }
-.shelf-block, .section { border-radius: 0; position: relative; --frame-pad: 18px; --frame-fill: color-mix(in srgb, var(--surface) 60%, var(--bg)); }
+.shelf-block, .section { border-radius: 0; position: relative; --frame-pad: 18px; --frame-fill: var(--surface); }
 .book-card { --frame-fill: var(--surface); }
 .toc a { box-shadow: inset 0 0 0 1px transparent; transition: background 0.25s, box-shadow 0.25s; }
 
@@ -473,7 +473,7 @@ button { font: inherit; color: inherit; }
   transition: border-color var(--hover-dur) var(--ease), box-shadow var(--hover-dur) var(--ease),
               transform var(--hover-dur) var(--ease), color var(--hover-dur) var(--ease);
 }
-.shelf-nav a { transition: border-color 0.25s, background 0.25s, color 0.25s, transform 0.25s var(--ease); }
+.shelf-nav a { transition: border-color 0.25s, background 0.25s, color 0.25s, transform 0.25s var(--ease), box-shadow 0.25s; }
 .btn { transition: background 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.3s var(--ease), transform 0.25s var(--ease), filter 0.25s; }
 .icon-btn { transition: background 0.25s, border-color 0.25s, color 0.25s; }
 .icon-btn svg { transition: transform 0.3s var(--ease); }
@@ -501,12 +501,15 @@ button { font: inherit; color: inherit; }
     background-color: var(--frame-fill); border-top-color: transparent;
     border-radius: var(--radius); z-index: 1;
     box-shadow: 0 0 0 var(--frame-pad) var(--frame-fill),
-                0 0 0 calc(var(--frame-pad) + 1px) var(--line);
+                0 0 0 calc(var(--frame-pad) + 1.5px) color-mix(in srgb, var(--accent) 45%, var(--line)),
+                0 18px 40px -24px rgba(0, 0, 0, 0.35);
   }
   .book-card:hover {
     background-color: var(--frame-fill);
     box-shadow: 0 0 0 var(--frame-pad, 14px) var(--frame-fill),
-                0 0 0 calc(var(--frame-pad, 14px) + 1px) color-mix(in srgb, var(--accent) 55%, var(--line));
+                0 0 0 calc(var(--frame-pad, 14px) + 1.5px) var(--accent),
+                0 22px 44px -22px rgba(0, 0, 0, 0.4);
+    transform: translateY(-4px);
   }
   .toc a:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, var(--line)); }
 
@@ -516,7 +519,7 @@ button { font: inherit; color: inherit; }
   .book-placeholder:hover, .shelf-soon:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); color: var(--ink-soft); }
 
   /* أقسام الموقع (الرفوف) */
-  .shelf-nav a:not([aria-current="page"]):hover { background: color-mix(in srgb, var(--accent) 8%, transparent); transform: translateY(-1px); }
+  .shelf-nav a:not([aria-current="page"]):hover { background: color-mix(in srgb, var(--accent) 16%, transparent); transform: translateY(-2px); box-shadow: 0 8px 18px -12px var(--accent); }
 
   /* الأزرار */
   .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px -14px color-mix(in srgb, var(--accent) 80%, transparent); color: var(--accent); }
@@ -538,7 +541,7 @@ button { font: inherit; color: inherit; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .book-card:hover .book-cover, .featured a:hover .book-cover, .cast-item:hover, .shelf-nav a:hover,
+  .book-card:hover, .book-card:hover .book-cover, .featured a:hover .book-cover, .cast-item:hover, .shelf-nav a:hover,
   .btn:hover, .player .play:hover, .icon-btn:hover svg, .toc a:hover .num, .toc a:hover .title { transform: none !important; }
   .book-cover::before { display: none; }
   .brand:hover .brand-sub { letter-spacing: 0.08em; }
@@ -550,10 +553,10 @@ button { font: inherit; color: inherit; }
    بهدوء — اتجاه التقدّم في القراءة العربية. المتصفحات غير الداعمة تنتقل فوراً كما كانت.
    ========================================================================== */
 ::view-transition-old(.page-out) {
-  animation: 180ms cubic-bezier(0.4, 0, 1, 1) both vb-fade-out, 260ms cubic-bezier(0.4, 0, 1, 1) both vb-slide-out;
+  animation: 260ms cubic-bezier(0.4, 0, 1, 1) both vb-fade-out, 360ms cubic-bezier(0.4, 0, 1, 1) both vb-slide-out;
 }
 ::view-transition-new(.page-in) {
-  animation: 320ms cubic-bezier(0, 0, 0.2, 1) 120ms both vb-fade-in, 520ms var(--ease) 60ms both vb-slide-in;
+  animation: 420ms cubic-bezier(0, 0, 0.2, 1) 160ms both vb-fade-in, 700ms var(--ease) 120ms both vb-slide-in;
 }
 /* الأشرطة الثابتة (الترويسة، شريط القارئ، مشغّل الصوت) لا تنزلق مع الصفحة:
    لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
@@ -563,8 +566,8 @@ button { font: inherit; color: inherit; }
 ::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.25s; }
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
-@keyframes vb-slide-out { to { transform: translateX(36px); } }
-@keyframes vb-slide-in { from { transform: translateX(-48px); } }
+@keyframes vb-slide-out { to { transform: translateX(120px); } }
+@keyframes vb-slide-in { from { transform: translateX(-160px); } }
 
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-old(.page-out), ::view-transition-new(.page-in) { animation: 200ms ease both vb-fade-out; }

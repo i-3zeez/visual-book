@@ -3,6 +3,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
 import type { Book, BookSummary, Page } from "./types";
+import { DEFAULT_SHELF } from "./shelves";
 
 /**
  * قراءة المحتوى من مجلد content/books وقت البناء (أو وقت الطلب في وضع التطوير).
@@ -53,6 +54,7 @@ export async function getAllBooks(): Promise<BookSummary[]> {
       status: b.status,
       tags: b.tags,
       pageIds: b.pages,
+      shelf: b.shelf ?? DEFAULT_SHELF,
     }));
 }
 

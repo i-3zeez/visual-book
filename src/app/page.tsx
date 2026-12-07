@@ -5,6 +5,7 @@ import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES } from "@/lib/shelves";
+import { LogoMark } from "@/components/Logo";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -14,8 +15,10 @@ export default async function LibraryPage() {
       <SiteHeader />
       <main className="container">
         <section className="hero">
-          <h1>المكتبة</h1>
-          <p>نصوص أدبية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
+          <LogoMark size={56} />
+          <h1>مرقوم</h1>
+          <div className="hero-tag">نصوصٌ خالدة، تُقرأ وتُرى وتُسمع</div>
+          <p>أدب عربي كما كُتب بلا اختصار ولا تحريف، تصحبه لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
@@ -36,18 +39,34 @@ export default async function LibraryPage() {
           </section>
         )}
 
-        {SHELVES.map((s) => {
-          const items = books.filter((b) => b.shelf === s.id);
-          return (
-            <div key={s.id} id={s.id} className="shelf-block">
-              <div className="shelf-head">
-                <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
-                <p>{s.description}</p>
-              </div>
-              <ShelfGrid books={items} label={s.name} />
+        {SHELVES.filter((s) => books.some((b) => b.shelf === s.id)).map((s) => (
+          <div key={s.id} id={s.id} className="shelf-block">
+            <div className="shelf-head">
+              <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
+              <p>{s.description}</p>
             </div>
-          );
-        })}
+            <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} />
+          </div>
+        ))}
+
+        {/* الرفوف التي لم تُملأ بعد تُجمع في صفّ واحد بدل أن يأخذ كلّ منها مساحة كاملة */}
+        {SHELVES.some((s) => !books.some((b) => b.shelf === s.id)) && (
+          <div className="shelf-block">
+            <div className="shelf-head">
+              <h2 className="shelf-title">رفوف قيد الإعداد</h2>
+              <p>أقسام تُجهَّز أعمالها الآن، وتُفتح تباعاً.</p>
+            </div>
+            <div className="upcoming">
+              {SHELVES.filter((s) => !books.some((b) => b.shelf === s.id)).map((s) => (
+                <Link key={s.id} id={s.id} href={`/shelves/${s.id}`} className="upcoming-card">
+                  <span className="upcoming-name">{s.name}</span>
+                  <span className="upcoming-desc">{s.description}</span>
+                  <span className="upcoming-soon">قريباً</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
       </main>
       <SiteFooter />
     </>

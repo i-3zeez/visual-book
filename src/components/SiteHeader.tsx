@@ -1,24 +1,53 @@
 import Link from "next/link";
+import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
+import { SHELVES } from "@/lib/shelves";
+import { LogoMark } from "./Logo";
 
 export function SiteHeader() {
   return (
-    <header className="site-header">
-      <div className="container">
-        <Link href="/" className="brand" aria-label="الكتاب المرئي — المكتبة">
-          <span className="brand-mark">الكتاب المرئي</span>
-          <span className="brand-sub">VISUAL BOOK</span>
-        </Link>
-        <ThemeToggle />
-      </div>
-    </header>
+    // الترويسة لا تنزلق مع الصفحة (انظر globals.css)
+    <ViewTransition name="site-header">
+      <header className="site-header">
+        <div className="container">
+          <Link href="/" className="brand" aria-label="منصّة مرقوم — المكتبة">
+            <LogoMark />
+            <span className="brand-mark">مرقوم</span>
+            <span className="brand-sub">MARQOM</span>
+          </Link>
+          <div className="header-end">
+            <nav className="site-nav" aria-label="أقسام الموقع">
+              {SHELVES.map((s) => (
+                <Link key={s.id} href={`/shelves/${s.id}`}>{s.short}</Link>
+              ))}
+            </nav>
+            <ThemeToggle />
+          </div>
+        </div>
+      </header>
+    </ViewTransition>
   );
 }
 
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <div className="container">
+      <div className="container footer-grid">
+        <div className="footer-brand">
+          <Link href="/" className="brand footer-logo" aria-label="منصّة مرقوم">
+            <LogoMark size={26} />
+            <span className="brand-mark">مرقوم</span>
+          </Link>
+          <p>منصّة مرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى وتُسمع.</p>
+        </div>
+        <nav className="footer-nav" aria-label="الرفوف">
+          <Link href="/">المكتبة</Link>
+          {SHELVES.map((s) => (
+            <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
+          ))}
+        </nav>
+      </div>
+      <div className="container footer-note">
         نموذج أولي — النصوص من الملكية العامة، والصور والأصوات الحالية مؤقتة لأغراض العرض.
       </div>
     </footer>

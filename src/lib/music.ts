@@ -12,7 +12,7 @@ import { useSyncExternalStore } from "react";
  * - اختيار الكتم يُحفظ على الجهاز.
  */
 
-export const MUSIC_SRC = "/audio/marqom-theme.mp3";
+export const MUSIC_SRC = "/audio/marqom-theme-v2.mp3";
 export const MUSIC_VOLUME = 0.25;
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;

@@ -31,10 +31,10 @@ export const SHELVES = [
   { id: "books", name: "رفّ الكتب", short: "الكتب", description: "كتب النثر العربي الخالدة: حكايات وروايات وحكمة، بنصّها الكامل كما كُتبت." },
   {
     id: "poetry", name: "رفّ الشعر", short: "الشعر",
-    description: "روائع الشعر العربي تُقرأ وتُسمع بإلقاء متأنٍّ، وقصائد يكتبها مبدعو مَرقوم.",
+    description: "روائع الشعر العربي بنصّها الكامل، وقصائد يكتبها مبدعو مَرقوم.",
     subs: [
-      { id: "classics", name: "روائع الشعر العربي", source: "books", description: "المعلّقات وعيون الشعر العربي القديم، بنصّها الكامل وإلقاء متأنٍّ يتتبّع الأبيات." },
-      { id: "creators", name: "أشعار المبدعين", source: "visitors", visitorKind: "poem", description: "قصائد كتبها زوّار مَرقوم: فصيحاً وتفعيلةً ونبطياً، تُنشر بعد مراجعتها." },
+      { id: "classics", name: "روائع الشعر العربي", source: "books", description: "المعلّقات وعيون الشعر العربي القديم، بنصّها الكامل مضبوطاً بالشكل." },
+      { id: "creators", name: "أشعار المُبدعين", source: "visitors", visitorKind: "poem", description: "قصائد كتبها زوّار مَرقوم: فصيحاً وتفعيلةً ونبطياً، تُنشر بعد مراجعتها." },
     ],
   },
   {
@@ -42,7 +42,7 @@ export const SHELVES = [
     description: "نصوص قصيرة وتأمّلات ورسائل أدبية تُقرأ في جلسة واحدة، من أقلام الأدباء وأقلام الزوّار.",
     subs: [
       { id: "classics", name: "خواطر الأدباء", source: "books", description: "تأمّلات ورسائل أدبية من أعلام النثر العربي الحديث، كجبران والمنفلوطي." },
-      { id: "creators", name: "خواطر الزوّار", source: "visitors", visitorKind: "reflection", description: "خواطر كتبها زوّار مَرقوم بأقلامهم، تُنشر بعد مراجعتها." },
+      { id: "creators", name: "أقلام المُبدعين", source: "visitors", visitorKind: "reflection", description: "خواطر كتبها زوّار مَرقوم بأقلامهم، تُنشر بعد مراجعتها." },
     ],
   },
   {
@@ -50,7 +50,7 @@ export const SHELVES = [
     description: "روائع الرسم العالمي من الملكية العامة، ورسمات يشاركها مبدعو مَرقوم.",
     subs: [
       { id: "world", name: "رسمات عالمية", source: "artworks", description: "روائع الرسم العالمي من الملكية العامة، لكل لوحة قصتها ورسّامها وتاريخها، بوصف عربي كامل." },
-      { id: "creators", name: "رسمات المبدعين", source: "visitors", visitorKind: "art", description: "رسمات شاركها زوّار مَرقوم، مع قصّة كل رسمة وأسلوبها ومناسبتها." },
+      { id: "creators", name: "فرشاة المُبدعين", source: "visitors", visitorKind: "art", description: "رسمات شاركها زوّار مَرقوم، مع قصّة كل رسمة وأسلوبها ومناسبتها." },
     ],
   },
 ] as const satisfies readonly ShelfDef[];

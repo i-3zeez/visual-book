@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "book": "tawq-al-hamama",
+  "number": 40,
+  "chapter": "باب المخالفة",
+  "text": "وربما اتبع المحب شهوته وركب رأسه فبلغ شفاءه من محبوبه، وتعمد مسرته منه على كل الوجوه، سخط أو رضي.\n\nومن ساعده الوقت على هذا وثبت جنانه وأتيحت له الأقدار استوفى لذته جميعها، وذهب غمه، وانقطع همه، ورأى أمله، وبلغ مرغوبه.\n\nوقد رأيت من هذه صفته؛ وفي ذلك أقول أبياتا منها: إذا أنا بلغت نفسي المنى من رشأ ما زال\n\nلي ممرضا فما أبالي الكره من طاعة\nولا أبالي سخطا من رضى\nإذا وجدت الماء لابد أن\nأطفي به مشعل جمر الغضا",
+  "scene": {
+    "title": "المخالفة",
+    "description": "شجرتان تميل كل منهما في اتجاه، على ضفّة نهر الوادي الكبير عند الغروب.",
+    "characters": [
+      "ibn-hazm"
+    ],
+    "setting": "dusk",
+    "mood": "عناد"
+  },
+  "image": {
+    "src": "/books/tawq-al-hamama/images/040.svg",
+    "alt": "شجرتان تميل كل منهما في اتجاه، على ضفّة نهر الوادي الكبير عند الغروب.",
+    "status": "placeholder",
+    "prompt": "Two trees leaning in opposite directions on the bank of the Guadalquivir at sunset, symbolic",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -1,0 +1,515 @@
+{
+  "mode": "match",
+  "target": 1300,
+  "max": 1750,
+  "from": 0,
+  "skip": {},
+  "chapterTitles": {},
+  "existingChapter": {},
+  "defaultKind": "snow",
+  "scenes": {
+    "0": [
+      {
+        "title": "طفولة في الريف",
+        "kind": "field",
+        "mood": "حنين",
+        "characters": [
+          "grinyov",
+          "savelich"
+        ],
+        "description": "بيت ريفي خشبي في أملاك سيمبيرسك، والفتى بيوتر يطيّر طائرة ورقية والعجوز سافيليتش يراقبه من العتبة.",
+        "prompt": "Wooden manor house in Simbirsk countryside, a boy flying a paper kite, old servant watching from the porch"
+      },
+      {
+        "anchor": "حجرة البلياردو",
+        "title": "حجرة البلياردو في سيمبيرسك",
+        "kind": "room",
+        "mood": "طيش",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "حجرة بلياردو في خان بمدينة سيمبيرسك، وضابط فرسان طويل بغليون يعلّم الفتى اللعب.",
+        "prompt": "18th-century tavern billiard room, tall hussar officer with a pipe teaching a youth, candlelight"
+      }
+    ],
+    "1": [
+      {
+        "title": "العاصفة في السهب",
+        "kind": "snow",
+        "mood": "رهبة",
+        "characters": [
+          "grinyov",
+          "savelich",
+          "pugachev"
+        ],
+        "description": "عربة صغيرة تائهة في عاصفة ثلجية بيضاء تبتلع السهب، وظلّ رجل غريب يقف على الثلج.",
+        "prompt": "Small sledge lost in a white blizzard on the steppe, dark figure of a stranger standing in the snow"
+      },
+      {
+        "anchor": "كيف تركتُك وحدك في الخان",
+        "title": "في الخان",
+        "kind": "room",
+        "mood": "توجّس",
+        "characters": [
+          "grinyov",
+          "savelich",
+          "pugachev"
+        ],
+        "description": "خان سهبيّ فقير يضيئه شعاع شمعة، والدليل الغريب بلحية سوداء يجلس على رفّ الموقد.",
+        "prompt": "Poor steppe inn lit by a single candle, black-bearded stranger sitting on the stove ledge, rough timber walls"
+      },
+      {
+        "anchor": "وهاتِ الفروة الآن",
+        "title": "فروة الأرنب",
+        "kind": "room",
+        "mood": "امتنان",
+        "characters": [
+          "grinyov",
+          "pugachev"
+        ],
+        "description": "بيوتر يهدي الدليل فروته من جلد الأرنب، والدليل يحشر نفسه فيها حتى تتفتق دروزها.",
+        "prompt": "Young officer giving a hare-skin coat to a vagabond who squeezes into it, inn doorway, winter morning"
+      },
+      {
+        "anchor": "ولما بلغتُ أورنبورغ",
+        "title": "أورنبورغ",
+        "kind": "city",
+        "mood": "رسمية",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "الجنرال الألماني العجوز يقرأ رسالة الأب في مكتبه بأورنبورغ.",
+        "prompt": "Old German general reading a letter in a study in Orenburg, uniform and wig, winter window"
+      }
+    ],
+    "2": [
+      {
+        "title": "قلعة بيلوغورسك",
+        "kind": "field",
+        "mood": "هدوء ريفي",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "قرية محاطة بسياج من الأوتاد، فيها مدفع قديم وطاحونة هواء وأكواخ مغطّاة بالثلج.",
+        "prompt": "Small frontier fortress village with a log palisade, an old cast-iron cannon, windmill and snowy huts"
+      },
+      {
+        "anchor": "سمعاً يا فاسيليسا يغوروفنا",
+        "title": "بيت القائد",
+        "kind": "room",
+        "mood": "دفء",
+        "characters": [
+          "vasilisa",
+          "masha",
+          "grinyov"
+        ],
+        "description": "فاسيليسا يغوروفنا في بيتها البسيط تستقبل الضابط الشاب، وماشا مطرقة الحياء في ركن.",
+        "prompt": "Simple wooden room, matronly woman in a headscarf welcoming a young officer, shy girl in the corner"
+      },
+      {
+        "anchor": "فهذا شفابرين",
+        "title": "شفابرين",
+        "kind": "room",
+        "mood": "ريبة",
+        "characters": [
+          "shvabrin",
+          "grinyov"
+        ],
+        "description": "شفابرين ضابط نحيل أسمر لاذع الابتسامة، يحدّث الوافد الجديد عن أهل القلعة.",
+        "prompt": "Lean swarthy sardonic young officer talking by a window in a wooden house"
+      }
+    ],
+    "3": [
+      {
+        "title": "أيام القلعة",
+        "kind": "study",
+        "mood": "سكينة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "بيوتر يكتب الشعر على ضوء شمعة في غرفته البسيطة، والثلج خلف النافذة.",
+        "prompt": "Young officer writing verses by candlelight in a modest log room, snow outside"
+      },
+      {
+        "anchor": "لننزل إلى النهر",
+        "title": "المبارزة على النهر",
+        "kind": "river",
+        "mood": "توتّر",
+        "characters": [
+          "grinyov",
+          "shvabrin"
+        ],
+        "description": "ضابطان يتبارزان بالسيوف على ضفّة نهر يايك تحت سماء رمادية.",
+        "prompt": "Two officers fencing with swords on the bank of the Yaik river, grey sky, autumn grass"
+      },
+      {
+        "anchor": "فسقطتُ وغبتُ",
+        "title": "الجرح",
+        "kind": "room",
+        "mood": "قلق",
+        "characters": [
+          "grinyov",
+          "masha"
+        ],
+        "description": "بيوتر جريح في سرير بسيط، وماشا تجلس قربه.",
+        "prompt": "Wounded young man in a simple bed, a young woman seated beside him, soft window light"
+      }
+    ],
+    "4": [
+      {
+        "title": "الحبّ",
+        "kind": "garden",
+        "mood": "رقة",
+        "characters": [
+          "grinyov",
+          "masha"
+        ],
+        "description": "ماشا وبيوتر في حديقة القائد الصغيرة عند الغروب، وبينهما مسافة الحياء.",
+        "prompt": "Young couple standing apart in a small fortress garden at dusk, modest 18th-century dress"
+      },
+      {
+        "anchor": "وأريتُ الرسالة",
+        "title": "رسالة الأب",
+        "kind": "study",
+        "mood": "خيبة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "رسالة من الأب يرفض فيها الزواج، مفتوحة على مائدة خشبية بجانب شمعة.",
+        "prompt": "Opened letter on a wooden table beside a candle, wax seal broken, dim room"
+      }
+    ],
+    "5": [
+      {
+        "title": "أخبار الفتنة",
+        "kind": "room",
+        "mood": "قلق",
+        "characters": [
+          "mironov",
+          "grinyov",
+          "shvabrin"
+        ],
+        "description": "القائد ميرونوف يقرأ رسالة الجنرال السرّية في غرفة الاجتماع، والضباط حوله.",
+        "prompt": "Old captain reading a secret letter to officers gathered in a wooden room, candlelight"
+      },
+      {
+        "anchor": "أحضر الباشكيري",
+        "title": "الأسير الباشكيري",
+        "kind": "court",
+        "mood": "قسوة",
+        "characters": [
+          "mironov"
+        ],
+        "description": "أسير باشكيري مشوّه يُقاد إلى فناء القلعة.",
+        "prompt": "A captured Bashkir prisoner led into a fortress yard, guards with muskets"
+      }
+    ],
+    "6": [
+      {
+        "title": "الهجوم على القلعة",
+        "kind": "field",
+        "mood": "هول",
+        "characters": [
+          "mironov",
+          "grinyov"
+        ],
+        "description": "فرسان المتمرّدين يندفعون عبر السهب نحو سياج القلعة، والمدفع يدوّي.",
+        "prompt": "Rebel horsemen charging across the steppe toward a log palisade, cannon smoke"
+      },
+      {
+        "anchor": "إلى المشنقة",
+        "title": "المشنقة في الساحة",
+        "kind": "field",
+        "mood": "فاجعة",
+        "characters": [
+          "pugachev"
+        ],
+        "description": "مشنقة سوداء في ساحة القلعة تحت سماء ملبّدة، والجموع متكتّلة (دون تصوير المشنوقين).",
+        "prompt": "Dark gallows in a fortress square under a heavy sky, a crowd in silhouette, no bodies shown"
+      }
+    ],
+    "7": [
+      {
+        "title": "الغرفة المنهوبة",
+        "kind": "room",
+        "mood": "فزع",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "غرفة ماشا وقد قلبها اللصوص، وقنديل صغير ما زال يشتعل، وبالاشكا تخرج من وراء الخزانة.",
+        "prompt": "Ransacked girl's room, broken wardrobe, small oil lamp still burning, maid emerging from behind"
+      },
+      {
+        "anchor": "فانكشف لي مشهد غير مألوف",
+        "title": "مجلس بوغاتشوف",
+        "kind": "room",
+        "mood": "رهبة",
+        "characters": [
+          "pugachev",
+          "grinyov"
+        ],
+        "description": "بوغاتشوف وشيوخ القوزاق حول مائدة يغنّون أغنية المشنقة الحزينة.",
+        "prompt": "Pugachev and Cossack elders around a table singing a mournful song, red shirts, candlelight"
+      },
+      {
+        "anchor": "كانت الليلة ساكنة قارسة",
+        "title": "ليلة قارسة",
+        "kind": "night",
+        "mood": "سكون",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "القمر والنجوم فوق ساحة القلعة الصامتة، وضوء واحد في الحانة.",
+        "prompt": "Moon and stars over a silent snowy fortress square, single lit window"
+      }
+    ],
+    "8": [
+      {
+        "title": "قائمة سافيليتش",
+        "kind": "court",
+        "mood": "سخرية",
+        "characters": [
+          "savelich",
+          "pugachev"
+        ],
+        "description": "سافيليتش العجوز يقدّم ورقته إلى بوغاتشوف على فرسه البيضاء أمام الجموع.",
+        "prompt": "Old servant handing a paper list to Pugachev on a white horse before a crowd"
+      },
+      {
+        "anchor": "وأسرعتُ إلى بيت القسّ",
+        "title": "وداع ماشا المريضة",
+        "kind": "room",
+        "mood": "حزن",
+        "characters": [
+          "masha",
+          "grinyov"
+        ],
+        "description": "ماشا مريضة فاقدة الوعي في سرير بيت القسّ، وبيوتر واقف عند رأسها.",
+        "prompt": "Pale feverish girl unconscious in bed, young officer standing silently at the bedside"
+      },
+      {
+        "anchor": "ولبستُ الفروة وركبتُ",
+        "title": "على طريق أورنبورغ",
+        "kind": "snow",
+        "mood": "وحشة",
+        "characters": [
+          "grinyov",
+          "savelich"
+        ],
+        "description": "فارس وخادمه العجوز على فرس باشكيرية في سهب أبيض واسع.",
+        "prompt": "A rider with an old man behind him on a lanky horse crossing a vast white steppe"
+      }
+    ],
+    "9": [
+      {
+        "title": "الجنرال في الحديقة",
+        "kind": "garden",
+        "mood": "سكينة خادعة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "الجنرال العجوز يلفّ أشجار التفاح بالقشّ في حديقته بأورنبورغ.",
+        "prompt": "Old general wrapping apple trees in straw in his autumn garden, old gardener helping"
+      },
+      {
+        "anchor": "ولمّا جلس الجميع",
+        "title": "المجلس الحربي",
+        "kind": "room",
+        "mood": "تهكّم",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "موظفون مدنيون حول مائدة الشاي في مجلس حربي، والجنرال ينفث دخان غليونه.",
+        "prompt": "Civil officials around a tea table at a war council, general puffing a pipe, 18th-century interior"
+      },
+      {
+        "anchor": "ففتحتُها وقرأتُ",
+        "title": "رسالة ماشا",
+        "kind": "snow",
+        "mood": "لهفة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "بيوتر على فرسه في السهب يقرأ ورقة مطويّة، والقوزاقي يبتعد عدواً.",
+        "prompt": "Young officer on horseback reading a folded note in the snowy steppe, a Cossack galloping away"
+      }
+    ],
+    "10": [
+      {
+        "title": "الخروج من أورنبورغ",
+        "kind": "dusk",
+        "mood": "عزم",
+        "characters": [
+          "grinyov",
+          "savelich"
+        ],
+        "description": "فارسان يخرجان من بوابة المدينة عند الغسق نحو السهب.",
+        "prompt": "Two riders leaving a city gate at dusk toward the steppe"
+      },
+      {
+        "anchor": "فدخلتُ الكوخ",
+        "title": "القصر الكوخ",
+        "kind": "room",
+        "mood": "غرابة",
+        "characters": [
+          "pugachev",
+          "grinyov"
+        ],
+        "description": "كوخ فلاحي بجدران ملصقة بورق مذهّب، وبوغاتشوف في قفطان أحمر بين أعوانه.",
+        "prompt": "Peasant hut with gilded paper on walls, Pugachev in a red kaftan, two grim lieutenants"
+      },
+      {
+        "anchor": "اسمع. سأحكي لك حكاية",
+        "title": "النسر والغراب",
+        "kind": "snow",
+        "mood": "تأمّل",
+        "characters": [
+          "pugachev",
+          "grinyov"
+        ],
+        "description": "عربة تجرّها ثلاثة خيول تطير على طريق الشتاء، ونسر يحلّق في السماء.",
+        "prompt": "A troika sledge speeding on a winter road, an eagle soaring in the pale sky"
+      }
+    ],
+    "11": [
+      {
+        "title": "عودة إلى القلعة",
+        "kind": "room",
+        "mood": "توتر",
+        "characters": [
+          "shvabrin",
+          "pugachev",
+          "grinyov"
+        ],
+        "description": "شفابرين الملتحي في زيّ القوزاق يستقبل بوغاتشوف عند السلّم.",
+        "prompt": "Bearded traitor in Cossack dress greeting Pugachev at a wooden porch"
+      },
+      {
+        "anchor": "فنظرتُ وجمدتُ",
+        "title": "ماشا السجينة",
+        "kind": "room",
+        "mood": "أسى",
+        "characters": [
+          "masha"
+        ],
+        "description": "ماشا جالسة على الأرض في ثوب قروي ممزّق، وأمامها إبريق ماء وكسرة خبز.",
+        "prompt": "Young woman sitting on the floor in torn peasant dress, water jug and bread before her"
+      },
+      {
+        "anchor": "وخرج الأب غيراسيم وزوجته",
+        "title": "الرحيل عن بيلوغورسك",
+        "kind": "snow",
+        "mood": "وداع",
+        "characters": [
+          "masha",
+          "grinyov",
+          "savelich"
+        ],
+        "description": "عربة تخرج من بوابة القلعة، والقسّ وزوجته يلوّحان من المدخل.",
+        "prompt": "A covered sledge leaving the fortress gate, an elderly couple waving from a porch"
+      }
+    ],
+    "12": [
+      {
+        "title": "زورين",
+        "kind": "room",
+        "mood": "مفاجأة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "ضباط هوسار حول مائدة في بيت مضاء، والرائد زورين يلتفت مدهوشاً.",
+        "prompt": "Hussar officers around a table in a lit house, a major turning in surprise"
+      },
+      {
+        "anchor": "فبكت ماريا إيفانوفنا",
+        "title": "الفراق الثاني",
+        "kind": "dusk",
+        "mood": "حزن",
+        "characters": [
+          "masha",
+          "grinyov",
+          "savelich"
+        ],
+        "description": "ماشا تودّع بيوتر بين الناس قبل أن تمضي مع سافيليتش.",
+        "prompt": "Young woman bidding farewell to an officer among people, old servant by the sledge"
+      },
+      {
+        "anchor": "ولن أصف مسيرنا",
+        "title": "الحرب",
+        "kind": "ruins",
+        "mood": "خراب",
+        "characters": [],
+        "description": "قرى محروقة في الربيع، ودخان يتصاعد فوق السهل.",
+        "prompt": "Burned villages in spring thaw, smoke rising over the plain"
+      },
+      {
+        "anchor": "فوخز قلبي شيء",
+        "title": "الأمر بالاعتقال",
+        "kind": "room",
+        "mood": "صدمة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "زورين يناول بيوتر ورقة الأمر السرّي في كوخ ريفي.",
+        "prompt": "Major handing a sealed order to a young officer in a rustic hut"
+      }
+    ],
+    "13": [
+      {
+        "title": "قازان المحترقة",
+        "kind": "ruins",
+        "mood": "كآبة",
+        "characters": [
+          "grinyov"
+        ],
+        "description": "مدينة قازان وقد احترقت، جدران مسودّة بلا سقوف.",
+        "prompt": "Burned city of Kazan, blackened roofless walls, grey sky"
+      },
+      {
+        "anchor": "فدخلتُ قاعة واسعة",
+        "title": "لجنة التحقيق",
+        "kind": "court",
+        "mood": "صرامة",
+        "characters": [
+          "grinyov",
+          "shvabrin"
+        ],
+        "description": "جنرال صارم وضابط حرس شابّ إلى مائدة تغطّيها الأوراق، وشفابرين مكبّل بالسلاسل.",
+        "prompt": "Stern general and young guard officer at a table covered with papers, a chained prisoner"
+      },
+      {
+        "anchor": "وذات مساء كان أبي",
+        "title": "في بيت الأهل",
+        "kind": "room",
+        "mood": "انتظار",
+        "characters": [
+          "masha"
+        ],
+        "description": "الأب يقلّب تقويم البلاط، والأم تحيك، وماشا تعمل في صمت.",
+        "prompt": "Old nobleman leafing a court calendar, his wife knitting, a young woman sewing silently"
+      },
+      {
+        "anchor": "وفي صباح اليوم التالي الباكر",
+        "title": "حديقة تسارسكويه سيلو",
+        "kind": "garden",
+        "mood": "أمل",
+        "characters": [
+          "masha"
+        ],
+        "description": "ماشا على مقعد في حديقة خريفية قرب بحيرة وبجعات، وسيّدة في ثوب صباحي أبيض.",
+        "prompt": "Young woman on a bench in an autumn palace garden by a lake with swans, a lady in white morning dress"
+      },
+      {
+        "anchor": "وانفتحت الأبواب أمامها",
+        "title": "في القصر",
+        "kind": "city",
+        "mood": "فرج",
+        "characters": [
+          "masha"
+        ],
+        "description": "قاعات قصر فخمة خالية، وماشا تمشي خلف الوصيف.",
+        "prompt": "Empty magnificent palace halls, a young woman following a footman"
+      }
+    ]
+  }
+}

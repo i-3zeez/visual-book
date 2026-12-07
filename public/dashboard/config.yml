@@ -22,7 +22,7 @@ display_url: https://marqom.net
 logo:
   src: /icon.svg
 
-# الملفات العامة المرفوعة (صور، صوت) — كل قسم يحدد مجلده الخاص أدناه
+# الملفات العامة المرفوعة (صور، موسيقى) — كل قسم يحدد مجلده الخاص أدناه
 media_folder: /public/uploads
 public_folder: /uploads
 
@@ -90,7 +90,7 @@ collections:
         label: حالة العمل
         widget: select
         default: published
-        hint: "«مخفي» يُبقي العمل خارج الرفوف (مسودّة) حتى تجهز صفحاته."
+        hint: "«مخفي» يُبقي العمل خارج الرفوف (مسودّة) حتى تجهز صفحاته. أياً كانت الحالة، لا يظهر العمل في الموقع قبل اعتماد حقوقه (قسم ⚖️ أدناه)."
         options:
           - { label: منشور, value: published }
           - { label: نسخة تجريبية, value: sample }
@@ -125,12 +125,137 @@ collections:
           - { name: license, label: الترخيص, widget: text, default: "النص الأصلي في الملكية العامة." }
           - { name: translation, label: عن الترجمة, widget: text, required: false }
           - { name: fidelityNote, label: ملاحظة الأمانة للنص, widget: text, required: false }
+      # ——— حقوق الملكية الفكرية (docs/RIGHTS.md) ———
+      # جزء إلزامي من إضافة أي عمل: لا يظهر العمل في الموقع إطلاقاً (لا رفوف ولا رابط) حتى تكتمل هذه البيانات
+      # ويكون آخر قرار في «سجل المراجعات» هو «اعتماد» باسم المراجع وتاريخه. انتهاء مدة الحماية وحده لا يكفي.
+      - name: rights
+        label: "⚖️ حقوق الملكية الفكرية (إلزامي قبل النشر)"
+        widget: object
+        collapsed: true
+        hint: "لا يُنشر العمل قبل اكتمال مراجعة الحقوق واعتمادها يدوياً في سجل المراجعات. اسم الكتاب والمؤلف ومصدر النص ورابطه تؤخذ من الحقول أعلاه. تقرير الحالة المحسوبة (تواريخ الانتهاء واللون وسبب المنع): [/dashboard/rights](/dashboard/rights)"
+        fields:
+          - { name: authorDeathYear, label: سنة وفاة المؤلف (ميلادي), widget: number, value_type: int, required: false, hint: "رقم بالميلادي، مثل 1924. للتقريبي اكتب الأقرب واشرحه في الحقل التالي." }
+          - { name: authorDeathNote, label: ملاحظة على سنة الوفاة, widget: string, required: false, hint: "مثل: نحو 142هـ / 759م" }
+          - { name: firstPublicationYear, label: سنة النشر الأول (ميلادي), widget: number, value_type: int, hint: "للنصوص القديمة: سنة التأليف التقريبية." }
+          - { name: firstPublicationNote, label: ملاحظة على النشر الأول, widget: string, required: false }
+          - name: termBasis
+            label: تُحسب مدة الحماية من
+            widget: select
+            default: death
+            options:
+              - { label: سنة وفاة المؤلف (الأصل), value: death }
+              - { label: سنة النشر الأول (مؤلف مجهول أو عمل نُشر بعد الوفاة), value: publication }
+          - name: applicableTerm
+            label: المدة المعتمدة لقرار النشر
+            widget: select
+            default: 50
+            hint: "السعودية: 50 سنة بعد الوفاة. تحسب اللوحة تاريخ الانتهاء بالمعيارين معاً، وبقاء الحماية في المعيار الآخر يجعل التصنيف أصفر."
+            options:
+              - { label: 50 سنة (السعودية وأغلب الدول العربية), value: 50 }
+              - { label: 70 سنة (أوروبا وغيرها), value: 70 }
+          - name: contributors
+            label: المحقق والمترجم وغيرهم
+            label_singular: مساهم
+            widget: list
+            required: false
+            summary: "{{fields.role}} — {{fields.name}}"
+            hint: "كل من له جهد في النص المنقول: محقق، مترجم، ناشر النسخة الرقمية. «يحتاج مراجعة» يمنع النشر."
+            fields:
+              - name: role
+                label: الصفة
+                widget: select
+                options:
+                  - { label: محقق, value: editor }
+                  - { label: مترجم, value: translator }
+                  - { label: ناشر النسخة الرقمية, value: digital-edition }
+                  - { label: شارح, value: commentator }
+                  - { label: أخرى, value: other }
+              - { name: name, label: الاسم, widget: string }
+              - { name: deathYear, label: سنة الوفاة (ميلادي), widget: number, value_type: int, required: false }
+              - { name: publicationYear, label: سنة نشر عمله, widget: number, value_type: int, required: false, hint: لطبعة أو ترجمة لا يُعرف صاحبها }
+              - name: rightsStatus
+                label: حالة حقوقه
+                widget: select
+                default: needs-review
+                options:
+                  - { label: ملك عام (انتهت حقوقه), value: public-domain }
+                  - { label: أخذنا النص الأصلي فقط دون إضافاته, value: base-text-only }
+                  - { label: عمل المنصة نفسها, value: own-work }
+                  - { label: مرخّص (يُرفق المستند), value: licensed }
+                  - { label: يحتاج مراجعة (يمنع النشر), value: needs-review }
+              - { name: note, label: ملاحظة, widget: text, required: false }
+          - name: licenseType
+            label: نوع الترخيص
+            widget: select
+            default: unknown
+            options:
+              - { label: ملك عام, value: public-domain }
+              - { label: ملك عام ونسخته الرقمية بترخيص مفتوح (مثل CC BY-SA), value: public-domain-open-edition }
+              - { label: ترخيص مفتوح للعمل نفسه, value: open-license }
+              - { label: مرخّص بعقد أو إذن (يُرفق المستند), value: licensed }
+              - { label: عمل المنصة نفسها, value: own-work }
+              - { label: غير معروف (يمنع النشر), value: unknown }
+          - { name: licenseDetails, label: تفاصيل الترخيص, widget: text, required: false }
+          - name: commercialUse
+            label: الاستخدام التجاري (البيع)
+            widget: select
+            default: unknown
+            options:
+              - { label: مسموح, value: allowed }
+              - { label: مسموح بشروط, value: conditional }
+              - { label: غير مسموح (يمنع النشر), value: not-allowed }
+              - { label: غير معروف (يمنع النشر), value: unknown }
+          - { name: commercialConditions, label: شروط الاستخدام التجاري, widget: text, required: false, hint: "إلزامي إن كان «مسموح بشروط»، مثل: نسبة النص للمصدر ونشر التعديلات بالترخيص نفسه." }
+          - { name: otherJurisdictions, label: ملاحظات عن دول أخرى, widget: text, required: false, hint: "مثل: محمي في الولايات المتحدة حتى 2041. أي ملاحظة هنا تجعل التصنيف أصفر." }
+          - name: classification
+            label: تصنيف المراجع
+            widget: select
+            required: false
+            hint: "🟢 أخضر: لا ملاحظات. 🟡 أصفر: يُنشر بشروط أو مع تحفّظ موثّق. 🔴 أحمر: ممنوع النشر. اللوحة تحسب تصنيفاً تلقائياً أيضاً، ويُعتمد الأسوأ منهما."
+            options:
+              - { label: 🟢 أخضر, value: green }
+              - { label: 🟡 أصفر, value: yellow }
+              - { label: 🔴 أحمر, value: red }
+          - name: documents
+            label: مستندات إثبات الحقوق والتراخيص
+            label_singular: مستند
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            hint: "تُحفظ في المستودع الخاص (content/rights-documents) ولا تُنشر على الموقع."
+            fields:
+              - { name: title, label: اسم المستند, widget: string }
+              - { name: file, label: الملف (PDF أو صورة), widget: file, required: false, media_folder: "/content/rights-documents/{{dirname}}", public_folder: "/content/rights-documents/{{dirname}}" }
+              - { name: url, label: أو رابط المستند, widget: string, required: false }
+              - { name: date, label: تاريخه, widget: datetime, required: false, format: YYYY-MM-DD, time_format: false, date_format: YYYY-MM-DD }
+              - { name: note, label: ملاحظة, widget: text, required: false }
+          - name: reviews
+            label: سجل مراجعات الحقوق
+            label_singular: مراجعة
+            widget: list
+            required: false
+            add_to_top: false
+            summary: "{{fields.date}} — {{fields.decision}} — {{fields.reviewer}}"
+            hint: "أضف سطراً جديداً لكل مراجعة ولا تحذف القديم. يُنشر العمل فقط إذا كان آخر قرار (غير «ملاحظة») هو «اعتماد». لإيقاف النشر أضف «إيقاف النشر»."
+            fields:
+              - { name: date, label: التاريخ, widget: datetime, format: YYYY-MM-DD, time_format: false, date_format: YYYY-MM-DD }
+              - { name: reviewer, label: المراجع, widget: string }
+              - name: decision
+                label: القرار
+                widget: select
+                options:
+                  - { label: ملاحظة فقط, value: note }
+                  - { label: يحتاج استكمال, value: changes-requested }
+                  - { label: ✅ اعتماد للنشر, value: approved }
+                  - { label: ❌ رفض, value: rejected }
+                  - { label: ⏸ إيقاف النشر, value: suspended }
+              - { name: note, label: ما الذي رُوجع, widget: text, required: false }
 
   # ———————————————————————— صفحات الأعمال ————————————————————————
   - name: pages
     label: صفحات الأعمال
     label_singular: صفحة
-    description: صفحات كل عمل بنصّها ولوحتها وصوتها. اختر العمل ورقم الصفحة، والموقع يرتّب الصفحات بأرقامها.
+    description: صفحات كل عمل بنصّها ولوحتها. اختر العمل ورقم الصفحة، والموقع يرتّب الصفحات بأرقامها.
     icon: auto_stories
     folder: content/books
     path: "{{fields.book}}/pages/{{fields.number}}"
@@ -179,7 +304,7 @@ collections:
       - name: text
         label: النص الأصلي
         widget: text
-        hint: "انسخ النص كما هو دون تعديل. افصل الفقرات بسطر فارغ.\n**تنبيه:** تعديل نص صفحة لها صوت يوقف تظليل الكلمات فيها (يبقى الصوت يعمل) حتى يُعاد توليد الإلقاء."
+        hint: "انسخ النص كما هو دون تعديل. افصل الفقرات بسطر فارغ."
       - name: scene
         label: المشهد
         widget: object
@@ -205,22 +330,6 @@ collections:
               - { label: نهائية, value: final }
               - { label: مسودّة, value: draft }
               - { label: مؤقتة, value: placeholder }
-      - name: audio
-        label: الصوت (الإلقاء)
-        widget: object
-        required: false
-        collapsed: true
-        fields:
-          - { name: src, label: ملف الصوت (mp3), widget: file, accept: "audio/*" }
-          - { name: duration, label: المدة بالثواني, widget: number, value_type: float, required: false, hint: اختياري؛ يُحسب تلقائياً عند التشغيل }
-          - name: status
-            label: حالة الصوت
-            widget: select
-            default: final
-            required: false
-            options:
-              - { label: نهائي, value: final }
-              - { label: مسودّة, value: draft }
 
   # ———————————————————————— رفّ الرسم ————————————————————————
   - name: art

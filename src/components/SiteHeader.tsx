@@ -37,7 +37,7 @@ export function SiteFooter() {
             <LogoMark size={26} />
             <span className="brand-mark">مَرقوم</span>
           </Link>
-          <p>منصّة مَرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى وتُسمع.</p>
+          <p>منصّة مَرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى.</p>
           <p className="footer-owner">إشراف بمُلكيّة خاصّة لـ : عبدالعزيز الدوسري (أبو سعود)</p>
         </div>
         <nav className="footer-nav" aria-label="الرفوف">

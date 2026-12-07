@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14304a"/><stop offset="1" stop-color="#0a1624"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".45" r=".5"><stop offset="0" stop-color="#f3d9a0" stop-opacity=".45"/><stop offset="1" stop-color="#f3d9a0" stop-opacity="0"/></radialGradient>
+  <pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M20 2 L38 20 L20 38 L2 20 Z" fill="none" stroke="#c9a45c" stroke-width=".6" opacity=".35"/><circle cx="20" cy="20" r="3" fill="none" stroke="#c9a45c" stroke-width=".5" opacity=".35"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="#c9a45c" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="#c9a45c" stroke-width=".8"/>
+<g transform="translate(300 0)">
+  <path d="M-170,780 L-170,420 C-170,300 -120,250 -150,210 C-80,215 -40,170 0,150 C40,170 80,215 150,210 C120,250 170,300 170,420 L170,780 Z" fill="url(#tile)" stroke="#c9a45c" stroke-width="2"/>
+  <path d="M-140,780 L-140,430 C-140,330 -95,285 -118,250 C-60,252 -30,215 0,198 C30,215 60,252 118,250 C95,285 140,330 140,430 L140,780 Z" fill="#081220" stroke="#c9a45c" stroke-width="1"/>
+  <ellipse cx="0" cy="470" rx="150" ry="170" fill="url(#glow)"/>
+  <!-- الحمامة -->
+  <g transform="translate(0 480)">
+    <path d="M-70,10 C-40,-40 20,-50 55,-20 C70,-8 80,-2 96,-6 C86,6 74,10 62,10 C40,40 -20,48 -70,10 Z" fill="#f4efe4"/>
+    <path d="M-10,-20 C-40,-90 -100,-110 -150,-95 C-110,-80 -80,-55 -60,-10 Z" fill="#e8e1d2"/>
+    <path d="M-70,10 L-120,30 L-112,12 L-130,8 Z" fill="#e8e1d2"/>
+    <circle cx="70" cy="-14" r="3" fill="#14304a"/>
+    <path d="M90,-8 L104,-4 L90,-1 Z" fill="#c9a45c"/>
+    <path d="M44,-24 C52,-4 54,8 50,18" fill="none" stroke="#d4a64a" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <path d="M-100,620 C-50,600 50,600 100,620" fill="none" stroke="#c9a45c" stroke-width="1" opacity=".7"/>
+</g>
+</svg>

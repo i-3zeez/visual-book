@@ -1,0 +1,272 @@
+{
+  "mode": "continue",
+  "target": 1300,
+  "max": 1750,
+  "from": 1,
+  "seam": {
+    "section": 1,
+    "after": "ويجتني لها الثمرات الحلوة، ويطعمها."
+  },
+  "skip": {},
+  "chapterTitles": {
+    "0": "قصة حي بن يقظان",
+    "1": "قصة حي بن يقظان",
+    "2": "قصة حي بن يقظان"
+  },
+  "existingChapter": {},
+  "scenes": {
+    "1": [
+      {
+        "title": "موت الظبية",
+        "kind": "forest",
+        "mood": "فجيعة، حيرة",
+        "characters": [
+          "hayy",
+          "gazelle"
+        ],
+        "description": "الفتى حيّ جاثياً بجانب الظبية الهرمة وقد سكنت حركتها، يناديها بصوتها المألوف فلا تجيب.",
+        "prompt": "A boy in feather garments kneeling beside an old gazelle lying still in a forest clearing, calling to her, soft grief"
+      },
+      {
+        "anchor": "فلما نظر إلى جميع أعضاء الظاهرة",
+        "title": "البحث عن العلّة",
+        "kind": "forest",
+        "mood": "تساؤل",
+        "characters": [
+          "hayy",
+          "gazelle"
+        ],
+        "description": "حيّ يتأمّل جسد أمّه الظبية بحثاً عن موضع العلّة الخفيّة التي عطّلت حياتها، والصورة رمزية لا تشريحية.",
+        "prompt": "A boy contemplating the body of a gazelle under trees, symbolic manuscript style, no gore"
+      },
+      {
+        "anchor": "سنح لنظره غرابان يقتتلان",
+        "title": "الغرابان",
+        "kind": "dusk",
+        "mood": "عبرة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "غراب يواري صاحبه الميت في التراب، وحيّ يرقبه ثم يحفر قبراً لأمّه الظبية.",
+        "prompt": "A raven burying another raven in the earth at dusk while a boy watches and learns"
+      },
+      {
+        "anchor": "واتفق في بعض الاحيان أن انقدحت نار",
+        "title": "اكتشاف النار",
+        "kind": "night",
+        "mood": "دهشة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "نار تشتعل في أجمة قصب من احتكاك الأغصان، وحيّ يقترب منها مبهوراً بضوئها ودفئها.",
+        "prompt": "A wild boy approaching a fire flaring in a reed thicket at night, awe and wonder, warm light"
+      },
+      {
+        "anchor": "وكان يزيد انسه بها ليلا",
+        "title": "أُنس النار",
+        "kind": "cave",
+        "mood": "دفء، تأمّل",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ في كهفه يحرس ناراً يغذّيها بالحطب، ويتأمّل لهبها الصاعد أبداً إلى العلوّ.",
+        "prompt": "A young man tending a fire inside a cave, watching flames rise upward"
+      },
+      {
+        "anchor": "ثم تحركت في نفسه الشهوة للبحث عن سائر أعضاء",
+        "title": "معرفة الحيوان",
+        "kind": "study",
+        "mood": "بحث",
+        "characters": [
+          "hayy"
+        ],
+        "description": "رسم رمزي كرسوم المخطوطات العلمية لأعضاء الحيوان وعروقه، وحيّ يتأمّلها.",
+        "prompt": "Symbolic medieval scientific manuscript diagram of an animal's anatomy with gold lines, no gore"
+      },
+      {
+        "anchor": "وكان بتلك الجزيرة خيل البرية",
+        "title": "ترويض الخيل",
+        "kind": "field",
+        "mood": "قوّة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ يروّض فرساً برّياً في سهل واسع من الجزيرة، ويتّخذ من الريش والجلود لباساً.",
+        "prompt": "A young man taming a wild horse on an open island plain at golden hour"
+      },
+      {
+        "anchor": "ثم انه تأمل جميع الأجسام حيها وجامدها",
+        "title": "تأمّل الأجسام",
+        "kind": "island",
+        "mood": "تفكّر",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ على صخرة عند الساحل يتأمّل الحجر والماء والنبات والحيوان من حوله.",
+        "prompt": "A solitary young man on a coastal rock contemplating stones, water, plants and birds"
+      },
+      {
+        "anchor": "فلما لاح له من أمر هذا الفاعل",
+        "title": "التطلّع إلى السماء",
+        "kind": "night",
+        "mood": "شوق",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ مستلقٍ على ربوة ليلاً يتأمّل النجوم والقمر في سماء صافية.",
+        "prompt": "A young man lying on a hill at night gazing at a vast starry sky"
+      },
+      {
+        "anchor": "فلما صح عنده بفطرته الفائقة",
+        "title": "الأفلاك",
+        "kind": "cosmos",
+        "mood": "عظمة",
+        "description": "رسم رمزي للأفلاك المحيطة بالأرض كما في مخطوطات علم الهيئة.",
+        "prompt": "Medieval cosmological diagram of concentric celestial spheres, gold on deep blue"
+      },
+      {
+        "anchor": "فلما علم أن ذاته ليست هذه المتجسمة",
+        "title": "حقيقة الذات",
+        "kind": "cave",
+        "mood": "سكينة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ جالس في مغارته مغمض العينين، وضوء خافت يغمره.",
+        "prompt": "A man sitting in meditation inside a cave, soft light falling on him"
+      },
+      {
+        "anchor": "ثم جعل يتفكر كيف يتأتى له دوام هذه المشاهدة",
+        "title": "الخلوة",
+        "kind": "cave",
+        "mood": "خلوة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ في خلوة طويلة داخل مغارته، لا يأكل إلا قليلاً.",
+        "prompt": "A hermit in a cave mouth looking out at the sea at dawn"
+      },
+      {
+        "anchor": "فتارة كان يطوف بالجزيرة",
+        "title": "الطواف بالساحل",
+        "kind": "shore",
+        "mood": "تشبّه",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ يطوف بساحل الجزيرة ويدور على نفسه متشبّهاً بحركة الأفلاك.",
+        "prompt": "A solitary figure walking along the curved shore of an island at sunset"
+      },
+      {
+        "anchor": "وراى لذات ذلك الفلك المفارقة",
+        "title": "المشاهدة",
+        "kind": "cosmos",
+        "mood": "جلال",
+        "description": "دوائر من نور متدرّجة كما في رسوم المخطوطات الصوفية، بلا أشخاص.",
+        "prompt": "Abstract luminous concentric circles of light, manuscript illumination style, no figures"
+      },
+      {
+        "anchor": "ذكروا: إن جزيرة قريبة",
+        "title": "أسال وسلامان",
+        "kind": "city",
+        "mood": "اختلاف",
+        "characters": [],
+        "description": "مدينة عامرة على جزيرة مجاورة، وفتيان يتحاوران: أسال الميّال إلى العزلة، وسلامان المتمسّك بالجماعة.",
+        "prompt": "Two young men in discussion in a medieval island town square"
+      },
+      {
+        "anchor": "فبقي أسال بتلك الجزيرة",
+        "title": "أسال في الجزيرة",
+        "kind": "island",
+        "mood": "عزلة",
+        "description": "أسال ينزل جزيرة حيّ طلباً للعزلة والعبادة.",
+        "prompt": "A robed man arriving alone on a lush quiet island shore"
+      },
+      {
+        "anchor": "فشرع أسال في الصلاة والقراءة",
+        "title": "اللقاء",
+        "kind": "forest",
+        "mood": "دهشة، أُنس",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ يرى أسال لأول مرّة بين الأشجار، فيقترب منه بحذر.",
+        "prompt": "A wild long-haired man in feathers cautiously approaching a robed traveler in a forest"
+      },
+      {
+        "anchor": "فجعل أسال يسأله عن شأنه",
+        "title": "تعليم الكلام",
+        "kind": "cave",
+        "mood": "تعارف",
+        "characters": [
+          "hayy"
+        ],
+        "description": "أسال يعلّم حيّاً أسماء الأشياء والكلام عند مدخل المغارة.",
+        "prompt": "A traveler teaching words to a wild man at a cave entrance, pointing to objects"
+      },
+      {
+        "anchor": "فكان من أمر الله عز وجل أن سفينة",
+        "title": "السفينة",
+        "kind": "ship",
+        "mood": "رحلة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "سفينة ضلّت طريقها تبلغ ساحل الجزيرة، فيركبها حيّ وأسال إلى الجزيرة الأخرى.",
+        "prompt": "A medieval sailing ship arriving at an island shore in rough weather"
+      },
+      {
+        "anchor": "حملت السفينة في أقرب مدة",
+        "title": "في جزيرة سلامان",
+        "kind": "city",
+        "mood": "خيبة، حكمة",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ يخاطب أهل المدينة فيعرضون عنه، فيوقن أن لكلّ قوم طريقهم.",
+        "prompt": "A wild-haired sage speaking to indifferent townspeople in a medieval square"
+      },
+      {
+        "anchor": "وطلب حي بن يقظان مقامه الكريم",
+        "title": "العودة إلى الجزيرة",
+        "kind": "island",
+        "mood": "سلام",
+        "characters": [
+          "hayy"
+        ],
+        "description": "حيّ وأسال يعودان إلى الجزيرة الأولى ويقيمان فيها حتى أتاهما اليقين.",
+        "prompt": "Two figures walking back into the green interior of a peaceful island at dawn"
+      },
+      {
+        "anchor": "وأنا أسئل إخواني",
+        "title": "خاتمة ابن طفيل",
+        "kind": "study",
+        "mood": "ختام",
+        "description": "كاتب أندلسي يختم رسالته في ضوء السراج.",
+        "prompt": "An Andalusian scholar finishing a manuscript by lamplight"
+      }
+    ]
+  },
+  "book": {
+    "status": "published",
+    "longDescription": [
+      "هذه النسخة تضم القصة كاملة: من وصف الجزيرة وروايتَي مولد حيّ ونشأته في كنف الظبية، إلى موتها وتأمّله في الحياة والموت، واكتشافه النار، ونظره في الأجسام والأفلاك، ثم لقائه بأسال ورحلتهما إلى جزيرة سلامان وعودتهما، وخاتمة ابن طفيل.",
+      "النص منقول كاملاً كما هو في المصادر دون اختصار أو تعديل. كل صفحة تأتي بلوحة تصوّر مشهدها، والإلقاء الصوتي يُضاف تدريجياً."
+    ],
+    "source": {
+      "continuation": {
+        "name": "طبعة المكتبة الشاملة كما في مدوّنة OpenITI (0581IbnTufayl.HayyIbnYaqzan.Shamela0009734-ara1)",
+        "url": "https://github.com/OpenITI/0600AH/tree/master/data/0581IbnTufayl/0581IbnTufayl.HayyIbnYaqzan",
+        "retrieved": "2026-12-07",
+        "appliesTo": "الصفحات بعد العاشرة"
+      },
+      "fidelityNote": "الصفحات العشر الأولى مطابقة حرفياً لنسخة ويكي مصدر (المراجعة 374590). بقية القصة مطابقة حرفياً لنسخة الشاملة في مدوّنة OpenITI (بعد إزالة علامات ترقيم الصفحات الخاصة بالمدوّنة فقط)، والنسختان من أصل واحد بأخطاء النسخ نفسها (مثل: اسنت وضعغت). نقطة الوصل هي عبارة «ويجتني لها الثمرات الحلوة، ويطعمها.» التي تنتهي بها الصفحة العاشرة. التصويبات المقترحة تظهر في ملاحظات الصفحات ولا تُطبَّق على النص المعروض. تبدأ هذه النسخة بالقصة مباشرة دون مقدّمة ابن طفيل."
+    }
+  },
+  "titleAsText": [
+    "2"
+  ],
+  "mergeInto": {
+    "2": 1
+  }
+}

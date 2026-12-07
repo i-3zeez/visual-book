@@ -11,6 +11,7 @@ import { KIND_LABEL } from "@/lib/submission-types";
 import { Poem } from "@/components/Poem";
 import "@/app/visitors.css";
 import "@/app/art.css";
+import { ShareGlyph } from "@/components/ShareGlyph";
 
 export const dynamic = "force-dynamic";
 
@@ -46,7 +47,7 @@ export default async function VisitorPage({ params }: Props) {
   const isArt = s.kind === "art";
   const isPoem = s.kind === "poem";
   const shelf = visitorShelf(s.kind);
-  const share = { art: { href: "/share/drawing", label: "شارك رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" } }[s.kind];
+  const share = { art: { href: "/share/drawing", label: "انشر رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" } }[s.kind];
 
   return (
     <>
@@ -104,7 +105,7 @@ export default async function VisitorPage({ params }: Props) {
 
         <div className="vs-actions vs-center">
           <Link className="btn" href={shelf.href}>العودة إلى {shelf.name}</Link>
-          <Link className="btn btn-primary" href={share.href}>{share.label}</Link>
+          <Link className="btn btn-primary" href={share.href}><ShareGlyph kind={s.kind} /> {share.label}</Link>
         </div>
       </main>
       <SiteFooter />

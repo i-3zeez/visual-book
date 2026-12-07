@@ -6,6 +6,7 @@ import type { PublicSubmission, SubmissionKind } from "@/lib/submission-types";
 import "@/app/visitors.css";
 import "@/app/art.css";
 import { Poem } from "./Poem";
+import { ShareGlyph } from "./ShareGlyph";
 
 const COPY = {
   reflection: {
@@ -19,8 +20,8 @@ const COPY = {
   art: {
     heading: "من ريَش الزوّار",
     invite: "ترسم؟",
-    lead: "شارك رسمتك وأخبرنا عنها: أسلوبها ومناسبتها وتاريخها. تُعرض هنا بعد مراجعتها.",
-    cta: "شارك رسمتك",
+    lead: "انشر رسمتك وأخبرنا عنها: أسلوبها ومناسبتها وتاريخها. تُعرض هنا بعد مراجعتها.",
+    cta: "انشر رسمتك",
     href: "/share/drawing",
     empty: "لم تُعرض رسمات الزوّار بعد. كن أوّل من يشارك.",
   },
@@ -67,7 +68,7 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
           <p>{c.lead}</p>
         </div>
         <Link className="btn btn-primary vs-cta" href={c.href}>
-          <span aria-hidden>✦</span> {c.cta}
+          <ShareGlyph kind={kind} /> {c.cta}
         </Link>
       </div>}
 
@@ -77,7 +78,7 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
         compact ? (
           <div className="subshelf-compact-empty">
             <span>{c.empty}</span>
-            <Link className="btn btn-primary" href={c.href}>{c.cta}</Link>
+            <Link className="btn btn-primary" href={c.href}><ShareGlyph kind={kind} /> {c.cta}</Link>
           </div>
         ) : <p className="vs-empty">{c.empty}</p>
       ) : kind === "art" ? (

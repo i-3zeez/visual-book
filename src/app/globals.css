@@ -1023,3 +1023,79 @@ html, body { overflow-x: clip; }
 
 /* مسافة تحت الغلاف تتّسع لشريطة العلامة فلا تغطّي العنوان */
 .book-card { gap: 2rem; }
+
+/* أيقونات دعوات المشاركة المتحرّكة: عصا سحرية، قلم يكتب، ريشة شاعر */
+.sg { width: 2.3em; height: 2.05em; margin-block: -0.4em; flex: none; overflow: visible; vertical-align: -0.35em; }
+.sg-stroke, .sg-ink, .sg-vane { stroke: currentColor; }
+.sg-fill, .sg-star { fill: currentColor; }
+.sg-art .sg-star { fill: #fffaf0; filter: drop-shadow(0 0 1.2px currentColor) drop-shadow(0 0 2.5px #fff3c8); }
+.sg-tip { stroke: #fff6dd; filter: drop-shadow(0 0 1.5px #fff6dd); }
+.sg-vane { stroke: #fff6dd; opacity: 0.6; }
+.sg-ink { stroke-dasharray: 1; stroke-dashoffset: 0; }
+.sg-hero { width: 6.4rem; height: 5.7rem; color: var(--gold, #c9a45c); display: block; margin: 0.6rem auto 0; }
+.sg-hero.sg-art .sg-star { fill: var(--gold, #c9a45c); filter: drop-shadow(0 0 3px color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent)); }
+.sg-hero .sg-tip, .sg-hero .sg-vane { stroke: var(--ink-deep, #1c1712); filter: none; opacity: 0.8; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* العصا تتمايل من مقبضها، والنجوم تتلألأ تباعاً عند رأسها */
+  .sg-wand { transform-box: view-box; transform-origin: 7px 27px; animation: sg-sway 3.2s ease-in-out infinite alternate; }
+  .sg-art .sg-star { transform-box: fill-box; transform-origin: center; animation: sg-twinkle 2.6s ease-in-out infinite both; }
+  .sg-art .s2 { animation-delay: 0.65s; }
+  .sg-art .s3 { animation-delay: 1.3s; }
+  .sg-art .s4 { animation-delay: 1.95s; }
+
+  /* القلم يكتب سطراً من اليمين إلى اليسار ثم يعود */
+  .sg-reflection .sg-ink { animation: sg-write 4.2s cubic-bezier(.45,.1,.4,1) infinite; }
+  .sg-pen-move { animation: sg-pen 4.2s cubic-bezier(.45,.1,.4,1) infinite; }
+  .sg-pen-bob { animation: sg-bob 0.32s ease-in-out infinite alternate; }
+
+  /* الريشة تخطّ الصدر، ترفع فوق الفاصل، ثم تخطّ العجز */
+  .sg-poem .sg-ink-a { animation: sg-hemi-a 5s ease-in-out infinite; }
+  .sg-poem .sg-ink-b { animation: sg-hemi-b 5s ease-in-out infinite; }
+  .sg-poem .sg-gap { transform-box: fill-box; transform-origin: center; animation: sg-gap 5s ease-in-out infinite; }
+  .sg-quill-move { animation: sg-quill 5s ease-in-out infinite; }
+
+  .vs-cta:hover .sg, .btn:hover .sg { filter: drop-shadow(0 0 4px color-mix(in srgb, currentColor 35%, transparent)); }
+}
+
+@keyframes sg-sway { from { transform: rotate(-8deg); } to { transform: rotate(7deg); } }
+@keyframes sg-twinkle {
+  0% { transform: scale(0) rotate(0); opacity: 0; }
+  35% { transform: scale(1.15) rotate(45deg); opacity: 1; }
+  70% { transform: translateY(-2.5px) scale(0.35) rotate(90deg); opacity: 0; }
+  100% { transform: scale(0); opacity: 0; }
+}
+@keyframes sg-write {
+  0% { stroke-dashoffset: 1; opacity: 1; }
+  65%, 84% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@keyframes sg-pen {
+  0% { transform: translate(0, 0); }
+  65%, 80% { transform: translate(-20px, 0); }
+  100% { transform: translate(0, 0); }
+}
+@keyframes sg-bob { from { transform: translateY(0); } to { transform: translateY(-1.4px); } }
+@keyframes sg-hemi-a {
+  0% { stroke-dashoffset: 1; opacity: 1; }
+  30%, 86% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@keyframes sg-hemi-b {
+  0%, 40% { stroke-dashoffset: 1; opacity: 1; }
+  70%, 86% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@keyframes sg-gap {
+  0%, 31% { transform: scale(0) rotate(0); opacity: 0; }
+  38%, 86% { transform: scale(1) rotate(45deg); opacity: 1; }
+  100% { transform: scale(1) rotate(45deg); opacity: 0; }
+}
+@keyframes sg-quill {
+  0% { transform: translate(0, 0); }
+  30% { transform: translate(-8.5px, 0); }
+  35% { transform: translate(-11px, -3px); }
+  40% { transform: translate(-13.5px, 0); }
+  70%, 84% { transform: translate(-22px, 0); }
+  100% { transform: translate(0, 0); }
+}

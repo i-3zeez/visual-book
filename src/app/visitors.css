@@ -32,10 +32,10 @@
   box-shadow: 0 0 0 0 color-mix(in srgb, var(--gold, #c9a45c) 55%, transparent);
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), filter 0.2s;
 }
-.vs-cta span { display: inline-block; transition: transform 0.6s var(--ease); }
+
 @media (hover: hover) and (pointer: fine) {
   .vs-cta.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -12px color-mix(in srgb, var(--gold, #c9a45c) 80%, transparent); }
-  .vs-cta:hover span { transform: rotate(90deg); }
+
 }
 
 .vs-loading, .vs-empty { text-align: center; color: var(--muted); padding: 1.5rem 0; font-size: 1.05rem; }

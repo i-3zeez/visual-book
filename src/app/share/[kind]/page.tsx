@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { SubmitForm } from "@/components/SubmitForm";
+import { ShareGlyph } from "@/components/ShareGlyph";
 import "@/app/visitors.css";
 
 const PAGES = {
@@ -17,7 +18,7 @@ const PAGES = {
   },
   drawing: {
     kind: "art" as const,
-    title: "شارك رسمتك",
+    title: "انشر رسمتك",
     lead: "ارفع صورة رسمتك، وأخبرنا عنها إن شئت: ماذا ترسم، وبأيّ أسلوب، وفي أيّ مناسبة، ومتى.",
   },
 };
@@ -45,7 +46,7 @@ export default async function SharePage({ params }: Props) {
         <section className="hero">
           <h1>{page.title}</h1>
           <p>{page.lead}</p>
-          <div className="ornament" aria-hidden>✦</div>
+          <ShareGlyph kind={page.kind} className="sg-hero" />
         </section>
         <SubmitForm kind={page.kind} />
       </main>

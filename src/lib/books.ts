@@ -67,6 +67,7 @@ export async function getTableOfContents(slug: string) {
     id: book.pages[i],
     number: p?.number ?? i + 1,
     title: p?.scene?.title ?? `صفحة ${i + 1}`,
+    chapter: p?.chapter,
     duration: p?.audio?.duration ?? 0,
   }));
 }

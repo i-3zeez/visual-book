@@ -213,6 +213,7 @@ button { font: inherit; color: inherit; }
   transition: background 0.2s;
 }
 .toc a:hover { background: var(--surface-2); }
+.toc .toc-chapter { color: var(--accent); font-weight: 700; margin: 1rem 0.75rem 0.35rem; }
 .toc .num { color: var(--accent); min-width: 1.6rem; }
 .toc .title { flex: 1; }
 .toc .dur { color: var(--muted); font-size: 0.9rem; }
@@ -297,6 +298,7 @@ button { font: inherit; color: inherit; }
   text-align: justify; text-justify: inter-word; hyphens: none;
 }
 .page-text p { margin: 0 0 1.2em; }
+.page-text p.verse { white-space: pre-line; text-align: center; font-style: normal; }
 .page-text .w {
   border-radius: 4px; padding: 0.05em 0.04em; margin: -0.05em -0.04em;
   transition: background-color 0.18s, color 0.3s; cursor: pointer;

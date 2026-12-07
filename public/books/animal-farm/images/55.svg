@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#24304a"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f2c46b" stop-opacity=".55"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="124"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .42  0 0 0 0 .33  0 0 0 .13 0"/></filter>
+</defs>
+<rect width="1500" height="1000" fill="url(#sky)"/>
+
+
+
+
+<path d="M0,1000 L0,696.6 L25,696.5 L50,697.0 L75,698.1 L100,699.6 L125,701.3 L150,703.2 L175,705.1 L200,706.7 L225,708.2 L250,709.2 L275,709.9 L300,710.3 L325,710.4 L350,710.3 L375,710.1 L400,709.9 L425,710.0 L450,710.3 L475,711.1 L500,712.4 L525,714.2 L550,716.5 L575,719.4 L600,722.7 L625,726.2 L650,729.9 L675,733.6 L700,737.0 L725,740.1 L750,742.6 L775,744.5 L800,745.7 L825,746.1 L850,745.8 L875,744.8 L900,743.1 L925,741.0 L950,738.6 L975,736.0 L1000,733.5 L1025,731.0 L1050,728.9 L1075,727.1 L1100,725.7 L1125,724.7 L1150,724.0 L1175,723.7 L1200,723.5 L1225,723.5 L1250,723.3 L1275,723.0 L1300,722.3 L1325,721.2 L1350,719.7 L1375,717.7 L1400,715.2 L1425,712.4 L1450,709.3 L1475,706.1 L1500,702.9 L1500,1000 Z" fill="#141a28"/><g transform="translate(750 820) scale(1.6)">
+  <path d="M-150,0 L-150,-170 L0,-260 L150,-170 L150,0 Z" fill="#0b0f18"/>
+  <rect x="80" y="-300" width="26" height="80" fill="#0b0f18"/>
+  <rect x="-90" y="-140" width="40" height="50" fill="#f2c46b" opacity="0.85"/><rect x="50" y="-140" width="40" height="50" fill="#f2c46b" opacity="0.85"/>
+  <rect x="-20" y="-80" width="40" height="80" fill="#000" opacity=".35"/></g>
+<rect width="1500" height="1000" filter="url(#grain)"/>
+<rect width="1500" height="1000" fill="url(#vig)"/>
+<rect x="0" y="0" width="1500" height="10" fill="#b5523b" opacity=".7"/><rect x="0" y="990" width="1500" height="10" fill="#b5523b" opacity=".7"/>
+</svg>

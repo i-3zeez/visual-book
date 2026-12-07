@@ -2,31 +2,13 @@ import Link from "next/link";
 import { BookCover } from "./BookCover";
 import { BookProgress } from "./BookProgress";
 import { arabicNumber } from "@/lib/text";
-import { SHELVES } from "@/lib/shelves";
+import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import type { BookSummary } from "@/lib/types";
 
 /** قائمة الرفوف الجانبية: تلتصق بجانب الصفحة وتنزل وترتفع مع التمرير.
- *  مبنية كقائمة متداخلة (ul > li > ul) فيمكن أن يحمل أي رفّ أقساماً فرعية
- *  عبر الحقل الاختياري children في SHELVES. */
-type NavItem = { id: string; name: string; href?: string; children?: readonly NavItem[] };
-
-export function ShelfNav({ current }: { current?: string }) {
-  const items = SHELVES as unknown as readonly NavItem[];
-  const link = (it: NavItem, href: string) => (
-    <Link href={href} aria-current={current === it.id ? "page" : undefined}>
-      <span>{it.name}</span>
-    </Link>
-  );
-  const renderItems = (list: readonly NavItem[], base: string) => (
-    <ul>
-      {list.map((it) => (
-        <li key={it.id}>
-          {link(it, it.href ?? `${base}${it.id}`)}
-          {it.children?.length ? renderItems(it.children, `/shelves/${it.id}/`) : null}
-        </li>
-      ))}
-    </ul>
-  );
+ *  الرفّ الذي له رفّان فرعيّان (subs في SHELVES) تظهر فروعه تحته في قائمة متداخلة. */
+export function ShelfNav({ current, currentSub }: { current?: string; currentSub?: string }) {
+  const shelves = SHELVES as readonly ShelfDef[];
   return (
     <nav className="side-nav" aria-label="أقسام المكتبة">
       <div className="side-nav-title">الأقسام</div>
@@ -35,7 +17,26 @@ export function ShelfNav({ current }: { current?: string }) {
           <Link href="/" aria-current={current ? undefined : "page"}><span>الكل</span></Link>
         </li>
       </ul>
-      {renderItems(items, "/shelves/")}
+      <ul>
+        {shelves.map((s) => (
+          <li key={s.id}>
+            <Link href={`/shelves/${s.id}`} aria-current={current === s.id && !currentSub ? "page" : undefined}>
+              <span>{s.name}</span>
+            </Link>
+            {s.subs?.length ? (
+              <ul>
+                {s.subs.map((sub) => (
+                  <li key={sub.id}>
+                    <Link href={subHref(s.id, sub.id)} aria-current={current === s.id && currentSub === sub.id ? "page" : undefined}>
+                      <span>{sub.name}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </li>
+        ))}
+      </ul>
     </nav>
   );
 }

@@ -6,6 +6,9 @@ import { cache } from "react";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { getSubmission } from "@/lib/submissions";
 import { requestHost } from "@/lib/request-host";
+import { visitorShelf } from "@/lib/shelves";
+import { KIND_LABEL } from "@/lib/submission-types";
+import { Poem } from "@/components/Poem";
 import "@/app/visitors.css";
 import "@/app/art.css";
 
@@ -22,7 +25,7 @@ const load = cache(async (id: string) => {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = await load((await params).id);
   if (!s) return {};
-  const what = s.kind === "art" ? "رسمة" : "خاطرة";
+  const what = KIND_LABEL[s.kind];
   return {
     title: s.title || `${what} من ${s.name}`,
     description: s.kind === "art" ? s.about?.slice(0, 160) || `${what} بريشة ${s.name}` : s.text?.slice(0, 160),
@@ -41,14 +44,16 @@ export default async function VisitorPage({ params }: Props) {
   const s = await load((await params).id);
   if (!s) notFound();
   const isArt = s.kind === "art";
-  const shelf = isArt ? { href: "/shelves/art", name: "رفّ الرسم" } : { href: "/shelves/reflections", name: "رفّ الخواطر" };
+  const isPoem = s.kind === "poem";
+  const shelf = visitorShelf(s.kind);
+  const share = { art: { href: "/share/drawing", label: "شارك رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" } }[s.kind];
 
   return (
     <>
       <SiteHeader />
       <main className="container vs-page">
         <nav className="vs-crumbs" aria-label="مسار الصفحة">
-          <Link href={shelf.href}>{shelf.name}</Link> <span aria-hidden>‹</span> {isArt ? "من ريَش الزوّار" : "من أقلام الزوّار"}
+          <Link href={shelf.href}>{shelf.name}</Link> <span aria-hidden>‹</span> {s.title || KIND_LABEL[s.kind]}
         </nav>
 
         {isArt ? (
@@ -75,6 +80,16 @@ export default async function VisitorPage({ params }: Props) {
               </aside>
             </div>
           </>
+        ) : isPoem ? (
+          <article className="vs-reading vs-poem-reading">
+            <header>
+              <div className="vs-eyebrow">{s.style ? `قصيدة · ${s.style}` : "قصيدة"}</div>
+              <h1>{s.title || "قصيدة"}</h1>
+              <div className="vs-by">{s.name}{s.occasion ? ` · ${s.occasion}` : ""} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
+            </header>
+            <Poem text={s.text ?? ""} />
+            <div className="ornament" aria-hidden>✦</div>
+          </article>
         ) : (
           <article className="vs-reading">
             <header>
@@ -89,9 +104,7 @@ export default async function VisitorPage({ params }: Props) {
 
         <div className="vs-actions vs-center">
           <Link className="btn" href={shelf.href}>العودة إلى {shelf.name}</Link>
-          <Link className="btn btn-primary" href={isArt ? "/share/drawing" : "/share/reflection"}>
-            {isArt ? "شارك رسمتك" : "اكتب خاطرتك"}
-          </Link>
+          <Link className="btn btn-primary" href={share.href}>{share.label}</Link>
         </div>
       </main>
       <SiteFooter />

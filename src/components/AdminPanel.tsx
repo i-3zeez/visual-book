@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
+import { Poem } from "./Poem";
 import { KIND_LABEL, type Submission, type SubmissionStatus } from "@/lib/submission-types";
 
 const KEY = "marqom-admin-key";
@@ -113,7 +114,15 @@ export function AdminPanel() {
                 <span className="adm-kind">{KIND_LABEL[s.kind]}</span> {s.name} · {when(s.createdAt)}
               </div>
               <h3>{s.title || "بلا عنوان"}</h3>
-              {s.text && <div className="vs-prose adm-text">{s.text}</div>}
+              {s.text && (s.kind === "poem"
+                ? <div className="adm-text"><Poem text={s.text} /></div>
+                : <div className="vs-prose adm-text">{s.text}</div>)}
+              {s.kind === "poem" && (s.style || s.occasion) && (
+                <dl className="adm-facts">
+                  <dt>نوع القصيدة</dt><dd>{s.style || "—"}</dd>
+                  <dt>مناسبتها</dt><dd>{s.occasion || "—"}</dd>
+                </dl>
+              )}
               {s.kind === "art" && (
                 <dl className="adm-facts">
                   <dt>عن الرسمة</dt><dd>{s.about || "—"}</dd>

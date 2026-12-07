@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import type { PublicSubmission, SubmissionKind } from "@/lib/submission-types";
 import "@/app/visitors.css";
 import "@/app/art.css";
+import { Poem } from "./Poem";
 
 const COPY = {
   reflection: {
@@ -23,6 +24,14 @@ const COPY = {
     href: "/share/drawing",
     empty: "لم تُعرض رسمات الزوّار بعد. كن أوّل من يشارك.",
   },
+  poem: {
+    heading: "من قصائد المبدعين",
+    invite: "تكتب الشعر؟",
+    lead: "شارك قصيدتك قرّاء مرقوم، فصيحةً أو تفعيلةً أو نبطية. تُنشر هنا بعد مراجعتها، باسمك أو بلقبك.",
+    cta: "شارك قصيدتك",
+    href: "/share/poem",
+    empty: "لم تُنشر قصائد الزوّار بعد. كن أوّل من يشارك.",
+  },
 } as const;
 
 function excerpt(text = "", n = 260) {
@@ -32,7 +41,7 @@ function excerpt(text = "", n = 260) {
 }
 
 /** دعوة واضحة للمشاركة، ثم ما اعتُمد من مشاركات الزوّار */
-export function VisitorWall({ kind }: { kind: SubmissionKind }) {
+export function VisitorWall({ kind, limit, moreHref }: { kind: SubmissionKind; limit?: number; moreHref?: string }) {
   const c = COPY[kind];
   const [items, setItems] = useState<PublicSubmission[] | null>(null);
 
@@ -44,6 +53,9 @@ export function VisitorWall({ kind }: { kind: SubmissionKind }) {
       .catch(() => alive && setItems([]));
     return () => { alive = false; };
   }, [kind]);
+
+  const shown = items && limit ? items.slice(0, limit) : items;
+  const more = !!(items && limit && moreHref && items.length > limit);
 
   return (
     <section className="vs-wall" aria-labelledby={`vs-${kind}`}>
@@ -58,13 +70,13 @@ export function VisitorWall({ kind }: { kind: SubmissionKind }) {
         </Link>
       </div>
 
-      {items === null ? (
+      {shown === null ? (
         <div className="vs-loading" aria-live="polite">…</div>
-      ) : items.length === 0 ? (
+      ) : shown.length === 0 ? (
         <p className="vs-empty">{c.empty}</p>
       ) : kind === "art" ? (
         <div className="art-gallery vs-gallery">
-          {items.map((s) => (
+          {shown.map((s) => (
             <article key={s.id} className="art-card">
               <Link href={`/visitors/${s.id}`} className="art-frame" aria-label={s.title || "رسمة زائر"}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -84,9 +96,21 @@ export function VisitorWall({ kind }: { kind: SubmissionKind }) {
             </article>
           ))}
         </div>
+      ) : kind === "poem" ? (
+        <div className="vs-notes vs-poems">
+          {shown.map((s) => (
+            <article key={s.id} className="vs-note-card vs-poem-card">
+              <Link href={`/visitors/${s.id}`}>
+                {s.title && <h3>{s.title}</h3>}
+                <Poem text={s.text ?? ""} limit={3} className="poem-excerpt" />
+                <div className="vs-by">— {s.name}{s.style ? ` · ${s.style}` : ""}</div>
+              </Link>
+            </article>
+          ))}
+        </div>
       ) : (
         <div className="vs-notes">
-          {items.map((s) => (
+          {shown.map((s) => (
             <article key={s.id} className="vs-note-card">
               <Link href={`/visitors/${s.id}`}>
                 {s.title && <h3>{s.title}</h3>}
@@ -96,6 +120,9 @@ export function VisitorWall({ kind }: { kind: SubmissionKind }) {
             </article>
           ))}
         </div>
+      )}
+      {more && (
+        <div className="art-more"><Link href={moreHref!} className="btn">عرض الكل ({items!.length.toLocaleString("ar-EG")})</Link></div>
       )}
     </section>
   );

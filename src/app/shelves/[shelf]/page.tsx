@@ -3,10 +3,8 @@ import { notFound } from "next/navigation";
 import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
+import { SubShelfNav, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
-import { getAllArtworks } from "@/lib/art";
-import { ArtGallery } from "@/components/Art";
-import { VisitorWall } from "@/components/VisitorWall";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -24,7 +22,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ShelfPage({ params }: Props) {
   const shelf = getShelf((await params).shelf);
   if (!shelf) notFound();
-  const books = (await getAllBooks()).filter((b) => b.shelf === shelf.id);
   return (
     <>
       <SiteHeader />
@@ -37,19 +34,14 @@ export default async function ShelfPage({ params }: Props) {
         <div className="with-side">
         <ShelfNav current={shelf.id} />
         <div className="side-main">
-        {shelf.id === "art" ? (
+        {shelf.subs ? (
           <>
-            {books.length > 0 && <ShelfGrid books={books} label={shelf.name} />}
-            <ArtGallery artworks={await getAllArtworks()} label="لوحات عالمية" />
+            <SubShelfNav shelf={shelf} />
+            <SubShelfSections shelf={shelf} />
           </>
-        ) : shelf.id === "reflections" ? (
-          // رفّ الخواطر: إن لم تكن فيه أعمال بعد فدعوة الزوّار تغني عن شريط «قريباً»
-          books.length > 0 && <ShelfGrid books={books} label={shelf.name} />
         ) : (
-          <ShelfGrid books={books} label={shelf.name} />
+          <ShelfGrid books={(await getAllBooks()).filter((b) => b.shelf === shelf.id)} label={shelf.name} />
         )}
-        {shelf.id === "reflections" && <VisitorWall kind="reflection" />}
-        {shelf.id === "art" && <VisitorWall kind="art" />}
         </div>
         </div>
       </main>

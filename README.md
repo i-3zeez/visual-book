@@ -83,7 +83,7 @@ visual-book/
     │   ├── books/[slug]/read/[page]/page.tsx  القارئ
     │   └── globals.css             نظام التصميم والسمات
     ├── components/
-    │   ├── Reader.tsx              القارئ: المزامنة، الصوت، التنقل، الحفظ
+    │   ├── Reader.tsx              القارئ: النص واللوحة والتنقل والحفظ
     │   ├── PageText.tsx            عرض النص كلمةً كلمة مع التظليل
     │   ├── SettingsSheet.tsx       لوحة الإعدادات
     │   ├── BookCover.tsx، BookProgress.tsx، ThemeToggle.tsx، SiteHeader.tsx، Icons.tsx
@@ -282,8 +282,7 @@ npm run build       # بناء الإنتاج
 **أين أعدّل…؟**
 
 - الألوان والخطوط والمسافات: المتغيرات في أعلى `src/app/globals.css`، ولكل سمة كتلة `[data-theme=...]`.
-- سرعات الإلقاء وأحجام الخط المتاحة: `RATES` و`FONT_SCALES` في `src/lib/preferences.ts`.
-- منطق المزامنة: `Reader.tsx`. حلقة `requestAnimationFrame` تقرأ `audio.currentTime` وتبحث بحثاً ثنائياً عن الكلمة الجارية (`findActiveWord`)، ولا تعيد الرسم إلا عند تغيّر الكلمة.
+- أحجام الخط المتاحة: `FONT_SCALES` في `src/lib/preferences.ts`.
 - اتجاه السحب ومفاتيح التنقل: `Reader.tsx` (السحب نحو اليمين = الصفحة التالية، كتقليب الكتاب العربي).
 
 **مقترحات للمرحلة التالية:** حسابات المستخدمين ومزامنة التقدّم، والدفع (10 ريالات للكتاب)، وتطبيق PWA للقراءة دون اتصال، ولوحة تحرير للمحتوى، وإشارات مرجعية واقتباسات، وتحليلات القراءة.

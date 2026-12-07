@@ -5,6 +5,7 @@ import "@fontsource/aref-ruqaa/400.css";
 import "@fontsource/aref-ruqaa/700.css";
 import "./globals.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
+import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ar" dir="rtl" data-theme="light" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP }} />
+        <script dangerouslySetInnerHTML={{ __html: SCROLL_TOP_ON_RELOAD }} />
       </head>
       <body>
         {children}

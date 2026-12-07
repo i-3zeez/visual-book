@@ -1,15 +1,37 @@
 /* ——— رفّ الرسم: معرض اللوحات وصفحة اللوحة ——— */
-.art-gallery { columns: 4 230px; column-gap: 2rem; padding: 1rem 0 4rem; }
-.art-card { break-inside: avoid; margin: 0 0 2.4rem; display: flex; flex-direction: column; gap: 0.8rem; }
+/* شبكة موحّدة: كل بطاقة بالمقاس نفسه، واللوحة كاملة بلا قصّ داخل إطار بنسبة ثابتة (4:5) على خلفية «ماتّ» */
+.art-gallery {
+  display: grid; gap: 2.4rem 1.8rem; align-items: start;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  padding: 1rem 0 4rem;
+}
+.art-card { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; }
 .art-frame {
-  display: block; padding: 10px; background: var(--surface); border: 1px solid var(--line);
-  box-shadow: var(--shadow); border-radius: 3px;
+  display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px;
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px;
+  box-shadow: inset 0 0 0 8px var(--surface), var(--shadow);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
-.art-frame img { width: 100%; height: auto; background: var(--surface-2); }
+.art-frame img {
+  width: 100%; height: 100%; object-fit: contain; background: transparent;
+  filter: drop-shadow(0 6px 10px rgba(30, 20, 10, 0.28));
+}
 .art-card:hover .art-frame { transform: translateY(-5px); }
-.art-card h3 { font-size: 1.2rem; margin: 0; line-height: 1.4; }
-.art-card .meta { color: var(--muted); font-size: 0.92rem; }
+.art-card-text { display: grid; gap: 0.15rem; }
+.art-card h3 {
+  font-size: 1.15rem; margin: 0; line-height: 1.45;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.art-card .meta {
+  color: var(--muted); font-size: 0.9rem; line-height: 1.6;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 560px) {
+  .art-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem; }
+  .art-frame { padding: 9px; box-shadow: inset 0 0 0 5px var(--surface), var(--shadow); }
+  .art-card h3 { font-size: 1.02rem; }
+  .art-card .meta { font-size: 0.82rem; }
+}
 .art-more { text-align: center; margin: -2rem 0 3rem; }
 
 .art-hero { padding: 2.5rem 0 1rem; }

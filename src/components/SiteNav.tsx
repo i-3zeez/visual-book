@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
+import { SECTIONS } from "@/lib/sections";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
@@ -78,6 +79,29 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
+        {SECTIONS.map((sec) => (
+          <div key={sec.id} className="nav-group" data-open={open === sec.id || undefined}>
+            <button
+              type="button"
+              className="nav-trigger"
+              aria-expanded={open === sec.id}
+              aria-controls={`${uid}-${sec.id}`}
+              data-active={sec.links.some((l) => pathname === l.href || pathname.startsWith(`${l.href}/`)) || undefined}
+              onClick={() => setOpen((o) => (o === sec.id ? null : sec.id))}
+            >
+              {sec.short}
+              <ChevronDownIcon className="nav-chev" />
+            </button>
+            <div className="nav-menu" id={`${uid}-${sec.id}`} inert={open !== sec.id}>
+              {sec.links.map((l) => (
+                <Link key={l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined} onClick={closeAll}>
+                  <span className="nav-menu-name">{l.name}</span>
+                  <span className="nav-menu-desc">{l.desc}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ))}
       </nav>
 
       <div className="nav-mobile" ref={sheetRef}>
@@ -120,6 +144,22 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
+            {SECTIONS.map((sec) => (
+              <div key={sec.id} className="nav-sheet-group" data-open={open === sec.id || undefined}>
+                <button type="button" className="nav-sheet-item" aria-expanded={open === sec.id}
+                  onClick={() => setOpen((o) => (o === sec.id ? null : sec.id))}>
+                  {sec.short}
+                  <ChevronDownIcon className="nav-chev" />
+                </button>
+                <div className="nav-sheet-subs" inert={open !== sec.id}>
+                  <div>
+                    {sec.links.map((l) => (
+                      <Link key={l.href} href={l.href} onClick={closeAll} aria-current={pathname === l.href ? "page" : undefined}>{l.name}</Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
           </nav>
         </div>
       </div>

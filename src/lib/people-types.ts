@@ -87,7 +87,7 @@ export type RelationType =
   | "friend"        // صداقة (متماثلة)
   | "rival"         // خصومة أو منافسة (متماثلة)
   | "collaborated"  // تعاون (متماثلة)
-  | "met"           // لقاء موثّق (متماثلة)
+  | "met"           // لقاء أو مراسلة موثّقة (متماثلة)
   | "family";       // قرابة (متماثلة)؛ اكتب طبيعتها في note
 
 export interface Relation {
@@ -146,6 +146,17 @@ export interface Person {
   /** شروحات أدبية لأبيات أو مقاطع من أعماله */
   commentaries?: { text: string; work?: string; explanation: string }[];
   relations?: Relation[];
+  /** أعمال لآخرين استُلهمت منه: لوحات، أوبرات، مقطوعات (by اسم صاحبها، bySlug إن كان له ملف) */
+  inspiredWorks?: {
+    title: string;
+    by: string;
+    bySlug?: string;
+    year?: number;
+    kind?: string;
+    note?: string;
+    ref?: ContentRef;
+    image?: { commons: string; alt: string };
+  }[];
   /** أحداث أخرى بتاريخ (صدور كتاب، عرض أول...) لـ«في مثل هذا اليوم» والأطلس الزمني */
   events?: { date: string; title: string; kind?: "publication" | "premiere" | "exhibition" | "other" }[];
   sources: Source[];
@@ -190,7 +201,7 @@ const LABELS: Record<RelationType, [out: string, inn: string]> = {
   friend: ["صديق", "صديق"],
   rival: ["خصومة", "خصومة"],
   collaborated: ["تعاون", "تعاون"],
-  met: ["التقى", "التقى"],
+  met: ["تواصل مع", "تواصل مع"],
   family: ["قرابة", "قرابة"],
 };
 

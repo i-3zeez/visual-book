@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
+import { SECTIONS } from "@/lib/sections";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
@@ -44,6 +45,9 @@ export function SiteFooter() {
           <Link href="/">المكتبة</Link>
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
+          ))}
+          {SECTIONS.flatMap((sec) => sec.links).map((l) => (
+            <Link key={l.href} href={l.href}>{l.name}</Link>
           ))}
         </nav>
       </div>

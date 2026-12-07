@@ -1,0 +1,55 @@
+{
+  "slug": "orwell",
+  "name": "جورج أورويل",
+  "fullName": "إريك آرثر بلير",
+  "nameLatin": "George Orwell",
+  "epithet": "صاحب «مزرعة الحيوان» و«1984»",
+  "fields": ["literature"],
+  "roles": ["روائي", "كاتب مقالة", "صحفي"],
+  "country": "GB",
+  "countries": ["IN", "MM", "ES", "FR"],
+  "era": "القرن العشرون",
+  "born": { "year": 1903, "date": "1903-06-25", "place": { "name": "موتيهاري", "country": "IN", "lat": 26.65, "lon": 84.92 } },
+  "died": { "year": 1950, "date": "1950-01-21", "place": { "name": "لندن", "country": "GB", "lat": 51.51, "lon": -0.13 } },
+  "summary": "كاتب إنجليزي صاغ في «مزرعة الحيوان» حكاية رمزية عن السلطة حين تفسد، وكتب بنثر واضح صار مثالاً للكتابة الصادقة.",
+  "bio": {
+    "early": [
+      "وُلد إريك بلير في الهند حيث كان أبوه موظفاً في الإدارة البريطانية، ونُقل رضيعاً إلى إنجلترا. درس في مدرسة إيتون بمنحة، ولم يكمل إلى الجامعة."
+    ],
+    "life": [
+      "خدم في شرطة الإمبراطورية في بورما خمس سنين، فكره الاستعمار واستقال. ثم عاش الفقر عمداً في باريس ولندن وكتب عنه، واتخذ اسم «جورج أورويل».",
+      "قاتل في الحرب الأهلية الإسبانية وأصيب برصاصة في حنجرته، فرأى بعينه كيف تتحوّل الشعارات إلى أدوات قمع. فكتب «مزرعة الحيوان» سنة 1945 ثم «1984» سنة 1949."
+    ],
+    "death": [
+      "أنهكه السلّ وهو يكتب «1984» على جزيرة نائية في اسكتلندا، وتوفي في مستشفى في لندن في يناير 1950 عن ستة وأربعين عاماً."
+    ],
+    "distinction": [
+      "الوضوح: كان يرى أن النثر الجيد كزجاج النافذة، يُرى ما وراءه.",
+      "الحكاية الرمزية: قصة حيوانات بسيطة تحمل نقداً عميقاً للاستبداد.",
+      "الصدق: كتب عمّا عاشه بنفسه من فقر وحرب."
+    ]
+  },
+  "works": [
+    { "title": "متشرّداً في باريس ولندن", "titleOriginal": "Down and Out in Paris and London", "year": 1933, "kind": "سيرة" },
+    { "title": "تحية إلى كتالونيا", "titleOriginal": "Homage to Catalonia", "year": 1938, "kind": "سيرة" },
+    { "title": "مزرعة الحيوان", "titleOriginal": "Animal Farm", "year": 1945, "kind": "رواية رمزية", "ref": { "type": "book", "slug": "animal-farm" } },
+    { "title": "السياسة واللغة الإنجليزية", "titleOriginal": "Politics and the English Language", "year": 1946, "kind": "مقالة" },
+    { "title": "1984", "titleOriginal": "Nineteen Eighty-Four", "year": 1949, "kind": "رواية" }
+  ],
+  "relations": [
+    {
+      "to": "tolstoy",
+      "type": "wrote-about",
+      "note": "كتب أورويل مقالته «لير وتولستوي والمهرّج» سنة 1947 ردّاً على نقد تولستوي لشكسبير.",
+      "source": { "name": "Wikipedia — Lear, Tolstoy and the Fool", "url": "https://en.wikipedia.org/wiki/Lear,_Tolstoy_and_the_Fool" }
+    }
+  ],
+  "events": [
+    { "date": "1945-08-17", "title": "صدور «مزرعة الحيوان» في لندن", "kind": "publication" },
+    { "date": "1949-06-08", "title": "صدور رواية «1984»", "kind": "publication" }
+  ],
+  "sources": [
+    { "name": "Encyclopaedia Britannica — George Orwell", "url": "https://www.britannica.com/biography/George-Orwell" },
+    { "name": "Wikipedia — George Orwell", "url": "https://en.wikipedia.org/wiki/George_Orwell" }
+  ]
+}

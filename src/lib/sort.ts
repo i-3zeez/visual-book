@@ -1,0 +1,66 @@
+/**
+ * ترتيب أعمال الرفوف: حسب الأقدمية أو المصنّف أو الكاتب.
+ * يعمل في المتصفّح والخادم معاً، والاختيار يُحفظ على جهاز القارئ (preferences.ts → useShelfSort).
+ */
+
+export type ShelfSort = "default" | "oldest" | "category" | "author";
+
+export const SHELF_SORTS: { id: ShelfSort; label: string; hint: string }[] = [
+  { id: "default", label: "المقترَح", hint: "ترتيب المكتبة المقترَح" },
+  { id: "oldest", label: "الأقدمية", hint: "الأقدم زمناً أولاً" },
+  { id: "category", label: "المصنّف", hint: "حسب نوع العمل" },
+  { id: "author", label: "الكاتب", hint: "حسب اسم الكاتب أبجدياً" },
+];
+
+export const isShelfSort = (v: unknown): v is ShelfSort => SHELF_SORTS.some((s) => s.id === v);
+
+/** مفاتيح الترتيب لكل عمل. year رقم للمقارنة فقط (سنة ميلادية، أو وقت النشر لمشاركات الزوّار) */
+export interface SortKeys {
+  year?: number;
+  category?: string;
+  author?: string;
+  title?: string;
+}
+
+/** إزالة التشكيل والتطويل وتوحيد صور الألف والتاء المربوطة والياء، ليُرتَّب «أبو» مع «ابو» */
+function normalize(s = "") {
+  return s
+    .replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, "")
+    .replace(/[أإآٱ]/g, "ا")
+    .replace(/ى/g, "ي")
+    .replace(/ة/g, "ه")
+    .trim();
+}
+
+const collator = new Intl.Collator("ar", { sensitivity: "base", numeric: true, ignorePunctuation: true });
+
+/** يقارن نصّين بالترتيب الأبجدي العربي؛ الفارغ يأتي آخراً */
+function compareText(a?: string, b?: string) {
+  const x = normalize(a), y = normalize(b);
+  if (!x || !y) return x ? -1 : y ? 1 : 0;
+  return collator.compare(x, y);
+}
+
+/** الأقدم أولاً؛ ما لا سنة له يأتي آخراً */
+function compareYear(a?: number, b?: number) {
+  const x = Number.isFinite(a), y = Number.isFinite(b);
+  if (!x || !y) return x ? -1 : y ? 1 : 0;
+  return a! - b!;
+}
+
+/** يرتّب نسخة من القائمة؛ الترتيب مستقرّ (يحفظ الترتيب المقترَح عند التساوي) */
+export function sortByShelf<T>(items: readonly T[], mode: ShelfSort, keys: (item: T) => SortKeys): T[] {
+  if (mode === "default") return [...items];
+  const rows = items.map((item, i) => ({ item, i, k: keys(item) }));
+  const cmp = (a: SortKeys, b: SortKeys) => {
+    switch (mode) {
+      case "oldest":
+        return compareYear(a.year, b.year) || compareText(a.title, b.title);
+      case "category":
+        return compareText(a.category, b.category) || compareYear(a.year, b.year) || compareText(a.title, b.title);
+      case "author":
+        return compareText(a.author, b.author) || compareYear(a.year, b.year) || compareText(a.title, b.title);
+    }
+  };
+  return rows.sort((a, b) => cmp(a.k, b.k) || a.i - b.i).map((r) => r.item);
+}

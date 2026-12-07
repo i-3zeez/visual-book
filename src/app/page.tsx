@@ -10,6 +10,7 @@ import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { arabicNumber } from "@/lib/text";
+import { ShelfSortBar } from "@/components/ShelfSort";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -44,6 +45,8 @@ export default async function LibraryPage() {
             </div>
           </section>
         )}
+
+        <ShelfSortBar className="sort-bar-home" />
 
         {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">

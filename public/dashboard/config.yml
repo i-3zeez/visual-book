@@ -46,7 +46,7 @@ collections:
     identifier_field: title
     summary: "{{title}} — {{author}}"
     reorder: true
-    sortable_fields: [title, author]
+    sortable_fields: [title, author, year, category]
     view_groups:
       - label: الرف
         field: shelf
@@ -67,6 +67,17 @@ collections:
       - { name: author, label: المؤلف, widget: string }
       - { name: authorDates, label: تاريخ المؤلف, hint: "مثل: ت. نحو 142هـ / 759م", widget: string, required: false }
       - { name: era, label: العصر, widget: string, required: false }
+      - name: year
+        label: سنة العمل (للترتيب حسب الأقدمية)
+        hint: "رقم ميلادي تقريبي: سنة التأليف أو أول نشر، وإن جُهلت فسنة وفاة المؤلف. مثل 750 لكليلة ودمنة، 1945 لمزرعة الحيوان."
+        widget: number
+        value_type: int
+        required: false
+      - name: category
+        label: المصنّف
+        hint: "نوع العمل كما يظهر على البطاقة ويُرتَّب به، مثل: رواية رمزية، رواية فلسفية، حكايات رمزية، معلّقات، مقالات، خواطر. اكتب الاسم نفسه للأعمال من النوع ذاته."
+        widget: string
+        required: false
       - name: shelf
         label: الرف
         widget: select

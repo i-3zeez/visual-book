@@ -3,6 +3,7 @@ import { BookCover } from "./BookCover";
 import { BookProgress } from "./BookProgress";
 import { arabicNumber } from "@/lib/text";
 import type { BookSummary } from "@/lib/types";
+import { SortedItems } from "./ShelfSort";
 
 
 export function BookCard({ book }: { book: BookSummary }) {
@@ -15,7 +16,7 @@ export function BookCard({ book }: { book: BookSummary }) {
         <h3><Link href={`/books/${book.slug}`}>{book.title}</Link></h3>
         <div className="meta">{book.author}</div>
         <div className="meta" style={{ fontSize: "0.85rem" }}>
-          {arabicNumber(book.pageCount)} {book.pageCount > 10 ? "صفحة" : "صفحات"}{book.status === "sample" ? " · نسخة تجريبية" : ""}
+          {book.category ? `${book.category} · ` : ""}{arabicNumber(book.pageCount)} {book.pageCount > 10 ? "صفحة" : "صفحات"}{book.status === "sample" ? " · نسخة تجريبية" : ""}
         </div>
       </div>
       <BookProgress slug={book.slug} pageIds={book.pageIds} />
@@ -28,7 +29,14 @@ export function ShelfGrid({ books, label, limit }: { books: BookSummary[]; label
   if (!books.length) return <div className="shelf-soon">قريباً على هذا الرفّ</div>;
   return (
     <section className="shelf" aria-label={label}>
-      {(limit ? books.slice(0, limit) : books).map((b) => <BookCard key={b.slug} book={b} />)}
+      <SortedItems
+        limit={limit}
+        items={books.map((b) => ({
+          id: b.slug,
+          keys: { year: b.year, category: b.category, author: b.author, title: b.title },
+          node: <BookCard book={b} />,
+        }))}
+      />
       {!limit && <div className="book-placeholder" aria-hidden>أعمال جديدة قريباً</div>}
     </section>
   );

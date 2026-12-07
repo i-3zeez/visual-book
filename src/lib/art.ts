@@ -34,7 +34,7 @@ export interface Artwork {
   tags?: string[];
 }
 
-export type ArtworkSummary = Pick<Artwork, "slug" | "title" | "artist" | "date" | "year" | "image" | "summary" | "location">;
+export type ArtworkSummary = Pick<Artwork, "slug" | "title" | "artist" | "date" | "year" | "image" | "summary" | "location" | "movement">;
 
 const ART_DIR = path.join(process.cwd(), "content", "art");
 

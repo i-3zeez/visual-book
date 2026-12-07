@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfBrowser, SubShelfContent, SubShelfNav } from "@/components/SubShelf";
 import { SHELVES, getSubShelf, type ShelfDef } from "@/lib/shelves";
+import { ShelfSortBar } from "@/components/ShelfSort";
 
 type Props = { params: Promise<{ shelf: string; sub: string }> };
 
@@ -36,6 +37,7 @@ export default async function SubShelfPage({ params }: Props) {
         </section>
         <ShelfBrowser current={shelf.id} currentSub={sub.id}>
         <SubShelfNav shelf={shelf} current={sub.id} />
+        <ShelfSortBar />
         <SubShelfContent shelf={shelf} sub={sub} />
         </ShelfBrowser>
       </main>

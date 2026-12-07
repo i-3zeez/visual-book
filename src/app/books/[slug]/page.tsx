@@ -6,6 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
 import { arabicNumber } from "@/lib/text";
+import { BookReviews } from "@/components/BookReviews";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -87,6 +88,8 @@ export default async function BookPage({ params }: Props) {
             </div>
           </section>
         ) : null}
+
+        <BookReviews slug={slug} />
 
         <section className="section">
           <h2>المصدر والترخيص</h2>

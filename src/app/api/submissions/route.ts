@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import {
   clean, createSubmission, listSubmissions, newId, rateLimited, sniffImage, toPublic,
 } from "@/lib/submissions";
-import { ANONYMOUS, LIMITS, type Submission, type SubmissionKind } from "@/lib/submission-types";
+import { ANONYMOUS, LIMITS, isSubmissionKind, type Submission, type SubmissionKind } from "@/lib/submission-types";
 import { clientIp, requestHost } from "@/lib/request-host";
 
 export const dynamic = "force-dynamic";
@@ -12,7 +12,7 @@ const fail = (message: string, status = 400) => NextResponse.json({ ok: false, m
 /** المشاركات المعتمدة فقط، للعرض على الرفوف */
 export async function GET(req: NextRequest) {
   const k = req.nextUrl.searchParams.get("kind");
-  const kind: SubmissionKind | undefined = k === "art" || k === "reflection" ? k : undefined;
+  const kind: SubmissionKind | undefined = isSubmissionKind(k) ? k : undefined;
   try {
     const items = (await listSubmissions("approved", requestHost(req.headers), kind)).map(toPublic);
     return NextResponse.json({ items }, {
@@ -28,7 +28,7 @@ export async function GET(req: NextRequest) {
   }
 }
 
-/** استقبال خاطرة أو رسمة جديدة؛ تُحفظ قيد المراجعة */
+/** استقبال خاطرة أو قصيدة أو رسمة جديدة؛ تُحفظ قيد المراجعة */
 export async function POST(req: NextRequest) {
   let form: FormData;
   try {
@@ -41,7 +41,7 @@ export async function POST(req: NextRequest) {
   if (clean(form.get("website"), 200)) return NextResponse.json({ ok: true });
 
   const kind = form.get("kind");
-  if (kind !== "reflection" && kind !== "art") return fail("نوع المشاركة غير معروف.");
+  if (!isSubmissionKind(kind)) return fail("نوع المشاركة غير معروف.");
   if (form.get("consent") !== "yes") return fail("يلزم الإقرار بأن العمل من إبداعك وبالموافقة على نشره بعد المراجعة.");
 
   const host = requestHost(req.headers);
@@ -55,11 +55,16 @@ export async function POST(req: NextRequest) {
   };
 
   let image: ArrayBuffer | null = null;
-  if (kind === "reflection") {
+  if (kind === "reflection" || kind === "poem") {
+    const what = kind === "poem" ? "القصيدة" : "الخاطرة";
     const text = clean(form.get("text"), LIMITS.text + 1, true);
-    if (text.length < LIMITS.textMin) return fail("الخاطرة قصيرة جداً.");
-    if (text.length > LIMITS.text) return fail("الخاطرة أطول من الحدّ المسموح.");
+    if (text.length < LIMITS.textMin) return fail(`${what} قصيرة جداً.`);
+    if (text.length > LIMITS.text) return fail(`${what} أطول من الحدّ المسموح.`);
     base.text = text;
+    if (kind === "poem") {
+      base.style = clean(form.get("style"), LIMITS.style) || undefined;
+      base.occasion = clean(form.get("occasion"), LIMITS.occasion) || undefined;
+    }
   } else {
     const file = form.get("image");
     if (!(file instanceof Blob) || file.size === 0) return fail("اختر صورة الرسمة.");

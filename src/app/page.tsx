@@ -4,7 +4,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
-import { SHELVES } from "@/lib/shelves";
+import { SHELVES, subHref } from "@/lib/shelves";
 import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
@@ -49,11 +49,16 @@ export default async function LibraryPage() {
             <div className="shelf-head">
               <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
               <p>{s.description}</p>
+              {"subs" in s && (
+                <nav className="shelf-subs" aria-label={`أقسام ${s.name}`}>
+                  {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
+                </nav>
+              )}
             </div>
             {s.id === "art" && artworks.length ? (
               <>
                 <ArtGallery artworks={artworks} label={s.name} limit={8} />
-                <div className="art-more"><Link href="/shelves/art" className="btn">كل اللوحات ({arabicNumber(artworks.length)})</Link></div>
+                <div className="art-more"><Link href={subHref("art", "world")} className="btn">كل اللوحات ({arabicNumber(artworks.length)})</Link></div>
               </>
             ) : (
               <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} />

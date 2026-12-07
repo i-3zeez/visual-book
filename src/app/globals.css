@@ -580,12 +580,105 @@ button { font: inherit; color: inherit; }
 /* الترويسة: روابط الرفوف بجانب زر السمة */
 .header-end { display: flex; align-items: center; gap: 0.5rem; }
 .site-nav { display: flex; gap: 0.15rem; }
-.site-nav a {
+.site-nav > a, .nav-trigger {
   padding: 0.3rem 0.85rem; border-radius: 999px; color: var(--ink-soft); font-size: 1rem;
   transition: color 0.25s, background 0.25s;
 }
-.site-nav a:hover { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.site-nav > a:hover, .nav-trigger:hover, .nav-group[data-open] .nav-trigger { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.site-nav > a[data-active], .nav-trigger[data-active] { color: var(--accent); }
 @media (max-width: 720px) { .site-nav { display: none; } }
+
+/* ——— القائمة المنسدلة للرفوف الفرعية ——— */
+.nav-group { position: relative; }
+.nav-trigger {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  font: inherit; font-size: 1rem; border: 0; background: transparent; cursor: pointer;
+}
+.nav-chev { width: 15px; height: 15px; opacity: 0.7; transition: transform 0.35s var(--ease); }
+[data-open] > .nav-trigger .nav-chev, [data-open] > .nav-sheet-item .nav-chev { transform: rotate(180deg); }
+.nav-menu {
+  position: absolute; top: calc(100% + 0.7rem); left: 50%; z-index: 40;
+  min-width: 15.5rem; padding: 0.45rem;
+  display: grid; gap: 0.15rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 2px solid var(--gold, var(--accent));
+  opacity: 0; visibility: hidden; transform: translate(-50%, -6px) scale(0.98); transform-origin: top center;
+  transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s;
+}
+.nav-menu::before {
+  /* سهم صغير يصل القائمة بزرّها */
+  content: ""; position: absolute; top: -7px; left: 50%; width: 12px; height: 12px;
+  background: var(--gold, var(--accent)); transform: translateX(-50%) rotate(45deg); border-radius: 2px; z-index: -1;
+}
+.nav-group[data-open] .nav-menu {
+  opacity: 1; visibility: visible; transform: translate(-50%, 0) scale(1);
+  transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s;
+}
+.nav-menu a {
+  display: grid; gap: 0.05rem; padding: 0.6rem 0.9rem; border-radius: var(--radius-sm);
+  color: var(--ink); transition: background 0.2s, color 0.2s;
+}
+.nav-menu-name { font-size: 1.08rem; }
+.nav-menu-desc { font-size: 0.82rem; color: var(--muted); }
+.nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); }
+.nav-menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+
+/* الجوال: زرّ ☰ ولوح ينسدل تحت الترويسة، وفيه تنفتح الفروع باللمس */
+.nav-mobile { display: none; }
+@media (max-width: 720px) { .nav-mobile { display: block; } }
+.nav-burger svg { width: 24px; height: 24px; }
+.nav-sheet {
+  position: absolute; top: 100%; left: 0; right: 0; z-index: 40;
+  background: var(--surface); border-bottom: 1px solid var(--line);
+  border-top: 2px solid var(--gold, var(--accent));
+  box-shadow: 0 24px 40px -24px rgba(28, 23, 18, 0.45);
+  max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain;
+  opacity: 0; visibility: hidden; transform: translateY(-8px);
+  transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s;
+}
+.nav-sheet[data-open] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s; }
+.nav-sheet > nav { display: grid; padding: 0.5rem 1rem 1rem; }
+.nav-sheet-item {
+  display: flex; align-items: center; justify-content: space-between; width: 100%;
+  padding: 0.9rem 0.4rem; min-height: 52px; font: inherit; font-size: 1.15rem; color: var(--ink);
+  background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; text-align: start;
+}
+.nav-sheet-item .nav-chev { width: 18px; height: 18px; }
+.nav-sheet-group[data-open] > .nav-sheet-item { color: var(--accent); }
+/* انفتاح الفروع بارتفاع متدرّج (grid 0fr → 1fr) */
+.nav-sheet-subs { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease); }
+.nav-sheet-subs > div { overflow: hidden; display: grid; }
+.nav-sheet-group[data-open] .nav-sheet-subs { grid-template-rows: 1fr; }
+.nav-sheet-subs a {
+  padding: 0.75rem 1.2rem; min-height: 46px; display: flex; align-items: center; gap: 0.6rem;
+  color: var(--ink-soft); font-size: 1.05rem; border-bottom: 1px dashed var(--line);
+}
+.nav-sheet-subs a::before { content: "✦"; color: var(--gold, var(--accent)); font-size: 0.7em; }
+.nav-sheet-subs a[aria-current="page"] { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) {
+  .nav-menu, .nav-sheet, .nav-sheet-subs, .nav-chev { transition: none !important; }
+}
+
+/* ——— أزرار الرفوف الفرعية أعلى صفحة الرفّ ——— */
+.subshelf-nav { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: -1rem auto 2.4rem; }
+.subshelf-nav a {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.5rem 1.3rem; border-radius: 999px; border: 1px solid var(--line);
+  color: var(--ink-soft); font-size: 1.05rem; transition: border-color 0.25s, background 0.25s, color 0.25s;
+}
+.subshelf-nav a::before { content: "✦"; font-size: 0.65em; color: var(--gold, var(--accent)); }
+.subshelf-nav a:hover { border-color: var(--accent); color: var(--accent); }
+.subshelf-nav a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.subshelf-nav a[aria-current="page"]::before { color: inherit; }
+.subshelf-block { padding-top: 0.5rem; }
+.subshelf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.4rem 1.2rem; margin: 0 0 1rem; }
+.subshelf-head h2 { margin: 0; font-family: var(--font-display); font-weight: 400; color: var(--accent); }
+.subshelf-head a.more { color: var(--muted); font-size: 0.95rem; }
+.subshelf-head a.more:hover { color: var(--accent); }
+.shelf-subs { display: flex; gap: 0.5rem; flex-wrap: wrap; flex-basis: 100%; }
+.shelf-subs a { font-size: 0.92rem; color: var(--muted); padding: 0.15rem 0.75rem; border: 1px solid var(--line); border-radius: 999px; }
+.shelf-subs a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* الواجهة: زخرفة خفيفة خلف العنوان */
 .hero { position: relative; isolation: isolate; padding: 4rem 0 2rem; }
@@ -828,3 +921,6 @@ html, body { overflow-x: clip; }
   .art-frame::after, .vs-note-card a::after,
   .book-card:is([data-shelf="poetry"], [data-shelf="reflections"]) .book-cover::before { display: none; }
 }
+
+.hero .hero-parent { display: inline-block; margin: 0 0 0.2rem; font-size: clamp(1.05rem, 2.2vw, 1.3rem); }
+.hero .hero-parent:hover { text-decoration: underline; text-underline-offset: 6px; }

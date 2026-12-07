@@ -3,11 +3,35 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { LIMITS, type SubmissionKind } from "@/lib/submission-types";
+import { visitorShelf } from "@/lib/shelves";
+import { Poem } from "./Poem";
 
 const STYLES = [
   "قلم رصاص", "فحم", "حبر", "ألوان مائية", "ألوان زيتية", "أكريليك", "ألوان خشبية", "باستيل",
   "خط عربي", "زخرفة إسلامية", "رسم رقمي", "كولاج", "مختلط",
 ];
+
+const POEM_TYPES = ["فصيح عمودي", "تفعيلة", "نبطي", "قصيدة نثر", "مختلط"];
+
+/** عبارات النموذج لكل نوع */
+const COPY = {
+  reflection: {
+    thanks: "وصلتنا خاطرتك", again: "اكتب خاطرة أخرى", send: "أرسل الخاطرة",
+    titleLabel: "عنوان الخاطرة", titlePh: "مثلاً: رسالة إلى المطر", nameLabel: "اسم الكاتب أو لقبه",
+    textLabel: "الخاطرة", textPh: "اكتب ما يجول في خاطرك…", own: "هذه الخاطرة من كتابتي",
+  },
+  poem: {
+    thanks: "وصلتنا قصيدتك", again: "شارك قصيدة أخرى", send: "أرسل القصيدة",
+    titleLabel: "عنوان القصيدة", titlePh: "مثلاً: حنين إلى نجد", nameLabel: "اسم الشاعر أو لقبه",
+    textLabel: "القصيدة", textPh: "اكتب كل بيت في سطر، وافصل بين الشطرين بثلاث نجمات ***\nمثال:\nصدر البيت الأول *** عجز البيت الأول\nصدر البيت الثاني *** عجز البيت الثاني",
+    own: "هذه القصيدة من نظمي",
+  },
+  art: {
+    thanks: "وصلتنا رسمتك", again: "شارك رسمة أخرى", send: "أرسل الرسمة",
+    titleLabel: "عنوان الرسمة", titlePh: "مثلاً: نخلة عند الغروب", nameLabel: "اسم الرسّام أو لقبه",
+    textLabel: "", textPh: "", own: "هذه الرسمة من عملي",
+  },
+} as const;
 
 type Prepared = { blob: Blob; width: number; height: number; url: string };
 
@@ -47,7 +71,10 @@ function Count({ value, max }: { value: string; max: number }) {
 
 export function SubmitForm({ kind }: { kind: SubmissionKind }) {
   const isArt = kind === "art";
-  const shelfHref = isArt ? "/shelves/art" : "/shelves/reflections";
+  const isPoem = kind === "poem";
+  const c = COPY[kind];
+  const shelf = visitorShelf(kind);
+  const shelfHref = shelf.href;
   const [text, setText] = useState("");
   const [about, setAbout] = useState("");
   const [img, setImg] = useState<Prepared | null>(null);
@@ -110,12 +137,12 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
     return (
       <div className="vs-thanks" role="status">
         <div className="vs-star" aria-hidden>✦</div>
-        <h2>{isArt ? "وصلتنا رسمتك" : "وصلتنا خاطرتك"}، شكراً لك</h2>
-        <p>ستظهر على {isArt ? "رفّ الرسم" : "رفّ الخواطر"} بعد مراجعتها، وعادةً لا يطول ذلك.</p>
+        <h2>{c.thanks}، شكراً لك</h2>
+        <p>ستظهر على رفّ «{shelf.name}» بعد مراجعتها، وعادةً لا يطول ذلك.</p>
         <div className="vs-actions">
           <Link className="btn btn-primary" href={shelfHref}>العودة إلى الرفّ</Link>
           <button className="btn" type="button" onClick={() => { setState("idle"); setText(""); setAbout(""); setImg(null); }}>
-            {isArt ? "شارك رسمة أخرى" : "اكتب خاطرة أخرى"}
+            {c.again}
           </button>
         </div>
       </div>
@@ -153,29 +180,56 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
 
       <div className="vs-row">
         <label className="vs-field">
-          <span className="vs-label">{isArt ? "عنوان الرسمة" : "عنوان الخاطرة"} <i>اختياري</i></span>
-          <input name="title" maxLength={LIMITS.title} placeholder={isArt ? "مثلاً: نخلة عند الغروب" : "مثلاً: رسالة إلى المطر"} />
+          <span className="vs-label">{c.titleLabel} <i>اختياري</i></span>
+          <input name="title" maxLength={LIMITS.title} placeholder={c.titlePh} />
         </label>
         <label className="vs-field">
-          <span className="vs-label">{isArt ? "اسم الرسّام أو لقبه" : "اسم الكاتب أو لقبه"} <i>اختياري</i></span>
+          <span className="vs-label">{c.nameLabel} <i>اختياري</i></span>
           <input name="name" maxLength={LIMITS.name} placeholder="يظهر كما تكتبه، أو «زائر من مرقوم»" autoComplete="nickname" />
         </label>
       </div>
 
       {!isArt && (
         <label className="vs-field">
-          <span className="vs-label">الخاطرة <b className="req">مطلوبة</b><Count value={text} max={LIMITS.text} /></span>
+          <span className="vs-label">{c.textLabel} <b className="req">مطلوبة</b><Count value={text} max={LIMITS.text} /></span>
           <textarea
             name="text"
             required
             minLength={LIMITS.textMin}
             maxLength={LIMITS.text}
-            rows={12}
+            rows={isPoem ? 14 : 12}
             value={text}
             onChange={(e) => setText(e.target.value)}
-            placeholder="اكتب ما يجول في خاطرك…"
+            placeholder={c.textPh}
+            className={isPoem ? "vs-poem-input" : undefined}
+            dir="rtl"
           />
+          {isPoem && <small className="vs-hint">كل بيت في سطر، وبين الشطرين *** (أو اكتب كل شطر في سطر). اترك سطراً فارغاً بين المقاطع.</small>}
         </label>
+      )}
+
+      {isPoem && text.trim().length >= LIMITS.textMin && (
+        <div className="vs-field">
+          <span className="vs-label">هكذا ستظهر قصيدتك</span>
+          <div className="vs-poem-preview"><Poem text={text} /></div>
+        </div>
+      )}
+
+      {isPoem && (
+        <fieldset className="vs-optional">
+          <legend>عن القصيدة <i>اختياري</i></legend>
+          <div className="vs-row">
+            <label className="vs-field">
+              <span className="vs-label">نوع القصيدة</span>
+              <input name="style" list="vs-poem-types" maxLength={LIMITS.style} placeholder="اختر أو اكتب: فصيح، نبطي…" />
+              <datalist id="vs-poem-types">{POEM_TYPES.map((s) => <option key={s} value={s} />)}</datalist>
+            </label>
+            <label className="vs-field">
+              <span className="vs-label">مناسبة القصيدة</span>
+              <input name="occasion" maxLength={LIMITS.occasion} placeholder="مثلاً: رثاء، غزل، اليوم الوطني…" />
+            </label>
+          </div>
+        </fieldset>
       )}
 
       {isArt && (
@@ -207,7 +261,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       <label className="vs-consent">
         <input type="checkbox" name="consent" value="yes" required />
         <span>
-          أقرّ بأن {isArt ? "هذه الرسمة من عملي" : "هذه الخاطرة من كتابتي"}، وأوافق على نشرها في منصّة مرقوم بعد مراجعتها.
+          أقرّ بأن {c.own}، وأوافق على نشرها في منصّة مرقوم بعد مراجعتها.
         </span>
       </label>
 
@@ -215,7 +269,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
 
       <div className="vs-actions">
         <button className="btn btn-primary vs-submit" type="submit" disabled={state === "sending" || preparing}>
-          {state === "sending" ? "نرسل…" : isArt ? "أرسل الرسمة" : "أرسل الخاطرة"}
+          {state === "sending" ? "نرسل…" : c.send}
         </button>
         <Link className="btn" href={shelfHref}>إلغاء</Link>
       </div>

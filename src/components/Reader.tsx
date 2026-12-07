@@ -10,6 +10,7 @@ import { PageText } from "./PageText";
 import { SettingsSheet, rateLabel } from "./SettingsSheet";
 import { BookIcon, ImageIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon, SettingsIcon, SoundIcon } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
+import { MusicToggle } from "./BackgroundMusic";
 
 export interface ReaderProps {
   slug: string;
@@ -268,6 +269,7 @@ export function Reader({ slug, bookTitle, author, page, pageId, index, total, pr
             aria-label={prefs.showImages ? "إخفاء اللوحات" : "إظهار اللوحات"} title="اللوحات"><ImageIcon /></button>
           <button className="icon-btn hide-sm" aria-pressed={prefs.audioEnabled} onClick={() => update({ audioEnabled: !prefs.audioEnabled })}
             aria-label={prefs.audioEnabled ? "تعطيل الصوت" : "تفعيل الصوت"} title="الصوت"><SoundIcon /></button>
+          <MusicToggle />
           <ThemeToggle />
           <button className="icon-btn" onClick={() => setSettingsOpen(true)} aria-label="إعدادات القراءة" title="الإعدادات"><SettingsIcon /></button>
         </div>

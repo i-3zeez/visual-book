@@ -108,8 +108,8 @@ export default async function ArtworkPage({ params }: Props) {
         </div>
 
         <nav className="art-nav" aria-label="لوحات أخرى">
-          {prev && <Link href={`/art/${prev.slug}`}><small>الأقدم</small>{prev.title}</Link>}
-          {next && <Link href={`/art/${next.slug}`} className="next"><small>الأحدث</small>{next.title}</Link>}
+          {prev && <Link href={`/art/${prev.slug}`}><small>الرسمة السابقة</small><span className="art-nav-name">{prev.title}</span></Link>}
+          {next && <Link href={`/art/${next.slug}`} className="next"><small>الرسمة التالية</small><span className="art-nav-name">{next.title}</span></Link>}
         </nav>
       </main>
       <SiteFooter />

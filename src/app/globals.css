@@ -787,3 +787,11 @@ html, body { overflow-x: clip; }
   .book-card:hover .book-cover { transform: none !important; }
   .book-card > a:first-child::after { transition: none; }
 }
+
+/* ——— زر الموسيقى الخلفية ——— */
+.icon-btn.music-toggle[aria-pressed] { border-color: transparent; color: inherit; }
+.icon-btn.music-toggle[data-state="on"] { color: var(--accent); }
+.icon-btn.music-toggle[data-state="off"] { opacity: 0.6; }
+.icon-btn.music-toggle[data-state="on"] svg { animation: music-sway 3.2s ease-in-out infinite; transform-origin: 50% 80%; }
+@keyframes music-sway { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-5deg); } }
+@media (prefers-reduced-motion: reduce) { .icon-btn.music-toggle svg { animation: none !important; } }

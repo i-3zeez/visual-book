@@ -46,7 +46,10 @@ export interface Book {
   accentColor?: string;
   tags?: string[];
   source: BookSource;
-  status?: "sample" | "published";
+  /** hidden: مخفيّ عن الرفوف (مسودّة) لكنه يُبنى ويمكن فتحه برابطه */
+  status?: "sample" | "published" | "hidden";
+  /** رقم اختياري لترتيب الأعمال على الرف (الأصغر أولاً)؛ بدونه تُرتّب أبجدياً */
+  order?: number;
   /** القسم الذي يظهر فيه العمل (رفّ الكتب، الشعر، الخواطر، الرسم). الافتراضي "books" */
   shelf?: ShelfId;
   pageCount: number;
@@ -82,6 +85,8 @@ export type WordTiming = [from: number, to: number, start: number, end: number];
 
 export interface Page {
   schemaVersion: number;
+  /** معرّف الكتاب (اسم مجلده)؛ تستخدمه لوحة التحكم لتجميع الصفحات وتسمية ملفاتها */
+  book?: string;
   number: number;
   chapter?: string;
   /** شكل النص: نثر (الافتراضي) أو شعر عمودي؛ في الشعر كل بيت فقرة، وشطراه مفصولان بسطر جديد واحد */
@@ -102,7 +107,7 @@ export interface Page {
     prompt?: string;
     motion?: { from: MotionPoint; to: MotionPoint; origin?: string };
   };
-  audio?: { src: string; duration: number; status?: AssetStatus };
+  audio?: { src: string; duration?: number; status?: AssetStatus };
   narration?: {
     pronunciations?: { word: string; spoken: string; reason?: string }[];
     /** النص المشكول المستخدم في الإلقاء، عنصر لكل كلمة معروضة (قد يكون فارغاً أو أكثر من كلمة عند التصويب) */

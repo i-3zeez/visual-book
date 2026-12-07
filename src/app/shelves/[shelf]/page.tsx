@@ -34,7 +34,9 @@ export default async function ShelfPage({ params }: Props) {
           <p>{shelf.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <div className="with-side">
         <ShelfNav current={shelf.id} />
+        <div className="side-main">
         {shelf.id === "art" ? (
           <>
             {books.length > 0 && <ShelfGrid books={books} label={shelf.name} />}
@@ -48,6 +50,8 @@ export default async function ShelfPage({ params }: Props) {
         )}
         {shelf.id === "reflections" && <VisitorWall kind="reflection" />}
         {shelf.id === "art" && <VisitorWall kind="art" />}
+        </div>
+        </div>
       </main>
       <SiteFooter />
     </>

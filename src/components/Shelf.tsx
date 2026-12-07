@@ -2,19 +2,40 @@ import Link from "next/link";
 import { BookCover } from "./BookCover";
 import { BookProgress } from "./BookProgress";
 import { arabicNumber } from "@/lib/text";
-import { SHELVES, type ShelfId } from "@/lib/shelves";
+import { SHELVES } from "@/lib/shelves";
 import type { BookSummary } from "@/lib/types";
 
-/** شريط التنقل بين الرفوف */
-export function ShelfNav({ current }: { current?: ShelfId }) {
-  return (
-    <nav className="shelf-nav" aria-label="أقسام المكتبة">
-      <Link href="/" aria-current={current ? undefined : "page"}>الكل</Link>
-      {SHELVES.map((s) => (
-        <Link key={s.id} href={`/shelves/${s.id}`} aria-current={current === s.id ? "page" : undefined}>
-          {s.name}
-        </Link>
+/** قائمة الرفوف الجانبية: تلتصق بجانب الصفحة وتنزل وترتفع مع التمرير.
+ *  مبنية كقائمة متداخلة (ul > li > ul) فيمكن أن يحمل أي رفّ أقساماً فرعية
+ *  عبر الحقل الاختياري children في SHELVES. */
+type NavItem = { id: string; name: string; href?: string; children?: readonly NavItem[] };
+
+export function ShelfNav({ current }: { current?: string }) {
+  const items = SHELVES as unknown as readonly NavItem[];
+  const link = (it: NavItem, href: string) => (
+    <Link href={href} aria-current={current === it.id ? "page" : undefined}>
+      <span>{it.name}</span>
+    </Link>
+  );
+  const renderItems = (list: readonly NavItem[], base: string) => (
+    <ul>
+      {list.map((it) => (
+        <li key={it.id}>
+          {link(it, it.href ?? `${base}${it.id}`)}
+          {it.children?.length ? renderItems(it.children, `/shelves/${it.id}/`) : null}
+        </li>
       ))}
+    </ul>
+  );
+  return (
+    <nav className="side-nav" aria-label="أقسام المكتبة">
+      <div className="side-nav-title">الأقسام</div>
+      <ul>
+        <li>
+          <Link href="/" aria-current={current ? undefined : "page"}><span>الكل</span></Link>
+        </li>
+      </ul>
+      {renderItems(items, "/shelves/")}
     </nav>
   );
 }

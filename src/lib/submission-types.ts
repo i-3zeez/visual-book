@@ -55,4 +55,4 @@ export const LIMITS = {
 
 export const KIND_LABEL: Record<SubmissionKind, string> = { reflection: "خاطرة", art: "رسمة", poem: "قصيدة" };
 export const isSubmissionKind = (k: unknown): k is SubmissionKind => k === "reflection" || k === "art" || k === "poem";
-export const ANONYMOUS = "زائر من مرقوم";
+export const ANONYMOUS = "زائر من مَرقوم";

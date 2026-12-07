@@ -1,4 +1,4 @@
-# لوحة تحكم مرقوم — إعدادات Sveltia CMS
+# لوحة تحكم مَرقوم — إعدادات Sveltia CMS
 # كل «حفظ» في اللوحة = commit على فرع main في GitHub، ثم يعيد Netlify نشر الموقع تلقائياً (دقيقتان تقريباً).
 # المرجع: https://sveltiacms.app/docs
 
@@ -16,7 +16,7 @@ backend:
     uploadMedia: "لوحة التحكم: رفع «{{path}}»"
     deleteMedia: "لوحة التحكم: حذف «{{path}}»"
 
-app_title: لوحة تحكم مرقوم
+app_title: لوحة تحكم مَرقوم
 site_url: https://marqom.net
 display_url: https://marqom.net
 logo:

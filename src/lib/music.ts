@@ -12,8 +12,12 @@ import { useSyncExternalStore } from "react";
  * - اختيار الكتم يُحفظ على الجهاز.
  */
 
-export const MUSIC_SRC = "/audio/marqom-theme.mp3";
-export const MUSIC_VOLUME = 0.25;
+import settings from "../../content/site/settings.json";
+
+/** تُضبط من لوحة التحكم: content/site/settings.json (المستوى من 0 إلى 100) */
+export const MUSIC_ENABLED = settings.music?.enabled !== false && !!settings.music?.src;
+export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme.mp3";
+export const MUSIC_VOLUME = Math.min(1, Math.max(0, (settings.music?.volume ?? 25) / 100));
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;
 
@@ -91,7 +95,7 @@ function waitForInteraction() {
 
 /** يُستدعى مرة واحدة من المكوّن الجذري */
 export function startMusic() {
-  if (started || typeof window === "undefined") return;
+  if (started || typeof window === "undefined" || !MUSIC_ENABLED) return;
   started = true;
 
   try { set({ muted: localStorage.getItem(MUTED_KEY) === "1" }); } catch { /* وضع خاص */ }

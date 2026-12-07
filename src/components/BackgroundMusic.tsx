@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { startMusic, toggleMusic, useMusic } from "@/lib/music";
+import { MUSIC_ENABLED, startMusic, toggleMusic, useMusic } from "@/lib/music";
 import { MusicIcon, MusicOffIcon } from "./Icons";
 
 /** يبدأ الموسيقى الخلفية مرة واحدة؛ يُركَّب في التخطيط الجذري فلا يُعاد مع التنقّل */
@@ -13,6 +13,7 @@ export function BackgroundMusic() {
 /** زر كتم الموسيقى وإعادتها */
 export function MusicToggle() {
   const { muted, playing } = useMusic();
+  if (!MUSIC_ENABLED) return null;
   return (
     <button
       type="button"

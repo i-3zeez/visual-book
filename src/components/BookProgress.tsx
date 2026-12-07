@@ -27,6 +27,7 @@ export function ReadActions({ slug, pageIds }: { slug: string; pageIds: string[]
   const firstPage = pageIds[0];
   const valid = progress && pageIds.includes(progress.pageId) ? progress : null;
   const resume = valid && (valid.pageId !== firstPage || valid.time > 0) ? valid : null;
+  if (!firstPage) return <div className="actions"><span className="badge">الصفحات قيد الإعداد</span></div>;
   return (
     <div className="actions">
       {resume ? (

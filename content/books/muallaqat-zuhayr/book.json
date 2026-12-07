@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-zuhayr",
+  "title": "معلّقة زهير بن أبي سُلمى",
+  "subtitle": "أَمِنْ أُمِّ أَوْفَى دِمْنَةٌ لَمْ تَكَلَّمِ",
+  "author": "زهير بن أبي سُلمى المُزَني",
+  "authorDates": "ت. نحو 609م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "description": "قصيدة السلم والحكمة: قالها شيخ في الثمانين يمدح سيّدين أطفآ حرب داحس والغبراء بين عبس وذبيان بأموالهما، ثم يحذّر من الحرب بأبلغ ما قيل فيها، ويختم بأبيات حكمة ما زالت تجري على الألسنة.",
+  "longDescription": [
+    "القصيدة كاملة في اثنين وستين بيتاً موزّعة على عشر لوحات: الأطلال، الظعائن، مدح السيّدين، الديات والرسالة إلى الأحلاف، رحى الحرب، حصين والأسد، الحيّ الحلال، ثم ثلاث لوحات للحكمة تبدأ بـ«سئمت تكاليف الحياة».",
+    "النص كما هو في المصدر مشكولاً بشطريه، دون اختصار أو تعديل. ما فيه من ضبط مخالف للمشهور مذكور في ملاحظات كل صفحة، ويُصوَّب في الإلقاء الصوتي فقط."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-zuhayr/cover.svg",
+    "alt": "غلاف معلّقة زهير: سلّم ذهبي يصعد نحو سماء غروب فوق سهل هادئ، وعصا شيخ في المقدمة، بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#8f9a6a",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "حكمة",
+    "البحر الطويل"
+  ],
+  "source": {
+    "name": "ويكي مصدر العربية — معلقة زهير بن أبي سلمى",
+    "url": "https://ar.wikisource.org/wiki/معلقة_زهير_بن_أبي_سلمى",
+    "retrieved": "2026-12-06",
+    "sha256": "c9f39fd05ee7f512fefa9fdbe1b58436b2217bdee0ced1e037c15ca788ebd341",
+    "license": "النص الأصلي في الملكية العامة (قيل قبل نحو أربعة عشر قرناً). نسخة ويكي مصدر منشورة بترخيص CC BY-SA 4.0 لما قد يكون فيها من جهد تحريري.",
+    "fidelityNote": "أُخذ النص من نسخة مستخرجة من ويكي مصدر ضمن مدوّنة المعلّقات في مستودع عام على GitHub (pierre-warnier/shannon-entropy)، وهي نسخة تطابق فيها معلّقة امرئ القيس المراجعة 532024 من ويكي مصدر حرفاً حرفاً. ثم طوبقت حروف الأبيات الـ62 مع نسخة مدوّنة CAMeL Treebank (جامعة نيويورك أبوظبي) فتطابقت 61 بيتاً، واختلف البيت الأخير في كلمة واحدة («وَعُدنا» / «وَعُداً») مذكورة في ملاحظاته. رقم مراجعة ويكي مصدر غير معروف لأن الموقع لا يُتاح مباشرة من بيئة العمل، والنص المستخرج محفوظ في source/wikisource-corpus.txt. لم يُغيَّر في النص المعروض إلا تطبيع المسافات."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات العربية في مدرسة الواسطي بمعالجة زيتية هادئة، أخفّ ملحمية من معلّقة امرئ القيس وأكثر وقاراً: ألوان الزيتون والطين والذهب الباهت، ضوء الصباح والغروب، ومشاهد الحرب تُرسم رمزاً (رحى، أسد من غيم) لا دماً. لوحات الحكمة تُبنى كصفحات مُذهَّبة رمزية.",
+    "promptPrefix": "13th-century Arabic manuscript painting in the manner of the Baghdad school reinterpreted as a calm oil painting, pre-Islamic Najd, olive, clay and pale-gold palette, soft morning or sunset light, restrained gold-leaf accents, thin geometric border, fine paper grain, dignified contemplative tone, no text, no cartoon, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood splatter, nudity, text, letters, watermark, modern objects, mosques, oversaturated, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية للشيخ زهير (ابن الثمانين) تُستخدم في كل ظهور، وأخرى للسيّدين هرم والحارث."
+  },
+  "characters": [
+    {
+      "id": "poet",
+      "name": "زهير بن أبي سلمى",
+      "spoken": "زُهَيْرُ بْنُ أَبِي سُلْمَى",
+      "role": "الشاعر الشيخ، راوي القصيدة",
+      "visual": "Elderly Bedouin poet about eighty, long white beard, deep-set calm eyes, weathered face, undyed beige wool cloak over a white tunic, plain white head-wrap, olive-wood staff; same in every scene"
+    },
+    {
+      "id": "harim",
+      "name": "هرم بن سنان",
+      "spoken": "هَرِمُ بْنُ سِنَان",
+      "role": "أحد السيّدين اللذين تحمّلا الديات",
+      "visual": "Dignified chief in his fifties, greying black beard, dark blue cloak with gold border"
+    },
+    {
+      "id": "harith",
+      "name": "الحارث بن عوف",
+      "spoken": "الْحَارِثُ بْنُ عَوْف",
+      "role": "السيّد الثاني",
+      "visual": "Chief in his forties, black beard, rust-red cloak, silver-hilted sword kept sheathed"
+    },
+    {
+      "id": "women",
+      "name": "الظعائن",
+      "role": "نساء القافلة في الهوادج",
+      "visual": "Unseen women inside curtained howdahs draped with patterned textiles with blood-red borders"
+    },
+    {
+      "id": "husayn",
+      "name": "حصين بن ضمضم",
+      "spoken": "حُصَيْنُ بْنُ ضَمْضَم",
+      "role": "الذي نقض الصلح بثأره",
+      "visual": "Lean armed rider with a dark head-wrap covering his face, black horse"
+    },
+    {
+      "id": "elders",
+      "name": "شيوخ الحيّ",
+      "role": "أهل الحيّ الحلال",
+      "visual": "Circle of elders in plain cloaks around a central fire"
+    }
+  ],
+  "settings": [
+    {
+      "id": "ruins",
+      "name": "حومانة الدرّاج والرقمتان",
+      "visual": "Wide gravel plain with fading encampment traces, morning"
+    },
+    {
+      "id": "caravan",
+      "name": "العلياء ووادي الرسّ",
+      "visual": "High ridge and valley with a blue spring, dawn"
+    },
+    {
+      "id": "peace",
+      "name": "مجلس الصلح",
+      "visual": "Plain between two tribal assemblies, sunset"
+    },
+    {
+      "id": "war",
+      "name": "الحرب",
+      "visual": "Symbolic scorched plain, red sky, millstone, storm-lion"
+    },
+    {
+      "id": "camp",
+      "name": "الحيّ الحلال",
+      "visual": "Large welcoming camp at night with a central fire"
+    },
+    {
+      "id": "old-age",
+      "name": "غروب الشيخ",
+      "visual": "Golden sunset plain, grave cairns, a blind she-camel"
+    },
+    {
+      "id": "wisdom",
+      "name": "صفحات الحكمة",
+      "visual": "Symbolic illuminated composition: ladder to the sky, guarded water trough, lamp-lit tent"
+    }
+  ],
+  "narration": {
+    "voice": "صوت رجالي شيخ هادئ وقور بإلقاء متأنٍّ على البحر الطويل، يقف عند نهاية كل شطر وقفة قصيرة وعند نهاية البيت وقفة أطول، ويزداد بطئاً وعمقاً في أبيات الحكمة",
+    "defaultRate": 1,
+    "status": "placeholder",
+    "note": "ملفات الصوت الحالية مؤقتة وتوقيت الكلمات تقديري يراعي وقفات الأشطر والأبيات. النص المشكول جاهز للتسجيل في narration.vocalized."
+  }
+}

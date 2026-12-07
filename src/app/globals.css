@@ -859,7 +859,7 @@ html, body { overflow-x: clip; }
 :is(.book-card, .featured) > a:first-child .book-cover { z-index: 1; transform-origin: right center; transform-style: preserve-3d; }
 /* شريطة العلامة */
 :is(.book-card, .featured) > a:first-child::after {
-  content: ""; position: absolute; z-index: 2; top: 100%; inset-inline-end: 22%;
+  content: ""; position: absolute; z-index: 2; top: 100%; inset-inline-start: 18%;
   width: 16px; height: 0; margin-top: -6px;
   background:
     var(--pattern-star) center 9px / 10px 10px no-repeat,
@@ -877,7 +877,7 @@ html, body { overflow-x: clip; }
     box-shadow: -18px 18px 30px -16px rgba(28, 23, 18, 0.6);
   }
   .book-card:hover > a:first-child::before, .featured > a:first-child:hover::before { opacity: 1; }
-  .book-card:hover > a:first-child::after, .featured > a:first-child:hover::after { height: 34px; }
+  .book-card:hover > a:first-child::after, .featured > a:first-child:hover::after { height: 30px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .book-card:hover .book-cover, .featured > a:first-child:hover .book-cover { transform: none !important; }
@@ -1020,3 +1020,6 @@ html, body { overflow-x: clip; }
 .shelf-panel-head h2 { margin: 0 0 0.3rem; font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 4vw, 2.6rem); color: var(--ink); }
 .shelf-panel-head p { margin: 0; color: var(--muted); line-height: 1.9; }
 @media (prefers-reduced-motion: reduce) { .side-swap { animation: none; } }
+
+/* مسافة تحت الغلاف تتّسع لشريطة العلامة فلا تغطّي العنوان */
+.book-card { gap: 2rem; }

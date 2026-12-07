@@ -11,19 +11,24 @@ export interface Artwork {
   slug: string;
   title: string;
   originalTitle?: string;
-  artist: { name: string; nameLatin: string; dates: string; origin: string };
+  artist: { name: string; nameLatin?: string; dates?: string; origin?: string };
   /** تاريخ الرسم للعرض */
   date: string;
   /** سنة تقريبية للترتيب الزمني */
   year: number;
-  medium: string;
-  dimensions: string;
-  location: { museum: string; city: string };
-  movement: string;
-  image: { commons: string; alt: string; aspect: number };
+  medium?: string;
+  dimensions?: string;
+  location?: { museum?: string; city?: string };
+  movement?: string;
+  /** commons: اسم الملف في ويكيميديا كومنز، أو src: صورة مرفوعة إلى الموقع (من لوحة التحكم) */
+  image: { commons?: string; src?: string; alt: string; aspect?: number };
+  /** رقم اختياري لترتيب اللوحات يدوياً (الأصغر أولاً)؛ بدونه تُرتّب حسب السنة */
+  order?: number;
+  /** حقوق الصورة إن لم تكن من كومنز */
+  credit?: string;
   summary: string;
   description: string[];
-  context: string[];
+  context?: string[];
   details?: { title: string; text: string }[];
   artistNote?: string;
   tags?: string[];
@@ -54,7 +59,9 @@ export const getArtwork = cache(async (slug: string): Promise<Artwork | null> =>
 /** كل اللوحات مرتبة زمنياً من الأقدم إلى الأحدث */
 export const getAllArtworks = cache(async (): Promise<Artwork[]> => {
   const all = await Promise.all((await getArtSlugs()).map(getArtwork));
-  return all.filter((a): a is Artwork => !!a).sort((a, b) => a.year - b.year);
+  return all
+    .filter((a): a is Artwork => !!a)
+    .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || a.year - b.year);
 });
 
 /** رابط صورة من ويكيميديا كومنز بالعرض المطلوب (بدون عرض = الملف الأصلي) */
@@ -66,4 +73,10 @@ export function commonsImage(file: string, width?: number) {
 /** صفحة الملف في ويكيميديا كومنز (المصدر والترخيص) */
 export function commonsPage(file: string) {
   return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, "_"))}`;
+}
+
+/** رابط صورة اللوحة: الصورة المرفوعة إن وُجدت، وإلا من ويكيميديا كومنز بالعرض المطلوب */
+export function artImageUrl(image: Artwork["image"], width?: number) {
+  if (image.src) return image.src;
+  return commonsImage(image.commons ?? "", width);
 }

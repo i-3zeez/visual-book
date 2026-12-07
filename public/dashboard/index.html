@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>لوحة تحكم مرقوم</title>
+    <link href="/dashboard/config.yml" type="application/yaml" rel="cms-config-url" />
+    <script>
+      // واجهة اللوحة بالعربية افتراضياً (يمكن تغييرها من إعدادات اللوحة)
+      try {
+        var k = "sveltia-cms.prefs";
+        var p = JSON.parse(localStorage.getItem(k) || "{}") || {};
+        if (!p.locale || p.locale === "auto") { p.locale = "ar"; localStorage.setItem(k, JSON.stringify(p)); }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <!-- Sveltia CMS بإصدار مثبّت. لتحديثه: غيّر رقم الإصدار والبصمة (integrity) معاً. -->
+    <script
+      src="https://unpkg.com/@sveltia/cms@5.6.6/dist/sveltia-cms.js"
+      integrity="sha384-DUzu20DCsx7J6PTKYUlaAa9scFBbp1BRjJNqnnlK2rzQ2Fqdm26xGJ0eFbovXZv4"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

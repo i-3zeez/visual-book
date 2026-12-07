@@ -44,6 +44,35 @@ const securityHeaders = [
   { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
 ];
 
+/**
+ * لوحة التحكم (/dashboard): Sveltia CMS يُحمَّل من unpkg بإصدار مثبّت، ويتحدث مع GitHub مباشرة
+ * من المتصفح (الحفظ = commit على main ثم يعيد Netlify النشر). لها سياسة أمان خاصة بها.
+ */
+const dashboardCsp = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://unpkg.com",
+  "style-src 'self' 'unsafe-inline' https://unpkg.com",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data: https://cdn.jsdelivr.net https://unpkg.com",
+  "media-src 'self' data: blob: https:",
+  "connect-src 'self' blob: data: https://unpkg.com https://cdn.jsdelivr.net https://api.github.com https://github.com https://*.githubusercontent.com https://www.githubstatus.com https://api.netlify.com",
+  "frame-src 'self' blob:",
+  "worker-src 'self' blob:",
+  "manifest-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self' https://github.com https://api.netlify.com",
+  "frame-ancestors 'none'",
+].join("; ");
+
+const dashboardHeaders = [
+  { key: "Content-Security-Policy", value: dashboardCsp },
+  // تسجيل الدخول عبر GitHub يفتح نافذة منبثقة تحتاج الرجوع إلى هذه الصفحة
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
+  { key: "X-Robots-Tag", value: "noindex, nofollow" },
+  { key: "Cache-Control", value: "no-cache" },
+];
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
@@ -51,7 +80,18 @@ const nextConfig: NextConfig = {
     ? { output: "export", trailingSlash: true }
     : {
         async headers() {
-          return [{ source: "/:path*", headers: securityHeaders }];
+          return [
+            { source: "/:path*", headers: securityHeaders },
+            // تأتي بعد القاعدة العامة فتحلّ محلّ ترويساتها المتطابقة لمسارات اللوحة
+            { source: "/dashboard", headers: dashboardHeaders },
+            { source: "/dashboard/:path*", headers: dashboardHeaders },
+          ];
+        },
+        async rewrites() {
+          return [
+            { source: "/dashboard", destination: "/dashboard/index.html" },
+            { source: "/dashboard/", destination: "/dashboard/index.html" },
+          ];
         },
       }),
 };

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { commonsImage, commonsPage, getAllArtworks, getArtSlugs, getArtwork } from "@/lib/art";
+import { artImageUrl, commonsPage, getAllArtworks, getArtSlugs, getArtwork } from "@/lib/art";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ArtImage } from "@/components/Art";
 
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${art.title} — ${art.artist.name}`,
     description: art.summary,
-    openGraph: { images: [commonsImage(art.image.commons, 1200)] },
+    openGraph: { images: [artImageUrl(art.image, 1200)] },
   };
 }
 
@@ -41,7 +41,7 @@ export default async function ArtworkPage({ params }: Props) {
         </nav>
 
         <figure className="art-stage">
-          <a href={commonsImage(art.image.commons)} target="_blank" rel="noopener" title="فتح اللوحة بأعلى دقة">
+          <a href={artImageUrl(art.image)} target="_blank" rel="noopener" title="فتح اللوحة بأعلى دقة">
             <ArtImage art={art} width={1400} eager />
           </a>
           <figcaption>اضغط على اللوحة لفتحها بأعلى دقة متاحة</figcaption>
@@ -61,10 +61,12 @@ export default async function ArtworkPage({ params }: Props) {
               <h2>اللوحة</h2>
               <div className="prose">{art.description.map((p, k) => <p key={k}>{p}</p>)}</div>
             </section>
-            <section className="section">
-              <h2>قصتها وتاريخها</h2>
-              <div className="prose">{art.context.map((p, k) => <p key={k}>{p}</p>)}</div>
-            </section>
+            {!!art.context?.length && (
+              <section className="section">
+                <h2>قصتها وتاريخها</h2>
+                <div className="prose">{art.context.map((p, k) => <p key={k}>{p}</p>)}</div>
+              </section>
+            )}
             {!!art.details?.length && (
               <section className="section">
                 <h2>تأمّل في التفاصيل</h2>
@@ -83,23 +85,31 @@ export default async function ArtworkPage({ params }: Props) {
             )}
             <section className="section">
               <h2>المصدر والحقوق</h2>
-              <p className="source-note">
-                اللوحة في الملكية العامة لمرور أكثر من سبعين عاماً على وفاة الفنان، والصورة نسخة فوتوغرافية أمينة
-                لعمل ثنائي الأبعاد، فهي في الملكية العامة كذلك وفق سياسة ويكيميديا كومنز.
-                المصدر: <a href={commonsPage(art.image.commons)} target="_blank" rel="noopener">صفحة الملف في ويكيميديا كومنز</a>.
-              </p>
+              {art.image.commons ? (
+                <p className="source-note">
+                  اللوحة في الملكية العامة لمرور أكثر من سبعين عاماً على وفاة الفنان، والصورة نسخة فوتوغرافية أمينة
+                  لعمل ثنائي الأبعاد، فهي في الملكية العامة كذلك وفق سياسة ويكيميديا كومنز.
+                  المصدر: <a href={commonsPage(art.image.commons)} target="_blank" rel="noopener">صفحة الملف في ويكيميديا كومنز</a>.
+                </p>
+              ) : (
+                <p className="source-note">{art.credit ?? "الصورة منشورة في الموقع بإذن صاحبها أو في الملكية العامة."}</p>
+              )}
             </section>
           </div>
 
           <aside className="art-facts" aria-label="بطاقة اللوحة">
             <dl>
-              <div><dt>الرسّام</dt><dd>{art.artist.name}<span className="latin">{art.artist.nameLatin}</span></dd></div>
-              <div><dt>حياته</dt><dd>{art.artist.dates} · {art.artist.origin}</dd></div>
+              <div><dt>الرسّام</dt><dd>{art.artist.name}{art.artist.nameLatin && <span className="latin">{art.artist.nameLatin}</span>}</dd></div>
+              {(art.artist.dates || art.artist.origin) && (
+                <div><dt>حياته</dt><dd>{[art.artist.dates, art.artist.origin].filter(Boolean).join(" · ")}</dd></div>
+              )}
               <div><dt>تاريخ الرسم</dt><dd>{art.date}</dd></div>
-              <div><dt>الخامة</dt><dd>{art.medium}</dd></div>
-              <div><dt>الأبعاد</dt><dd>{art.dimensions}</dd></div>
-              <div><dt>مكانها اليوم</dt><dd>{art.location.museum}، {art.location.city}</dd></div>
-              <div><dt>المدرسة الفنية</dt><dd>{art.movement}</dd></div>
+              {art.medium && <div><dt>الخامة</dt><dd>{art.medium}</dd></div>}
+              {art.dimensions && <div><dt>الأبعاد</dt><dd>{art.dimensions}</dd></div>}
+              {(art.location?.museum || art.location?.city) && (
+                <div><dt>مكانها اليوم</dt><dd>{[art.location.museum, art.location.city].filter(Boolean).join("، ")}</dd></div>
+              )}
+              {art.movement && <div><dt>المدرسة الفنية</dt><dd>{art.movement}</dd></div>}
             </dl>
             {!!art.tags?.length && (
               <div className="stats" style={{ margin: "1rem 0 0" }}>{art.tags.map((t) => <span key={t} className="badge">{t}</span>)}</div>

@@ -1,0 +1,318 @@
+# لوحة تحكم مرقوم — إعدادات Sveltia CMS
+# كل «حفظ» في اللوحة = commit على فرع main في GitHub، ثم يعيد Netlify نشر الموقع تلقائياً (دقيقتان تقريباً).
+# المرجع: https://sveltiacms.app/docs
+
+backend:
+  name: github
+  repo: i-3zeez/visual-book
+  branch: main
+  # الدخول برمز وصول شخصي من GitHub (لا يحتاج إعداد OAuth). لإضافة زر «الدخول عبر GitHub»
+  # أضِف oauth هنا بعد ربط تطبيق OAuth في Netlify (انظر docs/DASHBOARD.md).
+  auth_methods: [token]
+  commit_messages:
+    create: "لوحة التحكم: إضافة {{collection}} «{{slug}}»"
+    update: "لوحة التحكم: تعديل {{collection}} «{{slug}}»"
+    delete: "لوحة التحكم: حذف {{collection}} «{{slug}}»"
+    uploadMedia: "لوحة التحكم: رفع «{{path}}»"
+    deleteMedia: "لوحة التحكم: حذف «{{path}}»"
+
+app_title: لوحة تحكم مرقوم
+site_url: https://marqom.net
+display_url: https://marqom.net
+logo:
+  src: /icon.svg
+
+# الملفات العامة المرفوعة (صور، صوت) — كل قسم يحدد مجلده الخاص أدناه
+media_folder: /public/uploads
+public_folder: /uploads
+
+output:
+  omit_empty_optional_fields: true
+  json:
+    indent_size: 2
+
+collections:
+  # ———————————————————————— الكتب والأعمال ————————————————————————
+  - name: books
+    label: الكتب والأعمال
+    label_singular: عمل
+    description: كتب النثر والشعر والخواطر. كل عمل له بطاقة (العنوان والغلاف والوصف) وصفحات تضاف من قسم «صفحات الأعمال».
+    icon: menu_book
+    folder: content/books
+    path: "{{slug}}/book"
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}} — {{author}}"
+    reorder: true
+    sortable_fields: [title, author]
+    view_groups:
+      - label: الرف
+        field: shelf
+    media_folder: "/public/books/{{dirname}}"
+    public_folder: "/books/{{dirname}}"
+    preview_path: "/books/{{slug}}"
+    thumbnail: cover.src
+    fields:
+      - { name: schemaVersion, widget: hidden, default: 1 }
+      - { name: language, widget: hidden, default: ar }
+      - name: slug
+        label: معرّف العمل في الرابط
+        hint: "بالإنجليزية الصغيرة وشَرطات فقط، مثل `kalila-wa-dimna`. يظهر في رابط الصفحة ولا يُغيَّر بعد الإنشاء."
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "حروف إنجليزية صغيرة وأرقام وشَرطات فقط"]
+      - { name: title, label: العنوان, widget: string }
+      - { name: subtitle, label: عنوان فرعي, widget: string, required: false }
+      - { name: author, label: المؤلف, widget: string }
+      - { name: authorDates, label: تاريخ المؤلف, hint: "مثل: ت. نحو 142هـ / 759م", widget: string, required: false }
+      - { name: era, label: العصر, widget: string, required: false }
+      - name: shelf
+        label: الرف
+        widget: select
+        default: books
+        options:
+          - { label: رفّ الكتب, value: books }
+          - { label: رفّ الشعر, value: poetry }
+          - { label: رفّ الخواطر, value: reflections }
+      - name: status
+        label: حالة العمل
+        widget: select
+        default: published
+        hint: "«مخفي» يُبقي العمل خارج الرفوف (مسودّة) حتى تجهز صفحاته."
+        options:
+          - { label: منشور, value: published }
+          - { label: نسخة تجريبية, value: sample }
+          - { label: مخفي (مسودّة), value: hidden }
+      - { name: description, label: وصف مختصر, hint: يظهر في بطاقة العمل على الرف, widget: text }
+      - name: longDescription
+        label: تعريف مطوّل
+        hint: فقرات تظهر في صفحة العمل
+        widget: list
+        required: false
+        field: { name: paragraph, label: فقرة, widget: text }
+      - name: cover
+        label: الغلاف
+        widget: object
+        fields:
+          - { name: src, label: صورة الغلاف, widget: image }
+          - { name: alt, label: وصف الصورة (لمن لا يرى), widget: string }
+          - { name: overlayTitle, label: اكتب العنوان فوق الغلاف, widget: boolean, default: true, required: false }
+      - { name: accentColor, label: لون العمل, widget: color, required: false }
+      - name: tags
+        label: الوسوم
+        widget: list
+        required: false
+        field: { name: tag, label: وسم, widget: string }
+      - name: source
+        label: المصدر والحقوق
+        widget: object
+        fields:
+          - { name: name, label: اسم المصدر, widget: string }
+          - { name: url, label: رابط المصدر, widget: string, required: false }
+          - { name: retrieved, label: تاريخ النقل, widget: string, required: false, hint: "مثل 2026-12-07" }
+          - { name: license, label: الترخيص, widget: text, default: "النص الأصلي في الملكية العامة." }
+          - { name: translation, label: عن الترجمة, widget: text, required: false }
+          - { name: fidelityNote, label: ملاحظة الأمانة للنص, widget: text, required: false }
+
+  # ———————————————————————— صفحات الأعمال ————————————————————————
+  - name: pages
+    label: صفحات الأعمال
+    label_singular: صفحة
+    description: صفحات كل عمل بنصّها ولوحتها وصوتها. اختر العمل ورقم الصفحة، والموقع يرتّب الصفحات بأرقامها.
+    icon: auto_stories
+    folder: content/books
+    path: "{{fields.book}}/pages/{{fields.number}}"
+    format: json
+    extension: json
+    identifier_field: number
+    summary: "صفحة {{number}} — {{scene.title}}"
+    sortable_fields:
+      default: { field: number, direction: ascending }
+      fields: [number, book]
+    view_groups:
+      default: book
+      groups:
+        - name: book
+          label: العمل
+          field: book
+    media_folder: "/public/books/{{dirname}}"
+    public_folder: "/books/{{dirname}}"
+    preview_path: "/books/{{book}}/read/{{filename}}"
+    thumbnail: image.src
+    fields:
+      - { name: schemaVersion, widget: hidden, default: 1 }
+      - name: book
+        label: العمل
+        widget: relation
+        collection: books
+        value_field: slug
+        display_fields: [title]
+        search_fields: [title]
+        hint: لا تغيّره بعد إنشاء الصفحة.
+      - name: number
+        label: رقم الصفحة
+        widget: number
+        value_type: int
+        min: 1
+        hint: "يُستخدم في اسم الملف وترتيب الصفحات. لا تكرّر رقماً موجوداً."
+      - { name: chapter, label: الباب أو الفصل, widget: string, required: false }
+      - name: form
+        label: شكل النص
+        widget: select
+        required: false
+        options:
+          - { label: نثر, value: prose }
+          - { label: شعر (أبيات), value: verse }
+        hint: "في الشعر: شطرا البيت في سطرين، وبين كل بيت والآخر سطر فارغ."
+      - name: text
+        label: النص الأصلي
+        widget: text
+        hint: "انسخ النص كما هو دون تعديل. افصل الفقرات بسطر فارغ.\n**تنبيه:** تعديل نص صفحة لها صوت يوقف تظليل الكلمات فيها (يبقى الصوت يعمل) حتى يُعاد توليد الإلقاء."
+      - name: scene
+        label: المشهد
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: title, label: عنوان المشهد, hint: يظهر في فهرس الصفحات, widget: string }
+          - { name: description, label: وصف المشهد, widget: text, required: false }
+          - { name: mood, label: الجوّ العام, widget: string, required: false }
+      - name: image
+        label: لوحة الصفحة
+        widget: object
+        required: false
+        fields:
+          - { name: src, label: الصورة, widget: image }
+          - { name: alt, label: وصف الصورة (لمن لا يرى), widget: string }
+          - name: status
+            label: حالة الصورة
+            widget: select
+            default: final
+            required: false
+            options:
+              - { label: نهائية, value: final }
+              - { label: مسودّة, value: draft }
+              - { label: مؤقتة, value: placeholder }
+      - name: audio
+        label: الصوت (الإلقاء)
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: src, label: ملف الصوت (mp3), widget: file, accept: "audio/*" }
+          - { name: duration, label: المدة بالثواني, widget: number, value_type: float, required: false, hint: اختياري؛ يُحسب تلقائياً عند التشغيل }
+          - name: status
+            label: حالة الصوت
+            widget: select
+            default: final
+            required: false
+            options:
+              - { label: نهائي, value: final }
+              - { label: مسودّة, value: draft }
+
+  # ———————————————————————— رفّ الرسم ————————————————————————
+  - name: art
+    label: اللوحات (رفّ الرسم)
+    label_singular: لوحة
+    description: لوحات رفّ الرسم. ارفع صورة اللوحة، أو اكتب اسم ملفها في ويكيميديا كومنز.
+    icon: palette
+    folder: content/art
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}} — {{artist.name}}"
+    reorder: true
+    sortable_fields: [title, year]
+    media_folder: /public/uploads/art
+    public_folder: /uploads/art
+    preview_path: "/art/{{slug}}"
+    thumbnail: image.src
+    fields:
+      - name: slug
+        label: معرّف اللوحة في الرابط
+        hint: "بالإنجليزية الصغيرة وشَرطات فقط، مثل `starry-night`. لا يُغيَّر بعد الإنشاء."
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "حروف إنجليزية صغيرة وأرقام وشَرطات فقط"]
+      - { name: title, label: اسم اللوحة, widget: string }
+      - { name: originalTitle, label: الاسم الأصلي, widget: string, required: false }
+      - name: artist
+        label: الرسّام
+        widget: object
+        fields:
+          - { name: name, label: الاسم, widget: string }
+          - { name: nameLatin, label: الاسم بالحروف اللاتينية, widget: string, required: false }
+          - { name: dates, label: سنوات حياته, widget: string, required: false, hint: "مثل 1853–1890" }
+          - { name: origin, label: بلده, widget: string, required: false }
+      - { name: date, label: تاريخ الرسم (للعرض), widget: string, hint: "مثل: نحو 1889" }
+      - { name: year, label: السنة (رقم للترتيب), widget: number, value_type: int }
+      - name: image
+        label: الصورة
+        widget: object
+        fields:
+          - { name: src, label: صورة مرفوعة, widget: image, required: false, hint: ارفع الصورة هنا، أو اترك هذا فارغاً واكتب اسم ملف كومنز تحته }
+          - { name: commons, label: اسم الملف في ويكيميديا كومنز, widget: string, required: false, hint: "بدون كلمة File:" }
+          - { name: alt, label: وصف الصورة (لمن لا يرى), widget: string }
+          - { name: aspect, label: نسبة العرض إلى الارتفاع, widget: number, value_type: float, required: false, hint: "اختياري، مثل 0.75 للوحة طولية" }
+      - { name: credit, label: حقوق الصورة, widget: string, required: false, hint: للصور المرفوعة (غير كومنز) }
+      - { name: medium, label: الخامة, widget: string, required: false }
+      - { name: dimensions, label: الأبعاد, widget: string, required: false }
+      - name: location
+        label: مكانها اليوم
+        widget: object
+        required: false
+        fields:
+          - { name: museum, label: المتحف, widget: string, required: false }
+          - { name: city, label: المدينة, widget: string, required: false }
+      - { name: movement, label: المدرسة الفنية, widget: string, required: false }
+      - { name: summary, label: سطر تعريفي, widget: text }
+      - name: description
+        label: وصف اللوحة
+        widget: list
+        field: { name: paragraph, label: فقرة, widget: text }
+      - name: context
+        label: قصتها وتاريخها
+        widget: list
+        required: false
+        field: { name: paragraph, label: فقرة, widget: text }
+      - name: details
+        label: تفاصيل للتأمّل
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: العنوان, widget: string }
+          - { name: text, label: النص, widget: text }
+      - { name: artistNote, label: نبذة عن الرسّام, widget: text, required: false }
+      - name: tags
+        label: الوسوم
+        widget: list
+        required: false
+        field: { name: tag, label: وسم, widget: string }
+
+  # ———————————————————————— إعدادات الموقع ————————————————————————
+  - name: site
+    label: إعدادات الموقع
+    icon: settings
+    files:
+      - name: settings
+        label: الموسيقى الخلفية
+        file: content/site/settings.json
+        format: json
+        media_folder: /public/audio
+        public_folder: /audio
+        fields:
+          - name: music
+            label: الموسيقى الخلفية
+            widget: object
+            fields:
+              - { name: enabled, label: تشغيل الموسيقى في الموقع, widget: boolean, default: true }
+              - { name: src, label: ملف الموسيقى (mp3), widget: file, accept: "audio/*" }
+              - name: volume
+                label: مستوى الصوت (من 0 إلى 100)
+                widget: number
+                value_type: int
+                min: 0
+                max: 100
+                default: 25
+                hint: "المستوى الحالي 25. الزائر يستطيع كتمها من زر الموسيقى."

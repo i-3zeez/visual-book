@@ -112,17 +112,6 @@
   background: var(--surface); color: var(--ink); transition: background 0.2s, color 0.2s;
 }
 .art-nav a:hover .art-nav-name { background: var(--accent); color: var(--accent-ink); }
-/* اللمعة الذهبية نفسها التي تعبر بطاقات الرسمات (globals.css) */
-.art-nav-name { position: relative; overflow: hidden; isolation: isolate; }
-.art-nav-name::after {
-  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
-  background: linear-gradient(110deg, transparent 28%, rgba(232, 207, 150, 0.18) 38%, rgba(255, 238, 196, 0.78) 50%, rgba(232, 207, 150, 0.18) 62%, transparent 72%);
-  transform: translateX(120%); transition: none;
-}
-@media (hover: hover) and (pointer: fine) {
-  .art-nav a:hover .art-nav-name::after { transform: translateX(-120%); transition: transform 1.1s cubic-bezier(0.45, 0, 0.25, 1); }
-}
-@media (prefers-reduced-motion: reduce) { .art-nav-name::after { display: none; } }
 .art-nav .next { text-align: left; margin-inline-start: auto; }
 
 @media (max-width: 860px) {

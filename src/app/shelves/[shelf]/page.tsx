@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { ShelfGrid, ShelfNav } from "@/components/Shelf";
+import { ShelfGrid } from "@/components/Shelf";
+import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
 
 type Props = { params: Promise<{ shelf: string }> };
@@ -21,7 +22,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ShelfPage({ params }: Props) {
   const shelf = getShelf((await params).shelf);
   if (!shelf) notFound();
-  const books = (await getAllBooks()).filter((b) => b.shelf === shelf.id);
   return (
     <>
       <SiteHeader />
@@ -31,8 +31,15 @@ export default async function ShelfPage({ params }: Props) {
           <p>{shelf.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <ShelfNav current={shelf.id} />
-        <ShelfGrid books={books} label={shelf.name} />
+        <ShelfBrowser current={shelf.id}>
+        {shelf.subs ? (
+          <>
+            <SubShelfSections shelf={shelf} />
+          </>
+        ) : (
+          <ShelfGrid books={(await getAllBooks()).filter((b) => b.shelf === shelf.id)} label={shelf.name} />
+        )}
+        </ShelfBrowser>
       </main>
       <SiteFooter />
     </>

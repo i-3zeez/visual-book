@@ -5,10 +5,21 @@ import "@fontsource/aref-ruqaa/400.css";
 import "@fontsource/aref-ruqaa/700.css";
 import "./globals.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
+import { BackgroundMusic } from "@/components/BackgroundMusic";
 
 export const metadata: Metadata = {
-  title: { default: "الكتاب المرئي — Visual Book", template: "%s · الكتاب المرئي" },
-  description: "تجربة قراءة راقية تجمع النص الأدبي الأصلي باللوحة الفنية والإلقاء الصوتي المتزامن.",
+  metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
+  title: { default: "مَرقوم — منصّة القراءة المرئية", template: "%s · مَرقوم" },
+  description: "منصّة مَرقوم: نصوص أدبية عربية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات.",
+  applicationName: "مَرقوم",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "ar_SA",
+    siteName: "مَرقوم",
+    title: "مَرقوم — منصّة القراءة المرئية",
+    description: "نصوص أدبية خالدة تُقرأ وتُرى وتُسمع.",
+  },
 };
 
 export const viewport: Viewport = {
@@ -17,7 +28,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#f6f1e7" },
-    { media: "(prefers-color-scheme: dark)", color: "#121416" },
+    { media: "(prefers-color-scheme: dark)", color: "#111315" },
   ],
 };
 
@@ -27,7 +38,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <BackgroundMusic />
+      </body>
     </html>
   );
 }

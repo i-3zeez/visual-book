@@ -5,9 +5,95 @@ import type { NextConfig } from "next";
  * لتصدير موقع ثابت بالكامل (استضافة على أي خادم ملفات مثل Nginx أو GitHub Pages)
  * شغّل: STATIC_EXPORT=1 npm run build  — وسيُنتج مجلد out/.
  */
+const isStaticExport = process.env.STATIC_EXPORT === "1";
+const isDev = process.env.NODE_ENV !== "production";
+
+/**
+ * سياسة أمان المحتوى (CSP): تسمح فقط بما يحتاجه الموقع فعلاً.
+ * - الصور: من الموقع نفسه + لوحات ويكيميديا كومنز (Special:FilePath يحوّل إلى thumb/upload.wikimedia.org).
+ * - الخطوط والصوت والموسيقى: من الموقع نفسه فقط.
+ * - 'unsafe-inline' للسكربت لازم لسكربتات Next.js المضمّنة وسكربت الوضع الليلي في layout.tsx.
+ */
+const csp = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https://*.wikimedia.org",
+  "font-src 'self' data:",
+  "media-src 'self' blob:",
+  `connect-src 'self'${isDev ? " ws:" : ""}`,
+  "frame-src 'none'",
+  "worker-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+  ...(isDev ? [] : ["upgrade-insecure-requests"]),
+].join("; ");
+
+const securityHeaders = [
+  { key: "Content-Security-Policy", value: csp },
+  { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
+  },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
+];
+
+/**
+ * لوحة التحكم (/dashboard): Sveltia CMS يُحمَّل من unpkg بإصدار مثبّت، ويتحدث مع GitHub مباشرة
+ * من المتصفح (الحفظ = commit على main ثم يعيد Netlify النشر). لها سياسة أمان خاصة بها.
+ */
+const dashboardCsp = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://unpkg.com",
+  "style-src 'self' 'unsafe-inline' https://unpkg.com",
+  "img-src 'self' data: blob: https:",
+  "font-src 'self' data: https://cdn.jsdelivr.net https://unpkg.com",
+  "media-src 'self' data: blob: https:",
+  "connect-src 'self' blob: data: https://unpkg.com https://cdn.jsdelivr.net https://api.github.com https://github.com https://*.githubusercontent.com https://www.githubstatus.com https://api.netlify.com",
+  "frame-src 'self' blob:",
+  "worker-src 'self' blob:",
+  "manifest-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self' https://github.com https://api.netlify.com",
+  "frame-ancestors 'none'",
+].join("; ");
+
+const dashboardHeaders = [
+  { key: "Content-Security-Policy", value: dashboardCsp },
+  // تسجيل الدخول عبر GitHub يفتح نافذة منبثقة تحتاج الرجوع إلى هذه الصفحة
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
+  { key: "X-Robots-Tag", value: "noindex, nofollow" },
+  { key: "Cache-Control", value: "no-cache" },
+];
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  ...(process.env.STATIC_EXPORT === "1" ? { output: "export", trailingSlash: true } : {}),
+  poweredByHeader: false,
+  ...(isStaticExport
+    ? { output: "export", trailingSlash: true }
+    : {
+        async headers() {
+          return [
+            { source: "/:path*", headers: securityHeaders },
+            // تأتي بعد القاعدة العامة فتحلّ محلّ ترويساتها المتطابقة لمسارات اللوحة
+            { source: "/dashboard", headers: dashboardHeaders },
+            { source: "/dashboard/:path*", headers: dashboardHeaders },
+          ];
+        },
+        async rewrites() {
+          return [
+            { source: "/dashboard", destination: "/dashboard/index.html" },
+            { source: "/dashboard/", destination: "/dashboard/index.html" },
+          ];
+        },
+      }),
 };
 
 export default nextConfig;

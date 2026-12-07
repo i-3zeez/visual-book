@@ -14,3 +14,7 @@ export const MoonIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base
 export const BookIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13" /></svg>);
 export const ImageIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><rect x="3.5" y="5" width="17" height="14" rx="2" /><circle cx="9" cy="10" r="1.6" /><path d="M20.5 16l-5-4.5-8 7.5" /></svg>);
 export const SoundIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M4 10v4h3.5L12 18V6L7.5 10z" /><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" /></svg>);
+export const MusicIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /></svg>);
+export const MusicOffIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /><path d="M3.5 3.5l17 17" /></svg>);
+export const MenuIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M4 7h16M4 12h16M4 17h16" /></svg>);
+export const ChevronDownIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M6 9.5l6 6 6-6" /></svg>);

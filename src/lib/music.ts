@@ -1,0 +1,167 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+
+/**
+ * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» تظهر تدريجياً عند فتح الموقع وتتكرّر بلا انقطاع طوال التصفّح
+ * بمستوى ٢٥٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
+ *
+ * - المتصفحات تمنع التشغيل التلقائي بالصوت قبل أول تفاعل؛ فإن رُفض نبدأ مع أول
+ *   نقرة أو لمسة أو ضغطة مفتاح أو تمرير.
+ * - تخفت الموسيقى وتتوقف حين يبدأ أي إلقاء صوتي في القارئ، وتعود حين يتوقف.
+ * - اختيار الكتم يُحفظ على الجهاز.
+ */
+
+import settings from "../../content/site/settings.json";
+
+/** تُضبط من لوحة التحكم: content/site/settings.json (المستوى من 0 إلى 100) */
+export const MUSIC_ENABLED = settings.music?.enabled !== false && !!settings.music?.src;
+export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v4.mp3";
+export const MUSIC_VOLUME = Math.min(1, Math.max(0, (settings.music?.volume ?? 25) / 100));
+const MUTED_KEY = "vb:music-muted";
+const FADE_MS = 700;
+/** ظهور تدريجي عند بدء الموسيقى */
+const FADE_IN_MS = 3000;
+
+interface MusicState {
+  muted: boolean;
+  /** الموسيقى مسموعة الآن فعلاً */
+  playing: boolean;
+}
+
+let state: MusicState = { muted: false, playing: false };
+const SERVER_STATE: MusicState = { muted: false, playing: false };
+const listeners = new Set<() => void>();
+
+let audio: HTMLAudioElement | null = null;
+let ducked = false;
+let fadeTimer: ReturnType<typeof setInterval> | null = null;
+let started = false;
+
+function set(patch: Partial<MusicState>) {
+  state = { ...state, ...patch };
+  listeners.forEach((l) => l());
+}
+
+function fadeTo(target: number, then?: () => void, ms = FADE_MS) {
+  if (!audio) return;
+  if (fadeTimer) clearInterval(fadeTimer);
+  const a = audio;
+  const from = a.volume;
+  const steps = Math.max(1, Math.round(ms / 40));
+  let i = 0;
+  fadeTimer = setInterval(() => {
+    i++;
+    a.volume = Math.min(1, Math.max(0, from + ((target - from) * i) / steps));
+    if (i >= steps) {
+      if (fadeTimer) clearInterval(fadeTimer);
+      fadeTimer = null;
+      then?.();
+    }
+  }, 40);
+}
+
+function shouldPlay() {
+  // تستمر الموسيقى حتى لو صُغّرت النافذة أو انتقل الزائر لتبويب آخر
+  return !state.muted && !ducked;
+}
+
+/** يحاول التشغيل؛ يعيد false إن منعه المتصفح */
+async function tryPlay(): Promise<boolean> {
+  if (!audio || !shouldPlay()) return true;
+  if (!audio.paused) { fadeTo(MUSIC_VOLUME); return true; }
+  audio.volume = 0;
+  try {
+    await audio.play();
+    fadeTo(MUSIC_VOLUME, undefined, FADE_IN_MS);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function stop() {
+  if (!audio || audio.paused) return;
+  const a = audio;
+  fadeTo(0, () => a.pause());
+}
+
+const UNLOCK_EVENTS = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"] as const;
+
+function waitForInteraction() {
+  const unlock = async () => {
+    if (await tryPlay()) UNLOCK_EVENTS.forEach((e) => window.removeEventListener(e, unlock, true));
+  };
+  UNLOCK_EVENTS.forEach((e) => window.addEventListener(e, unlock, { capture: true, passive: true }));
+}
+
+/** يُستدعى مرة واحدة من المكوّن الجذري */
+export function startMusic() {
+  if (started || typeof window === "undefined" || !MUSIC_ENABLED) return;
+  started = true;
+
+  try { set({ muted: localStorage.getItem(MUTED_KEY) === "1" }); } catch { /* وضع خاص */ }
+
+  // نسخة واحدة فقط على مستوى الصفحة كلها: إن وُجد مشغّل سابق (من حزمة مكرّرة أو
+  // إعادة تركيب) نوقفه ونفرّغه قبل إنشاء الجديد، فلا تتداخل مقطوعتان أبداً.
+  const w = window as unknown as { __marqomMusic?: HTMLAudioElement };
+  if (w.__marqomMusic) {
+    w.__marqomMusic.pause();
+    w.__marqomMusic.removeAttribute("src");
+    w.__marqomMusic.load();
+  }
+  audio = new Audio(MUSIC_SRC);
+  w.__marqomMusic = audio;
+  // تكرار متّصل بلا خفوت ولا فاصل: المتصفح يعيد الملف نفسه من أوله في العنصر نفسه
+  audio.loop = true;
+  audio.preload = "auto";
+  audio.volume = 0;
+  audio.dataset.role = "background-music";
+  audio.addEventListener("play", () => set({ playing: true }));
+  audio.addEventListener("pause", () => set({ playing: false }));
+
+  // خفوت عند مغادرة الموقع أو إغلاق الصفحة، بقدر ما يسمح به المتصفح
+  // (أغلب المتصفحات تقطع الصوت فوراً عند الإغلاق، فلا يُسمع إلا جزء منه)
+  const fadeOutOnLeave = () => { if (audio && !audio.paused) fadeTo(0, undefined, 400); };
+  window.addEventListener("beforeunload", fadeOutOnLeave);
+  window.addEventListener("pagehide", fadeOutOnLeave);
+  // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي
+  window.addEventListener("pageshow", (e) => { if (e.persisted) void tryPlay(); });
+
+  // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)
+  const isNarration = (t: EventTarget | null) =>
+    t instanceof HTMLMediaElement && t !== audio;
+  document.addEventListener("play", (e) => {
+    if (!isNarration(e.target)) return;
+    ducked = true;
+    stop();
+  }, true);
+  const resume = (e: Event) => {
+    if (!isNarration(e.target)) return;
+    ducked = false;
+    void tryPlay();
+  };
+  document.addEventListener("pause", resume, true);
+  document.addEventListener("ended", resume, true);
+
+  if (!state.muted) {
+    void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });
+  }
+}
+
+export function toggleMusic() {
+  const muted = !state.muted;
+  set({ muted });
+  try { localStorage.setItem(MUTED_KEY, muted ? "1" : "0"); } catch { /* */ }
+  if (muted) stop();
+  else void tryPlay();
+}
+
+function subscribe(cb: () => void) {
+  listeners.add(cb);
+  return () => { listeners.delete(cb); };
+}
+
+export function useMusic(): MusicState {
+  return useSyncExternalStore(subscribe, () => state, () => SERVER_STATE);
+}

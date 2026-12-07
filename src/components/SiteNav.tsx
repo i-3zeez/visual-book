@@ -78,6 +78,7 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
+        <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة</Link>
       </nav>
 
       <div className="nav-mobile" ref={sheetRef}>
@@ -120,6 +121,7 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
+            <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>مجلّة مَرقوم</Link>
           </nav>
         </div>
       </div>

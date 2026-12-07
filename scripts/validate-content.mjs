@@ -85,6 +85,51 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
   if (art.image?.aspect != null && !(art.image.aspect > 0.2 && art.image.aspect < 5)) errors.push(where("نسبة أبعاد الصورة aspect غير صحيحة"));
 }
 
+// ——— مجلّة مَرقوم: content/magazine/issues/<slug>.json و articles/<slug>.json ———
+{
+  const MAG = path.join(path.dirname(BOOKS_DIR), "magazine");
+  const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  const jsonFiles = async (d) => (await readdir(path.join(MAG, d)).catch(() => [])).filter((f) => f.endsWith(".json"));
+  const checkImage = async (img, where) => {
+    if (!img || !(img.commons || img.src) || !img.alt) errors.push(where("بيانات الصورة ناقصة (صورة مرفوعة أو اسم ملف كومنز، مع وصف الصورة)"));
+    else if (img.src && !(await exists(publicPath(img.src)))) errors.push(where(`الصورة غير موجودة: ${img.src}`));
+  };
+  const issues = new Map();
+  for (const f of await jsonFiles("issues")) {
+    const slug = f.slice(0, -5);
+    const where = (m) => `magazine/issues/${slug}: ${m}`;
+    let issue;
+    try { issue = await readJson(path.join(MAG, "issues", f)); } catch (e) { errors.push(where(`JSON غير صالح (${e.message})`)); continue; }
+    if (issue.slug !== slug) errors.push(where(`slug (${issue.slug}) لا يطابق اسم الملف`));
+    if (!/^\d{4}-\d{2}$/.test(slug)) errors.push(where("معرّف العدد يجب أن يكون بصيغة السنة-الشهر، مثل 2026-12"));
+    for (const k of ["number", "title", "month", "date", "coverLine"]) if (!issue[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!issue.editorial?.length) errors.push(where("الافتتاحية فارغة"));
+    await checkImage(issue.cover, where);
+    issues.set(slug, issue);
+  }
+  const articlesByIssue = new Map();
+  for (const f of await jsonFiles("articles")) {
+    const slug = f.slice(0, -5);
+    const where = (m) => `magazine/articles/${slug}: ${m}`;
+    let a;
+    try { a = await readJson(path.join(MAG, "articles", f)); } catch (e) { errors.push(where(`JSON غير صالح (${e.message})`)); continue; }
+    if (a.slug !== slug || !SLUG_RE.test(slug)) errors.push(where("slug لا يطابق اسم الملف أو فيه حروف غير مسموحة"));
+    if (!issues.has(a.issue)) errors.push(where(`العدد «${a.issue}» غير موجود`));
+    for (const k of ["section", "title", "dek", "body"]) if (!a[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!a.sources?.length) errors.push(where("المصادر إلزامية لكل مقال"));
+    await checkImage(a.hero, where);
+    for (const m of (a.body ?? "").matchAll(/^!\[([^\]]*)\]\((.+?)(?:\s+"[^"]*")?\)\s*$/gm)) {
+      if (!m[1]) errors.push(where("صورة داخل النص بلا وصف"));
+      if (m[2].startsWith("/") && !(await exists(publicPath(m[2])))) errors.push(where(`الصورة غير موجودة: ${m[2]}`));
+    }
+    if (!articlesByIssue.has(a.issue)) articlesByIssue.set(a.issue, new Set());
+    articlesByIssue.get(a.issue).add(slug);
+  }
+  for (const [slug, issue] of issues) {
+    for (const s of issue.articles ?? []) if (!articlesByIssue.get(slug)?.has(s)) errors.push(`magazine/issues/${slug}: المقال «${s}» في الترتيب غير موجود في هذا العدد`);
+  }
+}
+
 // ——— إعدادات الموقع: content/site/settings.json ———
 try {
   const settings = await readJson(path.join(path.dirname(BOOKS_DIR), "site", "settings.json"));

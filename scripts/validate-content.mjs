@@ -85,6 +85,76 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
   if (art.image?.aspect != null && !(art.image.aspect > 0.2 && art.image.aspect < 5)) errors.push(where("نسبة أبعاد الصورة aspect غير صحيحة"));
 }
 
+// ——— الأعلام والمدارس: content/people/<slug>.json و content/schools/<slug>.json (src/lib/people-types.ts) ———
+{
+  const CONTENT = path.dirname(BOOKS_DIR);
+  const FIELDS = ["literature", "poetry", "philosophy", "science", "painting", "music"];
+  const REL = ["influenced", "taught", "patron", "inspired", "translated", "wrote-about", "friend", "rival", "collaborated", "met", "family"];
+  const ISO2 = /^[A-Z]{2}$/;
+  const load = async (dir) => {
+    const out = new Map();
+    for (const f of (await readdir(path.join(CONTENT, dir)).catch(() => [])).filter((f) => f.endsWith(".json"))) {
+      const slug = f.slice(0, -5);
+      try { out.set(slug, await readJson(path.join(CONTENT, dir, f))); }
+      catch (e) { errors.push(`${dir}/${slug}: ملف غير صالح (${e.message})`); }
+    }
+    return out;
+  };
+  const people = await load("people");
+  const schools = await load("schools");
+  const bookSlugs = new Set(await listBooks());
+  const artSlugs = new Set((await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
+  const checkPlace = (where, pl, label) => {
+    if (!pl) return;
+    if (!pl.name) errors.push(where(`${label}: اسم المكان مفقود`));
+    if (!ISO2.test(pl.country ?? "")) errors.push(where(`${label}: رمز الدولة يجب أن يكون ISO من حرفين كبيرين (${pl.country})`));
+    if (pl.lat != null && !(Math.abs(pl.lat) <= 90 && Math.abs(pl.lon) <= 180)) errors.push(where(`${label}: إحداثيات غير صحيحة`));
+  };
+  const checkDate = (where, d, label) => {
+    if (!d) return;
+    if (!Number.isInteger(d.year)) errors.push(where(`${label}: السنة يجب أن تكون عدداً صحيحاً`));
+    if (d.date && !/^-?\d{4}-\d{2}-\d{2}$/.test(d.date)) errors.push(where(`${label}: التاريخ بصيغة YYYY-MM-DD`));
+    checkPlace(where, d.place, label);
+  };
+  for (const [slug, p] of people) {
+    const where = (m) => `people/${slug}: ${m}`;
+    if (p.slug !== slug) errors.push(where(`slug (${p.slug}) لا يطابق اسم الملف`));
+    if (!/^[a-z0-9-]+$/.test(slug)) errors.push(where("اسم الملف: حروف لاتينية صغيرة وأرقام وشرطات فقط"));
+    for (const k of ["name", "summary", "country"]) if (!p[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!ISO2.test(p.country ?? "")) errors.push(where(`country يجب أن يكون رمز ISO من حرفين كبيرين (${p.country})`));
+    for (const c of p.countries ?? []) if (!ISO2.test(c)) errors.push(where(`رمز دولة غير صحيح في countries: ${c}`));
+    if (!p.fields?.length || p.fields.some((f) => !FIELDS.includes(f))) errors.push(where(`fields يجب أن تكون من: ${FIELDS.join("، ")}`));
+    if (!p.roles?.length) errors.push(where("roles مفقودة"));
+    if (!p.born && !p.died) errors.push(where("يلزم تاريخ الميلاد أو الوفاة على الأقل"));
+    checkDate(where, p.born, "الميلاد");
+    checkDate(where, p.died, "الوفاة");
+    for (const k of ["early", "life", "distinction"]) if (!p.bio?.[k]?.length) errors.push(where(`السيرة: القسم bio.${k} فارغ`));
+    if (!Array.isArray(p.works)) errors.push(where("works مفقودة"));
+    for (const w of p.works ?? []) {
+      if (!w.title) errors.push(where("عمل بلا عنوان"));
+      if (w.ref?.type === "book" && !bookSlugs.has(w.ref.slug)) errors.push(where(`العمل «${w.title}» يشير إلى كتاب غير موجود: ${w.ref.slug}`));
+      if (w.ref?.type === "art" && !artSlugs.has(w.ref.slug)) errors.push(where(`العمل «${w.title}» يشير إلى لوحة غير موجودة: ${w.ref.slug}`));
+    }
+    (p.journeys ?? []).forEach((j, i) => checkPlace(where, j, `الرحلة ${i + 1}`));
+    for (const s of p.schools ?? []) if (!schools.has(s)) warnings.push(where(`مدرسة غير موجودة بعد: ${s}`));
+    for (const r of p.relations ?? []) {
+      if (!REL.includes(r.type)) errors.push(where(`نوع علاقة غير معروف: ${r.type}`));
+      if (r.to === slug) errors.push(where("علاقة بالنفس"));
+      if (!r.note || !r.source?.name) errors.push(where(`العلاقة مع ${r.to} تحتاج note ومصدراً source`));
+      if (!people.has(r.to)) warnings.push(where(`العلاقة مع «${r.to}» لن تظهر حتى يُضاف ملفه`));
+    }
+    for (const e of p.events ?? []) if (!/^-?\d{4}-\d{2}-\d{2}$/.test(e.date ?? "") || !e.title) errors.push(where("حدث يحتاج date بصيغة YYYY-MM-DD و title"));
+    if (!p.sources?.length) errors.push(where("المصادر sources مفقودة"));
+    if (p.wikidata && !/^Q\d+$/.test(p.wikidata)) errors.push(where(`معرّف ويكي بيانات غير صحيح: ${p.wikidata}`));
+  }
+  for (const [slug, s] of schools) {
+    const where = (m) => `schools/${slug}: ${m}`;
+    if (s.slug !== slug) errors.push(where(`slug (${s.slug}) لا يطابق اسم الملف`));
+    for (const k of ["name", "summary", "description", "period", "sources"]) if (!s[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!s.fields?.length || s.fields.some((f) => !FIELDS.includes(f))) errors.push(where("fields غير صحيحة"));
+  }
+}
+
 // ——— إعدادات الموقع: content/site/settings.json ———
 try {
   const settings = await readJson(path.join(path.dirname(BOOKS_DIR), "site", "settings.json"));

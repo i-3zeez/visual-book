@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "captains-daughter",
+  "number": 129,
+  "chapter": "الفصل الرابع عشر: المحاكمة",
+  "text": "وأردتُ أن أواصل كما بدأت، وأن أشرح صلتي بماريا إيفانوفنا بالصدق نفسه الذي شرحتُ به كل ما عداها. لكنني شعرتُ فجأة بنفور لا يُقهر. فقد خطر لي أنني إن ذكرتُ اسمها، فستستدعيها اللجنة للمساءلة؛ وفكرة أن أقحم اسمها بين وشايات الأشرار الدنيئة، وأن آتي بها هي نفسها لتواجههم وجهاً لوجه — هذه الفكرة الرهيبة صدمتني إلى حدّ أنني تلعثمتُ واضطربتُ.",
+  "scene": {
+    "title": "لجنة التحقيق (٣)",
+    "description": "جنرال صارم وضابط حرس شابّ إلى مائدة تغطّيها الأوراق، وشفابرين مكبّل بالسلاسل.",
+    "characters": [
+      "grinyov",
+      "shvabrin"
+    ],
+    "setting": "court",
+    "mood": "صرامة"
+  },
+  "image": {
+    "src": "/books/captains-daughter/images/129.svg",
+    "alt": "جنرال صارم وضابط حرس شابّ إلى مائدة تغطّيها الأوراق، وشفابرين مكبّل بالسلاسل.",
+    "status": "placeholder",
+    "prompt": "Stern general and young guard officer at a table covered with papers, a chained prisoner",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

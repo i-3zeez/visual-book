@@ -41,6 +41,7 @@ export function SiteFooter() {
             <span className="brand-mark">مَرقوم</span>
           </Link>
           <p>منصّة مَرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى وتُسمع.</p>
+          <p className="footer-owner">إشراف بمُلكيّة خاصّة لـ : عبدالعزيز الدوسري (أبو سعود)</p>
         </div>
         <nav className="footer-nav" aria-label="الرفوف">
           <Link href="/">المكتبة</Link>

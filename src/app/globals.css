@@ -884,3 +884,4 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .side-nav a, .side-nav a::before { transition: none; }
 }
+.footer-brand .footer-owner { margin-top: 0.25rem; font-size: 0.92rem; color: var(--accent); }

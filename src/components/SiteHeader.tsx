@@ -3,6 +3,7 @@ import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
 import { LogoMark } from "./Logo";
+import { MusicToggle } from "./BackgroundMusic";
 
 export function SiteHeader() {
   return (
@@ -21,6 +22,7 @@ export function SiteHeader() {
                 <Link key={s.id} href={`/shelves/${s.id}`}>{s.short}</Link>
               ))}
             </nav>
+            <MusicToggle />
             <ThemeToggle />
           </div>
         </div>

@@ -1,0 +1,56 @@
+/** أنواع مشاركات الزوّار (مشتركة بين الخادم والمتصفّح) */
+
+export type SubmissionKind = "reflection" | "art";
+export type SubmissionStatus = "pending" | "approved" | "rejected";
+
+export interface Submission {
+  id: string;
+  kind: SubmissionKind;
+  status: SubmissionStatus;
+  createdAt: string;
+  reviewedAt?: string;
+  /** اسم الكاتب أو الرسّام أو لقبه كما يريد أن يظهر */
+  name: string;
+  title: string;
+  /** نصّ الخاطرة */
+  text?: string;
+  /** حقول الرسمة الاختيارية: عن الرسمة، الأسلوب المستخدم، مناسبة الرسمة، تاريخ الرسمة */
+  about?: string;
+  style?: string;
+  occasion?: string;
+  date?: string;
+  image?: { type: string; width: number; height: number; bytes: number };
+}
+
+/** ما يُعرض للعموم بعد الاعتماد */
+export interface PublicSubmission {
+  id: string;
+  kind: SubmissionKind;
+  createdAt: string;
+  publishedAt: string;
+  name: string;
+  title: string;
+  text?: string;
+  about?: string;
+  style?: string;
+  occasion?: string;
+  date?: string;
+  image?: Submission["image"];
+}
+
+export const LIMITS = {
+  name: 60,
+  title: 120,
+  textMin: 20,
+  text: 8000,
+  about: 1500,
+  style: 120,
+  occasion: 200,
+  date: 60,
+  /** حدّ الصورة بعد ضغطها في المتصفّح (دوالّ Netlify تقبل ٦ م.ب للطلب) */
+  imageBytes: 4_500_000,
+  perHour: 6,
+} as const;
+
+export const KIND_LABEL: Record<SubmissionKind, string> = { reflection: "خاطرة", art: "رسمة" };
+export const ANONYMOUS = "زائر من مرقوم";

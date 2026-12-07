@@ -6,6 +6,7 @@ import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
+import { VisitorWall } from "@/components/VisitorWall";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -39,9 +40,14 @@ export default async function ShelfPage({ params }: Props) {
             {books.length > 0 && <ShelfGrid books={books} label={shelf.name} />}
             <ArtGallery artworks={await getAllArtworks()} label="لوحات عالمية" />
           </>
+        ) : shelf.id === "reflections" ? (
+          // رفّ الخواطر: إن لم تكن فيه أعمال بعد فدعوة الزوّار تغني عن شريط «قريباً»
+          books.length > 0 && <ShelfGrid books={books} label={shelf.name} />
         ) : (
           <ShelfGrid books={books} label={shelf.name} />
         )}
+        {shelf.id === "reflections" && <VisitorWall kind="reflection" />}
+        {shelf.id === "art" && <VisitorWall kind="art" />}
       </main>
       <SiteFooter />
     </>

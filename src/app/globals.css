@@ -303,14 +303,6 @@ button { font: inherit; color: inherit; }
 .page-text.verse p { margin: 0 auto 1.5em; max-width: 30em; }
 .page-text.verse p::after { content: "◆"; display: block; font-size: 0.55em; color: var(--accent); opacity: 0.45; line-height: 1.6; }
 .page-text p.verse { white-space: pre-line; text-align: center; font-style: normal; }
-.page-text .w {
-  border-radius: 4px; padding: 0.05em 0.04em; margin: -0.05em -0.04em;
-  transition: background-color 0.18s, color 0.3s; cursor: pointer;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
-}
-.page-text .w:hover { background: var(--surface-2); }
-.reader[data-highlight="on"] .page-text.playing .w.read { color: var(--read); }
-.reader[data-highlight="on"] .page-text .w.active { background: var(--highlight); color: var(--ink); }
 .page-end { text-align: center; color: var(--muted); margin-top: 2rem; font-size: 0.95rem; }
 .page-end .ornament { margin: 1rem auto; }
 
@@ -318,7 +310,7 @@ button { font: inherit; color: inherit; }
 .notes summary { cursor: pointer; }
 .notes ul { padding-inline-start: 1.2rem; line-height: 1.9; }
 
-/* مشغّل الصوت */
+/* شريط التنقل السفلي في القارئ */
 .player {
   position: fixed; inset-inline: 0; bottom: 0; z-index: 40;
   padding: 0.6rem max(1rem, env(safe-area-inset-right)) calc(0.6rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
@@ -326,20 +318,6 @@ button { font: inherit; color: inherit; }
   border-top: 1px solid var(--line);
 }
 .player-inner { width: min(1100px, 100%); margin-inline: auto; display: flex; align-items: center; gap: 0.75rem; }
-.player .play {
-  width: 52px; height: 52px; flex: none; border-radius: 999px; border: none; cursor: pointer;
-  background: var(--accent); color: var(--accent-ink); display: grid; place-items: center;
-  box-shadow: 0 6px 18px -8px var(--accent);
-}
-.player .play svg { width: 24px; height: 24px; }
-.player .timeline { flex: 1; display: flex; align-items: center; gap: 0.7rem; min-width: 0; }
-.player .time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.9rem; min-width: 2.8rem; text-align: center; }
-.player input[type="range"] { flex: 1; min-width: 0; accent-color: var(--accent); height: 28px; cursor: pointer; }
-.player .rate {
-  min-width: 3.2rem; height: 36px; border-radius: 999px; border: 1px solid var(--line);
-  background: transparent; cursor: pointer; font-size: 0.9rem; font-variant-numeric: tabular-nums;
-}
-.player .placeholder-flag { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
 .player.compact .player-inner { justify-content: space-between; }
 
 /* لوحة الإعدادات */
@@ -555,7 +533,7 @@ button { font: inherit; color: inherit; }
 ::view-transition-new(.page-in) {
   animation: 420ms cubic-bezier(0, 0, 0.2, 1) 160ms both vb-fade-in, 700ms var(--ease) 120ms both vb-slide-in;
 }
-/* الأشرطة الثابتة (الترويسة، شريط القارئ، مشغّل الصوت) لا تنزلق مع الصفحة:
+/* الأشرطة الثابتة (الترويسة، شريط القارئ، شريط التنقل) لا تنزلق مع الصفحة:
    لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
 .reader-bar { view-transition-name: reader-bar; }
 .player { view-transition-name: player; }

@@ -31,4 +31,4 @@ https://github.com/settings/personal-access-tokens/new?name=Marqom%20Dashboard&d
 - **اعتماد الحقوق:** أي عمل لم تُعتمد حقوقه يدوياً لا يُبنى إطلاقاً، مهما كانت حالته (انظر [RIGHTS.md](RIGHTS.md)).
 - **لوحات مرفوعة:** `image.src` بديل عن `image.commons`، و`aspect` وبعض الحقول الوصفية صارت اختيارية.
 
-حقول لا تظهر في اللوحة (`timing`، `narration`، `editorialNotes`، `artDirection`، `characters`…) تُحفظ كما هي عند التعديل.
+حقول لا تظهر في اللوحة (`audio`، `timing`، `narration`، `editorialNotes`، `artDirection`، `characters`…) تُحفظ كما هي عند التعديل.

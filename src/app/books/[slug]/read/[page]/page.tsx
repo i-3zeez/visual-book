@@ -33,7 +33,7 @@ export default async function ReadPage({ params }: Props) {
       slug={slug}
       bookTitle={book.title}
       author={book.author}
-      page={page}
+      page={withoutNarration(page)}
       pageId={id}
       index={index}
       total={book.pages.length}
@@ -41,4 +41,11 @@ export default async function ReadPage({ params }: Props) {
       nextId={book.pages[index + 1] ?? null}
     />
   );
+}
+
+/** الإلقاء الصوتي ملغى من المنصة: لا نرسل ملفه ولا توقيته ولا نصّه المشكول إلى المتصفح */
+function withoutNarration<T extends { audio?: unknown; timing?: unknown; narration?: unknown }>(page: T) {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { audio, timing, narration, ...rest } = page;
+  return rest;
 }

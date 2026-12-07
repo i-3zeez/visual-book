@@ -7,7 +7,7 @@ import "./globals.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.com"),
+  metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
   title: { default: "مرقوم — منصّة القراءة المرئية", template: "%s · مرقوم" },
   description: "منصّة مرقوم: نصوص أدبية عربية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات.",
   applicationName: "مرقوم",

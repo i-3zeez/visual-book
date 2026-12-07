@@ -2,7 +2,7 @@
 
 ## ما هو مفعّل في الكود (`next.config.ts`)
 ترويسات أمان على كل صفحات الموقع:
-- **Content-Security-Policy**: لا يُحمَّل إلا ما يحتاجه الموقع: ملفاته نفسها، ولوحات ويكيميديا كومنز (`commons.wikimedia.org` و`upload.wikimedia.org`). يمنع تضمين الموقع داخل مواقع أخرى (`frame-ancestors 'none'`).
+- **Content-Security-Policy**: لا يُحمَّل إلا ما يحتاجه الموقع: ملفاته نفسها، ولوحات ويكيميديا كومنز (`*.wikimedia.org`: commons وthumb وupload). يمنع تضمين الموقع داخل مواقع أخرى (`frame-ancestors 'none'`).
 - **Strict-Transport-Security**: HTTPS إلزامي لمدة سنة.
 - **X-Frame-Options: DENY**، **X-Content-Type-Options: nosniff**، **Referrer-Policy**، **Permissions-Policy** (لا كاميرا ولا ميكروفون ولا موقع جغرافي)، **Cross-Origin-Opener-Policy**.
 

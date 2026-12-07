@@ -1,15 +1,37 @@
 /* ——— رفّ الرسم: معرض اللوحات وصفحة اللوحة ——— */
-.art-gallery { columns: 4 230px; column-gap: 2rem; padding: 1rem 0 4rem; }
-.art-card { break-inside: avoid; margin: 0 0 2.4rem; display: flex; flex-direction: column; gap: 0.8rem; }
+/* شبكة موحّدة: كل بطاقة بالمقاس نفسه، واللوحة كاملة بلا قصّ داخل إطار بنسبة ثابتة (4:5) على خلفية «ماتّ» */
+.art-gallery {
+  display: grid; gap: 2.4rem 1.8rem; align-items: start;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  padding: 1rem 0 4rem;
+}
+.art-card { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; }
 .art-frame {
-  display: block; padding: 10px; background: var(--surface); border: 1px solid var(--line);
-  box-shadow: var(--shadow); border-radius: 3px;
+  display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px;
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px;
+  box-shadow: inset 0 0 0 8px var(--surface), var(--shadow);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
-.art-frame img { width: 100%; height: auto; background: var(--surface-2); }
+.art-frame img {
+  width: 100%; height: 100%; object-fit: contain; background: transparent;
+  filter: drop-shadow(0 6px 10px rgba(30, 20, 10, 0.28));
+}
 .art-card:hover .art-frame { transform: translateY(-5px); }
-.art-card h3 { font-size: 1.2rem; margin: 0; line-height: 1.4; }
-.art-card .meta { color: var(--muted); font-size: 0.92rem; }
+.art-card-text { display: grid; gap: 0.15rem; }
+.art-card h3 {
+  font-size: 1.15rem; margin: 0; line-height: 1.45;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.art-card .meta {
+  color: var(--muted); font-size: 0.9rem; line-height: 1.6;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 560px) {
+  .art-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem; }
+  .art-frame { padding: 9px; box-shadow: inset 0 0 0 5px var(--surface), var(--shadow); }
+  .art-card h3 { font-size: 1.02rem; }
+  .art-card .meta { font-size: 0.82rem; }
+}
 .art-more { text-align: center; margin: -2rem 0 3rem; }
 
 .art-hero { padding: 2.5rem 0 1rem; }
@@ -17,7 +39,49 @@
   display: grid; place-items: center; padding: 2rem; border-radius: var(--radius);
   background: var(--surface-2);
 }
-.art-stage a { display: block; cursor: zoom-in; }
+.art-zoom-trigger {
+  position: relative; display: block; padding: 0; border: 0; background: none; cursor: zoom-in; color: inherit;
+}
+.art-zoom-hint {
+  position: absolute; inset-block-end: 14px; inset-inline-start: 14px; z-index: 2;
+  padding: 0.25rem 0.8rem; border-radius: 999px; font-size: 0.9rem;
+  background: rgba(20, 16, 10, 0.62); color: #fff6e2; opacity: 0; transition: opacity 0.25s;
+}
+.art-zoom-trigger:hover .art-zoom-hint, .art-zoom-trigger:focus-visible .art-zoom-hint { opacity: 1; }
+@media (hover: none) { .art-zoom-hint { opacity: 1; } }
+
+/* عارض التكبير داخل الصفحة */
+.art-lightbox {
+  position: fixed; inset: 0; z-index: 1000; background: rgba(10, 9, 7, 0.94);
+  display: grid; grid-template-rows: 1fr auto; animation: art-lb-in 0.25s var(--ease);
+}
+@keyframes art-lb-in { from { opacity: 0; } }
+.art-lightbox-stage {
+  position: relative; overflow: hidden; touch-action: none; user-select: none;
+  display: grid; place-items: center; cursor: zoom-in; padding: 1.5rem;
+}
+.art-lightbox-stage.zoomed { cursor: grab; }
+.art-lightbox-stage.zoomed.dragging { cursor: grabbing; }
+.art-lightbox-stage img {
+  max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain;
+  transform-origin: center center; will-change: transform; transition: transform 0.12s ease-out;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.8);
+}
+.art-lightbox-stage.dragging img { transition: none; }
+.art-lightbox-preload { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.art-lightbox-bar {
+  position: absolute; inset-block-start: 14px; inset-inline-end: 14px; display: flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem; border-radius: 999px; background: rgba(30, 26, 20, 0.85); border: 1px solid rgba(201, 164, 92, 0.4);
+}
+.art-lightbox-bar button {
+  width: 42px; height: 42px; border-radius: 50%; border: 0; background: transparent; color: #f3e6c6;
+  font-size: 1.25rem; cursor: pointer; line-height: 1;
+}
+.art-lightbox-bar button:hover:not(:disabled) { background: rgba(201, 164, 92, 0.25); }
+.art-lightbox-bar button:disabled { opacity: 0.35; cursor: default; }
+.art-lightbox-pct { min-width: 3.2rem; text-align: center; color: #d9c79f; font-size: 0.95rem; }
+.art-lightbox-title { text-align: center; color: #d9c79f; padding: 0.6rem 1rem 1rem; font-size: 1rem; }
+.art-lightbox-title span { color: #9a8c70; font-size: 0.9rem; }
 .art-stage img {
   width: auto; height: auto; max-width: 100%; max-height: 78vh;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 30px 60px -20px rgba(0, 0, 0, 0.55);
@@ -48,6 +112,17 @@
   background: var(--surface); color: var(--ink); transition: background 0.2s, color 0.2s;
 }
 .art-nav a:hover .art-nav-name { background: var(--accent); color: var(--accent-ink); }
+/* اللمعة الذهبية نفسها التي تعبر بطاقات الرسمات (globals.css) */
+.art-nav-name { position: relative; overflow: hidden; isolation: isolate; }
+.art-nav-name::after {
+  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
+  background: linear-gradient(110deg, transparent 28%, rgba(232, 207, 150, 0.18) 38%, rgba(255, 238, 196, 0.78) 50%, rgba(232, 207, 150, 0.18) 62%, transparent 72%);
+  transform: translateX(120%); transition: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .art-nav a:hover .art-nav-name::after { transform: translateX(-120%); transition: transform 1.1s cubic-bezier(0.45, 0, 0.25, 1); }
+}
+@media (prefers-reduced-motion: reduce) { .art-nav-name::after { display: none; } }
 .art-nav .next { text-align: left; margin-inline-start: auto; }
 
 @media (max-width: 860px) {

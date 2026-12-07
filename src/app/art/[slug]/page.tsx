@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { artImageUrl, commonsPage, getAllArtworks, getArtSlugs, getArtwork } from "@/lib/art";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ArtImage } from "@/components/Art";
+import { ArtZoom } from "@/components/ArtZoom";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -41,10 +42,10 @@ export default async function ArtworkPage({ params }: Props) {
         </nav>
 
         <figure className="art-stage">
-          <a href={artImageUrl(art.image)} target="_blank" rel="noopener" title="فتح اللوحة بأعلى دقة">
+          <ArtZoom src={artImageUrl(art.image, 1400)} hiSrc={artImageUrl(art.image, 4000)} alt={art.image.alt} title={art.title}>
             <ArtImage art={art} width={1400} eager />
-          </a>
-          <figcaption>اضغط على اللوحة لفتحها بأعلى دقة متاحة</figcaption>
+          </ArtZoom>
+          <figcaption>اضغط على اللوحة لتكبيرها، ثم قرّب وبعّد بالعجلة أو بإصبعين، واسحبها للتنقّل</figcaption>
         </figure>
 
         <header className="art-title">

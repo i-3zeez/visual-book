@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» تعمل عند فتح الموقع وتتكرّر بلا انقطاع
+ * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» (بظهور وخفوت تدريجيين في الملف نفسه) تعمل عند فتح الموقع وتتكرّر
  * بمستوى ٢٥٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
  *
  * - المتصفحات تمنع التشغيل التلقائي بالصوت قبل أول تفاعل؛ فإن رُفض نبدأ مع أول
@@ -16,7 +16,7 @@ import settings from "../../content/site/settings.json";
 
 /** تُضبط من لوحة التحكم: content/site/settings.json (المستوى من 0 إلى 100) */
 export const MUSIC_ENABLED = settings.music?.enabled !== false && !!settings.music?.src;
-export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v2.mp3";
+export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v3.mp3";
 export const MUSIC_VOLUME = Math.min(1, Math.max(0, (settings.music?.volume ?? 25) / 100));
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;
@@ -100,13 +100,33 @@ export function startMusic() {
 
   try { set({ muted: localStorage.getItem(MUTED_KEY) === "1" }); } catch { /* وضع خاص */ }
 
+  // نسخة واحدة فقط على مستوى الصفحة كلها: إن وُجد مشغّل سابق (من حزمة مكرّرة أو
+  // إعادة تركيب) نوقفه ونفرّغه قبل إنشاء الجديد، فلا تتداخل مقطوعتان أبداً.
+  const w = window as unknown as { __marqomMusic?: HTMLAudioElement };
+  if (w.__marqomMusic) {
+    w.__marqomMusic.pause();
+    w.__marqomMusic.removeAttribute("src");
+    w.__marqomMusic.load();
+  }
   audio = new Audio(MUSIC_SRC);
-  audio.loop = true;
+  w.__marqomMusic = audio;
+  // التكرار يدوي لا عبر loop: حين تنتهي المقطوعة (وقد خفتت في آخرها) تبدأ من
+  // أولها في العنصر نفسه، فلا يمكن أن تعمل نسختان معاً.
+  audio.loop = false;
   audio.preload = "auto";
   audio.volume = 0;
   audio.dataset.role = "background-music";
   audio.addEventListener("play", () => set({ playing: true }));
-  audio.addEventListener("pause", () => set({ playing: false }));
+  audio.addEventListener("pause", () => { if (!audio?.ended) set({ playing: false }); });
+  audio.addEventListener("ended", () => {
+    const a = audio;
+    if (!a) return;
+    a.currentTime = 0;
+    if (shouldPlay()) {
+      a.volume = MUSIC_VOLUME; // الخفوت والظهور مدمجان في الملف نفسه
+      a.play().catch(() => set({ playing: false }));
+    } else set({ playing: false });
+  });
 
   // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)
   const isNarration = (t: EventTarget | null) =>

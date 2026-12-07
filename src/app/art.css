@@ -42,7 +42,12 @@
 .art-details { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 .art-nav { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0 1rem; border-top: 1px solid var(--line); }
 .art-nav a { max-width: 48%; }
-.art-nav small { display: block; color: var(--muted); }
+.art-nav small { display: block; color: var(--muted); margin-bottom: 0.35rem; }
+.art-nav-name {
+  display: inline-block; padding: 0.45rem 1.1rem; border: 1.5px solid var(--accent); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--ink); transition: background 0.2s, color 0.2s;
+}
+.art-nav a:hover .art-nav-name { background: var(--accent); color: var(--accent-ink); }
 .art-nav .next { text-align: left; margin-inline-start: auto; }
 
 @media (max-width: 860px) {

@@ -1,6 +1,6 @@
 /** أنواع مشاركات الزوّار (مشتركة بين الخادم والمتصفّح) */
 
-export type SubmissionKind = "reflection" | "art";
+export type SubmissionKind = "reflection" | "art" | "poem";
 export type SubmissionStatus = "pending" | "approved" | "rejected";
 
 export interface Submission {
@@ -12,9 +12,10 @@ export interface Submission {
   /** اسم الكاتب أو الرسّام أو لقبه كما يريد أن يظهر */
   name: string;
   title: string;
-  /** نصّ الخاطرة */
+  /** نصّ الخاطرة أو القصيدة (القصيدة: كل بيت في سطر، والشطران يفصل بينهما *** أو …) */
   text?: string;
-  /** حقول الرسمة الاختيارية: عن الرسمة، الأسلوب المستخدم، مناسبة الرسمة، تاريخ الرسمة */
+  /** حقول الرسمة الاختيارية: عن الرسمة، الأسلوب المستخدم، مناسبة الرسمة، تاريخ الرسمة.
+   *  للقصيدة: style = نوع القصيدة، occasion = مناسبتها */
   about?: string;
   style?: string;
   occasion?: string;
@@ -52,5 +53,6 @@ export const LIMITS = {
   perHour: 6,
 } as const;
 
-export const KIND_LABEL: Record<SubmissionKind, string> = { reflection: "خاطرة", art: "رسمة" };
+export const KIND_LABEL: Record<SubmissionKind, string> = { reflection: "خاطرة", art: "رسمة", poem: "قصيدة" };
+export const isSubmissionKind = (k: unknown): k is SubmissionKind => k === "reflection" || k === "art" || k === "poem";
 export const ANONYMOUS = "زائر من مَرقوم";

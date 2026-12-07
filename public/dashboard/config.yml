@@ -73,8 +73,8 @@ collections:
         default: books
         options:
           - { label: رفّ الكتب, value: books }
-          - { label: رفّ الشعر, value: poetry }
-          - { label: رفّ الخواطر, value: reflections }
+          - { label: "رفّ الشعر · روائع الشعر العربي", value: poetry }
+          - { label: "رفّ الخواطر · خواطر الأدباء", value: reflections }
       - name: status
         label: حالة العمل
         widget: select
@@ -215,7 +215,7 @@ collections:
   - name: art
     label: اللوحات (رفّ الرسم)
     label_singular: لوحة
-    description: لوحات رفّ الرسم. ارفع صورة اللوحة، أو اكتب اسم ملفها في ويكيميديا كومنز.
+    description: لوحات رفّ «رسمات عالمية» (تحت رفّ الرسم). ارفع صورة اللوحة، أو اكتب اسم ملفها في ويكيميديا كومنز. رسمات الزوّار لا تُدار من هنا بل من صفحة المراجعة /admin.
     icon: palette
     folder: content/art
     format: json

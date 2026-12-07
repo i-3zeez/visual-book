@@ -4,6 +4,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
+import { SiteNav } from "./SiteNav";
 
 export function SiteHeader() {
   return (
@@ -17,11 +18,7 @@ export function SiteHeader() {
             <span className="brand-sub">MARQOM</span>
           </Link>
           <div className="header-end">
-            <nav className="site-nav" aria-label="أقسام الموقع">
-              {SHELVES.map((s) => (
-                <Link key={s.id} href={`/shelves/${s.id}`}>{s.short}</Link>
-              ))}
-            </nav>
+            <SiteNav />
             <MusicToggle />
             <ThemeToggle />
           </div>

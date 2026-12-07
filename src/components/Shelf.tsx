@@ -21,7 +21,7 @@ export function ShelfNav({ current }: { current?: ShelfId }) {
 
 export function BookCard({ book }: { book: BookSummary }) {
   return (
-    <article className="book-card">
+    <article className="book-card" data-shelf={book.shelf}>
       <Link href={`/books/${book.slug}`} aria-label={`${book.title} — ${book.author}`}>
         <BookCover book={book} />
       </Link>

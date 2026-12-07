@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» (بظهور وخفوت تدريجيين في الملف نفسه) تعمل عند فتح الموقع وتتكرّر
+ * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» تظهر تدريجياً عند فتح الموقع وتتكرّر بلا انقطاع طوال التصفّح
  * بمستوى ٢٥٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
  *
  * - المتصفحات تمنع التشغيل التلقائي بالصوت قبل أول تفاعل؛ فإن رُفض نبدأ مع أول
@@ -16,10 +16,12 @@ import settings from "../../content/site/settings.json";
 
 /** تُضبط من لوحة التحكم: content/site/settings.json (المستوى من 0 إلى 100) */
 export const MUSIC_ENABLED = settings.music?.enabled !== false && !!settings.music?.src;
-export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v3.mp3";
+export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v4.mp3";
 export const MUSIC_VOLUME = Math.min(1, Math.max(0, (settings.music?.volume ?? 25) / 100));
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;
+/** ظهور تدريجي عند بدء الموسيقى */
+const FADE_IN_MS = 3000;
 
 interface MusicState {
   muted: boolean;
@@ -41,12 +43,12 @@ function set(patch: Partial<MusicState>) {
   listeners.forEach((l) => l());
 }
 
-function fadeTo(target: number, then?: () => void) {
+function fadeTo(target: number, then?: () => void, ms = FADE_MS) {
   if (!audio) return;
   if (fadeTimer) clearInterval(fadeTimer);
   const a = audio;
   const from = a.volume;
-  const steps = Math.max(1, Math.round(FADE_MS / 40));
+  const steps = Math.max(1, Math.round(ms / 40));
   let i = 0;
   fadeTimer = setInterval(() => {
     i++;
@@ -71,7 +73,7 @@ async function tryPlay(): Promise<boolean> {
   audio.volume = 0;
   try {
     await audio.play();
-    fadeTo(MUSIC_VOLUME);
+    fadeTo(MUSIC_VOLUME, undefined, FADE_IN_MS);
     return true;
   } catch {
     return false;
@@ -110,23 +112,21 @@ export function startMusic() {
   }
   audio = new Audio(MUSIC_SRC);
   w.__marqomMusic = audio;
-  // التكرار يدوي لا عبر loop: حين تنتهي المقطوعة (وقد خفتت في آخرها) تبدأ من
-  // أولها في العنصر نفسه، فلا يمكن أن تعمل نسختان معاً.
-  audio.loop = false;
+  // تكرار متّصل بلا خفوت ولا فاصل: المتصفح يعيد الملف نفسه من أوله في العنصر نفسه
+  audio.loop = true;
   audio.preload = "auto";
   audio.volume = 0;
   audio.dataset.role = "background-music";
   audio.addEventListener("play", () => set({ playing: true }));
-  audio.addEventListener("pause", () => { if (!audio?.ended) set({ playing: false }); });
-  audio.addEventListener("ended", () => {
-    const a = audio;
-    if (!a) return;
-    a.currentTime = 0;
-    if (shouldPlay()) {
-      a.volume = MUSIC_VOLUME; // الخفوت والظهور مدمجان في الملف نفسه
-      a.play().catch(() => set({ playing: false }));
-    } else set({ playing: false });
-  });
+  audio.addEventListener("pause", () => set({ playing: false }));
+
+  // خفوت عند مغادرة الموقع أو إغلاق الصفحة، بقدر ما يسمح به المتصفح
+  // (أغلب المتصفحات تقطع الصوت فوراً عند الإغلاق، فلا يُسمع إلا جزء منه)
+  const fadeOutOnLeave = () => { if (audio && !audio.paused) fadeTo(0, undefined, 400); };
+  window.addEventListener("beforeunload", fadeOutOnLeave);
+  window.addEventListener("pagehide", fadeOutOnLeave);
+  // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي
+  window.addEventListener("pageshow", (e) => { if (e.persisted) void tryPlay(); });
 
   // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)
   const isNarration = (t: EventTarget | null) =>

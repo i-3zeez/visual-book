@@ -32,6 +32,54 @@
     "translation": "ترجمة عربية خاصة بمنصة الكتاب المرئي عن الأصل الإنجليزي، 2026.",
     "fidelityNote": "الترجمة كاملة غير مختصرة: كل فقرة في الأصل لها فقرة مقابلة (285 فقرة في الفصول العشرة). الأسماء منقولة بنطقها الإنجليزي، والأناشيد مترجمة شعراً مع الحفاظ على معاني الأبيات، وما اقتضى التكييف (كالحروف الأبجدية والخطأ الإملائي في «صديق») مشروح في ملاحظات الصفحة."
   },
+  "rights": {
+    "authorDeathYear": 1950,
+    "authorDeathNote": "21 يناير 1950، لندن",
+    "firstPublicationYear": 1945,
+    "firstPublicationNote": "لندن، 17 أغسطس 1945",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Project Gutenberg Australia",
+        "rightsStatus": "base-text-only",
+        "note": "نسخة الأصل الإنجليزي المترجم عنها؛ مشروع غوتنبرغ أستراليا ينشر ما هو ملك عام في أستراليا."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل الإنجليزي ملك عام في السعودية (انتهت حمايته 2001 بمعيار 50) وفي دول الـ70 سنة (منذ 2021).",
+    "commercialUse": "allowed",
+    "otherJurisdictions": "ما زال محمياً في الولايات المتحدة حتى 1 يناير 2041 (95 سنة من النشر). لا يُباع لمشترين في أمريكا قبل ذلك.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نسخة Project Gutenberg Australia",
+        "url": "https://gutenberg.net.au/ebooks01/0100011h.html",
+        "date": "2026-12-06"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-07",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين، والترجمة عمل المنصة. التحفّظ: محمي في الولايات المتحدة حتى 2041. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-07",
+        "reviewer": "أبو سعود",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار) بعد عرض السجل والتحفّظات: النشر مجاني الآن، والتحفّظات على النسخ الرقمية تُحسم قبل البيع."
+      }
+    ]
+  },
   "status": "sample",
   "shelf": "books",
   "pageCount": 84,

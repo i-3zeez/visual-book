@@ -32,6 +32,52 @@
     "license": "النص الأصلي في الملكية العامة (قيل قبل نحو أربعة عشر قرناً). نسخة ويكي مصدر منشورة بترخيص CC BY-SA 4.0 لما قد يكون فيها من جهد تحريري.",
     "fidelityNote": "أُخذ النص من نسخة مستخرجة من ويكي مصدر ضمن مدوّنة المعلّقات في مستودع عام على GitHub (pierre-warnier/shannon-entropy)، وهي نسخة تطابق فيها معلّقة امرئ القيس المراجعة 532024 من ويكي مصدر حرفاً حرفاً. ثم طوبقت حروف الأبيات الـ62 مع نسخة مدوّنة CAMeL Treebank (جامعة نيويورك أبوظبي) فتطابقت 61 بيتاً، واختلف البيت الأخير في كلمة واحدة («وَعُدنا» / «وَعُداً») مذكورة في ملاحظاته. رقم مراجعة ويكي مصدر غير معروف لأن الموقع لا يُتاح مباشرة من بيئة العمل، والنص المستخرج محفوظ في source/wikisource-corpus.txt. لم يُغيَّر في النص المعروض إلا تطبيع المسافات."
   },
+  "rights": {
+    "authorDeathYear": 609,
+    "authorDeathNote": "نحو 609م (تقريبي)",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "قيلت في الجاهلية (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "ويكي مصدر العربية",
+        "rightsStatus": "base-text-only",
+        "note": "نُقل النص كما هو. ما قد يكون في نسخة ويكي مصدر من جهد تحريري منشور بترخيص CC BY-SA 4.0، وهو يسمح بالاستخدام التجاري بشرط نسبة النص للمصدر ونشر أي تعديل عليه بالترخيص نفسه. نُقلت عبر مستودع عام على GitHub (pierre-warnier/shannon-entropy) وطوبقت مع CAMeL Treebank؛ رقم مراجعة ويكي مصدر غير معروف."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ملك عام. النص المشكول من ويكي مصدر (CC BY-SA 4.0).",
+    "commercialUse": "conditional",
+    "commercialConditions": "نسبة النص إلى ويكي مصدر بترخيص CC BY-SA 4.0 (مذكورة في صفحة العمل)، ونشر أي تصويب على النص نفسه بالترخيص ذاته. اللوحات والصوت عمل المنصة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "صفحة المصدر في ويكي مصدر (رابط)",
+        "url": "https://ar.wikisource.org/wiki/معلقة_زهير_بن_أبي_سلمى",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "نص ترخيص CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ar"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-07",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام. التحفّظ: شروط CC BY-SA، ورقم مراجعة المصدر غير معروف. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-07",
+        "reviewer": "أبو سعود",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار) بعد عرض السجل والتحفّظات: النشر مجاني الآن، والتحفّظات على النسخ الرقمية تُحسم قبل البيع."
+      }
+    ]
+  },
   "status": "published",
   "shelf": "poetry",
   "pageCount": 10,

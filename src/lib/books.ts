@@ -5,6 +5,7 @@ import { cache } from "react";
 import type { Book, BookSummary, Page } from "./types";
 import { DEFAULT_SHELF } from "./shelves";
 import { tokenize } from "./text";
+import { evaluateRights } from "./rights-rules.mjs";
 
 /**
  * قراءة المحتوى من مجلد content/books وقت البناء (أو وقت الطلب في وضع التطوير).
@@ -18,9 +19,17 @@ async function readJson<T>(file: string): Promise<T> {
   return JSON.parse(await readFile(file, "utf8")) as T;
 }
 
-export const getBookSlugs = cache(async (): Promise<string[]> => {
+/** كل مجلدات الكتب، المعتمدة وغير المعتمدة (لتقرير الحقوق فقط) */
+export const getAllBookSlugs = cache(async (): Promise<string[]> => {
   const entries = await readdir(CONTENT_DIR, { withFileTypes: true });
   return entries.filter((e) => e.isDirectory()).map((e) => e.name).sort();
+});
+
+/** الكتب المسموح بنشرها فقط: ما اكتملت مراجعة حقوقه واعتُمد يدوياً (src/lib/rights-rules.mjs) */
+export const getBookSlugs = cache(async (): Promise<string[]> => {
+  const slugs = await getAllBookSlugs();
+  const books = await Promise.all(slugs.map(getBook));
+  return slugs.filter((_, i) => !!books[i]);
 });
 
 /**
@@ -44,7 +53,10 @@ async function listPageIds(slug: string, listed: string[] = []): Promise<string[
   return [...ordered, ...extra];
 }
 
-export const getBook = cache(async (slug: string): Promise<Book | null> => {
+/**
+ * الكتاب كما في ملفاته، معتمداً أو لا. لا تستخدمه لعرض شيء للزوار؛ استخدم getBook.
+ */
+export const getBookUnchecked = cache(async (slug: string): Promise<Book | null> => {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
   let book: Book;
   try {
@@ -54,6 +66,16 @@ export const getBook = cache(async (slug: string): Promise<Book | null> => {
   }
   const pages = await listPageIds(slug, book.pages);
   return { ...book, slug, pages, pageCount: pages.length };
+});
+
+/**
+ * الكتاب للعرض على الموقع: يعيد null لأي عمل لم تكتمل مراجعة حقوقه أو لم يُعتمد يدوياً،
+ * فلا تُبنى صفحاته ولا يظهر على الرفوف ولا يُفتح برابطه.
+ */
+export const getBook = cache(async (slug: string): Promise<Book | null> => {
+  const book = await getBookUnchecked(slug);
+  if (!book || !evaluateRights(book).publishable) return null;
+  return book;
 });
 
 /**

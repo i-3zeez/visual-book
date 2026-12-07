@@ -1,0 +1,521 @@
+{
+  "mode": "match",
+  "target": 1300,
+  "max": 1750,
+  "from": 1,
+  "skip": {},
+  "chapterTitles": {
+    "1": "صدر الرسالة",
+    "2": "أبواب الرسالة، والكلام في ماهية الحب",
+    "32": "خاتمة الرسالة"
+  },
+  "existingChapter": {},
+  "scenes": {
+    "1": [
+      {
+        "title": "كتاب من المريّة",
+        "kind": "study",
+        "mood": "مودّة، استهلال",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم في داره بشاطبة يفضّ كتاباً جاءه من صديقه في المريّة، والقنديل يضيء الرقّ على مكتب خشبي منقوش.",
+        "prompt": "A young Andalusian scholar in a white turban at a carved wooden desk in Xativa, unfolding a letter by lamplight, horseshoe arch window, Andalusian manuscript painting"
+      }
+    ],
+    "2": [
+      {
+        "title": "أبواب الرسالة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يرتّب أبواب رسالته الثلاثين على أوراق مبسوطة، وحمامة بيضاء تحطّ على حافة النافذة.",
+        "prompt": "Scholar arranging thirty manuscript leaves on a carpet, a white dove with a ring-collar on the window sill, Andalusian interior"
+      },
+      {
+        "anchor": "الحب - أعزك الله - أوله هزل",
+        "title": "ماهية الحب",
+        "kind": "cosmos",
+        "mood": "تأمّل فلسفي",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "اتصال بين أجزاء النفوس المقسومة في أصل عنصرها الرفيع: نوران يلتقيان في سماء زرقاء مرصّعة بالنجوم فوق قرطبة.",
+        "prompt": "Two soft lights meeting in a deep blue starry sky above Cordoba's rooftops, symbolic, gold leaf stars, no figures"
+      },
+      {
+        "anchor": "خبر: ولقد علمت فتى",
+        "title": "الفتى الذي لا يريد شفاءه",
+        "kind": "room",
+        "mood": "شفقة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يجالس فتى أضناه الحب، مطرقاً في صحن دار أندلسية، ويقول له: فرّج الله عنك.",
+        "prompt": "Two young men seated in an Andalusian courtyard, one bowed in lovesickness, the other consoling him, fountain and orange tree"
+      }
+    ],
+    "3": [
+      {
+        "title": "علامات الحب",
+        "kind": "court",
+        "mood": "رهافة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "مجلس في صحن دار قرطبية: فتى لا يرفع عينه عن موضع الحبيب، يدور معه كما تدور الحرباء مع الشمس.",
+        "prompt": "Andalusian courtyard gathering, a young man gazing intently across the court, figures in silhouette behind a latticed screen, fountain, Hadith Bayad wa Riyad manuscript style"
+      },
+      {
+        "anchor": "والسهر من أعراض المحبين",
+        "title": "السهر ورعي النجوم",
+        "kind": "night",
+        "mood": "سهر",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ ساهر على سطح داره يرعى النجوم حتى الفجر، والقمر فوق مآذن قرطبة.",
+        "prompt": "A sleepless young man on an Andalusian rooftop at night watching the stars, crescent moon over Cordoba minarets"
+      },
+      {
+        "anchor": "خبر: وإني لأعلم بعض من كان محبوبه",
+        "title": "انتظار الزيارة",
+        "kind": "alley",
+        "mood": "ترقّب",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "فتى يذرع زقاقاً ضيّقاً بين البيوت البيضاء جيئةً وذهاباً، ينتظر زيارة وُعد بها.",
+        "prompt": "A young man pacing a narrow whitewashed Andalusian alley at dusk, waiting, lanterns"
+      },
+      {
+        "anchor": "خبر: ولقد أذكرني هذا الفصل",
+        "title": "وداع أبي بكر",
+        "kind": "city",
+        "mood": "حنين",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم وصاحبه أبو بكر بن إسحاق يتوادعان عند باب من أبواب قرطبة، ودمعة لا تكاد تجري.",
+        "prompt": "Two friends bidding farewell at a horseshoe-arched city gate of Cordoba, restrained emotion, morning light"
+      }
+    ],
+    "4": [
+      {
+        "title": "من أحب في النوم",
+        "kind": "moon",
+        "mood": "حلم",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "نائم في غرفة يغمرها ضوء القمر، وطيف غامض يلوح له في حلمه بين سحب فضية.",
+        "prompt": "A sleeper in a moonlit Andalusian chamber, a veiled dreamlike silhouette in silver clouds above him, symbolic"
+      }
+    ],
+    "5": [
+      {
+        "title": "الحب بالوصف",
+        "kind": "garden",
+        "mood": "تخيّل",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "فتى يصغي إلى صديق يصف له من لم يره، وصورة متخيّلة ترتسم كغيمة في حديقة.",
+        "prompt": "Two men talking in an Andalusian garden, a faint imagined silhouette forming like mist between cypress trees"
+      }
+    ],
+    "6": [
+      {
+        "title": "نظرة واحدة",
+        "kind": "city",
+        "mood": "دهشة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "نظرة عابرة من خلف مشربية في سوق قرطبة تقع في قلب فتى فلا تبرحه.",
+        "prompt": "A fleeting glance through a wooden lattice window above a Cordoba market street, a young man stopping still, veiled silhouette behind the lattice"
+      }
+    ],
+    "7": [
+      {
+        "title": "الحب بالمطاولة",
+        "kind": "garden",
+        "mood": "أناة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "شجرة نارنج تنمو على مهل في صحن دار، رمزاً لحب لا يصحّ إلا بطول الصحبة.",
+        "prompt": "A slowly growing orange tree in an Andalusian courtyard across seasons, symbolic, two benches facing each other"
+      }
+    ],
+    "8": [
+      {
+        "title": "صفة لا يستحسن غيرها",
+        "kind": "palace",
+        "mood": "حنين",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم شاباً في قصر أبيه ببلاط مغيث، يتذكّر جارية شقراء أحبّها في صباه فلم يستحسن بعدها سواها.",
+        "prompt": "A young man in an Andalusian palace hall recalling a golden-haired figure seen only from behind a curtain, warm memory, gold leaf"
+      }
+    ],
+    "9": [
+      {
+        "title": "التعريض بالقول",
+        "kind": "court",
+        "mood": "تلميح",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "مجلس أدب يُنشد فيه بيت شعر يحمل معنى خفياً لا يفهمه إلا واحد من الحاضرين.",
+        "prompt": "Andalusian literary gathering on carpets, a poet reciting, one listener lowering his eyes knowingly"
+      }
+    ],
+    "10": [
+      {
+        "title": "الإشارة بالعين",
+        "kind": "court",
+        "mood": "خفاء",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "عينان تتراسلان عبر صحن واسع: غمزة وإطراق وتحريك حاجب.",
+        "prompt": "Close symbolic composition of two pairs of eyes across a courtyard with a fountain between them, Andalusian manuscript style"
+      }
+    ],
+    "11": [
+      {
+        "title": "المراسلة",
+        "kind": "study",
+        "mood": "شوق",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "كتاب مختوم بالمسك يُبلّ بالدمع ويُطوى في رقّ مزخرف.",
+        "prompt": "A love letter on decorated parchment, wax seal, a tear drop smudging the ink, reed pen, lamp"
+      }
+    ],
+    "12": [
+      {
+        "title": "السفير",
+        "kind": "alley",
+        "mood": "حذر",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "رسول متخفٍّ في هيئة رثّة يحمل رسالة عبر زقاق ضيّق، وحمامة مؤدبة تحمل كتاباً في جناحها.",
+        "prompt": "A discreet messenger in modest clothes passing through a narrow alley, a trained dove carrying a note tied to its wing"
+      }
+    ],
+    "13": [
+      {
+        "title": "طي السر",
+        "kind": "room",
+        "mood": "كتمان",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ يطوي سرّه في صدره، جالساً في الظل وقنديل مطفأ إلى جانبه.",
+        "prompt": "A man sitting in shadow in an Andalusian room with an extinguished lamp, hand on chest, keeping a secret"
+      },
+      {
+        "anchor": "خبر: وعلى مثال هذا قتل",
+        "title": "القصر والمحنة",
+        "kind": "palace",
+        "mood": "رهبة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "قصر أموي في قرطبة يخيّم عليه الخوف بعد أن تسرّب سرّ حب إلى السلطان.",
+        "prompt": "Umayyad palace of Cordoba at dusk with ominous clouds, guards at the gate, sense of danger"
+      }
+    ],
+    "14": [
+      {
+        "title": "الإذاعة",
+        "kind": "city",
+        "mood": "انكشاف",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "سرّ ينتشر في المدينة كما تنتشر حمائم من سطح إلى سطح.",
+        "prompt": "Doves scattering from rooftop to rooftop over a whitewashed Andalusian town, symbolic of a secret spreading"
+      }
+    ],
+    "15": [
+      {
+        "title": "الطاعة",
+        "kind": "garden",
+        "mood": "انقياد",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ يغيّر طباعه طوعاً لمحبوبه، كغصن يميل مع الريح في بستان.",
+        "prompt": "A willow branch bending in the wind in an Andalusian garden, a young man walking beside a canal, symbolic of yielding"
+      }
+    ],
+    "16": [
+      {
+        "title": "المخالفة",
+        "kind": "dusk",
+        "mood": "عناد",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "شجرتان تميل كل منهما في اتجاه، على ضفّة نهر الوادي الكبير عند الغروب.",
+        "prompt": "Two trees leaning in opposite directions on the bank of the Guadalquivir at sunset, symbolic"
+      }
+    ],
+    "17": [
+      {
+        "title": "العاذل",
+        "kind": "court",
+        "mood": "لوم",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "رجل يلوم صاحبه في الحب، والآخر يصغي مطرقاً لا يريد أن يسمع.",
+        "prompt": "Two men on cushions, one scolding with raised hand, the other looking away, Andalusian interior"
+      }
+    ],
+    "18": [
+      {
+        "title": "المساعد من الإخوان",
+        "kind": "garden",
+        "mood": "وفاء",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "صديقان يتمشيان في حديقة، أحدهما يحمل عن الآخر همّه ويكتم سرّه.",
+        "prompt": "Two loyal friends walking in an Andalusian garden with cypress and myrtle, one with a hand on the other's shoulder"
+      }
+    ],
+    "19": [
+      {
+        "title": "الرقيب",
+        "kind": "palace",
+        "mood": "توجّس",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "رقيب يجلس في رواق القصر يرصد كل داخل وخارج.",
+        "prompt": "A watchful guardian seated in a palace arcade observing passers, Andalusian arches, long shadows"
+      }
+    ],
+    "20": [
+      {
+        "title": "الواشي",
+        "kind": "alley",
+        "mood": "خبث",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "واشٍ يهمس في أذن رجل عند زاوية زقاق، وظلّه يمتدّ طويلاً على الجدار.",
+        "prompt": "A whispering slanderer at a street corner, his long shadow on a whitewashed wall, ominous"
+      }
+    ],
+    "21": [
+      {
+        "title": "الوصل",
+        "kind": "garden",
+        "mood": "صفاء",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "بستان أندلسي في الربيع، ماؤه يجري في قنوات بين الورد والآس، رمزاً لصفاء الوصل.",
+        "prompt": "Andalusian garden in spring with water channels, roses and myrtle, two empty cushions facing each other under a pavilion, serene"
+      },
+      {
+        "anchor": "خبر: ومن بديع الوصل",
+        "title": "التحية من خلف الكمّ",
+        "kind": "city",
+        "mood": "حياء",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "من نافذة دار متقابلة يدٌ ملفوفة في كمّها تلوّح بالتحية عبر شارع ضيّق.",
+        "prompt": "From a window across a narrow street, a hand wrapped in a long sleeve waving a greeting, Andalusian houses"
+      }
+    ],
+    "22": [
+      {
+        "title": "الهجر",
+        "kind": "dusk",
+        "mood": "جفاء",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "باب موصد في دار قرطبية عند الغروب، وأوراق شجر يابسة على العتبة.",
+        "prompt": "A closed carved wooden door of a Cordoban house at sunset, dry leaves on the threshold, melancholy"
+      },
+      {
+        "anchor": "خبر: وأذكر في مثل هذا",
+        "title": "مقبرة باب عامر",
+        "kind": "cemetery",
+        "mood": "عبرة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يجتاز مقبرة باب عامر في قرطبة فيرى ما يبعث على العبرة.",
+        "prompt": "A scholar walking past an old Andalusian cemetery outside Cordoba's gate, cypress trees, evening"
+      }
+    ],
+    "23": [
+      {
+        "title": "الوفاء",
+        "kind": "moon",
+        "mood": "ثبات",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ وفيّ يحفظ العهد في غياب صاحبه، يسقي نبتة على نافذة كل ليلة.",
+        "prompt": "A man watering a potted plant at a moonlit window each night, symbolic of faithfulness, Andalusian house"
+      }
+    ],
+    "24": [
+      {
+        "title": "الغدر",
+        "kind": "storm",
+        "mood": "خيانة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "سحب سود تطفئ قنديلاً على سطح دار، رمزاً للغدر.",
+        "prompt": "Dark storm clouds over an Andalusian rooftop, a lamp blown out by wind, symbolic of betrayal"
+      }
+    ],
+    "25": [
+      {
+        "title": "البين",
+        "kind": "shore",
+        "mood": "فراق",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "قافلة تبتعد على الطريق، ومحبّ واقف على أثرها يودّع.",
+        "prompt": "A caravan departing along a road, a lone figure standing and watching it leave, dust in the evening light"
+      },
+      {
+        "anchor": "خبر: ولقد نعي إلي",
+        "title": "نعي من بلدة نازحة",
+        "kind": "desert",
+        "mood": "فجيعة",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يخرج هائماً بعد أن جاءه نعي من يحبّ من بلد بعيد.",
+        "prompt": "A young man walking alone out of a town into open land after receiving sad news, grey sky"
+      }
+    ],
+    "26": [
+      {
+        "title": "القنوع",
+        "kind": "garden",
+        "mood": "رضا",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ يقنع بأثر من محبوبه: تراب موطئه، أو زيارة طيف في المنام.",
+        "prompt": "A man holding a handful of earth reverently in a garden at dawn, symbolic contentment"
+      }
+    ],
+    "27": [
+      {
+        "title": "الضنى",
+        "kind": "room",
+        "mood": "سقم",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "محبّ نحيل على فراشه، والطبيب يجسّ نبضه فلا يعرف علّته.",
+        "prompt": "A thin lovesick young man on a bed, a physician checking his pulse, Andalusian chamber"
+      }
+    ],
+    "28": [
+      {
+        "title": "السلو",
+        "kind": "river",
+        "mood": "نسيان",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ماء الوادي الكبير يجري هادئاً تحت القنطرة، رمزاً لسلوّ يأتي مع الزمن.",
+        "prompt": "The Guadalquivir flowing calmly under the Roman bridge of Cordoba at morning, serene"
+      },
+      {
+        "anchor": "خبر: وإني لأخبر عني",
+        "title": "نُعم",
+        "kind": "palace",
+        "mood": "حزن",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يذكر جارية ألِفها في صباه في دار أبيه، ماتت فبقي على وفائها سبعة أشهر.",
+        "prompt": "A young man sitting alone in a quiet palace room with a closed lute beside him, grief, Andalusian"
+      }
+    ],
+    "29": [
+      {
+        "title": "الموت",
+        "kind": "cemetery",
+        "mood": "حزن",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "قبر عليه غصن آس في مقبرة أندلسية، رمزاً لمن قتلهم الحب.",
+        "prompt": "A grave with a sprig of myrtle in an Andalusian cemetery, cypress trees, dusk, solemn"
+      }
+    ],
+    "30": [
+      {
+        "title": "قبح المعصية",
+        "kind": "night",
+        "mood": "وعظ",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "قنديل وحيد يضيء مصحفاً مفتوحاً في ليلة حالكة، رمزاً لنور يحجز عن الهوى.",
+        "prompt": "A single lamp illuminating an open book on a lectern in a dark night room, symbolic of conscience, Andalusian"
+      },
+      {
+        "anchor": "وحدثني ثعلب بن موسى",
+        "title": "قصص العبرة",
+        "kind": "city",
+        "mood": "تحذير",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "مدينة أندلسية ليلاً وأبواب موصدة، وحكايات تُروى عن عواقب الهوى.",
+        "prompt": "An Andalusian city at night with closed doors and a single lit window, sober mood"
+      }
+    ],
+    "31": [
+      {
+        "title": "فضل التعفف",
+        "kind": "dawn",
+        "mood": "طهر",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "فجر صافٍ فوق قرطبة، رمزاً للعفّة وصفاء النفس.",
+        "prompt": "Clear dawn over Cordoba's rooftops and minaret, pure light, serene, Andalusian manuscript style"
+      }
+    ],
+    "32": [
+      {
+        "title": "خاتمة الرسالة",
+        "kind": "study",
+        "mood": "ختام",
+        "characters": [
+          "ibn-hazm"
+        ],
+        "description": "ابن حزم يختم رسالته ويطويها، والحمامة البيضاء تطير من النافذة.",
+        "prompt": "A scholar rolling up a finished manuscript, a white ring-collared dove flying out of the window, Andalusian study"
+      }
+    ]
+  },
+  "defaultKind": "study"
+}

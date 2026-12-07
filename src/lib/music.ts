@@ -56,7 +56,8 @@ function fadeTo(target: number, then?: () => void) {
 }
 
 function shouldPlay() {
-  return !state.muted && !ducked && !document.hidden;
+  // تستمر الموسيقى حتى لو صُغّرت النافذة أو انتقل الزائر لتبويب آخر
+  return !state.muted && !ducked;
 }
 
 /** يحاول التشغيل؛ يعيد false إن منعه المتصفح */
@@ -118,12 +119,6 @@ export function startMusic() {
   };
   document.addEventListener("pause", resume, true);
   document.addEventListener("ended", resume, true);
-
-  // إيقاف عند إخفاء التبويب، واستئناف عند العودة
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) audio?.pause();
-    else void tryPlay();
-  });
 
   if (!state.muted) {
     void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });

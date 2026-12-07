@@ -32,6 +32,8 @@ def dump(p, d):
 
 def paginate(paras, target, mx):
     """يقسّم قائمة فقرات إلى صفحات (كل صفحة قائمة فقرات)."""
+    if sum(len(p) for p in paras) <= mx:  # القسم القصير يبقى في صفحة واحدة
+        return ["\n\n".join(paras)]
     units = []  # (text, joiner_before) — joiner "\n\n" بين الفقرات و" " بين أجزاء الفقرة الواحدة
     for p in paras:
         if len(p) <= mx:
@@ -141,6 +143,7 @@ def main(slug, sections_path):
         pages = paginate(rest_paras, target, mx) if rest_paras else []
         # موضع كل صفحة داخل القسم لاختيار مشهدها
         pos = 0
+        first_seen = {}
         for n, text in enumerate(pages):
             start = full.find(text[:60], pos)
             if start < 0:
@@ -155,6 +158,11 @@ def main(slug, sections_path):
                     sys.exit(f"✗ المرساة غير موجودة في القسم {i}: {a}")
                 if at < start + 0.4 * len(text):
                     chosen = d
+            span = cfg.get("anchorSpan")
+            if span and chosen is not None and chosen.get("anchor") and sc and not sc[0].get("anchor"):
+                first = first_seen.setdefault(id(chosen), n)
+                if n - first >= span:  # الحكاية المضمّنة انتهت غالباً: عودة إلى مشهد الباب
+                    chosen = sc[0]
             if chosen is None:
                 chosen = {"title": chap, "kind": cfg.get("defaultKind", "study"), "mood": "", "description": chap, "prompt": ""}
             out.append((None, text, i, chosen))

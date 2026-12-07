@@ -1,0 +1,390 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "from": 4,
+  "skip": {
+    "10": "تخاطب المعتقد",
+    "13": "تجعل الجمال ديناً",
+    "16": "«رأيت الدين مدفوناً…»",
+    "21": "الطبيعة تدّعي الألوهية",
+    "31": "صلاة في معبد الجمال",
+    "36": "تشبيه بقول الله «كن»",
+    "48": "الشاعر ملك بعثته الآلهة",
+    "50": "عقيدة الميلاد",
+    "61": "الأزلية والخلود الذاتي",
+    "62": "مقتل المسيح وروح كلّي"
+  },
+  "dropFirst": {
+    "4": 1
+  },
+  "chapterTitles": {
+    "4": "توطئة",
+    "55": "أغنية"
+  },
+  "scenes": {
+    "14": [
+      {
+        "title": "الحروف النارية",
+        "kind": "night",
+        "mood": "فناء وخلود",
+        "description": "شاعر ساهر تحت نجوم ليل لبناني، وحروف من نور تتصاعد من صفحته نحو السماء.",
+        "prompt": "A poet at night under stars, glowing letters of fire rising from his page into the sky, Gibran-style symbolic art"
+      }
+    ],
+    "15": [
+      {
+        "title": "بين الخرائب",
+        "kind": "ruins",
+        "mood": "حنين، فناء",
+        "description": "أطلال بعلبك تحت ضوء القمر، وطيفان لملك وحبيبته يتحاوران بين الأعمدة.",
+        "prompt": "Moonlit ruins of Baalbek columns, two translucent spirits conversing among them"
+      }
+    ],
+    "17": [
+      {
+        "title": "الموسر وذكرى الأمس",
+        "kind": "garden",
+        "mood": "ندم",
+        "description": "رجل غنيّ يمشي حزيناً في حديقة قصره حتى يبلغ بحيرة، يتذكّر أيام رعيه البسيطة.",
+        "prompt": "A wealthy man walking sadly in his palace garden toward a lake at dusk, remembering a simple shepherd's life"
+      }
+    ],
+    "18": [
+      {
+        "title": "رحماك يا نفس",
+        "kind": "night",
+        "mood": "مناجاة",
+        "description": "رجل وحيد يناجي نفسه، ونفسه طيف من نور يرفرف فوقه في العتمة.",
+        "prompt": "A lonely man in darkness addressing a luminous winged figure of his own soul"
+      }
+    ],
+    "19": [
+      {
+        "title": "الأرملة وابنها",
+        "kind": "snow",
+        "mood": "حزن، رحمة",
+        "description": "كوخ صغير في وادي قاديشا تحت الثلج، وأرملة تحتضن ابنها المريض قرب سراج.",
+        "prompt": "A tiny snowbound cottage in the Qadisha valley at night, a widow holding her sick son by a lamp"
+      }
+    ],
+    "20": [
+      {
+        "title": "الدهر والأمة",
+        "kind": "mountain",
+        "mood": "أسى، رجاء",
+        "description": "راعية على سفح لبنان مع قطيع هزيل، وشيخ وقور هو الدهر يقترب منها.",
+        "prompt": "A shepherdess with a thin flock on a Lebanese mountain slope, an old venerable man approaching"
+      }
+    ],
+    "22": [
+      {
+        "title": "زيارة الحكمة",
+        "kind": "night",
+        "mood": "عزاء",
+        "description": "طيف امرأة نورانية هي الحكمة تقف بجانب سرير شابّ باكٍ وتمسح دموعه.",
+        "prompt": "A radiant female figure of Wisdom standing by the bed of a weeping young man at night"
+      }
+    ],
+    "23": [
+      {
+        "title": "حكاية صديق",
+        "kind": "city",
+        "mood": "تحوّل، حب",
+        "description": "صديقان في شارع بيروتي قديم مساءً، أحدهما تغيّرت ملامحه بنور الحب.",
+        "prompt": "Two friends meeting in an old Beirut street at dusk, one transformed and serene"
+      }
+    ],
+    "24": [
+      {
+        "title": "بين الحقيقة والخيال",
+        "kind": "dusk",
+        "mood": "تأمّل",
+        "description": "سائر على طريق متعرّج بين الجبال، وأمامه أفق ضبابي من الأحلام.",
+        "prompt": "A traveler on a winding mountain road toward a misty horizon of dreams"
+      }
+    ],
+    "25": [
+      {
+        "title": "يا خليلي الفقير",
+        "kind": "alley",
+        "mood": "مواساة",
+        "description": "فقير يأكل خبزه اليابس على عتبة بيت حجري في زقاق ضيّق.",
+        "prompt": "A poor man eating dry bread on a stone doorstep in a narrow alley"
+      }
+    ],
+    "28": [
+      {
+        "title": "طفلان",
+        "kind": "palace",
+        "mood": "تناقض",
+        "description": "أمير على شرفة قصره يبشّر الجموع بمولود، وفي كوخ بعيد أمّ فقيرة تحتضن رضيعها.",
+        "prompt": "A prince announcing a royal birth from a palace balcony, while in a distant hut a poor mother holds her baby"
+      }
+    ],
+    "29": [
+      {
+        "title": "شعراء المهجر",
+        "kind": "study",
+        "mood": "نقد، غيرة على الشعر",
+        "description": "ريشة وقرطاس ودواة على منضدة، وأوزان الشعر تتطاير كخيوط ذهبية.",
+        "prompt": "A quill, inkwell and parchment on a desk, golden threads of poetic meters floating"
+      }
+    ],
+    "30": [
+      {
+        "title": "تحت الشمس",
+        "kind": "desert",
+        "mood": "حكمة",
+        "description": "طيف الملك سليمان يتأمّل الأرض من علوّ تحت شمس لاهبة.",
+        "prompt": "The spirit of a wise ancient king gazing down at the earth under a blazing sun"
+      }
+    ],
+    "32": [
+      {
+        "title": "ملكة الجمال",
+        "kind": "ruins",
+        "mood": "حلم",
+        "description": "أطلال تدمر عند الأصيل، وطيف امرأة نورانية تظهر للشاعر المتعب بين الأعمدة.",
+        "prompt": "Ruins of Palmyra at sunset, a luminous woman appearing to a weary poet among columns"
+      }
+    ],
+    "33": [
+      {
+        "title": "يا لائمي",
+        "kind": "room",
+        "mood": "عزلة",
+        "description": "شابّ في غرفة وحده يطلب من لائمه أن يتركه وأحلامه.",
+        "prompt": "A young man alone in a dim room turning away from a reproachful visitor"
+      }
+    ],
+    "34": [
+      {
+        "title": "مناجاة",
+        "kind": "garden",
+        "mood": "شوق",
+        "description": "شابّ في الغربة يناجي حبيبته، وطيفها في حديقة صغيرة تسقي الأزهار.",
+        "prompt": "A young man far away longing for his beloved, her image watering flowers in a small garden"
+      }
+    ],
+    "35": [
+      {
+        "title": "المجرم",
+        "kind": "alley",
+        "mood": "ظلم",
+        "description": "شابّ قويّ أضعفه الجوع يمدّ يده للمارّة على قارعة الطريق.",
+        "prompt": "A strong young beggar sitting on a city street with outstretched hand, passers-by ignoring him"
+      }
+    ],
+    "37": [
+      {
+        "title": "بيت السعادة",
+        "kind": "palace",
+        "mood": "خيبة",
+        "description": "قلب على هيئة مسافر يقف حائراً أمام باب قصر فخم فارغ.",
+        "prompt": "A small traveler standing bewildered before the gates of an empty luxurious mansion"
+      }
+    ],
+    "38": [
+      {
+        "title": "مدينة الماضي",
+        "kind": "mountain",
+        "mood": "تأمّل",
+        "description": "الحياة امرأة نورانية تشير من سفح جبل إلى مدينة غريبة يلفّها الضباب.",
+        "prompt": "A luminous woman on a mountainside pointing to a strange misty city of the past"
+      }
+    ],
+    "39": [
+      {
+        "title": "اللقاء",
+        "kind": "river",
+        "mood": "حب",
+        "description": "حوريّة على عرش من الغيوم فوق وادي النيل ليلاً، ونجوم كثيرة.",
+        "prompt": "A nymph seated on a throne of clouds above the Nile valley at night"
+      }
+    ],
+    "40": [
+      {
+        "title": "مخبآت الصدور",
+        "kind": "room",
+        "mood": "كتمان",
+        "description": "صبيّة في قصر فخم ليلاً تسند رأسها بيدها قرب منضدة عاجية.",
+        "prompt": "A young woman in a grand palace room at night resting her head on her hand by an ivory table"
+      }
+    ],
+    "41": [
+      {
+        "title": "القوة العمياء",
+        "kind": "storm",
+        "mood": "فاجعة",
+        "description": "مدينة جميلة في الربيع تهتزّ بزلزال، وأزهار في المقدّمة.",
+        "prompt": "A beautiful spring city shaken by an earthquake, blossoms in the foreground"
+      }
+    ],
+    "42": [
+      {
+        "title": "منيتان",
+        "kind": "city",
+        "mood": "موت ورحمة",
+        "description": "طيف الموت يهبط ليلاً على مدينة نائمة ويستقرّ فوق أعلى مئذنة فيها.",
+        "prompt": "A shadowy angel of death descending at night upon a sleeping old city with minarets"
+      }
+    ],
+    "43": [
+      {
+        "title": "على ملعب الدهر",
+        "kind": "dusk",
+        "mood": "لحظة حب",
+        "description": "عاشقان على تلّة عند الغروب، والزمن رمل ينساب حولهما.",
+        "prompt": "Two lovers on a hill at sunset, sand of time drifting around them"
+      }
+    ],
+    "44": [
+      {
+        "title": "خليلي",
+        "kind": "field",
+        "mood": "مواساة",
+        "description": "فلاح فقير في حقل قاحل يرفع رأسه إلى سماء صافية.",
+        "prompt": "A poor farmer in a barren field raising his face to a clear sky"
+      }
+    ],
+    "45": [
+      {
+        "title": "حديث الحب",
+        "kind": "room",
+        "mood": "شوق",
+        "description": "فتى في بيت منفرد يتأمّل النجوم من النافذة ثم رسم صبيّة بين يديه.",
+        "prompt": "A young man by a window at night looking at stars, holding a portrait of a girl"
+      }
+    ],
+    "46": [
+      {
+        "title": "الحيوان الأبكم",
+        "kind": "dusk",
+        "mood": "رحمة",
+        "description": "كلب هزيل يتوسّد الرماد عند أطراف المدينة، ويرمق الشمس الغاربة.",
+        "prompt": "An emaciated dog lying on ashes at the city's edge gazing at the setting sun"
+      }
+    ],
+    "47": [
+      {
+        "title": "السلم",
+        "kind": "field",
+        "mood": "سكينة بعد العاصفة",
+        "description": "حقول ساكنة بعد العاصفة، ونجوم تلمع كبقايا البرق.",
+        "prompt": "Quiet fields after a storm, stars glittering like fragments of lightning"
+      }
+    ],
+    "49": [
+      {
+        "title": "يوم مولدي",
+        "kind": "city",
+        "mood": "مراجعة النفس",
+        "description": "شابّ في نافذة بباريس شتاءً يتأمّل السنين الخمس والعشرين.",
+        "prompt": "A young man at a Paris window in winter reflecting on his life"
+      }
+    ],
+    "51": [
+      {
+        "title": "مناجاة أرواح",
+        "kind": "sea",
+        "mood": "شوق",
+        "description": "روح عاشق تمدّ جناحيها فوق بحر هائج نحو حبيبته البعيدة.",
+        "prompt": "A winged spirit of a lover flying over a stormy sea toward a distant beloved"
+      }
+    ],
+    "52": [
+      {
+        "title": "أيتها الريح",
+        "kind": "mountain",
+        "mood": "تأمّل",
+        "description": "ريح تلوي الأشجار على قمّة جبل، وثياب عابر ترفرف.",
+        "prompt": "Wind bending trees on a mountain top, a wanderer's robe fluttering"
+      }
+    ],
+    "53": [
+      {
+        "title": "رجوع الحبيب",
+        "kind": "night",
+        "mood": "فقد",
+        "description": "فرسان عائدون من المعركة ليلاً يحملون جثمان فتى، وحبيبته تنتظر عند غابة الأرز.",
+        "prompt": "Horsemen returning at night carrying a fallen young man, a woman waiting by a cedar forest"
+      }
+    ],
+    "54": [
+      {
+        "title": "جمال الموت",
+        "kind": "room",
+        "mood": "سكينة",
+        "description": "سرير تحيط به شموع ومباخر، ونور هادئ يغمر وجه المحتضر.",
+        "prompt": "A bed surrounded by candles and incense, a calm light on a dying man's face"
+      }
+    ],
+    "55": [
+      {
+        "title": "أغنية",
+        "kind": "night",
+        "mood": "سرّ",
+        "description": "أغنية لا تُقال: قلب يتوهّج بنور خافت في صدر شخص صامت.",
+        "prompt": "A silent figure with a softly glowing heart under a night sky"
+      }
+    ],
+    "56": [
+      {
+        "title": "أغنية الموج",
+        "kind": "shore",
+        "mood": "عشق",
+        "description": "موجة تعانق الشاطئ عند الغروب بزبد فضّي على رمل ذهبي.",
+        "prompt": "A wave embracing a golden beach at sunset with silver foam"
+      }
+    ],
+    "57": [
+      {
+        "title": "أغنية المطر",
+        "kind": "river",
+        "mood": "عطاء",
+        "description": "خيوط مطر فضّية تهطل على وادٍ أخضر وأزهار.",
+        "prompt": "Silver threads of rain falling on a green valley and flowers"
+      }
+    ],
+    "58": [
+      {
+        "title": "أغنية الجمال",
+        "kind": "garden",
+        "mood": "جمال",
+        "description": "وردة تتفتّح عند الصباح في حديقة، ونور الفجر عليها.",
+        "prompt": "A rose opening at dawn in a garden"
+      }
+    ],
+    "59": [
+      {
+        "title": "أغنية السعادة",
+        "kind": "garden",
+        "mood": "حب",
+        "description": "السعادة امرأة نورانية في بيت بسيط على ضفّة جدول، تنتظر حبيبها.",
+        "prompt": "A luminous woman waiting by a simple house on a stream bank"
+      }
+    ],
+    "60": [
+      {
+        "title": "أنشودة الزهرة",
+        "kind": "field",
+        "mood": "حياة",
+        "description": "زهرة برّية وحيدة في بساط أخضر تحت نجم ساقط.",
+        "prompt": "A single wildflower on a green meadow under a falling star"
+      }
+    ]
+  },
+  "book": {
+    "subtitle": "الكتاب كاملاً",
+    "status": "published",
+    "longDescription": [
+      "تضم هذه النسخة خواطر الكتاب كلّها بترتيبها في الطبعة الأولى، من «التوطئة» إلى «أنشودة الزهرة» وأغاني الختام، كلّ خاطرة منقولة كاملة كما هي في المصدر دون اختصار أو تعديل. الخاطرة القصيرة في صفحة واحدة، والطويلة تُقسم عند حدود الفقرات.",
+      "استُبعدت عشر خواطر تخاطب المعتقد بصيغ قد لا تناسب جمهور المنصّة: «النفس»، و«الجمال»، و«رؤيا» الثانية، و«أمام عرش الجمال»، و«نظرة إلى الآتي»، و«الرفيقة»، و«الشاعر»، و«الطفل يسوع والحب الطفل»، و«نشيد الإنسان»، و«صوت الشاعر». ولم تُدرج مقدّمة نسيب عريضة والإهداء لأنهما ليسا من نصّ جبران.",
+      "كل صفحة تأتي بلوحة تصوّر مشهدها بروح رسوم جبران الرمزية. الخواطر العشر الأولى معها إلقاء صوتي مؤقت، والبقية يُضاف إلقاؤها لاحقاً."
+    ],
+    "source": {
+      "fidelityNote": "النص المعروض مطابق حرفياً للمصدر (بعد إزالة علامات ترقيم الصفحات الخاصة بمدوّنة OpenITI فقط)، بما فيه من أخطاء نسخ قليلة. التصويبات المقترحة تظهر في ملاحظات الصفحات ولا تُطبَّق على النص المعروض. استُبعدت عشر خواطر تخاطب المعتقد بصيغ قد لا تناسب جمهور المنصّة («النفس»، «الجمال»، «رؤيا» الثانية، «أمام عرش الجمال»، «نظرة إلى الآتي»، «الرفيقة»، «الشاعر»، «الطفل يسوع والحب الطفل»، «نشيد الإنسان»، «صوت الشاعر»)، ولم تُدرج مقدّمة نسيب عريضة والإهداء."
+    }
+  }
+}

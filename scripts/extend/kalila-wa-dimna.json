@@ -3,8 +3,13 @@
   "target": 1400,
   "max": 1850,
   "from": 1,
-  "seam": {"section": 5, "after": "غلبني على منزلتي."},
-  "skip": {"4": "«باب برزويه» يدور على الموازنة بين الأديان والشك فيها، فاستُبعد لأنه قد لا يناسب جمهور المنصّة."},
+  "seam": {
+    "section": 5,
+    "after": "غلبني على منزلتي."
+  },
+  "skip": {
+    "4": "«باب برزويه» يدور على الموازنة بين الأديان والشك فيها، فاستُبعد لأنه قد لا يناسب جمهور المنصّة."
+  },
   "chapterTitles": {
     "1": "مقدمة الكتاب",
     "2": "باب بعثة برزويه إلى بلاد الهند",
@@ -15,105 +20,578 @@
   },
   "scenes": {
     "1": [
-      {"title": "سبب وضع الكتاب", "kind": "study", "mood": "تمهيد، وقار", "characters": [], "description": "راوٍ فارسي شيخ في خزانة كتب يضيئها سراج، يقلّب مخطوطاً قديماً ليحكي سبب وضع كتاب الحكمة.", "prompt": "An elderly Persian scholar in a lamplit library unrolling an ancient manuscript, carved Indian arches beyond"},
-      {"anchor": "وصاح الإسكندر", "title": "الإسكندر على تخوم الهند", "kind": "field", "mood": "حرب، رهبة", "description": "جيش الإسكندر يصطفّ في سهل مغبرّ قبالة جيش فور ملك الهند، والفيلة المدرّعة تتقدّم في الغبار.", "prompt": "Alexander's phalanx facing Indian armored war elephants across a dusty plain at dawn, banners in the haze"},
-      {"anchor": "قالت الضفادع", "title": "القنبرة والفيل", "kind": "river", "mood": "حيلة الضعيف", "description": "قنبرة صغيرة تستنصر الضفادع والغربان على فيل عظيم داس عشّها، عند بركة موحلة.", "prompt": "A small crested lark beside frogs at a muddy pond while a huge elephant lumbers past, fable illustration"},
-      {"anchor": "ثم إن بيدبا اختار يوما", "title": "بيدبا بين يدي دبشليم", "kind": "palace", "mood": "صمت، هيبة", "characters": ["bidpai", "dabshalim"], "description": "الفيلسوف بيدبا في مسوح النسّاك واقفاً صامتاً أمام الملك دبشليم على عرشه المرصّع.", "prompt": "A Brahmin philosopher in coarse ascetic robes standing silent before a proud young Indian king on a jeweled throne"},
-      {"anchor": "واجتمع في بعض الزمان ملوك الأقاليم", "title": "مجلس ملوك الأقاليم", "kind": "palace", "mood": "حكمة", "description": "ملوك الصين والهند وفارس والروم في مجلس واحد، يقول كلّ منهم كلمة في الصمت والكلام.", "prompt": "Four ancient kings of China, India, Persia and Rome seated in a pavilion council"},
-      {"anchor": "فلما فرغ منه بيدبا من مقالته", "title": "سجن الفيلسوف", "kind": "night", "mood": "ظلم، صبر", "characters": ["bidpai"], "description": "بيدبا في ظلمة السجن، وضوء القمر يتسلّل إليه من كوّة عالية.", "prompt": "An old philosopher sitting calmly in a dark stone prison cell, moonlight falling from a high window"},
-      {"anchor": "وكان عادة ملوك ذلك الزمان", "title": "تاج الوزارة", "kind": "city", "mood": "إنصاف", "characters": ["bidpai"], "description": "بيدبا يُعقد على رأسه تاج الوزارة ويطاف به في المدينة بين الناس.", "prompt": "A wise old man crowned as vizier, led in procession on horseback through an ancient Indian city"},
-      {"anchor": "ثم أن بيدبا لما أخلى فكره", "title": "كتب السياسة", "kind": "study", "mood": "تأمّل", "characters": ["bidpai"], "description": "بيدبا منكبّ على وضع كتب السياسة بين أوراق النخيل والسرج.", "prompt": "A philosopher writing on palm-leaf manuscripts by oil lamps, scrolls piled around him"},
-      {"anchor": "ثم إن الملك دبشليم لما استقر له الملك", "title": "الملك يطلب كتاباً", "kind": "palace", "mood": "طموح", "characters": ["dabshalim"], "description": "الملك دبشليم في ديوانه يطلب من بيدبا كتاباً يبقى به ذكره.", "prompt": "An Indian king in his audience hall commissioning a book from an old sage"},
-      {"anchor": "ثم إن بيدبا جمع تلاميذه", "title": "الخلوة والكتابة", "kind": "study", "mood": "جِدّ", "characters": ["bidpai"], "description": "بيدبا وتلميذه في خلوة طويلة يكتبان الكتاب بين أكوام الرقوق.", "prompt": "A sage and his disciple writing a book together in a secluded chamber stacked with parchments"},
-      {"anchor": "أخاف أن يخرج من بلاد الهند", "title": "خزانة الملك", "kind": "palace", "mood": "سرّ", "description": "الكتاب يُحمل إلى خزانة الملك المحكمة ليبقى في الهند.", "prompt": "A precious manuscript carried into a guarded royal treasury vault"}
+      {
+        "title": "سبب وضع الكتاب",
+        "kind": "study",
+        "mood": "تمهيد، وقار",
+        "characters": [],
+        "description": "راوٍ فارسي شيخ في خزانة كتب يضيئها سراج، يقلّب مخطوطاً قديماً ليحكي سبب وضع كتاب الحكمة.",
+        "prompt": "An elderly Persian scholar in a lamplit library unrolling an ancient manuscript, carved Indian arches beyond"
+      },
+      {
+        "anchor": "وصاح الإسكندر",
+        "title": "الإسكندر على تخوم الهند",
+        "kind": "field",
+        "mood": "حرب، رهبة",
+        "description": "جيش الإسكندر يصطفّ في سهل مغبرّ قبالة جيش فور ملك الهند، والفيلة المدرّعة تتقدّم في الغبار.",
+        "prompt": "Alexander's phalanx facing Indian armored war elephants across a dusty plain at dawn, banners in the haze"
+      },
+      {
+        "anchor": "قالت الضفادع",
+        "title": "القنبرة والفيل",
+        "kind": "river",
+        "mood": "حيلة الضعيف",
+        "description": "قنبرة صغيرة تستنصر الضفادع والغربان على فيل عظيم داس عشّها، عند بركة موحلة.",
+        "prompt": "A small crested lark beside frogs at a muddy pond while a huge elephant lumbers past, fable illustration"
+      },
+      {
+        "anchor": "ثم إن بيدبا اختار يوما",
+        "title": "بيدبا بين يدي دبشليم",
+        "kind": "palace",
+        "mood": "صمت، هيبة",
+        "characters": [
+          "bidpai",
+          "dabshalim"
+        ],
+        "description": "الفيلسوف بيدبا في مسوح النسّاك واقفاً صامتاً أمام الملك دبشليم على عرشه المرصّع.",
+        "prompt": "A Brahmin philosopher in coarse ascetic robes standing silent before a proud young Indian king on a jeweled throne"
+      },
+      {
+        "anchor": "واجتمع في بعض الزمان ملوك الأقاليم",
+        "title": "مجلس ملوك الأقاليم",
+        "kind": "palace",
+        "mood": "حكمة",
+        "description": "ملوك الصين والهند وفارس والروم في مجلس واحد، يقول كلّ منهم كلمة في الصمت والكلام.",
+        "prompt": "Four ancient kings of China, India, Persia and Rome seated in a pavilion council"
+      },
+      {
+        "anchor": "فلما فرغ منه بيدبا من مقالته",
+        "title": "سجن الفيلسوف",
+        "kind": "night",
+        "mood": "ظلم، صبر",
+        "characters": [
+          "bidpai"
+        ],
+        "description": "بيدبا في ظلمة السجن، وضوء القمر يتسلّل إليه من كوّة عالية.",
+        "prompt": "An old philosopher sitting calmly in a dark stone prison cell, moonlight falling from a high window"
+      },
+      {
+        "anchor": "وكان عادة ملوك ذلك الزمان",
+        "title": "تاج الوزارة",
+        "kind": "city",
+        "mood": "إنصاف",
+        "characters": [
+          "bidpai"
+        ],
+        "description": "بيدبا يُعقد على رأسه تاج الوزارة ويطاف به في المدينة بين الناس.",
+        "prompt": "A wise old man crowned as vizier, led in procession on horseback through an ancient Indian city"
+      },
+      {
+        "anchor": "ثم أن بيدبا لما أخلى فكره",
+        "title": "كتب السياسة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "characters": [
+          "bidpai"
+        ],
+        "description": "بيدبا منكبّ على وضع كتب السياسة بين أوراق النخيل والسرج.",
+        "prompt": "A philosopher writing on palm-leaf manuscripts by oil lamps, scrolls piled around him"
+      },
+      {
+        "anchor": "ثم إن الملك دبشليم لما استقر له الملك",
+        "title": "الملك يطلب كتاباً",
+        "kind": "palace",
+        "mood": "طموح",
+        "characters": [
+          "dabshalim"
+        ],
+        "description": "الملك دبشليم في ديوانه يطلب من بيدبا كتاباً يبقى به ذكره.",
+        "prompt": "An Indian king in his audience hall commissioning a book from an old sage"
+      },
+      {
+        "anchor": "ثم إن بيدبا جمع تلاميذه",
+        "title": "الخلوة والكتابة",
+        "kind": "study",
+        "mood": "جِدّ",
+        "characters": [
+          "bidpai"
+        ],
+        "description": "بيدبا وتلميذه في خلوة طويلة يكتبان الكتاب بين أكوام الرقوق.",
+        "prompt": "A sage and his disciple writing a book together in a secluded chamber stacked with parchments"
+      },
+      {
+        "anchor": "أخاف أن يخرج من بلاد الهند",
+        "title": "خزانة الملك",
+        "kind": "palace",
+        "mood": "سرّ",
+        "description": "الكتاب يُحمل إلى خزانة الملك المحكمة ليبقى في الهند.",
+        "prompt": "A precious manuscript carried into a guarded royal treasury vault"
+      }
     ],
     "2": [
-      {"title": "أنوشروان وطلب الكتاب", "kind": "palace", "mood": "شغف بالعلم", "description": "كسرى أنوشروان في إيوانه يأمر الطبيب برزويه بالرحلة إلى الهند في طلب الكتاب.", "prompt": "A Sasanian king in a grand vaulted iwan sending a physician on a journey, Persian court"},
-      {"anchor": "إلا أنه كان يكتم منه الأمر", "title": "برزويه والصديق الهندي", "kind": "city", "mood": "كتمان، صداقة", "description": "برزويه يحادث صديقه الهندي في سوق مدينة هندية، ويكتم عنه حاجته.", "prompt": "A Persian traveler talking with an Indian friend in a busy ancient Indian market street"},
-      {"anchor": "فأكب على تفسيره", "title": "النسخ في الليل", "kind": "study", "mood": "تعب، إصرار", "description": "برزويه ساهر على نسخ الكتاب ونقله إلى الفارسية في ضوء السراج.", "prompt": "A man secretly copying a manuscript by lamplight late at night"},
-      {"anchor": "فلما فرغ من انتساخ الكتاب", "title": "العودة إلى فارس", "kind": "desert", "mood": "ظفر", "description": "قافلة برزويه عائدة إلى فارس عبر الصحراء تحمل الكتاب.", "prompt": "A caravan crossing a desert at sunset toward Persia, carrying precious books"},
-      {"anchor": "قال أنوشروان: اذكر حاجتك", "title": "جائزة برزويه", "kind": "palace", "mood": "تكريم", "description": "أنوشروان يكرم برزويه، وبرزويه يطلب أن يُكتب له باب في الكتاب.", "prompt": "A Persian king honoring a physician before his court"}
+      {
+        "title": "أنوشروان وطلب الكتاب",
+        "kind": "palace",
+        "mood": "شغف بالعلم",
+        "description": "كسرى أنوشروان في إيوانه يأمر الطبيب برزويه بالرحلة إلى الهند في طلب الكتاب.",
+        "prompt": "A Sasanian king in a grand vaulted iwan sending a physician on a journey, Persian court"
+      },
+      {
+        "anchor": "إلا أنه كان يكتم منه الأمر",
+        "title": "برزويه والصديق الهندي",
+        "kind": "city",
+        "mood": "كتمان، صداقة",
+        "description": "برزويه يحادث صديقه الهندي في سوق مدينة هندية، ويكتم عنه حاجته.",
+        "prompt": "A Persian traveler talking with an Indian friend in a busy ancient Indian market street"
+      },
+      {
+        "anchor": "فأكب على تفسيره",
+        "title": "النسخ في الليل",
+        "kind": "study",
+        "mood": "تعب، إصرار",
+        "description": "برزويه ساهر على نسخ الكتاب ونقله إلى الفارسية في ضوء السراج.",
+        "prompt": "A man secretly copying a manuscript by lamplight late at night"
+      },
+      {
+        "anchor": "فلما فرغ من انتساخ الكتاب",
+        "title": "العودة إلى فارس",
+        "kind": "desert",
+        "mood": "ظفر",
+        "description": "قافلة برزويه عائدة إلى فارس عبر الصحراء تحمل الكتاب.",
+        "prompt": "A caravan crossing a desert at sunset toward Persia, carrying precious books"
+      },
+      {
+        "anchor": "قال أنوشروان: اذكر حاجتك",
+        "title": "جائزة برزويه",
+        "kind": "palace",
+        "mood": "تكريم",
+        "description": "أنوشروان يكرم برزويه، وبرزويه يطلب أن يُكتب له باب في الكتاب.",
+        "prompt": "A Persian king honoring a physician before his court"
+      }
     ],
     "3": [
-      {"title": "ابن المقفع يعرض الكتاب", "kind": "study", "mood": "حكمة", "description": "كاتب عربي في مجلس علم يعرض كتاب كليلة ودمنة ويبيّن وجوه قراءته.", "prompt": "An Abbasid-era scholar presenting a manuscript of animal fables in a study"},
-      {"anchor": "زعموا أن سارقا تسور", "title": "السارق والسرّ المزعوم", "kind": "night", "mood": "حيلة", "description": "لصّ يتسلّل على سطح بيت في الليل، وصاحب البيت يتظاهر بالنوم ليخدعه.", "prompt": "A thief creeping across a moonlit rooftop while the owner pretends to sleep below"},
-      {"anchor": "فإنه يقال إنه كان رجل تاجر، وكان له شريك", "title": "الشريكان والحانوت", "kind": "city", "mood": "غفلة", "description": "شريكان في حانوت بسوق قديم، وأحدهما يدبّر حيلة في ظلمة الليل.", "prompt": "Two merchant partners in an old bazaar shop with bundles of goods"},
-      {"anchor": "زعموا أن تاجرا كان له في منزله خابيتان", "title": "الخابيتان", "kind": "room", "mood": "حيلة", "description": "خابيتان في بيت تاجر، إحداهما حنطة والأخرى ذهب، ولصّ يعبث بهما في الظلام.", "prompt": "Two large earthen storage jars in a dim storeroom, one with grain"},
-      {"anchor": "كان في بعض الخلجان يصيد", "title": "الصياد والصدفة", "kind": "sea", "mood": "طمع، خيبة", "description": "صيّاد في زورق على خليج يرى صدفة تلمع في الماء فيترك شبكته.", "prompt": "A fisherman in a small boat on a calm bay gazing at a gleaming shell under the water"},
-      {"anchor": "وينبغي للناظر في هذا الكتاب أن يعلم أنه ينقسم", "title": "أغراض الكتاب", "kind": "study", "mood": "بيان", "description": "مخطوط مزوّق بصور الحيوان مفتوح على منضدة، والقارئ يتأمّله.", "prompt": "An open illuminated manuscript full of painted animals on a reading stand"}
+      {
+        "title": "ابن المقفع يعرض الكتاب",
+        "kind": "study",
+        "mood": "حكمة",
+        "description": "كاتب عربي في مجلس علم يعرض كتاب كليلة ودمنة ويبيّن وجوه قراءته.",
+        "prompt": "An Abbasid-era scholar presenting a manuscript of animal fables in a study"
+      },
+      {
+        "anchor": "زعموا أن سارقا تسور",
+        "title": "السارق والسرّ المزعوم",
+        "kind": "night",
+        "mood": "حيلة",
+        "description": "لصّ يتسلّل على سطح بيت في الليل، وصاحب البيت يتظاهر بالنوم ليخدعه.",
+        "prompt": "A thief creeping across a moonlit rooftop while the owner pretends to sleep below"
+      },
+      {
+        "anchor": "فإنه يقال إنه كان رجل تاجر، وكان له شريك",
+        "title": "الشريكان والحانوت",
+        "kind": "city",
+        "mood": "غفلة",
+        "description": "شريكان في حانوت بسوق قديم، وأحدهما يدبّر حيلة في ظلمة الليل.",
+        "prompt": "Two merchant partners in an old bazaar shop with bundles of goods"
+      },
+      {
+        "anchor": "زعموا أن تاجرا كان له في منزله خابيتان",
+        "title": "الخابيتان",
+        "kind": "room",
+        "mood": "حيلة",
+        "description": "خابيتان في بيت تاجر، إحداهما حنطة والأخرى ذهب، ولصّ يعبث بهما في الظلام.",
+        "prompt": "Two large earthen storage jars in a dim storeroom, one with grain"
+      },
+      {
+        "anchor": "كان في بعض الخلجان يصيد",
+        "title": "الصياد والصدفة",
+        "kind": "sea",
+        "mood": "طمع، خيبة",
+        "description": "صيّاد في زورق على خليج يرى صدفة تلمع في الماء فيترك شبكته.",
+        "prompt": "A fisherman in a small boat on a calm bay gazing at a gleaming shell under the water"
+      },
+      {
+        "anchor": "وينبغي للناظر في هذا الكتاب أن يعلم أنه ينقسم",
+        "title": "أغراض الكتاب",
+        "kind": "study",
+        "mood": "بيان",
+        "description": "مخطوط مزوّق بصور الحيوان مفتوح على منضدة، والقارئ يتأمّله.",
+        "prompt": "An open illuminated manuscript full of painted animals on a reading stand"
+      }
     ],
     "5": [
-      {"title": "دمنة يدبّر المكيدة", "kind": "forest", "mood": "مكر", "characters": ["dimna", "kalila"], "description": "دمنة يهمس لأخيه كليلة في ظلال الغابة، وعينه على مجلس الأسد والثور.", "prompt": "Two jackals whispering in a dusky forest, a lion and a bull resting together in the distance"},
-      {"anchor": "زعموا أن غرابا كان له وكر", "title": "الغراب والأسود", "kind": "mountain", "mood": "حيلة الضعيف", "description": "غراب على شجرة في جبل يرقب ثعباناً أسود يتربّص بفراخه.", "prompt": "A crow on a mountain tree watching a black serpent coiled near its nest"},
-      {"anchor": "زعموا أن علجوما عشش", "title": "العلجوم والسرطان", "kind": "river", "mood": "خداع", "description": "طائر مالك الحزين الهرم يحتال على سمك الأجمة، والسرطان يرقب حيلته.", "prompt": "An old heron standing in reeds of a pond, a crab watching from a rock"},
-      {"anchor": "زعموا أن أسدا كان في أرض كثيرة المياه", "title": "الأسد والأرنب", "kind": "forest", "mood": "دهاء", "description": "أرنب صغير يقود الأسد إلى بئر ليرى فيها صورته فيظنّها أسداً آخر.", "prompt": "A small hare leading a great lion to a well, the lion glaring at his reflection"},
-      {"anchor": "زعموا أن غديرا كان فيه ثلاث سمكات", "title": "السمكات الثلاث", "kind": "river", "mood": "حزم وعجز", "description": "ثلاث سمكات في غدير، وصيّادان على الضفّة يتواعدان.", "prompt": "Three fish in a clear pond while two fishermen approach the bank with nets"},
-      {"anchor": "زعموا أن قملة لزمت", "title": "القملة والبرغوث", "kind": "room", "mood": "عاقبة الطيش", "description": "غرفة غنيّ نائم في الليل على فراش وثير، وسراج خافت.", "prompt": "A rich man asleep on a luxurious bed in a dim chamber, small oil lamp"},
-      {"anchor": "زعموا أن أسدا كان في أجمة مجاورة", "title": "الأسد والجمل وأصحابه", "kind": "desert", "mood": "غدر", "description": "جمل غريب بين أسد وذئب وغراب وابن آوى، يتآمرون عليه في أجمة قرب الطريق.", "prompt": "A camel standing among a lion, a wolf, a crow and a jackal at the edge of a thicket"},
-      {"anchor": "زعموا أن طائرا من طيور البحر", "title": "الطيطوى والبحر", "kind": "shore", "mood": "عناد", "description": "زوج من طيور الطيطوى على ساحل البحر يخافان المدّ على بيضهما.", "prompt": "A pair of shorebirds guarding eggs on a beach as waves roll in"},
-      {"anchor": "زعموا أن غديرا كان عنده عشب", "title": "السلحفاة والبطّتان", "kind": "river", "mood": "ثرثرة وهلاك", "description": "بطّتان تطيران بسلحفاة معلّقة بعود في فمها فوق قرية.", "prompt": "Two ducks flying carrying a tortoise holding a stick in its mouth over a village"},
-      {"anchor": "زعموا أن جماعة من القردة", "title": "القردة واليراعة", "kind": "night", "mood": "عناد", "description": "قردة في ليلة باردة يحسبون يراعة مضيئة ناراً، وطائر ينصحهم فلا يسمعون.", "prompt": "Monkeys on a cold night huddled around a glowing firefly they mistake for fire"},
-      {"anchor": "زعموا أن خبا ومغفلا", "title": "الخبّ والمغفّل", "kind": "forest", "mood": "خيانة", "description": "رجلان يدفنان كيس مال تحت شجرة، وأحدهما يضمر الخيانة.", "prompt": "Two travelers burying a bag of gold beneath a large tree"},
-      {"anchor": "زعموا أنه كان بأرض كذا تاجر", "title": "الحديد الذي أكلته الجرذان", "kind": "city", "mood": "سخرية", "description": "تاجر يطالب صديقه بالحديد المودَع عنده، والصديق يزعم أن الجرذان أكلته.", "prompt": "A merchant arguing with a friend over a storeroom of iron bars in an old town"},
-      {"anchor": "ثم إن الأسد نظر إلى الثور", "title": "مصرع الثور", "kind": "dusk", "mood": "مأساة، ندم", "characters": ["lion", "shatraba"], "description": "الأسد يثب على الثور شتربة عند الغروب، وكليلة ودمنة يرقبان من بعيد.", "prompt": "A lion leaping at a bull at sunset in a grassy clearing, two jackals watching from afar"}
+      {
+        "title": "دمنة يدبّر المكيدة",
+        "kind": "forest",
+        "mood": "مكر",
+        "characters": [
+          "dimna",
+          "kalila"
+        ],
+        "description": "دمنة يهمس لأخيه كليلة في ظلال الغابة، وعينه على مجلس الأسد والثور.",
+        "prompt": "Two jackals whispering in a dusky forest, a lion and a bull resting together in the distance"
+      },
+      {
+        "anchor": "زعموا أن غرابا كان له وكر",
+        "title": "الغراب والأسود",
+        "kind": "mountain",
+        "mood": "حيلة الضعيف",
+        "description": "غراب على شجرة في جبل يرقب ثعباناً أسود يتربّص بفراخه.",
+        "prompt": "A crow on a mountain tree watching a black serpent coiled near its nest"
+      },
+      {
+        "anchor": "زعموا أن علجوما عشش",
+        "title": "العلجوم والسرطان",
+        "kind": "river",
+        "mood": "خداع",
+        "description": "طائر مالك الحزين الهرم يحتال على سمك الأجمة، والسرطان يرقب حيلته.",
+        "prompt": "An old heron standing in reeds of a pond, a crab watching from a rock"
+      },
+      {
+        "anchor": "زعموا أن أسدا كان في أرض كثيرة المياه",
+        "title": "الأسد والأرنب",
+        "kind": "forest",
+        "mood": "دهاء",
+        "description": "أرنب صغير يقود الأسد إلى بئر ليرى فيها صورته فيظنّها أسداً آخر.",
+        "prompt": "A small hare leading a great lion to a well, the lion glaring at his reflection"
+      },
+      {
+        "anchor": "زعموا أن غديرا كان فيه ثلاث سمكات",
+        "title": "السمكات الثلاث",
+        "kind": "river",
+        "mood": "حزم وعجز",
+        "description": "ثلاث سمكات في غدير، وصيّادان على الضفّة يتواعدان.",
+        "prompt": "Three fish in a clear pond while two fishermen approach the bank with nets"
+      },
+      {
+        "anchor": "زعموا أن قملة لزمت",
+        "title": "القملة والبرغوث",
+        "kind": "room",
+        "mood": "عاقبة الطيش",
+        "description": "غرفة غنيّ نائم في الليل على فراش وثير، وسراج خافت.",
+        "prompt": "A rich man asleep on a luxurious bed in a dim chamber, small oil lamp"
+      },
+      {
+        "anchor": "زعموا أن أسدا كان في أجمة مجاورة",
+        "title": "الأسد والجمل وأصحابه",
+        "kind": "desert",
+        "mood": "غدر",
+        "description": "جمل غريب بين أسد وذئب وغراب وابن آوى، يتآمرون عليه في أجمة قرب الطريق.",
+        "prompt": "A camel standing among a lion, a wolf, a crow and a jackal at the edge of a thicket"
+      },
+      {
+        "anchor": "زعموا أن طائرا من طيور البحر",
+        "title": "الطيطوى والبحر",
+        "kind": "shore",
+        "mood": "عناد",
+        "description": "زوج من طيور الطيطوى على ساحل البحر يخافان المدّ على بيضهما.",
+        "prompt": "A pair of shorebirds guarding eggs on a beach as waves roll in"
+      },
+      {
+        "anchor": "زعموا أن غديرا كان عنده عشب",
+        "title": "السلحفاة والبطّتان",
+        "kind": "river",
+        "mood": "ثرثرة وهلاك",
+        "description": "بطّتان تطيران بسلحفاة معلّقة بعود في فمها فوق قرية.",
+        "prompt": "Two ducks flying carrying a tortoise holding a stick in its mouth over a village"
+      },
+      {
+        "anchor": "زعموا أن جماعة من القردة",
+        "title": "القردة واليراعة",
+        "kind": "night",
+        "mood": "عناد",
+        "description": "قردة في ليلة باردة يحسبون يراعة مضيئة ناراً، وطائر ينصحهم فلا يسمعون.",
+        "prompt": "Monkeys on a cold night huddled around a glowing firefly they mistake for fire"
+      },
+      {
+        "anchor": "زعموا أن خبا ومغفلا",
+        "title": "الخبّ والمغفّل",
+        "kind": "forest",
+        "mood": "خيانة",
+        "description": "رجلان يدفنان كيس مال تحت شجرة، وأحدهما يضمر الخيانة.",
+        "prompt": "Two travelers burying a bag of gold beneath a large tree"
+      },
+      {
+        "anchor": "زعموا أنه كان بأرض كذا تاجر",
+        "title": "الحديد الذي أكلته الجرذان",
+        "kind": "city",
+        "mood": "سخرية",
+        "description": "تاجر يطالب صديقه بالحديد المودَع عنده، والصديق يزعم أن الجرذان أكلته.",
+        "prompt": "A merchant arguing with a friend over a storeroom of iron bars in an old town"
+      },
+      {
+        "anchor": "ثم إن الأسد نظر إلى الثور",
+        "title": "مصرع الثور",
+        "kind": "dusk",
+        "mood": "مأساة، ندم",
+        "characters": [
+          "lion",
+          "shatraba"
+        ],
+        "description": "الأسد يثب على الثور شتربة عند الغروب، وكليلة ودمنة يرقبان من بعيد.",
+        "prompt": "A lion leaping at a bull at sunset in a grassy clearing, two jackals watching from afar"
+      }
     ],
     "6": [
-      {"title": "الفحص عن أمر دمنة", "kind": "court", "mood": "عدل، ريبة", "characters": ["lion", "dimna"], "description": "الأسد نادم على قتل الثور، وأمّه وقضاته يفحصون أمر دمنة.", "prompt": "A lion king and his mother in council, a jackal standing before animal judges"},
-      {"anchor": "ن بقربهما في السجن فهد معتقل", "title": "دمنة في السجن", "kind": "night", "mood": "انكشاف", "characters": ["dimna", "kalila"], "description": "كليلة يعاتب دمنة في سجنه، وفهد معتقل يسمع حديثهما في الظلام.", "prompt": "A jackal in a dark prison talking with his brother while a leopard listens in the shadows"},
-      {"anchor": "زعموا أنه كان في بعض المدن طبيب", "title": "الطبيب الجاهل", "kind": "city", "mood": "غرور", "description": "رجل سفيه يدّعي الطبّ ويخلط الدواء بالسمّ في صيدلية الطبيب الأعمى.", "prompt": "An impostor mixing remedies at an apothecary shelf in an old city"},
-      {"anchor": "فقتل أشنع قتلة", "title": "عاقبة دمنة", "kind": "court", "mood": "عبرة", "description": "مجلس القضاء يختتم أمر دمنة، والحكيم يذكّر بعاقبة من أراد نفع نفسه بضرّ غيره.", "prompt": "A solemn animal court at dusk, an empty place where the guilty jackal stood"}
+      {
+        "title": "الفحص عن أمر دمنة",
+        "kind": "court",
+        "mood": "عدل، ريبة",
+        "characters": [
+          "lion",
+          "dimna"
+        ],
+        "description": "الأسد نادم على قتل الثور، وأمّه وقضاته يفحصون أمر دمنة.",
+        "prompt": "A lion king and his mother in council, a jackal standing before animal judges"
+      },
+      {
+        "anchor": "ن بقربهما في السجن فهد معتقل",
+        "title": "دمنة في السجن",
+        "kind": "night",
+        "mood": "انكشاف",
+        "characters": [
+          "dimna",
+          "kalila"
+        ],
+        "description": "كليلة يعاتب دمنة في سجنه، وفهد معتقل يسمع حديثهما في الظلام.",
+        "prompt": "A jackal in a dark prison talking with his brother while a leopard listens in the shadows"
+      },
+      {
+        "anchor": "زعموا أنه كان في بعض المدن طبيب",
+        "title": "الطبيب الجاهل",
+        "kind": "city",
+        "mood": "غرور",
+        "description": "رجل سفيه يدّعي الطبّ ويخلط الدواء بالسمّ في صيدلية الطبيب الأعمى.",
+        "prompt": "An impostor mixing remedies at an apothecary shelf in an old city"
+      },
+      {
+        "anchor": "فقتل أشنع قتلة",
+        "title": "عاقبة دمنة",
+        "kind": "court",
+        "mood": "عبرة",
+        "description": "مجلس القضاء يختتم أمر دمنة، والحكيم يذكّر بعاقبة من أراد نفع نفسه بضرّ غيره.",
+        "prompt": "A solemn animal court at dusk, an empty place where the guilty jackal stood"
+      }
     ],
     "7": [
-      {"title": "الحمامة المطوّقة والشبكة", "kind": "forest", "mood": "تعاون", "description": "سرب حمام وقع في شبكة صيّاد، فطار بها جميعاً بقيادة المطوّقة، والغراب يرقب.", "prompt": "A flock of doves flying away together lifting a hunter's net, a crow watching from a tree"},
-      {"anchor": "وكان اسمه زيرك", "title": "زيرك يقرض الشبكة", "kind": "forest", "mood": "وفاء", "description": "الجرذ زيرك يقرض حبال الشبكة عن الحمام، والمطوّقة تأبى أن يبدأ بها.", "prompt": "A mouse gnawing a net to free trapped doves at the foot of a tree"},
-      {"anchor": "التي فيها السلحفاة بصرت السلحفاة", "title": "الأصدقاء الأربعة", "kind": "river", "mood": "أُنس", "description": "غراب وجرذ وسلحفاة وظبي يجتمعون على عين ماء في عزلة.", "prompt": "A crow, a mouse, a tortoise and a gazelle gathered as friends by a spring"},
-      {"anchor": "زعموا أنه خرج ذات يوم رجل قانص", "title": "القانص والظبي", "kind": "field", "mood": "فداء", "description": "صيّاد يحمل السلحفاة في جرابه، والظبي يتظاهر بالعرج ليصرفه عنها.", "prompt": "A hunter carrying a tortoise in his bag chasing a limping gazelle across a meadow"}
+      {
+        "title": "الحمامة المطوّقة والشبكة",
+        "kind": "forest",
+        "mood": "تعاون",
+        "description": "سرب حمام وقع في شبكة صيّاد، فطار بها جميعاً بقيادة المطوّقة، والغراب يرقب.",
+        "prompt": "A flock of doves flying away together lifting a hunter's net, a crow watching from a tree"
+      },
+      {
+        "anchor": "وكان اسمه زيرك",
+        "title": "زيرك يقرض الشبكة",
+        "kind": "forest",
+        "mood": "وفاء",
+        "description": "الجرذ زيرك يقرض حبال الشبكة عن الحمام، والمطوّقة تأبى أن يبدأ بها.",
+        "prompt": "A mouse gnawing a net to free trapped doves at the foot of a tree"
+      },
+      {
+        "anchor": "التي فيها السلحفاة بصرت السلحفاة",
+        "title": "الأصدقاء الأربعة",
+        "kind": "river",
+        "mood": "أُنس",
+        "description": "غراب وجرذ وسلحفاة وظبي يجتمعون على عين ماء في عزلة.",
+        "prompt": "A crow, a mouse, a tortoise and a gazelle gathered as friends by a spring"
+      },
+      {
+        "anchor": "زعموا أنه خرج ذات يوم رجل قانص",
+        "title": "القانص والظبي",
+        "kind": "field",
+        "mood": "فداء",
+        "description": "صيّاد يحمل السلحفاة في جرابه، والظبي يتظاهر بالعرج ليصرفه عنها.",
+        "prompt": "A hunter carrying a tortoise in his bag chasing a limping gazelle across a meadow"
+      }
     ],
     "8": [
-      {"title": "مجلس الغربان", "kind": "night", "mood": "خوف، مشورة", "description": "ملك الغربان يستشير وزراءه الخمسة بعد غارة البوم في الليل على شجرة الدوح.", "prompt": "A council of crows on a great tree at night after an owl raid, feathers scattered"},
-      {"anchor": "زعموا أن جماعة من الكراكي", "title": "الكراكي تختار ملكاً", "kind": "field", "mood": "مشورة", "description": "طيور الكراكي مجتمعة في سهل تريد أن تملّك عليها البومة، والغراب يعترض.", "prompt": "A gathering of cranes in a field debating, an owl sitting apart, a crow interrupting"},
-      {"anchor": "زعموا أن أرضا من أراضي الفيلة", "title": "الأرنب وعين القمر", "kind": "moon", "mood": "دهاء", "description": "أرنب على رابية يحدّث ملك الفيلة عن القمر، وصورة القمر ترتجف في العين.", "prompt": "A hare on a rise addressing an elephant king beside a spring reflecting the full moon"},
-      {"anchor": "زعموا أن ناسكا أصاب من رجل بقرة", "title": "الناسك والمحتالون", "kind": "field", "mood": "خداع", "description": "ناسك يقود بقرة في طريق، ومحتالون يتناوبون إقناعه بأنها ليست بقرة.", "prompt": "An ascetic leading a cow along a road while tricksters approach him one by one"},
-      {"anchor": "زعموا أنه كان ناسكا مستجاب الدعوة", "title": "الناسك والفأرة", "kind": "shore", "mood": "طبع، عودة", "description": "ناسك على ساحل البحر يرى فأرة سقطت من منقار حدأة فيأخذها.", "prompt": "A hermit on a seashore holding a tiny mouse dropped by a kite"},
-      {"anchor": "جبل كثير الحطب", "title": "إحراق البوم", "kind": "cave", "mood": "انتقام", "description": "الغربان تلقي الحطب على باب كهف البوم وتضرم فيه النار عند النهار.", "prompt": "Crows piling firewood at a mountain cave mouth and fanning flames in daylight"},
-      {"anchor": "زعموا أن أسود من الحيات كبر", "title": "الأسود وملك الضفادع", "kind": "river", "mood": "صبر ومكيدة", "description": "ثعبان أسود هرم يحمل ملك الضفادع على ظهره في الغدير.", "prompt": "An old black snake carrying a frog king on its back across a pond"}
+      {
+        "title": "مجلس الغربان",
+        "kind": "night",
+        "mood": "خوف، مشورة",
+        "description": "ملك الغربان يستشير وزراءه الخمسة بعد غارة البوم في الليل على شجرة الدوح.",
+        "prompt": "A council of crows on a great tree at night after an owl raid, feathers scattered"
+      },
+      {
+        "anchor": "زعموا أن جماعة من الكراكي",
+        "title": "الكراكي تختار ملكاً",
+        "kind": "field",
+        "mood": "مشورة",
+        "description": "طيور الكراكي مجتمعة في سهل تريد أن تملّك عليها البومة، والغراب يعترض.",
+        "prompt": "A gathering of cranes in a field debating, an owl sitting apart, a crow interrupting"
+      },
+      {
+        "anchor": "زعموا أن أرضا من أراضي الفيلة",
+        "title": "الأرنب وعين القمر",
+        "kind": "moon",
+        "mood": "دهاء",
+        "description": "أرنب على رابية يحدّث ملك الفيلة عن القمر، وصورة القمر ترتجف في العين.",
+        "prompt": "A hare on a rise addressing an elephant king beside a spring reflecting the full moon"
+      },
+      {
+        "anchor": "زعموا أن ناسكا أصاب من رجل بقرة",
+        "title": "الناسك والمحتالون",
+        "kind": "field",
+        "mood": "خداع",
+        "description": "ناسك يقود بقرة في طريق، ومحتالون يتناوبون إقناعه بأنها ليست بقرة.",
+        "prompt": "An ascetic leading a cow along a road while tricksters approach him one by one"
+      },
+      {
+        "anchor": "زعموا أنه كان ناسكا مستجاب الدعوة",
+        "title": "الناسك والفأرة",
+        "kind": "shore",
+        "mood": "طبع، عودة",
+        "description": "ناسك على ساحل البحر يرى فأرة سقطت من منقار حدأة فيأخذها.",
+        "prompt": "A hermit on a seashore holding a tiny mouse dropped by a kite"
+      },
+      {
+        "anchor": "جبل كثير الحطب",
+        "title": "إحراق البوم",
+        "kind": "cave",
+        "mood": "انتقام",
+        "description": "الغربان تلقي الحطب على باب كهف البوم وتضرم فيه النار عند النهار.",
+        "prompt": "Crows piling firewood at a mountain cave mouth and fanning flames in daylight"
+      },
+      {
+        "anchor": "زعموا أن أسود من الحيات كبر",
+        "title": "الأسود وملك الضفادع",
+        "kind": "river",
+        "mood": "صبر ومكيدة",
+        "description": "ثعبان أسود هرم يحمل ملك الضفادع على ظهره في الغدير.",
+        "prompt": "An old black snake carrying a frog king on its back across a pond"
+      }
     ],
     "9": [
-      {"title": "القرد والغيلم", "kind": "shore", "mood": "صداقة وغدر", "description": "قرد على شجرة تين عند الساحل، وغيلم (سلحفاة بحرية) يحمله على ظهره في البحر.", "prompt": "A monkey sitting in a fig tree by the sea, a sea turtle offering to carry him across the water"},
-      {"anchor": "زعموا أنه كان أسد في أجمة", "title": "الأسد وابن آوى والحمار", "kind": "forest", "mood": "حماقة", "description": "ابن آوى يغري حماراً بالمجيء إلى أجمة الأسد المريض.", "prompt": "A jackal coaxing a donkey toward a thicket where a sick lion waits"}
+      {
+        "title": "القرد والغيلم",
+        "kind": "shore",
+        "mood": "صداقة وغدر",
+        "description": "قرد على شجرة تين عند الساحل، وغيلم (سلحفاة بحرية) يحمله على ظهره في البحر.",
+        "prompt": "A monkey sitting in a fig tree by the sea, a sea turtle offering to carry him across the water"
+      },
+      {
+        "anchor": "زعموا أنه كان أسد في أجمة",
+        "title": "الأسد وابن آوى والحمار",
+        "kind": "forest",
+        "mood": "حماقة",
+        "description": "ابن آوى يغري حماراً بالمجيء إلى أجمة الأسد المريض.",
+        "prompt": "A jackal coaxing a donkey toward a thicket where a sick lion waits"
+      }
     ],
     "10": [
-      {"title": "الناسك وابن عرس", "kind": "room", "mood": "عجلة وندم", "description": "ابن عرس ملطّخ بدم حيّة قتلها عند مهد الطفل، والناسك يدخل غاضباً.", "prompt": "A weasel with a slain snake beside a baby's cradle, a returning hermit raising his staff"},
-      {"anchor": "زعموا أن ناسكا كان يجري عليه", "title": "الناسك وجرّة السمن", "kind": "room", "mood": "أحلام", "description": "ناسك مستلقٍ يحلم بالثروة وعصاه مرفوعة نحو جرّة سمن معلّقة فوق رأسه.", "prompt": "A hermit lying on a mat daydreaming, a jar of butter hanging above his head"}
+      {
+        "title": "الناسك وابن عرس",
+        "kind": "room",
+        "mood": "عجلة وندم",
+        "description": "ابن عرس ملطّخ بدم حيّة قتلها عند مهد الطفل، والناسك يدخل غاضباً.",
+        "prompt": "A weasel with a slain snake beside a baby's cradle, a returning hermit raising his staff"
+      },
+      {
+        "anchor": "زعموا أن ناسكا كان يجري عليه",
+        "title": "الناسك وجرّة السمن",
+        "kind": "room",
+        "mood": "أحلام",
+        "description": "ناسك مستلقٍ يحلم بالثروة وعصاه مرفوعة نحو جرّة سمن معلّقة فوق رأسه.",
+        "prompt": "A hermit lying on a mat daydreaming, a jar of butter hanging above his head"
+      }
     ],
     "11": [
-      {"title": "الجرذ والسنّور", "kind": "forest", "mood": "حذر", "description": "سنّور عالق في شبكة صيّاد تحت شجرة، وجرذ يتردّد في إنقاذه وابن عرس وبوم يتربّصان.", "prompt": "A cat caught in a hunter's net under a great tree, a mouse hesitating nearby, a weasel and an owl lurking"}
+      {
+        "title": "الجرذ والسنّور",
+        "kind": "forest",
+        "mood": "حذر",
+        "description": "سنّور عالق في شبكة صيّاد تحت شجرة، وجرذ يتردّد في إنقاذه وابن عرس وبوم يتربّصان.",
+        "prompt": "A cat caught in a hunter's net under a great tree, a mouse hesitating nearby, a weasel and an owl lurking"
+      }
     ],
     "12": [
-      {"title": "ابن الملك والطائر فنزة", "kind": "palace", "mood": "ثأر وحذر", "description": "طائر فنزة يحمل الفاكهة من الجبل إلى ابن الملك وفرخه في القصر.", "prompt": "A bird bringing fruit from the mountains to a prince and its chick in a palace garden"}
+      {
+        "title": "ابن الملك والطائر فنزة",
+        "kind": "palace",
+        "mood": "ثأر وحذر",
+        "description": "طائر فنزة يحمل الفاكهة من الجبل إلى ابن الملك وفرخه في القصر.",
+        "prompt": "A bird bringing fruit from the mountains to a prince and its chick in a palace garden"
+      }
     ],
     "13": [
-      {"title": "ابن آوى الناسك", "kind": "forest", "mood": "زهد، وشاية", "description": "ابن آوى زاهد معتزل في دحله، والأسد يدعوه إلى خدمته.", "prompt": "A solitary ascetic jackal at the mouth of his burrow, a lion inviting him to court"}
+      {
+        "title": "ابن آوى الناسك",
+        "kind": "forest",
+        "mood": "زهد، وشاية",
+        "description": "ابن آوى زاهد معتزل في دحله، والأسد يدعوه إلى خدمته.",
+        "prompt": "A solitary ascetic jackal at the mouth of his burrow, a lion inviting him to court"
+      }
     ],
     "14": [
-      {"title": "رؤيا الملك بلاذ", "kind": "palace", "mood": "قلق، حكمة", "description": "الملك بلاذ مضطرب من رؤيا الليل، والبراهمة يفسّرونها بالمكر، والوزير إيلاذ يرقب.", "prompt": "An Indian king troubled by a dream at night, Brahmin interpreters whispering, a loyal vizier watching"},
-      {"anchor": "زعموا أن حمامتين ذكرا وأنثى", "title": "الحمامتان", "kind": "room", "mood": "عجلة وندم", "description": "حمامتان وعشّ ملآن بالحنطة والشعير، والحبّ يجفّ فينقص.", "prompt": "Two doves beside a nest filled with wheat and barley"}
+      {
+        "title": "رؤيا الملك بلاذ",
+        "kind": "palace",
+        "mood": "قلق، حكمة",
+        "description": "الملك بلاذ مضطرب من رؤيا الليل، والبراهمة يفسّرونها بالمكر، والوزير إيلاذ يرقب.",
+        "prompt": "An Indian king troubled by a dream at night, Brahmin interpreters whispering, a loyal vizier watching"
+      },
+      {
+        "anchor": "زعموا أن حمامتين ذكرا وأنثى",
+        "title": "الحمامتان",
+        "kind": "room",
+        "mood": "عجلة وندم",
+        "description": "حمامتان وعشّ ملآن بالحنطة والشعير، والحبّ يجفّ فينقص.",
+        "prompt": "Two doves beside a nest filled with wheat and barley"
+      }
     ],
     "15": [
-      {"title": "اللبؤة والإسوار", "kind": "forest", "mood": "حزن، عبرة", "description": "لبؤة تعود إلى غيضتها فتجد شبليها قتيلين، والشغبر يعظها.", "prompt": "A lioness mourning her cubs in a thicket, a jackal speaking to her"}
+      {
+        "title": "اللبؤة والإسوار",
+        "kind": "forest",
+        "mood": "حزن، عبرة",
+        "description": "لبؤة تعود إلى غيضتها فتجد شبليها قتيلين، والشغبر يعظها.",
+        "prompt": "A lioness mourning her cubs in a thicket, a jackal speaking to her"
+      }
     ],
     "16": [
-      {"title": "الناسك والضيف", "kind": "room", "mood": "تقليد", "description": "ناسك يكرم ضيفه بالتمر، والضيف يريد أن يتعلّم لسانه العبراني.", "prompt": "A hermit offering dates to a guest in a simple room"},
-      {"anchor": "زعموا أن غرابا رأى حجلة", "title": "الغراب والحجلة", "kind": "field", "mood": "تقليد", "description": "غراب يحاول أن يقلّد مشية حجلة فينسى مشيته.", "prompt": "A crow clumsily imitating the walk of a partridge on open ground"}
+      {
+        "title": "الناسك والضيف",
+        "kind": "room",
+        "mood": "تقليد",
+        "description": "ناسك يكرم ضيفه بالتمر، والضيف يريد أن يتعلّم لسانه العبراني.",
+        "prompt": "A hermit offering dates to a guest in a simple room"
+      },
+      {
+        "anchor": "زعموا أن غرابا رأى حجلة",
+        "title": "الغراب والحجلة",
+        "kind": "field",
+        "mood": "تقليد",
+        "description": "غراب يحاول أن يقلّد مشية حجلة فينسى مشيته.",
+        "prompt": "A crow clumsily imitating the walk of a partridge on open ground"
+      }
     ],
     "17": [
-      {"title": "السائح والصائغ", "kind": "cave", "mood": "جحود ووفاء", "description": "سائح يدلي حبله في ركيّة فيها صائغ وحيّة وقرد وببر.", "prompt": "A traveler lowering a rope into a deep pit holding a goldsmith, a snake, a monkey and a tiger"}
+      {
+        "title": "السائح والصائغ",
+        "kind": "cave",
+        "mood": "جحود ووفاء",
+        "description": "سائح يدلي حبله في ركيّة فيها صائغ وحيّة وقرد وببر.",
+        "prompt": "A traveler lowering a rope into a deep pit holding a goldsmith, a snake, a monkey and a tiger"
+      }
     ],
     "18": [
-      {"title": "ابن الملك وأصحابه", "kind": "city", "mood": "قدر", "description": "أربعة رفاق على باب مدينة: ابن ملك، وابن تاجر، وابن شريف، وابن أكّار.", "prompt": "Four young travelers at the gate of an ancient city: a prince, a merchant's son, a noble and a farmer"}
+      {
+        "title": "ابن الملك وأصحابه",
+        "kind": "city",
+        "mood": "قدر",
+        "description": "أربعة رفاق على باب مدينة: ابن ملك، وابن تاجر، وابن شريف، وابن أكّار.",
+        "prompt": "Four young travelers at the gate of an ancient city: a prince, a merchant's son, a noble and a farmer"
+      }
     ],
     "19": [
-      {"title": "الحمامة والثعلب ومالك الحزين", "kind": "desert", "mood": "حيلة ونصح", "description": "حمامة على رأس نخلة طويلة، وثعلب يهدّدها من أسفل، ومالك الحزين ينصحها.", "prompt": "A dove atop a tall palm tree, a fox threatening below, a heron advising her"}
+      {
+        "title": "الحمامة والثعلب ومالك الحزين",
+        "kind": "desert",
+        "mood": "حيلة ونصح",
+        "description": "حمامة على رأس نخلة طويلة، وثعلب يهدّدها من أسفل، ومالك الحزين ينصحها.",
+        "prompt": "A dove atop a tall palm tree, a fox threatening below, a heron advising her"
+      }
     ]
   },
   "book": {
@@ -132,5 +610,6 @@
       },
       "fidelityNote": "الصفحات العشر الأولى من «باب الأسد والثور» مطابقة حرفياً لنسخة ويكي مصدر. بقية الكتاب مطابق حرفياً لنسخة الشاملة في مدوّنة OpenITI (بعد إزالة علامات ترقيم الصفحات الخاصة بالمدوّنة فقط)، ونقطة الوصل بين المصدرين هي عبارة «غلبني على منزلتي.» التي ينتهي بها نصّ الصفحة العاشرة. قد تختلف المصادر قليلاً في الرسم (مثل ألف تنوين النصب: «ثوراً/ثورا»)، وأخطاء النسخ تُترك كما هي. استُبعد «باب برزويه» لأنه يدور على الموازنة بين الأديان والشك فيها."
     }
-  }
+  },
+  "anchorSpan": 3
 }

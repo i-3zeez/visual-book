@@ -1,0 +1,1046 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3300,
+  "from": 3,
+  "skip": {
+    "14": "«رسالة الغفران»: تصوير خيالي ليوم القيامة والجنّة",
+    "23": "«يوم الحساب»: تصوير خيالي للحشر",
+    "24": "«الشعرة البيضاء»: عبارة «أمة الزنج»",
+    "50": "«تأبين فولتير»",
+    "76": "«رباعيات الخيام»: تمجيد الخمر والشك في الآخرة",
+    "100": "«البعث»: قصة خيالية عن آراء المعرّي",
+    "118": "«جرجي زيدان»: «جنة المؤمنين وجنة الملحدين»"
+  },
+  "scenes": {
+    "3": [
+      {
+        "title": "كيف أكتب",
+        "kind": "study",
+        "mood": "اعتراف، صدق",
+        "description": "المنفلوطي في مكتبته بالقاهرة يحدّث قارئه عن طريقته في الكتابة، وأوراقه متناثرة حوله.",
+        "prompt": "An Egyptian writer of 1910 in a fez at his book-lined study desk, papers scattered, warm lamplight"
+      }
+    ],
+    "5": [
+      {
+        "title": "الكأس الأولى",
+        "kind": "night",
+        "mood": "تحذير، أسى",
+        "description": "صديق شابّ يرفع كأسه الأولى في سهرة صاخبة، وظلّ الندم يلوح خلفه.",
+        "prompt": "A young man in a 1910 Cairo salon hesitating over his first glass, a dark shadow behind him, moralistic tone"
+      }
+    ],
+    "8": [
+      {
+        "title": "أين الفضيلة؟",
+        "kind": "city",
+        "mood": "بحث، خيبة",
+        "description": "فتى يجوب شوارع القاهرة القديمة بحثاً عن الفضيلة فلا يجدها إلا في الكتب.",
+        "prompt": "A young man wandering old Cairo streets at dusk searching, carrying a book"
+      }
+    ],
+    "10": [
+      {
+        "title": "مدينة السعادة",
+        "kind": "desert",
+        "mood": "حلم، عبرة",
+        "description": "حالم يمشي في برية جرداء نحو مدينة متلألئة في الأفق.",
+        "prompt": "A dreamer walking through a barren desert toward a shimmering city on the horizon"
+      }
+    ],
+    "12": [
+      {
+        "title": "إلى الدير",
+        "kind": "city",
+        "mood": "حب وفراق",
+        "description": "فتى حزين في ركن ناد قديم، وفي البعيد دير على تلّة.",
+        "prompt": "A sorrowful young man in the corner of an old club, a distant convent on a hill"
+      }
+    ],
+    "15": [
+      {
+        "title": "عبرة الدهر",
+        "kind": "palace",
+        "mood": "زوال",
+        "description": "قصر فخم في روضة خضراء يتلألأ، ثم تغشاه ظلال الخراب.",
+        "prompt": "A splendid palace in a green garden glowing at dusk, shadows of ruin creeping in"
+      }
+    ],
+    "16": [
+      {
+        "title": "أفسدك قومك",
+        "kind": "alley",
+        "mood": "عتاب",
+        "description": "لصّ في زقاق مظلم، ومجتمع لاهٍ خلف النوافذ المضيئة.",
+        "prompt": "A thief in a dark alley, lit windows of an indifferent society above"
+      }
+    ],
+    "17": [
+      {
+        "title": "الصدق والكذب",
+        "kind": "study",
+        "mood": "حيرة",
+        "description": "كاتب يقرأ رسالة سائل يشكو أن الكذب أنفع في الدنيا من الصدق.",
+        "prompt": "A writer at his desk reading a troubled letter by lamplight"
+      }
+    ],
+    "18": [
+      {
+        "title": "النظّامون",
+        "kind": "study",
+        "mood": "سخرية",
+        "description": "أكوام من القصائد الركيكة على مكتب أديب ضجر.",
+        "prompt": "Stacks of poor poems on a bored critic's desk, ironic tone"
+      }
+    ],
+    "19": [
+      {
+        "title": "الحرية",
+        "kind": "dawn",
+        "mood": "حرية",
+        "description": "هرّة تموء عند النافذة فجراً، والكاتب يفتح لها الباب.",
+        "prompt": "At dawn a cat meowing by a window, a man opening the door to let her out"
+      }
+    ],
+    "20": [
+      {
+        "title": "عبرة الهجرة",
+        "kind": "desert",
+        "mood": "إجلال",
+        "description": "قافلة صغيرة تسير ليلاً في صحراء الحجاز تحت النجوم، بلا تصوير لأشخاص بعينهم.",
+        "prompt": "A small caravan crossing the Arabian desert at night under stars, distant, no identifiable figures"
+      }
+    ],
+    "22": [
+      {
+        "title": "المدنية الغربية",
+        "kind": "city",
+        "mood": "نقد",
+        "description": "شارع حديث بأضواء كهربائية أوائل القرن العشرين، وفي ظلّه أكواخ الفقراء.",
+        "prompt": "An early 20th-century European boulevard with electric lights, poor shacks in its shadow"
+      }
+    ],
+    "25": [
+      {
+        "title": "الصياد",
+        "kind": "shore",
+        "mood": "رحمة",
+        "description": "صيّاد يحمل شبكة فيها سمكة كبيرة إلى بيت أحد الأصدقاء صباحاً.",
+        "prompt": "A fisherman carrying a large fish in a net on his shoulder into a house at morning"
+      }
+    ],
+    "26": [
+      {
+        "title": "الانتحار",
+        "kind": "night",
+        "mood": "يأس ورجاء",
+        "description": "تلميذ وحيد على جسر النيل ليلاً بعد إعلان نتائج الامتحان.",
+        "prompt": "A lone student on a Nile bridge at night after exam results"
+      }
+    ],
+    "27": [
+      {
+        "title": "الجمال",
+        "kind": "garden",
+        "mood": "تأمّل",
+        "description": "حديقة متناسقة الأشجار والأزهار، رمز للتناسب والجمال.",
+        "prompt": "A harmonious classical garden with symmetrical trees and flowers"
+      }
+    ],
+    "29": [
+      {
+        "title": "غرفة الأحزان",
+        "kind": "room",
+        "mood": "حزن",
+        "description": "غرفة مظلمة يخلو فيها صديق الكاتب بأحزانه.",
+        "prompt": "A darkened room where a man sits alone with his grief"
+      }
+    ],
+    "30": [
+      {
+        "title": "الشرف",
+        "kind": "city",
+        "mood": "حكمة",
+        "description": "عامل بسيط يعمل بإتقان في ورشة قاهرية قديمة.",
+        "prompt": "A humble craftsman working diligently in an old Cairo workshop"
+      }
+    ],
+    "31": [
+      {
+        "title": "الحب والزواج",
+        "kind": "city",
+        "mood": "حنين",
+        "description": "مسافر يعود إلى بيروت بعد غياب فيبحث عن بيت حبيبته القديمة.",
+        "prompt": "A traveler returning to old Beirut looking for his former beloved's house"
+      }
+    ],
+    "32": [
+      {
+        "title": "الإسلام والمسيحية",
+        "kind": "study",
+        "mood": "ذود",
+        "description": "كاتب يقرأ صحيفة فيها مقال كرومر عن الإسلام ويهمّ بالردّ.",
+        "prompt": "A writer reading a newspaper article and preparing his reply, 1908 Cairo"
+      }
+    ],
+    "33": [
+      {
+        "title": "أهناء أم عزاء؟",
+        "kind": "shore",
+        "mood": "وداع",
+        "description": "مودّعون على رصيف ميناء الإسكندرية، وسفينة تغادر.",
+        "prompt": "Farewells on Alexandria harbor quay, a steamship departing"
+      }
+    ],
+    "34": [
+      {
+        "title": "الزوجتان",
+        "kind": "room",
+        "mood": "مأساة",
+        "description": "رجل يقصّ على صديقه قصة زوجتين في بيت واحد، ليلاً.",
+        "prompt": "A man telling a sad tale to a friend at night in a modest room"
+      }
+    ],
+    "35": [
+      {
+        "title": "في سبيل الإحسان",
+        "kind": "alley",
+        "mood": "إحسان",
+        "description": "محسن يضع الصدقة في يد فقير مستحقّ في زقاق قديم.",
+        "prompt": "A benefactor quietly giving alms to a poor man in an old alley"
+      }
+    ],
+    "36": [
+      {
+        "title": "أدب المناظرة",
+        "kind": "court",
+        "mood": "حوار",
+        "description": "مجلس مناظرة هادئ بين رجلين يتحاوران بأدب.",
+        "prompt": "Two men debating courteously in a quiet majlis"
+      }
+    ],
+    "37": [
+      {
+        "title": "الإحسان في الزواج",
+        "kind": "room",
+        "mood": "مشورة",
+        "description": "رسالة على منضدة الكاتب عن خلاف في الزواج.",
+        "prompt": "A letter about marriage lying open on a writer's desk"
+      }
+    ],
+    "38": [
+      {
+        "title": "لا همجية في الإسلام",
+        "kind": "city",
+        "mood": "رحمة",
+        "description": "مدينة شرقية هادئة يعيش فيها الناس بسلام، ومسجد وكنيسة متجاوران من بعيد.",
+        "prompt": "A peaceful eastern town with people of different faiths living side by side"
+      }
+    ],
+    "39": [
+      {
+        "title": "البخيل",
+        "kind": "room",
+        "mood": "سخرية، عبرة",
+        "description": "بخيل في غرفة فقيرة يعدّ دنانيره على ضوء شمعة.",
+        "prompt": "A miser counting gold coins by a single candle in a bare room"
+      }
+    ],
+    "40": [
+      {
+        "title": "البعوض والإنسان",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "الكاتب في مكتبه ليلاً وقلمه بين أصابعه، وبعوضة تطنّ حول السراج.",
+        "prompt": "A writer at his desk at night with a mosquito buzzing around the lamp"
+      }
+    ],
+    "41": [
+      {
+        "title": "الجزع",
+        "kind": "study",
+        "mood": "مواساة",
+        "description": "شاب كئيب بعد رسوبه في الامتحان، وكتب مكدّسة أمامه.",
+        "prompt": "A dejected young man after failing his exams, books piled before him"
+      }
+    ],
+    "42": [
+      {
+        "title": "الاتحاد",
+        "kind": "night",
+        "mood": "كرب وأمل",
+        "description": "رجل في ليلة كرب يتأمّل حزمة عصيّ مجتمعة لا تُكسر.",
+        "prompt": "A troubled man at night contemplating a bundle of sticks tied together"
+      }
+    ],
+    "43": [
+      {
+        "title": "النبوغ",
+        "kind": "mountain",
+        "mood": "همّة",
+        "description": "شاب يتسلّق جبلاً نحو قمّة مضيئة.",
+        "prompt": "A young man climbing a mountain toward a luminous summit"
+      }
+    ],
+    "44": [
+      {
+        "title": "البائسات",
+        "kind": "room",
+        "mood": "رحمة",
+        "description": "فتاة صغيرة بائسة تقف أمام حاكم البلدة تشكو حالها.",
+        "prompt": "A poor sick twelve-year-old girl standing before a provincial governor"
+      }
+    ],
+    "45": [
+      {
+        "title": "البيان",
+        "kind": "study",
+        "mood": "نقد",
+        "description": "رئيس في مكتبه يقلّب رقاع الاستعطاف الركيكة.",
+        "prompt": "An official at his desk leafing through clumsy petitions"
+      }
+    ],
+    "46": [
+      {
+        "title": "السريرة",
+        "kind": "city",
+        "mood": "سرّ",
+        "description": "وجوه في الزحام، وفي صدر كلّ منها سرّ مضيء أو مظلم.",
+        "prompt": "Faces in a crowd, each with a hidden light or shadow in the chest, symbolic"
+      }
+    ],
+    "47": [
+      {
+        "title": "زيد وعمرو",
+        "kind": "palace",
+        "mood": "طرافة",
+        "description": "وزير عثماني يتعلّم النحو، وشيخ يشرح له «ضرب زيد عمراً».",
+        "prompt": "An Ottoman pasha learning Arabic grammar from a turbaned scholar"
+      }
+    ],
+    "48": [
+      {
+        "title": "أبو الشمقمق",
+        "kind": "alley",
+        "mood": "فقر وظرف",
+        "description": "شاعر فقير ظريف في بيت خالٍ إلا من حصير.",
+        "prompt": "A witty poor poet sitting in an empty house on a single mat"
+      }
+    ],
+    "49": [
+      {
+        "title": "دورة الفلك",
+        "kind": "ruins",
+        "mood": "زوال",
+        "description": "قصر مهجور كان مأهولاً بالأمراء، والريح تعصف في أبهائه.",
+        "prompt": "A deserted palace once full of nobles, wind sweeping its halls"
+      }
+    ],
+    "51": [
+      {
+        "title": "العلماء والجهلاء",
+        "kind": "study",
+        "mood": "فكر",
+        "description": "فيلسوف وفلاح يتحاوران تحت شجرة، والحكمة واحدة.",
+        "prompt": "A philosopher and a peasant talking under a tree"
+      }
+    ],
+    "52": [
+      {
+        "title": "الرجل والمرأة",
+        "kind": "room",
+        "mood": "حوار",
+        "description": "رسالة من قارئة عن حقوق المرأة على مكتب الكاتب.",
+        "prompt": "A letter from a woman reader on a writer's desk"
+      }
+    ],
+    "53": [
+      {
+        "title": "الدعوة",
+        "kind": "city",
+        "mood": "ثبات",
+        "description": "داعية إصلاح يقف وحده أمام جمهور ساخط.",
+        "prompt": "A reformer standing alone before a hostile crowd"
+      }
+    ],
+    "55": [
+      {
+        "title": "الحياة الذاتية",
+        "kind": "city",
+        "mood": "استقلال",
+        "description": "رجل يمشي بثقة في طريقه بينما يتبع الآخرون الجموع.",
+        "prompt": "A man walking his own way while a crowd follows another direction"
+      }
+    ],
+    "56": [
+      {
+        "title": "العبرات",
+        "kind": "night",
+        "mood": "حزن",
+        "description": "رجل كان يحسب نفسه صبوراً تنهمر دموعه أمام نافذة ليلية.",
+        "prompt": "A man weeping by a night window"
+      }
+    ],
+    "57": [
+      {
+        "title": "دمعة على الإسلام",
+        "kind": "study",
+        "mood": "غيرة",
+        "description": "رسالة من عالم هندي تحمل كتاباً بلغة التاميل عن تعظيم القبور.",
+        "prompt": "A letter and book arriving from India on a writer's desk"
+      }
+    ],
+    "58": [
+      {
+        "title": "السياسة",
+        "kind": "study",
+        "mood": "حكمة",
+        "description": "صحف سياسية متراكمة على المكتب، والكاتب يؤثر الأخلاق.",
+        "prompt": "Political newspapers piled on a desk, the writer turning to a book on ethics"
+      }
+    ],
+    "59": [
+      {
+        "title": "خداع العناوين",
+        "kind": "study",
+        "mood": "نقد",
+        "description": "كتاب تاريخ بعنوان مذهّب برّاق وأوراق باهتة.",
+        "prompt": "A history book with a gilded flashy title and faded dull pages"
+      }
+    ],
+    "60": [
+      {
+        "title": "الإغراق",
+        "kind": "court",
+        "mood": "اعتدال",
+        "description": "ميزان بين المدح والذمّ وقد مالت كفّتاه.",
+        "prompt": "A balance scale tipped between praise and blame, symbolic"
+      }
+    ],
+    "61": [
+      {
+        "title": "اللقيطة",
+        "kind": "night",
+        "mood": "مأساة",
+        "description": "رجل عظيم يمرّ بزقاق ليلة شتاء فيجد طفلة ملقاة عند باب.",
+        "prompt": "A gentleman in a winter night alley finding an abandoned baby by a door"
+      }
+    ],
+    "62": [
+      {
+        "title": "الصندوق",
+        "kind": "city",
+        "mood": "إصلاح",
+        "description": "صندوق النذور في ضريح، والفقراء خارج الباب.",
+        "prompt": "A shrine donation box inside, poor people waiting outside the gate"
+      }
+    ],
+    "63": [
+      {
+        "title": "الغناء العربي",
+        "kind": "night",
+        "mood": "طرب",
+        "description": "عود على وسادة في مجلس قاهري قديم، والقمر من النافذة.",
+        "prompt": "An oud resting on a cushion in an old Cairo room, moon in the window"
+      }
+    ],
+    "64": [
+      {
+        "title": "التوبة",
+        "kind": "night",
+        "mood": "توبة",
+        "description": "شاب لاهٍ يسمع من بيت جاره بكاء صبيّة يتيمة فيرقّ قلبه.",
+        "prompt": "A careless young man hearing a girl weeping through a wall at night"
+      }
+    ],
+    "65": [
+      {
+        "title": "الحسد",
+        "kind": "city",
+        "mood": "حكمة",
+        "description": "رجل ناجح يمشي، وظلّ حاسد يتبعه فيدفعه إلى الأمام.",
+        "prompt": "A successful man walking while an envious shadow follows him"
+      }
+    ],
+    "66": [
+      {
+        "title": "الوفاء",
+        "kind": "room",
+        "mood": "وفاء",
+        "description": "زوج يجلس إلى جانب زوجته المريضة في غرفة متواضعة.",
+        "prompt": "A husband sitting faithfully beside his ill wife"
+      }
+    ],
+    "67": [
+      {
+        "title": "خبايا الزوايا",
+        "kind": "court",
+        "mood": "مأساة",
+        "description": "قاضي التحقيق في غرفته، وشيخ رثّ الثياب يقف أمامه.",
+        "prompt": "An investigating judge in his chamber, a ragged old man before him"
+      }
+    ],
+    "68": [
+      {
+        "title": "الجامعة الإسلامية",
+        "kind": "city",
+        "mood": "هويّة",
+        "description": "مآذن القاهرة عند الغروب، رمز للرابطة الجامعة.",
+        "prompt": "Cairo minarets at sunset, symbol of unity"
+      }
+    ],
+    "69": [
+      {
+        "title": "القمار",
+        "kind": "night",
+        "mood": "هلاك",
+        "description": "مائدة قمار ليلية والنقود تتبعثر، ويدٌ ترتجف.",
+        "prompt": "A gambling table at night with scattered coins and a trembling hand"
+      }
+    ],
+    "70": [
+      {
+        "title": "الأوصياء",
+        "kind": "room",
+        "mood": "طمع",
+        "description": "شيخ ثمانيني على فراش الموت، والأوصياء يتربّصون بالميراث.",
+        "prompt": "An old man on his deathbed while greedy guardians wait"
+      }
+    ],
+    "71": [
+      {
+        "title": "العام الجديد",
+        "kind": "dawn",
+        "mood": "تأمّل",
+        "description": "قافلة الحياة تقف عند منزل جديد في فجر أول السنة.",
+        "prompt": "A caravan pausing at a new station at the dawn of a new year"
+      }
+    ],
+    "72": [
+      {
+        "title": "سحر البيان",
+        "kind": "palace",
+        "mood": "بلاغة",
+        "description": "خطيب روماني يخاطب الجموع بعد مقتل قيصر.",
+        "prompt": "A Roman orator addressing a crowd after Caesar's death, theatrical"
+      }
+    ],
+    "73": [
+      {
+        "title": "الكبرياء",
+        "kind": "city",
+        "mood": "عتاب",
+        "description": "موظّف متكبّر في بلدة ريفية يتعالى على الناس.",
+        "prompt": "A proud official in a provincial town looking down on people"
+      }
+    ],
+    "74": [
+      {
+        "title": "الانتحار",
+        "kind": "night",
+        "mood": "أسى",
+        "description": "تاجر حزين على حافة اليأس، وضوء فجر بعيد.",
+        "prompt": "A grieving merchant at the edge of despair, distant dawn light"
+      }
+    ],
+    "75": [
+      {
+        "title": "الحياة الشعرية",
+        "kind": "garden",
+        "mood": "خيال",
+        "description": "شاعر في حديقة يرى الأشياء بعين الخيال الجميل.",
+        "prompt": "A poet in a garden seeing the world through a golden haze of imagination"
+      }
+    ],
+    "77": [
+      {
+        "title": "إلى تولستوي",
+        "kind": "snow",
+        "mood": "وداع",
+        "description": "شيخ مسافر في ثلوج روسيا يغادر بيته إلى عزلته.",
+        "prompt": "An old bearded man leaving his house into the Russian snow"
+      }
+    ],
+    "78": [
+      {
+        "title": "مختارات المنفلوطي",
+        "kind": "study",
+        "mood": "تعليم",
+        "description": "أب يقدّم لابنه كتاب مختارات من الشعر والنثر.",
+        "prompt": "A father presenting a book of literary selections to his son"
+      }
+    ],
+    "79": [
+      {
+        "title": "وا رحمتاه!",
+        "kind": "desert",
+        "mood": "فاجعة",
+        "description": "فقراء في صحراء محرقة يقاسون الجوع والعطش.",
+        "prompt": "Poor people suffering in a scorching desert"
+      }
+    ],
+    "80": [
+      {
+        "title": "خطبة الحرب",
+        "kind": "desert",
+        "mood": "حماسة",
+        "description": "مجاهدون في صحراء برقة يتأهّبون للدفاع عن الثغور.",
+        "prompt": "Defenders in the Libyan desert preparing to resist invaders, 1911"
+      }
+    ],
+    "81": [
+      {
+        "title": "الإنسانية العامة",
+        "kind": "city",
+        "mood": "إخاء",
+        "description": "أيدٍ من أمم مختلفة تتصافح فوق مدينة.",
+        "prompt": "Hands of different peoples clasping above a city, symbolic"
+      }
+    ],
+    "82": [
+      {
+        "title": "أدوار الشعر العربي",
+        "kind": "desert",
+        "mood": "تاريخ",
+        "description": "خيمة في البادية وشاعر جاهلي ينشد تحت النجوم.",
+        "prompt": "A Bedouin tent and an ancient poet reciting under stars"
+      }
+    ],
+    "83": [
+      {
+        "title": "حوانيت الأعراض",
+        "kind": "alley",
+        "mood": "غضب",
+        "description": "صحف الفضائح معروضة في دكّان، والمارّة يتهامسون.",
+        "prompt": "Scandal sheets displayed in a shop, passers-by whispering"
+      }
+    ],
+    "84": [
+      {
+        "title": "الرثاء",
+        "kind": "cemetery",
+        "mood": "وفاء",
+        "description": "قبر صديق فاضل تحت شجرة، وزهور ذابلة.",
+        "prompt": "A friend's grave under a tree with wilted flowers"
+      }
+    ],
+    "85": [
+      {
+        "title": "الشعر",
+        "kind": "study",
+        "mood": "فنّ",
+        "description": "رسالة قارئ يسأل الكاتب لماذا ترك نظم الشعر.",
+        "prompt": "A letter asking a writer why he stopped writing poetry, quill and ink"
+      }
+    ],
+    "86": [
+      {
+        "title": "الشهيدتان",
+        "kind": "night",
+        "mood": "رحمة",
+        "description": "أنين امرأة من الدار المجاورة في الليل، ونافذة مضاءة.",
+        "prompt": "A lit window of the neighboring house at night, a sound of grief"
+      }
+    ],
+    "87": [
+      {
+        "title": "الدعاء",
+        "kind": "dusk",
+        "mood": "خشوع",
+        "description": "أب وابنته عند نافذة ساعة الشفق، والبدر يطلع على النهر.",
+        "prompt": "A father and his little daughter by a window at dusk, the moon rising over a river"
+      }
+    ],
+    "88": [
+      {
+        "title": "ليلة في التمثيل",
+        "kind": "room",
+        "mood": "نقد",
+        "description": "مسرح عربي قديم مكتظ والستار الأحمر يُرفع.",
+        "prompt": "An old Arabic theater crowded, red curtain rising"
+      }
+    ],
+    "89": [
+      {
+        "title": "الكوخ والقصر",
+        "kind": "field",
+        "mood": "قناعة",
+        "description": "كوخ هادئ في حقل وقصر متكلّف في البعيد.",
+        "prompt": "A peaceful hut in a field and a pretentious palace in the distance"
+      }
+    ],
+    "90": [
+      {
+        "title": "على سرير الموت",
+        "kind": "alley",
+        "mood": "ندم",
+        "description": "جمع حاشد عند باب بيت في زقاق قاهري، وصاحبه على سرير الموت.",
+        "prompt": "A crowd gathered at a house door in a Cairo alley, a man on his deathbed inside"
+      }
+    ],
+    "91": [
+      {
+        "title": "غدر المرأة",
+        "kind": "ruins",
+        "mood": "أسطورة",
+        "description": "حكيم يوناني في معبد قديم يشكو غدر زوجته، حكاية خرافية.",
+        "prompt": "A Greek sage in an ancient temple, legendary tale"
+      }
+    ],
+    "92": [
+      {
+        "title": "الضاد",
+        "kind": "study",
+        "mood": "لغة",
+        "description": "حرف الضاد مزخرفاً بالذهب على رقّ قديم.",
+        "prompt": "The Arabic letter Dad illuminated in gold on parchment"
+      }
+    ],
+    "93": [
+      {
+        "title": "سياحة في كتاب",
+        "kind": "garden",
+        "mood": "خيال",
+        "description": "قارئ يسيح في روض متخيّل يخرج من صفحات كتاب مفتوح.",
+        "prompt": "A reader wandering in an imagined garden emerging from an open book"
+      }
+    ],
+    "94": [
+      {
+        "title": "دمعة على الأدب",
+        "kind": "cemetery",
+        "mood": "رثاء",
+        "description": "قبران متجاوران لشاعر وعالم، ودموع الأدباء.",
+        "prompt": "Two graves of a poet and a scholar side by side at dusk"
+      }
+    ],
+    "95": [
+      {
+        "title": "الصحافة",
+        "kind": "study",
+        "mood": "شكوى",
+        "description": "موظّف يكتب رسالة إلى الصحيفة تحت ضوء خافت.",
+        "prompt": "A clerk writing a letter to a newspaper under dim light"
+      }
+    ],
+    "96": [
+      {
+        "title": "التماثيل",
+        "kind": "city",
+        "mood": "موقف",
+        "description": "ميدان قاهري يعتزم المصريون نصب تمثال فيه.",
+        "prompt": "A Cairo square where a statue is about to be erected"
+      }
+    ],
+    "97": [
+      {
+        "title": "مدرسة الغرام",
+        "kind": "night",
+        "mood": "نقد اجتماعي",
+        "description": "مقارنة رمزية: قرية إفريقية عفيفة وصالة حفل أوروبية لاهية.",
+        "prompt": "Symbolic contrast between a modest African village and a frivolous European ballroom"
+      }
+    ],
+    "98": [
+      {
+        "title": "أمس واليوم",
+        "kind": "desert",
+        "mood": "حيرة",
+        "description": "رجل ضلّ طريقه في صحراء بين أطلال قديمة وأضواء حديثة.",
+        "prompt": "A man lost between old ruins and modern lights in a desert"
+      }
+    ],
+    "99": [
+      {
+        "title": "المرقص",
+        "kind": "night",
+        "mood": "تحذير",
+        "description": "أضواء قاعة رقص من الخارج، وكاتب يقف بعيداً.",
+        "prompt": "Lights of a dance hall seen from outside, a writer standing apart"
+      }
+    ],
+    "101": [
+      {
+        "title": "الرسائل",
+        "kind": "study",
+        "mood": "أدب",
+        "description": "رسائل أدبية مختومة على منضدة.",
+        "prompt": "Sealed literary letters on a writing table"
+      }
+    ],
+    "102": [
+      {
+        "title": "الكلمات",
+        "kind": "study",
+        "mood": "حِكَم",
+        "description": "قصاصات من الحِكَم القصيرة متناثرة على المكتب.",
+        "prompt": "Scraps of short aphorisms scattered on a desk"
+      }
+    ],
+    "104": [
+      {
+        "title": "البيان",
+        "kind": "study",
+        "mood": "بلاغة",
+        "description": "أديب في مكتبة عامرة يحفظ الشعر والنثر.",
+        "prompt": "A learned man of letters in a rich library"
+      }
+    ],
+    "105": [
+      {
+        "title": "الناشئ الفقير",
+        "kind": "room",
+        "mood": "حنان",
+        "description": "أب يتأمّل ابنه الوحيد ذا السبع سنوات نائماً.",
+        "prompt": "A father watching his only seven-year-old son asleep"
+      }
+    ],
+    "106": [
+      {
+        "title": "قتيلة الجوع",
+        "kind": "mountain",
+        "mood": "فاجعة",
+        "description": "سفح جبل المقطم في الصباح، وحشد من الشرطة.",
+        "prompt": "Mokattam hills at morning, policemen gathered"
+      }
+    ],
+    "107": [
+      {
+        "title": "الأدب الكاذب",
+        "kind": "city",
+        "mood": "نقد",
+        "description": "أقنعة مبتسمة معلّقة على جدار.",
+        "prompt": "Smiling masks hanging on a wall, symbolic"
+      }
+    ],
+    "108": [
+      {
+        "title": "إيفون الصغيرة",
+        "kind": "room",
+        "mood": "رقّة، حزن",
+        "description": "طفلة صغيرة في سريرها الأبيض كأنها نائمة، وزهور حولها.",
+        "prompt": "A little girl in a white bed as if asleep, flowers around her"
+      }
+    ],
+    "109": [
+      {
+        "title": "الملاعب الهزلية",
+        "kind": "room",
+        "mood": "نقد",
+        "description": "مسرح هزلي صاخب في زمن الحرب.",
+        "prompt": "A noisy comic theater during wartime"
+      }
+    ],
+    "110": [
+      {
+        "title": "الشيخ علي يوسف",
+        "kind": "city",
+        "mood": "رثاء",
+        "description": "مطبعة جريدة متوقّفة، ومكتب صاحبها فارغ.",
+        "prompt": "An idle newspaper printing press, its owner's desk empty"
+      }
+    ],
+    "111": [
+      {
+        "title": "العظمة",
+        "kind": "mountain",
+        "mood": "عظمة",
+        "description": "رجل واقف على قمّة والناس حوله منقسمون.",
+        "prompt": "A man standing on a summit with people divided around him"
+      }
+    ],
+    "112": [
+      {
+        "title": "الانتقاد",
+        "kind": "study",
+        "mood": "نقد",
+        "description": "قلم أحمر على صفحة مخطوط.",
+        "prompt": "A red pen on a manuscript page"
+      }
+    ],
+    "113": [
+      {
+        "title": "يوم العيد",
+        "kind": "city",
+        "mood": "إحسان",
+        "description": "أمّ فقيرة أمام حانوت ألعاب في باريس ليلة العيد.",
+        "prompt": "A poor mother before a toy shop window in Paris on a festive night"
+      }
+    ],
+    "114": [
+      {
+        "title": "من الشيوخ إلى الشبان",
+        "kind": "garden",
+        "mood": "نصح",
+        "description": "شيخ يحدّث شاباً في حديقة.",
+        "prompt": "An old man advising a young man in a garden"
+      }
+    ],
+    "115": [
+      {
+        "title": "الموتى",
+        "kind": "cemetery",
+        "mood": "تأمّل",
+        "description": "أجراس المساء ومقبرة قرية وقطعان عائدة.",
+        "prompt": "Evening bells, a village cemetery, cattle returning home"
+      }
+    ],
+    "116": [
+      {
+        "title": "الزهرة الذابلة",
+        "kind": "study",
+        "mood": "يأس ورجاء",
+        "description": "زهرة ذابلة على كتب تلميذ.",
+        "prompt": "A wilted flower lying on a student's books"
+      }
+    ],
+    "117": [
+      {
+        "title": "الوجهاء",
+        "kind": "palace",
+        "mood": "سخرية",
+        "description": "وجيه مصري في صالون فخم يتحدث بغرور.",
+        "prompt": "An Egyptian notable in a lavish salon speaking pompously"
+      }
+    ],
+    "119": [
+      {
+        "title": "احترام المرأة",
+        "kind": "room",
+        "mood": "إجلال",
+        "description": "امرأة تدبّر بيتها بحكمة وأطفالها حولها.",
+        "prompt": "A dignified woman managing her home with children around her"
+      }
+    ],
+    "120": [
+      {
+        "title": "الانتقام",
+        "kind": "city",
+        "mood": "مأساة",
+        "description": "قصة مترجمة: رجل فرنسي سعيد بزوجته وثروته قبل أن ينقلب الدهر.",
+        "prompt": "A translated French tale: a prosperous man with his wife in a 19th-century Paris house"
+      }
+    ],
+    "121": [
+      {
+        "title": "الخطبة الصامتة",
+        "kind": "palace",
+        "mood": "حزن",
+        "description": "أمير يجلس صامتاً على المنبر وقد بلغه نعي أخيه.",
+        "prompt": "A ruler sitting silent on a pulpit after news of his brother's death"
+      }
+    ],
+    "122": [
+      {
+        "title": "اللفظ والمعنى",
+        "kind": "study",
+        "mood": "أدب",
+        "description": "ميزان بين كلمة ومعنى مزخرفين.",
+        "prompt": "A scale weighing an ornate word and its meaning, symbolic"
+      }
+    ],
+    "123": [
+      {
+        "title": "الآداب العامة",
+        "kind": "city",
+        "mood": "نقد",
+        "description": "شبّان متأنّقون في شارع قاهري حديث.",
+        "prompt": "Dandyish young men in a modern Cairo street"
+      }
+    ],
+    "124": [
+      {
+        "title": "المؤتمر الإسلامي",
+        "kind": "city",
+        "mood": "ترحيب",
+        "description": "رجل عظيم يصل إلى مصر بعد سفر طويل.",
+        "prompt": "A distinguished traveler arriving in Egypt after a long journey"
+      }
+    ],
+    "125": [
+      {
+        "title": "في أكواخ الفقراء",
+        "kind": "night",
+        "mood": "رحمة",
+        "description": "قصة مترجمة: ليل مظلم وكوخ صيّاد فقير ينتظر أهله عودته.",
+        "prompt": "A fisherman's hut on a dark stormy night, a wife waiting"
+      }
+    ],
+    "126": [
+      {
+        "title": "الضمير",
+        "kind": "night",
+        "mood": "مسؤولية",
+        "description": "رجل يحاسب نفسه أمام مرآة في الليل.",
+        "prompt": "A man examining himself before a mirror at night"
+      }
+    ],
+    "127": [
+      {
+        "title": "الماضي والحاضر",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "مدينة قديمة وحديثة متجاورتان.",
+        "prompt": "Old and modern cityscapes side by side"
+      }
+    ],
+    "128": [
+      {
+        "title": "الشيخوخة المتمردة",
+        "kind": "palace",
+        "mood": "سخرية",
+        "description": "وجيه ريفي شائب يتقدّم لخطبة فتاة صغيرة.",
+        "prompt": "An aging rural notable courting a young girl's family"
+      }
+    ],
+    "129": [
+      {
+        "title": "عجائز بوشنج",
+        "kind": "city",
+        "mood": "سخرية",
+        "description": "رجل أثرى فجأة يتأفّف من حياته القديمة.",
+        "prompt": "A newly rich man disdaining his former humble life"
+      }
+    ],
+    "130": [
+      {
+        "title": "الأجواء",
+        "kind": "city",
+        "mood": "حزن",
+        "description": "القاهرة تحت سماء رمادية بعد حادثة كبرى.",
+        "prompt": "Cairo under a grey sky after a great tragedy"
+      }
+    ],
+    "131": [
+      {
+        "title": "الفتاة والبيت",
+        "kind": "room",
+        "mood": "تقريظ",
+        "description": "كتاب «الفتاة والبيت» على منضدة وفتاة تقرأ.",
+        "prompt": "A young woman reading a book about home and family"
+      }
+    ],
+    "132": [
+      {
+        "title": "الأربعون",
+        "kind": "mountain",
+        "mood": "تأمّل",
+        "description": "رجل على قمّة هرم الحياة ينظر إلى المنحدر الآخر.",
+        "prompt": "A man standing at the peak of life's pyramid looking down the other side"
+      }
+    ]
+  },
+  "book": {
+    "subtitle": "الأجزاء الثلاثة كاملة",
+    "status": "published",
+    "longDescription": [
+      "تضم هذه النسخة «النظرات» بأجزائها الثلاثة: المقدّمة التي يحكي فيها المنفلوطي كيف يكتب، ثم مقالات الكتاب بترتيبها من «الغد» إلى «الأربعون»، كل مقالة منقولة كاملة كما هي في المصدر دون اختصار أو تعديل. المقالة القصيرة في صفحة واحدة، والطويلة تُقسم عند حدود الفقرات.",
+      "استُبعدت سبع مقالات قد لا تناسب جمهور المنصّة: «رسالة الغفران» و«يوم الحساب» (تصوير خيالي للآخرة)، و«الشعرة البيضاء»، و«تأبين فولتير»، و«رباعيات الخيام»، و«البعث»، و«جرجي زيدان».",
+      "كل صفحة تأتي بلوحة تصوّر مشهدها في القاهرة القديمة. الصفحات العشر الأولى من المختارات السابقة معها إلقاء صوتي مؤقت، والبقية يُضاف إلقاؤها لاحقاً."
+    ],
+    "source": {
+      "fidelityNote": "النص المعروض مطابق حرفياً للمصدر (بعد إزالة علامات ترقيم الصفحات الخاصة بمدوّنة OpenITI فقط)، بما فيه من أخطاء نسخ قليلة. التصويبات المقترحة تظهر في ملاحظات الصفحات ولا تُطبَّق على النص المعروض. استُبعدت سبع مقالات: «رسالة الغفران»، و«يوم الحساب»، و«الشعرة البيضاء»، و«تأبين فولتير»، و«رباعيات الخيام»، و«البعث»، و«جرجي زيدان»."
+    }
+  }
+}

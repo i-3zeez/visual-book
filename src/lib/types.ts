@@ -1,4 +1,5 @@
 import type { ShelfId } from "./shelves";
+import type { BookRights } from "./rights-rules.mjs";
 
 /**
  * أنواع بيانات المحتوى. هذه هي "العقدة" بين ملفات JSON في content/books والواجهة.
@@ -46,6 +47,8 @@ export interface Book {
   accentColor?: string;
   tags?: string[];
   source: BookSource;
+  /** سجل حقوق الملكية الفكرية: لا يُنشر العمل إلا باعتماد يدوي في سجل مراجعاته (انظر docs/RIGHTS.md) */
+  rights?: BookRights;
   /** hidden: مخفيّ عن الرفوف (مسودّة) لكنه يُبنى ويمكن فتحه برابطه */
   status?: "sample" | "published" | "hidden";
   /** رقم اختياري لترتيب الأعمال على الرف (الأصغر أولاً)؛ بدونه تُرتّب أبجدياً */

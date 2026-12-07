@@ -7,12 +7,14 @@
 import { access } from "node:fs/promises";
 import path from "node:path";
 import { readdir } from "node:fs/promises";
-import { BOOKS_DIR, PUBLIC_DIR, listBooks, pageFile, readJson, tokenize } from "./lib.mjs";
+import { BOOKS_DIR, PUBLIC_DIR, ROOT, listBooks, pageFile, readJson, tokenize } from "./lib.mjs";
+import { COLOR_LABELS, evaluateRights } from "../src/lib/rights-rules.mjs";
 
 const errors = [];
 const warnings = [];
 const exists = (p) => access(p).then(() => true, () => false);
 const publicPath = (src) => path.join(PUBLIC_DIR, src.replace(/^\//, ""));
+const rightsReport = [];
 
 for (const slug of await listBooks()) {
   const where = (m) => `${slug}: ${m}`;
@@ -23,6 +25,16 @@ for (const slug of await listBooks()) {
   for (const f of ["title", "author", "description", "cover"]) if (!book[f]) errors.push(where(`الحقل ${f} مفقود`));
   const SHELF_IDS = ["books", "poetry", "reflections", "art"]; // يطابق src/lib/shelves.ts
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
+  // ——— حقوق الملكية الفكرية: العمل غير المعتمد لا يُبنى في الموقع (src/lib/books.ts → getBook) ———
+  const rights = evaluateRights(book);
+  rights.problems.forEach((p) => errors.push(where(`الحقوق: ${p}`)));
+  for (const d of book.rights?.documents ?? []) {
+    if (!d?.file) continue;
+    const rel = d.file.replace(/^\//, "");
+    if (!rel.startsWith("content/rights-documents/")) errors.push(where(`الحقوق: المستند «${d.title}» يجب أن يكون في content/rights-documents/ (لا في public حتى لا يُنشر)`));
+    else if (!(await exists(path.join(ROOT, rel)))) errors.push(where(`الحقوق: ملف المستند غير موجود: ${d.file}`));
+  }
+  rightsReport.push({ slug, title: book.title, rights });
   if (book.cover?.src && !(await exists(publicPath(book.cover.src)))) errors.push(where(`الغلاف غير موجود: ${book.cover.src}`));
   // الصفحات = ما في book.json أولاً ثم أي ملف جديد في pages/ (يطابق listPageIds في src/lib/books.ts)
   const pageFiles = (await readdir(path.join(BOOKS_DIR, slug, "pages")).catch(() => []))
@@ -80,6 +92,17 @@ try {
   if (m.src && !(await exists(publicPath(m.src)))) errors.push(`الإعدادات: ملف الموسيقى غير موجود: ${m.src}`);
   if (m.volume != null && !(m.volume >= 0 && m.volume <= 100)) errors.push("الإعدادات: مستوى الموسيقى يجب أن يكون بين 0 و100");
 } catch (e) { errors.push(`الإعدادات: content/site/settings.json غير صالح (${e.message})`); }
+
+// ——— تقرير الحقوق ———
+console.log("\n⚖️  مراجعة الحقوق (لا يُنشر إلا المعتمد):");
+for (const { slug, title, rights: r } of rightsReport) {
+  const exp = r.expiry ? ` · ملك عام: ${r.expiry[50] ?? "؟"} (50) / ${r.expiry[70] ?? "؟"} (70)` : "";
+  console.log(`  ${r.publishable ? "✓ منشور  " : "✗ محجوب "} ${title} [${slug}] — ${COLOR_LABELS[r.color]}${exp}`);
+  if (!r.publishable) r.blockers.forEach((b) => console.log(`        · ${b}`));
+}
+if (rightsReport.length && !rightsReport.some((b) => b.rights.publishable))
+  warnings.push("لا يوجد أي عمل معتمد الحقوق؛ الرفوف ستكون فارغة");
+console.log("");
 
 warnings.forEach((w) => console.warn("⚠", w));
 if (errors.length) {

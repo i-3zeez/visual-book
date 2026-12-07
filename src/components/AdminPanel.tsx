@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { Poem } from "./Poem";
+import { MoodChips } from "./MoodChips";
+import type { MoodId } from "@/lib/moods";
 import { KIND_LABEL, type Submission, type SubmissionStatus } from "@/lib/submission-types";
 
 const KEY = "marqom-admin-key";
@@ -72,6 +74,18 @@ export function AdminPanel() {
     else setError(((await res.json().catch(() => ({}))) as { message?: string }).message ?? "تعذّر التنفيذ.");
   }
 
+  /** حفظ الأمزجة فوراً عند كل تغيير؛ ما يُعتمد منها يظهر في «بمَ تشعر اليوم؟» */
+  async function saveMoods(id: string, moods: MoodId[]) {
+    if (!key) return;
+    setItems((list) => list?.map((s) => (s.id === id ? { ...s, moods } : s)) ?? null);
+    const res = await fetch("/api/admin/submissions", {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-admin-key": key },
+      body: JSON.stringify({ id, action: "moods", moods }),
+    });
+    if (!res.ok) setError(((await res.json().catch(() => ({}))) as { message?: string }).message ?? "تعذّر حفظ المزاج.");
+  }
+
   if (!key) {
     return (
       <form
@@ -131,6 +145,10 @@ export function AdminPanel() {
                   <dt>تاريخ الرسمة</dt><dd>{s.date || "—"}</dd>
                 </dl>
               )}
+              <div className="adm-moods">
+                <span className="vs-label">المزاج الثقافي <i>يُحفظ فوراً</i></span>
+                <MoodChips value={s.moods ?? []} onChange={(m) => saveMoods(s.id, m)} />
+              </div>
               <div className="vs-actions">
                 {s.status !== "approved" && (
                   <button className="btn btn-primary" disabled={busy === s.id} onClick={() => act(s.id, "approve")}>اعتماد ونشر</button>

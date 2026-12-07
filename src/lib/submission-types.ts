@@ -1,5 +1,7 @@
 /** أنواع مشاركات الزوّار (مشتركة بين الخادم والمتصفّح) */
 
+import type { MoodId } from "./moods";
+
 export type SubmissionKind = "reflection" | "art" | "poem";
 export type SubmissionStatus = "pending" | "approved" | "rejected";
 
@@ -21,6 +23,8 @@ export interface Submission {
   occasion?: string;
   date?: string;
   image?: { type: string; width: number; height: number; bytes: number };
+  /** المزاج الثقافي: يختاره صاحب العمل عند الإرسال، ويعدّله المراجع في /admin */
+  moods?: MoodId[];
 }
 
 /** ما يُعرض للعموم بعد الاعتماد */
@@ -37,6 +41,7 @@ export interface PublicSubmission {
   occasion?: string;
   date?: string;
   image?: Submission["image"];
+  moods?: MoodId[];
 }
 
 export const LIMITS = {

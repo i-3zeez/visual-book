@@ -2,6 +2,7 @@ import "server-only";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import { promises as fs } from "node:fs";
 import path from "node:path";
+import type { MoodId } from "./moods";
 import type { PublicSubmission, Submission, SubmissionKind, SubmissionStatus } from "./submission-types";
 
 /**
@@ -113,7 +114,7 @@ export function toPublic(s: Submission): PublicSubmission {
   return {
     id: s.id, kind: s.kind, createdAt: s.createdAt, publishedAt: s.reviewedAt ?? s.createdAt,
     name: s.name, title: s.title, text: s.text, about: s.about, style: s.style,
-    occasion: s.occasion, date: s.date, image: s.image,
+    occasion: s.occasion, date: s.date, image: s.image, moods: s.moods,
   };
 }
 
@@ -164,6 +165,16 @@ export async function moderate(id: string, action: ModerationAction, host?: stri
   const next: Submission = { ...s, status, reviewedAt: new Date().toISOString() };
   await kv.setJSON(`${status}/${id}`, next);
   if (status !== s.status) await kv.del(`${s.status}/${id}`);
+  return next;
+}
+
+/** تعديل أمزجة مشاركة (من لوحة المراجعة) دون تغيير حالتها */
+export async function setMoods(id: string, moods: MoodId[], host?: string | null) {
+  const kv = await getKV(host);
+  const s = await getSubmission(id, host);
+  if (!s) return null;
+  const next: Submission = { ...s, moods };
+  await kv.setJSON(`${s.status}/${id}`, next);
   return next;
 }
 

@@ -15,6 +15,15 @@ const warnings = [];
 const exists = (p) => access(p).then(() => true, () => false);
 const publicPath = (src) => path.join(PUBLIC_DIR, src.replace(/^\//, ""));
 const rightsReport = [];
+// المزاج الثقافي: يطابق MOODS في src/lib/moods.ts
+const MOOD_IDS = ["nostalgia", "solitude", "serenity", "sorrow", "hope", "contemplation"];
+const checkMoods = (moods, at) => {
+  if (moods == null) return;
+  if (!Array.isArray(moods)) return errors.push(at("الحقل moods يجب أن يكون قائمة"));
+  const bad = moods.filter((m) => !MOOD_IDS.includes(m));
+  if (bad.length) errors.push(at(`مزاج غير معروف: ${bad.join("، ")}`));
+  if (moods.length > 3) warnings.push(at("أكثر من ثلاثة أمزجة يُضعف الاقتراح؛ اختر أقربها"));
+};
 
 for (const slug of await listBooks()) {
   const where = (m) => `${slug}: ${m}`;
@@ -25,6 +34,7 @@ for (const slug of await listBooks()) {
   for (const f of ["title", "author", "description", "cover"]) if (!book[f]) errors.push(where(`الحقل ${f} مفقود`));
   const SHELF_IDS = ["books", "poetry", "reflections", "art"]; // يطابق src/lib/shelves.ts
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
+  checkMoods(book.moods, where);
   // ——— حقوق الملكية الفكرية: العمل غير المعتمد لا يُبنى في الموقع (src/lib/books.ts → getBook) ———
   const rights = evaluateRights(book);
   rights.problems.forEach((p) => errors.push(where(`الحقوق: ${p}`)));
@@ -48,6 +58,7 @@ for (const slug of await listBooks()) {
     try { page = await readJson(pageFile(slug, id)); }
     catch (e) { errors.push(at(`ملف غير صالح (${e.message})`)); continue; }
     if (typeof page.text !== "string" || !page.text.trim()) errors.push(at("النص فارغ"));
+    checkMoods(page.moods, at);
     if (page.image?.src && !(await exists(publicPath(page.image.src)))) errors.push(at(`الصورة غير موجودة: ${page.image.src}`));
     if (page.audio?.src && !(await exists(publicPath(page.audio.src)))) errors.push(at(`الصوت غير موجود: ${page.audio.src}`));
     const words = page.timing?.words ?? [];
@@ -80,6 +91,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
   if (art.slug !== slug) errors.push(where(`slug (${art.slug}) لا يطابق اسم الملف`));
   for (const k of ["title", "date", "year", "summary", "description"]) if (!art[k]) errors.push(where(`الحقل ${k} مفقود`));
   if (!art.artist?.name) errors.push(where("اسم الرسّام مفقود"));
+  checkMoods(art.moods, where);
   if (!(art.image?.commons || art.image?.src) || !art.image?.alt) errors.push(where("بيانات الصورة ناقصة (صورة مرفوعة أو اسم ملف كومنز، مع وصف الصورة)"));
   if (art.image?.src && !(await exists(publicPath(art.image.src)))) errors.push(where(`الصورة غير موجودة: ${art.image.src}`));
   if (art.image?.aspect != null && !(art.image.aspect > 0.2 && art.image.aspect < 5)) errors.push(where("نسبة أبعاد الصورة aspect غير صحيحة"));

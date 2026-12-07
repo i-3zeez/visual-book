@@ -41,7 +41,7 @@ export default async function BookPage({ params }: Props) {
             </div>
             <p className="lead">{book.description}</p>
             <div className="stats">
-              <span><strong>{arabicNumber(book.pageCount)}</strong> صفحات</span>
+              <span><strong>{arabicNumber(book.pageCount)}</strong> {book.pageCount > 10 ? "صفحة" : "صفحات"}</span>
               {totalDuration > 0 && <span>مدة الاستماع <strong>{formatDuration(totalDuration)}</strong></span>}
               {book.status === "sample" && <span className="badge">نسخة تجريبية</span>}
               {book.tags?.map((t) => <span key={t} className="badge">{t}</span>)}
@@ -60,11 +60,15 @@ export default async function BookPage({ params }: Props) {
         <section className="section">
           <h2>الصفحات</h2>
           <ol className="toc">
-            {toc.map((p) => (
+            {toc.map((p, i) => (
               <li key={p.id}>
+                {p.chapter && p.chapter !== toc[i - 1]?.chapter && new Set(toc.map((x) => x.chapter)).size > 1 && (
+                  <div className="toc-chapter">{p.chapter}</div>
+                )}
                 <Link href={`/books/${slug}/read/${p.id}`}>
                   <span className="num">{arabicNumber(p.number)}</span>
                   <span className="title">{p.title}</span>
+                  <span className="leader" aria-hidden />
                   <CurrentMarker slug={slug} pageId={p.id} />
                   {p.duration > 0 && <span className="dur">{formatTime(p.duration)}</span>}
                 </Link>
@@ -96,6 +100,7 @@ export default async function BookPage({ params }: Props) {
               {book.source.retrieved ? ` (تاريخ النقل ${book.source.retrieved})` : ""}.
             </p>
             <p>{book.source.license}</p>
+            {book.source.translation && <p>{book.source.translation}</p>}
             {book.source.fidelityNote && <p>{book.source.fidelityNote}</p>}
             {book.narration?.note && <p>{book.narration.note}</p>}
           </div>

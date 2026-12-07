@@ -29,7 +29,7 @@ export function BookCard({ book }: { book: BookSummary }) {
         <h3><Link href={`/books/${book.slug}`}>{book.title}</Link></h3>
         <div className="meta">{book.author}</div>
         <div className="meta" style={{ fontSize: "0.85rem" }}>
-          {arabicNumber(book.pageCount)} صفحات{book.status === "sample" ? " · نسخة تجريبية" : ""}
+          {arabicNumber(book.pageCount)} {book.pageCount > 10 ? "صفحة" : "صفحات"}{book.status === "sample" ? " · نسخة تجريبية" : ""}
         </div>
       </div>
       <BookProgress slug={book.slug} pageIds={book.pageIds} />

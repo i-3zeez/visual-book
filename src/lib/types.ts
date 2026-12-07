@@ -25,6 +25,8 @@ export interface BookSource {
   revision?: number;
   sha256?: string;
   license: string;
+  /** للكتب المترجمة: من ترجمها ولمن حقوق الترجمة */
+  translation?: string;
   fidelityNote?: string;
 }
 

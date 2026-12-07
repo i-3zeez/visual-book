@@ -12,18 +12,17 @@ const isDev = process.env.NODE_ENV !== "production";
  * سياسة أمان المحتوى (CSP): تسمح فقط بما يحتاجه الموقع فعلاً.
  * - الصور: من الموقع نفسه + لوحات ويكيميديا كومنز (Special:FilePath يحوّل إلى upload.wikimedia.org).
  * - الخطوط والصوت والموسيقى: من الموقع نفسه فقط.
- * - challenges.cloudflare.com: لاختبار «لست روبوتاً» (Cloudflare Turnstile) في نماذج الزوار.
  * - 'unsafe-inline' للسكربت لازم لسكربتات Next.js المضمّنة وسكربت الوضع الليلي في layout.tsx.
  */
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://challenges.cloudflare.com`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org",
   "font-src 'self' data:",
   "media-src 'self' blob:",
-  `connect-src 'self'${isDev ? " ws:" : ""} https://challenges.cloudflare.com`,
-  "frame-src https://challenges.cloudflare.com",
+  `connect-src 'self'${isDev ? " ws:" : ""}`,
+  "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",

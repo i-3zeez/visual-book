@@ -434,14 +434,6 @@ button { font: inherit; color: inherit; }
 }
 .source-note a { border-bottom-color: color-mix(in srgb, currentColor 35%, transparent); transition: background-size 0.45s var(--ease), border-color 0.25s; }
 
-/* لمعة خفيفة تعبر الغلاف */
-.book-cover::before {
-  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(115deg, transparent 35%, rgba(255, 244, 220, 0.16) 50%, transparent 65%);
-  transform: translateX(110%); opacity: 0;
-  transition: transform 0.9s var(--ease), opacity 0.4s var(--ease);
-}
-
 /* إطار مستطيل ناعم حول القسم أو البطاقة تحت المؤشّر.
    يُرسم بظلّ ممتدّ (box-shadow) فلا يحرّك التخطيط ولا يزيح ما حوله. */
 .shelf-block, .section {
@@ -473,9 +465,6 @@ button { font: inherit; color: inherit; }
 
   /* بطاقة الكتاب: يرتفع الغلاف ويتعمّق ظلّه وتعبره لمعة */
   .book-hero .book-cover:hover { box-shadow: var(--shadow-hover); }
-  .book-hero .book-cover:hover::before {
-    transform: translateX(-110%); opacity: 1;
-  }
 
 
   /* الإطار المستطيل */
@@ -518,7 +507,6 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .featured a:hover .book-cover, .cast-item:hover, .shelf-nav a:hover,
   .btn:hover, .player .play:hover, .icon-btn:hover svg, .toc a:hover .num, .toc a:hover .title { transform: none !important; }
-  .book-cover::before { display: none; }
   .brand:hover .brand-sub { letter-spacing: 0.08em; }
 }
 
@@ -870,35 +858,6 @@ html, body { overflow-x: clip; }
 @keyframes music-sway { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-5deg); } }
 @media (prefers-reduced-motion: reduce) { .icon-btn.music-toggle svg { animation: none !important; } }
 
-/* ==========================================================================
-   لمعة ذهبية عند التمرير — للرسمات والخواطر والشعر
-   شعاع من ذهب المخطوطات يعبر البطاقة من اليمين إلى اليسار (اتجاه القراءة).
-   مربوطة بأصناف البطاقات المشتركة، فكل لوحة أو خاطرة أو قصيدة تُضاف لاحقاً
-   (من لوحة التحكم أو من مشاركات الزوّار) تأخذ التأثير تلقائياً.
-   ========================================================================== */
-.art-frame, .vs-note-card a { position: relative; overflow: hidden; isolation: isolate; }
-.art-frame::after, .vs-note-card a::after,
-.book-card:is([data-shelf="poetry"], [data-shelf="reflections"]) .book-cover::before {
-  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
-  background: linear-gradient(110deg,
-    transparent 28%,
-    rgba(232, 207, 150, 0.18) 38%,
-    rgba(255, 238, 196, 0.78) 50%,
-    rgba(232, 207, 150, 0.18) 62%,
-    transparent 72%);
-  opacity: 1; transform: translateX(120%); transition: none;
-}
-@media (hover: hover) and (pointer: fine) {
-  .art-card:hover .art-frame::after, .vs-note-card a:hover::after,
-  .book-card:is([data-shelf="poetry"], [data-shelf="reflections"]):hover .book-cover::before {
-    transform: translateX(-120%); transition: transform 1.1s cubic-bezier(0.45, 0, 0.25, 1);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .art-frame::after, .vs-note-card a::after,
-  .book-card:is([data-shelf="poetry"], [data-shelf="reflections"]) .book-cover::before { display: none; }
-}
-
 .hero .hero-parent { display: inline-block; margin: 0 0 0.2rem; font-size: clamp(1.05rem, 2.2vw, 1.3rem); }
 .hero .hero-parent:hover { text-decoration: underline; text-underline-offset: 6px; }
 
@@ -1076,4 +1035,107 @@ html, body { overflow-x: clip; }
   40% { transform: translate(-13.5px, 0); }
   70%, 84% { transform: translate(-22px, 0); }
   100% { transform: translate(0, 0); }
+}
+
+/* ==========================================================================
+   اللمعة الذهبية — موحّدة على كل عنصر تفاعلي في الموقع
+   شعاع من ذهب المخطوطات يعبر العنصر من اليمين إلى اليسار (اتجاه القراءة)
+   عند التمرير أو التركيز بلوحة المفاتيح، وعند اللمس على الجوال.
+   الشعاع خلفية متحرّكة داخل العنصر نفسه (background-position)، فلا يحتاج
+   overflow: hidden ولا يقصّ الأيقونات أو الظلال البارزة من الأزرار.
+   كل غلاف أو لوحة أو بطاقة أو زرّ يُضاف لاحقاً بالأصناف نفسها يأخذ التأثير تلقائياً.
+   ========================================================================== */
+:root {
+  /* شعاع كريمي ساطع: للأغلفة والألواح الداكنة والأزرار الذهبية الممتلئة */
+  --shine-hi: rgba(255, 238, 196, 0.8);
+  --shine-lo: rgba(232, 207, 150, 0.2);
+  --shine-dur: 1.25s;
+  --shine-ease: cubic-bezier(0.45, 0, 0.25, 1);
+}
+/* على الأسطح الفاتحة يختفي الكريمي، فيصير الشعاع ذهبياً صريحاً */
+:is([data-theme="light"], [data-theme="sepia"]) :where(
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
+  .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
+  .player .rate, .segmented button, .subshelf-head a.more
+) {
+  --shine-hi: rgba(201, 164, 92, 0.5);
+  --shine-lo: rgba(201, 164, 92, 0.14);
+}
+[data-theme="dark"] :where(
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
+  .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
+  .player .rate, .segmented button, .subshelf-head a.more
+) {
+  --shine-hi: rgba(255, 228, 170, 0.4);
+  --shine-lo: rgba(232, 207, 150, 0.1);
+}
+/* العناصر الممتلئة بالذهب (الزر الرئيسي، الرفّ الحالي) تبقى بالشعاع الكريمي */
+[data-theme] :where(.btn-primary, [aria-current="page"], .player .play) {
+  --shine-hi: rgba(255, 246, 222, 0.85);
+  --shine-lo: rgba(255, 238, 196, 0.25);
+}
+
+/* المضيفون: ::after للأزرار والبطاقات والألواح، و ::before للأغلفة (::after فيها كعب الكتاب) */
+:where(
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
+  .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
+  .player .rate, .player .play, .segmented button, .subshelf-head a.more, .featured, .vs-invite
+) { position: relative; isolation: isolate; }
+
+.btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
+.side-nav .side-link::after, .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
+.nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
+.subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
+.player .rate::after, .player .play::after, .segmented button::after, .subshelf-head a.more::after,
+.featured::after, .vs-invite::after,
+.book-cover::before {
+  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(110deg,
+      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+    0% 0 / 400% 100% no-repeat;
+  transition: none;
+}
+/* الألواح الكبيرة: شعاع أهدأ وأبطأ كي لا يطغى على ما فيها */
+.subshelf-panel::after, .featured::after, .vs-invite::after { --shine-dur: 1.8s; opacity: 0.7; }
+
+/* التشغيل: التمرير بالفأرة أو التركيز بلوحة المفاتيح */
+:is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+    .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
+    .vs-note-card a, .player .rate, .player .play, .segmented button, .subshelf-head a.more):focus-visible::after,
+.art-nav a:focus-visible .art-nav-name::after,
+:is(.book-card, .featured) > a:focus-visible .book-cover::before,
+.art-card a:focus-visible .art-frame::after {
+  background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+      .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
+      .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .player .rate, .player .play,
+      .segmented button, .subshelf-head a.more, .featured, .vs-invite):hover::after,
+  .art-nav a:hover .art-nav-name::after,
+  .art-card:hover .art-frame::after, .art-frame:hover::after,
+  .book-card:hover .book-cover::before, a:hover .book-cover::before, .book-cover:hover::before {
+    background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease);
+  }
+}
+/* الجوال: لمعة قصيرة لحظة اللمس */
+@media (hover: none) {
+  :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+      .nav-sheet-item, .nav-sheet-subs a, .toc a, .vs-note-card a, .player .rate, .player .play,
+      .segmented button, .subshelf-head a.more):active::after,
+  .art-card:active .art-frame::after, .book-card:active .book-cover::before {
+    background-position: 100% 0; transition: background-position 0.7s var(--shine-ease);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
+  .side-nav .side-link::after, .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
+  .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
+  .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
+  .player .rate::after, .player .play::after, .segmented button::after, .subshelf-head a.more::after,
+  .featured::after, .vs-invite::after, .book-cover::before { display: none; }
 }

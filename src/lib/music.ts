@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 
 /**
  * موسيقى الموقع الخلفية: مقطوعة «مرقوم» تعمل عند فتح الموقع وتتكرّر بلا انقطاع
- * بمستوى ٤٠٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
+ * بمستوى ٢٥٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
  *
  * - المتصفحات تمنع التشغيل التلقائي بالصوت قبل أول تفاعل؛ فإن رُفض نبدأ مع أول
  *   نقرة أو لمسة أو ضغطة مفتاح أو تمرير.
@@ -13,7 +13,7 @@ import { useSyncExternalStore } from "react";
  */
 
 export const MUSIC_SRC = "/audio/marqom-theme.mp3";
-export const MUSIC_VOLUME = 0.4;
+export const MUSIC_VOLUME = 0.25;
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;
 

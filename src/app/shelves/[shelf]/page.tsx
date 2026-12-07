@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { ShelfGrid, ShelfNav } from "@/components/Shelf";
-import { SubShelfNav, SubShelfSections } from "@/components/SubShelf";
+import { ShelfGrid } from "@/components/Shelf";
+import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
 
 type Props = { params: Promise<{ shelf: string }> };
@@ -31,19 +31,15 @@ export default async function ShelfPage({ params }: Props) {
           <p>{shelf.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <div className="with-side">
-        <ShelfNav current={shelf.id} />
-        <div className="side-main">
+        <ShelfBrowser current={shelf.id}>
         {shelf.subs ? (
           <>
-            <SubShelfNav shelf={shelf} />
             <SubShelfSections shelf={shelf} />
           </>
         ) : (
           <ShelfGrid books={(await getAllBooks()).filter((b) => b.shelf === shelf.id)} label={shelf.name} />
         )}
-        </div>
-        </div>
+        </ShelfBrowser>
       </main>
       <SiteFooter />
     </>

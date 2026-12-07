@@ -3,7 +3,8 @@ import { getAllBooks } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
-import { ShelfGrid, ShelfNav } from "@/components/Shelf";
+import { ShelfGrid } from "@/components/Shelf";
+import { ShelfBrowser } from "@/components/SubShelf";
 import { SHELVES, subHref } from "@/lib/shelves";
 import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
@@ -27,9 +28,7 @@ export default async function LibraryPage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
-        <div className="with-side">
-        <ShelfNav />
-        <div className="side-main">
+        <ShelfBrowser home>
 
         {featured && (
           <section className="featured" aria-label="كتاب مختار">
@@ -86,8 +85,7 @@ export default async function LibraryPage() {
             </div>
           </div>
         )}
-        </div>
-        </div>
+        </ShelfBrowser>
       </main>
       <SiteFooter />
     </>

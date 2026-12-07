@@ -41,7 +41,8 @@ function excerpt(text = "", n = 260) {
 }
 
 /** دعوة واضحة للمشاركة، ثم ما اعتُمد من مشاركات الزوّار */
-export function VisitorWall({ kind, limit, moreHref }: { kind: SubmissionKind; limit?: number; moreHref?: string }) {
+/** compact: معاينة بلا لوح الدعوة الكبير (لصفحة الرفّ الرئيسي) */
+export function VisitorWall({ kind, limit, moreHref, compact }: { kind: SubmissionKind; limit?: number; moreHref?: string; compact?: boolean }) {
   const c = COPY[kind];
   const [items, setItems] = useState<PublicSubmission[] | null>(null);
 
@@ -59,7 +60,7 @@ export function VisitorWall({ kind, limit, moreHref }: { kind: SubmissionKind; l
 
   return (
     <section className="vs-wall" aria-labelledby={`vs-${kind}`}>
-      <div className="vs-invite">
+      {!compact && <div className="vs-invite">
         <div>
           <div className="vs-eyebrow">{c.invite}</div>
           <h2 id={`vs-${kind}`}>{c.heading}</h2>
@@ -68,12 +69,17 @@ export function VisitorWall({ kind, limit, moreHref }: { kind: SubmissionKind; l
         <Link className="btn btn-primary vs-cta" href={c.href}>
           <span aria-hidden>✦</span> {c.cta}
         </Link>
-      </div>
+      </div>}
 
       {shown === null ? (
         <div className="vs-loading" aria-live="polite">…</div>
       ) : shown.length === 0 ? (
-        <p className="vs-empty">{c.empty}</p>
+        compact ? (
+          <div className="subshelf-compact-empty">
+            <span>{c.empty}</span>
+            <Link className="btn btn-primary" href={c.href}>{c.cta}</Link>
+          </div>
+        ) : <p className="vs-empty">{c.empty}</p>
       ) : kind === "art" ? (
         <div className="art-gallery vs-gallery">
           {shown.map((s) => (

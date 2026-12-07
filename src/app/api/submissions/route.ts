@@ -15,7 +15,10 @@ export async function GET(req: NextRequest) {
   const k = req.nextUrl.searchParams.get("kind");
   const kind: SubmissionKind | undefined = isSubmissionKind(k) ? k : undefined;
   try {
-    const items = (await listSubmissions("approved", requestHost(req.headers), kind)).map(toPublic);
+    // مراجعات الكتب لها مسارها الخاص (/api/reviews) ولا تظهر على رفوف المشاركات
+    const items = (await listSubmissions("approved", requestHost(req.headers), kind))
+      .filter((s) => s.kind !== "review")
+      .map(toPublic);
     return NextResponse.json({ items }, {
       headers: {
         // المتصفّح يسأل كل مرة، وشبكة Netlify تحفظ القائمة ٣٠ ثانية فقط

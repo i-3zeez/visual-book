@@ -5,6 +5,8 @@ import { useCallback, useEffect, useState } from "react";
 import { Poem } from "./Poem";
 import { MoodChips } from "./MoodChips";
 import type { MoodId } from "@/lib/moods";
+import { Stars } from "./BookReviews";
+import { arabicNumber } from "@/lib/text";
 import { KIND_LABEL, type Submission, type SubmissionStatus } from "@/lib/submission-types";
 
 const KEY = "marqom-admin-key";
@@ -33,7 +35,8 @@ function when(iso?: string) {
   return new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { dateStyle: "medium", timeStyle: "short" }).format(new Date(iso));
 }
 
-export function AdminPanel() {
+/** books: عناوين الكتب حسب المعرّف، لعرض اسم الكتاب مع مراجعته */
+export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
   const [key, setKey] = useState<string | null>(null);
   const [input, setInput] = useState("");
   const [tab, setTab] = useState<SubmissionStatus>("pending");
@@ -127,7 +130,12 @@ export function AdminPanel() {
               <div className="adm-meta">
                 <span className="adm-kind">{KIND_LABEL[s.kind]}</span> {s.name} · {when(s.createdAt)}
               </div>
-              <h3>{s.title || "بلا عنوان"}</h3>
+              <h3>{s.kind === "review" ? (books[s.book ?? ""] ?? s.book ?? "كتاب غير معروف") : s.title || "بلا عنوان"}</h3>
+              {s.kind === "review" && (
+                <dl className="adm-facts">
+                  <dt>التقييم</dt><dd><Stars value={s.rating ?? 0} /> ({s.rating ? arabicNumber(s.rating) : "—"} من ٥)</dd>
+                </dl>
+              )}
               {s.text && (s.kind === "poem"
                 ? <div className="adm-text"><Poem text={s.text} /></div>
                 : <div className="vs-prose adm-text">{s.text}</div>)}
@@ -145,15 +153,17 @@ export function AdminPanel() {
                   <dt>تاريخ الرسمة</dt><dd>{s.date || "—"}</dd>
                 </dl>
               )}
-              <div className="adm-moods">
+              {s.kind !== "review" && <div className="adm-moods">
                 <span className="vs-label">المزاج الثقافي <i>يُحفظ فوراً</i></span>
                 <MoodChips value={s.moods ?? []} onChange={(m) => saveMoods(s.id, m)} />
-              </div>
+              </div>}
               <div className="vs-actions">
                 {s.status !== "approved" && (
                   <button className="btn btn-primary" disabled={busy === s.id} onClick={() => act(s.id, "approve")}>اعتماد ونشر</button>
                 )}
-                {s.status === "approved" && <Link className="btn" href={`/visitors/${s.id}`} target="_blank">عرض في الموقع</Link>}
+                {s.status === "approved" && (
+                  <Link className="btn" href={s.kind === "review" ? `/books/${s.book}#reviews` : `/visitors/${s.id}`} target="_blank">عرض في الموقع</Link>
+                )}
                 {s.status !== "rejected" && (
                   <button className="btn" disabled={busy === s.id} onClick={() => act(s.id, "reject")}>
                     {s.status === "approved" ? "إخفاء" : "رفض"}

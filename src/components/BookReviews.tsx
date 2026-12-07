@@ -1,0 +1,174 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { LIMITS, type PublicReview } from "@/lib/submission-types";
+import { arabicNumber } from "@/lib/text";
+import "@/app/visitors.css";
+
+/** نجوم للعرض فقط؛ value قد يكون كسراً (٤٫٥) فتُملأ النجمة جزئياً */
+export function Stars({ value, size = "1em" }: { value: number; size?: string }) {
+  const pct = Math.max(0, Math.min(5, value)) * 20;
+  return (
+    <span className="rv-stars" style={{ fontSize: size }} role="img" aria-label={`${arabicNumber(value)} من ٥`}>
+      <span aria-hidden className="rv-stars-bg">★★★★★</span>
+      <span aria-hidden className="rv-stars-fg" style={{ width: `${pct}%` }}>★★★★★</span>
+    </span>
+  );
+}
+
+const RATING_WORD = ["", "لم يعجبني", "مقبول", "جيّد", "جيّد جداً", "رائع"];
+const nf1 = new Intl.NumberFormat("ar-EG", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+
+function reviewsWord(n: number) {
+  if (n === 1) return "مراجعة واحدة";
+  if (n === 2) return "مراجعتان";
+  if (n >= 3 && n <= 10) return `${arabicNumber(n)} مراجعات`;
+  return `${arabicNumber(n)} مراجعة`;
+}
+
+function formatDate(iso: string) {
+  try {
+    return new Intl.DateTimeFormat("ar-SA-u-ca-gregory", { dateStyle: "long" }).format(new Date(iso));
+  } catch {
+    return iso.slice(0, 10);
+  }
+}
+
+interface Data { count: number; average: number; items: PublicReview[] }
+
+/** مراجعات القرّاء: المتوسّط، ثم نموذج الكتابة، ثم المراجعات المعتمدة */
+export function BookReviews({ slug }: { slug: string }) {
+  const [data, setData] = useState<Data | null>(null);
+  const [rating, setRating] = useState(0);
+  const [hover, setHover] = useState(0);
+  const [name, setName] = useState("");
+  const [text, setText] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    fetch(`/api/reviews?book=${encodeURIComponent(slug)}`, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: Data | null) => alive && setData(d ?? { count: 0, average: 0, items: [] }))
+      .catch(() => alive && setData({ count: 0, average: 0, items: [] }));
+    return () => { alive = false; };
+  }, [slug]);
+
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setError(null);
+    if (!rating) return setError("اختر تقييمك من نجمة إلى خمس نجوم.");
+    if (text.trim().length < LIMITS.reviewMin) return setError("اكتب تعليقاً قصيراً على الأقل عن الكتاب.");
+    const fd = new FormData(e.currentTarget);
+    fd.set("book", slug);
+    fd.set("rating", String(rating));
+    setState("sending");
+    try {
+      const res = await fetch("/api/reviews", { method: "POST", body: fd });
+      const d = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string };
+      if (!res.ok || !d.ok) throw new Error(d.message ?? "تعذّر الإرسال. حاول بعد قليل.");
+      setState("done");
+    } catch (err) {
+      setState("idle");
+      setError(err instanceof Error ? err.message : "تعذّر الإرسال. حاول بعد قليل.");
+    }
+  }
+
+  const shown = hover || rating;
+
+  return (
+    <section className="section rv" id="reviews" aria-labelledby="rv-h">
+      <h2 id="rv-h">مراجعات القرّاء</h2>
+
+      <div className="rv-summary" aria-live="polite">
+        {data === null ? (
+          <span className="rv-muted">…</span>
+        ) : data.count ? (
+          <>
+            <strong className="rv-avg">{nf1.format(data.average)}</strong>
+            <Stars value={data.average} size="1.5rem" />
+            <span className="rv-muted">من ٥ · {reviewsWord(data.count)}</span>
+          </>
+        ) : (
+          <span className="rv-muted">لا مراجعات منشورة بعد. كن أوّل من يقيّم هذا الكتاب.</span>
+        )}
+      </div>
+
+      {state === "done" ? (
+        <div className="vs-thanks rv-thanks" role="status">
+          <div className="vs-star" aria-hidden>✦</div>
+          <h2>وصلت مراجعتك، شكراً لك</h2>
+          <p>تُنشر هنا بعد مراجعتها.</p>
+        </div>
+      ) : (
+        <form className="vs-form rv-form" onSubmit={submit} noValidate>
+          <div className="vs-hp" aria-hidden>
+            <label>موقعك الإلكتروني <input name="website" tabIndex={-1} autoComplete="off" /></label>
+          </div>
+
+          <fieldset className="rv-rate" onMouseLeave={() => setHover(0)}>
+            <legend className="vs-label">تقييمك <span className="req">مطلوب</span></legend>
+            <div className="rv-rate-stars" role="radiogroup" aria-label="التقييم من خمس نجوم">
+              {[1, 2, 3, 4, 5].map((n) => (
+                <label key={n} className={n <= shown ? "on" : undefined} onMouseEnter={() => setHover(n)}>
+                  <input
+                    type="radio"
+                    name="rating-choice"
+                    value={n}
+                    checked={rating === n}
+                    onChange={() => setRating(n)}
+                    aria-label={`${arabicNumber(n)} من ٥: ${RATING_WORD[n]}`}
+                  />
+                  <span aria-hidden>★</span>
+                </label>
+              ))}
+            </div>
+            <span className="rv-rate-word">{shown ? RATING_WORD[shown] : "اختر من نجمة إلى خمس"}</span>
+          </fieldset>
+
+          <label className="vs-field">
+            <span className="vs-label">تعليقك <span className="req">مطلوب</span></span>
+            <textarea
+              name="text"
+              rows={4}
+              maxLength={LIMITS.review}
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              placeholder="ما الذي بقي معك من هذا الكتاب؟"
+              required
+            />
+          </label>
+
+          <label className="vs-field vs-half">
+            <span className="vs-label">اسمك أو لقبك <i>اختياري</i></span>
+            <input name="name" maxLength={LIMITS.name} value={name} onChange={(e) => setName(e.target.value)} autoComplete="nickname" />
+          </label>
+
+          {error && <p className="vs-error" role="alert">{error}</p>}
+          <div className="vs-actions">
+            <button className="btn btn-primary vs-submit" type="submit" disabled={state === "sending"}>
+              {state === "sending" ? "يُرسَل…" : "أرسل مراجعتك"}
+            </button>
+            <span className="vs-note">تُنشر بعد مراجعتها.</span>
+          </div>
+        </form>
+      )}
+
+      {data?.items.length ? (
+        <ol className="rv-list">
+          {data.items.map((r) => (
+            <li key={r.id} className="rv-item">
+              <div className="rv-head">
+                <Stars value={r.rating} />
+                <strong>{r.name}</strong>
+                <span className="rv-muted">{formatDate(r.publishedAt)}</span>
+              </div>
+              <p>{r.text}</p>
+            </li>
+          ))}
+        </ol>
+      ) : null}
+    </section>
+  );
+}

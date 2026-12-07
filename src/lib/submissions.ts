@@ -3,7 +3,7 @@ import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import type { MoodId } from "./moods";
-import type { PublicSubmission, Submission, SubmissionKind, SubmissionStatus } from "./submission-types";
+import type { EntryKind, PublicSubmission, Submission, SubmissionStatus } from "./submission-types";
 
 /**
  * مشاركات الزوّار: كل مشاركة تُحفظ «قيد المراجعة» ولا تظهر حتى يعتمدها صاحب المنصّة من /admin.
@@ -114,7 +114,7 @@ export function toPublic(s: Submission): PublicSubmission {
   return {
     id: s.id, kind: s.kind, createdAt: s.createdAt, publishedAt: s.reviewedAt ?? s.createdAt,
     name: s.name, title: s.title, text: s.text, about: s.about, style: s.style,
-    occasion: s.occasion, date: s.date, image: s.image, moods: s.moods,
+    occasion: s.occasion, date: s.date, image: s.image, moods: s.moods, book: s.book, rating: s.rating,
   };
 }
 
@@ -124,11 +124,11 @@ export async function createSubmission(s: Submission, image: ArrayBuffer | null,
   await kv.setJSON(`pending/${s.id}`, s);
 }
 
-export async function listSubmissions(status: SubmissionStatus, host?: string | null, kind?: SubmissionKind) {
+export async function listSubmissions(status: SubmissionStatus, host?: string | null, kind?: EntryKind, book?: string) {
   const kv = await getKV(host);
   const keys = await kv.keys(`${status}/`);
   const items = (await Promise.all(keys.map((k) => kv.getJSON<Submission>(k)))).filter(
-    (s): s is Submission => !!s && (!kind || s.kind === kind),
+    (s): s is Submission => !!s && (!kind || s.kind === kind) && (!book || s.book === book),
   );
   const at = (s: Submission) => s.reviewedAt ?? s.createdAt;
   return items.sort((a, b) => at(b).localeCompare(at(a)));

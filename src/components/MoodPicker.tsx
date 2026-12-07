@@ -34,7 +34,7 @@ function shortProse(text: string, max = 230) {
 }
 
 /** مشاركة زائر معتمدة ← عنصر اقتراح */
-function visitorPick(s: PublicSubmission): MoodPick {
+function visitorPick(s: PublicSubmission & { kind: "poem" | "reflection" | "art" }): MoodPick {
   const base = { key: `v/${s.id}`, title: s.title || "بلا عنوان", by: s.name, href: `/visitors/${s.id}`, visitor: true, from: visitorShelf(s.kind).name };
   if (s.kind === "art") {
     return { ...base, slot: "art", excerpt: s.about ? shortProse(s.about, 160) : undefined, image: { src: `/api/submissions/${s.id}/image`, alt: s.title || "رسمة زائر" } };
@@ -102,7 +102,9 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
     fetch("/api/submissions", { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : { items: [] }))
       .then((d: { items?: PublicSubmission[] }) => {
-        const items = (d.items ?? []).filter((s) => s.moods?.length);
+        const items = (d.items ?? []).filter(
+          (s): s is PublicSubmission & { kind: "poem" | "reflection" | "art" } => s.kind !== "review" && !!s.moods?.length,
+        );
         setVisitorMoods(Object.fromEntries(items.map((s) => [`v/${s.id}`, s.moods!.filter(isMoodId)])));
         setVisitors(items.map(visitorPick));
       })

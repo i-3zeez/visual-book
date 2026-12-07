@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { FONT_SCALES, RATES, type Preferences, type Theme } from "@/lib/preferences";
+import { FONT_SCALES, type Preferences, type Theme } from "@/lib/preferences";
 import { CloseIcon } from "./Icons";
-import { arabicNumber } from "@/lib/text";
 
 interface Props {
   prefs: Preferences;
@@ -16,9 +15,6 @@ const THEMES: { id: Theme; label: string }[] = [
   { id: "sepia", label: "ورقي" },
   { id: "dark", label: "ليلي" },
 ];
-
-/** يُعرض داخل عنصر باتجاه LTR ليظهر بالشكل «١٫٢٥×» */
-export const rateLabel = (r: number) => `${arabicNumber(r)}×`;
 
 function Toggle({ label, hint, checked, onChange }: { label: string; hint?: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
@@ -35,7 +31,7 @@ function Toggle({ label, hint, checked, onChange }: { label: string; hint?: stri
   );
 }
 
-/** لوحة إعدادات القراءة: السمة، حجم الخط، الصور، الصوت، السرعة، الحركة */
+/** لوحة إعدادات القراءة: السمة، حجم الخط، الصور، الحركة */
 export function SettingsSheet({ prefs, update, onClose }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -78,24 +74,12 @@ export function SettingsSheet({ prefs, update, onClose }: Props) {
         </div>
 
         <div className="setting">
-          <span className="label">سرعة الإلقاء</span>
-          <div className="segmented">
-            {RATES.map((r) => (
-              <button key={r} aria-pressed={prefs.rate === r} onClick={() => update({ rate: r })}><bdi dir="ltr">{rateLabel(r)}</bdi></button>
-            ))}
-          </div>
-        </div>
-
-        <div className="setting">
           <Toggle label="إظهار اللوحات" hint="عطّلها لقراءة نصية خالصة" checked={prefs.showImages} onChange={(v) => update({ showImages: v })} />
           <Toggle label="تحريك اللوحات" hint="تقريب وانسياب بطيء" checked={prefs.motion} onChange={(v) => update({ motion: v })} />
-          <Toggle label="الإلقاء الصوتي" checked={prefs.audioEnabled} onChange={(v) => update({ audioEnabled: v })} />
-          <Toggle label="تظليل الكلمات مع الصوت" checked={prefs.highlight} onChange={(v) => update({ highlight: v })} />
-          <Toggle label="الانتقال التلقائي للصفحة التالية" hint="عند انتهاء إلقاء الصفحة" checked={prefs.autoAdvance} onChange={(v) => update({ autoAdvance: v })} />
         </div>
 
         <p style={{ color: "var(--muted)", fontSize: "0.85rem", lineHeight: 1.9 }}>
-          اختصارات: ← الصفحة التالية، → السابقة، المسافة للتشغيل والإيقاف. على الجوال: اسحب لتقليب الصفحات.
+          اختصارات: ← الصفحة التالية، → السابقة، و+ و− لحجم الخط. على الجوال: اسحب لتقليب الصفحات.
         </p>
       </div>
     </>

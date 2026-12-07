@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getBook, getBookSlugs, getPage } from "@/lib/books";
 import { Reader } from "@/components/Reader";
+import type { Page } from "@/lib/types";
 
 type Props = { params: Promise<{ slug: string; page: string }> };
 
@@ -33,7 +34,7 @@ export default async function ReadPage({ params }: Props) {
       slug={slug}
       bookTitle={book.title}
       author={book.author}
-      page={page}
+      page={withoutNarration(page)}
       pageId={id}
       index={index}
       total={book.pages.length}
@@ -41,4 +42,11 @@ export default async function ReadPage({ params }: Props) {
       nextId={book.pages[index + 1] ?? null}
     />
   );
+}
+
+/** الإلقاء الصوتي ملغى من المنصة: لا نرسل ملفه ولا توقيته ولا نصّه المشكول إلى المتصفح */
+function withoutNarration(page: Page): Page {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { audio, timing, narration, ...rest } = page;
+  return rest;
 }

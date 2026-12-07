@@ -5,7 +5,7 @@ import { getBook, getBookSlugs, getTableOfContents } from "@/lib/books";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
-import { arabicNumber, formatDuration, formatTime } from "@/lib/text";
+import { arabicNumber } from "@/lib/text";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,7 +23,6 @@ export default async function BookPage({ params }: Props) {
   const book = await getBook(slug);
   if (!book) notFound();
   const toc = await getTableOfContents(slug);
-  const totalDuration = toc.reduce((s, p) => s + p.duration, 0);
 
   return (
     <>
@@ -42,7 +41,6 @@ export default async function BookPage({ params }: Props) {
             <p className="lead">{book.description}</p>
             <div className="stats">
               <span><strong>{arabicNumber(book.pageCount)}</strong> {book.pageCount > 10 ? "صفحة" : "صفحات"}</span>
-              {totalDuration > 0 && <span>مدة الاستماع <strong>{formatDuration(totalDuration)}</strong></span>}
               {book.status === "sample" && <span className="badge">نسخة تجريبية</span>}
               {book.tags?.map((t) => <span key={t} className="badge">{t}</span>)}
             </div>
@@ -70,7 +68,6 @@ export default async function BookPage({ params }: Props) {
                   <span className="title">{p.title}</span>
                   <span className="leader" aria-hidden />
                   <CurrentMarker slug={slug} pageId={p.id} />
-                  {p.duration > 0 && <span className="dur">{formatTime(p.duration)}</span>}
                 </Link>
               </li>
             ))}
@@ -102,7 +99,6 @@ export default async function BookPage({ params }: Props) {
             <p>{book.source.license}</p>
             {book.source.translation && <p>{book.source.translation}</p>}
             {book.source.fidelityNote && <p>{book.source.fidelityNote}</p>}
-            {book.narration?.note && <p>{book.narration.note}</p>}
           </div>
         </section>
       </main>

@@ -22,7 +22,7 @@ display_url: https://marqom.net
 logo:
   src: /icon.svg
 
-# الملفات العامة المرفوعة (صور، صوت) — كل قسم يحدد مجلده الخاص أدناه
+# الملفات العامة المرفوعة (صور، موسيقى) — كل قسم يحدد مجلده الخاص أدناه
 media_folder: /public/uploads
 public_folder: /uploads
 
@@ -119,7 +119,7 @@ collections:
   - name: pages
     label: صفحات الأعمال
     label_singular: صفحة
-    description: صفحات كل عمل بنصّها ولوحتها وصوتها. اختر العمل ورقم الصفحة، والموقع يرتّب الصفحات بأرقامها.
+    description: صفحات كل عمل بنصّها ولوحتها. اختر العمل ورقم الصفحة، والموقع يرتّب الصفحات بأرقامها.
     icon: auto_stories
     folder: content/books
     path: "{{fields.book}}/pages/{{fields.number}}"
@@ -168,7 +168,7 @@ collections:
       - name: text
         label: النص الأصلي
         widget: text
-        hint: "انسخ النص كما هو دون تعديل. افصل الفقرات بسطر فارغ.\n**تنبيه:** تعديل نص صفحة لها صوت يوقف تظليل الكلمات فيها (يبقى الصوت يعمل) حتى يُعاد توليد الإلقاء."
+        hint: "انسخ النص كما هو دون تعديل. افصل الفقرات بسطر فارغ."
       - name: scene
         label: المشهد
         widget: object
@@ -194,22 +194,6 @@ collections:
               - { label: نهائية, value: final }
               - { label: مسودّة, value: draft }
               - { label: مؤقتة, value: placeholder }
-      - name: audio
-        label: الصوت (الإلقاء)
-        widget: object
-        required: false
-        collapsed: true
-        fields:
-          - { name: src, label: ملف الصوت (mp3), widget: file, accept: "audio/*" }
-          - { name: duration, label: المدة بالثواني, widget: number, value_type: float, required: false, hint: اختياري؛ يُحسب تلقائياً عند التشغيل }
-          - name: status
-            label: حالة الصوت
-            widget: select
-            default: final
-            required: false
-            options:
-              - { label: نهائي, value: final }
-              - { label: مسودّة, value: draft }
 
   # ———————————————————————— رفّ الرسم ————————————————————————
   - name: art

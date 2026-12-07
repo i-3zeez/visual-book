@@ -29,4 +29,4 @@ https://github.com/settings/personal-access-tokens/new?name=Marqom%20Dashboard&d
 - **الإخفاء:** `status: "hidden"` يُخفي العمل عن الرفوف (مسودّة) مع بقاء رابطه.
 - **لوحات مرفوعة:** `image.src` بديل عن `image.commons`، و`aspect` وبعض الحقول الوصفية صارت اختيارية.
 
-حقول لا تظهر في اللوحة (`timing`، `narration`، `editorialNotes`، `artDirection`، `characters`…) تُحفظ كما هي عند التعديل.
+حقول لا تظهر في اللوحة (`audio`، `timing`، `narration`، `editorialNotes`، `artDirection`، `characters`…) تُحفظ كما هي عند التعديل.

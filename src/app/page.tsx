@@ -10,6 +10,8 @@ import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { arabicNumber } from "@/lib/text";
+import { TodayWidget } from "@/components/OnThisDay";
+import "@/app/on-this-day.css";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -44,6 +46,8 @@ export default async function LibraryPage() {
             </div>
           </section>
         )}
+
+        <TodayWidget />
 
         {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">

@@ -1,0 +1,129 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { DayPicker, TodayBadge, YearsAgo } from "@/components/OnThisDay";
+import { getDay } from "@/lib/on-this-day";
+import {
+  type DayItem,
+  ALL_DAY_KEYS,
+  FIELD_LABELS,
+  TYPE_SECTIONS,
+  arNum,
+  dayLabel,
+  isDayKey,
+  pickHighlights,
+  shiftDay,
+  yearLabel,
+} from "@/lib/on-this-day-types";
+import "@/app/on-this-day.css";
+
+type Props = { params: Promise<{ day: string }> };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return ALL_DAY_KEYS.map((day) => ({ day }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { day } = await params;
+  if (!isDayKey(day)) return {};
+  const items = getDay(day);
+  const names = items.filter((x) => x.person).slice(0, 4).map((x) => x.person!.name).join("، ");
+  return {
+    title: `في مثل هذا اليوم: ${dayLabel(day)}`,
+    description: `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى${names ? `: ${names}` : ""}.`,
+    alternates: { canonical: `/on-this-day/${day}` },
+  };
+}
+
+function Name({ it }: { it: DayItem }) {
+  if (!it.person) return null;
+  return it.person.href ? <Link href={it.person.href} className="otd-name">{it.person.name}</Link> : <span className="otd-name">{it.person.name}</span>;
+}
+
+function Item({ it }: { it: DayItem }) {
+  const life = it.type === "birth" || it.type === "death";
+  return (
+    <li className="otd-item" data-field={it.field}>
+      <div className="otd-when">
+        <span className="otd-year">{yearLabel(it.year)}</span>
+        <YearsAgo year={it.year} />
+      </div>
+      <div className="otd-what">
+        {life ? (
+          <>
+            <div className="otd-who">
+              <Name it={it} />
+              {it.person?.role && <span className="otd-role">{it.person.role}</span>}
+            </div>
+            {it.text && <p>{it.text}</p>}
+          </>
+        ) : (
+          <>
+            <p className="otd-event-text">{it.text}</p>
+            {it.person?.href && <Link href={it.person.href} className="otd-more-link">سيرة {it.person.name}</Link>}
+          </>
+        )}
+      </div>
+    </li>
+  );
+}
+
+export default async function OnThisDayPage({ params }: Props) {
+  const { day } = await params;
+  if (!isDayKey(day)) notFound();
+  const items = getDay(day);
+  const featured = pickHighlights(items.filter((x) => x.type !== "birth" && x.type !== "death"), 1)[0];
+  const prev = shiftDay(day, -1);
+  const next = shiftDay(day, 1);
+  const fields = [...new Set(items.map((x) => x.field).filter(Boolean))] as (keyof typeof FIELD_LABELS)[];
+
+  return (
+    <>
+      <SiteHeader />
+      <main className="container otd">
+        <section className="hero">
+          <div className="otd-eyebrow">في مثل هذا اليوم <TodayBadge day={day} /></div>
+          <h1>{dayLabel(day)}</h1>
+          <p>
+            {arNum(items.length)} ذكرى من تاريخ الأدب والفن والموسيقى
+            {fields.length ? `: ${fields.map((f) => FIELD_LABELS[f]).join("، ")}` : ""}.
+          </p>
+          <nav className="otd-nav" aria-label="تصفّح الأيام">
+            <Link href={`/on-this-day/${prev}`} rel="prev" className="btn">→ {dayLabel(prev)}</Link>
+            <DayPicker day={day} />
+            <Link href={`/on-this-day/${next}`} rel="next" className="btn">{dayLabel(next)} ←</Link>
+          </nav>
+        </section>
+
+        {featured && (
+          <section className="featured otd-featured" aria-label="ذكرى اليوم">
+            <div>
+              <div className="eyebrow">ذكرى اليوم · {yearLabel(featured.year)} <YearsAgo year={featured.year} /></div>
+              <h2>{featured.text}</h2>
+              {featured.person?.href && <Link href={featured.person.href} className="btn">سيرة {featured.person.name}</Link>}
+            </div>
+          </section>
+        )}
+
+        {TYPE_SECTIONS.map(({ type, title, icon }) => {
+          const list = items.filter((x) => x.type === type && x !== featured);
+          if (!list.length) return null;
+          return (
+            <section key={type} className="otd-section" aria-label={title}>
+              <h2 className="shelf-title"><span aria-hidden>{icon}</span> {title}</h2>
+              <ul className="otd-list">{list.map((it, i) => <Item key={i} it={it} />)}</ul>
+            </section>
+          );
+        })}
+
+        <p className="otd-sources">
+          التواريخ بالتقويم الميلادي كما تُذكر عادةً، ومراجعتها مع صفحات الأيام في ويكيبيديا. تتجدّد هذه الصفحة كل يوم بتوقيت الرياض.
+        </p>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

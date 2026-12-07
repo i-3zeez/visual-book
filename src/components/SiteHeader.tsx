@@ -45,6 +45,7 @@ export function SiteFooter() {
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
           ))}
+          <Link href="/on-this-day">في مثل هذا اليوم</Link>
         </nav>
       </div>
       <div className="container footer-note">

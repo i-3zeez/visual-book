@@ -35,6 +35,8 @@ export const DEFAULT_PREFS: Preferences = {
 export const RATES = [0.75, 0.9, 1, 1.15, 1.25, 1.5];
 export const FONT_SCALES = [0.85, 0.95, 1, 1.1, 1.25, 1.4, 1.6];
 
+import { legacyPageId } from "./legacy-pages";
+
 export const PREFS_KEY = "vb:prefs";
 const progressKey = (slug: string) => `vb:progress:${slug}`;
 
@@ -96,6 +98,11 @@ export interface Progress {
 }
 
 export function getProgress(slug: string): Progress | null {
+  const saved = readKey<Progress | null>(progressKey(slug), null);
+  // بعد إكمال الكتب تغيّرت أرقام الصفحات: نقل موضع القراءة القديم إلى صفحته الجديدة مع ثانية التوقف نفسها
+  const moved = saved && legacyPageId(slug, saved.pageId);
+  if (!saved || !moved) return saved;
+  try { localStorage.setItem(progressKey(slug), JSON.stringify({ ...saved, pageId: moved })); } catch { /* ممنوع */ }
   return readKey<Progress | null>(progressKey(slug), null);
 }
 

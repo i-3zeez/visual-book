@@ -11,9 +11,9 @@ export function SiteHeader() {
     <ViewTransition name="site-header">
       <header className="site-header">
         <div className="container">
-          <Link href="/" className="brand" aria-label="منصّة مرقوم — المكتبة">
+          <Link href="/" className="brand" aria-label="منصّة مَرقوم — المكتبة">
             <LogoMark />
-            <span className="brand-mark">مرقوم</span>
+            <span className="brand-mark">مَرقوم</span>
             <span className="brand-sub">MARQOM</span>
           </Link>
           <div className="header-end">
@@ -36,11 +36,11 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link href="/" className="brand footer-logo" aria-label="منصّة مرقوم">
+          <Link href="/" className="brand footer-logo" aria-label="منصّة مَرقوم">
             <LogoMark size={26} />
-            <span className="brand-mark">مرقوم</span>
+            <span className="brand-mark">مَرقوم</span>
           </Link>
-          <p>منصّة مرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى وتُسمع.</p>
+          <p>منصّة مَرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى وتُسمع.</p>
         </div>
         <nav className="footer-nav" aria-label="الرفوف">
           <Link href="/">المكتبة</Link>

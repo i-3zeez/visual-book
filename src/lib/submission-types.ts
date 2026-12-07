@@ -53,4 +53,4 @@ export const LIMITS = {
 } as const;
 
 export const KIND_LABEL: Record<SubmissionKind, string> = { reflection: "خاطرة", art: "رسمة" };
-export const ANONYMOUS = "زائر من مرقوم";
+export const ANONYMOUS = "زائر من مَرقوم";

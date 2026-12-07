@@ -9,15 +9,15 @@ import { BackgroundMusic } from "@/components/BackgroundMusic";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
-  title: { default: "مرقوم — منصّة القراءة المرئية", template: "%s · مرقوم" },
-  description: "منصّة مرقوم: نصوص أدبية عربية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات.",
-  applicationName: "مرقوم",
+  title: { default: "مَرقوم — منصّة القراءة المرئية", template: "%s · مَرقوم" },
+  description: "منصّة مَرقوم: نصوص أدبية عربية خالدة كما كُتبت، تصحبها لوحات فنية وإلقاء صوتي يتتبّع الكلمات.",
+  applicationName: "مَرقوم",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ar_SA",
-    siteName: "مرقوم",
-    title: "مرقوم — منصّة القراءة المرئية",
+    siteName: "مَرقوم",
+    title: "مَرقوم — منصّة القراءة المرئية",
     description: "نصوص أدبية خالدة تُقرأ وتُرى وتُسمع.",
   },
 };

@@ -21,7 +21,7 @@ export default async function LibraryPage() {
       <main className="container">
         <section className="hero">
           <LogoMark size={56} />
-          <h1>مرقوم</h1>
+          <h1>مَرقوم</h1>
           <div className="hero-tag">نصوصٌ خالدة، تُقرأ وتُرى وتُسمع</div>
           <p>أدب عربي كما كُتب بلا اختصار ولا تحريف، تصحبه لوحات فنية وإلقاء صوتي يتتبّع الكلمات وأنت تقرأ.</p>
           <div className="ornament" aria-hidden>✦</div>

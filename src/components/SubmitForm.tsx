@@ -158,7 +158,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
         </label>
         <label className="vs-field">
           <span className="vs-label">{isArt ? "اسم الرسّام أو لقبه" : "اسم الكاتب أو لقبه"} <i>اختياري</i></span>
-          <input name="name" maxLength={LIMITS.name} placeholder="يظهر كما تكتبه، أو «زائر من مرقوم»" autoComplete="nickname" />
+          <input name="name" maxLength={LIMITS.name} placeholder="يظهر كما تكتبه، أو «زائر من مَرقوم»" autoComplete="nickname" />
         </label>
       </div>
 
@@ -207,7 +207,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       <label className="vs-consent">
         <input type="checkbox" name="consent" value="yes" required />
         <span>
-          أقرّ بأن {isArt ? "هذه الرسمة من عملي" : "هذه الخاطرة من كتابتي"}، وأوافق على نشرها في منصّة مرقوم بعد مراجعتها.
+          أقرّ بأن {isArt ? "هذه الرسمة من عملي" : "هذه الخاطرة من كتابتي"}، وأوافق على نشرها في منصّة مَرقوم بعد مراجعتها.
         </span>
       </label>
 

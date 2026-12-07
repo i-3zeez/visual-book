@@ -14,6 +14,7 @@
     "sample-assets": "node scripts/generate-sample-assets.mjs",
     "sample-assets:hayy": "node scripts/generate-hayy-assets.mjs",
     "sample-assets:poetry": "node scripts/generate-poetry-assets.mjs",
+    "sample-assets:reflections": "node scripts/generate-reflections-assets.mjs",
     "sample-assets:animal-farm": "node scripts/generate-animal-farm-assets.mjs"
   },
   "dependencies": {

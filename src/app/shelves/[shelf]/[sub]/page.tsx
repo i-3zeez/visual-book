@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfNav } from "@/components/Shelf";
 import { SubShelfContent, SubShelfNav } from "@/components/SubShelf";
-import { SHELVES, getSubShelf, type ShelfDef, type ShelfId } from "@/lib/shelves";
+import { SHELVES, getSubShelf, type ShelfDef } from "@/lib/shelves";
 
 type Props = { params: Promise<{ shelf: string; sub: string }> };
 
@@ -35,9 +35,13 @@ export default async function SubShelfPage({ params }: Props) {
           <p>{sub.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <ShelfNav current={shelf.id as ShelfId} />
+        <div className="with-side">
+        <ShelfNav current={shelf.id} currentSub={sub.id} />
+        <div className="side-main">
         <SubShelfNav shelf={shelf} current={sub.id} />
         <SubShelfContent shelf={shelf} sub={sub} />
+        </div>
+        </div>
       </main>
       <SiteFooter />
     </>

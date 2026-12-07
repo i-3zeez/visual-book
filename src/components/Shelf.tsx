@@ -2,19 +2,41 @@ import Link from "next/link";
 import { BookCover } from "./BookCover";
 import { BookProgress } from "./BookProgress";
 import { arabicNumber } from "@/lib/text";
-import { SHELVES, type ShelfId } from "@/lib/shelves";
+import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import type { BookSummary } from "@/lib/types";
 
-/** شريط التنقل بين الرفوف */
-export function ShelfNav({ current }: { current?: ShelfId }) {
+/** قائمة الرفوف الجانبية: تلتصق بجانب الصفحة وتنزل وترتفع مع التمرير.
+ *  الرفّ الذي له رفّان فرعيّان (subs في SHELVES) تظهر فروعه تحته في قائمة متداخلة. */
+export function ShelfNav({ current, currentSub }: { current?: string; currentSub?: string }) {
+  const shelves = SHELVES as readonly ShelfDef[];
   return (
-    <nav className="shelf-nav" aria-label="أقسام المكتبة">
-      <Link href="/" aria-current={current ? undefined : "page"}>الكل</Link>
-      {SHELVES.map((s) => (
-        <Link key={s.id} href={`/shelves/${s.id}`} aria-current={current === s.id ? "page" : undefined}>
-          {s.name}
-        </Link>
-      ))}
+    <nav className="side-nav" aria-label="أقسام المكتبة">
+      <div className="side-nav-title">الأقسام</div>
+      <ul>
+        <li>
+          <Link href="/" aria-current={current ? undefined : "page"}><span>الكل</span></Link>
+        </li>
+      </ul>
+      <ul>
+        {shelves.map((s) => (
+          <li key={s.id}>
+            <Link href={`/shelves/${s.id}`} aria-current={current === s.id && !currentSub ? "page" : undefined}>
+              <span>{s.name}</span>
+            </Link>
+            {s.subs?.length ? (
+              <ul>
+                {s.subs.map((sub) => (
+                  <li key={sub.id}>
+                    <Link href={subHref(s.id, sub.id)} aria-current={current === s.id && currentSub === sub.id ? "page" : undefined}>
+                      <span>{sub.name}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </li>
+        ))}
+      </ul>
     </nav>
   );
 }

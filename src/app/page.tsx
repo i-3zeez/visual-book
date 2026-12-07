@@ -27,7 +27,9 @@ export default async function LibraryPage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
+        <div className="with-side">
         <ShelfNav />
+        <div className="side-main">
 
         {featured && (
           <section className="featured" aria-label="كتاب مختار">
@@ -84,6 +86,8 @@ export default async function LibraryPage() {
             </div>
           </div>
         )}
+        </div>
+        </div>
       </main>
       <SiteFooter />
     </>

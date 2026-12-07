@@ -21,7 +21,7 @@ export const PageText = memo(function PageText({ text, timings, activeIndex, onW
   return (
     <div className="text" lang="ar">
       {paragraphs.map((words, pi) => (
-        <p key={pi}>
+        <p key={pi} className={words.length > 1 && /\n/.test(text.slice(words[0].from, words.at(-1)!.to)) ? "verse" : undefined}>
           {words.map((w, k) => {
             const cls = w.i === activeIndex ? "w active" : w.i < activeIndex ? "w read" : "w";
             const gap = k < words.length - 1 ? text.slice(w.to, words[k + 1].from) : "";

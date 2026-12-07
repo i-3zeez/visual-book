@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#24304a"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f2c46b" stop-opacity=".55"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="134"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .42  0 0 0 0 .33  0 0 0 .13 0"/></filter>
+</defs>
+<rect width="1500" height="1000" fill="url(#sky)"/>
+
+
+
+
+<rect width="1500" height="1000" fill="#000" opacity=".25"/><path d="M-100,0 L40,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M200,0 L340,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M500,0 L640,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M800,0 L940,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M1100,0 L1240,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M1400,0 L1540,420" stroke="#000" stroke-opacity=".35" stroke-width="26"/><path d="M0,180 L1500,180" stroke="#000" stroke-opacity=".4" stroke-width="30"/><g transform="translate(750 300)"><line x1="0" y1="-120" x2="0" y2="-24" stroke="#000" stroke-opacity=".5" stroke-width="2"/>
+  <circle r="140" fill="url(#glow)"/><rect x="-12" y="-24" width="24" height="34" rx="4" fill="#f2c46b"/></g><path d="M0,1000 L0,760 Q375,720 750,750 T1500,740 L1500,1000 Z" fill="#7a5a2a" opacity=".55"/>
+<rect width="1500" height="1000" filter="url(#grain)"/>
+<rect width="1500" height="1000" fill="url(#vig)"/>
+<rect x="0" y="0" width="1500" height="10" fill="#b5523b" opacity=".7"/><rect x="0" y="990" width="1500" height="10" fill="#b5523b" opacity=".7"/>
+</svg>

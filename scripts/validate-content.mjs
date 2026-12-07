@@ -44,6 +44,23 @@ for (const slug of await listBooks()) {
       warnings.push(at("توقيت آخر كلمة يتجاوز مدة الصوت"));
   }
 }
+
+// ——— رفّ الرسم: content/art/<slug>.json ———
+const ART_DIR = path.join(path.dirname(BOOKS_DIR), "art");
+const { readdir } = await import("node:fs/promises");
+for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWith(".json"))) {
+  const slug = f.slice(0, -5);
+  const where = (m) => `art/${slug}: ${m}`;
+  let art;
+  try { art = await readJson(path.join(ART_DIR, f)); }
+  catch (e) { errors.push(where(`ملف غير صالح (${e.message})`)); continue; }
+  if (art.slug !== slug) errors.push(where(`slug (${art.slug}) لا يطابق اسم الملف`));
+  for (const k of ["title", "date", "year", "medium", "summary", "description", "context", "movement"]) if (!art[k]) errors.push(where(`الحقل ${k} مفقود`));
+  if (!art.artist?.name || !art.artist?.dates) errors.push(where("بيانات الرسّام ناقصة"));
+  if (!art.image?.commons || !art.image?.alt) errors.push(where("بيانات الصورة ناقصة (commons و alt)"));
+  if (!(art.image?.aspect > 0.2 && art.image?.aspect < 5)) errors.push(where("نسبة أبعاد الصورة aspect غير صحيحة"));
+}
+
 warnings.forEach((w) => console.warn("⚠", w));
 if (errors.length) {
   errors.forEach((e) => console.error("✗", e));

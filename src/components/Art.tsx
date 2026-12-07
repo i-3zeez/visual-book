@@ -1,15 +1,15 @@
 import Link from "next/link";
-import { commonsImage, type ArtworkSummary } from "@/lib/art";
+import { artImageUrl, type ArtworkSummary } from "@/lib/art";
 import "@/app/art.css";
 
 /** صورة لوحة: تحجز مساحتها بنسبة أبعاد اللوحة قبل التحميل لتجنّب اهتزاز الصفحة */
 export function ArtImage({ art, width, eager }: { art: Pick<ArtworkSummary, "image">; width: number; eager?: boolean }) {
-  const h = Math.round(width / art.image.aspect);
+  const h = art.image.aspect ? Math.round(width / art.image.aspect) : undefined;
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={commonsImage(art.image.commons, width)}
-      srcSet={`${commonsImage(art.image.commons, width)} 1x, ${commonsImage(art.image.commons, width * 2)} 2x`}
+      src={artImageUrl(art.image, width)}
+      srcSet={art.image.src ? undefined : `${artImageUrl(art.image, width)} 1x, ${artImageUrl(art.image, width * 2)} 2x`}
       width={width}
       height={h}
       alt={art.image.alt}

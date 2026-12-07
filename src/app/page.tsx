@@ -6,9 +6,14 @@ import { BookCover } from "@/components/BookCover";
 import { ShelfGrid, ShelfNav } from "@/components/Shelf";
 import { SHELVES } from "@/lib/shelves";
 import { LogoMark } from "@/components/Logo";
+import { getAllArtworks } from "@/lib/art";
+import { ArtGallery } from "@/components/Art";
+import { arabicNumber } from "@/lib/text";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
+  const artworks = await getAllArtworks();
+  const hasWorks = (id: string) => books.some((b) => b.shelf === id) || (id === "art" && artworks.length > 0);
   const featured = books[0];
   return (
     <>
@@ -39,25 +44,32 @@ export default async function LibraryPage() {
           </section>
         )}
 
-        {SHELVES.filter((s) => books.some((b) => b.shelf === s.id)).map((s) => (
+        {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
               <p>{s.description}</p>
             </div>
-            <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} />
+            {s.id === "art" && artworks.length ? (
+              <>
+                <ArtGallery artworks={artworks} label={s.name} limit={8} />
+                <div className="art-more"><Link href="/shelves/art" className="btn">كل اللوحات ({arabicNumber(artworks.length)})</Link></div>
+              </>
+            ) : (
+              <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} />
+            )}
           </div>
         ))}
 
         {/* الرفوف التي لم تُملأ بعد تُجمع في صفّ واحد بدل أن يأخذ كلّ منها مساحة كاملة */}
-        {SHELVES.some((s) => !books.some((b) => b.shelf === s.id)) && (
+        {SHELVES.some((s) => !hasWorks(s.id)) && (
           <div className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title">رفوف قيد الإعداد</h2>
               <p>أقسام تُجهَّز أعمالها الآن، وتُفتح تباعاً.</p>
             </div>
             <div className="upcoming">
-              {SHELVES.filter((s) => !books.some((b) => b.shelf === s.id)).map((s) => (
+              {SHELVES.filter((s) => !hasWorks(s.id)).map((s) => (
                 <Link key={s.id} id={s.id} href={`/shelves/${s.id}`} className="upcoming-card">
                   <span className="upcoming-name">{s.name}</span>
                   <span className="upcoming-desc">{s.description}</span>

@@ -1097,7 +1097,7 @@ html, body { overflow-x: clip; }
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
-  .player .rate, .segmented button, .subshelf-head a.more
+  .player .rate, .segmented button, .subshelf-head a.more, .back-step
 ) {
   --shine-hi: rgba(201, 164, 92, 0.5);
   --shine-lo: rgba(201, 164, 92, 0.14);
@@ -1106,7 +1106,7 @@ html, body { overflow-x: clip; }
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
-  .player .rate, .segmented button, .subshelf-head a.more
+  .player .rate, .segmented button, .subshelf-head a.more, .back-step
 ) {
   --shine-hi: rgba(255, 228, 170, 0.4);
   --shine-lo: rgba(232, 207, 150, 0.1);
@@ -1122,7 +1122,7 @@ html, body { overflow-x: clip; }
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
-  .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .subshelf-head a.more, .featured, .vs-invite
+  .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .subshelf-head a.more, .featured, .vs-invite, .back-step
 ) { position: relative; isolation: isolate; }
 
 .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
@@ -1130,7 +1130,7 @@ html, body { overflow-x: clip; }
 .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
 .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
 .player .rate::after, .player .play::after, .pp-player-btn::after, .cmap-zoom button::after, .segmented button::after, .subshelf-head a.more::after,
-.featured::after, .vs-invite::after,
+.featured::after, .vs-invite::after, .back-step::after,
 .book-cover::before {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
   border-radius: inherit;
@@ -1351,3 +1351,32 @@ html, body { overflow-x: clip; }
   vertical-align: -0.1em; border-radius: 2px; object-fit: cover;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.18);
 }
+
+/* ==========================================================================
+   مسار الرجوع (BackTrail): مستطيل ذهبي أعلى الصفحة يرجع خطوة أو خطوتين
+   ========================================================================== */
+.back-trail {
+  display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+  margin-block: 0.75rem 0.25rem; animation: fadein 0.35s var(--ease) both;
+}
+.back-step {
+  display: inline-flex; align-items: center; gap: 0.45rem; max-width: 100%;
+  padding: 0.4rem 0.9rem; border-radius: var(--radius-sm); overflow: hidden;
+  font-size: 0.92rem; color: var(--ink-soft); text-decoration: none;
+  background: color-mix(in srgb, var(--gold) 9%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), color 0.25s var(--ease);
+}
+.back-step strong { color: var(--accent); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 22ch; }
+.back-step .back-label { color: var(--muted); }
+.back-step .back-arrow { color: var(--gold); transition: transform 0.25s var(--ease); }
+.back-step[data-step="2"] { opacity: 0.8; font-size: 0.85rem; }
+.back-step:is(:hover, :focus-visible) {
+  transform: translateY(-1px); color: var(--ink); opacity: 1;
+  border-color: var(--gold);
+  box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--gold) 70%, transparent);
+}
+.back-step:is(:hover, :focus-visible) .back-arrow { transform: translateX(3px); }
+[data-theme="dark"] .back-step { background: color-mix(in srgb, var(--gold) 10%, var(--surface)); }
+[data-theme="dark"] .back-step strong { color: var(--gold-soft); }
+@media (prefers-reduced-motion: reduce) { .back-trail, .back-step, .back-step .back-arrow { animation: none; transition: none; } }

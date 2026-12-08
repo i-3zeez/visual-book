@@ -8,6 +8,7 @@ import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
 import { QuickNav } from "@/components/QuickNav";
+import { BackTrail } from "@/components/BackTrail";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <BackgroundMusic />
         <QuickNav />
+        <BackTrail />
       </body>
     </html>
   );

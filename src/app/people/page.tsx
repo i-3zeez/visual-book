@@ -25,7 +25,7 @@ export default async function PeoplePage() {
           <h1>سِيَرٌ ذاتية</h1>
           <p>{arabicNumber(people.length)} علَماً من الأدباء والشعراء والفلاسفة والعلماء والرسّامين والموسيقيين: كيف نشؤوا، وماذا عاشوا، وما الذي تركوه، وبمَ تفرّدوا.</p>
           <div className="pp-intro-links">
-            <Link href="/museum" className="btn">المتاحف</Link>
+            <Link href="/museum" className="btn">مجالس المتحف</Link>
             <Link href="/network" className="btn">شبكة العلاقات الثقافية</Link>
           </div>
           <div className="ornament" aria-hidden>✦</div>

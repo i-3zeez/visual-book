@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 2,
+  "chapter": "الأبيات 10–15",
+  "form": "verse",
+  "text": "فوقفت أسألها وكيف سؤالنا\nصما خوالد ما يبين كلامها\n\nعريت وكان بها الجميع فأبكروا\nمنها وغودر نؤيها وثمامها\n\nشاقتك ظعن الحي حين تحملوا\nفتكنسوا قطنا تصر خيامها\n\nمن كل محفوف يظل عصيه\nزوج عليه كلة وقرامها\n\nزجلا كأن نعاج توضح فوقها\nوظباء وجرة عطفا أرآمها\n\nحفزت وزايلها السراب كأنها\nأجزاع بيشة أثلها ورضامها",
+  "scene": {
+    "title": "الظعائن",
+    "description": "يقف يسأل الديار الصمّ الخوالد، ثم تشوقه ظعائن الحيّ حين تحمّلوا في هوادج مجلّلة، تلوح في السراب كأنها نخيل وادي بيشة.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "desert",
+    "mood": "رحيل، شوق"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/02.svg",
+    "alt": "يقف يسأل الديار الصمّ الخوالد، ثم تشوقه ظعائن الحيّ حين تحمّلوا في هوادج مجلّلة، تلوح في السراب كأنها نخيل وادي بيشة.",
+    "status": "placeholder",
+    "prompt": "A caravan of curtained howdahs swaying into a shimmering mirage that turns them into distant palm groves, a lone figure questioning silent ruins",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

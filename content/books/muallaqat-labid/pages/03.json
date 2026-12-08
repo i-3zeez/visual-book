@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 3,
+  "chapter": "الأبيات 16–24",
+  "form": "verse",
+  "text": "بل ما تذكر من نوار وقد نأت\nوتقطعت أسبابها ورمامها\n\nمرية حلت بفيد وجاورت\nأهل الحجاز فأين منك مرامها\n\nبمشارق الجبلين أو بمحجر\nفتضمنتها فردة فرخامها\n\nفصوائق إن أيمنت فمظنة\nفيها وحاف القهر أو طلخامها\n\nفاقطع لبانة من تعرض وصله\nولشر واصل خلة صرامها\n\nواحب المجامل بالجزيل وصرمه\nباق إذا ظلعت وزاغ قوامها\n\nبطليح أسفار تركن بقية\nمنها فأحنق صلبها وسنامها\n\nوإذا تغالى لحمها وتحسرت\nوتقطعت بعد الكلال خدامها\n\nفلها هباب في الزمام كأنها\nصهباء خف مع الجنوب جهامها",
+  "scene": {
+    "title": "نوار والناقة",
+    "description": "يتذكّر نوار وقد نأت إلى ديار بعيدة، ثم يعزم: اقطع وصل من تقطّع، وامضِ على ناقة أنحلتها الأسفار.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "desert",
+    "mood": "فراق، عزم"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/03.svg",
+    "alt": "يتذكّر نوار وقد نأت إلى ديار بعيدة، ثم يعزم: اقطع وصل من تقطّع، وامضِ على ناقة أنحلتها الأسفار.",
+    "status": "placeholder",
+    "prompt": "A thin travel-worn she-camel crossing rocky highlands, the rider looking back once toward distant mountains, wind and dust",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

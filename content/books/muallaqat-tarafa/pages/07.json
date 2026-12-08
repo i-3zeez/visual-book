@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-tarafa",
+  "number": 7,
+  "chapter": "الأبيات 63–67",
+  "form": "verse",
+  "text": "أرى قبر نحام بخيل بماله\nكقبر غوي في البطالة مفسد\n\nترى جثوتين من تراب عليهما\nصفائح صم من صفيح منضد\n\nأرى الموت يعتام الكرام ويصطفي\nعقيلة مال الفاحش المتشدد\n\nأرى العيش كنزا ناقصا كل ليلة\nوما تنقص الأيام والدهر ينفد\n\nلعمرك إن الموت ما أخطأ الفتى\nلكالطول المرخى وثنياه باليد.",
+  "scene": {
+    "title": "قبر البخيل وقبر الغويّ",
+    "description": "يرى قبر البخيل كقبر المفسد سواء، جثوتين من تراب عليهما صفائح، ويرى العيش كنزاً ينقص كل ليلة، والموت لا يخطئ الفتى كالطِّوَل المرخى.",
+    "characters": [
+      "tarafa"
+    ],
+    "setting": "cemetery",
+    "mood": "تأمّل، فناء"
+  },
+  "image": {
+    "src": "/books/muallaqat-tarafa/images/07.svg",
+    "alt": "يرى قبر البخيل كقبر المفسد سواء، جثوتين من تراب عليهما صفائح، ويرى العيش كنزاً ينقص كل ليلة، والموت لا يخطئ الفتى كالطِّوَل المرخى.",
+    "status": "placeholder",
+    "prompt": "Two identical low mounds of earth topped with flat stones in a silent desert graveyard under a pale moon, a slowly unwinding rope tether in the foreground; solemn, symbolic",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow"
+  ]
+}

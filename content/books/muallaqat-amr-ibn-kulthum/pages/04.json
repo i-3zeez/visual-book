@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-amr-ibn-kulthum",
+  "number": 4,
+  "chapter": "الأبيات 34–44",
+  "form": "verse",
+  "text": "نعم أناسنا ونعف عنهم\nونحمل عنهم ما حملونا\n\nنطاعن ما تراخى الناس عنا\nونضرب بالسيوف إذا غشينا\n\nبسمر من قنا الخطي لدن\nذوابل أو ببيض يختلينا\n\nكأن جماجم الأبطال فيها\nوسوق بالأماعز يرتمينا\n\nنشق بها رءوس القوم شقا\nونختلب الرقاب فتختلينا\n\nوإن الضغن بعد الضغن يبدو\nعليك ويخرج الداء الدفينا\n\nورثنا المجد قد علمت معد\nنطاعن دونه حتى يبينا\n\nونحن إذا عماد الحي خرت\nعن الأحفاض نمنع من يلينا\n\nنجذ رءوسهم في غير بر\nفما يدرون ماذا يتقونا\n\nكأن سيوفنا منا ومنهم\nمخاريق بأيدي لاعبينا\n\nكأن ثيابنا منا ومنهم\nخضبن بأرجوان أو طلينا",
+  "scene": {
+    "title": "الطعان",
+    "description": "يطاعن قومه بسمر القنا اللدن وبيض السيوف، كأن جماجم الأبطال أحمال على رؤوس الرماح، في حروب ورثوها جيلاً بعد جيل.",
+    "characters": [
+      "amr"
+    ],
+    "setting": "storm",
+    "mood": "قوة"
+  },
+  "image": {
+    "src": "/books/muallaqat-amr-ibn-kulthum/images/04.svg",
+    "alt": "يطاعن قومه بسمر القنا اللدن وبيض السيوف، كأن جماجم الأبطال أحمال على رؤوس الرماح، في حروب ورثوها جيلاً بعد جيل.",
+    "status": "placeholder",
+    "prompt": "Symbolic storm of lances and raised swords against a red sky, a line of horsemen charging through dust, no gore, epic composition",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

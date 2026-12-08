@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 8,
+  "chapter": "الأبيات 61–70",
+  "form": "verse",
+  "text": "نبئت عمرا غير شاكر نعمتي\nوالكفر مخبثة لنفس المنعم\n\nولقد حفظت وصاة عمي بالضحى\nإذ تقلص الشفتان عن وضح الفم\n\nفي حومة الحرب التي لا تشتكي\nغمراتها الأبطال غير تغمغم\n\nإذ يتقون بي الأسنة لم أخم\nعنها ولكني تضايق مقدمي\n\nلما رأيت القوم أقبل جمعهم\nيتذامرون كررت غير مذمم\n\nيدعون عنتر والرماح كأنها\nأشطان بئر في لبان الأدهم\n\nما زلت أرميهم بثغرة نحره\nولبانه حتى تسربل بالدم\n\nفازور من وقع القنا بلبانه\nوشكا إلي بعبرة وتحمحم\n\nلو كان يدري ما المحاورة اشتكى\nولكان لو علم الكلام مكلمي\n\nولقد شفى نفسي وأذهب سقمها\nقيل الفوارس ويك عنتر أقدم",
+  "scene": {
+    "title": "يدعون عنتر",
+    "description": "حفظ وصاة عمّه في حومة الحرب، والقوم يدعون: عنتر! والرماح كأنها حبال بئر في صدر الأدهم، حتى ازورّ الفرس وشكا إليه بعبرة وتحمحم.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "dusk",
+    "mood": "ملحمة"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/08.svg",
+    "alt": "حفظ وصاة عمّه في حومة الحرب، والقوم يدعون: عنتر! والرماح كأنها حبال بئر في صدر الأدهم، حتى ازورّ الفرس وشكا إليه بعبرة وتحمحم.",
+    "status": "placeholder",
+    "prompt": "A black stallion in the thick of a symbolic battle at sunset, lances like well ropes around him, his rider leaning to comfort him; the horse's eye wet with a tear",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

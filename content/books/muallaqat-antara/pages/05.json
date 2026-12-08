@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 5,
+  "chapter": "الأبيات 34–40",
+  "form": "verse",
+  "text": "إن تغدفي دوني القناع فإنني\nطب بأخذ الفارس المستلئم\n\nأثني علي بما علمت فإنني\nسمح مخالقتي إذا لم أظلم\n\nوإذا ظلمت فإن ظلمي باسل\nمر مذاقته كطعم العلقم\n\nولقد شربت من المدامة بعدما\nركد الهواجر بالمشوف المعلم\n\nبزجاجة صفراء ذات أسرة\nقرنت بأزهر في الشمال مفدم\n\nفإذا شربت فإنني مستهلك\nمالي وعرضي وافر لم يكلم\n\nوإذا صحوت فما أقصر عن ندى\nوكما علمت شمائلي وتكرمي",
+  "scene": {
+    "title": "أثني عليّ بما علمت",
+    "description": "يقول لعبلة: أثني عليّ بما علمت، فإني سمح المخالطة ما لم أُظلم. وإذا صحا فلا يقصّر عن ندى، وكما علمتِ شمائلي وتكرّمي.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "night",
+    "mood": "خُلق، كرم"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/05.svg",
+    "alt": "يقول لعبلة: أثني عليّ بما علمت، فإني سمح المخالطة ما لم أُظلم. وإذا صحا فلا يقصّر عن ندى، وكما علمتِ شمائلي وتكرّمي.",
+    "status": "placeholder",
+    "prompt": "A knight speaking calmly in a lamp-lit tent to a veiled woman behind a curtain, his spear leaning by the entrance, warm golden light",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

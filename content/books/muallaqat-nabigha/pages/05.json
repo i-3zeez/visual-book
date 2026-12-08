@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 5,
+  "chapter": "الأبيات 32–36",
+  "form": "verse",
+  "text": "أعطى لفارهة حلو توابعها\nمن المواهب لا تعطى على نكد\n\nالواهب المائة الأبكار زينها\nسعدان توضح في أوبارها اللبد\n\nوالساحبات ذيول المرط فنقها\nبرد الهواجر كالغزلان بالجرد\n\nوالخيل تمزع غربا في أعنتها\nكالطير تنجو من الشؤبوب ذي البرد\n\nوالأدم قد خيست فتلا مرافقها\nمشدودة برحال الحيرة الجدد",
+  "scene": {
+    "title": "عطايا الملك",
+    "description": "الواهب المائة الأبكار، والجواري الساحبات ذيول المروط، والخيل تمزع في أعنّتها كالطير تنجو من الشؤبوب.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "day",
+    "mood": "كرم"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/05.svg",
+    "alt": "الواهب المائة الأبكار، والجواري الساحبات ذيول المروط، والخيل تمزع في أعنّتها كالطير تنجو من الشؤبوب.",
+    "status": "placeholder",
+    "prompt": "A royal procession of gifts in bright daylight: a hundred young camels, swift horses running like birds fleeing a rain squall",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -8,7 +8,7 @@
 بيتا طرفة 21 و22 ساقطان من نسخة الشاملة (كُرّرت مكانهما الأبيات 23–25)، فأُخذا من نسخة ويكي مصدر.
 
 الاستخدام:
-  python3 scripts/prepare_muallaqat.py <ملف OpenITI للزوزني> <muallaqat_pre_islamic.txt من shannon-entropy>
+  python3 scripts/prepare_muallaqat.py <ملف OpenITI للزوزني> <muallaqat_pre_islamic.txt من shannon-entropy> [ملف OpenITI للتبريزي]
 بعده: node scripts/generate-extended-assets.mjs <slug...> && node scripts/generate-muallaqat-covers.mjs
 """
 import hashlib, json, os, re, sys
@@ -27,6 +27,30 @@ SPANS = {
     "muallaqat-antara": ("### | معلقة عنترة بن شداد", "### | الحارث بن حلزة"),
     "muallaqat-harith": ("### | معلقة الحارث بن حلزة", None),
 }
+
+TABRIZI_URL = "https://github.com/OpenITI/0525AH/blob/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1"
+TABRIZI_DIR = "https://github.com/OpenITI/0525AH/tree/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid"
+# القصائد الثلاث التي تكمل «القصائد العشر» من شرح التبريزي (ت 502هـ)
+TABRIZI_SPANS = {
+    "muallaqat-asha": ("### | قصيدة الأعشى ميمون بن قيس", "### | قصيدة النابغة الذبياني"),
+    "muallaqat-nabigha": ("### | قصيدة النابغة الذبياني", "### | قصيدة عبيد بن الأبرص الأسدي"),
+    "muallaqat-abid": ("### | قصيدة عبيد بن الأبرص الأسدي", None),
+}
+
+def extract_tabrizi(src, start, end):
+    """في شرح التبريزي تأتي أبيات القصيدة بين قوسين في أول السطر؛ ما سواها شواهد وروايات أخرى."""
+    lines = src.split("\n")
+    i0 = lines.index(start)
+    i1 = lines.index(end) if end else len(lines)
+    out = []
+    for l in lines[i0 + 1:i1]:
+        if not (l.startswith("# ") and " ... " in l):
+            continue
+        t = re.sub(r"\s*\bms\d+\b\s*", " ", l[2:])
+        t = re.sub(r"\s*PageV\d+P\d+\s*", " ", t).strip()
+        if t.startswith("(") and t.endswith(")"):
+            out.append(clean(t[1:-1]))
+    return out
 
 def clean(v):
     v = re.sub(r"\s*\bms\d+\b\s*", " ", v)
@@ -161,6 +185,63 @@ POEMS = {
    (58, "فككنا غلّ امرئ القيس", "palace", "وفاء", [], "فكّوا غلّ امرئ القيس بعد طول حبسه، وأقادوا ربّ غسّان، وولدوا عمرو بن أمّ أناس.", "A royal prisoner's chains being struck off in a palace courtyard, guards stepping aside, golden light through arches"),
    (65, "حلف ذي المجاز", "court", "حكمة، صلح", ["contemplation"], "يدعو تغلب إلى ترك الطيخ والتعاشي، ويذكّرهم بحلف ذي المجاز وما قُدِّم فيه من العهود، ثم يفنّد التهم واحدة واحدة أمام الملك.", "An old orator leaning on his bow before a king in a grand tent, rival tribesmen listening, scrolls of old treaties symbolized by knotted cords; dignified"),
   ]),
+ "muallaqat-asha": dict(
+  title="معلّقة الأعشى", author="الأعشى ميمون بن قيس", authorDates="ت. نحو 629م / 7هـ", year=610,
+  death=629, deathNote="نحو 7هـ / 629م في اليمامة (تقريبي)",
+  era="العصر الجاهلي، اليمامة", accent="#b0603a", meter="البحر البسيط",
+  description="«ودّع هريرة إن الركب مرتحل»: قصيدة صنّاجة العرب، يودّع فيها هريرة ويصف مشيتها كمرّ السحابة، ثم يرسم سلسلة الهوى الشهيرة «علقتها عرضاً وعلقت رجلاً غيري»، ويصف البرق والسيل، ويختم بالفخر وتحذير يزيد بن مسهر: كناطح صخرة يوماً ليفلقها.",
+  tags=["شعر جاهلي", "المعلّقات", "القصائد العشر", "البحر البسيط"], moods=["nostalgia"],
+  style="لوحات بأسلوب المخطوطات بمعالجة زيتية دافئة: اليمامة وسحبها، برتقالي الغروب ورمادي المطر وذهب. مجالس اللهو تُرسم موسيقى وسمراً بلا خمر.",
+  prefix="Arabic manuscript painting reinterpreted as a warm oil painting, pre-Islamic Yamama, sunset orange, rain-cloud grey and gold palette, gold-leaf accents, thin geometric border, no text, 3:2 landscape",
+  poet=("asha", "الأعشى", "Middle-aged Bedouin poet with weak squinting eyes, greying beard, rust-orange cloak, carrying a small frame drum, white head-wrap"),
+  pages=[
+   (1, "ودّع هريرة", "desert", "وداع، رقّة", ["nostalgia"], "ودّع هريرة إن الركب مرتحل، وهل تطيق وداعاً أيها الرجل؟ يصف مشيتها من بيت جارتها كمرّ السحابة لا ريث ولا عجل، ووسوسة حليها، وطيب أردانها.", "A caravan preparing to leave at dawn, a veiled woman walking slowly between tents like a drifting cloud, the poet watching from his camel"),
+   (12, "الروضة وسلسلة الهوى", "garden", "جمال، حيرة", ["nostalgia"], "ما روضة من رياض الحزن معشبة يضاحك الشمس منها كوكب شرق بأطيب منها نشراً. ثم سلسلة الهوى: علقها وعلقت غيره، وعلقه غيرها، فكلّنا مغرم يهذي بصاحبه.", "A lush green meadow on high ground after rain, a single bright flower facing the sun, a chain of figures each looking toward another who looks away; symbolic"),
+   (20, "صدود هريرة", "dusk", "أسى، شيب", ["sorrow"], "صدّت هريرة عنه لما رأته أعشى أضرّ به ريب المنون، وقالت: ويلي عليك وويلي منك يا رجل. فيذكّرها بشبابه وأيامه.", "An aging poet with weak eyes standing outside a tent at dusk, a woman turning away behind the curtain, long shadows and fading light"),
+   (26, "أيام الفتية", "night", "لهو، شباب", [], "يتذكّر أيام شبابه مع فتية كسيوف الهند، يتنازعون الريحان في مجالس السمر، والصنج تجيبه القينة، وفي التجارب طول اللهو والغزل.", "A night gathering of young men lounging on cushions with sprigs of basil, a musician with a harp-like instrument, lamps glowing; no wine shown"),
+   (34, "البلدة الموحشة", "night", "رهبة", ["solitude"], "وبلدة مثل ظهر الترس موحشة، للجن بالليل في حافاتها زجل، جاوزها على ناقة صلبة سريعة.", "A flat round empty desert under moonlight like the back of a shield, eerie sounds suggested by swirling sand, a lone rider crossing it"),
+   (37, "العارض والسيل", "storm", "مطر، دهشة", [], "بات يرقب عارضاً كأن البرق في حافاته شعل، يقول للصحب: شيموا! فيسقي الأودية واحداً بعد واحد حتى يحمل الماء روض القطا.", "A massive rain cloud at night lit by lightning like torches along its edges, valleys filling with streams one after another, watchers on a hill"),
+   (45, "كناطح صخرة", "mountain", "تحذير", [], "يبلغ يزيد بني شيبان: ألست منتهياً عن نحت أثلتنا؟ كناطح صخرة يوماً ليفلقها فلم يضرها وأوهى قرنه الوعل.", "A mountain ibex ramming a huge boulder on a rocky slope, the rock unmoved and the ibex's horn cracked; symbolic, strong composition"),
+   (53, "نحن الفوارس", "dusk", "فخر", [], "سائل بني أسد عنّا، إنا نقاتلهم حتى نقتلهم، نحن الفوارس يوم الحنو ضاحية، قالوا الطراد فقلنا تلك عادتنا.", "Horsemen of Bakr gathered on a sandy plain at sunset with long lances, banners in the wind, calm confidence before battle"),
+  ]),
+ "muallaqat-nabigha": dict(
+  title="معلّقة النابغة الذبياني", author="النابغة الذبياني", authorDates="ت. نحو 604م", year=600,
+  death=604, deathNote="نحو 604م (تقريبي)",
+  era="العصر الجاهلي، الحيرة ونجد", accent="#4a5f8a", meter="البحر البسيط",
+  description="«يا دار ميّة بالعلياء فالسند»: قصيدة الاعتذار الأشهر، قالها النابغة للنعمان بن المنذر بعد أن وشي به، يقف فيها على الأطلال، ويصف ثوراً وحشياً في ليلة برد، ثم يمدح الملك ويبرأ مما قيل فيه، ويختم بصورة الفرات الفائض أقلّ جوداً من عطائه.",
+  tags=["شعر جاهلي", "المعلّقات", "القصائد العشر", "الاعتذار", "البحر البسيط"], moods=["contemplation"],
+  style="لوحات بأسلوب المخطوطات بمعالجة زيتية: أزرق ليلي وفضة البرد وذهب بلاط الحيرة. الحيوانات مرسومة بحنان والصيد بلا دم.",
+  prefix="Arabic manuscript painting reinterpreted as an oil painting, pre-Islamic Najd and the Lakhmid court of Hira, night blue, hail silver and court gold palette, gold-leaf accents, thin geometric border, no text, 3:2 landscape",
+  poet=("nabigha", "النابغة الذبياني", "Distinguished poet in his fifties, trimmed grey beard, deep blue cloak with silver border, white turban, refined bearing"),
+  pages=[
+   (1, "يا دار ميّة", "ruins", "حنين", ["nostalgia"], "يقف أصيلاً على دار ميّة بالعلياء يسائلها فعيّت جواباً، لا شيء إلا الأواري والنؤي، وقد أخنى عليها الذي أخنى على لُبَد.", "Deserted campsite at late afternoon on high ground, faint tent-pole holes and a ring-shaped ditch, an old eagle perched on a rock, a poet asking the silence"),
+   (7, "الثور الوحشي وليلة البرد", "storm", "صمود", ["solitude"], "يشبّه ناقته بثور وحشي موشّى الأكارع، باتت عليه سارية من الجوزاء تزجي البرد، ثم أصبح فراعته الكلاب فكرّ عليها بقرنه.", "A white wild bull with striped legs sheltering through a hail-filled night under the Orion stars, then at dawn turning to face hunting dogs; no blood"),
+   (20, "النعمان وسليمان", "palace", "مدح، هيبة", [], "تبلغه ناقته النعمان، فلا يرى في الناس من يشبهه إلا سليمان إذ قال له الإله: قم في البرية فاحددها عن الفند.", "The grand Lakhmid palace of Hira at morning, a king on a carpeted throne receiving a traveler, columns and gilded arches"),
+   (27, "فتاة الحيّ والحمام", "river", "فطنة", [], "واحكم كحكم فتاة الحيّ إذ نظرت إلى حمام سراع وارد الثمد، فقالت: ليتما هذا الحمام لنا ونصفه، فحسبوه فألفوه تسعاً وتسعين.", "A sharp-eyed young woman on a rise watching a flock of pigeons flying fast toward a small pool between two cliffs; elegant and clever"),
+   (32, "عطايا الملك", "day", "كرم", [], "الواهب المائة الأبكار، والجواري الساحبات ذيول المروط، والخيل تمزع في أعنّتها كالطير تنجو من الشؤبوب.", "A royal procession of gifts in bright daylight: a hundred young camels, swift horses running like birds fleeing a rain squall"),
+   (37, "القسم والبراءة", "court", "اعتذار، صدق", [], "يقسم أنه ما أتى بشيء يكرهه الملك، ويبرأ من قول قُذف به طارت نوافذه حرّاً على كبده، ويسأله ألّا يقذفه بركن لا كفاء له.", "A poet bowing his head in earnest apology before a king in a lamp-lit hall, courtiers whispering behind columns"),
+   (44, "فما الفرات", "river", "جود، فيض", ["hope"], "فما الفرات إذا جاشت غواربه ترمي أواذيه العبرين بالزبد، يظلّ الملّاح منه معتصماً، يوماً بأجود منه سيب نافلة.", "The Euphrates in full flood, foaming waves crashing on both banks, a small boat with a sailor clinging to the mast; powerful and majestic"),
+   (48, "هذا الثناء", "night", "رجاء", [], "أنبئت أن أبا قابوس أوعدني، ولا قرار على زأر من الأسد. هذا الثناء فإن تسمع لقائله، وإلا تكن نفعت فإن صاحبها قد تاه في البلد.", "A lion's silhouette on a distant ridge under the moon, a lone traveler kneeling to present a scroll of verse; tense hope"),
+  ]),
+ "muallaqat-abid": dict(
+  title="معلّقة عبيد بن الأبرص", author="عبيد بن الأبرص الأسدي", authorDates="ت. نحو 554م", year=550,
+  death=554, deathNote="نحو 554م، قتله المنذر بن ماء السماء في يوم بؤسه (تقريبي)",
+  era="العصر الجاهلي، نجد", accent="#6a6a4a", meter="مخلّع البسيط",
+  description="«أقفر من أهله ملحوب»: من أقدم الشعر العربي، يبكي فيها عبيد دياراً تبدّلت وحوشاً، ثم يتأمّل الدهر: كل ذي غيبة يؤوب وغائب الموت لا يؤوب، ومن يسأل الناس يحرموه وسائل الله لا يخيب، ويختم بلوحة العُقاب تنقضّ على الثعلب.",
+  tags=["شعر جاهلي", "المعلّقات", "القصائد العشر", "الحكمة"], moods=["contemplation"],
+  style="لوحات بأسلوب المخطوطات بمعالجة مائية هادئة: ألوان الزيتون والرماد والذهب الباهت، ديار مقفرة وسماء واسعة وطيور جارحة.",
+  prefix="Arabic manuscript painting with muted watercolor treatment, ancient Najd, olive, ash and pale gold palette, empty ruins, wide skies and birds of prey, thin geometric border, no text, 3:2 landscape",
+  poet=("abid", "عبيد بن الأبرص", "Old Bedouin poet with a white beard and weathered face, olive cloak, leaning on a staff, gentle sad eyes"),
+  pages=[
+   (1, "أقفر من أهله ملحوب", "ruins", "فقد", ["nostalgia", "sorrow"], "أقفر ملحوب من أهله والقطبيات والذنوب، وتبدّلت الديار وحوشاً، وكل من حلّها محروب: إما قتيل وإما هالك، والشيب شين لمن يشيب.", "A string of empty desert places with names fading like old ink, wild animals walking where tents stood, a grey old poet looking on"),
+   (7, "عيناك دمعهما سروب", "river", "بكاء، شيب", ["sorrow"], "عيناه تفيضان كأنهما قربة واهية أو جدول في ظلال نخل، وأنّى له التصابي وقد راعه المشيب؟", "A slow stream running beneath palm shade, a leaking waterskin dripping on the sand, an old man with tears and white hair seated nearby"),
+   (12, "كل ذي غيبة يؤوب", "cosmos", "حكمة", ["contemplation"], "كل ذي نعمة مخلوسها، وكل ذي أمل مكذوب، وكل ذي إبل موروث، وكل ذي غيبة يؤوب وغائب الموت لا يؤوب. من يسأل الناس يحرموه وسائل الله لا يخيب.", "A vast starry night over the desert, a returning traveler's lantern on one path and an empty path that leads into darkness; quiet and profound"),
+   (20, "والله ليس له شريك", "dawn", "إيمان، حكمة", ["hope", "contemplation"], "والله ليس له شريك، علّام ما أخفت القلوب. ثم حكم: ساعد بأرض إذا كنت بها، قد يوصل النازح النائي وقد يُقطع القريب.", "First light of dawn spreading over a silent desert, a single traveler greeting strangers at a well, soft gold rising behind the dunes"),
+   (27, "الماء الآجن والناقة", "desert", "سُرى", [], "ربّ ماء آجن ورده، ريش الحمام على أرجائه، قطعه غدوة على ناقة صلبة كأن حاركها كثيب.", "A stagnant desert pool scattered with pigeon feathers, a rider on a sturdy she-camel arriving at morning, a companion on a plump mount"),
+   (34, "الفرس كالعُقاب", "mountain", "قوة", [], "يتذكّر عصر شبابه وفرسه النهدة السرحوب كأنها لقوة طلوب، باتت على إرم كأنها شيخة رقوب، فأصبحت في غداة قرّة يسقط عن ريشها الضريب.", "A great eagle perched on a stone cairn through a frosty night, ice falling from her feathers at dawn; beside it a tall mare with flowing mane"),
+   (40, "العُقاب والثعلب", "field", "صيد، مصير", [], "أبصرت العقاب ثعلباً سريعاً دونه سبسب جديب، فنفضت ريشها وانقضّت، فأدركته وطرحته، والصيد من تحتها مكروب.", "An eagle diving from the sky toward a fox running across a barren plain, wings spread wide, dust rising; dramatic but without blood"),
+  ]),
+
 }
 
 def chunk_verses(verses, starts):
@@ -191,13 +272,26 @@ def tarafa_missing(shannon):
     fix = lambda s: re.sub(r"\s+", " ", re.sub(r"[\u064B-\u0652]", "", s).replace("و أطر", "وأطر")).strip()
     return [f"{fix(L[i])}\n{fix(L[i + 1])}", f"{fix(L[i + 2])}\n{fix(L[i + 3])}"]
 
-def main(openiti, shannon):
+ZAWZANI = dict(url=OPENITI_URL, dir=OPENITI_DIR, who="الزوزني", whoFull="الزوزني (ت 486هـ)", deathYear=1093,
+               book="شرح المعلّقات السبع للزوزني (ت 486هـ)")
+TABRIZI = dict(url=TABRIZI_URL, dir=TABRIZI_DIR, who="التبريزي", whoFull="الخطيب التبريزي (ت 502هـ)", deathYear=1109,
+               book="شرح القصائد العشر للخطيب التبريزي (ت 502هـ)")
+
+# قيود الاعتماد يكتبها Claude فقط بعد قرار صريح من صاحب المنصة (docs/RIGHTS.md)
+APPROVED_5 = [{"date": "2026-12-08", "reviewer": "عبدالعزيز الدوسري (أبو سعود)", "decision": "approved",
+               "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الخمس») بعد عرض سجل الحقوق والتحفّظ على النسخة الرقمية."}]
+APPROVALS = {slug: APPROVED_5 for slug in SPANS}
+
+def main(openiti, shannon, tabrizi=None):
     src = open(openiti, encoding="utf-8").read()
-    sha = hashlib.sha256(src.encode()).hexdigest()
-    for slug, (a, b) in SPANS.items():
+    jobs = [(slug, ZAWZANI, src, extract(src, a, b)) for slug, (a, b) in SPANS.items()]
+    if tabrizi:
+        tsrc = open(tabrizi, encoding="utf-8").read()
+        jobs += [(slug, TABRIZI, tsrc, extract_tabrizi(tsrc, a, b)) for slug, (a, b) in TABRIZI_SPANS.items()]
+    for slug, S, text_src, verses in jobs:
+        sha = hashlib.sha256(text_src.encode()).hexdigest()
         P = POEMS[slug]
-        verses = extract(src, a, b)
-        note_extra = ""
+        note_extra = P.get("note", "")
         if slug == "muallaqat-tarafa":
             verses[20:20] = tarafa_missing(shannon)
             note_extra = " البيتان 21 («كأن كناسي ضالة يكنفانها») و22 («لها مرفقان أفتلان») ساقطان من نسخة الشاملة، وقد كُرّرت مكانهما الأبيات 23–25، فحُذف التكرار وأُخذ البيتان من نسخة ويكي مصدر المستخرجة في مستودع pierre-warnier/shannon-entropy، مع حذف ما فيهما من تنوين وحركات قليلة («ضالةٍ» → «ضالة») لتوحيدهما مع بقية النص غير المشكول، وحذف مسافة زائدة في «و أطر»."
@@ -231,38 +325,36 @@ def main(openiti, shannon):
             "year": P["year"], "category": "معلّقات", "description": P["description"],
             "longDescription": [
                 f"القصيدة كاملة في {n} بيتاً على {P['meter']}، موزّعة على {len(ids)} لوحات بحسب أغراضها: " + "، ".join(p[1] for p in P["pages"]) + ".",
-                "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر.",
+                f"النص برواية {S['who']} في «{S['book'].split(' لل')[0]}»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر.",
             ],
             "cover": {"src": f"/books/{slug}/cover.svg", "alt": f"غلاف {P['title']} بإطار زخرفي ذهبي", "overlayTitle": True},
             "accentColor": P["accent"], "tags": P["tags"], "moods": P["moods"],
             "source": {
-                "name": "شرح المعلّقات السبع للزوزني (ت 486هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
-                "url": OPENITI_URL, "retrieved": TODAY, "sha256": sha,
-                "license": "الشعر الجاهلي ورواية الزوزني في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
-                "fidelityNote": f"أُخذت الأبيات وحدها من شرح الزوزني ({n} بيتاً) وتُرك الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي.{note_extra} القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات.",
+                "name": f"{S['book']}، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+                "url": S["url"], "retrieved": TODAY, "sha256": sha,
+                "license": f"الشعر الجاهلي ورواية {S['who']} في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+                "fidelityNote": f"أُخذت الأبيات وحدها من شرح {S['who']} ({n} بيتاً) وتُرك الشرح" + ("، وهي في المصدر بين قوسين فأُخذت دون الشواهد والروايات الأخرى المذكورة في الشرح." if S is TABRIZI else ".") + f" حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي.{note_extra} القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات.",
             },
             "rights": {
                 "authorDeathYear": P["death"], "authorDeathNote": P["deathNote"],
                 "firstPublicationYear": P["year"], "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
                 "termBasis": "death", "applicableTerm": 50,
                 "contributors": [
-                    {"role": "editor", "name": "الزوزني (ت 486هـ)، رواية الأبيات وشرحها", "rightsStatus": "public-domain", "deathYear": 1093,
+                    {"role": "editor", "name": f"{S['whoFull']}، رواية الأبيات وشرحها", "rightsStatus": "public-domain", "deathYear": S["deathYear"],
                      "note": "أُخذت روايته للأبيات دون الشرح."},
                     {"role": "digital-edition", "name": "المكتبة الشاملة عبر مدوّنة OpenITI", "rightsStatus": "base-text-only",
                      "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."},
                 ],
                 "licenseType": "public-domain-open-edition",
-                "licenseDetails": "الشعر ورواية الزوزني ملك عام. النسخة الرقمية من الشاملة.",
+                "licenseDetails": f"الشعر ورواية {S['who']} ملك عام. النسخة الرقمية من الشاملة.",
                 "commercialUse": "conditional",
                 "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
                 "classification": "yellow",
-                "documents": [{"title": "الملف المصدر في مدوّنة OpenITI (رابط)", "url": OPENITI_DIR, "date": TODAY}],
+                "documents": [{"title": "الملف المصدر في مدوّنة OpenITI (رابط)", "url": S["dir"], "date": TODAY}],
                 "reviews": [
                     {"date": TODAY, "reviewer": "Claude (إعداد أولي)", "decision": "note",
                      "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."},
-                    {"date": TODAY, "reviewer": "عبدالعزيز الدوسري (أبو سعود)", "decision": "approved",
-                     "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الخمس») بعد عرض سجل الحقوق والتحفّظ على النسخة الرقمية."},
-                ],
+                ] + APPROVALS.get(slug, []),
             },
             "status": "published", "shelf": "poetry",
             "pageCount": len(ids), "pages": ids,
@@ -278,4 +370,4 @@ def main(openiti, shannon):
         print(f"✓ {slug}: {n} بيتاً، {len(ids)} صفحات")
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:4])

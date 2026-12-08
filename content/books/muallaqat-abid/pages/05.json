@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 5,
+  "chapter": "الأبيات 27–33",
+  "form": "verse",
+  "text": "بل رب ماء وردته آجن\nسبيله خائف جديب\n\nريش الحمام على أرجائه\nللقلب من خوفه وجيب\n\nقطعته غدوة مشيحا\nوصاحبي بادن خبوب\n\nعيرانة مؤجد فقارها\nكأن حاركها كثيب\n\nأخلف ما بازلا سديسها\nلا حقة هي، ولا نيوب\n\nكأنها من حمير عانات\nجون بصفحته ندوب\n\nأو شبب يرتعي الرخامي\nتلفه شمأل هبوب",
+  "scene": {
+    "title": "الماء الآجن والناقة",
+    "description": "ربّ ماء آجن ورده، ريش الحمام على أرجائه، قطعه غدوة على ناقة صلبة كأن حاركها كثيب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "desert",
+    "mood": "سُرى"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/05.svg",
+    "alt": "ربّ ماء آجن ورده، ريش الحمام على أرجائه، قطعه غدوة على ناقة صلبة كأن حاركها كثيب.",
+    "status": "placeholder",
+    "prompt": "A stagnant desert pool scattered with pigeon feathers, a rider on a sturdy she-camel arriving at morning, a companion on a plump mount",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

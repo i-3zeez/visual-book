@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-abid",
+  "title": "معلّقة عبيد بن الأبرص",
+  "subtitle": "أقفر من أهله ملحوب",
+  "author": "عبيد بن الأبرص الأسدي",
+  "authorDates": "ت. نحو 554م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "year": 550,
+  "category": "معلّقات",
+  "description": "«أقفر من أهله ملحوب»: من أقدم الشعر العربي، يبكي فيها عبيد دياراً تبدّلت وحوشاً، ثم يتأمّل الدهر: كل ذي غيبة يؤوب وغائب الموت لا يؤوب، ومن يسأل الناس يحرموه وسائل الله لا يخيب، ويختم بلوحة العُقاب تنقضّ على الثعلب.",
+  "longDescription": [
+    "القصيدة كاملة في 48 بيتاً على مخلّع البسيط، موزّعة على 7 لوحات بحسب أغراضها: أقفر من أهله ملحوب، عيناك دمعهما سروب، كل ذي غيبة يؤوب، والله ليس له شريك، الماء الآجن والناقة، الفرس كالعُقاب، العُقاب والثعلب.",
+    "النص برواية التبريزي في «شرح القصائد العشر»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-abid/cover.svg",
+    "alt": "غلاف معلّقة عبيد بن الأبرص بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a6a4a",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "القصائد العشر",
+    "الحكمة"
+  ],
+  "moods": [
+    "contemplation"
+  ],
+  "source": {
+    "name": "شرح القصائد العشر للخطيب التبريزي (ت 502هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0525AH/blob/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+    "retrieved": "2026-12-08",
+    "sha256": "4c79fd2b84af472a6ec457cc52ae2395cc53ec0ef75e13d14a164d5112759866",
+    "license": "الشعر الجاهلي ورواية التبريزي في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+    "fidelityNote": "أُخذت الأبيات وحدها من شرح التبريزي (48 بيتاً) وتُرك الشرح، وهي في المصدر بين قوسين فأُخذت دون الشواهد والروايات الأخرى المذكورة في الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي. القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات."
+  },
+  "rights": {
+    "authorDeathYear": 554,
+    "authorDeathNote": "نحو 554م، قتله المنذر بن ماء السماء في يوم بؤسه (تقريبي)",
+    "firstPublicationYear": 550,
+    "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "الخطيب التبريزي (ت 502هـ)، رواية الأبيات وشرحها",
+        "rightsStatus": "public-domain",
+        "deathYear": 1109,
+        "note": "أُخذت روايته للأبيات دون الشرح."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ورواية التبريزي ملك عام. النسخة الرقمية من الشاملة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0525AH/tree/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 7,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات بمعالجة مائية هادئة: ألوان الزيتون والرماد والذهب الباهت، ديار مقفرة وسماء واسعة وطيور جارحة.",
+    "promptPrefix": "Arabic manuscript painting with muted watercolor treatment, ancient Najd, olive, ash and pale gold palette, empty ruins, wide skies and birds of prey, thin geometric border, no text, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعبيد بن الأبرص في كل ظهور."
+  },
+  "characters": [
+    {
+      "id": "abid",
+      "name": "عبيد بن الأبرص",
+      "role": "الشاعر",
+      "visual": "Old Bedouin poet with a white beard and weathered face, olive cloak, leaning on a staff, gentle sad eyes"
+    }
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذه القصيدة."
+  }
+}

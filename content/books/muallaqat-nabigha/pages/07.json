@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 7,
+  "chapter": "الأبيات 44–47",
+  "form": "verse",
+  "text": "فما الفرات إذا جاشت غواربه\nترمي أواذيه العبرين بالزبد\n\nيمده كل واد مزبد لجب\nفيه حطام من الينبوت والخضد\n\nيظل من خوفه الملاح معتصما\nبالخيزارنة بعد الأين والنجد\n\nيوما بأجود منه سيب نافلة\nولا يحول عطاء اليوم دون غد",
+  "scene": {
+    "title": "فما الفرات",
+    "description": "فما الفرات إذا جاشت غواربه ترمي أواذيه العبرين بالزبد، يظلّ الملّاح منه معتصماً، يوماً بأجود منه سيب نافلة.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "river",
+    "mood": "جود، فيض"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/07.svg",
+    "alt": "فما الفرات إذا جاشت غواربه ترمي أواذيه العبرين بالزبد، يظلّ الملّاح منه معتصماً، يوماً بأجود منه سيب نافلة.",
+    "status": "placeholder",
+    "prompt": "The Euphrates in full flood, foaming waves crashing on both banks, a small boat with a sailor clinging to the mast; powerful and majestic",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

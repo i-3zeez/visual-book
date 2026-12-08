@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 2,
+  "chapter": "الأبيات 12–19",
+  "form": "verse",
+  "text": "ما روضة من رياض الحزن معشبة\nخضراء جاد عليها مسبل هطل\n\nيضاحك الشمس منها كوكب شرق\nمؤزر بعميم النبت مكتهل\n\nيوما بأطيب منها نشر رائحة،\nولا بأحسن منها إذ دنا الأصل\n\nعلقتها عرضا، وعلقت رجلا\nغيري، وعلق أخرى غيرها الرجل\n\nوعلقته فتاة ما يحاولها\nومن بني عمها ميت بها وهل\n\nوعلقتني أخيرى ما تلائمني\nفاجتمع الحب حب كله تبل\n\nفكلنا مغرم يهذي بصاحبه\nناء ودان ومخبول ومختبل\n\nصدت هريرة عنا ما تكلمنا\nجهلا بأم خليد حبل من تصل",
+  "scene": {
+    "title": "الروضة وسلسلة الهوى",
+    "description": "ما روضة من رياض الحزن معشبة يضاحك الشمس منها كوكب شرق بأطيب منها نشراً. ثم سلسلة الهوى: علقها وعلقت غيره، وعلقه غيرها، فكلّنا مغرم يهذي بصاحبه.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "garden",
+    "mood": "جمال، حيرة"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/02.svg",
+    "alt": "ما روضة من رياض الحزن معشبة يضاحك الشمس منها كوكب شرق بأطيب منها نشراً. ثم سلسلة الهوى: علقها وعلقت غيره، وعلقه غيرها، فكلّنا مغرم يهذي بصاحبه.",
+    "status": "placeholder",
+    "prompt": "A lush green meadow on high ground after rain, a single bright flower facing the sun, a chain of figures each looking toward another who looks away; symbolic",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

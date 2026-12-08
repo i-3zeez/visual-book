@@ -1,0 +1,142 @@
+{
+  "slug": "khalil-mutran",
+  "name": "خليل مطران",
+  "fullName": "خليل عبده مطران",
+  "nameLatin": "Khalil Mutran",
+  "epithet": "شاعر القطرين",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "مترجم",
+    "صحفي"
+  ],
+  "country": "LB",
+  "countries": [
+    "EG"
+  ],
+  "era": "النهضة العربية",
+  "born": {
+    "year": 1872,
+    "date": "1872-07-01",
+    "place": {
+      "name": "بعلبك",
+      "country": "LB",
+      "lat": 34.0,
+      "lon": 36.2
+    }
+  },
+  "died": {
+    "year": 1949,
+    "date": "1949-06-30",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "summary": "شاعر القطرين ورائد التجديد في الشعر العربي الحديث، ومترجم شكسبير.",
+  "bio": {
+    "early": [
+      "وُلد في بعلبك، ودرس في المدرسة البطريركية ببيروت على الشيخ إبراهيم اليازجي."
+    ],
+    "life": [
+      "سافر إلى باريس ثم استقرّ في مصر سنة 1892، فعمل في «الأهرام» وأسّس «المجلة المصرية» سنة 1900.",
+      "نشر ديوانه «ديوان الخليل» سنة 1908 بدعوة إلى وحدة القصيدة وصدق الوجدان، وترجم «عطيل» و«هاملت» و«ماكبث» و«تاجر البندقية».",
+      "تولّى إدارة الفرقة القومية المصرية سنة 1935، وكرّمته مصر ولبنان سنة 1947."
+    ],
+    "death": [
+      "توفي في القاهرة في يونيو 1949."
+    ],
+    "distinction": [
+      "التجديد: القصيدة وحدة عضوية.",
+      "الترجمة: شكسبير بالعربية الفصيحة.",
+      "المسرح: إدارة أول فرقة قومية."
+    ]
+  },
+  "works": [
+    {
+      "title": "ديوان الخليل",
+      "year": 1908,
+      "kind": "ديوان"
+    },
+    {
+      "title": "عطيل",
+      "kind": "ترجمة مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بعلبك",
+      "country": "LB",
+      "lat": 34.0,
+      "lon": 36.2,
+      "from": 1872,
+      "note": "مولده"
+    },
+    {
+      "name": "بيروت",
+      "country": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "note": "الدراسة"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1890,
+      "to": 1892
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1892,
+      "to": 1949,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "shakespeare",
+      "type": "translated",
+      "note": "ترجم مطران مسرحيات شكسبير «عطيل» و«هاملت» و«ماكبث» و«تاجر البندقية».",
+      "source": {
+        "name": "Wikipedia — Khalil Mutran",
+        "url": "https://en.wikipedia.org/wiki/Khalil_Mutran"
+      }
+    },
+    {
+      "to": "ahmed-shawqi",
+      "type": "friend",
+      "note": "كان مطران وشوقي وحافظ إبراهيم ثلاثي الشعر في مصر، وبينهم صداقة طويلة.",
+      "source": {
+        "name": "Wikipedia — Khalil Mutran",
+        "url": "https://en.wikipedia.org/wiki/Khalil_Mutran"
+      }
+    },
+    {
+      "to": "hafez-ibrahim",
+      "type": "friend",
+      "note": "صادق مطران حافظ إبراهيم صداقة عمر، ورثاه بعد وفاته سنة 1932.",
+      "source": {
+        "name": "Wikipedia — Khalil Mutran",
+        "url": "https://en.wikipedia.org/wiki/Khalil_Mutran"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Khalil Mutran"
+    },
+    {
+      "name": "Wikipedia — Khalil Mutran",
+      "url": "https://en.wikipedia.org/wiki/Khalil_Mutran"
+    }
+  ]
+}

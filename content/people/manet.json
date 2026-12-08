@@ -1,0 +1,122 @@
+{
+  "slug": "manet",
+  "name": "مانيه",
+  "fullName": "إدوار مانيه",
+  "nameLatin": "Édouard Manet",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "era": "الواقعية والانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1832,
+    "date": "1832-01-23",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1883,
+    "date": "1883-04-30",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "الرسّام الذي فتح باب الحداثة، رسم الحياة الباريسية اليومية بضربات جريئة وألهم الانطباعيين.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأسرة ثرية، وأراده أبوه قاضياً، فأبحر شاباً إلى البرازيل ثم عاد ليدرس الرسم ستّ سنوات."
+    ],
+    "life": [
+      "درس أعمال فيلاسكيث وغويا، ورسم «الموسيقى في حدائق التويلري» 1862 فصدم النقّاد بأسلوبه.",
+      "صار محور جماعة من الرسّامين الشباب في مقهى غيربوا، ودافع عنه زولا، فرسم له بورتريهاً سنة 1868.",
+      "رسم في آخر حياته «حانة في الفولي بيرجير» سنة 1882."
+    ],
+    "death": [
+      "توفي في باريس سنة 1883 بعد مرض طويل."
+    ],
+    "distinction": [
+      "الحداثة: الحياة المعاصرة موضوعاً للفن.",
+      "الضربة: لون مسطّح وتباين قوي.",
+      "الأثر: أب روحي للانطباعيين."
+    ]
+  },
+  "works": [
+    {
+      "title": "الموسيقى في حدائق التويلري",
+      "year": 1862,
+      "kind": "لوحة"
+    },
+    {
+      "title": "بورتريه إميل زولا",
+      "year": 1868,
+      "kind": "لوحة"
+    },
+    {
+      "title": "حانة في الفولي بيرجير",
+      "year": 1882,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1832,
+      "to": 1883,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "zola",
+      "type": "friend",
+      "note": "دافع زولا عن مانيه في مقالاته سنة 1866، فرسم له مانيه بورتريهاً شهيراً سنة 1868.",
+      "source": {
+        "name": "Wikipedia — Portrait of Émile Zola",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_%C3%89mile_Zola"
+      }
+    },
+    {
+      "to": "monet",
+      "type": "influenced",
+      "note": "تأثّر مونيه والانطباعيون بجرأة مانيه، ثم رسم مانيه مع مونيه في أرجنتوي سنة 1874.",
+      "source": {
+        "name": "Wikipedia — Édouard Manet",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Manet"
+      }
+    },
+    {
+      "to": "velazquez",
+      "type": "wrote-about",
+      "note": "زار مانيه مدريد سنة 1865 ووصف فيلاسكيث بأنه «رسّام الرسّامين».",
+      "source": {
+        "name": "Wikipedia — Édouard Manet",
+        "url": "https://en.wikipedia.org/wiki/%C3%89douard_Manet"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Édouard Manet"
+    },
+    {
+      "name": "Wikipedia — Édouard Manet",
+      "url": "https://en.wikipedia.org/wiki/%C3%89douard_Manet"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "nasib-arida",
+  "name": "نسيب عريضة",
+  "fullName": "نسيب عريضة",
+  "nameLatin": "Nasib Arida",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "صحفي"
+  ],
+  "country": "SY",
+  "countries": [
+    "US"
+  ],
+  "era": "أدب المهجر",
+  "schools": [
+    "mahjar"
+  ],
+  "born": {
+    "year": 1887,
+    "label": "1887",
+    "place": {
+      "name": "حمص",
+      "country": "SY",
+      "lat": 34.73,
+      "lon": 36.71
+    }
+  },
+  "died": {
+    "year": 1946,
+    "date": "1946-03-25",
+    "place": {
+      "name": "نيويورك",
+      "country": "US",
+      "lat": 40.71,
+      "lon": -74.01
+    }
+  },
+  "summary": "شاعر المهجر ومؤسّس مجلة «الفنون»، من مؤسّسي «الرابطة القلمية» مع جبران ونعيمة.",
+  "bio": {
+    "early": [
+      "وُلد في حمص، ودرس في دار المعلّمين الروسية في الناصرة حيث صادق ميخائيل نعيمة."
+    ],
+    "life": [
+      "هاجر إلى نيويورك سنة 1905، وأسّس مجلة «الفنون» سنة 1913 فنشر فيها جبران ونعيمة.",
+      "شارك في تأسيس «الرابطة القلمية» سنة 1920، وجمع شعره في ديوان «الأرواح الحائرة»."
+    ],
+    "death": [
+      "توفي في نيويورك سنة 1946، وصدر ديوانه في العام نفسه."
+    ],
+    "distinction": [
+      "الحنين: الغربة والروح الحائرة.",
+      "المجلة: منبر للأدب المهجري الجديد.",
+      "التأمّل: شعر الأسئلة الوجودية بهدوء."
+    ]
+  },
+  "works": [
+    {
+      "title": "مجلة الفنون",
+      "year": 1913,
+      "kind": "مجلة"
+    },
+    {
+      "title": "الأرواح الحائرة",
+      "year": 1946,
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "حمص",
+      "country": "SY",
+      "lat": 34.73,
+      "lon": 36.71,
+      "from": 1887,
+      "note": "مولده"
+    },
+    {
+      "name": "الناصرة",
+      "country": "PS",
+      "lat": 32.7,
+      "lon": 35.3,
+      "note": "دار المعلّمين الروسية"
+    },
+    {
+      "name": "نيويورك",
+      "country": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "from": 1905,
+      "to": 1946,
+      "note": "المهجر ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "gibran",
+      "type": "collaborated",
+      "note": "أسّس عريضة وجبران ونعيمة «الرابطة القلمية» في نيويورك سنة 1920، ونشر جبران في مجلته «الفنون».",
+      "source": {
+        "name": "Wikipedia — Pen League",
+        "url": "https://en.wikipedia.org/wiki/Pen_League"
+      }
+    },
+    {
+      "to": "mikhail-naimy",
+      "type": "friend",
+      "note": "تزامل عريضة ونعيمة في دار المعلّمين الروسية بالناصرة، ثم في المهجر.",
+      "source": {
+        "name": "Wikipedia — Nasib Arida",
+        "url": "https://en.wikipedia.org/wiki/Nasib_Arida"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nasib Arida"
+    },
+    {
+      "name": "Wikipedia — Nasib Arida",
+      "url": "https://en.wikipedia.org/wiki/Nasib_Arida"
+    }
+  ]
+}

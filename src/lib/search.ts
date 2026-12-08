@@ -1,0 +1,217 @@
+/**
+ * البحث في مَرقوم: أنواع الفهرس ومطابقة عربية ذكية تعمل في المتصفح.
+ * الفهرس يُبنى مرة واحدة وقت البناء (src/lib/search-index.ts → /search-index.json)
+ * ويُحمَّل عند أول فتح لنافذة البحث فقط، ثم تُطابَق الحروف فور كتابتها بلا خادم.
+ *
+ * المطابقة تتجاهل التشكيل والتطويل، وتوحّد الألف (أ إ آ ٱ → ا) والياء (ى ئ → ي)
+ * والتاء المربوطة (ة → ه) والهمزة على الواو (ؤ → و)، وحالة الحروف اللاتينية.
+ */
+
+/** أقسام البحث: تظهر رقائق تصفية في النافذة بهذا الترتيب */
+export const SEARCH_SCOPES = [
+  { id: "all", name: "الكل" },
+  { id: "books", name: "الكتب" },
+  { id: "poetry", name: "الشعر" },
+  { id: "reflections", name: "الخواطر" },
+  { id: "art", name: "الرسم" },
+  { id: "people", name: "الأعلام" },
+  { id: "music", name: "الموسيقى" },
+  { id: "science", name: "العلماء" },
+  { id: "magazine", name: "المجلّة" },
+  { id: "places", name: "البلدان" },
+  { id: "schools", name: "المدارس" },
+  { id: "pages", name: "الأقسام" },
+] as const;
+
+export type SearchScope = (typeof SEARCH_SCOPES)[number]["id"];
+
+/** نوع النتيجة: يحدّد الوسم الصغير بجوارها */
+export type SearchKind =
+  | "book" | "chapter" | "artwork" | "person" | "work" | "school"
+  | "issue" | "article" | "country" | "section";
+
+export const KIND_LABELS: Record<SearchKind, string> = {
+  book: "كتاب",
+  chapter: "باب",
+  artwork: "لوحة",
+  person: "علَم",
+  work: "عمل",
+  school: "مدرسة",
+  issue: "عدد",
+  article: "مقال",
+  country: "بلد",
+  section: "قسم",
+};
+
+/** مدخل واحد في الفهرس (مفاتيح قصيرة لتصغير الملف) */
+export interface SearchEntry {
+  /** العنوان الظاهر */
+  t: string;
+  /** سطر ثانٍ: المؤلف، الرسّام، صاحب العمل… */
+  d?: string;
+  /** الرابط */
+  h: string;
+  k: SearchKind;
+  /** الأقسام التي يظهر فيها */
+  s: Exclude<SearchScope, "all">[];
+  /** كلمات إضافية للمطابقة لا تُعرض (الاسم الكامل، اللاتيني، الأدوار…) */
+  x?: string;
+  /** رمز دولة العلَم لعرض علمها بجوار اسمه */
+  f?: string;
+  /** أولوية بين النتائج المتقاربة: الأعلى أولاً */
+  w?: number;
+}
+
+const TASHKEEL = /[ؐ-ًؚ-ٰٟۖ-ۭـ]/;
+const FOLD: Record<string, string> = {
+  "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ئ": "ي", "ة": "ه", "ؤ": "و",
+  "ـ": "",
+};
+
+/**
+ * يطبّع النص ويعيد معه خريطة: لكل حرف في الناتج موضعه في الأصل،
+ * لنُبرز الجزء المطابق في العنوان الأصلي بتشكيله كما هو.
+ */
+export function normalizeWithMap(input: string): { text: string; map: number[] } {
+  let text = "";
+  const map: number[] = [];
+  let lastSpace = true;
+  for (let i = 0; i < input.length; i++) {
+    let ch = input[i];
+    if (TASHKEEL.test(ch)) continue;
+    ch = FOLD[ch] ?? ch;
+    if (!ch) continue;
+    ch = ch.toLowerCase();
+    // كل ما ليس حرفاً أو رقماً يصير مسافة واحدة
+    if (!/[\p{L}\p{N}]/u.test(ch)) {
+      if (lastSpace) continue;
+      ch = " ";
+      lastSpace = true;
+    } else lastSpace = false;
+    text += ch;
+    map.push(i);
+  }
+  if (text.endsWith(" ")) { text = text.slice(0, -1); map.pop(); }
+  return { text, map };
+}
+
+export const normalize = (s: string) => normalizeWithMap(s).text;
+
+/** مدخل جاهز للمطابقة: النصوص مطبّعة مسبقاً مرة واحدة */
+export interface PreparedEntry {
+  e: SearchEntry;
+  title: string;
+  titleMap: number[];
+  rest: string;
+}
+
+export function prepare(entries: SearchEntry[]): PreparedEntry[] {
+  return entries.map((e) => {
+    const { text, map } = normalizeWithMap(e.t);
+    return { e, title: text, titleMap: map, rest: normalize(`${e.d ?? ""} ${e.x ?? ""}`) };
+  });
+}
+
+export interface SearchHit {
+  entry: SearchEntry;
+  /** مدى الجزء المطابق في العنوان الأصلي [من، إلى) إن وُجد */
+  mark?: [number, number];
+  score: number;
+}
+
+/** هل تبدأ كلمةٌ ما في النص بهذا الجزء؟ (مع تجاهل «ال» و«و» و«ب» في أولها) */
+function wordStart(text: string, token: string): number {
+  let from = 0;
+  while (true) {
+    const i = text.indexOf(token, from);
+    if (i === -1) return -1;
+    if (i === 0 || text[i - 1] === " ") return i;
+    // «متنبي» تطابق «المتنبي» و«والمتنبي»
+    const before = text.slice(Math.max(0, text.lastIndexOf(" ", i - 1) + 1), i);
+    if (/^(و|ف|ب|ل|ك)?(ال|لل)?$/.test(before)) return i;
+    from = i + 1;
+  }
+}
+
+function scoreEntry(p: PreparedEntry, q: string, tokens: string[]): SearchHit | null {
+  let score = 0;
+  let mark: [number, number] | undefined;
+  const t = p.title;
+
+  // العنوان كاملاً
+  const at = t.indexOf(q);
+  if (t === q) score += 1000;
+  else if (at === 0) score += 600;
+  else if (at > 0 && wordStart(t, q) !== -1) score += t.indexOf(" ") === -1 || wordStart(t, q) < t.indexOf(" ") ? 550 : 400;
+  else if (at > 0) score += 150;
+  if (at !== -1) {
+    const ws = wordStart(t, q);
+    const i = ws !== -1 ? ws : at;
+    mark = [p.titleMap[i], p.titleMap[i + q.length - 1] + 1];
+  }
+
+  // كل كلمة من الاستعلام يجب أن تُوجد في العنوان أو في الحقول الأخرى
+  if (score === 0) {
+    for (const tok of tokens) {
+      const inTitle = wordStart(t, tok);
+      if (inTitle !== -1) { score += 120; continue; }
+      if (t.includes(tok)) { score += 60; continue; }
+      const inRest = wordStart(p.rest, tok);
+      if (inRest !== -1) { score += 40; continue; }
+      if (p.rest.includes(tok)) { score += 15; continue; }
+      return null;
+    }
+    // نُبرز أول كلمة وُجدت في العنوان
+    for (const tok of tokens) {
+      const ws = wordStart(t, tok);
+      const i = ws !== -1 ? ws : t.indexOf(tok);
+      if (i !== -1) { mark = [p.titleMap[i], p.titleMap[i + tok.length - 1] + 1]; break; }
+    }
+  }
+
+  score += (p.e.w ?? 0) * 10;
+  // العناوين الأقصر أقرب لما يُقصد غالباً
+  score -= Math.min(t.length, 60) * 0.5;
+  return { entry: p.e, mark, score };
+}
+
+export function search(index: PreparedEntry[], query: string, scope: SearchScope, limit = 12): SearchHit[] {
+  const q = normalize(query);
+  if (!q) return [];
+  const tokens = q.split(" ").filter(Boolean);
+  const hits: SearchHit[] = [];
+  const seen = new Set<string>();
+  for (const p of index) {
+    if (scope !== "all" && !p.e.s.includes(scope)) continue;
+    const hit = scoreEntry(p, q, tokens);
+    if (hit) hits.push(hit);
+  }
+  hits.sort((a, b) => b.score - a.score);
+  const out: SearchHit[] = [];
+  for (const h of hits) {
+    // رابط واحد لا يتكرر (العلَم قد يكون في الأعلام والموسيقى معاً)
+    const key = `${h.entry.h}|${h.entry.t}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(h);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+/** القسم الافتراضي للبحث بحسب الصفحة الحالية */
+export function scopeForPath(pathname: string): SearchScope {
+  const seg = pathname.split("/").filter(Boolean);
+  switch (seg[0]) {
+    case "shelves":
+      return (["books", "poetry", "reflections", "art"] as const).find((s) => s === seg[1]) ?? "all";
+    case "art": return "art";
+    case "people": case "museum": case "network": case "atlas": case "on-this-day": return "people";
+    case "music": return "music";
+    case "science": return "science";
+    case "magazine": return "magazine";
+    case "map": return "places";
+    case "schools": return "schools";
+    default: return "all";
+  }
+}

@@ -67,10 +67,12 @@ async function ShelfPanel({ shelf }: { shelf: ShelfDef }) {
   return (
     <>
       <header className="shelf-panel-head">
-        <h2>{shelf.name}</h2>
-        <p>{shelf.description}</p>
+        <div>
+          <h2>{shelf.name}</h2>
+          <p>{shelf.description}</p>
+        </div>
+        <ShelfSortBar className="sort-bar-inline" shelf={shelf.id} />
       </header>
-      <ShelfSortBar />
       {shelf.subs ? (
         <SubShelfSections shelf={shelf} />
       ) : (

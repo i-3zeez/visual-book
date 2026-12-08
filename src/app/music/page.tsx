@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, schoolHref, getAllSchools } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "الموسيقى — أعلام الموسيقى الكلاسيكية",
@@ -27,11 +29,12 @@ export default async function MusicPage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro pp-intro-music">
-          <div className="eyebrow">المتحف الأدبي · قاعة الموسيقى</div>
+          <div className="eyebrow">المتحف الثقافي · مجلس الموسيقى</div>
           <h1>الموسيقى</h1>
           <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله، وروابط إلى مدوّناته الموسيقية الحرّة في مكتبة IMSLP.</p>
           <div className="ornament" aria-hidden>♪</div>
         </section>
+        <LiveFilter placeholder="ابحث باسم موسيقار أو عصر…" label="بحث في الموسيقى" />
         <nav className="pp-toc pp-toc-center" aria-label="العصور">
           {PERIODS.filter((p) => composers.some((c) => p.test(c.born?.year ?? 0))).map((p) => <a key={p.id} href={`#${p.id}`}>{p.name}</a>)}
         </nav>

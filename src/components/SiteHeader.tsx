@@ -2,10 +2,11 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
-import { EXPLORE } from "@/lib/explore";
+import { EXPLORE, MAIN_SECTIONS } from "@/lib/explore";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
+import { SiteSearch } from "./SiteSearch";
 
 export function SiteHeader() {
   return (
@@ -20,6 +21,7 @@ export function SiteHeader() {
           </Link>
           <div className="header-end">
             <SiteNav />
+            <SiteSearch />
             <MusicToggle />
             <ThemeToggle />
           </div>
@@ -46,6 +48,7 @@ export function SiteFooter() {
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
           ))}
+          {MAIN_SECTIONS.map((m) => <Link key={m.href} href={m.href}>{m.name}</Link>)}
           <Link href="/magazine">المجلّة الشهرية</Link>
           {EXPLORE.map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
         </nav>

@@ -2,17 +2,17 @@
 
 import { Fragment, useId } from "react";
 import { useShelfSort } from "@/lib/preferences";
-import { SHELF_SORTS, sortByShelf, type SortKeys } from "@/lib/sort";
+import { shelfSorts, sortByShelf, type SortKeys } from "@/lib/sort";
 
 /** خانة «ترتيب حسب»: اختيار واحد يسري على كل الرفوف ويُحفظ على الجهاز */
-export function ShelfSortBar({ className }: { className?: string }) {
+export function ShelfSortBar({ className, shelf }: { className?: string; shelf?: string }) {
   const [sort, setSort] = useShelfSort();
   const id = useId();
   return (
     <div className={`sort-bar${className ? ` ${className}` : ""}`} role="radiogroup" aria-labelledby={id}>
       <span id={id} className="sort-label">ترتيب حسب:</span>
       <div className="sort-options">
-        {SHELF_SORTS.map((s) => (
+        {shelfSorts(shelf).map((s) => (
           <button
             key={s.id}
             type="button"

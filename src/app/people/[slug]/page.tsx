@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { digitsFor, isArabPerson, localizeDigits } from "@/lib/digits";
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -11,11 +13,12 @@ import { commonsImage, commonsPage, getAllArtworks } from "@/lib/art";
 import { commonsAudioSources } from "@/lib/commons-audio";
 import { WorkPlayer } from "@/components/people/WorkPlayer";
 import { getAllBooks } from "@/lib/books";
-import {
+import { type LifeDate,
   FIELD_LABELS, getAllPeople, getPeopleMap, getPeopleSlugs, getPerson, getRelations, getSchool,
   personHref, schoolHref, type Person,
 } from "@/lib/people";
 import { portraitUrl, toCard } from "@/lib/people-view";
+import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -29,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = await getPerson((await params).slug);
   if (!p) return {};
   return {
-    title: `${p.name} — المتحف الأدبي`,
+    title: `${p.name} — المتحف الثقافي`,
     description: p.summary,
     ...(p.portrait?.commons ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
   };
@@ -37,15 +40,32 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const Paras = ({ items }: { items?: string[] }) => <div className="prose">{items?.map((t, i) => <p key={i}>{t}</p>)}</div>;
 
-function Place({ d }: { d?: Person["born"] }) {
+function Place({ d, D }: { d?: Person["born"]; D: (v: string | number) => string }) {
   if (!d) return <>؟</>;
-  return <>{d.label ?? `${d.approx ? "نحو " : ""}${Math.abs(d.year)}${d.year < 0 ? " ق.م" : "م"}`}{d.place && <span className="pp-fact-place"> · {d.place.name}</span>}</>;
+  return <>{d.label ?? `${d.approx ? "نحو " : ""}${D(Math.abs(d.year))}${d.year < 0 ? " ق.م" : "م"}`}{d.place && <span className="pp-fact-place"> · {d.place.name}</span>}</>;
+}
+
+/** العمر عند الوفاة: من التاريخين الكاملين إن وُجدا، وإلا من السنتين؛ «نحو» إن كان أحدهما تقريبياً */
+function ageAtDeath(p: { born?: LifeDate; died?: LifeDate }, D: (v: string | number) => string = String) {
+  const b = p.born, d = p.died;
+  if (!b || !d) return "";
+  // لا سنة صفر: من 10 ق.م إلى 10م تسع عشرة سنة
+  let age = d.year - b.year - (b.year < 0 && d.year > 0 ? 1 : 0);
+  const full = (x?: string) => !!x && /^-?\d{1,4}-\d{2}-\d{2}$/.test(x);
+  if (full(b.date) && full(d.date) && d.date!.slice(-5) < b.date!.slice(-5)) age -= 1;
+  if (age <= 0 || age > 120) return "";
+  const unit = age === 1 ? "عام واحد" : age === 2 ? "عامان" : age <= 10 ? `${age} أعوام` : `${age} عاماً`;
+  return D(`${b.approx || d.approx ? "نحو " : ""}${unit}`);
 }
 
 export default async function PersonPage({ params }: Props) {
   const { slug } = await params;
-  const p = await getPerson(slug);
-  if (!p) notFound();
+  const raw = await getPerson(slug);
+  if (!raw) notFound();
+  // الأعلام العرب: نصوصهم وتواريخهم بالأرقام العربية المشرقية، والأجانب بأرقامهم كما هي
+  const arab = isArabPerson(raw);
+  const D = digitsFor(raw);
+  const p = arab ? localizeDigits(raw) : raw;
 
   const [relations, peopleMap, books, artworks, all] = await Promise.all([
     getRelations(slug), getPeopleMap(), getAllBooks(), getAllArtworks(), getAllPeople(),
@@ -54,7 +74,7 @@ export default async function PersonPage({ params }: Props) {
   const myBooks = p.works.flatMap((w) => (w.ref?.type === "book" ? books.filter((b) => b.slug === w.ref!.slug) : []));
   const myArt = p.works.flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
   const inspiredArt = (p.inspiredWorks ?? []).flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
-  const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0] }]));
+  const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0], country: x.country }]));
   // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
   const from = p.born?.year ?? (p.died ? p.died.year - 60 : 0), to = p.died?.year ?? from + 60;
   const contemporaries = all.filter((x) => x.slug !== p.slug && (x.born?.year ?? (x.died?.year ?? 0) - 60) <= to && (x.died?.year ?? (x.born ? x.born.year + 70 : 9999)) >= from).slice(0, 8);
@@ -77,9 +97,9 @@ export default async function PersonPage({ params }: Props) {
       <SiteHeader />
       <main className="container pp-page" data-field={p.fields[0]}>
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/museum">المتحف الأدبي</Link>
+          <Link href="/museum">المتحف الثقافي</Link>
           <span aria-hidden>‹</span>
-          <Link href={isMusician ? "/music" : "/people"}>{isMusician ? "الموسيقى" : "سير ذاتية"}</Link>
+          <Link href={isMusician ? "/music" : "/museum"}>{isMusician ? "الموسيقى" : "المتحف الثقافي"}</Link>
         </nav>
 
         <header className="pp-hero">
@@ -89,18 +109,23 @@ export default async function PersonPage({ params }: Props) {
           </div>
           <div className="pp-hero-text">
             <div className="eyebrow">{p.roles.join(" · ")}</div>
-            <h1>{p.name}</h1>
+            <div className="pp-name-row">
+              <h1>{p.name}<Flag code={p.country} /></h1>
+              {!!schools.length && (
+                <span className="pp-name-schools" aria-label="المدرسة">
+                  {schools.map((s) => <Link key={s!.slug} href={schoolHref(s!.slug)} className="pp-school-chip">{s!.name}</Link>)}
+                </span>
+              )}
+            </div>
             {p.epithet && <div className="pp-epithet">{p.epithet}</div>}
-            {p.fullName && <div className="pp-fullname">{p.fullName}{p.nameLatin && <span className="latin"> · {p.nameLatin}</span>}</div>}
+            {p.fullName && <div className="pp-fullname">{p.fullName}{p.nameLatin && <>{" "}<span className="latin">{p.nameLatin}</span></>}</div>}
             <p className="lead">{p.summary}</p>
             <dl className="pp-facts">
-              <div><dt>المولد</dt><dd><Place d={p.born} /></dd></div>
-              <div><dt>الوفاة</dt><dd><Place d={p.died} /></dd></div>
+              <div><dt>المولد</dt><dd><Place d={p.born} D={D} /></dd></div>
+              <div><dt>الوفاة</dt><dd><Place d={p.died} D={D} /></dd></div>
+              {ageAtDeath(p) && <div><dt>العمر</dt><dd>{ageAtDeath(p, D)}</dd></div>}
               {p.era && <div><dt>العصر</dt><dd>{p.era}</dd></div>}
               <div><dt>المجال</dt><dd>{p.fields.map((f) => FIELD_LABELS[f]).join("، ")}</dd></div>
-              {!!schools.length && (
-                <div><dt>المدرسة</dt><dd>{schools.map((s, i) => <span key={s!.slug}>{i ? "، " : ""}<Link href={schoolHref(s!.slug)}>{s!.name}</Link></span>)}</dd></div>
-              )}
             </dl>
           </div>
         </header>
@@ -139,21 +164,23 @@ export default async function PersonPage({ params }: Props) {
                 const href = w.ref ? (w.ref.type === "book" ? `/books/${w.ref.slug}` : `/art/${w.ref.slug}`) : null;
                 return (
                   <li key={i}>
-                    <span className="pp-work-year">{w.date ?? w.year ?? ""}</span>
+                    <span className="pp-work-year">{w.date ?? (w.year !== undefined ? D(w.year) : "")}</span>
                     <span className="pp-work-main">
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
                       {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
                       {w.kind && <span className="pp-work-kind">{w.kind}</span>}
                       {href && <span className="pp-work-onsite">على مرقوم</span>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
-                      {w.audio && (
+                      {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (
                         <WorkPlayer
-                          sources={commonsAudioSources(w.audio.commons)}
-                          title={w.title}
-                          credit={[w.audio.part, w.audio.performer, w.audio.license].filter(Boolean).join(" · ")}
-                          creditHref={commonsPage(w.audio.commons)}
+                          key={k}
+                          sources={au.src ? [{ src: au.src, type: "audio/mpeg" }] : commonsAudioSources(au.commons!)}
+                          intro={au.intro}
+                          title={au.part ? `${w.title}: ${au.part}` : w.title}
+                          credit={[au.part, au.performer, au.license].filter(Boolean).join(" · ")}
+                          creditHref={au.commons ? commonsPage(au.commons) : undefined}
                         />
-                      )}
+                      ))}
                       {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP ↗</a>}
                     </span>
                   </li>
@@ -163,7 +190,7 @@ export default async function PersonPage({ params }: Props) {
           </section>
 
           {!!p.journeys?.length && (
-            <section id="journeys" className="section"><h2>خريطة رحلاته</h2><JourneyMap journeys={p.journeys} name={p.name} /></section>
+            <section id="journeys" className="section"><h2>خريطة رحلاته</h2><JourneyMap journeys={p.journeys} name={p.name} arabDigits={arab} /></section>
           )}
 
           {!!p.commentaries?.length && (
@@ -198,7 +225,7 @@ export default async function PersonPage({ params }: Props) {
                     <div className="pp-inspired-by">
                       {w.kind && <>{w.kind} · </>}
                       {w.bySlug && peopleMap.has(w.bySlug) ? <Link href={personHref(w.bySlug)}>{w.by}</Link> : w.by}
-                      {w.year && <> · {w.year}</>}
+                      {w.year && <> · {D(w.year)}</>}
                     </div>
                     {w.note && <p>{w.note}</p>}
                   </div>
@@ -226,8 +253,8 @@ export default async function PersonPage({ params }: Props) {
                   {relations.map((r, i) => (
                     <li key={i}>
                       <span className="pp-rel-label" data-type={r.type}>{r.label}</span>{" "}
-                      <Link href={personHref(r.person)} className="pp-rel-name">{peopleMap.get(r.person)?.name}</Link>
-                      <p>{r.note}</p>
+                      <Link href={personHref(r.person)} className="pp-rel-name">{peopleMap.get(r.person)?.name}</Link><Flag code={peopleMap.get(r.person)?.country} />
+                      <p>{arab ? D(r.note) : r.note}</p>
                       <small>المصدر: {r.source.url ? <a href={r.source.url} target="_blank" rel="noopener noreferrer">{r.source.name}</a> : r.source.name}</small>
                     </li>
                   ))}

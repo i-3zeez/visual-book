@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllBooks } from "@/lib/books";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
@@ -37,6 +38,8 @@ export default async function LibraryPage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
+        <LiveFilter placeholder="ابحث عن كتاب أو مؤلف أو لوحة…" label="بحث في المكتبة" />
+
         <ShelfBrowser home>
 
         <MoodPicker pools={moodPools} />
@@ -72,8 +75,6 @@ export default async function LibraryPage() {
           </section>
         )}
 
-        <ShelfSortBar className="sort-bar-home" />
-
         {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">
             <div className="shelf-head">
@@ -84,6 +85,7 @@ export default async function LibraryPage() {
                   {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
                 </nav>
               )}
+              <ShelfSortBar className="sort-bar-inline" shelf={s.id} />
             </div>
             {s.id === "art" && artworks.length ? (
               <>

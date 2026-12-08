@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAllBooks } from "@/lib/books";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfGrid } from "@/components/Shelf";
 import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
@@ -32,8 +33,9 @@ export default async function ShelfPage({ params }: Props) {
           <p>{shelf.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <LiveFilter placeholder={`ابحث في ${shelf.name}…`} label={`بحث في ${shelf.name}`} />
         <ShelfBrowser current={shelf.id}>
-        <ShelfSortBar />
+        <ShelfSortBar shelf={shelf.id} />
         {shelf.subs ? (
           <>
             <SubShelfSections shelf={shelf} />

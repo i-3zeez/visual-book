@@ -7,6 +7,7 @@ import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
 import { arabicNumber } from "@/lib/text";
 import { BookReviews } from "@/components/BookReviews";
+import { workNoun } from "@/lib/work-noun";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -89,7 +90,7 @@ export default async function BookPage({ params }: Props) {
           </section>
         ) : null}
 
-        <BookReviews slug={slug} />
+        <BookReviews slug={slug} noun={workNoun(book.category, book.shelf)} />
 
         <section className="section">
           <h2>المصدر والترخيص</h2>

@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { countryName, flagSrc } from "../Flag";
 import { personHref, type PersonField, type RelationView } from "@/lib/people-types";
 import { monogram } from "./PersonCard";
 
-interface Node { slug: string; name: string; field: PersonField }
+interface Node { slug: string; name: string; field: PersonField; country?: string }
 
 /** شبكة علاقات علَم واحد: هو في المركز، ومن ارتبط بهم حوله، وكل اسم يُفتح */
 export function EgoNetwork({ center, relations, people }: { center: Node; relations: RelationView[]; people: Map<string, Node> }) {
@@ -31,6 +32,7 @@ export function EgoNetwork({ center, relations, people }: { center: Node; relati
             <circle cx={x} cy={y} r={30} />
             <text x={x} y={y} dy="0.35em" className="pp-ego-mono">{monogram(p.name)}</text>
             <text x={x} y={y + 46} className="pp-ego-name">{p.name}</text>
+            {flagSrc(p.country) && <image href={flagSrc(p.country)} x={x + 14} y={y - 32} width={18} height={13.5} className="pp-ego-flag"><title>{countryName(p.country)}</title></image>}
           </Link>
         );
       })}

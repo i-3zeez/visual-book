@@ -3,7 +3,7 @@
  * ملف JSON لكل علَم في content/people/<slug>.json، ولكل مدرسة أدبية أو فنية ملف في
  * content/schools/<slug>.json. هذا الملف أنواع فقط (بلا fs) فيصلح للمكوّنات في المتصفح أيضاً.
  *
- * تبني عليه أقسام: سير ذاتية (/people)، المتحف الأدبي (/people/<slug>)، الموسيقى (/music)،
+ * تبني عليه أقسام: سير ذاتية (/people)، المتحف الثقافي (/people/<slug>)، الموسيقى (/music)،
  * شبكة العلاقات الثقافية (/network)، الخريطة الثقافية والأطلس الزمني، «في مثل هذا اليوم»،
  * المزاج الثقافي، والمجلة. لا تكرّروا هذه البيانات في أقسامكم: اقرؤوها من src/lib/people.ts.
  *
@@ -16,6 +16,8 @@
  */
 
 /** صورة العلَم: من كومنز (commons) أو رسم محلي في public (src). imagined = صورة تخيّلية لا ملامح موثّقة */
+import { digitsFor } from "./digits";
+
 export interface Portrait {
   commons?: string;
   src?: string;
@@ -78,18 +80,24 @@ export interface Work {
   imslp?: string;
   /** للموسيقى: تسجيل حرّ الترخيص من ويكيميديا كومنز يُشغَّل بجوار العمل */
   audio?: WorkAudio;
+  /** تسجيلات أخرى للعمل نفسه (حركات أخرى مثلاً) */
+  moreAudio?: WorkAudio[];
 }
 
 /** تسجيل موسيقي من ويكيميديا كومنز (ملكية عامة أو ترخيص حرّ؛ يُذكر المؤدّي والترخيص) */
 export interface WorkAudio {
   /** اسم الملف في كومنز بدون File: */
-  commons: string;
+  commons?: string;
+  /** أو ملف صوت محلي في public/audio (حين لا يكون التسجيل من كومنز) */
+  src?: string;
   /** المؤدّي أو مصدر التسجيل، بالعربية */
   performer?: string;
   /** الترخيص كما في كومنز: «ملكية عامة»، CC0، CC BY-SA 4.0… */
   license: string;
   /** الجزء المسجّل إن لم يكن العمل كاملاً: «الحركة الأولى» */
   part?: string;
+  /** مقدّمة منطوقة تُسمع قبل المقطوعة (ملف محلي في public/audio)، والموسيقى تبقى من كومنز */
+  intro?: string;
 }
 
 export interface Source {
@@ -238,7 +246,11 @@ export const personHref = (slug: string) => `/people/${slug}`;
 export const schoolHref = (slug: string) => `/schools/${slug}`;
 
 /** «915–965م» أو «384–322 ق.م» */
-export function lifeSpan(p: Pick<Person, "born" | "died">) {
+export function lifeSpan(p: Pick<Person, "born" | "died"> & Partial<Pick<Person, "country" | "era">>) {
+  return digitsFor(p)(lifeSpanRaw(p));
+}
+
+function lifeSpanRaw(p: Pick<Person, "born" | "died">) {
   const fmt = (d?: LifeDate) => (d ? (d.label ?? `${d.approx ? "نحو " : ""}${Math.abs(d.year)}`) : "؟");
   const bce = (p.born?.year ?? 1) < 0 && (p.died?.year ?? 1) < 0;
   if (p.born?.label || p.died?.label) return `${fmt(p.born)} – ${fmt(p.died)}`;

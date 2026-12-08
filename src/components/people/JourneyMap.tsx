@@ -1,11 +1,19 @@
 import type { Person } from "@/lib/people-types";
 import { arabicNumber } from "@/lib/text";
+import { toArabicDigits } from "@/lib/digits";
+import { commonsImage, commonsPage } from "@/lib/art";
+import PLACES from "../../../content/places.json";
+
+/** صور الأماكن (ويكيميديا كومنز): المفتاح «الاسم|رمز الدولة» كما في رحلات الأعلام */
+type PlaceImage = { commons: string; license: string; author?: string };
+const placeImage = (name: string, country?: string) => (PLACES as Record<string, PlaceImage>)[`${name}|${country ?? ""}`];
 
 /**
  * خريطة الرحلات: يابسة العالم (Natural Earth، ملكية عامة) بإسقاط متساوي المسافات،
  * مقصوصة على مكان الرحلات، وفوقها خط الرحلة ونقاط مرقّمة. بلا خرائط خارجية.
  */
-export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["journeys"]>; name: string }) {
+export function JourneyMap({ journeys, name, arabDigits }: { journeys: NonNullable<Person["journeys"]>; name: string; arabDigits?: boolean }) {
+  const D = (v: string | number) => (arabDigits ? toArabicDigits(String(v)) : String(v));
   const pts = journeys.filter((j) => j.lat != null && j.lon != null).map((j) => ({ ...j, x: j.lon! + 180, y: 90 - j.lat! }));
   if (!pts.length) return null;
   const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
@@ -19,18 +27,25 @@ export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["j
   const u = w / 100; // وحدة الرسم بالنسبة لعرض الخريطة
   // تجميع النقاط المتطابقة كي لا تتراكب الأرقام
   // الأماكن المتقاربة جداً (فيينا وهايليغنشتات مثلاً) تُجمع في نقطة واحدة وتُكتب أسماؤها معاً
-  const unique: { x: number; y: number; nums: number[]; names: string[] }[] = [];
+  const unique: { x: number; y: number; nums: number[]; names: string[]; img?: PlaceImage; imgPlace?: string }[] = [];
   pts.forEach((p, i) => {
     const hit = unique.find((q) => Math.hypot(q.x - p.x, q.y - p.y) < u * 3.2);
+    const img = placeImage(p.name, p.country);
     if (hit) {
       hit.nums.push(i + 1);
       if (!hit.names.includes(p.name)) hit.names.push(p.name);
-    } else unique.push({ x: p.x, y: p.y, nums: [i + 1], names: [p.name] });
+      if (!hit.img && img) { hit.img = img; hit.imgPlace = p.name; }
+    } else unique.push({ x: p.x, y: p.y, nums: [i + 1], names: [p.name], img, imgPlace: img ? p.name : undefined });
   });
+  // صورة المكان المصغّرة فوق رقمه: دائرة بإطار ذهبي، وخيط رفيع يصلها بالنقطة
+  const tr = u * 3.6, tGap = u * 2.2;
+  const credits = [...new Map(unique.filter((q) => q.img).map((q) => [q.img!.commons, { ...q.img!, place: q.imgPlace ?? q.names[0] }])).values()];
   const mid = minX + w / 2;
   // مواضع الأسماء: تُزاح عمودياً إن تراكبت مع اسم سابق (تقدير تقريبي لعرض النص)
   const fs = u * 2.1, lh = fs * 1.25;
   const boxes: { x0: number; x1: number; y: number }[] = [];
+  // الصور المصغّرة تحجز مكانها كي لا يقع عليها اسم
+  unique.forEach((q) => { if (q.img) for (let dy = -2; dy <= 0; dy++) boxes.push({ x0: q.x - tr, x1: q.x + tr, y: q.y - tGap - tr + dy * lh * 0.9 }); });
   const labels = unique.map((q) => {
     const right = q.x < mid;
     const lw = q.names.join(" · ").length * fs * 0.5;
@@ -49,13 +64,43 @@ export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["j
         <rect x={minX} y={minY} width={w} height={h} className="pp-map-sea" />
         <use href="/maps/world-land.svg#land" className="pp-map-land" />
         <path d={path} className="pp-map-route" style={{ strokeWidth: u * 0.35, strokeDasharray: `${u * 1.2} ${u * 0.8}` }} />
+        <defs>
+          {unique.map((q, k) => q.img && (
+            <clipPath key={k} id={`pp-thumb-${k}`}><circle cx={q.x} cy={q.y - tGap - tr} r={tr} /></clipPath>
+          ))}
+        </defs>
+        {unique.map((q, k) => q.img && (
+          <g key={`t${k}`} className="pp-map-thumb">
+            <title>{q.names.join(" · ")}</title>
+            <line x1={q.x} y1={q.y - u * 1.4} x2={q.x} y2={q.y - tGap} style={{ strokeWidth: u * 0.3 }} />
+            <circle cx={q.x} cy={q.y - tGap - tr} r={tr + u * 0.45} className="pp-map-thumb-ring" />
+            <image
+              href={commonsImage(q.img.commons, 160)}
+              x={q.x - tr} y={q.y - tGap - tr * 2} width={tr * 2} height={tr * 2}
+              preserveAspectRatio="xMidYMid slice" clipPath={`url(#pp-thumb-${k})`}
+            />
+          </g>
+        ))}
         {unique.map((q, k) => (
           <g key={q.nums.join("-")} className="pp-map-pt">
-            <circle cx={q.x} cy={q.y} r={u * 1.9} className="pp-map-halo" />
-            <circle cx={q.x} cy={q.y} r={u * 1.35} />
-            <text x={q.x} y={q.y} dy="0.36em" style={{ fontSize: u * (q.nums.length > 1 ? 1.05 : 1.6) }}>
-              {q.nums.length > 2 ? `${arabicNumber(q.nums[0])}+` : q.nums.map(arabicNumber).join("،")}
-            </text>
+            {q.nums.length > 1 ? (() => {
+              // نقطة تجمع أكثر من محطة: شارة عريضة مكتوب فيها «١ و٤» بدل فاصلة تُقرأ صفراً
+              const txt = q.nums.length > 3 ? `${arabicNumber(q.nums[0])} … ${arabicNumber(q.nums.at(-1)!)}` : q.nums.map(arabicNumber).join(" و");
+              const pw = u * (1.6 + txt.length * 0.62), ph = u * 2.5;
+              return (
+                <>
+                  <rect x={q.x - pw / 2 - u * 0.5} y={q.y - ph / 2 - u * 0.5} width={pw + u} height={ph + u} rx={ph / 2 + u * 0.5} className="pp-map-halo" />
+                  <rect x={q.x - pw / 2} y={q.y - ph / 2} width={pw} height={ph} rx={ph / 2} />
+                  <text x={q.x} y={q.y} dy="0.36em" style={{ fontSize: u * 1.3 }}>{txt}</text>
+                </>
+              );
+            })() : (
+              <>
+                <circle cx={q.x} cy={q.y} r={u * 1.9} className="pp-map-halo" />
+                <circle cx={q.x} cy={q.y} r={u * 1.35} />
+                <text x={q.x} y={q.y} dy="0.36em" style={{ fontSize: u * 1.6 }}>{arabicNumber(q.nums[0])}</text>
+              </>
+            )}
             {/* اسم المكان بجوار النقطة: يمينها في نصف الخريطة الأيسر، ويسارها في الأيمن */}
             <text
               x={labels[k].x}
@@ -75,13 +120,22 @@ export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["j
             <span className="pp-map-num">{arabicNumber(i + 1)}</span>
             <span>
               <strong>{j.name}</strong>
-              {(j.from || j.to) && <span className="pp-map-years"> {j.from === j.to || !j.to ? j.from : `${j.from}–${j.to}`}م</span>}
+              {(j.from || j.to) && <span className="pp-map-years"> {j.from && j.to && j.from !== j.to ? `${D(j.from)}–${D(j.to)}` : D((j.from ?? j.to)!)}م</span>}
               {j.note && <span className="pp-map-note"> — {j.note}</span>}
             </span>
           </li>
         ))}
       </ol>
-      <figcaption>الخريطة تقريبية، واليابسة من بيانات Natural Earth (ملكية عامة).</figcaption>
+      <figcaption>
+        الخريطة تقريبية، واليابسة من بيانات Natural Earth (ملكية عامة).
+        {!!credits.length && (
+          <> صور الأماكن من ويكيميديا كومنز:{" "}
+            {credits.map((c, i) => (
+              <span key={c.commons}>{i ? "، " : ""}<a href={commonsPage(c.commons)} target="_blank" rel="noopener noreferrer">{c.place}</a> ({c.license}{c.author ? ` — ${c.author}` : ""})</span>
+            ))}.
+          </>
+        )}
+      </figcaption>
     </figure>
   );
 }

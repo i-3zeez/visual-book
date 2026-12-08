@@ -1,22 +1,38 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import "@/app/people.css";
 
 /**
  * زرّ تشغيل مقطوعة بجوار العمل في قائمة الأعمال. مقطوعة واحدة فقط تعمل في الصفحة:
  * تشغيل أي مقطوعة يوقف غيرها. والموسيقى الخلفية تتوقف تلقائياً ما دام تسجيل يعمل
  * وتعود بعده (src/lib/music.ts يراقب أي عنصر صوت آخر في الصفحة).
  */
-export function WorkPlayer({ sources, title, credit, creditHref }: {
+export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
   sources: { src: string; type?: string }[];
+  /** مقدّمة منطوقة تُسمع مرة قبل المقطوعة */
+  intro?: string;
   title: string;
   credit: string;
-  creditHref: string;
+  creditHref?: string;
 }) {
   const ref = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [progress, setProgress] = useState(0);
   const [failed, setFailed] = useState(false);
+  const [duration, setDuration] = useState(0);
+  const [volume, setVolume] = useState(1);
+  const seeking = useRef(false);
+  const lastVol = useRef(1);
+  const introRef = useRef<HTMLAudioElement>(null);
+  const [inIntro, setInIntro] = useState(false);
+  const introDone = useRef(false);
+
+  // مستوى الصوت مشترك بين المقطوعات ومحفوظ في المتصفح
+  useEffect(() => {
+    const v = Number(localStorage.getItem("work-volume") ?? "1");
+    if (Number.isFinite(v)) { setVolume(v); [ref.current, introRef.current].forEach((a) => { if (a) a.volume = v; }); }
+  }, []);
 
   useEffect(() => {
     const a = ref.current;
@@ -26,7 +42,10 @@ export function WorkPlayer({ sources, title, credit, creditHref }: {
       document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { if (o !== a) o.pause(); });
     };
     const onPause = () => setPlaying(false);
-    const onTime = () => setProgress(a.duration ? a.currentTime / a.duration : 0);
+    const onTime = () => { if (!seeking.current) setProgress(a.duration ? a.currentTime / a.duration : 0); };
+    const onMeta = () => setDuration(Number.isFinite(a.duration) ? a.duration : 0);
+    a.addEventListener("loadedmetadata", onMeta);
+    a.addEventListener("durationchange", onMeta);
     const onEnd = () => { setPlaying(false); setProgress(0); };
     a.addEventListener("play", onPlay);
     a.addEventListener("pause", onPause);
@@ -37,15 +56,59 @@ export function WorkPlayer({ sources, title, credit, creditHref }: {
       a.removeEventListener("pause", onPause);
       a.removeEventListener("timeupdate", onTime);
       a.removeEventListener("ended", onEnd);
+      a.removeEventListener("loadedmetadata", onMeta);
+      a.removeEventListener("durationchange", onMeta);
     };
+  }, []);
+
+  // المقدّمة المنطوقة: تُسمع أول مرة، وعند انتهائها تبدأ المقطوعة مباشرة
+  useEffect(() => {
+    const i = introRef.current;
+    if (!i) return;
+    const onEnd = () => { introDone.current = true; setInIntro(false); ref.current?.play().catch(() => setFailed(true)); };
+    const onPlay = () => {
+      setInIntro(true); setPlaying(true);
+      document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { if (o !== i) o.pause(); });
+    };
+    const onPause = () => { if (!i.ended) setPlaying(false); };
+    i.addEventListener("ended", onEnd);
+    i.addEventListener("play", onPlay);
+    i.addEventListener("pause", onPause);
+    return () => { i.removeEventListener("ended", onEnd); i.removeEventListener("play", onPlay); i.removeEventListener("pause", onPause); };
   }, []);
 
   const toggle = () => {
     const a = ref.current;
     if (!a) return;
+    const i = introRef.current;
+    if (i && inIntro) { if (i.paused) i.play().catch(() => setFailed(true)); else i.pause(); return; }
+    if (i && !introDone.current && a.paused && a.currentTime === 0) { i.play().catch(() => { introDone.current = true; a.play().catch(() => setFailed(true)); }); return; }
     if (a.paused) a.play().catch(() => setFailed(true));
     else a.pause();
   };
+
+  // السحب على الشريط: يقدّم ويرجّع. قبل التحميل يبدأ التشغيل من الموضع المختار
+  const seekTo = (p: number) => {
+    const a = ref.current;
+    if (!a) return;
+    const i = introRef.current;
+    if (i && !i.paused) i.pause();
+    introDone.current = true; setInIntro(false);
+    setProgress(p);
+    if (a.duration) a.currentTime = p * a.duration;
+    else {
+      a.addEventListener("loadedmetadata", () => { a.currentTime = p * a.duration; }, { once: true });
+      a.play().catch(() => setFailed(true));
+    }
+  };
+  const changeVolume = (v: number) => {
+    if (v > 0) lastVol.current = v;
+    setVolume(v);
+    localStorage.setItem("work-volume", String(v));
+    document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { o.volume = v; o.muted = v === 0; });
+  };
+  const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  const pct = `${(progress * 100).toFixed(1)}%`;
 
   return (
     <span className="pp-player" data-playing={playing || undefined}>
@@ -56,8 +119,36 @@ export function WorkPlayer({ sources, title, credit, creditHref }: {
           <svg viewBox="0 0 24 24" aria-hidden><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>
         )}
       </button>
-      <span className="pp-player-bar" aria-hidden><span style={{ transform: `scaleX(${progress})` }} /></span>
-      <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز ↗" : credit}</a>
+      <input
+        type="range" className="pp-player-seek" min={0} max={1000} step={1}
+        value={Math.round(progress * 1000)} style={{ "--p": pct } as React.CSSProperties}
+        aria-label={`موضع التشغيل في ${title}`}
+        aria-valuetext={duration ? `${fmt(progress * duration)} من ${fmt(duration)}` : undefined}
+        onPointerDown={() => { seeking.current = true; }}
+        onPointerUp={() => { seeking.current = false; }}
+        onChange={(e) => seekTo(Number(e.target.value) / 1000)}
+        disabled={failed}
+      />
+      <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : "0:00"}</span>
+      <span className="pp-player-vol">
+        <button type="button" className="pp-player-mute" onClick={() => changeVolume(volume ? 0 : lastVol.current)} aria-label={volume ? "كتم الصوت" : "إعادة الصوت"}>
+          <svg viewBox="0 0 24 24" aria-hidden>
+            <path d="M4 9v6h4l5 4V5L8 9H4z" />
+            {volume > 0 && <path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />}
+            {volume > 0.5 && <path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />}
+            {volume === 0 && <path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />}
+          </svg>
+        </button>
+        <input
+          type="range" className="pp-player-volume" min={0} max={100} step={1}
+          value={Math.round(volume * 100)} style={{ "--p": `${Math.round(volume * 100)}%` } as React.CSSProperties}
+          aria-label="مستوى الصوت" onChange={(e) => changeVolume(Number(e.target.value) / 100)}
+        />
+      </span>
+      {creditHref
+        ? <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز ↗" : credit}</a>
+        : <span className="pp-player-credit">{failed ? "تعذّر التشغيل" : credit}</span>}
+      {intro && <audio ref={introRef} preload="none" src={intro} data-work-audio />}
       <audio ref={ref} preload="none" data-work-audio onError={() => setFailed(true)}>
         {sources.map((s) => <source key={s.src} src={s.src} type={s.type} />)}
       </audio>

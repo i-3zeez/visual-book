@@ -1,5 +1,6 @@
 "use client";
 
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -181,7 +182,7 @@ export function TimeAtlas({ people, events, eras, countryNames }: Props) {
                   style={{ insetInlineStart: pos(b), width: `calc(${pos(d)} - ${pos(b)})` }}
                   title={`${p.name} (${fmtLife(p)})`}
                 >
-                  <span className="tline-name">{p.name}</span>
+                  <span className="tline-name">{p.name}<Flag code={p.country} /></span>
                   <span className="tline-life">{fmtLife(p)}{year !== undefined && p.born !== undefined ? ` · عمره ${year - p.born}` : ""}</span>
                 </Link>
               </li>
@@ -203,7 +204,7 @@ export function TimeAtlas({ people, events, eras, countryNames }: Props) {
                 <ul>
                   {g.map((p) => (
                     <li key={p.slug}>
-                      <Link href={p.href}>{p.name}</Link>
+                      <Link href={p.href}>{p.name}</Link><Flag code={p.country} />
                       <span className="life">{fmtLife(p)}</span>
                       <Link className="country" href={`/map?c=${p.country}`}>{countryNames[p.country] ?? p.country}</Link>
                     </li>
@@ -244,7 +245,7 @@ function WhoWasThere({ year, people }: { year: number; people: AtlasPerson[] }) 
     <span className="w">
       عاصره:{" "}
       {alive.map((p, i) => (
-        <span key={p.slug}>{i > 0 && "، "}<Link href={p.href}>{p.name}</Link> {year - p.born! > 0 && <small>({year - p.born!})</small>}</span>
+        <span key={p.slug}>{i > 0 && "، "}<Link href={p.href}>{p.name}</Link><Flag code={p.country} /> {year - p.born! > 0 && <small>({year - p.born!})</small>}</span>
       ))}
     </span>
   );

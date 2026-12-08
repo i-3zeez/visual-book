@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagazineCover } from "@/components/MagazineCover";
 import { articleHref, getIssueArticles, getIssues, issueHref } from "@/lib/magazine";
@@ -26,6 +27,7 @@ export default async function MagazinePage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
+        <LiveFilter placeholder="ابحث في مقالات المجلّة وأعدادها…" label="بحث في المجلّة" />
         {latest ? (
           <section className="mag-latest" aria-label="العدد الجديد">
             <MagazineCover issue={latest} eager />

@@ -1,5 +1,6 @@
 "use client";
 
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -274,7 +275,7 @@ function CountryPeople({ code, name, people, filter }: { code: string; name: str
           <ul>
             {g.people.map((p) => (
               <li key={p.slug}>
-                <Link href={p.href}>{p.name}</Link>
+                <Link href={p.href}>{p.name}</Link><Flag code={p.country} />
                 <span className="life">{fmtLife(p)}</span>
                 {p.tagline && <span className="tagline">{p.tagline}</span>}
               </li>

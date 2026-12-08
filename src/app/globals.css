@@ -1080,16 +1080,20 @@ html, body { overflow-x: clip; }
   --shine-hi: rgba(255, 255, 255, 0.55);
   --shine-lo: rgba(255, 255, 255, 0.14);
   /* الأزرار والأيقونات الصغيرة: كحلي ليلي في الفاتح، أبيض زجاجي في الداكن */
-  --shine-ui-hi: rgba(58, 99, 181, 0.34);
-  --shine-ui-lo: rgba(58, 99, 181, 0.09);
+  /* بريق فاتح في القلب يحفّه كحلي ليلي (نظير الشعاع الذهبي القديم) */
+  --shine-ui-hi: rgba(226, 234, 252, 0.95);
+  --shine-ui-lo: rgba(58, 99, 181, 0.26);
+  /* توهّج كحلي حول العنصر عند التمرير */
+  --glow-ui: 0 0 0 1px rgba(58, 99, 181, 0.28), 0 0 18px -2px rgba(58, 99, 181, 0.45);
   --shine-fill-hi: rgba(255, 255, 255, 0.6);
   --shine-fill-lo: rgba(255, 255, 255, 0.16);
   --shine-dur: 1.25s;
   --shine-ease: cubic-bezier(0.45, 0, 0.25, 1);
 }
 [data-theme="dark"] {
-  --shine-ui-hi: rgba(255, 255, 255, 0.36);
-  --shine-ui-lo: rgba(255, 255, 255, 0.08);
+  --shine-ui-hi: rgba(255, 255, 255, 0.42);
+  --shine-ui-lo: rgba(140, 170, 230, 0.14);
+  --glow-ui: 0 0 0 1px rgba(110, 145, 215, 0.35), 0 0 20px -2px rgba(79, 118, 192, 0.6);
 }
 /* على الأسطح الفاتحة يختفي الأبيض، فيصير الشعاع كحلياً ليلياً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
@@ -1464,4 +1468,18 @@ html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { 
   .mood-card:hover .mood-book-cover::after { height: 26px; }
   .mood-card:hover .mood-art { transform: translateY(-5px); box-shadow: var(--shadow); }
   .mood-card:hover .mood-art::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
+}
+
+/* توهّج كحلي حول الأزرار والأقسام والرقائق عند التمرير، مع شعاع اللمعة */
+@media (hover: hover) and (pointer: fine) {
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .site-nav > a, .nav-trigger,
+      .nav-menu a, .toc a, .player .rate, .segmented button, .subshelf-head a.more, .mood-option,
+      .cmap-index button, .atlas-chips button, .search-scope, .pp-chip, .pp-school-chip, .cmap-zoom button):hover {
+    box-shadow: var(--glow-ui);
+  }
+}
+@media (hover: none) {
+  :is(.btn, .icon-btn, .shelf-nav a, .site-nav > a, .nav-trigger, .mood-option, .cmap-index button, .atlas-chips button):active {
+    box-shadow: var(--glow-ui);
+  }
 }

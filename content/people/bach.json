@@ -37,6 +37,10 @@
     }
   },
   "summary": "المؤلّف الألماني الذي بلغ بالتأليف المتشابك (الكونترابنط) ذروته، ويعدّه الموسيقيون أساس الموسيقى الغربية.",
+  "portrait": {
+    "commons": "Johann Sebastian Bach.png",
+    "alt": "صورة باخ"
+  },
   "bio": {
     "early": [
       "وُلد في آيزناخ لأسرة موسيقيين توارثت المهنة أجيالاً. فقد أمّه ثم أباه قبل العاشرة، فكفله أخوه الأكبر وعلّمه لوحات المفاتيح، ويُروى أنه كان ينسخ نوتات أخيه سرّاً في ضوء القمر."
@@ -59,25 +63,49 @@
       "title": "كونشرتوات براندنبورغ",
       "titleOriginal": "Brandenburgische Konzerte",
       "year": 1721,
-      "kind": "ستة كونشرتوات"
+      "kind": "ستة كونشرتوات",
+      "audio": {
+        "commons": "Bach - Brandenburg Concerto No. 3 - 1. Allegro.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 2.0",
+        "part": "الكونشرتو الثالث، الحركة الأولى"
+      }
     },
     {
       "title": "الكلافير معتدل التصويت",
       "titleOriginal": "Das Wohltemperierte Klavier",
       "year": 1722,
       "kind": "مقدّمات وفوغات للوحة المفاتيح",
-      "note": "الكتاب الأول 1722، والثاني نحو 1742"
+      "note": "الكتاب الأول 1722، والثاني نحو 1742",
+      "audio": {
+        "commons": "JS Bach - Well Tempered Clavier - Prelude in Fugue No.1 in C major.ogg",
+        "performer": "Musopen",
+        "license": "CC0",
+        "part": "المقدّمة والفوغة الأولى"
+      }
     },
     {
       "title": "أجنحة التشيلو المنفرد",
       "date": "نحو 1720",
-      "kind": "ست متتاليات"
+      "kind": "ست متتاليات",
+      "audio": {
+        "commons": "Bach - Cello Suite no. 1 in G major, BWV 1007 - I. Prélude.ogg",
+        "performer": "بابلو كازالس (تشيلو)",
+        "license": "ملكية عامة",
+        "part": "المتتالية الأولى، المقدّمة"
+      }
     },
     {
       "title": "تنويعات غولدبرغ",
       "titleOriginal": "Goldberg-Variationen",
       "year": 1741,
-      "kind": "للهاربسيكورد"
+      "kind": "للهاربسيكورد",
+      "audio": {
+        "commons": "Bach, Goldberg Variations, Aria (Musopen version).ogg",
+        "performer": "Musopen",
+        "license": "CC0",
+        "part": "الآريا"
+      }
     },
     {
       "title": "التقدمة الموسيقية",
@@ -89,7 +117,13 @@
       "title": "فن الفوغة",
       "titleOriginal": "Die Kunst der Fuge",
       "date": "نحو 1742–1750",
-      "kind": "لم يكتمل"
+      "kind": "لم يكتمل",
+      "audio": {
+        "commons": "The Art of Fugue, Contrapunctus I.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "الكونترابنكتوس الأول"
+      }
     }
   ],
   "journeys": [

@@ -36,6 +36,10 @@
     }
   },
   "summary": "عاش واحداً وثلاثين عاماً وترك أكثر من ستمئة أغنية فنية، فجعل القصيدة واللحن نسيجاً واحداً.",
+  "portrait": {
+    "commons": "Franz Schubert by Wilhelm August Rieder 1875 larger version.png",
+    "alt": "صورة شوبرت"
+  },
   "bio": {
     "early": [
       "وُلد في فيينا لأب معلّم مدرسة، فتعلّم الكمان من أبيه والبيانو من أخيه، ثم قُبل في جوقة البلاط ومدرستها الداخلية، وتلقّى دروساً من أنطونيو سالييري."
@@ -58,7 +62,12 @@
       "title": "ملك الجان",
       "titleOriginal": "Erlkönig",
       "year": 1815,
-      "kind": "أغنية على قصيدة غوته"
+      "kind": "أغنية على قصيدة غوته",
+      "audio": {
+        "commons": "Schubert - Erlkönig (Beal, Campbell).flac",
+        "performer": "تسجيل تاريخي",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "خماسي «السمكة الفضية»",
@@ -69,7 +78,13 @@
     {
       "title": "السيمفونية «الناقصة» (الثامنة)",
       "year": 1822,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Schubert Symphony No. 8 'Unfinished' - 1- Allegro moderato in B minor.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "EEF OAL-1",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "رحلة الشتاء",
@@ -80,7 +95,13 @@
     {
       "title": "السيمفونية «الكبرى» (التاسعة)",
       "date": "1825–1826",
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "PDP-CH - London Symphony Orchestra - Bruno Walter - Symphony No. 9 in C major, D 944 - Schubert - 1st Movement, Part 1, Andante - Hmv-db3607-2ea6754.flac",
+        "performer": "أوركسترا لندن السيمفونية، قيادة برونو فالتر (1938)",
+        "license": "ملكية عامة",
+        "part": "بداية الحركة الأولى"
+      }
     }
   ],
   "journeys": [

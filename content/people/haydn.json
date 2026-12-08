@@ -40,6 +40,10 @@
     }
   },
   "summary": "ابن صانع العربات الذي صاغ السيمفونية والرباعي الوتري في شكلهما الكلاسيكي، وكان أستاذاً لبيتهوفن وصديقاً لموتسارت.",
+  "portrait": {
+    "commons": "Joseph Haydn, målning av Thomas Hardy från 1792.jpg",
+    "alt": "صورة هايدن"
+  },
   "bio": {
     "early": [
       "وُلد في قرية روراو النمساوية لأب صانع عربات يحب الغناء. وأُرسل صغيراً إلى فيينا فغنّى في جوقة الأطفال حتى تغيّر صوته، فطُرد وعاش سنوات فقيراً يعلّم ويعزف ويعلّم نفسه التأليف من الكتب."
@@ -62,7 +66,13 @@
       "title": "سيمفونية «المفاجأة» (رقم 94)",
       "titleOriginal": "Symphony No. 94 «Surprise»",
       "year": 1791,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Haydn; Symphony No. 94 \"Surprise\", 2. Andante.ogg",
+        "performer": "أوركسترا بوسطن، قيادة سيرغي كوسيفيتسكي",
+        "license": "ملكية عامة",
+        "part": "الحركة الثانية (المفاجأة)"
+      }
     },
     {
       "title": "سيمفونية «الوداع» (رقم 45)",
@@ -73,7 +83,13 @@
     {
       "title": "سيمفونية «لندن» (رقم 104)",
       "year": 1795,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "The Evergreen Symphony Orchestra - Haydn's Symphony No.104 in D major, Hob.I-104 - I. Adagio-Allegro.ogg",
+        "performer": "أوركسترا إيفرغرين السيمفونية",
+        "license": "CC BY 3.0",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "الرباعيات الوترية المصنّف 76",
@@ -84,7 +100,13 @@
     {
       "title": "كونشرتو البوق",
       "year": 1796,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Real Filharmonía de Galicia - Haydn's Trumpet Concerto in E-flat major, Hob.VIIe-1 - III. Finale allegro.ogg",
+        "performer": "الأوركسترا الفيلهارمونية الملكية في غاليسيا",
+        "license": "CC BY 3.0",
+        "part": "الحركة الأخيرة"
+      }
     }
   ],
   "journeys": [

@@ -36,6 +36,10 @@
     }
   },
   "summary": "الفرنسي الذي حرّر الموسيقى من قواعد المقامات التقليدية، فكتب البحر والقمر والضباب ألواناً صوتية.",
+  "portrait": {
+    "commons": "Claude Debussy by Atelier Nadar.jpg",
+    "alt": "صورة ديبوسي"
+  },
   "bio": {
     "early": [
       "وُلد قرب باريس لأسرة متواضعة، ودخل معهد باريس الموسيقي في العاشرة، فكان طالباً متمرّداً يجرّب تآلفات يرفضها أساتذته. وعمل شاباً عازف بيانو في بيت نادجدا فون ميك راعية تشايكوفسكي."
@@ -58,13 +62,24 @@
       "title": "ضوء القمر",
       "titleOriginal": "Clair de lune",
       "date": "1890 (نُشرت 1905)",
-      "kind": "من «المتتالية البرغماسكية» للبيانو"
+      "kind": "من «المتتالية البرغماسكية» للبيانو",
+      "audio": {
+        "commons": "Clair de lune (Claude Debussy) Suite bergamasque.ogg",
+        "performer": "تسجيل حرّ (بيانو)",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "مقدّمة لعصر إله الغابات",
       "titleOriginal": "Prélude à l'après-midi d'un faune",
       "year": 1894,
-      "kind": "للأوركسترا"
+      "kind": "للأوركسترا",
+      "audio": {
+        "commons": "Columbia-dwx1550ix-c-wlx1289.ogg",
+        "performer": "أوركسترا سترارام السيمفونية، قيادة فالتر سترارام",
+        "license": "ملكية عامة",
+        "part": "الجزء الثاني"
+      }
     },
     {
       "title": "بيلياس وميليزاند",
@@ -75,18 +90,36 @@
       "title": "البحر",
       "titleOriginal": "La Mer",
       "year": 1905,
-      "kind": "ثلاث لوحات سيمفونية"
+      "kind": "ثلاث لوحات سيمفونية",
+      "audio": {
+        "commons": "La mer - I. De l'aube à midi sur la mer - Concert Band - United States Air Force Band.mp3",
+        "performer": "فرقة سلاح الجو الأمريكي (توزيع لفرقة النفخ)",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "ركن الأطفال",
       "titleOriginal": "Children's Corner",
       "year": 1908,
-      "kind": "متتالية بيانو"
+      "kind": "متتالية بيانو",
+      "audio": {
+        "commons": "Claude Debussy - Children's Corner.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "المتتالية كاملة"
+      }
     },
     {
       "title": "المقدّمات",
       "date": "1909–1913",
-      "kind": "24 مقدّمة للبيانو"
+      "kind": "24 مقدّمة للبيانو",
+      "audio": {
+        "commons": "Claude Debussy - Préludes (Livre I) - VIII. La Fille aux cheveux de lin (Marcelle Meyer, 1956).flac",
+        "performer": "مارسيل ماير (1956)",
+        "license": "ملكية عامة",
+        "part": "«الفتاة ذات الشعر الكتّاني»"
+      }
     }
   ],
   "journeys": [

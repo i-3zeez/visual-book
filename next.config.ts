@@ -20,7 +20,8 @@ const csp = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://*.wikimedia.org",
   "font-src 'self' data:",
-  "media-src 'self' blob:",
+  // تسجيلات الأعمال الموسيقية في صفحات الأعلام من ويكيميديا كومنز
+  "media-src 'self' blob: https://upload.wikimedia.org",
   `connect-src 'self'${isDev ? " ws:" : ""}`,
   "frame-src 'none'",
   "worker-src 'self' blob:",

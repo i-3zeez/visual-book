@@ -267,6 +267,10 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-map-pt circle { fill: var(--accent); }
 .pp-map-pt .pp-map-halo { fill: color-mix(in srgb, var(--accent) 22%, transparent); }
 .pp-map-pt text { fill: var(--accent-ink); text-anchor: middle; font-weight: 700; font-family: inherit; }
+/* اسم المكان على الخريطة، بحدّ فاتح يفصله عن اليابسة */
+.pp-map-pt .pp-map-label { direction: rtl; fill: var(--ink); font-weight: 700; paint-order: stroke; stroke: var(--surface); stroke-linejoin: round; }
+.pp-map-pt .pp-map-label-r { text-anchor: end; }   /* في rtl: end = الحافة اليسرى، فيمتدّ النص يمين النقطة */
+.pp-map-pt .pp-map-label-l { text-anchor: start; } /* start = الحافة اليمنى، فيمتدّ النص يسار النقطة */
 .pp-map-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .pp-map-legend li { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem; line-height: 1.7; color: var(--ink-soft); }
 .pp-map-num { display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.85rem; font-weight: 700; }
@@ -308,3 +312,16 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-legend li { display: flex; align-items: center; gap: 0.4rem; }
 .nw-dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--f); }
 .nw-line { width: 1.6rem; height: 2px; background: var(--accent); }
+
+/* مشغّل المقطوعة بجوار العمل */
+.pp-player { flex-basis: 100%; display: flex; align-items: center; gap: 0.7rem; margin-top: 0.35rem; }
+.pp-player-btn { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); display: grid; place-items: center; cursor: pointer; transition: background .2s, color .2s, transform .2s, box-shadow .2s; }
+.pp-player-btn svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
+.pp-player-btn svg path { transform: translateX(-1px); }
+.pp-player-btn:hover, .pp-player[data-playing] .pp-player-btn { background: var(--accent); color: var(--accent-ink); transform: scale(1.08); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
+.pp-player-btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+.pp-player-bar { flex: 0 1 9rem; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.pp-player-bar span { display: block; height: 100%; background: var(--accent); transform-origin: right; transition: transform .25s linear; }
+.pp-player-credit { font-size: 0.82rem; color: var(--muted); border-bottom: 1px dotted transparent; }
+.pp-player-credit:hover { color: var(--accent); border-bottom-color: currentColor; }
+@media (prefers-reduced-motion: reduce) { .pp-player-btn, .pp-player-bar span { transition: none; } }

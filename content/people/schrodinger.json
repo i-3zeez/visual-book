@@ -1,0 +1,153 @@
+{
+  "slug": "schrodinger",
+  "name": "شرودنغر",
+  "fullName": "إرفين شرودنغر",
+  "nameLatin": "Erwin Schrödinger",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فيزيائي"
+  ],
+  "country": "AT",
+  "countries": [
+    "CH",
+    "DE",
+    "IE"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1887,
+    "date": "1887-08-12",
+    "place": {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37
+    }
+  },
+  "died": {
+    "year": 1961,
+    "date": "1961-01-04",
+    "place": {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37
+    }
+  },
+  "summary": "صاحب «معادلة شرودنغر» في ميكانيكا الموجات، ونوبل الفيزياء 1933.",
+  "bio": {
+    "early": [
+      "وُلد في فيينا لأسرة مثقّفة، ودرس الفيزياء في جامعتها."
+    ],
+    "life": [
+      "نشر في زيورخ سنة 1926 معادلته الموجية التي تصف سلوك الإلكترون، فصارت أساس ميكانيكا الكمّ.",
+      "خلف ماكس بلانك في كرسيّه ببرلين سنة 1927، ثم غادر ألمانيا سنة 1933، ونال نوبل في العام نفسه.",
+      "أقام في دبلن (1939–1956) وألقى محاضرات «ما الحياة؟» سنة 1944 التي ألهمت علماء الوراثة."
+    ],
+    "death": [
+      "عاد إلى فيينا، وتوفي فيها سنة 1961."
+    ],
+    "distinction": [
+      "الموجة: الإلكترون موجة احتمال.",
+      "القطّة: تجربة ذهنية شهيرة سنة 1935.",
+      "الحياة: الفيزياء تسأل عن الوراثة."
+    ]
+  },
+  "works": [
+    {
+      "title": "معادلة شرودنغر",
+      "year": 1926,
+      "kind": "فيزياء"
+    },
+    {
+      "title": "ما الحياة؟",
+      "year": 1944,
+      "kind": "كتاب علمي"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37,
+      "from": 1887,
+      "to": 1961,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "زيورخ",
+      "country": "CH",
+      "lat": 47.38,
+      "lon": 8.54,
+      "from": 1921,
+      "to": 1927,
+      "note": "المعادلة الموجية"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1927,
+      "to": 1933,
+      "note": "خلافة بلانك"
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1933,
+      "to": 1936
+    },
+    {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26,
+      "from": 1939,
+      "to": 1956
+    }
+  ],
+  "relations": [
+    {
+      "to": "heisenberg",
+      "type": "rival",
+      "note": "تنافست ميكانيكا الموجات عند شرودنغر وميكانيكا المصفوفات عند هايزنبرغ، ثم أثبت شرودنغر أنهما متكافئتان.",
+      "source": {
+        "name": "Wikipedia — Erwin Schrödinger",
+        "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
+      }
+    },
+    {
+      "to": "einstein",
+      "type": "friend",
+      "note": "تراسل شرودنغر وأينشتاين في الثلاثينيات، ومن رسائلهما خرجت تجربة «القطّة» الذهنية سنة 1935.",
+      "source": {
+        "name": "Wikipedia — Schrödinger's cat",
+        "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat"
+      }
+    },
+    {
+      "to": "max-planck",
+      "type": "met",
+      "note": "خلف شرودنغر ماكس بلانك في كرسيّه بجامعة برلين سنة 1927.",
+      "source": {
+        "name": "Wikipedia — Erwin Schrödinger",
+        "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Erwin Schrödinger"
+    },
+    {
+      "name": "Wikipedia — Erwin Schrödinger",
+      "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger"
+    }
+  ]
+}

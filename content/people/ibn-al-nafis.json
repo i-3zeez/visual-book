@@ -75,6 +75,9 @@
       "note": "بقيت أجزاء منها"
     }
   ],
+  "relations": [
+    {"to": "ibn-sina", "type": "wrote-about", "note": "وصف ابن النفيس الدورة الدموية الصغرى في شرحه لتشريح «القانون» لابن سينا.", "source": {"name": "Wikipedia — Ibn al-Nafis", "url": "https://en.wikipedia.org/wiki/Ibn_al-Nafis"}}
+  ],
   "journeys": [
     {
       "name": "دمشق",
@@ -95,7 +98,6 @@
       "note": "رئيس الأطباء"
     }
   ],
-  "relations": [],
   "sources": [
     {
       "name": "Wikipedia — Ibn al-Nafis",

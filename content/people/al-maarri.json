@@ -38,6 +38,10 @@
     { "title": "رسالة الصاهل والشاحج", "kind": "رسالة أدبية", "note": "على لسان فرس وبغل." },
     { "title": "اللامع العزيزي", "kind": "شرح ديوان المتنبي" }
   ],
+  "relations": [
+    {"to": "zuhayr", "type": "wrote-about", "note": "جعل المعرّي زهيراً من محاوري ابن القارح في «رسالة الغفران» يسأله عن شعره.", "source": {"name": "Wikipedia — Risalat al-Ghufran", "url": "https://en.wikipedia.org/wiki/Risalat_al-Ghufran"}},
+    {"to": "imru-al-qays", "type": "wrote-about", "note": "استحضر المعرّي امرأ القيس في «رسالة الغفران» وناقشه في أبيات معلّقته.", "source": {"name": "Wikipedia — Risalat al-Ghufran", "url": "https://en.wikipedia.org/wiki/Risalat_al-Ghufran"}}
+  ],
   "journeys": [
     { "name": "معرّة النعمان", "country": "SY", "lat": 35.65, "lon": 36.67, "from": 973, "note": "مولده" },
     { "name": "حلب", "country": "SY", "lat": 36.2, "lon": 37.16, "note": "طلب العلم" },

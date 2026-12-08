@@ -1,0 +1,124 @@
+{
+  "slug": "thabit-ibn-qurra",
+  "name": "ثابت بن قرّة",
+  "fullName": "أبو الحسن ثابت بن قرّة الحرّاني",
+  "nameLatin": "Thabit ibn Qurra",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "رياضي",
+    "فلكي",
+    "مترجم",
+    "طبيب"
+  ],
+  "country": "TR",
+  "countries": [
+    "IQ"
+  ],
+  "era": "العصر العباسي",
+  "schools": [
+    "house-of-wisdom"
+  ],
+  "born": {
+    "year": 826,
+    "approx": true,
+    "label": "نحو 211هـ / 826م",
+    "place": {
+      "name": "حرّان",
+      "country": "TR",
+      "lat": 36.86,
+      "lon": 39.03
+    }
+  },
+  "died": {
+    "year": 901,
+    "date": "0901-02-18",
+    "label": "288هـ / 901م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "مترجم ورياضي من حرّان نقل إلى العربية ذخائر اليونان وأضاف إليها في الأعداد والهندسة.",
+  "bio": {
+    "early": [
+      "وُلد في حرّان وكان صيرفياً في سوقها، يتقن السريانية واليونانية والعربية."
+    ],
+    "life": [
+      "لقيه محمد بن موسى بن شاكر فأُعجب بلغته وعلمه وأخذه إلى بغداد، فانضمّ إلى حلقة بني موسى في الترجمة والبحث.",
+      "ترجم ونقّح كتب إقليدس وأرخميدس وأبولونيوس وبطليموس، وكشف قاعدة لتوليد الأعداد المتحابّة، وكتب في الميكانيكا والفلك."
+    ],
+    "death": [
+      "صار من خاصّة الخليفة المعتضد، وتوفي في بغداد سنة 901."
+    ],
+    "distinction": [
+      "الترجمة: تنقيحه لأصول إقليدس صار النسخة العربية المعتمدة.",
+      "الأعداد: قاعدة ثابت للأعداد المتحابّة.",
+      "الميكانيكا: كتاب القرسطون في الميزان."
+    ]
+  },
+  "works": [
+    {
+      "title": "تنقيح ترجمة أصول إقليدس",
+      "kind": "ترجمة"
+    },
+    {
+      "title": "كتاب في القرسطون",
+      "kind": "ميكانيكا"
+    },
+    {
+      "title": "رسالة في الأعداد المتحابّة",
+      "kind": "نظرية أعداد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "حرّان",
+      "country": "TR",
+      "lat": 36.86,
+      "lon": 39.03,
+      "from": 826,
+      "note": "مولده"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 901,
+      "note": "حلقة بني موسى وبلاط المعتضد"
+    }
+  ],
+  "relations": [
+    {
+      "to": "euclid",
+      "type": "translated",
+      "note": "نقّح ثابت ترجمة «الأصول» لإقليدس فصارت أوثق نسخها العربية.",
+      "source": {
+        "name": "Wikipedia — Thabit ibn Qurra",
+        "url": "https://en.wikipedia.org/wiki/Thabit_ibn_Qurra"
+      }
+    },
+    {
+      "to": "archimedes",
+      "type": "translated",
+      "note": "نقل ثابت إلى العربية رسائل لأرخميدس بقي بعضها بالعربية وحدها.",
+      "source": {
+        "name": "Wikipedia — Thabit ibn Qurra",
+        "url": "https://en.wikipedia.org/wiki/Thabit_ibn_Qurra"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Thabit ibn Qurra"
+    },
+    {
+      "name": "Wikipedia — Thabit ibn Qurra",
+      "url": "https://en.wikipedia.org/wiki/Thabit_ibn_Qurra"
+    }
+  ]
+}

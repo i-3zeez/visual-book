@@ -1,0 +1,138 @@
+{
+  "slug": "plato",
+  "name": "أفلاطون",
+  "nameLatin": "Plato",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "GR",
+  "countries": [
+    "IT"
+  ],
+  "era": "اليونان القديمة",
+  "schools": [
+    "greek-philosophy"
+  ],
+  "born": {
+    "year": -428,
+    "approx": true,
+    "label": "نحو 428 ق.م",
+    "place": {
+      "name": "أثينا",
+      "country": "GR",
+      "lat": 37.98,
+      "lon": 23.73
+    }
+  },
+  "died": {
+    "year": -348,
+    "approx": true,
+    "label": "نحو 348 ق.م",
+    "place": {
+      "name": "أثينا",
+      "country": "GR",
+      "lat": 37.98,
+      "lon": 23.73
+    }
+  },
+  "summary": "تلميذ سقراط ومؤسّس الأكاديمية، كتب الفلسفة حواراً وطرح نظرية المُثُل و«الجمهورية».",
+  "bio": {
+    "early": [
+      "وُلد في أثينا لأسرة أرستقراطية، وكان يطمح إلى السياسة، ثم لزم سقراط فغيّر إعدامُ أستاذه مسار حياته."
+    ],
+    "life": [
+      "سافر بعد موت سقراط، وزار صقلية ثلاث مرات محاولاً عبثاً إصلاح الحكم في سرقوسة.",
+      "أسّس في أثينا نحو سنة 387 ق.م الأكاديمية، أوّل مدرسة فلسفية دائمة، وكتب محاورات تناقش العدل والمعرفة والحب والدولة."
+    ],
+    "death": [
+      "توفي في أثينا نحو سنة 348 ق.م."
+    ],
+    "distinction": [
+      "الحوار: فلسفة مكتوبة في صورة أدبية.",
+      "المُثُل: عالم الحقائق الثابتة وراء المحسوس.",
+      "الأكاديمية: أنموذج المؤسسة التعليمية."
+    ]
+  },
+  "works": [
+    {
+      "title": "الجمهورية",
+      "titleOriginal": "Πολιτεία",
+      "kind": "محاورة"
+    },
+    {
+      "title": "الدفاع",
+      "kind": "محاورة"
+    },
+    {
+      "title": "فيدون",
+      "kind": "محاورة"
+    },
+    {
+      "title": "المأدبة",
+      "kind": "محاورة"
+    },
+    {
+      "title": "القوانين",
+      "kind": "محاورة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أثينا",
+      "country": "GR",
+      "lat": 37.98,
+      "lon": 23.73,
+      "from": -428,
+      "note": "مولده والأكاديمية"
+    },
+    {
+      "name": "سرقوسة",
+      "country": "IT",
+      "lat": 37.08,
+      "lon": 15.29,
+      "from": -388,
+      "to": -361,
+      "note": "رحلاته إلى صقلية"
+    },
+    {
+      "name": "أثينا",
+      "country": "GR",
+      "lat": 37.98,
+      "lon": 23.73,
+      "to": -348,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "aristotle",
+      "type": "taught",
+      "note": "درس أرسطو في أكاديمية أفلاطون نحو عشرين عاماً.",
+      "source": {
+        "name": "Wikipedia — Aristotle",
+        "url": "https://en.wikipedia.org/wiki/Aristotle"
+      }
+    },
+    {
+      "to": "homer",
+      "type": "wrote-about",
+      "note": "ناقش أفلاطون شعر هوميروس في «الجمهورية» وانتقد أثره في التربية.",
+      "source": {
+        "name": "Wikipedia — Plato",
+        "url": "https://en.wikipedia.org/wiki/Plato"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Plato"
+    },
+    {
+      "name": "Wikipedia — Plato",
+      "url": "https://en.wikipedia.org/wiki/Plato"
+    }
+  ]
+}

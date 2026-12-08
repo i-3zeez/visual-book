@@ -36,6 +36,9 @@
     { "title": "الأخلاق والسير في مداواة النفوس", "kind": "أخلاق وتأمّلات" },
     { "title": "التقريب لحدّ المنطق", "kind": "منطق" }
   ],
+  "relations": [
+    {"to": "al-zahrawi", "type": "wrote-about", "note": "ذكر ابن حزم الزهراوي بين كبار أطباء الأندلس في رسالته في فضل الأندلس.", "source": {"name": "Wikipedia — Al-Zahrawi", "url": "https://en.wikipedia.org/wiki/Al-Zahrawi"}}
+  ],
   "journeys": [
     { "name": "قرطبة", "country": "ES", "lat": 37.88, "lon": -4.78, "from": 994, "to": 1013, "note": "مولده ونشأته في القصر" },
     { "name": "المريّة", "country": "ES", "lat": 36.84, "lon": -2.46, "from": 1013, "to": 1016, "note": "بعد الفتنة" },

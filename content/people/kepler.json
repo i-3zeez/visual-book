@@ -1,0 +1,167 @@
+{
+  "slug": "kepler",
+  "name": "كبلر",
+  "fullName": "يوهانس كبلر",
+  "nameLatin": "Johannes Kepler",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فلكي",
+    "رياضي"
+  ],
+  "country": "DE",
+  "countries": [
+    "AT",
+    "CZ"
+  ],
+  "era": "الثورة العلمية",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1571,
+    "date": "1571-12-27",
+    "place": {
+      "name": "فايل دير شتات",
+      "country": "DE",
+      "lat": 48.75,
+      "lon": 8.87
+    }
+  },
+  "died": {
+    "year": 1630,
+    "date": "1630-11-15",
+    "place": {
+      "name": "ريغنسبورغ",
+      "country": "DE",
+      "lat": 49.01,
+      "lon": 12.1
+    }
+  },
+  "summary": "مكتشف قوانين حركة الكواكب الثلاثة، وأول من بيّن أن مداراتها إهليلجية.",
+  "bio": {
+    "early": [
+      "وُلد في فايل دير شتات بجنوب ألمانيا، وأصيب في طفولته بالجدري فضعف بصره، ودرس في جامعة توبنغن حيث عرف نظام كوبرنيكوس."
+    ],
+    "life": [
+      "درّس الرياضيات في غراتس، ثم انتقل إلى براغ سنة 1600 للعمل مع الفلكي تيكو براهي، وورث بعد موته أرصاده الدقيقة ومنصب رياضي الإمبراطور.",
+      "حلّل أرصاد المريخ سنوات حتى استنتج أن المدار إهليلجي، ونشر قانونيه الأوّلين سنة 1609 والثالث سنة 1619، وكتب في البصريات وشرح عمل العين."
+    ],
+    "death": [
+      "توفي في ريغنسبورغ في نوفمبر 1630 وهو في سفر لتحصيل رواتبه المتأخّرة."
+    ],
+    "distinction": [
+      "القوانين: ثلاثة قوانين صارت أساس الميكانيكا السماوية.",
+      "الصبر: حسابات يدوية سنوات طويلة.",
+      "البصريات: شرح الصورة على الشبكية."
+    ]
+  },
+  "works": [
+    {
+      "title": "سرّ الكون",
+      "titleOriginal": "Mysterium Cosmographicum",
+      "year": 1596,
+      "kind": "فلك"
+    },
+    {
+      "title": "الفلك الجديد",
+      "titleOriginal": "Astronomia nova",
+      "year": 1609,
+      "kind": "فلك"
+    },
+    {
+      "title": "تناغم العالم",
+      "titleOriginal": "Harmonices Mundi",
+      "year": 1619,
+      "kind": "فلك"
+    },
+    {
+      "title": "الجداول الرودولفية",
+      "year": 1627,
+      "kind": "جداول فلكية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فايل دير شتات",
+      "country": "DE",
+      "lat": 48.75,
+      "lon": 8.87,
+      "from": 1571,
+      "note": "مولده"
+    },
+    {
+      "name": "توبنغن",
+      "country": "DE",
+      "lat": 48.52,
+      "lon": 9.06,
+      "from": 1589,
+      "to": 1594,
+      "note": "دراسته"
+    },
+    {
+      "name": "غراتس",
+      "country": "AT",
+      "lat": 47.07,
+      "lon": 15.44,
+      "from": 1594,
+      "to": 1600,
+      "note": "مدرّس رياضيات"
+    },
+    {
+      "name": "براغ",
+      "country": "CZ",
+      "lat": 50.08,
+      "lon": 14.44,
+      "from": 1600,
+      "to": 1612,
+      "note": "مع تيكو براهي"
+    },
+    {
+      "name": "لينتس",
+      "country": "AT",
+      "lat": 48.31,
+      "lon": 14.29,
+      "from": 1612,
+      "to": 1626
+    },
+    {
+      "name": "ريغنسبورغ",
+      "country": "DE",
+      "lat": 49.01,
+      "lon": 12.1,
+      "to": 1630,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "galileo",
+      "type": "met",
+      "note": "تراسل كبلر وغاليليو، وأيّد كبلر اكتشافات غاليليو بالمقراب في رسالة منشورة سنة 1610.",
+      "source": {
+        "name": "Wikipedia — Johannes Kepler",
+        "url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+      }
+    },
+    {
+      "to": "newton",
+      "type": "influenced",
+      "note": "استنتج نيوتن قانون الجاذبية من قوانين كبلر في حركة الكواكب.",
+      "source": {
+        "name": "Wikipedia — Kepler's laws of planetary motion",
+        "url": "https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Johannes Kepler"
+    },
+    {
+      "name": "Wikipedia — Johannes Kepler",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    }
+  ]
+}

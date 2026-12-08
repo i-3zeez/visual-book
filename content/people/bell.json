@@ -76,6 +76,9 @@
       "kind": "رئيس الجمعية وراعي المجلة"
     }
   ],
+  "relations": [
+    {"to": "edison", "type": "rival", "note": "تنافس بل وإديسون على تحسين الهاتف ثم الفونوغراف، فطوّر مختبر بل «الغرافوفون» منافساً لفونوغراف إديسون.", "source": {"name": "Wikipedia — Graphophone", "url": "https://en.wikipedia.org/wiki/Graphophone"}}
+  ],
   "journeys": [
     {
       "name": "إدنبرة",

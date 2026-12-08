@@ -38,6 +38,7 @@
     { "title": "الصيدنة في الطب", "kind": "صيدلة" }
   ],
   "relations": [
+    {"to": "al-razi", "type": "wrote-about", "note": "وضع البيروني فهرساً لكتب أبي بكر الرازي، وهو من أهم مصادر سيرته.", "source": {"name": "Wikipedia — Abu Bakr al-Razi", "url": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi"}},
     {
       "to": "ibn-sina",
       "type": "met",

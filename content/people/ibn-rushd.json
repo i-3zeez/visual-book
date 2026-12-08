@@ -37,6 +37,9 @@
     { "title": "فصل المقال", "kind": "فلسفة" },
     { "title": "الشروح الكبرى على أرسطو", "kind": "شروح فلسفية" }
   ],
+  "relations": [
+    {"to": "al-ghazali", "type": "wrote-about", "note": "ردّ ابن رشد على «تهافت الفلاسفة» للغزالي بكتابه «تهافت التهافت».", "source": {"name": "Wikipedia — The Incoherence of the Incoherence", "url": "https://en.wikipedia.org/wiki/The_Incoherence_of_the_Incoherence"}}
+  ],
   "journeys": [
     { "name": "قرطبة", "country": "ES", "lat": 37.88, "lon": -4.78, "from": 1126, "to": 1153, "note": "مولده ودراسته" },
     { "name": "مراكش", "country": "MA", "lat": 31.63, "lon": -8.0, "from": 1153, "to": 1169, "note": "لقاء الخليفة" },

@@ -1,0 +1,101 @@
+{
+  "slug": "antara",
+  "name": "عنترة بن شدّاد",
+  "fullName": "عنترة بن شدّاد العبسي",
+  "nameLatin": "Antarah ibn Shaddad",
+  "epithet": "أبو الفوارس",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "فارس"
+  ],
+  "country": "SA",
+  "era": "العصر الجاهلي",
+  "schools": [
+    "jahili-poetry"
+  ],
+  "born": {
+    "year": 525,
+    "approx": true,
+    "label": "نحو 525م",
+    "place": {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0
+    }
+  },
+  "died": {
+    "year": 608,
+    "approx": true,
+    "label": "نحو 608م",
+    "place": {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0
+    }
+  },
+  "summary": "الفارس الشاعر الذي انتزع حرّيته بسيفه، وصار بطل السيرة الشعبية العربية.",
+  "bio": {
+    "early": [
+      "وُلد في نجد لأب من سادة عبس وأمّ حبشية اسمها زبيبة، فعدّه أبوه عبداً يرعى الإبل لسواد لونه."
+    ],
+    "life": [
+      "أغار قوم على عبس فقال له أبوه: كُرّ يا عنترة، فقال: العبد لا يحسن الكرّ، فقال: كُرّ وأنت حرّ، فاعترف به ابناً بعد بلائه.",
+      "شارك في حرب داحس والغبراء، وأحبّ ابنة عمّه عبلة وتغنّى بها، ومعلّقته «هل غادر الشعراء من متردَّم» من عيون الشعر الجاهلي."
+    ],
+    "death": [
+      "تختلف الروايات في موته، والأشهر أنه قُتل في غارة وقد شاخ نحو سنة 608."
+    ],
+    "distinction": [
+      "الفروسية: شعر يمزج الشجاعة بالنبل والعفّة.",
+      "الحرية: قصته رمز لانتزاع الكرامة.",
+      "السيرة: «سيرة عنترة» من أطول السير الشعبية العربية."
+    ]
+  },
+  "works": [
+    {
+      "title": "المعلّقة",
+      "kind": "قصيدة",
+      "note": "مطلعها: هل غادر الشعراء من متردَّم"
+    },
+    {
+      "title": "ديوان عنترة",
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0,
+      "from": 525,
+      "to": 608,
+      "note": "ديار عبس"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rimsky-korsakov",
+      "type": "inspired",
+      "note": "ألّف ريمسكي-كورساكوف سمفونيته الثانية «عنتر» مستوحاة من حكاية عنترة.",
+      "source": {
+        "name": "Wikipedia — Antar (Rimsky-Korsakov)",
+        "url": "https://en.wikipedia.org/wiki/Antar_(Rimsky-Korsakov)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Antarah ibn Shaddad"
+    },
+    {
+      "name": "Wikipedia — Antarah ibn Shaddad",
+      "url": "https://en.wikipedia.org/wiki/Antarah_ibn_Shaddad"
+    }
+  ]
+}

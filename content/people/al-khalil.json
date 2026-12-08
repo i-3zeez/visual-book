@@ -1,0 +1,112 @@
+{
+  "slug": "al-khalil",
+  "name": "الخليل بن أحمد",
+  "fullName": "أبو عبد الرحمن الخليل بن أحمد الفراهيدي",
+  "nameLatin": "al-Khalil ibn Ahmad al-Farahidi",
+  "epithet": "واضع علم العروض",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "لغوي",
+    "نحوي",
+    "عروضي"
+  ],
+  "country": "OM",
+  "countries": [
+    "IQ"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 718,
+    "approx": true,
+    "label": "100هـ / 718م",
+    "place": {
+      "name": "عُمان",
+      "country": "OM",
+      "lat": 23.6,
+      "lon": 58.4
+    }
+  },
+  "died": {
+    "year": 786,
+    "approx": true,
+    "label": "نحو 170هـ / 786م",
+    "place": {
+      "name": "البصرة",
+      "country": "IQ",
+      "lat": 30.51,
+      "lon": 47.81
+    }
+  },
+  "summary": "عبقري اللغة الذي اكتشف أوزان الشعر العربي وألّف أول معجم عربي.",
+  "bio": {
+    "early": [
+      "وُلد في عُمان من قبيلة الأزد، ونشأ في البصرة وتعلّم على أبي عمرو بن العلاء."
+    ],
+    "life": [
+      "عاش زاهداً في خُصّ بالبصرة يعلّم، ويُروى أنه استنبط العروض حين سمع طرق المطارق في سوق الصفّارين، فحصر أوزان الشعر في خمسة عشر بحراً.",
+      "وضع «كتاب العين» أول معجم عربي، رتّبه بحسب مخارج الحروف، وابتكر علامات الشكل التي نكتب بها الحركات اليوم."
+    ],
+    "death": [
+      "توفي في البصرة نحو سنة 786، ويُروى أنه اصطدم بسارية المسجد وهو مستغرق في التفكير."
+    ],
+    "distinction": [
+      "العروض: بحور الشعر الخمسة عشر ودوائرها.",
+      "المعجم: أول معجم يحصي كلام العرب.",
+      "الشكل: الفتحة والضمّة والكسرة بصورتها الحالية."
+    ]
+  },
+  "works": [
+    {
+      "title": "كتاب العين",
+      "kind": "معجم"
+    },
+    {
+      "title": "علم العروض",
+      "kind": "أوزان الشعر"
+    },
+    {
+      "title": "علامات الشكل",
+      "kind": "ابتكار في الكتابة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "عُمان",
+      "country": "OM",
+      "lat": 23.6,
+      "lon": 58.4,
+      "from": 718,
+      "note": "مولده"
+    },
+    {
+      "name": "البصرة",
+      "country": "IQ",
+      "lat": 30.51,
+      "lon": 47.81,
+      "to": 786,
+      "note": "حياته وتعليمه"
+    }
+  ],
+  "relations": [
+    {
+      "to": "sibawayh",
+      "type": "taught",
+      "note": "كان سيبويه أنجب تلاميذ الخليل، وأكثر «الكتاب» منقول عن أستاذه.",
+      "source": {
+        "name": "Wikipedia — Sibawayh",
+        "url": "https://en.wikipedia.org/wiki/Sibawayh"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Khalil ibn Ahmad al-Farahidi"
+    },
+    {
+      "name": "Wikipedia — Al-Khalil ibn Ahmad al-Farahidi",
+      "url": "https://en.wikipedia.org/wiki/Al-Khalil_ibn_Ahmad_al-Farahidi"
+    }
+  ]
+}

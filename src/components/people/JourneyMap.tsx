@@ -1,5 +1,6 @@
 import type { Person } from "@/lib/people-types";
 import { arabicNumber } from "@/lib/text";
+import { toArabicDigits } from "@/lib/digits";
 import { commonsImage, commonsPage } from "@/lib/art";
 import PLACES from "../../../content/places.json";
 
@@ -11,7 +12,8 @@ const placeImage = (name: string, country?: string) => (PLACES as Record<string,
  * خريطة الرحلات: يابسة العالم (Natural Earth، ملكية عامة) بإسقاط متساوي المسافات،
  * مقصوصة على مكان الرحلات، وفوقها خط الرحلة ونقاط مرقّمة. بلا خرائط خارجية.
  */
-export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["journeys"]>; name: string }) {
+export function JourneyMap({ journeys, name, arabDigits }: { journeys: NonNullable<Person["journeys"]>; name: string; arabDigits?: boolean }) {
+  const D = (v: string | number) => (arabDigits ? toArabicDigits(String(v)) : String(v));
   const pts = journeys.filter((j) => j.lat != null && j.lon != null).map((j) => ({ ...j, x: j.lon! + 180, y: 90 - j.lat! }));
   if (!pts.length) return null;
   const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
@@ -118,7 +120,7 @@ export function JourneyMap({ journeys, name }: { journeys: NonNullable<Person["j
             <span className="pp-map-num">{arabicNumber(i + 1)}</span>
             <span>
               <strong>{j.name}</strong>
-              {(j.from || j.to) && <span className="pp-map-years"> {j.from && j.to && j.from !== j.to ? `${j.from}–${j.to}` : (j.from ?? j.to)}م</span>}
+              {(j.from || j.to) && <span className="pp-map-years"> {j.from && j.to && j.from !== j.to ? `${D(j.from)}–${D(j.to)}` : D((j.from ?? j.to)!)}م</span>}
               {j.note && <span className="pp-map-note"> — {j.note}</span>}
             </span>
           </li>

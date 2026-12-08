@@ -1,0 +1,137 @@
+{
+ "mode": "match",
+ "target": 1300,
+ "max": 1750,
+ "from": 0,
+ "skip": {},
+ "chapterTitles": {},
+ "existingChapter": {},
+ "defaultKind": "desert",
+ "scenes": {
+  "0": [
+   {
+    "title": "الصبا في البادية",
+    "kind": "desert",
+    "mood": "طموح",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "فتى من الكوفة على ناقته في بادية السماوة، والنجوم فوق الكثبان.",
+    "prompt": "Young Arab poet on a camel in the Samawa desert under stars, 10th century"
+   },
+   {
+    "anchor": "وقد وشى به قوم إلى السلطان",
+    "title": "السجن",
+    "kind": "room",
+    "mood": "مرارة",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "الشاعر الشاب في سجن حمص يكتب قصيدته إلى الوالي.",
+    "prompt": "Young poet in a stone prison cell writing a poem on a scrap, shaft of light"
+   },
+   {
+    "anchor": "يمدح شجاع بن محمد",
+    "title": "مجالس الشام",
+    "kind": "court",
+    "mood": "فخر",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "مجلس أمير في الشام والشاعر واقف ينشد مدحه.",
+    "prompt": "Levantine emir's majlis, poet standing reciting before seated nobles, carpets and lamps"
+   }
+  ],
+  "1": [
+   {
+    "title": "بلاط سيف الدولة",
+    "kind": "palace",
+    "mood": "مجد",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "قصر سيف الدولة في حلب، والشاعر ينشد بين يدي الأمير.",
+    "prompt": "Hamdanid court at Aleppo, poet reciting before Sayf al-Dawla, banners and arches"
+   },
+   {
+    "anchor": "عند نزوله انطاكية",
+    "title": "ميادين الروم",
+    "kind": "field",
+    "mood": "بطولة",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "فرسان سيف الدولة يعبرون الدروب إلى بلاد الروم.",
+    "prompt": "Hamdanid cavalry crossing mountain passes toward Byzantine lands, dust and banners"
+   },
+   {
+    "anchor": "وا حر قلباه",
+    "title": "واحرّ قلباه",
+    "kind": "court",
+    "mood": "عتاب",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "الشاعر في مجلس الأمير يعاتبه، والحسّاد في الصفوف.",
+    "prompt": "Poet reproaching the emir in a crowded court, envious courtiers watching"
+   }
+  ],
+  "2": [
+   {
+    "title": "في مصر",
+    "kind": "river",
+    "mood": "غربة",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "النيل عند الفسطاط، والشاعر على شرفة يتأمّل المراكب.",
+    "prompt": "The Nile at Fustat with sailboats, a poet on a terrace at dusk"
+   },
+   {
+    "anchor": "عيد بأية حال",
+    "title": "عيد بأية حال",
+    "kind": "night",
+    "mood": "سخط",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "ليلة عيد في مصر والشاعر وحيد يكتب ساخطاً.",
+    "prompt": "Lonely poet writing by candle on a festival night in Egypt, lanterns in distance"
+   }
+  ],
+  "3": [
+   {
+    "title": "الرحيل إلى العراق",
+    "kind": "desert",
+    "mood": "حرية",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "ركب الشاعر يقطع الصحراء من مصر إلى الكوفة.",
+    "prompt": "Caravan crossing the desert from Egypt to Kufa, moonlight"
+   },
+   {
+    "anchor": "مغاني الشعب",
+    "title": "شعب بوّان",
+    "kind": "garden",
+    "mood": "دهشة",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "شعب بوّان في فارس بأشجاره ومياهه، والشاعر وفرسه يعبران.",
+    "prompt": "The lush valley of Shi'b Bawwan in Persia, trees and streams, rider and horse"
+   },
+   {
+    "anchor": "عضد الدولة",
+    "title": "عند عضد الدولة",
+    "kind": "palace",
+    "mood": "وداع",
+    "characters": [
+     "mutanabbi"
+    ],
+    "description": "بلاط عضد الدولة في شيراز، وقصيدة الوداع الأخيرة.",
+    "prompt": "Buyid court at Shiraz, poet's farewell recitation, Persian garden arches"
+   }
+  ]
+ }
+}

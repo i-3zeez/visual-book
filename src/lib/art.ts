@@ -2,6 +2,7 @@ import "server-only";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
+import type { MoodId } from "./moods";
 
 /**
  * رفّ الرسم: لوحات عالمية من الملكية العامة، ملف JSON لكل لوحة في content/art/<slug>.json.
@@ -32,6 +33,8 @@ export interface Artwork {
   details?: { title: string; text: string }[];
   artistNote?: string;
   tags?: string[];
+  /** المزاج الثقافي للّوحة (src/lib/moods.ts) */
+  moods?: MoodId[];
 }
 
 export type ArtworkSummary = Pick<Artwork, "slug" | "title" | "artist" | "date" | "year" | "image" | "summary" | "location" | "movement">;

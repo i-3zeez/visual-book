@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { AdminPanel } from "@/components/AdminPanel";
+import { getAllBooks } from "@/lib/books";
 import "@/app/visitors.css";
 
 export const metadata: Metadata = {
@@ -8,17 +9,18 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-export default function AdminPage() {
+export default async function AdminPage() {
+  const books = Object.fromEntries((await getAllBooks()).map((b) => [b.slug, b.title]));
   return (
     <>
       <SiteHeader />
       <main className="container vs-page">
         <section className="hero">
           <h1>مراجعة المشاركات</h1>
-          <p>خواطر الزوّار وقصائدهم ورسماتهم لا تظهر في الموقع حتى تعتمدها من هنا.</p>
+          <p>خواطر الزوّار وقصائدهم ورسماتهم ومراجعاتهم للكتب لا تظهر في الموقع حتى تعتمدها من هنا.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <AdminPanel />
+        <AdminPanel books={books} />
       </main>
       <SiteFooter />
     </>

@@ -1,5 +1,7 @@
 /** أنواع مشاركات الزوّار (مشتركة بين الخادم والمتصفّح) */
 
+import type { MoodId } from "./moods";
+
 export type SubmissionKind = "reflection" | "art" | "poem";
 /** كل ما يمرّ على لوحة المراجعة: مشاركات الرفوف + مراجعات الكتب */
 export type EntryKind = SubmissionKind | "review";
@@ -23,6 +25,8 @@ export interface Submission {
   occasion?: string;
   date?: string;
   image?: { type: string; width: number; height: number; bytes: number };
+  /** المزاج الثقافي: يختاره صاحب العمل عند الإرسال، ويعدّله المراجع في /admin */
+  moods?: MoodId[];
   /** مراجعة الكتاب: معرّف الكتاب (slug) والتقييم من ١ إلى ٥ */
   book?: string;
   rating?: number;
@@ -42,6 +46,7 @@ export interface PublicSubmission {
   occasion?: string;
   date?: string;
   image?: Submission["image"];
+  moods?: MoodId[];
   book?: string;
   rating?: number;
 }

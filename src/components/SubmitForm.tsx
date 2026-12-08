@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { LIMITS, type SubmissionKind } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 import { Poem } from "./Poem";
+import { MoodChips } from "./MoodChips";
 
 const STYLES = [
   "قلم رصاص", "فحم", "حبر", "ألوان مائية", "ألوان زيتية", "أكريليك", "ألوان خشبية", "باستيل",
@@ -257,6 +258,14 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
           </label>
         </fieldset>
       )}
+
+      <fieldset className="vs-optional">
+        <legend>مزاج {isArt ? "الرسمة" : isPoem ? "القصيدة" : "الخاطرة"} <i>اختياري، حتى ثلاثة</i></legend>
+        <small className="vs-hint">
+          بأيّ شعور يُقرأ عملك؟ يقترحه مَرقوم على من يختار هذا الشعور في «بمَ تشعر اليوم؟».
+        </small>
+        <MoodChips name="moods" />
+      </fieldset>
 
       <label className="vs-consent">
         <input type="checkbox" name="consent" value="yes" required />

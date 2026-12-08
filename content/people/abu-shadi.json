@@ -1,0 +1,128 @@
+{
+  "slug": "abu-shadi",
+  "name": "أحمد زكي أبو شادي",
+  "fullName": "أحمد زكي أبو شادي",
+  "nameLatin": "Ahmed Zaki Abu Shadi",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "طبيب",
+    "ناشر"
+  ],
+  "country": "EG",
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1892,
+    "date": "1892-02-09",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "died": {
+    "year": 1955,
+    "date": "1955-04-12",
+    "place": {
+      "name": "واشنطن",
+      "country": "US",
+      "lat": 38.9,
+      "lon": -77.04
+    }
+  },
+  "summary": "مؤسّس جماعة «أبولو» ومجلتها سنة 1932، التي جمعت شعراء الرومانسية العربية.",
+  "bio": {
+    "early": [
+      "وُلد في القاهرة لأب محامٍ أديب، ودرس الطب ثم سافر إلى إنجلترا سنة 1912 فتخصّص في الجراثيم وتربية النحل."
+    ],
+    "life": [
+      "عاد إلى مصر سنة 1922، وجمع بين الطب والشعر والنشر، وأسّس جمعيات علمية للنحل.",
+      "أسّس جماعة «أبولو» ومجلتها سنة 1932، وانتُخب أحمد شوقي رئيساً لها، وضمّت إبراهيم ناجي والشابّي وغيرهما."
+    ],
+    "death": [
+      "هاجر إلى أمريكا سنة 1946 وعمل في الإذاعة، وتوفي في واشنطن سنة 1955."
+    ],
+    "distinction": [
+      "الجماعة: منبر للشعر الجديد.",
+      "التنوّع: طبيب وعالم نحل وشاعر.",
+      "الانفتاح: الشعر الحرّ والمرسل مبكراً."
+    ]
+  },
+  "works": [
+    {
+      "title": "مجلة أبولو",
+      "year": 1932,
+      "kind": "مجلة"
+    },
+    {
+      "title": "الشفق الباكي",
+      "year": 1926,
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1892,
+      "to": 1946,
+      "note": "مولده وأبولو"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1912,
+      "to": 1922,
+      "note": "الدراسة"
+    },
+    {
+      "name": "واشنطن",
+      "country": "US",
+      "lat": 38.9,
+      "lon": -77.04,
+      "from": 1946,
+      "to": 1955,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ahmed-shawqi",
+      "type": "collaborated",
+      "note": "انتُخب شوقي أول رئيس لجماعة أبولو التي أسّسها أبو شادي سنة 1932.",
+      "source": {
+        "name": "Wikipedia — Apollo Society",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Society"
+      }
+    },
+    {
+      "to": "ibrahim-naji",
+      "type": "collaborated",
+      "note": "كان إبراهيم ناجي من أعضاء جماعة أبولو البارزين ووكيلها.",
+      "source": {
+        "name": "Wikipedia — Apollo Society",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Society"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ahmed Zaki Abu Shadi"
+    },
+    {
+      "name": "Wikipedia — Ahmad Zaki Abu Shadi",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_Zaki_Abu_Shadi"
+    }
+  ]
+}

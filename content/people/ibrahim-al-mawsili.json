@@ -1,0 +1,113 @@
+{
+  "slug": "ibrahim-al-mawsili",
+  "name": "إبراهيم الموصلي",
+  "fullName": "أبو إسحاق إبراهيم بن ماهان الموصلي",
+  "nameLatin": "Ibrahim al-Mawsili",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مغنٍّ",
+    "ملحّن",
+    "عازف عود"
+  ],
+  "country": "IQ",
+  "era": "العصر العباسي",
+  "born": {
+    "year": 742,
+    "label": "125هـ / 742م",
+    "place": {
+      "name": "الكوفة",
+      "country": "IQ",
+      "lat": 32.03,
+      "lon": 44.4
+    }
+  },
+  "died": {
+    "year": 804,
+    "label": "188هـ / 804م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "كبير مغنّي البلاط العباسي، نديم المهدي والرشيد، وأبو إسحاق الموصلي.",
+  "bio": {
+    "early": [
+      "وُلد في الكوفة لأسرة فارسية الأصل، ونُسب إلى الموصل لأنه رحل إليها شاباً، ثم تعلّم الغناء في الريّ."
+    ],
+    "life": [
+      "دخل بلاط المهدي، ثم صار نديم هارون الرشيد ومغنّيه الأول، ونال منه أموالاً طائلة.",
+      "أسّس مدرسة في الغناء تعلّم فيها عدد كبير من الجواري والمغنّين، ويُنسب إليه نحو تسعمئة لحن ذكر كثيراً منها كتاب «الأغاني»."
+    ],
+    "death": [
+      "توفي في بغداد سنة 804."
+    ],
+    "distinction": [
+      "البلاط: الغناء فنّ الخلفاء.",
+      "التعليم: مدرسة الموصليين.",
+      "الأثر: أصل تقاليد الغناء العباسي."
+    ]
+  },
+  "works": [
+    {
+      "title": "ألحانه في كتاب الأغاني",
+      "kind": "ألحان",
+      "note": "نحو 900 لحن"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "الكوفة",
+      "country": "IQ",
+      "lat": 32.03,
+      "lon": 44.4,
+      "from": 742,
+      "note": "مولده"
+    },
+    {
+      "name": "الموصل",
+      "country": "IQ",
+      "lat": 36.34,
+      "lon": 43.13,
+      "note": "نشأته"
+    },
+    {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43,
+      "note": "تعلّم الغناء"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 804,
+      "note": "بلاط الرشيد ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ishaq-al-mawsili",
+      "type": "family",
+      "note": "إسحاق الموصلي ابن إبراهيم وتلميذه، ورث عنه مكانته في البلاط.",
+      "source": {
+        "name": "Wikipedia — Ibrahim al-Mawsili",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Mawsili"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibrahim al-Mawsili"
+    },
+    {
+      "name": "Wikipedia — Ibrahim al-Mawsili",
+      "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Mawsili"
+    }
+  ]
+}

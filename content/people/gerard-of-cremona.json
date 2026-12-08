@@ -1,0 +1,126 @@
+{
+  "slug": "gerard-of-cremona",
+  "name": "جيرارد الكريموني",
+  "fullName": "جيرارد الكريموني",
+  "nameLatin": "Gerard of Cremona",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "مترجم"
+  ],
+  "country": "IT",
+  "countries": [
+    "ES"
+  ],
+  "era": "العصور الوسطى",
+  "born": {
+    "year": 1114,
+    "approx": true,
+    "label": "نحو 1114",
+    "place": {
+      "name": "كريمونا",
+      "country": "IT",
+      "lat": 45.13,
+      "lon": 10.02
+    }
+  },
+  "died": {
+    "year": 1187,
+    "label": "1187",
+    "place": {
+      "name": "طليطلة",
+      "country": "ES",
+      "lat": 39.86,
+      "lon": -4.03
+    }
+  },
+  "summary": "أعظم مترجمي العربية إلى اللاتينية، نقل في طليطلة نحو 87 كتاباً، منها «القانون» لابن سينا و«المجسطي».",
+  "bio": {
+    "early": [
+      "وُلد في كريمونا بإيطاليا، وشغف بالفلك فلم يجد «المجسطي» لبطليموس باللاتينية."
+    ],
+    "life": [
+      "رحل إلى طليطلة بعد أن عادت للقشتاليين، فتعلّم العربية ووجد بها كنوز الكتب، فأقام يترجم بقية عمره.",
+      "ترجم «المجسطي» سنة 1175، و«القانون» لابن سينا، و«الجبر» للخوارزمي، وكتب الرازي وجراحة الزهراوي، وأعمالاً لإقليدس وأرسطو."
+    ],
+    "death": [
+      "توفي في طليطلة سنة 1187، وعدّد تلاميذه ترجماته بعد وفاته."
+    ],
+    "distinction": [
+      "الترجمة: جسر العلم العربي إلى أوروبا.",
+      "الطب: «القانون» مرجع جامعات أوروبا قروناً.",
+      "المدرسة: طليطلة مركز للترجمة."
+    ]
+  },
+  "works": [
+    {
+      "title": "ترجمة المجسطي",
+      "year": 1175,
+      "kind": "ترجمة"
+    },
+    {
+      "title": "ترجمة القانون في الطب",
+      "kind": "ترجمة"
+    },
+    {
+      "title": "ترجمة الجبر والمقابلة",
+      "kind": "ترجمة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كريمونا",
+      "country": "IT",
+      "lat": 45.13,
+      "lon": 10.02,
+      "note": "مولده"
+    },
+    {
+      "name": "طليطلة",
+      "country": "ES",
+      "lat": 39.86,
+      "lon": -4.03,
+      "to": 1187,
+      "note": "الترجمة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-sina",
+      "type": "translated",
+      "note": "ترجم جيرارد «القانون في الطب» لابن سينا إلى اللاتينية فصار مرجع الطب في أوروبا.",
+      "source": {
+        "name": "Wikipedia — Gerard of Cremona",
+        "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona"
+      }
+    },
+    {
+      "to": "ptolemy",
+      "type": "translated",
+      "note": "ترجم جيرارد «المجسطي» لبطليموس من العربية إلى اللاتينية سنة 1175.",
+      "source": {
+        "name": "Wikipedia — Gerard of Cremona",
+        "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona"
+      }
+    },
+    {
+      "to": "al-khwarizmi",
+      "type": "translated",
+      "note": "ترجم جيرارد كتاب «الجبر والمقابلة» للخوارزمي إلى اللاتينية.",
+      "source": {
+        "name": "Wikipedia — Gerard of Cremona",
+        "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Gerard of Cremona"
+    },
+    {
+      "name": "Wikipedia — Gerard of Cremona",
+      "url": "https://en.wikipedia.org/wiki/Gerard_of_Cremona"
+    }
+  ]
+}

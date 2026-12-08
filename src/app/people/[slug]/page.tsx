@@ -15,7 +15,7 @@ import {
   FIELD_LABELS, getAllPeople, getPeopleMap, getPeopleSlugs, getPerson, getRelations, getSchool,
   personHref, schoolHref, type Person,
 } from "@/lib/people";
-import { toCard } from "@/lib/people-view";
+import { portraitUrl, toCard } from "@/lib/people-view";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${p.name} — المتحف الأدبي`,
     description: p.summary,
-    ...(p.portrait ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
+    ...(p.portrait?.commons ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
   };
 }
 
@@ -83,7 +83,10 @@ export default async function PersonPage({ params }: Props) {
         </nav>
 
         <header className="pp-hero">
-          <PersonPortrait name={p.name} src={p.portrait ? commonsImage(p.portrait.commons, 600) : undefined} size="lg" />
+          <div className="pp-hero-portrait">
+            <PersonPortrait name={p.name} src={portraitUrl(p, 600)} size="lg" imagined={p.portrait?.imagined} />
+            {p.portrait?.imagined && <span className="pp-imagined">صورة تخيّلية</span>}
+          </div>
           <div className="pp-hero-text">
             <div className="eyebrow">{p.roles.join(" · ")}</div>
             <h1>{p.name}</h1>
@@ -246,7 +249,8 @@ export default async function PersonPage({ params }: Props) {
             <ul className="pp-sources">
               {p.sources.map((s, i) => <li key={i}>{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a> : s.name}</li>)}
               {p.wikidata && <li><a href={`https://www.wikidata.org/wiki/${p.wikidata}`} target="_blank" rel="noopener noreferrer">ويكي بيانات ({p.wikidata})</a></li>}
-              {p.portrait && <li>الصورة: <a href={commonsPage(p.portrait.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a> (ملكية عامة)</li>}
+              {p.portrait?.commons && <li>{p.portrait.imagined ? "الصورة التخيّلية" : "الصورة"}: <a href={commonsPage(p.portrait.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a> ({p.portrait.license ?? "ملكية عامة"})</li>}
+              {p.portrait?.src && <li>الصورة التخيّلية: رسم توضيحي من إعداد مَرقوم، لا يمثّل ملامح موثّقة</li>}
             </ul>
             <p className="source-note">السيرة مكتوبة لمرقوم بصياغة أصلية اعتماداً على المصادر المذكورة.</p>
           </section>

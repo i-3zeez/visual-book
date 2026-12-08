@@ -686,12 +686,15 @@ collections:
               - { name: lon, label: خط الطول, widget: number, value_type: float, required: false }
       - { name: summary, label: سطر تعريفي, widget: text }
       - name: portrait
-        label: صورة شخصية (ويكيميديا كومنز، ملكية عامة)
+        label: صورة شخصية (ويكيميديا كومنز أو رسم محلي)
         widget: object
         required: false
         fields:
-          - { name: commons, label: اسم الملف في كومنز, widget: string }
+          - { name: commons, label: اسم الملف في كومنز, widget: string, required: false }
+          - { name: src, label: "أو مسار رسم محلي (/portraits/…)", widget: string, required: false }
           - { name: alt, label: وصف الصورة, widget: string }
+          - { name: imagined, label: صورة تخيّلية, widget: boolean, required: false }
+          - { name: license, label: "الترخيص إن لم تكن ملكية عامة", widget: string, required: false }
       - name: bio
         label: السيرة
         widget: object

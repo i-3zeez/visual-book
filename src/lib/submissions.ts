@@ -189,15 +189,26 @@ export async function rateLimited(ip: string, perHour: number, host?: string | n
   return false;
 }
 
-/** مفتاح لوحة المراجعة: متغيّر البيئة MARQOM_ADMIN_KEY في إعدادات Netlify (١٢ محرفاً فأكثر) */
+/** مفتاح لوحة المراجعة: متغيّر البيئة MARQOM_ADMIN_KEY في إعدادات Netlify (٨ محارف فأكثر، تُهمل المسافات في طرفيه) */
+const MIN_KEY = 8;
+function adminKey() {
+  return (process.env.MARQOM_ADMIN_KEY ?? "").trim();
+}
+
+/** حالة المفتاح: missing غير موجود في بيئة التشغيل، short أقصر من الحدّ، ok صالح */
+export function adminKeyState(): { state: "missing" | "short" | "ok"; length: number } {
+  const k = adminKey();
+  return { state: !k ? "missing" : k.length < MIN_KEY ? "short" : "ok", length: k.length };
+}
+
 export function adminConfigured() {
-  return (process.env.MARQOM_ADMIN_KEY ?? "").length >= 12;
+  return adminKeyState().state === "ok";
 }
 
 export function isAdmin(key: string | null | undefined) {
-  const expected = process.env.MARQOM_ADMIN_KEY ?? "";
-  if (expected.length < 12 || !key) return false;
-  const a = createHash("sha256").update(key).digest();
+  const expected = adminKey();
+  if (expected.length < MIN_KEY || !key) return false;
+  const a = createHash("sha256").update(key.trim()).digest();
   const b = createHash("sha256").update(expected).digest();
   return timingSafeEqual(a, b);
 }

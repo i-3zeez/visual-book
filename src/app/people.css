@@ -133,7 +133,11 @@
   .pp-intro h1 { animation: none; }
 }
 
-/* ——— قاعات المتحف ——— */
+/* ——— مجالس المتحف ——— */
+/* الانتقال بسلاسة إلى المجلس، مع مراعاة الترويسة وشريط الاختصارات اللاصق */
+html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
+.pp-hall { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
+.pp-majlis-nav { top: var(--header-h, 64px); }
 .pp-hall { padding: 1.5rem 0 0.5rem; }
 .pp-hall-head { display: flex; align-items: baseline; gap: 0.5rem 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; border-bottom: 1px solid var(--line); padding-bottom: 0.6rem; }
 .pp-hall-head h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); margin: 0; }

@@ -25,7 +25,7 @@ export default async function SciencePage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro">
-          <div className="eyebrow">المتحف الأدبي · قاعة العلوم</div>
+          <div className="eyebrow">المتحف الأدبي · مجلس العلوم</div>
           <h1>العلماء والمخترعون</h1>
           <p>من الخوارزمي وابن الهيثم إلى نيوتن وكوري وأينشتاين: سير من غيّروا فهمنا للعالم وأدواتنا فيه. لكلٍّ منهم رحلاته على الخريطة، وصلاته بمن سبقه ومن جاء بعده.</p>
           <div className="pp-intro-links">

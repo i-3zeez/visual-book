@@ -12,19 +12,19 @@ export const metadata: Metadata = {
 };
 
 const HALLS: { id: string; name: string; desc: string; fields: PersonField[]; href: string }[] = [
-  { id: "poets", name: "قاعة الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"], href: "/people" },
-  { id: "writers", name: "قاعة الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"], href: "/people" },
-  { id: "thinkers", name: "قاعة الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"], href: "/people" },
-  { id: "scientists", name: "قاعة العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"], href: "/science" },
-  { id: "painters", name: "قاعة الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"], href: "/people" },
-  { id: "musicians", name: "قاعة الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"], href: "/music" },
+  { id: "poets", name: "مجلس الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"], href: "/people" },
+  { id: "writers", name: "مجلس الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"], href: "/people" },
+  { id: "thinkers", name: "مجلس الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"], href: "/people" },
+  { id: "scientists", name: "مجلس العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"], href: "/science" },
+  { id: "painters", name: "مجلس الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"], href: "/people" },
+  { id: "musicians", name: "مجلس الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"], href: "/music" },
 ];
 
 export default async function MuseumPage() {
   const people = await getAllPeople();
   const schools = await getAllSchools();
   const used = new Set<string>();
-  // كل علَم في قاعة واحدة: أوّل قاعة يطابق مجاله الأساسي
+  // كل علَم في مجلس واحد: أوّل مجلس يطابق مجاله الأساسي
   const hallOf = (p: Person) => HALLS.find((h) => h.fields.includes(p.fields[0]))?.id;
   return (
     <>
@@ -45,6 +45,12 @@ export default async function MuseumPage() {
           </div>
         </section>
 
+        {/* اختصارات المجالس: الضغط ينقل الزائر بسلاسة إلى مجلسه */}
+        <nav className="pp-toc pp-toc-center pp-majlis-nav" aria-label="المجالس">
+          {HALLS.filter((h) => people.some((p) => hallOf(p) === h.id)).map((h) => <a key={h.id} href={`#${h.id}`}>{h.name}</a>)}
+          {!!schools.length && <a href="#schools">مجلس المدارس</a>}
+        </nav>
+
         {HALLS.map((h) => {
           const list = people.filter((p) => hallOf(p) === h.id && !used.has(p.slug));
           list.forEach((p) => used.add(p.slug));
@@ -62,7 +68,7 @@ export default async function MuseumPage() {
 
         {!!schools.length && (
           <section id="schools" className="pp-hall">
-            <div className="pp-hall-head"><h2>قاعة المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المبدعين</span></div>
+            <div className="pp-hall-head"><h2>مجلس المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المبدعين</span></div>
             <div className="pp-schools">
               {schools.map((s) => (
                 <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school">

@@ -176,14 +176,23 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
           onChange={(e) => { setQuery(e.target.value); const id = byName.get(e.target.value.trim()); if (id) { select(id); setQuery(""); } }}
         />
         <datalist id="nw-names">{nodes.map((n) => <option key={n.id} value={n.name} />)}</datalist>
+      </div>
+      <div className="nw-stage" data-focus={focus ? "" : undefined}>
+        <div className="nw-canvas">
+        {/* خلفية زخرفية: خريطة العالم بخطوط الطول والعرض، تتحرّك قليلاً مع التحريك (منظور) */}
+        <svg className="nw-bg" viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" aria-hidden
+          style={{ transform: `translate(${(-(vb.x + vb.w / 2 - 500) / 1000) * 8}%, ${(-(vb.y + vb.w / 2 - 500) / 1000) * 8}%) scale(${1.12 + (1000 / vb.w - 1) * 0.04})` }}>
+          <g className="nw-bg-grid">
+            {Array.from({ length: 11 }, (_, i) => <line key={`m${i}`} x1={i * 36} y1={0} x2={i * 36} y2={180} />)}
+            {Array.from({ length: 5 }, (_, i) => <line key={`p${i}`} x1={0} y1={i * 36 + 18} x2={360} y2={i * 36 + 18} />)}
+          </g>
+          <use href="/maps/world-land.svg#land" className="nw-bg-land" />
+        </svg>
         <div className="nw-zoom" role="group" aria-label="التكبير">
           <button type="button" onClick={() => zoomCenter(1.6)} aria-label="تكبير">+</button>
           <button type="button" onClick={() => zoomCenter(1 / 1.6)} aria-label="تصغير" disabled={!zoomed}>−</button>
           <button type="button" onClick={() => animateTo(FULL)} aria-label="عرض الشبكة كاملة" disabled={!zoomed}>⤢</button>
         </div>
-      </div>
-      <div className="nw-stage" data-focus={focus ? "" : undefined}>
-        <div className="nw-canvas">
         <svg
           ref={svgRef} viewBox={`${vb.x} ${vb.y} ${vb.w} ${vb.w}`} className="nw-svg" role="img" aria-label="شبكة العلاقات بين المبدعين"
           data-zoomed={zoomed || undefined} data-dragging={dragged.current || undefined}

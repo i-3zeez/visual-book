@@ -1,0 +1,124 @@
+{
+  "slug": "johann-bernoulli",
+  "name": "يوهان برنولي",
+  "fullName": "يوهان برنولي",
+  "nameLatin": "Johann Bernoulli",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "رياضي"
+  ],
+  "country": "CH",
+  "countries": [
+    "NL"
+  ],
+  "era": "عصر التنوير",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1667,
+    "date": "1667-08-06",
+    "place": {
+      "name": "بازل",
+      "country": "CH",
+      "lat": 47.56,
+      "lon": 7.59
+    }
+  },
+  "died": {
+    "year": 1748,
+    "date": "1748-01-01",
+    "place": {
+      "name": "بازل",
+      "country": "CH",
+      "lat": 47.56,
+      "lon": 7.59
+    }
+  },
+  "summary": "من روّاد حساب التفاضل والتكامل، وأستاذ أويلر، ورأس أشهر أسرة رياضيين في التاريخ.",
+  "bio": {
+    "early": [
+      "وُلد في بازل لتاجر توابل أراده تاجراً، فدرس الطب ثم تعلّم الرياضيات سرّاً مع أخيه ياكوب."
+    ],
+    "life": [
+      "علّم الماركيز دو لوبيتال حساب التفاضل في باريس (1691–1692)، ثم صار أستاذاً في خرونينغن سنة 1695.",
+      "طرح سنة 1696 مسألة «منحنى أسرع انحدار» على رياضيي أوروبا، وخلف أخاه في بازل سنة 1705.",
+      "دافع عن لايبنتز في نزاعه مع نيوتن، وكان يعطي أويلر الشاب دروساً خاصة كل سبت."
+    ],
+    "death": [
+      "توفي في بازل في أول يوم من 1748."
+    ],
+    "distinction": [
+      "التفاضل: نشر حساب لايبنتز في أوروبا.",
+      "التحدّي: مسائل يتحدّى بها الرياضيين.",
+      "الأسرة: آباء وأبناء رياضيون."
+    ]
+  },
+  "works": [
+    {
+      "title": "منحنى أسرع انحدار",
+      "year": 1696,
+      "kind": "رياضيات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بازل",
+      "country": "CH",
+      "lat": 47.56,
+      "lon": 7.59,
+      "from": 1667,
+      "to": 1748,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1691,
+      "to": 1692,
+      "note": "تعليم لوبيتال"
+    },
+    {
+      "name": "خرونينغن",
+      "country": "NL",
+      "lat": 53.22,
+      "lon": 6.57,
+      "from": 1695,
+      "to": 1705,
+      "note": "الأستاذية"
+    }
+  ],
+  "relations": [
+    {
+      "to": "euler",
+      "type": "taught",
+      "note": "علّم يوهان برنولي أويلر الشاب في بازل وأقنع أباه بأن يتركه للرياضيات.",
+      "source": {
+        "name": "Wikipedia — Leonhard Euler",
+        "url": "https://en.wikipedia.org/wiki/Leonhard_Euler"
+      }
+    },
+    {
+      "to": "leibniz",
+      "type": "friend",
+      "note": "تراسل برنولي ولايبنتز سنوات طويلة ودافع عنه في نزاع الأسبقية مع نيوتن.",
+      "source": {
+        "name": "Wikipedia — Johann Bernoulli",
+        "url": "https://en.wikipedia.org/wiki/Johann_Bernoulli"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Johann Bernoulli"
+    },
+    {
+      "name": "Wikipedia — Johann Bernoulli",
+      "url": "https://en.wikipedia.org/wiki/Johann_Bernoulli"
+    }
+  ]
+}

@@ -117,6 +117,7 @@
     }
   ],
   "relations": [
+    {"to": "lagrange", "type": "influenced", "note": "راسل لاغرانج الشاب أويلر في حساب التغيّرات، ثم خلفه في أكاديمية برلين سنة 1766.", "source": {"name": "Wikipedia — Joseph-Louis Lagrange", "url": "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange"}},
     {
       "to": "gauss",
       "type": "influenced",

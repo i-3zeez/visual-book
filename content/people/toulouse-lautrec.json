@@ -1,0 +1,112 @@
+{
+  "slug": "toulouse-lautrec",
+  "name": "تولوز لوتريك",
+  "fullName": "هنري دي تولوز لوتريك",
+  "nameLatin": "Henri de Toulouse-Lautrec",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام",
+    "مصمّم ملصقات"
+  ],
+  "country": "FR",
+  "era": "ما بعد الانطباعية",
+  "born": {
+    "year": 1864,
+    "date": "1864-11-24",
+    "place": {
+      "name": "ألبي",
+      "country": "FR",
+      "lat": 43.93,
+      "lon": 2.15
+    }
+  },
+  "died": {
+    "year": 1901,
+    "date": "1901-09-09",
+    "place": {
+      "name": "قصر مالروميه",
+      "country": "FR",
+      "lat": 44.58,
+      "lon": -0.22
+    }
+  },
+  "summary": "رسّام حياة مونمارتر الليلية، رفع الملصق الإعلاني إلى مرتبة الفن.",
+  "bio": {
+    "early": [
+      "وُلد في ألبي لأسرة نبيلة عريقة، وكسر ساقيه في صباه فتوقّف نموّهما، فانصرف إلى الرسم."
+    ],
+    "life": [
+      "درس في مرسم كورمون بباريس، وهناك تعرّف على فان غوخ سنة 1886.",
+      "رسم مسارح مونمارتر وروّادها وراقصيها بخطوط سريعة حادّة، وصمّم ملصقات طباعية حجرية ملوّنة بدءاً من 1891 غيّرت فنّ الإعلان."
+    ],
+    "death": [
+      "توفي في قصر أسرته في مالروميه سنة 1901 في السادسة والثلاثين."
+    ],
+    "distinction": [
+      "الملصق: فنّ في الشارع.",
+      "الخط: حركة بأقلّ الخطوط.",
+      "الأثر: تأثّر بالمطبوعات اليابانية وأثّر في التصميم الحديث."
+    ]
+  },
+  "works": [
+    {
+      "title": "ملصقات مونمارتر",
+      "year": 1891,
+      "kind": "ملصقات طباعية"
+    },
+    {
+      "title": "في مولان روج",
+      "year": 1895,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ألبي",
+      "country": "FR",
+      "lat": 43.93,
+      "lon": 2.15,
+      "from": 1864,
+      "note": "مولده ومتحفه"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1882,
+      "to": 1901,
+      "note": "مونمارتر"
+    },
+    {
+      "name": "قصر مالروميه",
+      "country": "FR",
+      "lat": 44.58,
+      "lon": -0.22,
+      "to": 1901,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "van-gogh",
+      "type": "friend",
+      "note": "تعرّف تولوز لوتريك على فان غوخ في مرسم كورمون سنة 1886 ورسم له بورتريهاً بالباستيل.",
+      "source": {
+        "name": "Wikipedia — Henri de Toulouse-Lautrec",
+        "url": "https://en.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Henri de Toulouse-Lautrec"
+    },
+    {
+      "name": "Wikipedia — Henri de Toulouse-Lautrec",
+      "url": "https://en.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"
+    }
+  ]
+}

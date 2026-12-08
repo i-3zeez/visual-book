@@ -76,6 +76,9 @@
       "kind": "مسرحية"
     }
   ],
+  "relations": [
+    {"to": "richard-strauss", "type": "inspired", "note": "بنى شتراوس أوبرا «إلكترا» (1909) على مسرحية سوفوكليس.", "source": {"name": "Wikipedia — Elektra (opera)", "url": "https://en.wikipedia.org/wiki/Elektra_(opera)"}}
+  ],
   "journeys": [
     {
       "name": "أثينا",

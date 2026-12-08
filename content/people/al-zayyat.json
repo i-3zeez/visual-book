@@ -1,0 +1,121 @@
+{
+  "slug": "al-zayyat",
+  "name": "أحمد حسن الزيات",
+  "fullName": "أحمد حسن الزيات",
+  "nameLatin": "Ahmad Hassan al-Zayyat",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "أديب",
+    "صحفي",
+    "مترجم"
+  ],
+  "country": "EG",
+  "countries": [
+    "IQ"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1885,
+    "date": "1885-04-02",
+    "place": {
+      "name": "كفر دميرة",
+      "country": "EG",
+      "lat": 31.0,
+      "lon": 31.45
+    }
+  },
+  "died": {
+    "year": 1968,
+    "date": "1968-05-12",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "summary": "مؤسّس مجلة «الرسالة» أعرق المجلات الأدبية العربية، ومترجم «آلام فرتر» لغوته.",
+  "bio": {
+    "early": [
+      "وُلد في كفر دميرة بالدقهلية، ودرس في الأزهر ثم في الجامعة المصرية."
+    ],
+    "life": [
+      "ألّف «تاريخ الأدب العربي» سنة 1916، وترجم «آلام فرتر» لغوته و«رفائيل» للامارتين.",
+      "درّس في بغداد (1929–1932)، ثم أسّس مجلة «الرسالة» سنة 1933 فكانت منبر كبار الأدباء عشرين عاماً."
+    ],
+    "death": [
+      "توفي في القاهرة سنة 1968."
+    ],
+    "distinction": [
+      "المجلة: منبر الأدب العربي عشرين عاماً.",
+      "الأسلوب: نثر مصقول متين.",
+      "الترجمة: روائع أوروبا بالعربية."
+    ]
+  },
+  "works": [
+    {
+      "title": "تاريخ الأدب العربي",
+      "year": 1916,
+      "kind": "تاريخ أدب"
+    },
+    {
+      "title": "مجلة الرسالة",
+      "year": 1933,
+      "kind": "مجلة"
+    },
+    {
+      "title": "وحي الرسالة",
+      "kind": "مقالات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كفر دميرة",
+      "country": "EG",
+      "lat": 31.0,
+      "lon": 31.45,
+      "from": 1885,
+      "note": "مولده"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1902,
+      "to": 1968,
+      "note": "الأزهر والرسالة ووفاته"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "from": 1929,
+      "to": 1932,
+      "note": "التدريس"
+    }
+  ],
+  "relations": [
+    {
+      "to": "goethe",
+      "type": "translated",
+      "note": "ترجم الزيات رواية غوته «آلام فرتر» إلى العربية سنة 1920.",
+      "source": {
+        "name": "Wikipedia — Ahmad Hasan al-Zayyat",
+        "url": "https://en.wikipedia.org/wiki/Ahmad_Hasan_al-Zayyat"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ahmad Hassan al-Zayyat"
+    },
+    {
+      "name": "Wikipedia — Ahmad Hasan al-Zayyat",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_Hasan_al-Zayyat"
+    }
+  ]
+}

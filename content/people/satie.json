@@ -1,0 +1,127 @@
+{
+  "slug": "satie",
+  "name": "ساتي",
+  "fullName": "إريك ساتي",
+  "nameLatin": "Erik Satie",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي",
+    "عازف بيانو"
+  ],
+  "country": "FR",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1866,
+    "date": "1866-05-17",
+    "place": {
+      "name": "أونفلور",
+      "country": "FR",
+      "lat": 49.42,
+      "lon": 0.23
+    }
+  },
+  "died": {
+    "year": 1925,
+    "date": "1925-07-01",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "صاحب «الجيمنوبيدي»، موسيقي البساطة والغرابة الذي مهّد للحداثة.",
+  "bio": {
+    "early": [
+      "وُلد في أونفلور، ودرس في معهد باريس فلم يُفلح، فعمل عازف بيانو في مقاهي مونمارتر."
+    ],
+    "life": [
+      "ألّف «الجيمنوبيدي» الثلاث سنة 1888 و«الغنوسيان»، بألحان هادئة بسيطة.",
+      "صادق ديبوسي منذ 1891، ثم عاد إلى الدراسة في التاسعة والثلاثين، وكتب باليه «استعراض» سنة 1917 مع بيكاسو وكوكتو."
+    ],
+    "death": [
+      "عاش فقيراً في أركوي، وتوفي في باريس سنة 1925."
+    ],
+    "distinction": [
+      "البساطة: موسيقى بأقلّ النوتات.",
+      "الطرافة: عناوين وتعليمات عزف غريبة.",
+      "الأثر: أب روحي للموسيقى البسيطة."
+    ]
+  },
+  "works": [
+    {
+      "title": "الجيمنوبيدي",
+      "year": 1888,
+      "kind": "بيانو"
+    },
+    {
+      "title": "الغنوسيان",
+      "year": 1890,
+      "kind": "بيانو"
+    },
+    {
+      "title": "استعراض",
+      "year": 1917,
+      "kind": "باليه"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أونفلور",
+      "country": "FR",
+      "lat": 49.42,
+      "lon": 0.23,
+      "from": 1866,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1870,
+      "to": 1925,
+      "note": "مونمارتر ووفاته"
+    },
+    {
+      "name": "أركوي",
+      "country": "FR",
+      "lat": 48.8,
+      "lon": 2.33,
+      "from": 1898,
+      "to": 1925,
+      "note": "سكنه"
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "friend",
+      "note": "صادق ساتي ديبوسي منذ 1891، ووزّع ديبوسي اثنتين من «الجيمنوبيدي» للأوركسترا.",
+      "source": {
+        "name": "Wikipedia — Erik Satie",
+        "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+      }
+    },
+    {
+      "to": "picasso",
+      "type": "collaborated",
+      "note": "تعاون ساتي وبيكاسو وكوكتو في باليه «استعراض» سنة 1917.",
+      "source": {
+        "name": "Wikipedia — Parade (ballet)",
+        "url": "https://en.wikipedia.org/wiki/Parade_(ballet)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Erik Satie"
+    },
+    {
+      "name": "Wikipedia — Erik Satie",
+      "url": "https://en.wikipedia.org/wiki/Erik_Satie"
+    }
+  ]
+}

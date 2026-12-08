@@ -36,6 +36,8 @@
     { "title": "التعريف بابن خلدون ورحلته غرباً وشرقاً", "kind": "سيرة ذاتية" }
   ],
   "relations": [
+    {"to": "al-maqrizi", "type": "taught", "note": "حضر المقريزي مجالس ابن خلدون في القاهرة وتأثّر بمنهجه في التاريخ.", "source": {"name": "Wikipedia — Al-Maqrizi", "url": "https://en.wikipedia.org/wiki/Al-Maqrizi"}},
+    {"to": "al-tabari", "type": "wrote-about", "note": "ذكر ابن خلدون الطبري في «المقدمة» بين كبار المؤرّخين الذين جمعوا أخبار الأمم.", "source": {"name": "Wikipedia — Muqaddimah", "url": "https://en.wikipedia.org/wiki/Muqaddimah"}},
     {"to": "ibn-qutayba", "type": "wrote-about", "note": "عدّ ابن خلدون «أدب الكاتب» لابن قتيبة أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Ibn Qutaybah", "url": "https://en.wikipedia.org/wiki/Ibn_Qutaybah"}},
     {"to": "al-mubarrad", "type": "wrote-about", "note": "عدّ ابن خلدون «الكامل» للمبرّد أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Al-Mubarrad", "url": "https://en.wikipedia.org/wiki/Al-Mubarrad"}},
     {"to": "al-qali", "type": "wrote-about", "note": "عدّ ابن خلدون «الأمالي» لأبي علي القالي أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Abu Ali al-Qali", "url": "https://en.wikipedia.org/wiki/Abu_Ali_al-Qali"}},

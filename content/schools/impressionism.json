@@ -1,0 +1,38 @@
+{
+  "slug": "impressionism",
+  "name": "الانطباعية",
+  "nameLatin": "Impressionism",
+  "fields": [
+    "painting",
+    "music"
+  ],
+  "period": {
+    "from": 1867,
+    "to": 1910,
+    "label": "أواخر القرن التاسع عشر"
+  },
+  "countries": [
+    "FR"
+  ],
+  "summary": "حركة فرنسية رسمت الضوء واللحظة العابرة بضربات سريعة، وامتدّ اسمها إلى موسيقى ديبوسي.",
+  "description": [
+    "خرج الرسّامون الانطباعيون من المراسم إلى الهواء الطلق، يلاحقون تبدّل الضوء على الماء والحقول والمدينة. وجاء اسمهم من سخرية ناقد بلوحة مونيه «انطباع، شروق الشمس» في معرض 1874.",
+    "وأُطلق الاسم لاحقاً على موسيقى ديبوسي ورافيل لما فيها من ألوان صوتية وأجواء ضبابية تشبه اللوحات، وإن كان ديبوسي نفسه لا يحب هذه التسمية."
+  ],
+  "traits": [
+    "الضوء واللحظة العابرة",
+    "الرسم في الهواء الطلق",
+    "ضربات لون متجاورة",
+    "الجوّ لا التفاصيل"
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Impressionism",
+      "url": "https://www.britannica.com/art/Impressionism-art"
+    },
+    {
+      "name": "Wikipedia — Impressionism in music",
+      "url": "https://en.wikipedia.org/wiki/Impressionism_in_music"
+    }
+  ]
+}

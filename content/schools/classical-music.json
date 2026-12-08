@@ -1,0 +1,38 @@
+{
+  "slug": "classical-music",
+  "name": "الكلاسيكية الموسيقية",
+  "nameLatin": "Classical period (music)",
+  "fields": [
+    "music"
+  ],
+  "period": {
+    "from": 1750,
+    "to": 1820,
+    "label": "نحو 1750–1820"
+  },
+  "countries": [
+    "AT",
+    "DE"
+  ],
+  "summary": "عصر فيينا الذهبي: وضوح اللحن وتوازن البناء، ومولد السيمفونية والرباعي الوتري والسوناتا في شكلها المكتمل.",
+  "description": [
+    "أعقبت الباروك فمالت إلى البساطة والوضوح: لحن غنائي يقوده صوت واحد، وجمل متوازنة كأنها سؤال وجواب، وبناء «صيغة السوناتا» الذي يعرض الأفكار ثم يطوّرها ثم يعيدها.",
+    "كانت فيينا قلبها، وأعلامها الثلاثة هايدن وموتسارت وبيتهوفن في شبابه. وفيها صارت الأوركسترا الحديثة والقاعة العامة والحفلة المدفوعة جزءاً من حياة المدن."
+  ],
+  "traits": [
+    "وضوح اللحن وتوازنه",
+    "صيغة السوناتا",
+    "السيمفونية والرباعي الوتري",
+    "فيينا مركزاً"
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Classical period",
+      "url": "https://www.britannica.com/art/Classical-period-music"
+    },
+    {
+      "name": "Wikipedia — Classical period (music)",
+      "url": "https://en.wikipedia.org/wiki/Classical_period_(music)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "mahjar",
+  "name": "أدب المهجر",
+  "nameLatin": "Mahjar literature",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "period": {
+    "from": 1900,
+    "to": 1950,
+    "label": "النصف الأول من القرن العشرين"
+  },
+  "countries": [
+    "US",
+    "BR",
+    "LB",
+    "SY"
+  ],
+  "summary": "أدب العرب المهاجرين إلى الأمريكتين، جدّد لغة الشعر والنثر بالتأمّل والحنين.",
+  "description": [
+    "كتبه أدباء من لبنان وسوريا هاجروا إلى الولايات المتحدة والبرازيل والأرجنتين. وأسّس جبران وميخائيل نعيمة وإيليا أبو ماضي «الرابطة القلمية» في نيويورك سنة 1920.",
+    "اتجهوا إلى البساطة والتأمّل والحنين إلى الوطن، وتحرّروا من بعض قيود القصيدة التقليدية، وجعلوا الطبيعة والإنسان محور كتابتهم."
+  ],
+  "traits": [
+    "الحنين إلى الوطن",
+    "التأمّل والنزعة الإنسانية",
+    "لغة بسيطة موحية",
+    "الشعر المنثور"
+  ],
+  "sources": [
+    {
+      "name": "Wikipedia — Mahjar",
+      "url": "https://en.wikipedia.org/wiki/Mahjar"
+    },
+    {
+      "name": "Encyclopaedia Britannica — Arabic literature — The modern period",
+      "url": "https://www.britannica.com/art/Arabic-literature/The-modern-period"
+    }
+  ]
+}

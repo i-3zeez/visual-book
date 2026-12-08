@@ -1,0 +1,43 @@
+{
+  "slug": "renaissance",
+  "name": "عصر النهضة",
+  "nameLatin": "Renaissance",
+  "fields": [
+    "painting",
+    "literature",
+    "science",
+    "philosophy"
+  ],
+  "period": {
+    "from": 1400,
+    "to": 1600,
+    "label": "القرن الخامس عشر – السادس عشر"
+  },
+  "countries": [
+    "IT",
+    "NL",
+    "DE",
+    "FR"
+  ],
+  "summary": "انبعاث أوروبي في الفن والعلم انطلق من فلورنسا، وأعاد الإنسان والطبيعة إلى مركز اللوحة.",
+  "description": [
+    "بدأ في المدن الإيطالية وعلى رأسها فلورنسا برعاية أسر ثرية مثل آل ميديشي، مستعيداً تراث اليونان والرومان، ومستفيداً مما وصل أوروبا من علوم العرب المترجمة.",
+    "اكتشف الرسّامون المنظور الخطّي وعلم التشريح والظلّ والنور، فصارت اللوحة نافذة على عالم واقعي. ومن أعلامه بوتيتشيلي وليوناردو دافنشي ومايكل أنجلو ورافائيل."
+  ],
+  "traits": [
+    "المنظور الخطّي",
+    "دراسة التشريح والطبيعة",
+    "إحياء التراث الكلاسيكي",
+    "الفنان العالِم"
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Renaissance",
+      "url": "https://www.britannica.com/event/Renaissance"
+    },
+    {
+      "name": "Wikipedia — Italian Renaissance painting",
+      "url": "https://en.wikipedia.org/wiki/Italian_Renaissance_painting"
+    }
+  ]
+}

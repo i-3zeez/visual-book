@@ -12,7 +12,8 @@ export const metadata: Metadata = {
 
 /** العصور الموسيقية بحسب سنة الميلاد تقريباً */
 const PERIODS = [
-  { id: "baroque", name: "عصر الباروك", range: "نحو 1600–1750", test: (y: number) => y < 1720 },
+  { id: "early", name: "أعلام الموسيقى الأوائل", range: "قبل 1600", test: (y: number) => y < 1550 },
+  { id: "baroque", name: "عصر الباروك", range: "نحو 1600–1750", test: (y: number) => y >= 1550 && y < 1720 },
   { id: "classical", name: "العصر الكلاسيكي", range: "نحو 1750–1820", test: (y: number) => y >= 1720 && y < 1790 },
   { id: "romantic", name: "العصر الرومانسي", range: "نحو 1820–1900", test: (y: number) => y >= 1790 && y < 1855 },
   { id: "late", name: "الرومانسية المتأخرة والحداثة", range: "نحو 1890–1950", test: (y: number) => y >= 1855 },

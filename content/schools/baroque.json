@@ -1,0 +1,42 @@
+{
+  "slug": "baroque",
+  "name": "الباروك",
+  "nameLatin": "Baroque",
+  "fields": [
+    "painting",
+    "music"
+  ],
+  "period": {
+    "from": 1600,
+    "to": 1750,
+    "label": "نحو 1600–1750"
+  },
+  "countries": [
+    "IT",
+    "NL",
+    "ES",
+    "DE",
+    "GB"
+  ],
+  "summary": "فنّ الحركة والتباين القوي بين الضوء والظل، في الرسم، وفي الموسيقى عصر باخ وفيفالدي وهاندل.",
+  "description": [
+    "في الرسم: لوحات درامية يتقابل فيها النور الساطع والظلام الحالك، وحركة وانفعال بدل سكون عصر النهضة. ومن أعلامه رمبرانت وفيلاسكيز وفيرمير كلٌّ على طريقته.",
+    "وفي الموسيقى: عصر الكونشرتو والفوغة والأوبرا الأولى، وقيام اللحن على «الباص المتّصل»، وتباين المجموعة الكبيرة والعازف المنفرد. ومن أعلامه فيفالدي وباخ وهاندل."
+  ],
+  "traits": [
+    "التباين بين الضوء والظل",
+    "الحركة والانفعال",
+    "الكونشرتو والفوغة",
+    "الزخرفة والفخامة"
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Baroque art and architecture",
+      "url": "https://www.britannica.com/art/Baroque-art-and-architecture"
+    },
+    {
+      "name": "Encyclopaedia Britannica — Baroque music",
+      "url": "https://www.britannica.com/art/Baroque-music"
+    }
+  ]
+}

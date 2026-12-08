@@ -1,0 +1,149 @@
+{
+  "slug": "stendhal",
+  "name": "ستندال",
+  "fullName": "ماري هنري بيل",
+  "nameLatin": "Stendhal",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "القرن التاسع عشر",
+  "schools": [
+    "realism"
+  ],
+  "born": {
+    "year": 1783,
+    "date": "1783-01-23",
+    "place": {
+      "name": "غرونوبل",
+      "country": "FR",
+      "lat": 45.19,
+      "lon": 5.72
+    }
+  },
+  "died": {
+    "year": 1842,
+    "date": "1842-03-23",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "صاحب «الأحمر والأسود» و«دير بارما»، من روّاد الرواية الواقعية والتحليل النفسي.",
+  "bio": {
+    "early": [
+      "وُلد في غرونوبل، وفقد أمه في السابعة، وكره بيئته المحافظة فهرب إلى باريس ثم الجيش."
+    ],
+    "life": [
+      "خدم في جيش نابليون، وشهد حملة موسكو وانسحابها سنة 1812.",
+      "عاش في ميلانو (1814–1821) وأحبّ إيطاليا حتى أوصى أن يُكتب على قبره «ميلانيّ»، وكتب «راسين وشكسبير» دفاعاً عن الرومانسية.",
+      "نشر «الأحمر والأسود» سنة 1830، ثم عُيّن قنصلاً في تشيفيتافيكيا، وأملى «دير بارما» سنة 1839 في 52 يوماً."
+    ],
+    "death": [
+      "أصيب بجلطة في شارع بباريس سنة 1842 وتوفي في اليوم التالي."
+    ],
+    "distinction": [
+      "النفس: تحليل دقيق لدوافع الشخصيات.",
+      "الأسلوب: نثر جافّ واضح كنصوص القانون.",
+      "الطموح: بطل شابّ في مجتمع طبقي."
+    ]
+  },
+  "works": [
+    {
+      "title": "راسين وشكسبير",
+      "year": 1823,
+      "kind": "نقد"
+    },
+    {
+      "title": "الأحمر والأسود",
+      "titleOriginal": "Le Rouge et le Noir",
+      "year": 1830,
+      "kind": "رواية"
+    },
+    {
+      "title": "دير بارما",
+      "year": 1839,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "غرونوبل",
+      "country": "FR",
+      "lat": 45.19,
+      "lon": 5.72,
+      "from": 1783,
+      "note": "مولده"
+    },
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1812,
+      "note": "حملة 1812"
+    },
+    {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19,
+      "from": 1814,
+      "to": 1821
+    },
+    {
+      "name": "تشيفيتافيكيا",
+      "country": "IT",
+      "lat": 42.09,
+      "lon": 11.8,
+      "from": 1831,
+      "to": 1841,
+      "note": "القنصلية"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "to": 1842,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "byron",
+      "type": "met",
+      "note": "التقى ستندال ببايرون في دار أوبرا لا سكالا بميلانو سنة 1816 وكتب عنه ذكرياته.",
+      "source": {
+        "name": "Wikipedia — Stendhal",
+        "url": "https://en.wikipedia.org/wiki/Stendhal"
+      }
+    },
+    {
+      "to": "shakespeare",
+      "type": "wrote-about",
+      "note": "دافع ستندال في «راسين وشكسبير» عن مسرح شكسبير الحرّ في وجه القواعد الكلاسيكية.",
+      "source": {
+        "name": "Wikipedia — Racine and Shakespeare",
+        "url": "https://en.wikipedia.org/wiki/Racine_and_Shakespeare"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Stendhal"
+    },
+    {
+      "name": "Wikipedia — Stendhal",
+      "url": "https://en.wikipedia.org/wiki/Stendhal"
+    }
+  ]
+}

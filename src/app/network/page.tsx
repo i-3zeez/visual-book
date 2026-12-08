@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { NetworkGraph, type NetNode } from "@/components/people/NetworkGraph";
 import { getAllPeople, getAllRelations, lifeSpan, type PersonField } from "@/lib/people";
-import { layoutNetwork } from "@/lib/network-layout";
+import { labelZooms, layoutNetwork, separateNodes } from "@/lib/network-layout";
 import { arabicNumber } from "@/lib/text";
 import "../people.css";
 
@@ -19,8 +19,11 @@ export default async function NetworkPage() {
   const list = people.filter((p) => linked.has(p.slug));
   const field = new Map(list.map((p) => [p.slug, p.fields[0]]));
   const layout = layoutNetwork(list.map((p) => p.slug), edges.map((e) => ({ from: e.from, to: e.to })), (id) => ORDER.indexOf(field.get(id)!));
-  const pos = new Map(layout.map((n) => [n.id, n]));
-  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, country: p.country, field: p.fields[0], span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y }));
+  const pos = new Map(separateNodes(layout).map((n) => [n.id, n]));
+  const degree = new Map<string, number>();
+  for (const e of edges) { degree.set(e.from, (degree.get(e.from) ?? 0) + 1); degree.set(e.to, (degree.get(e.to) ?? 0) + 1); }
+  const lz = labelZooms(list.map((p) => ({ id: p.slug, name: p.name, x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y, degree: degree.get(p.slug) ?? 0 })));
+  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, country: p.country, field: p.fields[0], span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y, deg: degree.get(p.slug) ?? 0, lz: lz.get(p.slug) ?? 9 }));
   const fields = ORDER.filter((f) => nodes.some((n) => n.field === f));
   return (
     <>

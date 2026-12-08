@@ -59,3 +59,63 @@ export function layoutNetwork(ids: string[], edges: LayoutEdge[], groupOf: (id: 
     group: groupOf(id),
   }));
 }
+
+/**
+ * يُبعد العقد المتلاصقة حتى لا تقلّ المسافة بين أي اثنتين عن minDist (وحدات التخطيط).
+ * يُطبَّق بعد محاكاة القوى، فيحافظ على الشكل العام ويفكّ التكتّلات.
+ */
+export function separateNodes(nodes: LayoutNode[], minDist = 26, size = 1000): LayoutNode[] {
+  const p = nodes.map((n) => ({ ...n }));
+  for (let it = 0; it < 80; it++) {
+    let moved = false;
+    for (let i = 0; i < p.length; i++)
+      for (let j = i + 1; j < p.length; j++) {
+        let dx = p[j].x - p[i].x, dy = p[j].y - p[i].y;
+        let d = Math.hypot(dx, dy);
+        if (d >= minDist) continue;
+        if (d < 0.01) { dx = 1; dy = (i % 2 ? 1 : -1) * 0.5; d = Math.hypot(dx, dy); }
+        const push = (minDist - d) / 2;
+        p[i].x -= (dx / d) * push; p[i].y -= (dy / d) * push;
+        p[j].x += (dx / d) * push; p[j].y += (dy / d) * push;
+        moved = true;
+      }
+    if (!moved) break;
+  }
+  const pad = 30;
+  return p.map((n) => ({ ...n, x: Math.round(Math.min(size - pad, Math.max(pad, n.x))), y: Math.round(Math.min(size - pad, Math.max(pad, n.y))) }));
+}
+
+/** درجات التكبير التي تُكشف عندها الأسماء تدريجياً */
+export const LABEL_ZOOMS = [1, 1.6, 2.5, 4, 6, 9] as const;
+
+/**
+ * لكل علَم أصغر تكبير يظهر عنده اسمه دون أن يتداخل مع اسم آخر.
+ * الأعلام الأكثر علاقات تأخذ مكانها أولاً، فتظهر أسماؤهم في النظرة العامة،
+ * وتتكشّف البقية مع التكبير. refPx: عرض اللوحة المرجعي بالبكسل لوحدات 1000.
+ */
+export function labelZooms(nodes: { id: string; x: number; y: number; name: string; degree: number }[], refPx = 780, size = 1000): Map<string, number> {
+  const k0 = size / refPx;
+  const box = (n: { x: number; y: number; name: string }, z: number) => {
+    const u = k0 / z, w = (n.name.length * 7 + 8) * u, off = 11 * u, h = 18 * u;
+    return { x0: n.x - w / 2, x1: n.x + w / 2, y0: n.y + off, y1: n.y + off + h };
+  };
+  const order = [...nodes].sort((a, b) => b.degree - a.degree || a.name.length - b.name.length);
+  const placed: { n: (typeof nodes)[number]; li: number }[] = [];
+  const out = new Map<string, number>();
+  for (const n of order) {
+    let level = LABEL_ZOOMS.length - 1;
+    for (let li = 0; li < LABEL_ZOOMS.length; li++) {
+      const z = LABEL_ZOOMS[li], r = box(n, z);
+      // لا يتداخل مع أي اسم يظهر عند هذا التكبير، ولا مع دوائر الأعلام الأخرى
+      const clash = placed.some((q) => {
+        if (q.li > li) return false;
+        const b = box(q.n, z);
+        return r.x0 < b.x1 && r.x1 > b.x0 && r.y0 < b.y1 && r.y1 > b.y0;
+      }) || nodes.some((m) => m.id !== n.id && m.x > r.x0 - 4 && m.x < r.x1 + 4 && m.y > r.y0 - 4 && m.y < r.y1 + 4);
+      if (!clash) { level = li; break; }
+    }
+    placed.push({ n, li: level });
+    out.set(n.id, LABEL_ZOOMS[level]);
+  }
+  return out;
+}

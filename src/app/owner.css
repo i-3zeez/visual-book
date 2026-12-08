@@ -51,16 +51,45 @@
 .owner-name { font-family: var(--font-display); font-size: 1.7rem; color: var(--gold); }
 .owner-role { color: var(--ink-soft); font-size: 1.05rem; }
 
-/* «عن مَرقوم»: فهرس وأقسام مرقّمة */
-.about-toc {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 0.6rem; margin: 0 0 2.4rem;
+/* «عن مَرقوم»: فهرس جانبي يتتبّع القسم الحالي (لون كحلي يناسب السمات الثلاث) */
+.about-layout { --spy: #2b4470; }
+[data-theme="sepia"] .about-layout { --spy: #2a3f66; }
+[data-theme="dark"] .about-layout { --spy: #8fa9d8; }
+.about-spy a {
+  display: block; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.6; white-space: nowrap;
+  transition: color 0.2s, background 0.2s, border-color 0.2s;
 }
-.about-toc a {
-  padding: 0.25rem 0.85rem; border-radius: 999px; border: 1px solid var(--line);
-  font-size: 0.92rem; color: var(--ink-soft); transition: border-color 0.25s, color 0.25s;
+.about-spy a:hover { color: var(--spy); }
+.about-spy a[data-active] {
+  color: var(--spy); font-weight: 700;
+  background: color-mix(in srgb, var(--spy) 14%, transparent);
 }
-.about-toc a:hover { border-color: var(--gold); color: var(--gold); }
-.about-section { scroll-margin-top: calc(var(--header-h) + 1rem); }
+@media (min-width: 1101px) {
+  .about-layout { display: grid; grid-template-columns: 15rem minmax(0, 46rem); justify-content: center; gap: 2.5rem; align-items: start; }
+  .about-layout .owner-letter { margin-inline: 0; }
+  .about-spy { position: sticky; top: calc(var(--header-h) + 2rem); margin-top: 3rem; }
+  .about-spy-list {
+    display: grid; gap: 0.15rem; padding: 0.8rem 0;
+    border-inline-start: 1px solid var(--line);
+  }
+  .about-spy a {
+    padding: 0.45rem 1rem; margin-inline-start: -1px;
+    border-inline-start: 3px solid transparent; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  }
+  .about-spy a[data-active] { border-inline-start-color: var(--spy); }
+}
+@media (max-width: 1100px) {
+  .about-spy {
+    position: sticky; top: var(--header-h); z-index: 20; margin: 0 -1.25rem;
+    background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .about-spy-list { display: flex; gap: 0.4rem; overflow-x: auto; padding: 0.6rem 1.25rem; scrollbar-width: none; }
+  .about-spy-list::-webkit-scrollbar { display: none; }
+  .about-spy a { padding: 0.3rem 0.85rem; border-radius: 999px; border: 1px solid var(--line); font-size: 0.92rem; }
+  .about-spy a[data-active] { border-color: var(--spy); }
+}
+.about-section { scroll-margin-top: calc(var(--header-h) + 4rem); }
 .about-section + .about-section {
   margin-top: 2.2rem; padding-top: 2rem; border-top: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
 }
@@ -86,7 +115,12 @@
 /* السمات الفاتحة: ذهب أعمق ليبقى العنوان والتوقيع واضحين على الورق */
 [data-theme="light"] .owner-letter, [data-theme="sepia"] .owner-letter { --gold: #a47b2f; --gold-soft: #c9a45c; }
 
-/* «كلمة المؤسّس»: عنوان بالكحلي (وفي الوضع الليلي يبقى ذهبياً ليُقرأ على الكحلي) */
-[data-theme="light"] .owner-head-navy h1, [data-theme="sepia"] .owner-head-navy h1 {
-  background: none; color: var(--accent); animation: none;
+/* عنوانا «كلمة المؤسّس» و«عن مرقوم»: كحلي يلمع ويتوهّج في الفاتح والبنّي، وذهبي متوهّج في الليلي */
+[data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1 {
+  background-image: linear-gradient(100deg, #1c2f52 20%, #4f6fa6 45%, #1c2f52 70%);
+  filter: drop-shadow(0 0 14px rgba(43, 68, 112, 0.35));
+}
+[data-theme="dark"] .owner-head h1 {
+  background-image: linear-gradient(100deg, #b8873a 20%, #f1d79c 45%, #b8873a 70%);
+  filter: drop-shadow(0 0 16px rgba(201, 164, 92, 0.45));
 }

@@ -18,7 +18,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = await getSchool((await params).slug);
-  return s ? { title: `${s.name} — المتحف الأدبي`, description: s.summary } : {};
+  return s ? { title: `${s.name} — المتحف الثقافي`, description: s.summary } : {};
 }
 
 export default async function SchoolPage({ params }: Props) {
@@ -33,7 +33,7 @@ export default async function SchoolPage({ params }: Props) {
       <SiteHeader />
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/museum">المتحف الأدبي</Link><span aria-hidden>‹</span><Link href="/museum#schools">المدارس</Link>
+          <Link href="/museum">المتحف الثقافي</Link><span aria-hidden>‹</span><Link href="/museum#schools">المدارس</Link>
         </nav>
         <section className="pp-intro">
           <div className="eyebrow">{s.fields.map((f) => FIELD_LABELS[f]).join(" · ")} · {s.period.label ?? s.period.from}</div>

@@ -20,14 +20,14 @@ export default async function NetworkPage() {
   const field = new Map(list.map((p) => [p.slug, p.fields[0]]));
   const layout = layoutNetwork(list.map((p) => p.slug), edges.map((e) => ({ from: e.from, to: e.to })), (id) => ORDER.indexOf(field.get(id)!));
   const pos = new Map(layout.map((n) => [n.id, n]));
-  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, field: p.fields[0], span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y }));
+  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, country: p.country, field: p.fields[0], span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y }));
   const fields = ORDER.filter((f) => nodes.some((n) => n.field === f));
   return (
     <>
       <SiteHeader />
       <main className="container">
         <section className="pp-intro">
-          <div className="eyebrow">المتحف الأدبي</div>
+          <div className="eyebrow">المتحف الثقافي</div>
           <h1>شبكة العلاقات الثقافية</h1>
           <p>المبدعون لا يعيشون في جزر: شاعر يلهم رسّاماً، وروائي يُلهم موسيقياً، وفيلسوف يتتلمذ عليه طبيب. هنا {arabicNumber(edges.length)} علاقة بين {arabicNumber(nodes.length)} علَماً، كلّ منها موثّق بمصدره.</p>
           <div className="ornament" aria-hidden>✦</div>

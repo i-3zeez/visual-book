@@ -1291,3 +1291,9 @@ html, body { overflow-x: clip; }
 .mood-listen .pp-player-bar span { background: var(--gold, #c9a45c); }
 .mood-listen .pp-player-credit { color: #b9ab93; }
 @media (prefers-reduced-motion: reduce) { .mood-listen { animation: none; } .mood-listen:hover { transform: none; } }
+/* علم الدولة بجوار أسماء الأعلام (src/components/Flag.tsx) */
+.flag {
+  display: inline-block; margin-inline-start: 0.4em; font-size: 0.85em; line-height: 1;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
+  font-style: normal; font-weight: normal; vertical-align: 0.05em; cursor: default;
+}

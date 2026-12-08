@@ -37,14 +37,13 @@ export function YearsAgo({ year }: { year: number }) {
   return <span className="otd-ago">{yearsAgoText(Number(today.split("|")[1]) - year)}</span>;
 }
 
-/** شارة «اليوم» إن كانت الصفحة ليوم اليوم بتوقيت الرياض، ورابط إليه إن لم تكن */
+/** رابط العودة إلى اليوم (بتوقيت الرياض) حين تكون الصفحة ليوم آخر */
 export function TodayBadge({ day }: { day: DayKey }) {
   const today = useRiyadhToday();
   if (!today) return null;
   const d = today.split("|")[0] as DayKey;
-  return d === day ? (
-    <span className="otd-today-badge">اليوم</span>
-  ) : (
+  // صفحة اليوم نفسه لا تحتاج شارة؛ وفي غيره رابط للعودة إلى اليوم
+  return d === day ? null : (
     <Link className="otd-today-link" href={`/on-this-day/${d}`}>العودة إلى اليوم ({dayLabel(d)})</Link>
   );
 }

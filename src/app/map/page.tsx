@@ -22,7 +22,10 @@ export default async function MapPage() {
           <p className="atlas-kicker">استكشف</p>
           <h1>الخريطة الثقافية</h1>
           <p className="lead">لكل بلد أعلامه. اختر بلداً من الخريطة لترى أبرز من أنجب من الأدباء والمفكّرين والرسّامين والموسيقيين، ثم انتقل إلى سيرة كل منهم.</p>
-          <Link href="/atlas" className="btn">الأطلس الزمني: مَن عاصر مَن؟</Link>
+          <div className="atlas-links">
+            <Link href="/atlas" className="btn">الأطلس الزمني: مَن عاصر مَن؟</Link>
+            <Link href="/network" className="btn">شبكة العلاقات: من أثّر في من؟</Link>
+          </div>
         </header>
         <CulturalMap width={map.width} height={map.height} countries={map.countries} people={people} extraNames={EXTRA_COUNTRY_NAMES} />
         <p className="atlas-credit">حدود الدول من Natural Earth (ملكية عامة)، والبلد هو موطن المبدع بحدوده الحديثة.</p>

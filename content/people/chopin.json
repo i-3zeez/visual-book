@@ -40,6 +40,10 @@
     }
   },
   "summary": "البولندي الذي كتب كل شيء تقريباً للبيانو وحده، فجعله يغنّي ويحنّ ويثور.",
+  "portrait": {
+    "commons": "Frederic Chopin photo.jpeg",
+    "alt": "صورة شوبان"
+  },
   "bio": {
     "early": [
       "وُلد في قرية قرب وارسو لأب فرنسي وأم بولندية، ونشأ في وارسو حيث كان أبوه مدرّساً. ظهرت موهبته طفلاً فنشر أول مقطوعة في السابعة، وعزف في الصالونات صغيراً."
@@ -62,34 +66,69 @@
       "title": "كونشرتو البيانو الثاني",
       "year": 1830,
       "kind": "كونشرتو",
-      "note": "كُتب قبل الأول ونُشر بعده"
+      "note": "كُتب قبل الأول ونُشر بعده",
+      "audio": {
+        "commons": "Frédéric Chopin - Concerto 2 in F minor, 2nd movement.ogg",
+        "performer": "فيلهارمونية سياتل",
+        "license": "CC BY-SA 2.0",
+        "part": "الحركة الثانية"
+      }
     },
     {
       "title": "دراسات المصنّف 10",
       "year": 1833,
-      "kind": "12 دراسة للبيانو"
+      "kind": "12 دراسة للبيانو",
+      "audio": {
+        "commons": "Chopin - 12 Études, Op. 10 - No. 5 in G-Flat major 'Black Keys' (Edward Neeman).flac",
+        "performer": "إدوارد نيمان (بيانو)",
+        "license": "ملكية عامة",
+        "part": "الدراسة الخامسة «المفاتيح السوداء»"
+      }
     },
     {
       "title": "المقدّمات المصنّف 28",
       "year": 1839,
-      "kind": "24 مقدّمة للبيانو"
+      "kind": "24 مقدّمة للبيانو",
+      "audio": {
+        "commons": "Ivan Ilić-Chopin Prelude Opus 28 n.4.ogg",
+        "performer": "إيفان إيليتش (بيانو)",
+        "license": "CC BY 3.0",
+        "part": "المقدّمة الرابعة"
+      }
     },
     {
       "title": "البولونيز «البطولي»",
       "year": 1842,
       "kind": "بولونيز",
-      "note": "المصنّف 53"
+      "note": "المصنّف 53",
+      "audio": {
+        "commons": "Chopin - Polonaise No. 6 in A-flat major, Op. 53 'Héroïque' (Luke Faulkner).flac",
+        "performer": "لوك فوكنر (بيانو)",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "الليليّات",
       "titleOriginal": "Nocturnes",
       "date": "1827–1846",
-      "kind": "21 مقطوعة بيانو"
+      "kind": "21 مقطوعة بيانو",
+      "audio": {
+        "commons": "Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac",
+        "performer": "فرانك ليفي (بيانو)",
+        "license": "ملكية عامة",
+        "part": "الليليّة المصنّف 9 رقم 2"
+      }
     },
     {
       "title": "الحكايات الأربع",
       "date": "1835–1842",
-      "kind": "بالاد للبيانو"
+      "kind": "بالاد للبيانو",
+      "audio": {
+        "commons": "Chopin - Ballade No. 1 in G minor, Op. 23 (Frank Levy).flac",
+        "performer": "فرانك ليفي (بيانو)",
+        "license": "ملكية عامة",
+        "part": "الحكاية الأولى"
+      }
     }
   ],
   "journeys": [

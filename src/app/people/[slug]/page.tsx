@@ -8,6 +8,8 @@ import { PersonCard, PersonPortrait } from "@/components/people/PersonCard";
 import { JourneyMap } from "@/components/people/JourneyMap";
 import { EgoNetwork } from "@/components/people/EgoNetwork";
 import { commonsImage, commonsPage, getAllArtworks } from "@/lib/art";
+import { commonsAudioSources } from "@/lib/commons-audio";
+import { WorkPlayer } from "@/components/people/WorkPlayer";
 import { getAllBooks } from "@/lib/books";
 import {
   FIELD_LABELS, getAllPeople, getPeopleMap, getPeopleSlugs, getPerson, getRelations, getSchool,
@@ -141,6 +143,14 @@ export default async function PersonPage({ params }: Props) {
                       {w.kind && <span className="pp-work-kind">{w.kind}</span>}
                       {href && <span className="pp-work-onsite">على مرقوم</span>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
+                      {w.audio && (
+                        <WorkPlayer
+                          sources={commonsAudioSources(w.audio.commons)}
+                          title={w.title}
+                          credit={[w.audio.part, w.audio.performer, w.audio.license].filter(Boolean).join(" · ")}
+                          creditHref={commonsPage(w.audio.commons)}
+                        />
+                      )}
                       {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP ↗</a>}
                     </span>
                   </li>

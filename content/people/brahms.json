@@ -40,6 +40,10 @@
     }
   },
   "summary": "الرومانسي الذي تمسّك بالقوالب الكلاسيكية، فجمع حرارة العاطفة إلى إحكام البناء.",
+  "portrait": {
+    "commons": "JohannesBrahms.jpg",
+    "alt": "صورة برامز"
+  },
   "bio": {
     "early": [
       "وُلد في هامبورغ لأب عازف كونترباص فقير، فعزف البيانو صبياً في مقاهي الميناء والحانات ليعين أسرته، وتعلّم التأليف على معلّم صارم أحبّ باخ وبيتهوفن."
@@ -62,18 +66,35 @@
       "title": "الرقصات المجرية",
       "year": 1869,
       "kind": "21 رقصة",
-      "note": "لأربع أيدٍ على البيانو ثم للأوركسترا"
+      "note": "لأربع أيدٍ على البيانو ثم للأوركسترا",
+      "audio": {
+        "commons": "Johannes Brahms - Ungarischer Tanz 5 g-moll.ogg",
+        "performer": "أوركسترا فولدا السيمفونية",
+        "license": "EEF OAL-1",
+        "part": "الرقصة الخامسة"
+      }
     },
     {
       "title": "تهويدة «نَم يا صغيري»",
       "titleOriginal": "Wiegenlied",
       "year": 1868,
-      "kind": "أغنية"
+      "kind": "أغنية",
+      "audio": {
+        "commons": "Brahms - Schumann-Heink - Wiegenlied (Berceuse) (1915).ogg",
+        "performer": "إرنستينه شومان-هاينك (1915)",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "السيمفونية الأولى",
       "year": 1876,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Brahms - Symphony No. 1 in C minor, Op. 68 - I. Un poco sostenuto - Allegro - Meno allegro (Musopen Symphony).flac",
+        "performer": "أوركسترا Musopen السيمفونية",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "كونشرتو الكمان",
@@ -83,7 +104,13 @@
     {
       "title": "السيمفونية الرابعة",
       "year": 1885,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Brahms - Symphony No. 4 in E minor, Op. 98 - I. Allegro non troppo (Musopen Symphony).flac",
+        "performer": "أوركسترا Musopen السيمفونية",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     }
   ],
   "journeys": [

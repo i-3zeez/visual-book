@@ -42,6 +42,10 @@
     }
   },
   "summary": "عازف البيانو الأسطوري ومؤلّف الألحان الواسعة الحنين، حمل الرومانسية الروسية إلى القرن العشرين.",
+  "portrait": {
+    "commons": "Sergei Rachmaninoff, pianist (SAYRE 1608) (restored).jpg",
+    "alt": "صورة رحمانينوف"
+  },
   "bio": {
     "early": [
       "وُلد لأسرة نبيلة في إقليم نوفغورود بدّد أبوها ثروتها، فانتقلت إلى سانت بطرسبورغ ثم أُرسل إلى موسكو ليدرس عند معلّم بيانو صارم، ثم تخرّج في معهد موسكو بالميدالية الذهبية."
@@ -63,17 +67,34 @@
     {
       "title": "المقدّمة في دو دييز الصغير",
       "year": 1892,
-      "kind": "مقطوعة بيانو"
+      "kind": "مقطوعة بيانو",
+      "audio": {
+        "commons": "Sergei Rachmaninoff performs Rachmaninoff's Prelude in C sharp minor, Op. 3.ogg",
+        "performer": "رحمانينوف نفسه على البيانو",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "أليكو",
       "year": 1892,
-      "kind": "أوبرا عن قصيدة بوشكين «الغجر»"
+      "kind": "أوبرا عن قصيدة بوشكين «الغجر»",
+      "audio": {
+        "commons": "Pirogov AS - Kavatina Aleko.ogg",
+        "performer": "ألكسندر بيروغوف (تسجيل تاريخي)",
+        "license": "ملكية عامة",
+        "part": "كافاتينا أليكو"
+      }
     },
     {
       "title": "كونشرتو البيانو الثاني",
       "date": "1900–1901",
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Sergei Rachmaninoff - piano concerto no. 2 in c minor, op. 18 - ii. adagio sostenuto.ogg",
+        "performer": "تسجيل تاريخي",
+        "license": "ملكية عامة",
+        "part": "الحركة الثانية"
+      }
     },
     {
       "title": "كونشرتو البيانو الثالث",

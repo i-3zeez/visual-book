@@ -40,6 +40,10 @@
     }
   },
   "summary": "ألماني المولد إنجليزي الدار، ملأ لندن أوبرا وموسيقى احتفالية، وكتب «موسيقى الماء» لنزهة الملك على نهر التايمز.",
+  "portrait": {
+    "commons": "George Frideric Handel by Balthasar Denner.jpg",
+    "alt": "صورة هاندل"
+  },
   "bio": {
     "early": [
       "وُلد في هاله بألمانيا، وأراده أبوه محامياً فمنعه من الموسيقى، فكان يتمرّن سرّاً. ثم سمعه أمير فأقنع أباه بتعليمه، فدرس الأرغن والتأليف صغيراً."
@@ -68,7 +72,13 @@
       "title": "موسيقى الماء",
       "titleOriginal": "Water Music",
       "year": 1717,
-      "kind": "متتاليات للأوركسترا"
+      "kind": "متتاليات للأوركسترا",
+      "audio": {
+        "commons": "4-George Frideric Handel - Water Music Suite in F major (Presto) HWV348.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 3.0",
+        "part": "متتالية فا الكبير، بريستو"
+      }
     },
     {
       "title": "يوليوس قيصر في مصر",
@@ -80,7 +90,13 @@
       "title": "موسيقى الألعاب النارية الملكية",
       "titleOriginal": "Music for the Royal Fireworks",
       "year": 1749,
-      "kind": "متتالية"
+      "kind": "متتالية",
+      "audio": {
+        "commons": "George Frideric Handel - Music for the Royal Fireworks 4 (La Rejouissance).ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 3.0",
+        "part": "«الابتهاج»"
+      }
     }
   ],
   "journeys": [

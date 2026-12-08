@@ -36,6 +36,10 @@
     }
   },
   "summary": "أول مؤلّف روسي ذاع صيته عالمياً، صاحب الباليهات الثلاثة الأشهر وألحان تجمع الشجن الروسي بالأناقة الأوروبية.",
+  "portrait": {
+    "commons": "Porträt des Komponisten Pjotr I. Tschaikowski (1840-1893).jpg",
+    "alt": "صورة تشايكوفسكي"
+  },
   "bio": {
     "early": [
       "وُلد في بلدة فوتكينسك بالأورال لأب مهندس مناجم، وكان طفلاً مرهف الحس شديد التعلّق بأمّه التي ماتت وهو في الرابعة عشرة. درس الحقوق وعمل موظفاً في وزارة العدل."
@@ -57,33 +61,68 @@
     {
       "title": "بحيرة البجع",
       "year": 1877,
-      "kind": "باليه"
+      "kind": "باليه",
+      "audio": {
+        "commons": "Peter Ilyich Tchaikovsky- Swan Lake- Extract from Act 2.ogg",
+        "performer": "أوركسترا الباليه الفرنسي السيمفونية",
+        "license": "ملكية عامة",
+        "part": "مقطع من الفصل الثاني"
+      }
     },
     {
       "title": "يفغيني أونيغين",
       "year": 1879,
-      "kind": "أوبرا عن رواية بوشكين الشعرية"
+      "kind": "أوبرا عن رواية بوشكين الشعرية",
+      "audio": {
+        "commons": "Tchaikovsky - Tatiana's letter scene from Eugene Onegin - Claudia Muzio (1920).ogg",
+        "performer": "كلاوديا موتسيو (1920)",
+        "license": "ملكية عامة",
+        "part": "مشهد الرسالة"
+      }
     },
     {
       "title": "افتتاحية 1812",
       "year": 1882,
-      "kind": "افتتاحية للأوركسترا"
+      "kind": "افتتاحية للأوركسترا",
+      "audio": {
+        "commons": "1812 Overture - United States Marine Band.opus",
+        "performer": "فرقة مشاة البحرية الأمريكية",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "الجميلة النائمة",
       "year": 1890,
-      "kind": "باليه"
+      "kind": "باليه",
+      "audio": {
+        "commons": "PDP-CH - Marek Weber, piano - The Sleeping Beauty Waltz - Tchaikovsky - Hmv-fkx110-2b4657.flac",
+        "performer": "ماريك فيبر (تسجيل تاريخي)",
+        "license": "ملكية عامة",
+        "part": "الفالس"
+      }
     },
     {
       "title": "كسّارة البندق",
       "year": 1892,
-      "kind": "باليه"
+      "kind": "باليه",
+      "audio": {
+        "commons": "Tchaikovsky - Nutcracker Suite - Russian Dance - Philip Milman - Lud and Schlatts Musical Emporium.wav",
+        "performer": "فيليب ميلمان",
+        "license": "CC BY 3.0",
+        "part": "الرقصة الروسية"
+      }
     },
     {
       "title": "السيمفونية السادسة «المؤثّرة»",
       "titleOriginal": "Pathétique",
       "year": 1893,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Pathétique' - I. Adagio - Allegro non troppo (Musopen Symphony).flac",
+        "performer": "أوركسترا Musopen السيمفونية",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     }
   ],
   "journeys": [

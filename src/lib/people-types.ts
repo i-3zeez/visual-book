@@ -66,6 +66,20 @@ export interface Work {
   ref?: ContentRef;
   /** للموسيقى: صفحة العمل في IMSLP */
   imslp?: string;
+  /** للموسيقى: تسجيل حرّ الترخيص من ويكيميديا كومنز يُشغَّل بجوار العمل */
+  audio?: WorkAudio;
+}
+
+/** تسجيل موسيقي من ويكيميديا كومنز (ملكية عامة أو ترخيص حرّ؛ يُذكر المؤدّي والترخيص) */
+export interface WorkAudio {
+  /** اسم الملف في كومنز بدون File: */
+  commons: string;
+  /** المؤدّي أو مصدر التسجيل، بالعربية */
+  performer?: string;
+  /** الترخيص كما في كومنز: «ملكية عامة»، CC0، CC BY-SA 4.0… */
+  license: string;
+  /** الجزء المسجّل إن لم يكن العمل كاملاً: «الحركة الأولى» */
+  part?: string;
 }
 
 export interface Source {

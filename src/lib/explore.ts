@@ -12,6 +12,7 @@ export const EXPLORE: readonly ExploreLink[] = [
   { href: "/museum", name: "المتحف الأدبي", description: "قاعات الأدباء والفلاسفة والرسّامين والموسيقيين" },
   { href: "/people", name: "سير ذاتية", description: "سير الأدباء والفلاسفة والعلماء والفنانين" },
   { href: "/music", name: "الموسيقى", description: "أعلام الموسيقى الكلاسيكية وأعمالهم" },
+  { href: "/science", name: "العلماء والمخترعون", description: "من ابن الهيثم إلى أينشتاين: متى ظهروا ومن أثّر في من" },
   { href: "/network", name: "شبكة العلاقات الثقافية", description: "من أثّر في من، عبر العصور والفنون" },
   { href: "/map", name: "الخريطة الثقافية", description: "اختر بلداً وتعرّف على أعلامه" },
   { href: "/atlas", name: "الأطلس الزمني", description: "مَن عاصر مَن في الأدب والفن" },

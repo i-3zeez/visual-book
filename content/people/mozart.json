@@ -37,6 +37,10 @@
     }
   },
   "summary": "الطفل المعجزة الذي ألّف قبل السادسة، وترك في خمسة وثلاثين عاماً أكثر من ستمئة عمل في كل قوالب عصره.",
+  "portrait": {
+    "commons": "Wolfgang-amadeus-mozart 1.jpg",
+    "alt": "صورة موتسارت"
+  },
   "bio": {
     "early": [
       "وُلد في سالزبورغ لأب موسيقي هو ليوبولد موتسارت، فبدأ العزف في الثالثة والتأليف في الخامسة. وطاف به أبوه مع أخته ناننرل بلاطات أوروبا من فيينا إلى باريس ولندن، فأدهش الملوك بعزفه معصوب العينين."
@@ -59,35 +63,71 @@
       "title": "زواج فيغارو",
       "titleOriginal": "Le nozze di Figaro",
       "year": 1786,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Mozart, The Marriage of Figaro (overture).ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC0",
+        "part": "الافتتاحية"
+      }
     },
     {
       "title": "دون جوفاني",
       "titleOriginal": "Don Giovanni",
       "year": 1787,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Wolfgang Amadeus Mozart - Don Giovanni - Overtüre.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "EEF OAL-1",
+        "part": "الافتتاحية"
+      }
     },
     {
       "title": "موسيقى ليلية صغيرة",
       "titleOriginal": "Eine kleine Nachtmusik",
       "year": 1787,
-      "kind": "سيريناد"
+      "kind": "سيريناد",
+      "audio": {
+        "commons": "Mozart - Eine kleine Nachtmusik - 1. Allegro.ogg",
+        "performer": "أوركسترا أدفنت للحجرة",
+        "license": "CC BY-SA 2.0",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "السيمفونية الأربعون",
       "year": 1788,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Wolfgang Amadeus Mozart - Symphony 40 g-moll - 1. Molto allegro.ogg",
+        "performer": "أوركسترا فولدا السيمفونية",
+        "license": "EEF OAL-1",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "سيمفونية «جوبيتر» (رقم 41)",
       "year": 1788,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Wolfgang Amadeus Mozart - Symphony No. 41 4th Movement (Jupiter), K.551.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 3.0",
+        "part": "الحركة الرابعة"
+      }
     },
     {
       "title": "الناي السحري",
       "titleOriginal": "Die Zauberflöte",
       "year": 1791,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Mozart - Magic Flute Overture.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC0",
+        "part": "الافتتاحية"
+      }
     }
   ],
   "journeys": [

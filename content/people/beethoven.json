@@ -42,6 +42,10 @@
     }
   },
   "summary": "جسر الموسيقى من الكلاسيكية إلى الرومانسية، كتب أعظم أعماله وقد فقد سمعه.",
+  "portrait": {
+    "commons": "Beethoven.jpg",
+    "alt": "صورة بيتهوفن"
+  },
   "bio": {
     "early": [
       "وُلد في بون لأب مغنٍّ في البلاط أراد أن يصنع منه «موتسارت ثانياً» فقسا عليه في التدريب. ثم تولّى الصبي إعالة إخوته حين أدمن أبوه الشراب، وعمل عازفاً في أوركسترا البلاط."
@@ -63,30 +67,59 @@
     {
       "title": "سوناتا «ضوء القمر» (رقم 14)",
       "year": 1801,
-      "kind": "سوناتا بيانو"
+      "kind": "سوناتا بيانو",
+      "audio": {
+        "commons": "Muriel-Nguyen-Xuan-Beethovens-Moonlight-Sonata-mvt-3.oga",
+        "performer": "مورييل نغوين شوان (بيانو)",
+        "license": "CC BY-SA 3.0",
+        "part": "الحركة الثالثة"
+      }
     },
     {
       "title": "سيمفونية «البطولة» (الثالثة)",
       "titleOriginal": "Eroica",
       "year": 1804,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Beethoven - Symphony No. 3 in E flat major, Op. 55 'Eroica' - I. Allegro con brio (Musopen Symphony).flac",
+        "performer": "أوركسترا Musopen السيمفونية",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "السيمفونية الخامسة",
       "year": 1808,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Ludwig van Beethoven - Symphonie 5 c-moll - 1. Allegro con brio.ogg",
+        "performer": "أوركسترا فولدا السيمفونية",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "السيمفونية «الريفية» (السادسة)",
       "titleOriginal": "Pastorale",
       "year": 1808,
-      "kind": "سيمفونية"
+      "kind": "سيمفونية",
+      "audio": {
+        "commons": "Ludwig van Beethoven - symphony no. 6 in f major 'pastoral', op. 68 - i. allegro non troppo.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "«إلى إليزه»",
       "titleOriginal": "Für Elise",
       "year": 1810,
-      "kind": "مقطوعة بيانو"
+      "kind": "مقطوعة بيانو",
+      "audio": {
+        "commons": "For Elise (Für Elise) Beethoven JMC Han.ogg",
+        "performer": "تسجيل حرّ (بيانو)",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "title": "فيديليو",
@@ -97,7 +130,13 @@
     {
       "title": "السيمفونية التاسعة",
       "year": 1824,
-      "kind": "سيمفونية بالجوقة"
+      "kind": "سيمفونية بالجوقة",
+      "audio": {
+        "commons": "PMLP01607-Symphony No.9, Op.125 (Beethoven, Ludwig van), IV Presto.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 3.0",
+        "part": "الحركة الرابعة"
+      }
     }
   ],
   "journeys": [

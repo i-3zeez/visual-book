@@ -40,6 +40,10 @@
     }
   },
   "summary": "عازف الكمان البندقي الذي جعل الكونشرتو فنّاً حيّاً ملوّناً، وحوّل فصول السنة إلى موسيقى.",
+  "portrait": {
+    "commons": "Onbekend - Antonio Vivaldi - Bologna Museo Internationale e biblioteca della musica di bologna 28-04-2012 9-21-050.jpg",
+    "alt": "صورة فيفالدي"
+  },
   "bio": {
     "early": [
       "وُلد في البندقية لأب عازف كمان في كاتدرائية سان ماركو، فتعلّم منه العزف صغيراً. ولُقّب «الأحمر» لحمرة شعره، وكان ضعيف الصدر يشكو ضيق التنفّس طوال حياته."
@@ -62,19 +66,37 @@
       "title": "الفصول الأربعة",
       "titleOriginal": "Le quattro stagioni",
       "year": 1725,
-      "kind": "أربعة كونشرتوات للكمان"
+      "kind": "أربعة كونشرتوات للكمان",
+      "audio": {
+        "commons": "Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga",
+        "performer": "جون هاريسون (كمان)",
+        "license": "CC BY-SA 4.0",
+        "part": "«الربيع»، الحركة الأولى"
+      }
     },
     {
       "title": "الإلهام التوافقي",
       "titleOriginal": "L'estro armonico",
       "year": 1711,
-      "kind": "مجموعة كونشرتوات"
+      "kind": "مجموعة كونشرتوات",
+      "audio": {
+        "commons": "L'Estro Armonico, Op. 3, Concerto No. 6 in A minor for a violin and strings, RV 356.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "الكونشرتو السادس"
+      }
     },
     {
       "title": "التنافس بين التناغم والابتكار",
       "titleOriginal": "Il cimento dell'armonia e dell'inventione",
       "year": 1725,
-      "kind": "مجموعة كونشرتوات"
+      "kind": "مجموعة كونشرتوات",
+      "audio": {
+        "commons": "Vivaldi - Four Seasons 2 Summer mvt 3 Presto - John Harrison violin.oga",
+        "performer": "جون هاريسون (كمان)",
+        "license": "CC BY-SA 4.0",
+        "part": "«الصيف»، الحركة الثالثة"
+      }
     },
     {
       "title": "أورلاندو الغاضب",

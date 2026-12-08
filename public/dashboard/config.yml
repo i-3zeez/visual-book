@@ -719,6 +719,16 @@ collections:
               - { name: type, label: النوع, widget: select, options: [{ label: كتاب, value: book }, { label: لوحة, value: art }] }
               - { name: slug, label: المعرّف, widget: string }
           - { name: imslp, label: رابط IMSLP, widget: string, required: false }
+          - name: audio
+            label: تسجيل يُشغَّل بجوار العمل (من ويكيميديا كومنز)
+            hint: تسجيلات بترخيص حرّ أو ملكية عامة فقط، ويُذكر المؤدّي والترخيص كما في صفحة الملف.
+            widget: object
+            required: false
+            fields:
+              - { name: commons, label: اسم الملف في كومنز (بدون File:), widget: string }
+              - { name: performer, label: المؤدّي, widget: string, required: false }
+              - { name: license, label: الترخيص, widget: string, hint: "مثل: ملكية عامة، CC0، CC BY-SA 4.0" }
+              - { name: part, label: الجزء المسجّل, widget: string, required: false, hint: "مثل: الحركة الأولى" }
       - name: journeys
         label: أماكن حياته ورحلاته
         widget: list

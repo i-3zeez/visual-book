@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 const HALLS: { id: string; name: string; desc: string; fields: PersonField[]; href: string }[] = [
   { id: "poets", name: "قاعة الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"], href: "/people" },
   { id: "writers", name: "قاعة الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"], href: "/people" },
-  { id: "thinkers", name: "قاعة الفلاسفة والعلماء", desc: "العقول التي سألت عن العالم وقاسته", fields: ["philosophy", "science"], href: "/people" },
+  { id: "thinkers", name: "قاعة الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"], href: "/people" },
+  { id: "scientists", name: "قاعة العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"], href: "/science" },
   { id: "painters", name: "قاعة الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"], href: "/people" },
   { id: "musicians", name: "قاعة الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"], href: "/music" },
 ];

@@ -59,7 +59,7 @@ export default async function LibraryPage() {
         <TodayWidget />
 
         {issue && (
-          <section className="mag-home" aria-label="مجلّة مَرقوم">
+          <section className="mag-home" aria-label="مجلّة مَرقوم الشهرية">
             <MagazineCover issue={issue} size="small" />
             <div>
               <div className="eyebrow">مجلّة مَرقوم الشهرية · العدد {arabicNumber(issue.number)} · {issue.month}</div>

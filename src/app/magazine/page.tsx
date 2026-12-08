@@ -21,7 +21,7 @@ export default async function MagazinePage() {
       <main className="container">
         <section className="hero mag-hero">
           <div className="eyebrow">تصدر أوّل كل شهر</div>
-          <h1>مجلّة مَرقوم</h1>
+          <h1>مجلّة مَرقوم الشهرية</h1>
           <p>فنون وأعلام ووقائع من حول العالم، منها الغريب ومنها الماتع، وتحقيقات تعود إلى مصادرها.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>

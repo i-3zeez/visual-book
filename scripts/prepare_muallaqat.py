@@ -280,7 +280,9 @@ TABRIZI = dict(url=TABRIZI_URL, dir=TABRIZI_DIR, who="التبريزي", whoFull
 # قيود الاعتماد يكتبها Claude فقط بعد قرار صريح من صاحب المنصة (docs/RIGHTS.md)
 APPROVED_5 = [{"date": "2026-12-08", "reviewer": "عبدالعزيز الدوسري (أبو سعود)", "decision": "approved",
                "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الخمس») بعد عرض سجل الحقوق والتحفّظ على النسخة الرقمية."}]
-APPROVALS = {slug: APPROVED_5 for slug in SPANS}
+APPROVED_3 = [{"date": "2026-12-08", "reviewer": "عبدالعزيز الدوسري (أبو سعود)", "decision": "approved",
+               "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الثلاث») بعد عرض سجل الحقوق، والتنبيه إلى بيت القسم بالأنصاب عند النابغة وأبيات الخمر عند الأعشى."}]
+APPROVALS = {**{slug: APPROVED_5 for slug in SPANS}, **{slug: APPROVED_3 for slug in TABRIZI_SPANS}}
 
 def main(openiti, shannon, tabrizi=None):
     src = open(openiti, encoding="utf-8").read()

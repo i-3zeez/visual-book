@@ -3,10 +3,25 @@
 import { Flag } from "@/components/Flag";
 import "@/app/people.css";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FIELD_LABELS, personHref, relationLabel, type PersonField, type RelationType } from "@/lib/people-types";
 
-export interface NetNode { id: string; name: string; country?: string; field: PersonField; span: string; x: number; y: number }
+export interface NetNode {
+  id: string; name: string; country?: string; field: PersonField; span: string; x: number; y: number;
+  /** عدد العلاقات */
+  deg: number;
+  /** أصغر تكبير يظهر عنده الاسم دون تداخل (انظر labelZooms) */
+  lz: number;
+}
+
+type VB = { x: number; y: number; w: number };
+const FULL: VB = { x: 0, y: 0, w: 1000 };
+const MIN_W = 1000 / 10;
+const clampVB = (v: VB): VB => {
+  const w = Math.min(1000, Math.max(MIN_W, v.w));
+  const m = w * 0.35;
+  return { w, x: Math.min(1000 - w + m, Math.max(-m, v.x)), y: Math.min(1000 - w + m, Math.max(-m, v.y)) };
+};
 export interface NetEdge { from: string; to: string; type: RelationType; note: string; source: { name: string; url?: string } }
 
 /**
@@ -17,12 +32,120 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
   const [hover, setHover] = useState<string | null>(null);
   const [sel, setSel] = useState<string | null>(null);
   const [field, setField] = useState<PersonField | "all">("all");
+  const [vb, setVb] = useState<VB>(FULL);
+  const [px, setPx] = useState(780);
+  const [query, setQuery] = useState("");
+  const svgRef = useRef<SVGSVGElement>(null);
+  const vbRef = useRef(vb);
+  vbRef.current = vb;
+  const anim = useRef(0);
+  const dragged = useRef(false);
   const byId = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
+  const byName = useMemo(() => new Map(nodes.map((n) => [n.name, n.id])), [nodes]);
+
+  // عرض اللوحة الفعلي: يحدّد حجم الأسماء والدوائر على الشاشة
+  useEffect(() => {
+    const el = svgRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setPx(el.clientWidth || 780));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  /** انتقال ناعم إلى منظور جديد */
+  const animateTo = useCallback((to: VB) => {
+    cancelAnimationFrame(anim.current);
+    const from = vbRef.current, target = clampVB(to), t0 = performance.now(), dur = 420;
+    const step = (t: number) => {
+      const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      setVb({ x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e, w: from.w + (target.w - from.w) * e });
+      if (k < 1) anim.current = requestAnimationFrame(step);
+    };
+    anim.current = requestAnimationFrame(step);
+  }, []);
+
+  const toUser = (cx: number, cy: number) => {
+    const r = svgRef.current!.getBoundingClientRect(), v = vbRef.current;
+    return { x: v.x + ((cx - r.left) / r.width) * v.w, y: v.y + ((cy - r.top) / r.height) * v.w };
+  };
+  const zoomAt = (factor: number, ux: number, uy: number, smooth = false) => {
+    const v = vbRef.current, w = Math.min(1000, Math.max(MIN_W, v.w / factor));
+    const next = clampVB({ w, x: ux - (ux - v.x) * (w / v.w), y: uy - (uy - v.y) * (w / v.w) });
+    if (smooth) animateTo(next); else { cancelAnimationFrame(anim.current); setVb(next); }
+  };
+  const zoomCenter = (factor: number) => { const v = vbRef.current; zoomAt(factor, v.x + v.w / 2, v.y + v.w / 2, true); };
+  const focusOn = useCallback((id: string) => {
+    const n = byId.get(id);
+    if (!n) return;
+    const w = Math.min(vbRef.current.w, 1000 / 2.6);
+    animateTo({ w, x: n.x - w / 2, y: n.y - w / 2 });
+  }, [byId, animateTo]);
+  const select = useCallback((id: string | null) => { setSel(id); if (id) focusOn(id); }, [focusOn]);
+
+  // التكبير: Ctrl + العجلة أو قرص لوحة اللمس. والتمرير بإصبعين يحرّك الشبكة متى كانت مكبّرة
+  useEffect(() => {
+    const el = svgRef.current;
+    if (!el) return;
+    const onWheel = (e: WheelEvent) => {
+      const v = vbRef.current;
+      if (e.ctrlKey || e.metaKey) {
+        e.preventDefault();
+        const u = toUser(e.clientX, e.clientY);
+        zoomAt(Math.exp(-e.deltaY * 0.012), u.x, u.y);
+      } else if (v.w < 999) {
+        e.preventDefault();
+        const k = v.w / el.clientWidth;
+        cancelAnimationFrame(anim.current);
+        setVb(clampVB({ ...v, x: v.x + e.deltaX * k, y: v.y + e.deltaY * k }));
+      }
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // السحب للتحريك، وإصبعان للتكبير على الجوال
+  const pointers = useRef(new Map<number, { x: number; y: number }>());
+  const start = useRef<{ x: number; y: number; vb: VB; dist?: number; mid?: { x: number; y: number } } | null>(null);
+  const onPointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    dragged.current = false;
+    const ps = [...pointers.current.values()];
+    if (ps.length === 2) {
+      const mid = { x: (ps[0].x + ps[1].x) / 2, y: (ps[0].y + ps[1].y) / 2 };
+      start.current = { x: mid.x, y: mid.y, vb: vbRef.current, dist: Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y), mid: toUser(mid.x, mid.y) };
+    } else start.current = { x: e.clientX, y: e.clientY, vb: vbRef.current };
+  };
+  const onPointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (!pointers.current.has(e.pointerId) || !start.current) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const el = svgRef.current!, st = start.current, ps = [...pointers.current.values()];
+    if (ps.length === 2 && st.dist && st.mid) {
+      const d = Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y);
+      const w = Math.min(1000, Math.max(MIN_W, st.vb.w * (st.dist / d)));
+      dragged.current = true;
+      setVb(clampVB({ w, x: st.mid.x - (st.mid.x - st.vb.x) * (w / st.vb.w), y: st.mid.y - (st.mid.y - st.vb.y) * (w / st.vb.w) }));
+      return;
+    }
+    const dx = e.clientX - st.x, dy = e.clientY - st.y;
+    if (!dragged.current && Math.hypot(dx, dy) < 5) return;
+    // على الجوال، الإصبع الواحد يمرّر الصفحة ما دامت الشبكة غير مكبّرة
+    if (e.pointerType === "touch" && st.vb.w >= 999) return;
+    if (!dragged.current) { dragged.current = true; el.setPointerCapture(e.pointerId); }
+    const k = st.vb.w / el.clientWidth;
+    cancelAnimationFrame(anim.current);
+    setVb(clampVB({ ...st.vb, x: st.vb.x - dx * k, y: st.vb.y - dy * k }));
+  };
+  const onPointerUp = (e: React.PointerEvent<SVGSVGElement>) => {
+    pointers.current.delete(e.pointerId);
+    if (!pointers.current.size) start.current = null;
+  };
+
   // /network#<slug> يفتح الشبكة على علَم محدّد
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
-    if (byId.has(id)) setSel(id); // eslint-disable-line react-hooks/set-state-in-effect
-  }, [byId]);
+    if (byId.has(id)) select(id); // eslint-disable-line react-hooks/set-state-in-effect
+  }, [byId, select]);
   const focus = hover ?? sel;
   const neighbors = useMemo(() => {
     if (!focus) return null;
@@ -33,6 +156,10 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
   const visible = (n: NetNode) => field === "all" || n.field === field;
   const selNode = sel ? byId.get(sel) : null;
   const selEdges = sel ? edges.filter((e) => e.from === sel || e.to === sel) : [];
+  // وحدة واحدة على الشاشة بوحدات اللوحة، ومستوى التكبير الفعلي مقارنةً بالعرض المرجعي
+  const k = vb.w / px;
+  const scale = (1000 / vb.w) * (px / 780);
+  const zoomed = vb.w < 999;
 
   return (
     <div className="nw">
@@ -42,8 +169,28 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
           <button key={f} type="button" className="pp-chip" data-field={f} aria-pressed={field === f} onClick={() => setField(f)}>{FIELD_LABELS[f]}</button>
         ))}
       </div>
+      <div className="nw-tools">
+        <input
+          className="nw-search" type="search" list="nw-names" placeholder="ابحث عن علَم في الشبكة…" aria-label="ابحث عن علَم في الشبكة"
+          value={query}
+          onChange={(e) => { setQuery(e.target.value); const id = byName.get(e.target.value.trim()); if (id) { select(id); setQuery(""); } }}
+        />
+        <datalist id="nw-names">{nodes.map((n) => <option key={n.id} value={n.name} />)}</datalist>
+        <div className="nw-zoom" role="group" aria-label="التكبير">
+          <button type="button" onClick={() => zoomCenter(1.6)} aria-label="تكبير">+</button>
+          <button type="button" onClick={() => zoomCenter(1 / 1.6)} aria-label="تصغير" disabled={!zoomed}>−</button>
+          <button type="button" onClick={() => animateTo(FULL)} aria-label="عرض الشبكة كاملة" disabled={!zoomed}>⤢</button>
+        </div>
+      </div>
       <div className="nw-stage" data-focus={focus ? "" : undefined}>
-        <svg viewBox="0 0 1000 1000" className="nw-svg" role="img" aria-label="شبكة العلاقات بين المبدعين">
+        <div className="nw-canvas">
+        <svg
+          ref={svgRef} viewBox={`${vb.x} ${vb.y} ${vb.w} ${vb.w}`} className="nw-svg" role="img" aria-label="شبكة العلاقات بين المبدعين"
+          data-zoomed={zoomed || undefined} data-dragging={dragged.current || undefined}
+          style={{ "--k": k } as React.CSSProperties}
+          onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}
+          onDoubleClick={(e) => { const u = toUser(e.clientX, e.clientY); zoomAt(2, u.x, u.y, true); }}
+        >
           <defs>
             <marker id="nw-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
               <path d="M0 0L10 5L0 10z" className="nw-arrow" />
@@ -57,7 +204,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
             // منحنى خفيف كي لا تتطابق الخطوط المتعاكسة
             const mx = (a.x + b.x) / 2 + (b.y - a.y) * 0.12, my = (a.y + b.y) / 2 - (b.x - a.x) * 0.12;
             const d = Math.hypot(b.x - mx, b.y - my) || 1;
-            const ex = b.x - ((b.x - mx) / d) * 20, ey = b.y - ((b.y - my) / d) * 20;
+            const ex = b.x - ((b.x - mx) / d) * 10 * k, ey = b.y - ((b.y - my) / d) * 10 * k;
             const directed = !["friend", "rival", "collaborated", "met", "family"].includes(e.type);
             return (
               <path key={i} d={`M${a.x} ${a.y}Q${mx} ${my} ${ex} ${ey}`} className="nw-edge" data-type={e.type}
@@ -67,19 +214,25 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
           })}
           {nodes.map((n) => {
             const dim = !visible(n) || (neighbors && !neighbors.has(n.id));
+            const label = sel === n.id || (neighbors?.has(n.id) ?? false) || n.lz <= scale + 1e-6;
+            const r = (5.5 + Math.min(n.deg, 12) * 0.45) * k;
             return (
               <g key={n.id} className="nw-node" data-field={n.field} data-dim={dim || undefined} data-sel={sel === n.id || undefined}
+                data-label={label || undefined}
                 tabIndex={0} role="button" aria-label={`${n.name}، ${n.span}`}
                 onMouseEnter={() => setHover(n.id)} onMouseLeave={() => setHover(null)}
                 onFocus={() => setHover(n.id)} onBlur={() => setHover(null)}
-                onClick={() => setSel((s) => (s === n.id ? null : n.id))}
-                onKeyDown={(ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); setSel((s) => (s === n.id ? null : n.id)); } }}>
-                <circle cx={n.x} cy={n.y} r={14} />
-                <text x={n.x} y={n.y + 34}>{n.name}</text>
+                onClick={() => { if (dragged.current) return; select(sel === n.id ? null : n.id); }}
+                onDoubleClick={(ev) => ev.stopPropagation()}
+                onKeyDown={(ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(sel === n.id ? null : n.id); } }}>
+                <circle cx={n.x} cy={n.y} r={r} />
+                <text x={n.x} y={n.y + r + 13 * k}>{n.name}</text>
               </g>
             );
           })}
         </svg>
+        <p className="nw-help">{zoomed ? "اسحب لتحريك الشبكة، ومرّر بإصبعين لتتنقّل فيها" : "كبّر بالأزرار أو بالنقر المزدوج أو Ctrl مع العجلة لتظهر كل الأسماء"}</p>
+        </div>
         <aside className="nw-panel" aria-live="polite">
           {selNode ? (
             <>
@@ -94,7 +247,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
                   return (
                     <li key={i}>
                       <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out)}</span>{" "}
-                      <button type="button" className="nw-link" onClick={() => setSel(other.id)}>{other.name}</button><Flag code={other.country} />
+                      <button type="button" className="nw-link" onClick={() => select(other.id)}>{other.name}</button><Flag code={other.country} />
                       <p>{e.note}</p>
                       <small>المصدر: {e.source.url ? <a href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.name}</a> : e.source.name}</small>
                     </li>

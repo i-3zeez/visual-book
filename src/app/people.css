@@ -392,7 +392,7 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-school-chip:is(:hover, :focus-visible)::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }
 @media (max-width: 720px) { .pp-name-row { justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .pp-school-chip::after { display: none; } }
-.pp-hero h1 .flag { font-size: 0.5em; vertical-align: 0.35em; }
+.pp-hero h1 .flag { width: 0.55em; vertical-align: 0.3em; }
 .pp-fullname .latin { display: inline-block; }
 
 /* أدوات الشبكة: البحث والتكبير */

@@ -1,0 +1,97 @@
+{
+  "slug": "kab-ibn-zuhayr",
+  "name": "كعب بن زهير",
+  "fullName": "كعب بن زهير بن أبي سُلمى المزني",
+  "nameLatin": "Ka'b ibn Zuhayr",
+  "epithet": "صاحب «بانت سعاد»",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "SA",
+  "era": "صدر الإسلام",
+  "born": {
+    "year": 600,
+    "approx": true,
+    "label": "نحو 600م",
+    "place": {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0
+    }
+  },
+  "died": {
+    "year": 662,
+    "approx": true,
+    "label": "نحو 42هـ / 662م"
+  },
+  "summary": "ابن زهير الشاعر، صاحب قصيدة «بانت سعاد» التي أنشدها بين يدي النبي ﷺ فخلع عليه بردته.",
+  "bio": {
+    "early": [
+      "نشأ في بيت شعر في نجد، أبوه زهير بن أبي سُلمى صاحب المعلّقة، فتعلّم منه الشعر صغيراً."
+    ],
+    "life": [
+      "قال شعراً في هجاء المسلمين فأُهدر دمه، ثم جاء المدينة سنة 630 تائباً متنكّراً، فأسلم وأنشد قصيدته «بانت سعاد» معتذراً مادحاً.",
+      "صارت القصيدة من أشهر قصائد العربية، وكثرت شروحها ومعارضاتها، وعُرفت بـ«البردة»."
+    ],
+    "death": [
+      "توفي نحو سنة 662."
+    ],
+    "distinction": [
+      "الاعتذار: قصيدة تحوّل بها مصيره.",
+      "الوراثة: شاعر ابن شاعر.",
+      "الأثر: أصل تقليد قصائد المدح النبوي."
+    ]
+  },
+  "works": [
+    {
+      "title": "بانت سعاد",
+      "year": 630,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "ديوان كعب بن زهير",
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0,
+      "note": "نشأته"
+    },
+    {
+      "name": "المدينة المنورة",
+      "country": "SA",
+      "lat": 24.47,
+      "lon": 39.61,
+      "from": 630,
+      "note": "إنشاد بانت سعاد"
+    }
+  ],
+  "relations": [
+    {
+      "to": "zuhayr",
+      "type": "family",
+      "note": "كعب ابن زهير بن أبي سُلمى، أخذ عنه الشعر ورواه.",
+      "source": {
+        "name": "Wikipedia — Ka'b ibn Zuhayr",
+        "url": "https://en.wikipedia.org/wiki/Ka'b_ibn_Zuhayr"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ka'b ibn Zuhayr"
+    },
+    {
+      "name": "Wikipedia — Ka'b ibn Zuhayr",
+      "url": "https://en.wikipedia.org/wiki/Ka'b_ibn_Zuhayr"
+    }
+  ]
+}

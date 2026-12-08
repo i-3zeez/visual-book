@@ -1,0 +1,152 @@
+{
+  "slug": "salieri",
+  "name": "سالييري",
+  "fullName": "أنطونيو سالييري",
+  "nameLatin": "Antonio Salieri",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي",
+    "قائد أوركسترا",
+    "معلّم"
+  ],
+  "country": "IT",
+  "countries": [
+    "AT"
+  ],
+  "era": "الكلاسيكية الموسيقية",
+  "schools": [
+    "classical-music"
+  ],
+  "born": {
+    "year": 1750,
+    "date": "1750-08-18",
+    "place": {
+      "name": "لينيانو",
+      "country": "IT",
+      "lat": 45.19,
+      "lon": 11.31
+    }
+  },
+  "died": {
+    "year": 1825,
+    "date": "1825-05-07",
+    "place": {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37
+    }
+  },
+  "summary": "قائد موسيقى البلاط في فيينا وأستاذ بيتهوفن وشوبرت وليست، الذي ظلمته أسطورة عداوته لموتسارت.",
+  "bio": {
+    "early": [
+      "وُلد في لينيانو قرب فيرونا لأسرة تاجر، وتيتّم في الخامسة عشرة، فأخذه المؤلّف غاسمان إلى فيينا."
+    ],
+    "life": [
+      "صار مؤلّف أوبرا ناجحاً في فيينا وباريس، ثم قائد موسيقى البلاط الإمبراطوري من 1788 حتى 1824.",
+      "علّم مجاناً أجيالاً من الموسيقيين، منهم بيتهوفن وشوبرت وليست وهامل. أما قصة تسميمه موتسارت فأسطورة بلا أساس."
+    ],
+    "death": [
+      "توفي في فيينا في مايو 1825."
+    ],
+    "distinction": [
+      "التعليم: أستاذ عظماء الجيل التالي.",
+      "الأوبرا: نجاح في فيينا وباريس.",
+      "التاريخ: براءته من الأسطورة."
+    ]
+  },
+  "works": [
+    {
+      "title": "الدانايد",
+      "year": 1784,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "تارار",
+      "year": 1787,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "القدّاس الجنائزي",
+      "year": 1804,
+      "kind": "موسيقى دينية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لينيانو",
+      "country": "IT",
+      "lat": 45.19,
+      "lon": 11.31,
+      "from": 1750,
+      "note": "مولده"
+    },
+    {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37,
+      "from": 1766,
+      "to": 1825,
+      "note": "البلاط الإمبراطوري ووفاته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1784,
+      "to": 1787,
+      "note": "أوبراته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "taught",
+      "note": "درس بيتهوفن على سالييري التأليف الصوتي والأوبرالي نحو 1799–1802، وأهداه سوناتات الكمان المصنّف 12.",
+      "source": {
+        "name": "Wikipedia — Antonio Salieri",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    },
+    {
+      "to": "schubert",
+      "type": "taught",
+      "note": "تتلمذ شوبرت على سالييري سنوات منذ صباه في جوقة البلاط.",
+      "source": {
+        "name": "Wikipedia — Antonio Salieri",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    },
+    {
+      "to": "liszt",
+      "type": "taught",
+      "note": "علّم سالييري ليست الصبي التأليف في فيينا سنة 1822.",
+      "source": {
+        "name": "Wikipedia — Antonio Salieri",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    },
+    {
+      "to": "mozart",
+      "type": "rival",
+      "note": "تنافس سالييري وموتسارت في فيينا، أما رواية أن سالييري سمّمه فأسطورة نشرتها لاحقاً مسرحية بوشكين وغيرها.",
+      "source": {
+        "name": "Wikipedia — Antonio Salieri",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Antonio Salieri"
+    },
+    {
+      "name": "Wikipedia — Antonio Salieri",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+    }
+  ]
+}

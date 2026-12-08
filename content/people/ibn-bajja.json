@@ -1,0 +1,139 @@
+{
+  "slug": "ibn-bajja",
+  "name": "ابن باجّة",
+  "fullName": "أبو بكر محمد بن يحيى بن الصائغ",
+  "nameLatin": "Ibn Bajja",
+  "epithet": "أفمباس",
+  "fields": [
+    "philosophy",
+    "science",
+    "music"
+  ],
+  "roles": [
+    "فيلسوف",
+    "طبيب",
+    "فلكي",
+    "موسيقي"
+  ],
+  "country": "ES",
+  "countries": [
+    "MA"
+  ],
+  "era": "عصر المرابطين",
+  "schools": [
+    "andalusian"
+  ],
+  "born": {
+    "year": 1085,
+    "approx": true,
+    "label": "نحو 1085",
+    "place": {
+      "name": "سرقسطة",
+      "country": "ES",
+      "lat": 41.65,
+      "lon": -0.88
+    }
+  },
+  "died": {
+    "year": 1138,
+    "label": "533هـ / 1138م",
+    "place": {
+      "name": "فاس",
+      "country": "MA",
+      "lat": 34.03,
+      "lon": -5.0
+    }
+  },
+  "summary": "أول فلاسفة الأندلس الكبار، صاحب «تدبير المتوحّد»، مهّد لابن طفيل وابن رشد.",
+  "bio": {
+    "early": [
+      "وُلد في سرقسطة، وتعلّم العلوم والموسيقى، فكان شاعراً وملحّناً إلى جانب الفلسفة."
+    ],
+    "life": [
+      "صار وزيراً لوالي سرقسطة المرابطي، ثم سُجن مدّة بعد سقوطها، وتنقّل بين إشبيلية وغرناطة وفاس.",
+      "شرح كتب أرسطو، وكتب «تدبير المتوحّد» عن الإنسان الذي يبلغ الكمال بالعقل في مجتمع ناقص."
+    ],
+    "death": [
+      "توفي في فاس سنة 1138، ويُروى أنه مات مسموماً."
+    ],
+    "distinction": [
+      "الفلسفة: بداية التقليد الأرسطي الأندلسي.",
+      "الموسيقى: تُنسب إليه ألحان أندلسية.",
+      "الأثر: ذكره ابن طفيل وأفاد منه ابن رشد."
+    ]
+  },
+  "works": [
+    {
+      "title": "تدبير المتوحّد",
+      "kind": "فلسفة"
+    },
+    {
+      "title": "رسالة الاتصال",
+      "kind": "فلسفة"
+    },
+    {
+      "title": "شروح على أرسطو",
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سرقسطة",
+      "country": "ES",
+      "lat": 41.65,
+      "lon": -0.88,
+      "from": 1085,
+      "to": 1118,
+      "note": "مولده ووزارته"
+    },
+    {
+      "name": "إشبيلية",
+      "country": "ES",
+      "lat": 37.39,
+      "lon": -5.98
+    },
+    {
+      "name": "غرناطة",
+      "country": "ES",
+      "lat": 37.18,
+      "lon": -3.6
+    },
+    {
+      "name": "فاس",
+      "country": "MA",
+      "lat": 34.03,
+      "lon": -5.0,
+      "to": 1138,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-tufayl",
+      "type": "influenced",
+      "note": "ذكر ابن طفيل ابن باجّة في مقدّمة «حي بن يقظان» وعدّه أثقب فلاسفة الأندلس ذهناً.",
+      "source": {
+        "name": "Wikipedia — Ibn Bajjah",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Bajjah"
+      }
+    },
+    {
+      "to": "ibn-rushd",
+      "type": "influenced",
+      "note": "أفاد ابن رشد من شروح ابن باجّة لأرسطو ونظريته في اتصال العقل.",
+      "source": {
+        "name": "Wikipedia — Ibn Bajjah",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Bajjah"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibn Bajja"
+    },
+    {
+      "name": "Wikipedia — Ibn Bajjah",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Bajjah"
+    }
+  ]
+}

@@ -1240,3 +1240,22 @@ html, body { overflow-x: clip; }
 .mood-chip[data-on] { border-color: var(--accent); background: var(--highlight); }
 .mood-chip:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
 .adm-moods { margin: 0.9rem 0 0.4rem; }
+
+/* ==========================================================================
+   الألواح الداكنة الكبيرة (المختارات، دعوات المُبدعين «انشر رسمتك» وأخواتها):
+   بلا لمعة على اللوح نفسه — اللمعة تبقى على الأزرار داخله — ويكبر قليلاً عند التمرير.
+   ========================================================================== */
+.featured::after, .vs-invite::after { display: none; }
+.featured, .vs-invite {
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.3s var(--ease);
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) {
+  .featured:hover, .vs-invite:hover {
+    transform: scale(1.015);
+    box-shadow: 0 40px 80px -30px rgba(28, 23, 18, 0.7);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .featured:hover, .vs-invite:hover { transform: none; }
+}

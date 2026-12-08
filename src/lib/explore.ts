@@ -9,7 +9,7 @@ export interface ExploreLink {
 }
 
 export const EXPLORE: readonly ExploreLink[] = [
-  { href: "/museum", name: "المتحف الأدبي", description: "مجالس الأدباء والفلاسفة والرسّامين والموسيقيين" },
+  { href: "/museum", name: "المتحف الأدبي", description: "متاحف الأدباء والفلاسفة والرسّامين والموسيقيين" },
   { href: "/people", name: "سير ذاتية", description: "سير الأدباء والفلاسفة والعلماء والفنانين" },
   { href: "/music", name: "الموسيقى", description: "أعلام الموسيقى الكلاسيكية وأعمالهم" },
   { href: "/science", name: "العلماء والمخترعون", description: "من ابن الهيثم إلى أينشتاين: متى ظهروا ومن أثّر في من" },

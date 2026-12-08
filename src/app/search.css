@@ -241,7 +241,7 @@
 
 /* ما لا يطابق يختفي؛ والزوائد (المختارات، «قريباً»، «عرض الكل») تغيب أثناء البحث */
 [data-filtered-out] { display: none !important; }
-main[data-filtering] :is(.featured, .mag-home, .otd-widget, .book-placeholder, .art-more, .shelf-soon, .pp-toc) { display: none !important; }
+main[data-filtering] :is(.featured, .mag-home, .book-placeholder, .art-more, .shelf-soon, .pp-toc) { display: none !important; }
 main[data-filtering] :is(.book-card, .art-card, .pp-card, .pp-school, .vs-note-card, .mag-toc > li, .mag-archive-item) {
   animation: live-in 0.3s var(--ease) both;
 }

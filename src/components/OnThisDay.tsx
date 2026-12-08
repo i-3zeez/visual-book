@@ -1,18 +1,14 @@
 "use client";
 
-import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import {
-  type DayItem,
   type DayKey,
   ALL_DAY_KEYS,
   MONTHS,
-  TYPE_VERBS,
   arNum,
   dayLabel,
-  pickHighlights,
   riyadhToday,
   yearLabel,
 } from "@/lib/on-this-day-types";
@@ -86,51 +82,5 @@ export function DayPicker({ day }: { day: DayKey }) {
       </label>
       <button type="submit" className="btn">اذهب</button>
     </form>
-  );
-}
-
-/** مختارات اليوم في الصفحة الرئيسية: تُجلب من /on-this-day/data/MM-DD.json */
-export function TodayWidget() {
-  const today = useRiyadhToday();
-  const [items, setItems] = useState<DayItem[] | null>(null);
-  const day = today?.split("|")[0] as DayKey | undefined;
-
-  useEffect(() => {
-    if (!day) return;
-    let alive = true;
-    fetch(`/on-this-day/data/${day}.json`)
-      .then((r) => (r.ok ? r.json() : []))
-      .then((list: DayItem[]) => alive && setItems(pickHighlights(list, 4)))
-      .catch(() => alive && setItems([]));
-    return () => { alive = false; };
-  }, [day]);
-
-  if (!day || !items?.length) return null;
-  return (
-    <section className="otd-widget" aria-label="في مثل هذا اليوم">
-      <div className="shelf-head">
-        <h2 className="shelf-title"><Link href={`/on-this-day/${day}`}>في مثل هذا اليوم</Link></h2>
-        <p>{dayLabel(day)}: مواليد ورحيل وكتب وعروض أولى وأحداث من تاريخ الأدب والفن والعالم.</p>
-      </div>
-      <ul className="otd-widget-list">
-        {items.map((it, i) => (
-          <li key={i}>
-            <span className="otd-year">{yearLabel(it.year)}</span>
-            <span className="otd-widget-kind">{TYPE_VERBS[it.type]}</span>
-            <span className="otd-widget-text">
-              {it.type === "birth" || it.type === "death" ? (
-                <>
-                  <strong>{it.person?.name}<Flag code={it.person?.country} /></strong>
-                  {it.text ? <> — {it.text}</> : null}
-                </>
-              ) : it.text}
-            </span>
-          </li>
-        ))}
-      </ul>
-      <div className="otd-more">
-        <Link href={`/on-this-day/${day}`} className="btn">كل ما حدث في {dayLabel(day)}</Link>
-      </div>
-    </section>
   );
 }

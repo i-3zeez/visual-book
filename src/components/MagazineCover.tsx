@@ -26,7 +26,8 @@ export function MagazineCover({ issue, size = "large", link = true, eager }: {
         <span className="mag-cover-mast">مَرقوم</span>
         <span className="mag-cover-meta">
           <span>المجلّة الشهرية</span>
-          <span>العدد {arabicNumber(issue.number)} · {issue.month}</span>
+          <span>العدد {arabicNumber(issue.number)}</span>
+          <span>{issue.month}</span>
         </span>
       </div>
       <div className="mag-cover-bottom">

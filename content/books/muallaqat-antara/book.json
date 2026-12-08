@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-antara",
-  "title": "معلّقة عنترة بن شدّاد",
+  "title": "معلّقة عنترة ابن شدّاد",
   "subtitle": "هل غادر الشعراء من متردم",
-  "author": "عنترة بن شدّاد العبسي",
+  "author": "عنترة ابن شدّاد العبسي",
   "authorDates": "ت. نحو 608م",
   "language": "ar",
   "era": "العصر الجاهلي، نجد",
@@ -16,7 +16,7 @@
   ],
   "cover": {
     "src": "/books/muallaqat-antara/cover.svg",
-    "alt": "غلاف معلّقة عنترة بن شدّاد بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة عنترة ابن شدّاد بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#3f6a5a",
@@ -107,12 +107,12 @@
     "promptPrefix": "Chivalric Arabic manuscript painting reinterpreted as an oil painting, pre-Islamic Najd, meadow green, raven black and sunset gold palette, a dark-skinned knight on a black horse, gold-leaf accents, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعنترة بن شدّاد في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعنترة ابن شدّاد في كل ظهور."
   },
   "characters": [
     {
       "id": "antara",
-      "name": "عنترة بن شدّاد",
+      "name": "عنترة ابن شدّاد",
       "role": "الشاعر",
       "visual": "Tall dark-skinned Arab knight in his thirties, short black beard, dark green cloak over mail, long spear, riding a black stallion"
     }

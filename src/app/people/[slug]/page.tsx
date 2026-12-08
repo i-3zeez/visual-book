@@ -181,7 +181,7 @@ export default async function PersonPage({ params }: Props) {
                           creditHref={au.commons ? commonsPage(au.commons) : undefined}
                         />
                       ))}
-                      {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP ↗</a>}
+                      {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP</a>}
                     </span>
                   </li>
                 );

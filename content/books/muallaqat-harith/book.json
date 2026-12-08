@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-harith",
-  "title": "معلّقة الحارث بن حلّزة",
+  "title": "معلّقة الحارث ابن حلّزة",
   "subtitle": "آذنتنا ببينها أسماء",
-  "author": "الحارث بن حلّزة اليشكري",
+  "author": "الحارث ابن حلّزة اليشكري",
   "authorDates": "ت. نحو 570م",
   "language": "ar",
   "era": "العصر الجاهلي، الحيرة",
   "year": 570,
   "category": "معلّقات",
-  "description": "خطبة المحامي الشاعر: ارتجلها شيخ من بكر أمام الملك عمرو بن هند ردّاً على خصومهم من تغلب، يفنّد التهم ويعدّد مآثر قومه ويذكّر بحلف ذي المجاز. قيل إنه أنشدها متوكّئاً على قوسه حتى انتظمت في كفّه شظاياها.",
+  "description": "خطبة المحامي الشاعر: ارتجلها شيخ من بكر أمام الملك عمرو ابن هند ردّاً على خصومهم من تغلب، يفنّد التهم ويعدّد مآثر قومه ويذكّر بحلف ذي المجاز. قيل إنه أنشدها متوكّئاً على قوسه حتى انتظمت في كفّه شظاياها.",
   "longDescription": [
     "القصيدة كاملة في 82 بيتاً على البحر الخفيف، موزّعة على 8 لوحات بحسب أغراضها: آذنتنا ببينها أسماء، الناقة كالنعامة، أنباء الأراقم، مكفهرّ على الحوادث، أيام بكر، آية الشقيقة، فككنا غلّ امرئ القيس، حلف ذي المجاز.",
     "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
   ],
   "cover": {
     "src": "/books/muallaqat-harith/cover.svg",
-    "alt": "غلاف معلّقة الحارث بن حلّزة بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة الحارث ابن حلّزة بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#a07a3a",
@@ -104,12 +104,12 @@
     "promptPrefix": "Arabic manuscript painting reinterpreted as an oil painting, Lakhmid court of Hira, crimson curtains, night blue and gold palette, distant fires, gold-leaf accents, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـالحارث بن حلّزة في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـالحارث ابن حلّزة في كل ظهور."
   },
   "characters": [
     {
       "id": "harith",
-      "name": "الحارث بن حلّزة",
+      "name": "الحارث ابن حلّزة",
       "role": "الشاعر",
       "visual": "Old Bedouin orator, long white beard, leaning on a bow, brown cloak over white tunic, white head-wrap"
     }

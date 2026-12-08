@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const issue = await getIssue((await params).issue);
   if (!issue) return {};
   return {
-    title: `${issue.title} — مجلّة مَرقوم، العدد ${issue.number}`,
+    title: `${issue.title} — مجلّة مَرقوم الشهرية، العدد ${issue.number}`,
     description: issue.coverLine,
     openGraph: { images: [magImageUrl(issue.cover, 1200)] },
   };
@@ -33,7 +33,7 @@ export default async function IssuePage({ params }: Props) {
       <SiteHeader />
       <main className="container">
         <nav className="art-hero" aria-label="مسار التصفح">
-          <Link href="/magazine" className="btn">→ مجلّة مَرقوم</Link>
+          <Link href="/magazine" className="btn">→ مجلّة مَرقوم الشهرية</Link>
         </nav>
 
         <section className="mag-issue-head">

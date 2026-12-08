@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const a = await getArticle(p.issue, p.article);
   if (!a) return {};
   return {
-    title: `${a.title} — مجلّة مَرقوم`,
+    title: `${a.title} — مجلّة مَرقوم الشهرية`,
     description: a.dek,
     openGraph: { type: "article", images: [magImageUrl(a.hero, 1200)] },
   };

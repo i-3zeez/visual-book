@@ -106,6 +106,9 @@
       "kind": "رواية"
     }
   ],
+  "relations": [
+    {"to": "balzac", "type": "translated", "note": "كانت أول أعمال دوستويفسكي المنشورة ترجمته الروسية لرواية بلزاك «أوجيني غرانديه» سنة 1844.", "source": {"name": "Wikipedia — Fyodor Dostoevsky", "url": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky"}}
+  ],
   "journeys": [
     {
       "name": "موسكو",

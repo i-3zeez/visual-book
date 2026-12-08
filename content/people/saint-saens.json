@@ -120,6 +120,7 @@
     }
   ],
   "relations": [
+    {"to": "faure", "type": "taught", "note": "درّس سان صانص فوريه في مدرسة نيدرماير وصارا صديقين طوال العمر.", "source": {"name": "Wikipedia — Gabriel Fauré", "url": "https://en.wikipedia.org/wiki/Gabriel_Faur%C3%A9"}},
     {
       "to": "liszt",
       "type": "friend",

@@ -1,0 +1,129 @@
+{
+  "slug": "mussorgsky",
+  "name": "موسورغسكي",
+  "fullName": "موديست موسورغسكي",
+  "nameLatin": "Modest Mussorgsky",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي"
+  ],
+  "country": "RU",
+  "era": "الرومانسية الروسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1839,
+    "date": "1839-03-21",
+    "place": {
+      "name": "كاريفو",
+      "country": "RU",
+      "lat": 56.62,
+      "lon": 29.87
+    }
+  },
+  "died": {
+    "year": 1881,
+    "date": "1881-03-28",
+    "place": {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31
+    }
+  },
+  "summary": "أكثر «الخمسة» الروس أصالة، صاحب «بوريس غودونوف» و«لوحات من معرض».",
+  "bio": {
+    "early": [
+      "وُلد في ضيعة كاريفو لأسرة من النبلاء الملّاك، وعلّمته أمه البيانو، ثم دخل مدرسة ضبّاط الحرس."
+    ],
+    "life": [
+      "استقال من الجيش ليتفرّغ للموسيقى، وانضمّ إلى «الخمسة»، وعمل موظفاً صغيراً ليعيش.",
+      "كتب أوبرا «بوريس غودونوف» عن نصّ بوشكين وعُرضت سنة 1874، وفي السنة نفسها كتب «لوحات من معرض» للبيانو في ذكرى صديقه الرسّام هارتمان."
+    ],
+    "death": [
+      "أنهكه الإدمان والفقر، وتوفي في سانت بطرسبرغ في مارس 1881، بعد أيام من رسم ريبين صورته الشهيرة."
+    ],
+    "distinction": [
+      "الواقعية: لحن يتبع نبرة الكلام الروسي.",
+      "الأصالة: تناغمات خشنة سبقت عصرها.",
+      "الشعب: الجموع بطلة الأوبرا."
+    ]
+  },
+  "works": [
+    {
+      "title": "ليلة على الجبل الأجرد",
+      "year": 1867,
+      "kind": "قصيدة سمفونية"
+    },
+    {
+      "title": "بوريس غودونوف",
+      "year": 1874,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "لوحات من معرض",
+      "year": 1874,
+      "kind": "بيانو"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كاريفو",
+      "country": "RU",
+      "lat": 56.62,
+      "lon": 29.87,
+      "from": 1839,
+      "note": "مولده"
+    },
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1849,
+      "to": 1881,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rimsky-korsakov",
+      "type": "friend",
+      "note": "سكن موسورغسكي وريمسكي-كورساكوف غرفة واحدة سنة 1871، وبعد موته نقّح ريمسكي أعماله ونشرها.",
+      "source": {
+        "name": "Wikipedia — Modest Mussorgsky",
+        "url": "https://en.wikipedia.org/wiki/Modest_Mussorgsky"
+      }
+    },
+    {
+      "to": "ravel",
+      "type": "inspired",
+      "note": "وزّع رافيل «لوحات من معرض» للأوركسترا سنة 1922 فصار توزيعه أشهر صورها.",
+      "source": {
+        "name": "Wikipedia — Pictures at an Exhibition",
+        "url": "https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition"
+      }
+    },
+    {
+      "to": "pushkin",
+      "type": "wrote-about",
+      "note": "بنى موسورغسكي أوبراه «بوريس غودونوف» على مسرحية بوشكين.",
+      "source": {
+        "name": "Wikipedia — Boris Godunov (opera)",
+        "url": "https://en.wikipedia.org/wiki/Boris_Godunov_(opera)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Modest Mussorgsky"
+    },
+    {
+      "name": "Wikipedia — Modest Mussorgsky",
+      "url": "https://en.wikipedia.org/wiki/Modest_Mussorgsky"
+    }
+  ]
+}

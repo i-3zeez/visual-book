@@ -118,6 +118,7 @@
     }
   ],
   "relations": [
+    {"to": "ptolemy", "type": "wrote-about", "note": "نقد الطوسي في «التذكرة» نموذج بطليموس واقترح بديلاً بمزدوجته.", "source": {"name": "Wikipedia — Nasir al-Din al-Tusi", "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi"}},
     {
       "to": "copernicus",
       "type": "influenced",

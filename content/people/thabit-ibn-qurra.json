@@ -94,6 +94,7 @@
     }
   ],
   "relations": [
+    {"to": "ptolemy", "type": "translated", "note": "نقّح ثابت ترجمة «المجسطي» لبطليموس إلى العربية.", "source": {"name": "Wikipedia — Almagest", "url": "https://en.wikipedia.org/wiki/Almagest"}},
     {
       "to": "euclid",
       "type": "translated",

@@ -110,6 +110,7 @@
     }
   ],
   "relations": [
+    {"to": "kafka", "type": "influenced", "note": "كتب كافكا في يومياته أن روايته «أمريكا» محاكاة لديكنز، خاصة «ديفيد كوبرفيلد».", "source": {"name": "Wikipedia — Amerika (novel)", "url": "https://en.wikipedia.org/wiki/Amerika_(novel)"}},
     {
       "to": "dostoevsky",
       "type": "influenced",

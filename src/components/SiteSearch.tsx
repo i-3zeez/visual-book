@@ -10,6 +10,7 @@ import {
   type PreparedEntry, type SearchEntry, type SearchHit, type SearchScope,
 } from "@/lib/search";
 import { CloseIcon, SearchIcon } from "./Icons";
+import { Flag } from "./Flag";
 
 /** الفهرس يُحمَّل مرة واحدة في الجلسة ويُشارك بين كل الصفحات */
 let indexPromise: Promise<PreparedEntry[]> | null = null;
@@ -203,7 +204,7 @@ export function SiteSearch() {
                           onClick={close}
                         >
                           <span className="search-hit-main">
-                            <span className="search-hit-title"><Highlight text={h.entry.t} mark={h.mark} /></span>
+                            <span className="search-hit-title"><Highlight text={h.entry.t} mark={h.mark} /><Flag code={h.entry.f} /></span>
                             {h.entry.d && <span className="search-hit-sub">{h.entry.d}</span>}
                           </span>
                           <span className="search-hit-kind" data-kind={h.entry.k}>{KIND_LABELS[h.entry.k]}</span>

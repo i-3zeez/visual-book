@@ -38,7 +38,7 @@ export interface DayItem {
   year: number;
   type: DayItemType;
   field?: OtdField;
-  person?: { slug: string; name: string; role?: string; href?: string };
+  person?: { slug: string; name: string; role?: string; href?: string; country?: string };
   text: string;
 }
 

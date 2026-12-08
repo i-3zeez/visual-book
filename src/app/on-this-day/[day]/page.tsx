@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 function Name({ it }: { it: DayItem }) {
   if (!it.person) return null;
-  return it.person.href ? <Link href={it.person.href} className="otd-name">{it.person.name}</Link> : <span className="otd-name">{it.person.name}</span>;
+  return <>{it.person.href ? <Link href={it.person.href} className="otd-name">{it.person.name}</Link> : <span className="otd-name">{it.person.name}</span>}<Flag code={it.person.country} /></>;
 }
 
 function Item({ it }: { it: DayItem }) {

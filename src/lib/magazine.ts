@@ -84,10 +84,13 @@ export async function linkedPeople(people: Article["people"]) {
   if (!people?.length) return [];
   const root = process.cwd();
   if (!(await exists(path.join(root, "src", "app", "people")))) return [];
-  const out: { slug: string; name: string; href: string }[] = [];
+  const out: { slug: string; name: string; href: string; country?: string }[] = [];
   for (const p of people) {
-    if (SLUG.test(p.slug) && (await exists(path.join(root, "content", "people", `${p.slug}.json`)))) {
-      out.push({ ...p, href: `/people/${p.slug}` });
+    const file = path.join(root, "content", "people", `${p.slug}.json`);
+    if (SLUG.test(p.slug) && (await exists(file))) {
+      let country: string | undefined;
+      try { country = (JSON.parse(await readFile(file, "utf8")) as { country?: string }).country; } catch { /* بلا علم */ }
+      out.push({ ...p, href: `/people/${p.slug}`, country });
     }
   }
   return out;

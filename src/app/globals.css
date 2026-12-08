@@ -1360,3 +1360,19 @@ html, body { overflow-x: clip; }
 }
 @keyframes title-gold { 50% { background-position: 100% 0; } }
 @media (prefers-reduced-motion: reduce) { .atlas-hero h1, .otd .hero h1 { animation: none; } }
+
+/* ==========================================================================
+   معاينة فقط — لون مكمّل: أخضر زيتي (فرع للمقارنة، لا يُدمج)
+   ========================================================================== */
+:root {
+  --ink-deep: #1e2619;
+  --ink-deep-2: #2f3a26;
+}
+:root, [data-theme="light"] { --accent: #55652f; --highlight: color-mix(in srgb, #55652f 20%, transparent); }
+[data-theme="sepia"] { --accent: #4d5a2a; --highlight: color-mix(in srgb, #4d5a2a 20%, transparent); }
+body::after {
+  content: "معاينة: أخضر زيتي";
+  position: fixed; inset-inline-start: 12px; bottom: 12px; z-index: 9999;
+  padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; pointer-events: none;
+  background: #1e2619; color: #e8cf96; border: 1px solid #c9a45c;
+}

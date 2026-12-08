@@ -68,7 +68,7 @@ function build(): Map<DayKey, DayItem[]> {
       name: bio?.name || p?.name || slug,
       role: p ? ROLE_LABELS[p.role] : undefined,
       href: bio ? `/people/${slug}` : undefined,
-      country: bio?.country,
+      country: bio?.country ?? p?.country,
     };
   };
 

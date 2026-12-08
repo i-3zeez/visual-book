@@ -15,6 +15,8 @@ export interface OtdPerson {
   field: OtdField;
   /** تعريف قصير بالعلَم يظهر تحت اسمه */
   note: string;
+  /** رمز الدولة (ISO 3166-1 alpha-2) لعلمه؛ إن كان له ملف سيرة فبلد السيرة هو المعتمد */
+  country?: string;
   /** YYYY-MM-DD (السنوات قبل 1000 بأربع خانات: 0965-09-23) */
   born?: string;
   died?: string;

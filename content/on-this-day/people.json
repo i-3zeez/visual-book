@@ -4,6 +4,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، رائد أوبرا نابولي",
+  "country": "IT",
   "died": "1725-10-24"
  },
  "abdel-halim-hafez": {
@@ -11,6 +12,7 @@
   "role": "musician",
   "field": "music",
   "note": "مطرب مصري، العندليب الأسمر",
+  "country": "EG",
   "born": "1929-06-21",
   "died": "1977-03-30"
  },
@@ -19,6 +21,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي سعودي، صاحب خماسية «مدن الملح»",
+  "country": "SA",
   "born": "1933-05-29",
   "died": "2004-01-24"
  },
@@ -27,6 +30,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي نيجيري، صاحب «الأشياء تتداعى»",
+  "country": "NG",
   "born": "1930-11-16",
   "died": "2013-03-21"
  },
@@ -35,6 +39,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب باليه «جيزيل»",
+  "country": "FR",
   "born": "1803-07-24",
   "died": "1856-05-03"
  },
@@ -50,6 +55,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وعالم اجتماع ألماني",
+  "country": "DE",
   "born": "1903-09-11",
   "died": "1969-08-06"
  },
@@ -58,6 +64,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، ملكة الرواية البوليسية",
+  "country": "GB",
   "born": "1890-09-15",
   "died": "1976-01-12"
  },
@@ -66,6 +73,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وحفّار إيطالي",
+  "country": "IT",
   "born": "1557-08-16",
   "died": "1602-03-22"
  },
@@ -82,6 +90,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بحري روسي أرمني الأصل، صاحب «الموجة التاسعة»",
+  "country": "RU",
   "born": "1817-07-29",
   "died": "1900-05-02"
  },
@@ -90,6 +99,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة روسية، صاحبة «قدّاس جنائزي»",
+  "country": "RU",
   "born": "1889-06-23",
   "died": "1966-03-05"
  },
@@ -98,6 +108,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ ياباني، صاحب «راشومون»",
+  "country": "JP",
   "born": "1892-03-01",
   "died": "1927-07-24"
  },
@@ -113,6 +124,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر عراقي، من روّاد الشعر الحر",
+  "country": "IQ",
   "born": "1926-12-19",
   "died": "1999-08-03"
  },
@@ -121,6 +133,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر عراقي، شاعر العرب الأكبر",
+  "country": "IQ",
   "born": "1899-07-26",
   "died": "1997-07-27"
  },
@@ -129,6 +142,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وكاتب سوري",
+  "country": "SY",
   "born": "1934-12-12",
   "died": "2006-04-03"
  },
@@ -167,6 +181,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف بيانو إسباني، صاحب متتالية «إيبيريا»",
+  "country": "ES",
   "born": "1860-05-29",
   "died": "1909-05-18"
  },
@@ -175,6 +190,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري ومفكّر إيطالي من النهضة، صاحب «في فن الرسم»",
+  "country": "IT",
   "died": "1472-04-25"
  },
  "albinoni": {
@@ -182,6 +198,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي من عصر الباروك",
+  "country": "IT",
   "born": "1671-06-08",
   "died": "1751-01-17"
  },
@@ -190,6 +207,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ بالييديشية، صاحب حكايات «طوبيا الحلّاب»",
+  "country": "UA",
   "born": "1859-03-02",
   "died": "1916-05-13"
  },
@@ -198,6 +216,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام هولندي-بريطاني للعالم القديم",
+  "country": "NL",
   "born": "1836-01-08",
   "died": "1912-06-25"
  },
@@ -206,6 +225,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر مصري، صاحب «لا تصالح»",
+  "country": "EG",
   "born": "1940-06-23",
   "died": "1983-05-21"
  },
@@ -222,6 +242,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة فرنسية-أمريكية، صاحبة «اليوميات»",
+  "country": "FR",
   "born": "1903-02-21"
  },
  "andersen": {
@@ -229,6 +250,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب دنماركي، صاحب «فرخ البط القبيح»",
+  "country": "DK",
   "born": "1805-04-02",
   "died": "1875-08-04"
  },
@@ -237,6 +259,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ ومسرحي روسي",
+  "country": "RU",
   "born": "1871-08-21"
  },
  "andric": {
@@ -244,6 +267,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي يوغوسلافي، صاحب «جسر على نهر درينا»، نوبل 1961",
+  "country": "RS",
   "died": "1975-03-13"
  },
  "anne-bronte": {
@@ -251,6 +275,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية وشاعرة إنجليزية، صغرى الأخوات برونتي",
+  "country": "GB",
   "born": "1820-01-17",
   "died": "1849-05-28"
  },
@@ -259,6 +284,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من روّاد الباروك",
+  "country": "IT",
   "born": "1560-11-03",
   "died": "1609-07-15"
  },
@@ -267,6 +293,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، رائد الحداثة الشعرية",
+  "country": "FR",
   "born": "1880-08-26",
   "died": "1918-11-09"
  },
@@ -275,6 +302,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وروائي فرنسي",
+  "country": "FR",
   "born": "1897-10-03",
   "died": "1982-12-24"
  },
@@ -283,6 +311,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي",
+  "country": "GB",
   "died": "1931-05-27"
  },
  "arp": {
@@ -290,6 +319,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات ورسّام وشاعر ألماني-فرنسي من الدادائية",
+  "country": "DE",
   "born": "1886-09-16",
   "died": "1966-06-07"
  },
@@ -298,6 +328,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو تشيلي",
+  "country": "CL",
   "born": "1903-02-06",
   "died": "1991-06-09"
  },
@@ -306,6 +337,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وشاعر فرنسي، صاحب «مسرح القسوة»",
+  "country": "FR",
   "born": "1896-09-04",
   "died": "1948-03-04"
  },
@@ -314,6 +346,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أمريكي روسي المولد، من أعلام الخيال العلمي وصاحب سلسلة «الأساس»",
+  "country": "US",
   "born": "1920-01-02",
   "died": "1992-04-06"
  },
@@ -322,6 +355,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي غواتيمالي، نوبل 1967",
+  "country": "GT",
   "born": "1899-10-19",
   "died": "1974-06-09"
  },
@@ -330,6 +364,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي-أمريكي",
+  "country": "GB",
   "born": "1907-02-21",
   "died": "1973-09-29"
  },
@@ -338,6 +373,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، صاحبة «كبرياء وتحامل»",
+  "country": "GB",
   "born": "1775-12-16",
   "died": "1817-07-18"
  },
@@ -354,6 +390,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ روسي، صاحب «الفرسان الحمر»",
+  "country": "RU",
   "born": "1894-07-13"
  },
  "bach": {
@@ -369,6 +406,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أيرلندي-بريطاني تعبيري",
+  "country": "IE",
   "born": "1909-10-28",
   "died": "1992-04-28"
  },
@@ -377,6 +415,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، مؤسّس «الخمسة الأقوياء»",
+  "country": "RU",
   "born": "1837-01-02",
   "died": "1910-05-29"
  },
@@ -385,6 +424,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي بولندي الأصل",
+  "country": "FR",
   "born": "1908-02-29",
   "died": "2001-02-18"
  },
@@ -401,6 +441,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أمريكي، صاحب «أداجيو للوتريات»",
+  "country": "US",
   "born": "1910-03-09",
   "died": "1981-01-23"
  },
@@ -409,6 +450,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات وكاتب ألماني تعبيري",
+  "country": "DE",
   "born": "1870-01-02",
   "died": "1938-10-24"
  },
@@ -417,6 +459,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ومسرحي اسكتلندي، صاحب «بيتر بان»",
+  "country": "GB",
   "born": "1860-05-09",
   "died": "1937-06-19"
  },
@@ -425,6 +468,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف غيتار ومؤلّف باراغواياني",
+  "country": "PY",
   "died": "1944-08-07"
  },
  "barthes": {
@@ -432,6 +476,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "ناقد ومفكّر فرنسي",
+  "country": "FR",
   "born": "1915-11-12",
   "died": "1980-03-25"
  },
@@ -448,6 +493,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ياباني، سيّد الهايكو",
+  "country": "JP",
   "died": "1694-11-28"
  },
  "bataille": {
@@ -455,6 +501,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب ومفكّر فرنسي",
+  "country": "FR",
   "born": "1897-09-10",
   "died": "1962-07-08"
  },
@@ -463,6 +510,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، صاحب «أزهار الشر»",
+  "country": "FR",
   "born": "1821-04-09",
   "died": "1867-08-31"
  },
@@ -471,6 +519,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي بالأبيض والأسود، من أعلام الآرت نوفو",
+  "country": "GB",
   "born": "1872-08-21",
   "died": "1898-03-16"
  },
@@ -479,6 +528,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي فرنسي، صاحب «حلّاق إشبيلية» و«زواج فيغارو»",
+  "country": "FR",
   "born": "1732-01-24",
   "died": "1799-05-18"
  },
@@ -487,6 +537,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوفة وكاتبة فرنسية",
+  "country": "FR",
   "born": "1908-01-09",
   "died": "1986-04-14"
  },
@@ -495,6 +546,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي أيرلندي، صاحب «في انتظار غودو»",
+  "country": "IE",
   "born": "1906-04-13",
   "died": "1989-12-22"
  },
@@ -511,6 +563,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «نورما»",
+  "country": "IT",
   "born": "1801-11-03",
   "died": "1835-09-23"
  },
@@ -519,6 +572,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من مدرسة البندقية",
+  "country": "IT",
   "died": "1516-11-29"
  },
  "ben-jonson": {
@@ -526,6 +580,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وشاعر إنجليزي معاصر لشكسبير",
+  "country": "GB",
   "born": "1572-06-11",
   "died": "1637-08-06"
  },
@@ -534,6 +589,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف نمساوي، صاحب أوبرا «فوتسيك»",
+  "country": "AT",
   "born": "1885-02-09",
   "died": "1935-12-24"
  },
@@ -542,6 +598,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف فرنسي، نوبل للآداب 1927",
+  "country": "FR",
   "born": "1859-10-18",
   "died": "1941-01-04"
  },
@@ -550,6 +607,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي طليعي",
+  "country": "IT",
   "born": "1925-10-24",
   "died": "2003-05-27"
  },
@@ -566,6 +624,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات ومعماري إيطالي، سيّد الباروك الروماني",
+  "country": "IT",
   "born": "1598-12-07",
   "died": "1680-11-28"
  },
@@ -574,6 +633,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وقائد أوركسترا أمريكي، صاحب «قصة الحي الغربي»",
+  "country": "US",
   "born": "1918-08-25",
   "died": "1990-10-14"
  },
@@ -582,6 +642,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أمريكي ساخر، صاحب «قاموس الشيطان»",
+  "country": "US",
   "born": "1842-06-24"
  },
  "bizet": {
@@ -589,6 +650,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب أوبرا «كارمن»",
+  "country": "FR",
   "born": "1838-10-25",
   "died": "1875-06-03"
  },
@@ -597,6 +659,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وروائي نرويجي، نوبل 1903",
+  "country": "NO",
   "born": "1832-12-08",
   "died": "1910-04-26"
  },
@@ -605,6 +668,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ورسّام إنجليزي، صاحب «أغاني البراءة والتجربة»",
+  "country": "GB",
   "born": "1757-11-28",
   "died": "1827-08-12"
  },
@@ -613,6 +677,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة دنماركية، صاحبة «خارج أفريقيا»",
+  "country": "DK",
   "died": "1962-09-07"
  },
  "blyton": {
@@ -620,6 +685,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة إنجليزية لأدب الصغار، صاحبة «المغامرون الخمسة»",
+  "country": "GB",
   "born": "1897-08-11",
   "died": "1968-11-28"
  },
@@ -628,6 +694,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إيطالي، صاحب «الديكاميرون»",
+  "country": "IT",
   "died": "1375-12-21"
  },
  "boccherini": {
@@ -635,6 +702,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف تشيلو إيطالي",
+  "country": "IT",
   "born": "1743-02-19",
   "died": "1805-05-28"
  },
@@ -643,6 +711,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء دنماركي",
+  "country": "DK",
   "born": "1885-10-07",
   "died": "1962-11-18"
  },
@@ -651,6 +720,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وناقد فرنسي، صاحب «فن الشعر»",
+  "country": "FR",
   "died": "1711-03-13"
  },
  "bonnard": {
@@ -658,6 +728,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي من جماعة «الأنبياء»",
+  "country": "FR",
   "born": "1867-10-03",
   "died": "1947-01-23"
  },
@@ -674,6 +745,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وكيميائي روسي، صاحب «في سهوب آسيا الوسطى»",
+  "country": "RU",
   "born": "1833-11-12",
   "died": "1887-02-27"
  },
@@ -682,6 +754,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام هولندي، صاحب «حديقة المباهج الأرضية»",
+  "country": "NL",
   "died": "1516-08-09"
  },
  "boswell": {
@@ -689,6 +762,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب اسكتلندي، صاحب «حياة صامويل جونسون»",
+  "country": "GB",
   "died": "1795-05-19"
  },
  "botticelli": {
@@ -703,6 +777,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي من الروكوكو",
+  "country": "FR",
   "born": "1703-09-29",
   "died": "1770-05-30"
  },
@@ -711,6 +786,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فرنسي، تلميذ رودان",
+  "country": "FR",
   "born": "1861-10-30",
   "died": "1929-10-01"
  },
@@ -719,6 +795,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّاتة فرنسية-أمريكية، صاحبة منحوتة العنكبوت «مامان»",
+  "country": "FR",
   "born": "1911-12-25"
  },
  "bradbury": {
@@ -726,6 +803,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «فهرنهايت 451»",
+  "country": "US",
   "born": "1920-08-22"
  },
  "brahms": {
@@ -741,6 +819,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري إيطالي، واضع تصميم كاتدرائية القديس بطرس",
+  "country": "IT",
   "died": "1514-03-11"
  },
  "brancusi": {
@@ -748,6 +827,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات روماني، رائد النحت الحديث",
+  "country": "RO",
   "born": "1876-02-19",
   "died": "1957-03-16"
  },
@@ -756,6 +836,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، شريك بيكاسو في التكعيبية",
+  "country": "FR",
   "born": "1882-05-13",
   "died": "1963-08-31"
  },
@@ -764,6 +845,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي ألماني، صاحب «الأم شجاعة»",
+  "country": "DE",
   "born": "1898-02-10",
   "died": "1956-08-14"
  },
@@ -772,6 +854,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «قدّاس الحرب»",
+  "country": "GB",
   "born": "1913-11-22",
   "died": "1976-12-04"
  },
@@ -780,6 +863,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر روسي-أمريكي، نوبل 1987",
+  "country": "RU",
   "born": "1940-05-24",
   "died": "1996-01-28"
  },
@@ -788,6 +872,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلورنسي من التكلّفية",
+  "country": "IT",
   "born": "1503-11-17",
   "died": "1572-11-23"
  },
@@ -796,6 +881,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، صاحب كونشرتو الكمان الأول",
+  "country": "DE",
   "born": "1838-01-06",
   "died": "1920-10-02"
  },
@@ -804,6 +890,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف نمساوي، صاحب السيمفونيات الكبرى",
+  "country": "AT",
   "born": "1824-09-04",
   "died": "1896-10-11"
  },
@@ -812,6 +899,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلمنكي، مصوّر حياة الفلاحين",
+  "country": "BE",
   "died": "1569-09-09"
  },
  "bruno-walter": {
@@ -819,6 +907,7 @@
   "role": "musician",
   "field": "music",
   "note": "قائد أوركسترا ألماني",
+  "country": "DE",
   "born": "1876-09-15",
   "died": "1962-02-17"
  },
@@ -827,6 +916,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي، صاحب «آخر أيام بومبي»",
+  "country": "RU",
   "born": "1799-12-23"
  },
  "buber": {
@@ -834,6 +924,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف نمساوي، صاحب «أنا وأنت»",
+  "country": "AT",
   "born": "1878-02-08",
   "died": "1965-06-13"
  },
@@ -842,6 +933,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم طبيعة فرنسي، صاحب «التاريخ الطبيعي»",
+  "country": "FR",
   "born": "1707-09-07"
  },
  "bukowski": {
@@ -849,6 +941,7 @@
   "role": "writer",
   "field": "literature",
   "note": "شاعر وروائي أمريكي",
+  "country": "US",
   "born": "1920-08-16"
  },
  "bulgakov": {
@@ -856,6 +949,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي، صاحب «المعلّم ومارغريتا»",
+  "country": "RU",
   "born": "1891-05-15",
   "died": "1940-03-10"
  },
@@ -864,6 +958,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مفكّر أيرلندي، صاحب «تأمّلات في الثورة الفرنسية»",
+  "country": "IE",
   "born": "1729-01-12",
   "died": "1797-07-09"
  },
@@ -872,6 +967,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي من «جيل البِيت»",
+  "country": "US",
   "born": "1914-02-05",
   "died": "1997-08-02"
  },
@@ -880,6 +976,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف أرغن دنماركي-ألماني، قصده باخ مشياً ليسمعه",
+  "country": "DK",
   "died": "1707-05-09"
  },
  "byron": {
@@ -895,6 +992,7 @@
   "role": "musician",
   "field": "music",
   "note": "مغنّية أوبرا (سوبرانو) إسبانية",
+  "country": "ES",
   "born": "1933-04-12",
   "died": "2018-10-06"
  },
@@ -903,6 +1001,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي أكاديمي، صاحب «مولد فينوس»",
+  "country": "FR",
   "born": "1823-09-28",
   "died": "1889-01-23"
  },
@@ -911,6 +1010,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أمريكي تجريبي، صاحب «4′33″»",
+  "country": "US",
   "born": "1912-09-05",
   "died": "1992-08-12"
  },
@@ -919,6 +1019,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات أمريكي، مبتكر المنحوتات المتحرّكة",
+  "country": "US",
   "born": "1898-07-22",
   "died": "1976-11-11"
  },
@@ -927,6 +1028,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي إسباني من العصر الذهبي، صاحب «الحياة حلم»",
+  "country": "ES",
   "born": "1600-01-17"
  },
  "callas": {
@@ -934,6 +1036,7 @@
   "role": "musician",
   "field": "music",
   "note": "مغنّية أوبرا (سوبرانو) يونانية-أمريكية أسطورية",
+  "country": "GR",
   "born": "1923-12-02",
   "died": "1977-09-16"
  },
@@ -942,6 +1045,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إيطالي، صاحب «مدن لا مرئية»",
+  "country": "IT",
   "born": "1923-10-15",
   "died": "1985-09-19"
  },
@@ -950,6 +1054,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وفيلسوف فرنسي، صاحب «الغريب» و«الطاعون»",
+  "country": "FR",
   "born": "1913-11-07",
   "died": "1960-01-04"
  },
@@ -958,6 +1063,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، مصوّر البندقية",
+  "country": "IT",
   "died": "1768-04-19"
  },
  "canetti": {
@@ -965,6 +1071,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب بلغاري المولد بالألمانية، نوبل 1981",
+  "country": "BG",
   "born": "1905-07-25",
   "died": "1994-08-14"
  },
@@ -973,6 +1080,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات إيطالي من الكلاسيكية الجديدة",
+  "country": "IT",
   "born": "1757-11-01",
   "died": "1822-10-13"
  },
@@ -981,6 +1089,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات ألماني، مؤسّس نظرية المجموعات",
+  "country": "DE",
   "born": "1845-03-03",
   "died": "1918-01-06"
  },
@@ -989,6 +1098,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب تشيكي، صاحب مسرحية «R.U.R» التي ابتكرت كلمة «روبوت»",
+  "country": "CZ",
   "born": "1890-01-09",
   "died": "1938-12-25"
  },
@@ -997,6 +1107,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، سيّد الضوء والظل",
+  "country": "IT",
   "born": "1571-09-29",
   "died": "1610-07-18"
  },
@@ -1005,6 +1116,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات وطبيب إيطالي",
+  "country": "IT",
   "born": "1501-09-24",
   "died": "1576-09-21"
  },
@@ -1013,6 +1125,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي كوبي، من روّاد الواقعية السحرية",
+  "country": "CU",
   "born": "1904-12-26",
   "died": "1980-04-24"
  },
@@ -1021,6 +1134,7 @@
   "role": "musician",
   "field": "music",
   "note": "مغنّي أوبرا (تينور) إيطالي أسطوري",
+  "country": "IT",
   "born": "1873-02-25",
   "died": "1921-08-02"
  },
@@ -1029,6 +1143,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ وشاعر أمريكي",
+  "country": "US",
   "born": "1938-05-25",
   "died": "1988-08-02"
  },
@@ -1037,6 +1152,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف تشيلو وقائد أوركسترا كتالوني",
+  "country": "ES",
   "born": "1876-12-29",
   "died": "1973-10-22"
  },
@@ -1045,6 +1161,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب ومغامر إيطالي، صاحب المذكّرات الشهيرة «قصة حياتي»",
+  "country": "IT",
   "born": "1725-04-02",
   "died": "1798-06-04"
  },
@@ -1053,6 +1170,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة انطباعية أمريكية",
+  "country": "US",
   "born": "1844-05-22",
   "died": "1926-06-14"
  },
@@ -1061,6 +1179,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية أمريكية، صاحبة «يا رواد!»",
+  "country": "US",
   "died": "1947-04-24"
  },
  "cauchy": {
@@ -1068,6 +1187,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات فرنسي",
+  "country": "FR",
   "born": "1789-08-21",
   "died": "1857-05-23"
  },
@@ -1076,6 +1196,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر يوناني من الإسكندرية، صاحب «إيثاكا»",
+  "country": "GR",
   "born": "1863-04-29",
   "died": "1933-04-29"
  },
@@ -1091,6 +1212,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، أبو الفن الحديث",
+  "country": "FR",
   "born": "1839-01-19",
   "died": "1906-10-22"
  },
@@ -1099,6 +1221,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي-فرنسي، شاعر الألوان والأحلام",
+  "country": "RU",
   "born": "1887-07-07",
   "died": "1985-03-28"
  },
@@ -1107,6 +1230,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّفة وعازفة بيانو فرنسية",
+  "country": "FR",
   "born": "1857-08-08",
   "died": "1944-04-13"
  },
@@ -1115,6 +1239,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وعالم نبات ألماني، صاحب «بيتر شليميل»",
+  "country": "DE",
   "born": "1781-01-30"
  },
  "chandler": {
@@ -1122,6 +1247,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، مبتكر المحقّق «فيليب مارلو»",
+  "country": "US",
   "born": "1888-07-23",
   "died": "1959-03-26"
  },
@@ -1130,6 +1256,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي للطبيعة الصامتة",
+  "country": "FR",
   "born": "1699-11-02",
   "died": "1779-12-06"
  },
@@ -1138,6 +1265,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، صاحبة «جين إير»",
+  "country": "GB",
   "born": "1816-04-21",
   "died": "1855-03-31"
  },
@@ -1146,6 +1274,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، صاحب «حكايات كانتربري»",
+  "country": "GB",
   "died": "1400-10-25"
  },
  "chekhov": {
@@ -1161,6 +1290,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي أُعدم في الثورة",
+  "country": "FR",
   "died": "1794-07-25"
  },
  "cherubini": {
@@ -1168,6 +1298,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي عاش في باريس، صاحب أوبرا «ميديا»",
+  "country": "IT",
   "died": "1842-03-15"
  },
  "chirico": {
@@ -1175,6 +1306,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، رائد الرسم الميتافيزيقي",
+  "country": "IT",
   "born": "1888-07-10",
   "died": "1978-11-20"
  },
@@ -1191,6 +1323,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وكاتب روماني-فرنسي",
+  "country": "RO",
   "born": "1911-04-08",
   "died": "1995-06-20"
  },
@@ -1199,6 +1332,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ومؤلّف موسيقي ليتواني",
+  "country": "LT",
   "born": "1875-09-22",
   "died": "1911-04-10"
  },
@@ -1215,6 +1349,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر فرنسي من عصر الباروك",
+  "country": "FR",
   "died": "1682-11-23"
  },
  "claudel-camille": {
@@ -1222,6 +1357,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّاتة فرنسية، صاحبة «سنّ النضج»",
+  "country": "FR",
   "born": "1864-12-08",
   "died": "1943-10-19"
  },
@@ -1230,6 +1366,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف بيانو إيطالي-إنجليزي",
+  "country": "IT",
   "born": "1752-01-23",
   "died": "1832-03-10"
  },
@@ -1238,6 +1375,7 @@
   "role": "writer",
   "field": "literature",
   "note": "شاعر وكاتب وسينمائي فرنسي",
+  "country": "FR",
   "born": "1889-07-05",
   "died": "1963-10-11"
  },
@@ -1246,6 +1384,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، صاحب «أنشودة البحّار القديم»",
+  "country": "GB",
   "born": "1772-10-21",
   "died": "1834-07-25"
  },
@@ -1254,6 +1393,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي، صاحب «اللامنتمي»",
+  "country": "GB",
   "born": "1931-06-26",
   "died": "2013-12-05"
  },
@@ -1262,6 +1402,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب اسكتلندي، مبتكر «شيرلوك هولمز»",
+  "country": "GB",
   "born": "1859-05-22",
   "died": "1930-07-07"
  },
@@ -1270,6 +1411,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي بولندي-بريطاني، صاحب «قلب الظلام»",
+  "country": "PL",
   "born": "1857-12-03",
   "died": "1924-08-03"
  },
@@ -1278,6 +1420,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر إنجليزي، صاحب «عربة القش»",
+  "country": "GB",
   "born": "1776-06-11",
   "died": "1837-03-31"
  },
@@ -1286,6 +1429,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «آخر الموهيكانز»",
+  "country": "US",
   "born": "1789-09-15",
   "died": "1851-09-14"
  },
@@ -1302,6 +1446,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أمريكي، صاحب «ربيع الأبالاش»",
+  "country": "US",
   "born": "1900-11-14",
   "died": "1990-12-02"
  },
@@ -1310,6 +1455,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف كمان ومؤلّف إيطالي من عصر الباروك",
+  "country": "IT",
   "born": "1653-02-17",
   "died": "1713-01-08"
  },
@@ -1318,6 +1464,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي فرنسي، صاحب «السيد»",
+  "country": "FR",
   "born": "1606-06-06",
   "died": "1684-10-01"
  },
@@ -1326,6 +1473,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر فرنسي، تمهيد للانطباعية",
+  "country": "FR",
   "born": "1796-07-16",
   "died": "1875-02-22"
  },
@@ -1334,6 +1482,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أرجنتيني، صاحب «لعبة الحجلة»",
+  "country": "AR",
   "born": "1914-08-26",
   "died": "1984-02-12"
  },
@@ -1342,6 +1491,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ومعماري إيطالي من الباروك",
+  "country": "IT",
   "born": "1596-11-01",
   "died": "1669-05-16"
  },
@@ -1350,6 +1500,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف هاربسيكورد فرنسي، «كوبران العظيم»",
+  "country": "FR",
   "died": "1733-09-11"
  },
  "courbet": {
@@ -1357,6 +1508,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد الواقعية",
+  "country": "FR",
   "born": "1819-06-10",
   "died": "1877-12-31"
  },
@@ -1365,6 +1517,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، الابن الثاني لباخ ورائد الأسلوب «الحسّاس»",
+  "country": "DE",
   "born": "1714-03-08",
   "died": "1788-12-14"
  },
@@ -1373,6 +1526,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أيرلندي، صاحب «سجلات نارنيا»",
+  "country": "IE",
   "born": "1898-11-29",
   "died": "1963-11-22"
  },
@@ -1381,6 +1535,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وناقد روسي من «الخمسة الأقوياء»",
+  "country": "RU",
   "born": "1835-01-18",
   "died": "1918-03-26"
  },
@@ -1397,6 +1552,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ولاهوتي ألماني",
+  "country": "DE",
   "died": "1464-08-11"
  },
  "czerny": {
@@ -1420,6 +1576,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إسباني سريالي، صاحب «إصرار الذاكرة»",
+  "country": "ES",
   "born": "1904-05-11",
   "died": "1989-01-23"
  },
@@ -1428,6 +1585,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "كيميائي إنجليزي، صاحب النظرية الذرية الحديثة",
+  "country": "GB",
   "born": "1766-09-06",
   "died": "1844-07-27"
  },
@@ -1436,6 +1594,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إيطالي، صاحب «الكوميديا الإلهية»",
+  "country": "IT",
   "died": "1321-09-14"
  },
  "darwin": {
@@ -1443,6 +1602,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم طبيعة إنجليزي، صاحب «أصل الأنواع»",
+  "country": "GB",
   "born": "1809-02-12",
   "died": "1882-04-19"
  },
@@ -1451,6 +1611,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام كاريكاتير ونحّات فرنسي، ناقد عصره الساخر",
+  "country": "FR",
   "born": "1808-02-26",
   "died": "1879-02-10"
  },
@@ -1459,6 +1620,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد الكلاسيكية الجديدة وصاحب «موت مارا»",
+  "country": "FR",
   "born": "1748-08-30",
   "died": "1825-12-29"
  },
@@ -1467,6 +1629,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إيطالي، صاحب «القلب»",
+  "country": "IT",
   "died": "1908-03-11"
  },
  "de-broglie": {
@@ -1474,6 +1637,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء فرنسي، صاحب فكرة الطبيعة الموجية للمادة",
+  "country": "FR",
   "born": "1892-08-15",
   "died": "1987-03-19"
  },
@@ -1482,6 +1646,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إسباني، صاحب «ليالٍ في حدائق إسبانيا»",
+  "country": "ES",
   "born": "1876-11-23",
   "died": "1946-11-14"
  },
@@ -1498,6 +1663,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «روبنسون كروزو»",
+  "country": "GB",
   "died": "1731-04-24"
  },
  "degas": {
@@ -1505,6 +1671,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رسّام راقصات الباليه",
+  "country": "FR",
   "born": "1834-07-19",
   "died": "1917-09-27"
  },
@@ -1513,6 +1680,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلورنسي من عصر النهضة العليا",
+  "country": "IT",
   "born": "1486-07-16",
   "died": "1531-01-21"
  },
@@ -1521,6 +1689,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد الرومانسية وصاحب «الحرية تقود الشعب»",
+  "country": "FR",
   "born": "1798-04-26",
   "died": "1863-08-13"
  },
@@ -1529,6 +1698,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي للتاريخ",
+  "country": "FR",
   "born": "1797-07-17",
   "died": "1856-11-04"
  },
@@ -1537,6 +1707,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب باليه «كوبيليا»",
+  "country": "FR",
   "born": "1836-02-21",
   "died": "1891-01-16"
  },
@@ -1553,6 +1724,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «أبناء وعشّاق»",
+  "country": "GB",
   "born": "1885-09-11",
   "died": "1930-03-02"
  },
@@ -1569,6 +1741,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة أمريكية",
+  "country": "US",
   "born": "1830-12-10",
   "died": "1886-05-15"
  },
@@ -1577,6 +1750,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف فرنسي، محرّر «الموسوعة»",
+  "country": "FR",
   "born": "1713-10-05",
   "died": "1784-07-31"
  },
@@ -1585,6 +1759,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني",
+  "country": "DE",
   "died": "1911-10-01"
  },
  "dirac": {
@@ -1592,6 +1767,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء بريطاني، من مؤسّسي ميكانيكا الكمّ",
+  "country": "GB",
   "born": "1902-08-08",
   "died": "1984-10-20"
  },
@@ -1600,6 +1776,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية أمريكية، صاحبة «غابة الليل»",
+  "country": "US",
   "born": "1892-06-12",
   "died": "1982-06-18"
  },
@@ -1608,6 +1785,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات إيطالي من روّاد النهضة",
+  "country": "IT",
   "died": "1466-12-13"
  },
  "donizetti": {
@@ -1615,6 +1793,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «لوتشيا دي لاميرمور»",
+  "country": "IT",
   "born": "1797-11-29",
   "died": "1848-04-08"
  },
@@ -1623,6 +1802,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وحفّار فرنسي، مصوّر «الكوميديا الإلهية»",
+  "country": "FR",
   "born": "1832-01-06",
   "died": "1883-01-23"
  },
@@ -1639,6 +1819,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ روسي ساخر",
+  "country": "RU",
   "born": "1941-09-03",
   "died": "1990-08-24"
  },
@@ -1647,6 +1828,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالمة رياضيات وفيزياء فرنسية، مترجمة نيوتن إلى الفرنسية",
+  "country": "FR",
   "born": "1706-12-17",
   "died": "1749-09-10"
  },
@@ -1655,6 +1837,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازفة تشيلو إنجليزية",
+  "country": "GB",
   "born": "1945-01-26",
   "died": "1987-10-19"
  },
@@ -1663,6 +1846,7 @@
   "role": "painter",
   "field": "art",
   "note": "فنّان فرنسي، رائد الدادائية والفن المفاهيمي",
+  "country": "FR",
   "born": "1887-07-28",
   "died": "1968-10-02"
  },
@@ -1671,6 +1855,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي من الوحشيين",
+  "country": "FR",
   "born": "1877-06-03",
   "died": "1953-03-23"
  },
@@ -1679,6 +1864,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي",
+  "country": "FR",
   "born": "1884-06-30",
   "died": "1966-04-13"
  },
@@ -1695,6 +1881,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وحفّار ألماني من أعلام النهضة الشمالية",
+  "country": "DE",
   "born": "1471-05-21",
   "died": "1528-04-06"
  },
@@ -1703,6 +1890,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف أرغن فرنسي",
+  "country": "FR",
   "born": "1902-01-11",
   "died": "1986-06-16"
  },
@@ -1719,6 +1907,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ويلزي، صاحب «لا تدخل برفق في هذا الليل الطيب»",
+  "country": "GB",
   "born": "1914-10-27",
   "died": "1953-11-09"
  },
@@ -1727,6 +1916,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي واقعي",
+  "country": "US",
   "born": "1844-07-25",
   "died": "1916-06-25"
  },
@@ -1735,6 +1925,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وفيلسوف إيطالي، صاحب «اسم الوردة»",
+  "country": "IT",
   "born": "1932-01-05",
   "died": "2016-02-19"
  },
@@ -1751,6 +1942,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب فرنسي، مؤسّس جائزة غونكور",
+  "country": "FR",
   "born": "1822-05-26"
  },
  "edward-said": {
@@ -1758,6 +1950,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مفكّر وناقد فلسطيني-أمريكي، صاحب «الاستشراق»",
+  "country": "PS",
   "born": "1935-11-01",
   "died": "2003-09-25"
  },
@@ -1766,6 +1959,7 @@
   "role": "architect",
   "field": "art",
   "note": "مهندس فرنسي، باني برج إيفل",
+  "country": "FR",
   "born": "1832-12-15",
   "died": "1923-12-27"
  },
@@ -1782,6 +1976,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام يوناني المولد عاش في إسبانيا",
+  "country": "GR",
   "died": "1614-04-07"
  },
  "elgar": {
@@ -1789,6 +1984,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «تنويعات إنيغما»",
+  "country": "GB",
   "born": "1857-06-02",
   "died": "1934-02-23"
  },
@@ -1797,6 +1993,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي سريالي، صاحب «الحرية»",
+  "country": "FR",
   "born": "1895-12-14",
   "died": "1952-11-18"
  },
@@ -1805,6 +2002,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر يوناني، نوبل 1979",
+  "country": "GR",
   "born": "1911-11-02",
   "died": "1996-03-18"
  },
@@ -1813,6 +2011,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وكاتب أمريكي متعالٍ",
+  "country": "US",
   "born": "1803-05-25",
   "died": "1882-04-27"
  },
@@ -1821,6 +2020,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية وشاعرة إنجليزية، صاحبة «مرتفعات ويذرنغ»",
+  "country": "GB",
   "born": "1818-07-30",
   "died": "1848-12-19"
  },
@@ -1829,6 +2029,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب ألماني، صاحب «الحكاية التي لا تنتهي» و«مومو»",
+  "country": "DE",
   "born": "1929-11-12",
   "died": "1995-08-28"
  },
@@ -1837,6 +2038,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بلجيكي تعبيري",
+  "country": "BE",
   "died": "1949-11-19"
  },
  "er-burroughs": {
@@ -1844,6 +2046,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، مبتكر شخصية «طرزان»",
+  "country": "US",
   "born": "1875-09-01",
   "died": "1950-03-19"
  },
@@ -1852,6 +2055,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مفكّر هولندي من أعلام النزعة الإنسانية، صاحب «مديح الحماقة»",
+  "country": "NL",
   "died": "1536-07-12"
  },
  "ernst": {
@@ -1859,6 +2063,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني سريالي",
+  "country": "DE",
   "born": "1891-04-02",
   "died": "1976-04-01"
  },
@@ -1867,6 +2072,7 @@
   "role": "painter",
   "field": "art",
   "note": "فنّان هولندي، صاحب الأشكال المستحيلة",
+  "country": "NL",
   "born": "1898-06-17",
   "died": "1972-03-27"
  },
@@ -1875,6 +2081,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب وموسيقي ألماني رومانسي، صاحب حكاية «كسّارة البندق وملك الفئران»",
+  "country": "DE",
   "born": "1776-01-24",
   "died": "1822-06-25"
  },
@@ -1890,6 +2097,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة فلسطينية",
+  "country": "PS",
   "born": "1917-03-01",
   "died": "2003-12-12"
  },
@@ -1898,6 +2106,7 @@
   "role": "musician",
   "field": "music",
   "note": "مطربة لبنانية، سفيرة لبنان إلى النجوم",
+  "country": "LB",
   "born": "1934-11-21"
  },
  "fanny-mendelssohn": {
@@ -1905,6 +2114,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّفة وعازفة بيانو ألمانية، أخت فيلكس مندلسون",
+  "country": "DE",
   "died": "1847-05-14"
  },
  "faraday": {
@@ -1927,6 +2137,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «الصخب والعنف»",
+  "country": "US",
   "born": "1897-09-25",
   "died": "1962-07-06"
  },
@@ -1943,6 +2154,7 @@
   "role": "filmmaker",
   "field": "art",
   "note": "مخرج سينمائي إيطالي، صاحب «الحياة الحلوة»",
+  "country": "IT",
   "born": "1920-01-20",
   "died": "1993-10-31"
  },
@@ -1951,6 +2163,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات فرنسي، صاحب «مبرهنة فيرما الأخيرة»",
+  "country": "FR",
   "born": "1601-08-17"
  },
  "fitzgerald": {
@@ -1958,6 +2171,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «غاتسبي العظيم»",
+  "country": "US",
   "born": "1896-09-24",
   "died": "1940-12-21"
  },
@@ -1974,6 +2188,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «الطريق إلى الهند»",
+  "country": "GB",
   "born": "1879-01-01",
   "died": "1970-06-07"
  },
@@ -1982,6 +2197,7 @@
   "role": "composer",
   "field": "music",
   "note": "ملحّن أمريكي، أبو الأغنية الشعبية الأمريكية",
+  "country": "US",
   "died": "1864-01-13"
  },
  "fra-angelico": {
@@ -1989,6 +2205,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من النهضة المبكرة",
+  "country": "IT",
   "died": "1455-02-18"
  },
  "fragonard": {
@@ -1996,6 +2213,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، صاحب «الأرجوحة»",
+  "country": "FR",
   "born": "1732-04-05",
   "died": "1806-08-22"
  },
@@ -2004,6 +2222,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف إنجليزي، رائد المنهج التجريبي",
+  "country": "GB",
   "born": "1561-01-22",
   "died": "1626-04-09"
  },
@@ -2012,6 +2231,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف أرغن فرنسي بلجيكي المولد",
+  "country": "FR",
   "born": "1822-12-10",
   "died": "1890-11-08"
  },
@@ -2020,6 +2240,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري أمريكي، صاحب «بيت الشلّال»",
+  "country": "US",
   "born": "1867-06-08",
   "died": "1959-04-09"
  },
@@ -2036,6 +2257,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "طبيب نمساوي، مؤسّس التحليل النفسي",
+  "country": "AT",
   "born": "1856-05-06",
   "died": "1939-09-23"
  },
@@ -2052,6 +2274,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ومسرحي سويسري، صاحب «هومو فابر»",
+  "country": "CH",
   "born": "1911-05-15",
   "died": "1991-04-04"
  },
@@ -2060,6 +2283,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وكاتب فرنسي، رسم الجزائر وكتب «صيف في الصحراء»",
+  "country": "FR",
   "born": "1820-10-24",
   "died": "1876-08-27"
  },
@@ -2068,6 +2292,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي، صاحب «الطريق الذي لم يُسلك»",
+  "country": "US",
   "born": "1874-03-26",
   "died": "1963-01-29"
  },
@@ -2076,6 +2301,7 @@
   "role": "musician",
   "field": "music",
   "note": "قائد أوركسترا ألماني",
+  "country": "DE",
   "born": "1886-01-25",
   "died": "1954-11-30"
  },
@@ -2084,6 +2310,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام سويسري-بريطاني، صاحب «الكابوس»",
+  "country": "CH",
   "born": "1741-02-07",
   "died": "1825-04-16"
  },
@@ -2092,6 +2319,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بورتريه ومناظر إنجليزي",
+  "country": "GB",
   "died": "1788-08-02"
  },
  "galileo": {
@@ -2107,6 +2335,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «ملحمة آل فورسايت»، نوبل 1932",
+  "country": "GB",
   "born": "1867-08-14",
   "died": "1933-01-31"
  },
@@ -2115,6 +2344,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري كتالوني، صاحب كنيسة «ساغرادا فاميليا»",
+  "country": "ES",
   "born": "1852-06-25",
   "died": "1926-06-10"
  },
@@ -2123,6 +2353,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي ما بعد انطباعي، رسّام تاهيتي",
+  "country": "FR",
   "born": "1848-06-07",
   "died": "1903-05-08"
  },
@@ -2131,6 +2362,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وروائي فرنسي، صاحب «الفن للفن»",
+  "country": "FR",
   "died": "1872-10-23"
  },
  "gentileschi": {
@@ -2138,6 +2370,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة إيطالية من عصر الباروك",
+  "country": "IT",
   "born": "1593-07-08"
  },
  "george-eliot": {
@@ -2145,6 +2378,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، صاحبة «ميدل مارش»",
+  "country": "GB",
   "born": "1819-11-22",
   "died": "1880-12-22"
  },
@@ -2153,6 +2387,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي اسكتلندي من روّاد أدب الخيال",
+  "country": "GB",
   "born": "1824-12-10",
   "died": "1905-09-18"
  },
@@ -2161,6 +2396,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، صاحب «طوف ميدوسا»",
+  "country": "FR",
   "born": "1791-09-26",
   "died": "1824-01-26"
  },
@@ -2169,6 +2405,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي استشراقي",
+  "country": "FR",
   "born": "1824-05-11",
   "died": "1904-01-10"
  },
@@ -2177,6 +2414,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أمريكي، صاحب «رابسودي باللون الأزرق»",
+  "country": "US",
   "born": "1898-09-26",
   "died": "1937-07-11"
  },
@@ -2185,6 +2423,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فلسطيني، صاحب «رجال في الشمس»",
+  "country": "PS",
   "born": "1936-04-09",
   "died": "1972-07-08"
  },
@@ -2193,6 +2432,7 @@
   "role": "writer",
   "field": "literature",
   "note": "شاعر وروائي ودبلوماسي سعودي، صاحب «شقة الحرية»",
+  "country": "SA",
   "born": "1940-03-02",
   "died": "2010-08-15"
  },
@@ -2201,6 +2441,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فلورنسي، صاحب «أبواب الجنّة»",
+  "country": "IT",
   "died": "1455-12-01"
  },
  "giacometti": {
@@ -2208,6 +2449,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات ورسّام سويسري، صاحب التماثيل النحيلة",
+  "country": "CH",
   "born": "1901-10-10",
   "died": "1966-01-11"
  },
@@ -2224,6 +2466,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب فرنسي، نوبل للآداب 1947",
+  "country": "FR",
   "born": "1869-11-22",
   "died": "1951-02-19"
  },
@@ -2232,6 +2475,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أرجنتيني",
+  "country": "AR",
   "born": "1916-04-11",
   "died": "1983-06-25"
  },
@@ -2240,6 +2484,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «أندريا شينييه»",
+  "country": "IT",
   "born": "1867-08-28",
   "died": "1948-11-12"
  },
@@ -2248,6 +2493,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، رائد ما قبل النهضة",
+  "country": "IT",
   "died": "1337-01-08"
  },
  "giraudoux": {
@@ -2255,6 +2501,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي فرنسي",
+  "country": "FR",
   "born": "1882-10-29",
   "died": "1944-01-31"
  },
@@ -2263,6 +2510,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، صاحب باليه «ريموندا»",
+  "country": "RU",
   "born": "1865-08-10",
   "died": "1936-03-21"
  },
@@ -2271,6 +2519,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، صاحب باليه «الخشخاش الأحمر»",
+  "country": "RU",
   "born": "1875-01-11",
   "died": "1956-06-23"
  },
@@ -2279,6 +2528,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، أبو الموسيقى الكلاسيكية الروسية",
+  "country": "RU",
   "born": "1804-06-01",
   "died": "1857-02-15"
  },
@@ -2287,6 +2537,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، مجدّد الأوبرا وصاحب «أورفيو ويوريديس»",
+  "country": "DE",
   "born": "1714-07-02",
   "died": "1787-11-15"
  },
@@ -2295,6 +2546,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم منطق ورياضيات نمساوي، صاحب مبرهنتي عدم الاكتمال",
+  "country": "AT",
   "born": "1906-04-28",
   "died": "1978-01-14"
  },
@@ -2319,6 +2571,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «أمير الذباب»، نوبل 1983",
+  "country": "GB",
   "born": "1911-09-19",
   "died": "1993-06-19"
  },
@@ -2327,6 +2580,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي، صاحب «أوبلوموف»",
+  "country": "RU",
   "born": "1812-06-18"
  },
  "gordimer": {
@@ -2334,6 +2588,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية جنوب أفريقية، نوبل 1991",
+  "country": "ZA",
   "born": "1923-11-20"
  },
  "gorecki": {
@@ -2341,6 +2596,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف بولندي، صاحب «سيمفونية الأغاني الحزينة»",
+  "country": "PL",
   "born": "1933-12-06",
   "died": "2010-11-12"
  },
@@ -2349,6 +2605,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب روسي، صاحب «الأم»",
+  "country": "RU",
   "born": "1868-03-28",
   "died": "1936-06-18"
  },
@@ -2357,6 +2614,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو كندي، اشتهر بتسجيلات «تنويعات غولدبرغ»",
+  "country": "CA",
   "born": "1932-09-25",
   "died": "1982-10-04"
  },
@@ -2365,6 +2623,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب أوبرا «فاوست»",
+  "country": "FR",
   "born": "1818-06-17",
   "died": "1893-10-18"
  },
@@ -2381,6 +2640,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إنجليزي، صاحب «القوة والمجد»",
+  "country": "GB",
   "born": "1904-10-02"
  },
  "granados": {
@@ -2388,6 +2648,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إسباني، صاحب «غوييسكاس»",
+  "country": "ES",
   "born": "1867-07-27",
   "died": "1916-03-24"
  },
@@ -2396,6 +2657,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي",
+  "country": "FR",
   "born": "1725-08-21",
   "died": "1805-03-04"
  },
@@ -2412,6 +2674,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وشاعر نمساوي",
+  "country": "AT",
   "born": "1791-01-15",
   "died": "1872-01-21"
  },
@@ -2420,6 +2683,7 @@
   "role": "writer",
   "field": "literature",
   "note": "لغوي ألماني، جامع «حكايات الأخوين غريم» مع أخيه",
+  "country": "DE",
   "born": "1785-01-04",
   "died": "1863-09-20"
  },
@@ -2428,6 +2692,7 @@
   "role": "musician",
   "field": "music",
   "note": "راقصة باليه إيطالية، أول من رقصت «جيزيل»",
+  "country": "IT",
   "born": "1819-07-28",
   "died": "1899-05-20"
  },
@@ -2436,6 +2701,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري ألماني، مؤسّس مدرسة «الباوهاوس»",
+  "country": "DE",
   "born": "1883-05-18",
   "died": "1969-07-05"
  },
@@ -2444,6 +2710,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من الباروك",
+  "country": "IT",
   "born": "1575-11-04",
   "died": "1642-08-18"
  },
@@ -2467,6 +2734,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بورتريه هولندي",
+  "country": "NL",
   "died": "1666-08-26"
  },
  "hammershoi": {
@@ -2474,6 +2742,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام دنماركي، شاعر الغرف الصامتة",
+  "country": "DK",
   "born": "1864-05-15",
   "died": "1916-02-13"
  },
@@ -2490,6 +2759,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي سوري، صاحب «الشراع والعاصفة»",
+  "country": "SY",
   "born": "1924-03-09",
   "died": "2018-08-21"
  },
@@ -2498,6 +2768,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوفة سياسية ألمانية-أمريكية",
+  "country": "DE",
   "born": "1906-10-14",
   "died": "1975-12-04"
  },
@@ -2506,6 +2777,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومسرحي ألماني، بطل أوبرا فاغنر «أساتذة الغناء»",
+  "country": "DE",
   "born": "1494-11-05",
   "died": "1576-01-19"
  },
@@ -2514,6 +2786,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية أمريكية، صاحبة «أن تقتل طائراً بريئاً»",
+  "country": "US",
   "born": "1926-04-28",
   "died": "2016-02-19"
  },
@@ -2522,6 +2795,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي تشيكي ساخر، صاحب «الجندي الطيّب شفيك»",
+  "country": "CZ",
   "died": "1923-01-03"
  },
  "havel": {
@@ -2529,6 +2803,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي تشيكي ورئيس لاحقاً",
+  "country": "CZ",
   "born": "1936-10-05",
   "died": "2011-12-18"
  },
@@ -2537,6 +2812,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء نظرية بريطاني، صاحب «تاريخ موجز للزمن»",
+  "country": "GB",
   "born": "1942-01-08",
   "died": "2018-03-14"
  },
@@ -2545,6 +2821,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «الحرف القرمزي»",
+  "country": "US",
   "born": "1804-07-04",
   "died": "1864-05-19"
  },
@@ -2561,6 +2838,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب مصري، صاحب «زينب» أولى الروايات العربية الحديثة",
+  "country": "EG",
   "born": "1888-08-20",
   "died": "1956-12-08"
  },
@@ -2569,6 +2847,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني، صاحب «فينومينولوجيا الروح»",
+  "country": "DE",
   "born": "1770-08-27",
   "died": "1831-11-14"
  },
@@ -2577,6 +2856,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني، صاحب «الوجود والزمان»",
+  "country": "DE",
   "born": "1889-09-26",
   "died": "1976-05-26"
  },
@@ -2585,6 +2865,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف كمان ليتواني-أمريكي أسطوري",
+  "country": "LT",
   "born": "1901-02-02",
   "died": "1987-12-10"
  },
@@ -2601,6 +2882,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ألماني، أخو توماس مان",
+  "country": "DE",
   "died": "1950-03-12"
  },
  "helen-keller": {
@@ -2608,6 +2890,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة أمريكية صمّاء كفيفة، صاحبة «قصة حياتي»",
+  "country": "US",
   "born": "1880-06-27",
   "died": "1968-06-01"
  },
@@ -2624,6 +2907,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي-بريطاني",
+  "country": "US",
   "born": "1843-04-15",
   "died": "1916-02-28"
  },
@@ -2632,6 +2916,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي",
+  "country": "US",
   "born": "1891-12-26",
   "died": "1980-06-07"
  },
@@ -2640,6 +2925,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات إنجليزي",
+  "country": "GB",
   "born": "1898-07-30",
   "died": "1986-08-31"
  },
@@ -2648,6 +2934,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وشاعر ألماني",
+  "country": "DE",
   "born": "1744-08-25",
   "died": "1803-12-18"
  },
@@ -2656,6 +2943,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "كاتب ومفكّر روسي، صاحب «الماضي والأفكار»",
+  "country": "RU",
   "died": "1870-01-21"
  },
  "hesse": {
@@ -2663,6 +2951,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ألماني-سويسري، صاحب «سدهارتا» و«ذئب البراري»",
+  "country": "DE",
   "born": "1877-07-02",
   "died": "1962-08-09"
  },
@@ -2671,6 +2960,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات ألماني، صاحب مسائل هيلبرت الثلاث والعشرين",
+  "country": "DE",
   "born": "1862-01-23",
   "died": "1943-02-14"
  },
@@ -2679,6 +2969,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وحفّار ياباني، صاحب «محطات طوكايدو الثلاث والخمسون»",
+  "country": "JP",
   "died": "1858-10-12"
  },
  "hobbes": {
@@ -2686,6 +2977,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف إنجليزي، صاحب «اللفياثان»",
+  "country": "GB",
   "born": "1588-04-05",
   "died": "1679-12-04"
  },
@@ -2694,6 +2986,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام سويسري رمزي",
+  "country": "CH",
   "born": "1853-03-14",
   "died": "1918-05-19"
  },
@@ -2702,6 +2995,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وحفّار إنجليزي ساخر",
+  "country": "GB",
   "born": "1697-11-10",
   "died": "1764-10-26"
  },
@@ -2717,6 +3011,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني، رسّام بلاط هنري الثامن",
+  "country": "DE",
   "died": "1543-11-29"
  },
  "holderlin": {
@@ -2724,6 +3019,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ألماني رومانسي",
+  "country": "DE",
   "born": "1770-03-20",
   "died": "1843-06-07"
  },
@@ -2732,6 +3028,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي من «ما قبل الرفائيلية»",
+  "country": "GB",
   "died": "1910-09-07"
  },
  "holst": {
@@ -2739,6 +3036,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «الكواكب»",
+  "country": "GB",
   "born": "1874-09-21",
   "died": "1934-05-25"
  },
@@ -2747,6 +3045,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف سويسري-فرنسي، صاحب «باسيفيك 231»",
+  "country": "CH",
   "died": "1955-11-27"
  },
  "hopper": {
@@ -2754,6 +3053,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي، صاحب «صقور الليل»",
+  "country": "US",
   "born": "1882-07-22",
   "died": "1967-05-15"
  },
@@ -2762,6 +3062,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو روسي-أمريكي أسطوري",
+  "country": "RU",
   "born": "1903-10-01",
   "died": "1989-11-05"
  },
@@ -2770,6 +3071,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فرنسي، صاحب تمثال فولتير الجالس",
+  "country": "FR",
   "died": "1828-07-15"
  },
  "hugo": {
@@ -2777,6 +3079,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب فرنسي، صاحب «البؤساء» و«أحدب نوتردام»",
+  "country": "FR",
   "born": "1802-02-26",
   "died": "1885-05-22"
  },
@@ -2793,6 +3096,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف اسكتلندي تجريبي",
+  "country": "GB",
   "born": "1711-05-07",
   "died": "1776-08-25"
  },
@@ -2801,6 +3105,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني، مؤسّس الظاهراتية (الفينومينولوجيا)",
+  "country": "DE",
   "born": "1859-04-08",
   "died": "1938-04-27"
  },
@@ -2809,6 +3114,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «بالمقلوب»",
+  "country": "FR",
   "born": "1848-02-05"
  },
  "ibn-arabi": {
@@ -2816,6 +3122,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "متصوّف وشاعر أندلسي",
+  "country": "ES",
   "born": "1165-07-28",
   "died": "1240-11-16"
  },
@@ -2853,6 +3160,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي مصري",
+  "country": "EG",
   "born": "1919-01-01"
  },
  "ingres": {
@@ -2860,6 +3168,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي من أعلام الكلاسيكية الجديدة",
+  "country": "FR",
   "born": "1780-08-29",
   "died": "1867-01-14"
  },
@@ -2868,6 +3177,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وفيلسوف من شبه القارة الهندية",
+  "country": "PK",
   "born": "1877-11-09",
   "died": "1938-04-21"
  },
@@ -2876,6 +3186,7 @@
   "role": "composer",
   "field": "music",
   "note": "ملحّن أمريكي روسي المولد",
+  "country": "US",
   "died": "1989-09-22"
  },
  "ives": {
@@ -2883,6 +3194,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أمريكي مجدّد",
+  "country": "US",
   "died": "1954-05-19"
  },
  "jabra": {
@@ -2890,6 +3202,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وناقد ومترجم فلسطيني، صاحب «البحث عن وليد مسعود»",
+  "country": "PS",
   "born": "1919-08-28",
   "died": "1994-12-12"
  },
@@ -2898,6 +3211,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «نداء البرية»",
+  "country": "US",
   "born": "1876-01-12",
   "died": "1916-11-22"
  },
@@ -2906,6 +3220,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومتصوّف فارسي، صاحب «هفت أورنك»",
+  "country": "IR",
   "died": "1492-11-19"
  },
  "janacek": {
@@ -2913,6 +3228,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف تشيكي، صاحب أوبرا «يينوفا»",
+  "country": "CZ",
   "born": "1854-07-03",
   "died": "1928-08-12"
  },
@@ -2921,6 +3237,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "طبيب إنجليزي، رائد التطعيم ضد الجدري",
+  "country": "GB",
   "born": "1749-05-17",
   "died": "1823-01-26"
  },
@@ -2929,6 +3246,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف نمساوي، ملك الفالس وصاحب «الدانوب الأزرق»",
+  "country": "AT",
   "born": "1825-10-25",
   "died": "1899-06-03"
  },
@@ -2937,6 +3255,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "شاعر ومسرحي إنجليزي، صاحب «أوبرا الشحّاذ»",
+  "country": "GB",
   "born": "1685-06-30"
  },
  "josephine-baker": {
@@ -2944,6 +3263,7 @@
   "role": "musician",
   "field": "music",
   "note": "مغنّية وراقصة فرنسية أمريكية المولد",
+  "country": "FR",
   "born": "1906-06-03",
   "died": "1975-04-12"
  },
@@ -2952,6 +3272,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أيرلندي، صاحب «يوليسيس»",
+  "country": "IE",
   "born": "1882-02-02",
   "died": "1941-01-13"
  },
@@ -2960,6 +3281,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب فرنسي، شريك أخيه إدمون",
+  "country": "FR",
   "born": "1830-12-17",
   "died": "1870-06-20"
  },
@@ -2976,6 +3298,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "طبيب نفسي سويسري، مؤسّس علم النفس التحليلي",
+  "country": "CH",
   "born": "1875-07-26",
   "died": "1961-06-06"
  },
@@ -2984,6 +3307,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب ومؤرّخ لبناني، صاحب روايات تاريخ الإسلام ومجلة «الهلال»",
+  "country": "LB",
   "born": "1861-12-14",
   "died": "1914-07-21"
  },
@@ -2992,6 +3316,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، صاحب «المهرّجون»",
+  "country": "RU",
   "born": "1904-12-30",
   "died": "1987-02-14"
  },
@@ -3008,6 +3333,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة مكسيكية، صاحبة اللوحات الذاتية",
+  "country": "MX",
   "born": "1907-07-06",
   "died": "1954-07-13"
  },
@@ -3016,6 +3342,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي، رائد التجريد",
+  "country": "RU",
   "born": "1866-12-16",
   "died": "1944-12-13"
  },
@@ -3032,6 +3359,7 @@
   "role": "musician",
   "field": "music",
   "note": "قائد أوركسترا نمساوي، قاد فيلهارمونية برلين ثلاثة عقود",
+  "country": "AT",
   "born": "1908-04-05",
   "died": "1989-07-16"
  },
@@ -3040,6 +3368,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة سويسرية من الكلاسيكية الجديدة",
+  "country": "CH",
   "born": "1741-10-30",
   "died": "1807-11-05"
  },
@@ -3048,6 +3377,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ياباني، نوبل للآداب 1968",
+  "country": "JP",
   "born": "1899-06-14",
   "died": "1972-04-16"
  },
@@ -3056,6 +3386,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي يوناني، صاحب «زوربا اليوناني»",
+  "country": "GR",
   "born": "1883-02-18",
   "died": "1957-10-26"
  },
@@ -3080,6 +3411,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «في سوق فارسي»",
+  "country": "GB",
   "born": "1875-08-09",
   "died": "1959-11-26"
  },
@@ -3088,6 +3420,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أرمني، صاحب باليه «سبارتاكوس» و«رقصة السيوف»",
+  "country": "AM",
   "born": "1903-06-06",
   "died": "1978-05-01"
  },
@@ -3096,6 +3429,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر لبناني-مصري، شاعر القطرين",
+  "country": "LB",
   "born": "1872-07-01",
   "died": "1949-06-01"
  },
@@ -3104,6 +3438,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بلجيكي رمزي",
+  "country": "BE",
   "born": "1858-09-12",
   "died": "1921-11-12"
  },
@@ -3112,6 +3447,7 @@
   "role": "filmmaker",
   "field": "art",
   "note": "مخرج سينمائي إيراني، صاحب «طعم الكرز»",
+  "country": "IR",
   "born": "1940-06-22",
   "died": "2016-07-04"
  },
@@ -3120,6 +3456,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف دنماركي، أبو الوجودية",
+  "country": "DK",
   "born": "1813-05-05",
   "died": "1855-11-11"
  },
@@ -3128,6 +3465,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي، صاحب «كتاب الأدغال»",
+  "country": "GB",
   "born": "1865-12-30",
   "died": "1936-01-18"
  },
@@ -3136,6 +3474,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني تعبيري",
+  "country": "DE",
   "born": "1880-05-06",
   "died": "1938-06-15"
  },
@@ -3144,6 +3483,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام سويسري-ألماني، أستاذ في الباوهاوس",
+  "country": "CH",
   "born": "1879-12-18",
   "died": "1940-06-29"
  },
@@ -3152,6 +3492,7 @@
   "role": "musician",
   "field": "music",
   "note": "قائد أوركسترا ألماني-نمساوي",
+  "country": "DE",
   "born": "1930-07-03"
  },
  "klimt": {
@@ -3167,6 +3508,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ومربٍّ موسيقي مجري",
+  "country": "HU",
   "born": "1882-12-16",
   "died": "1967-03-06"
  },
@@ -3175,6 +3517,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام نمساوي تعبيري",
+  "country": "AT",
   "born": "1886-03-01",
   "died": "1980-02-22"
  },
@@ -3183,6 +3526,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف كمان ومؤلّف نمساوي",
+  "country": "AT",
   "born": "1875-02-02",
   "died": "1962-01-29"
  },
@@ -3191,6 +3535,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب روسي، صاحب الحكايات الخرافية على ألسنة الحيوان",
+  "country": "RU",
   "born": "1769-02-13",
   "died": "1844-11-21"
  },
@@ -3199,6 +3544,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف دنماركي ألماني المولد",
+  "country": "DK",
   "died": "1832-03-12"
  },
  "kundera": {
@@ -3206,6 +3552,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي تشيكي-فرنسي، صاحب «كائن لا تحتمل خفّته»",
+  "country": "CZ",
   "born": "1929-04-01",
   "died": "2023-07-11"
  },
@@ -3214,6 +3561,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي",
+  "country": "RU",
   "died": "1927-05-28"
  },
  "la-fontaine": {
@@ -3221,6 +3569,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، صاحب «الحكايات» على ألسنة الحيوان",
+  "country": "FR",
   "born": "1621-07-08",
   "died": "1695-04-13"
  },
@@ -3229,6 +3578,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، سيّد مشاهد ضوء الشموع",
+  "country": "FR",
   "died": "1652-01-30"
  },
  "laclos": {
@@ -3236,6 +3586,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «علاقات خطرة»",
+  "country": "FR",
   "born": "1741-10-18",
   "died": "1803-09-05"
  },
@@ -3244,6 +3595,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي رمزي",
+  "country": "FR",
   "born": "1860-08-16"
  },
  "lagerlof": {
@@ -3251,6 +3603,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية سويدية، أول امرأة تنال نوبل للآداب 1909",
+  "country": "SE",
   "died": "1940-03-16"
  },
  "lagrange": {
@@ -3258,6 +3611,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات إيطالي-فرنسي",
+  "country": "IT",
   "born": "1736-01-25",
   "died": "1813-04-10"
  },
@@ -3266,6 +3620,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازفة هاربسيكورد بولندية، أحيت آلة الباروك",
+  "country": "PL",
   "born": "1879-07-05"
  },
  "laura-ingalls-wilder": {
@@ -3273,6 +3628,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة أمريكية، صاحبة «البيت الصغير في البراري»",
+  "country": "US",
   "born": "1867-02-07"
  },
  "le-corbusier": {
@@ -3280,6 +3636,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري سويسري-فرنسي، رائد العمارة الحديثة",
+  "country": "CH",
   "born": "1887-10-06",
   "died": "1965-08-27"
  },
@@ -3288,6 +3645,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي تكعيبي",
+  "country": "FR",
   "born": "1881-02-04",
   "died": "1955-08-17"
  },
@@ -3304,6 +3662,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي",
+  "country": "GB",
   "born": "1853-09-21",
   "died": "1922-09-01"
  },
@@ -3312,6 +3671,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي بولندي، صاحب «سولاريس»",
+  "country": "PL",
   "born": "1921-09-12",
   "died": "2006-03-27"
  },
@@ -3320,6 +3680,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة بولندية من أسلوب الآرت ديكو",
+  "country": "PL",
   "born": "1898-05-16",
   "died": "1980-03-18"
  },
@@ -3328,6 +3689,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء فرنسي، صاحب «بندول فوكو»",
+  "country": "FR",
   "born": "1819-09-18",
   "died": "1868-02-11"
  },
@@ -3336,6 +3698,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «المهرّجون»",
+  "country": "IT",
   "born": "1857-04-23",
   "died": "1919-08-09"
  },
@@ -3344,6 +3707,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إيطالي",
+  "country": "IT",
   "born": "1798-06-29",
   "died": "1837-06-14"
  },
@@ -3352,6 +3716,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف نمساوي، والد موتسارت ومعلّمه",
+  "country": "AT",
   "died": "1787-05-28"
  },
  "lermontov": {
@@ -3367,6 +3732,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ وروائي روسي",
+  "country": "RU",
   "born": "1831-02-16"
  },
  "levitan": {
@@ -3374,6 +3740,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر روسي",
+  "country": "RU",
   "born": "1860-08-30",
   "died": "1900-08-04"
  },
@@ -3382,6 +3749,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي، صاحب «أليس في بلاد العجائب»",
+  "country": "GB",
   "born": "1832-01-27",
   "died": "1898-01-14"
  },
@@ -3390,6 +3758,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي من فن البوب",
+  "country": "US",
   "born": "1923-10-27",
   "died": "1997-09-29"
  },
@@ -3398,6 +3767,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف مجري، اشتهرت موسيقاه في فيلم «2001: أوديسة الفضاء»",
+  "country": "HU",
   "born": "1923-05-28",
   "died": "2006-06-12"
  },
@@ -3406,6 +3776,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّفة فرنسية، أول امرأة تنال جائزة روما للتأليف",
+  "country": "FR",
   "born": "1893-08-21",
   "died": "1918-03-15"
  },
@@ -3422,6 +3793,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية كندية، صاحبة «آن في المرتفعات الخضراء»",
+  "country": "CA",
   "born": "1874-11-30",
   "died": "1942-04-24"
  },
@@ -3430,6 +3802,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات روسي، من مؤسّسي الهندسة اللاإقليدية",
+  "country": "RU",
   "born": "1792-12-01"
  },
  "locke": {
@@ -3437,6 +3810,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف إنجليزي، أبو الليبرالية",
+  "country": "GB",
   "born": "1632-08-29",
   "died": "1704-10-28"
  },
@@ -3445,6 +3819,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي، صاحب «أغنية هياواثا»",
+  "country": "US",
   "died": "1882-03-24"
  },
  "loos": {
@@ -3452,6 +3827,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري نمساوي، صاحب «الزخرفة والجريمة»",
+  "country": "AT",
   "born": "1870-12-10",
   "died": "1933-08-23"
  },
@@ -3460,6 +3836,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي إسباني، «عنقاء العقول» وصاحب مئات المسرحيات",
+  "country": "ES",
   "born": "1562-11-25",
   "died": "1635-08-27"
  },
@@ -3468,6 +3845,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومسرحي إسباني، صاحب «عرس الدم»",
+  "country": "ES",
   "born": "1898-06-05",
   "died": "1936-08-19"
  },
@@ -3476,6 +3854,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري أمريكي، أبو ناطحات السحاب",
+  "country": "US",
   "born": "1856-09-03",
   "died": "1924-04-14"
  },
@@ -3484,6 +3863,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أمريكي من روّاد أدب الرعب",
+  "country": "US",
   "born": "1890-08-20",
   "died": "1937-03-15"
  },
@@ -3492,6 +3872,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي إيطالي الأصل في بلاط لويس الرابع عشر",
+  "country": "FR",
   "born": "1632-11-28",
   "died": "1687-03-22"
  },
@@ -3500,6 +3881,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مفكّر إيطالي، صاحب «الأمير»",
+  "country": "IT",
   "born": "1469-05-03",
   "died": "1527-06-21"
  },
@@ -3508,6 +3890,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني تعبيري من جماعة «الفارس الأزرق»",
+  "country": "DE",
   "born": "1887-01-03",
   "died": "1914-09-26"
  },
@@ -3516,6 +3899,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري ومصمّم اسكتلندي",
+  "country": "GB",
   "born": "1868-06-07",
   "died": "1928-12-10"
  },
@@ -3524,6 +3908,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي",
+  "country": "GB",
   "died": "1893-10-06"
  },
  "maeterlinck": {
@@ -3531,6 +3916,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وشاعر بلجيكي، صاحب «العصفور الأزرق»، نوبل 1911",
+  "country": "BE",
   "born": "1862-08-29",
   "died": "1949-05-06"
  },
@@ -3539,6 +3925,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بلجيكي سريالي، صاحب «خيانة الصور»",
+  "country": "BE",
   "born": "1898-11-21",
   "died": "1967-08-15"
  },
@@ -3555,6 +3942,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فلسطيني، صاحب «جدارية»",
+  "country": "PS",
   "born": "1941-03-13",
   "died": "2008-08-09"
  },
@@ -3563,6 +3951,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات مصري، صاحب تمثال «نهضة مصر»",
+  "country": "EG",
   "born": "1891-05-10",
   "died": "1934-03-28"
  },
@@ -3571,6 +3960,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وصحفي أمريكي",
+  "country": "US",
   "born": "1923-01-31",
   "died": "2007-11-10"
  },
@@ -3579,6 +3969,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف فرنسي",
+  "country": "FR",
   "born": "1638-08-06",
   "died": "1715-10-13"
  },
@@ -3587,6 +3978,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي، صاحب «المربّع الأسود»",
+  "country": "RU",
   "born": "1879-02-23",
   "died": "1935-05-15"
  },
@@ -3595,6 +3987,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي رمزي",
+  "country": "FR",
   "born": "1842-03-18",
   "died": "1898-09-09"
  },
@@ -3603,6 +3996,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «الوضع البشري»",
+  "country": "FR",
   "born": "1901-11-03",
   "died": "1976-11-23"
  },
@@ -3611,6 +4005,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر روسي",
+  "country": "RU",
   "died": "1938-12-27"
  },
  "manet": {
@@ -3618,6 +4013,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، جسر بين الواقعية والانطباعية",
+  "country": "FR",
   "born": "1832-01-23",
   "died": "1883-04-30"
  },
@@ -3626,6 +4022,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّة نيوزيلندية من روّاد القصة الحديثة",
+  "country": "NZ",
   "born": "1888-10-14",
   "died": "1923-01-09"
  },
@@ -3634,6 +4031,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من النهضة",
+  "country": "IT",
   "died": "1506-09-13"
  },
  "manzoni": {
@@ -3641,6 +4039,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إيطالي، صاحب «المخطوبان»",
+  "country": "IT",
   "born": "1785-03-07",
   "died": "1873-05-22"
  },
@@ -3649,6 +4048,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني تعبيري، صاحب «الحصان الأزرق»",
+  "country": "DE",
   "born": "1880-02-08",
   "died": "1916-03-04"
  },
@@ -3657,6 +4057,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية أمريكية، صاحبة «ذهب مع الريح»",
+  "country": "US",
   "born": "1900-11-08"
  },
  "marguerite-navarre": {
@@ -3664,6 +4065,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديبة وملكة فرنسية، صاحبة «الهيبتاميرون»",
+  "country": "FR",
   "born": "1492-04-11"
  },
  "marivaux": {
@@ -3671,6 +4073,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وروائي فرنسي",
+  "country": "FR",
   "born": "1688-02-04"
  },
  "marquet": {
@@ -3678,6 +4081,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي",
+  "country": "FR",
   "died": "1947-06-13"
  },
  "marquez": {
@@ -3685,6 +4089,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي كولومبي، صاحب «مئة عام من العزلة»",
+  "country": "CO",
   "born": "1927-03-06",
   "died": "2014-04-17"
  },
@@ -3693,6 +4098,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف واقتصادي ألماني",
+  "country": "DE",
   "born": "1818-05-05",
   "died": "1883-03-14"
  },
@@ -3701,6 +4107,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، صاحبة «فرانكنشتاين»",
+  "country": "GB",
   "born": "1797-08-30",
   "died": "1851-02-01"
  },
@@ -3709,6 +4116,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «فروسية ريفية»",
+  "country": "IT",
   "born": "1863-12-07",
   "died": "1945-08-02"
  },
@@ -3717,6 +4125,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وروائي إنجليزي",
+  "country": "GB",
   "born": "1878-06-01"
  },
  "massenet": {
@@ -3724,6 +4133,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا فرنسي، صاحب «تاييس» و«ويرتر»",
+  "country": "FR",
   "born": "1842-05-12",
   "died": "1912-08-13"
  },
@@ -3732,6 +4142,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بولندي للتاريخ",
+  "country": "PL",
   "born": "1838-06-24"
  },
  "matisse": {
@@ -3739,6 +4150,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد الوحشية",
+  "country": "FR",
   "born": "1869-12-31",
   "died": "1954-11-03"
  },
@@ -3770,6 +4182,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر روسي مستقبلي",
+  "country": "RU",
   "born": "1893-07-19",
   "died": "1930-04-14"
  },
@@ -3778,6 +4191,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «موبي ديك»",
+  "country": "US",
   "born": "1819-08-01",
   "died": "1891-09-28"
  },
@@ -3786,6 +4200,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلمنكي",
+  "country": "BE",
   "died": "1494-08-11"
  },
  "mendeleev": {
@@ -3793,6 +4208,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "كيميائي روسي، واضع الجدول الدوري",
+  "country": "RU",
   "born": "1834-02-08",
   "died": "1907-02-02"
  },
@@ -3809,6 +4225,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب فرنسي، صاحب قصة «كارمن»",
+  "country": "FR",
   "born": "1803-09-28",
   "died": "1870-09-23"
  },
@@ -3817,6 +4234,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب «رباعية لنهاية الزمن»",
+  "country": "FR",
   "born": "1908-12-10",
   "died": "1992-04-27"
  },
@@ -3825,6 +4243,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي تكعيبي",
+  "country": "FR",
   "born": "1883-06-24",
   "died": "1956-11-03"
  },
@@ -3833,6 +4252,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا ألماني، سيّد «الأوبرا الكبرى»",
+  "country": "DE",
   "born": "1791-09-05",
   "died": "1864-05-02"
  },
@@ -3841,6 +4261,7 @@
   "role": "painter",
   "field": "art",
   "note": "نحّات ورسّام إيطالي، صاحب سقف كنيسة سيستينا وتمثال «داود»",
+  "country": "IT",
   "born": "1475-03-06",
   "died": "1564-02-18"
  },
@@ -3849,6 +4270,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر بولندي رومانسي",
+  "country": "PL",
   "born": "1798-12-24",
   "died": "1855-11-26"
  },
@@ -3857,6 +4279,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري ألماني-أمريكي، صاحب عبارة «الأقل هو الأكثر»",
+  "country": "DE",
   "died": "1969-08-17"
  },
  "mikhail-naimy": {
@@ -3872,6 +4295,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف واقتصادي إنجليزي، صاحب «في الحرية»",
+  "country": "GB",
   "born": "1806-05-20",
   "died": "1873-05-08"
  },
@@ -3880,6 +4304,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي، صاحب «أوفيليا»",
+  "country": "GB",
   "born": "1829-06-08",
   "died": "1896-08-13"
  },
@@ -3888,6 +4313,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، صاحب «جامعات السنابل»",
+  "country": "FR",
   "born": "1814-10-04",
   "died": "1875-01-20"
  },
@@ -3896,6 +4322,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، صاحب «الفردوس المفقود»",
+  "country": "GB",
   "born": "1608-12-09",
   "died": "1674-11-08"
  },
@@ -3904,6 +4331,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات ألماني، صاحب مفهوم الزمكان",
+  "country": "DE",
   "born": "1864-06-22"
  },
  "minkus": {
@@ -3911,6 +4339,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف باليه نمساوي، صاحب «دون كيخوته» و«لا بايادير»",
+  "country": "AT",
   "died": "1917-12-07"
  },
  "mirbeau": {
@@ -3918,6 +4347,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ومسرحي فرنسي",
+  "country": "FR",
   "born": "1848-02-16",
   "died": "1917-02-16"
  },
@@ -3926,6 +4356,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام كتالوني سريالي",
+  "country": "ES",
   "born": "1893-04-20",
   "died": "1983-12-25"
  },
@@ -3934,6 +4365,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ياباني",
+  "country": "JP",
   "born": "1925-01-14",
   "died": "1970-11-25"
  },
@@ -3942,6 +4374,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة تشيلية، أول أديب من أمريكا اللاتينية ينال نوبل للآداب",
+  "country": "CL",
   "died": "1957-01-10"
  },
  "modigliani": {
@@ -3949,6 +4382,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ونحّات إيطالي، صاحب الوجوه الطويلة",
+  "country": "IT",
   "born": "1884-07-12",
   "died": "1920-01-24"
  },
@@ -3957,6 +4391,7 @@
   "role": "composer",
   "field": "music",
   "note": "ملحّن ومطرب مصري، موسيقار الأجيال",
+  "country": "EG",
   "died": "1991-05-04"
  },
  "moliere": {
@@ -3964,6 +4399,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي فرنسي، صاحب «البخيل» و«طرطوف»",
+  "country": "FR",
   "died": "1673-02-17"
  },
  "mondrian": {
@@ -3971,6 +4407,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام هولندي، رائد التجريد الهندسي",
+  "country": "NL",
   "born": "1872-03-07",
   "died": "1944-02-01"
  },
@@ -3987,6 +4424,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "كاتب فرنسي، مبتكر فن المقالة وصاحب «المقالات»",
+  "country": "FR",
   "born": "1533-02-28",
   "died": "1592-09-13"
  },
@@ -3995,6 +4433,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف فرنسي، صاحب «روح الشرائع»",
+  "country": "FR",
   "born": "1689-01-18",
   "died": "1755-02-10"
  },
@@ -4003,6 +4442,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، من روّاد الأوبرا وصاحب «أورفيو»",
+  "country": "IT",
   "born": "1567-05-15",
   "died": "1643-11-29"
  },
@@ -4011,6 +4451,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، شاعر الطبيعة الصامتة",
+  "country": "IT",
   "born": "1890-07-20",
   "died": "1964-06-18"
  },
@@ -4019,6 +4460,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي رمزي",
+  "country": "FR",
   "born": "1826-04-06",
   "died": "1898-04-18"
  },
@@ -4027,6 +4469,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة انطباعية فرنسية",
+  "country": "FR",
   "born": "1841-01-14",
   "died": "1895-03-02"
  },
@@ -4043,6 +4486,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام تشيكي، رائد فن الآرت نوفو",
+  "country": "CZ",
   "born": "1860-07-24",
   "died": "1939-07-14"
  },
@@ -4059,6 +4503,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إسباني من عصر الباروك",
+  "country": "ES",
   "died": "1682-04-03"
  },
  "musil": {
@@ -4066,6 +4511,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي نمساوي، صاحب «رجل بلا صفات»",
+  "country": "AT",
   "born": "1880-11-06",
   "died": "1942-04-15"
  },
@@ -4074,6 +4520,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومسرحي فرنسي رومانسي",
+  "country": "FR",
   "born": "1810-12-11",
   "died": "1857-05-02"
  },
@@ -4090,6 +4537,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو روسي، مؤسّس كونسرفتوار موسكو",
+  "country": "RU",
   "born": "1835-06-02",
   "died": "1881-03-23"
  },
@@ -4098,6 +4546,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي-أمريكي",
+  "country": "RU",
   "born": "1899-04-22",
   "died": "1977-07-02"
  },
@@ -4106,6 +4555,7 @@
   "role": "musician",
   "field": "music",
   "note": "معلّمة موسيقى فرنسية، تتلمذ عليها جيل من كبار المؤلّفين",
+  "country": "FR",
   "born": "1887-09-16",
   "died": "1979-10-22"
  },
@@ -4122,6 +4572,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات اسكتلندي، مبتكر اللوغاريتمات",
+  "country": "GB",
   "died": "1617-04-04"
  },
  "nazik-al-malaika": {
@@ -4137,6 +4588,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر تشيلي، نوبل للآداب 1971",
+  "country": "CL",
   "born": "1904-07-12",
   "died": "1973-09-23"
  },
@@ -4145,6 +4597,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّاتة أمريكية أوكرانية المولد",
+  "country": "US",
   "born": "1900-09-23",
   "died": "1988-04-17"
  },
@@ -4161,6 +4614,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف دنماركي",
+  "country": "DK",
   "born": "1865-06-09",
   "died": "1931-10-03"
  },
@@ -4169,6 +4623,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري برازيلي، مصمّم مباني برازيليا",
+  "country": "BR",
   "born": "1907-12-15"
  },
  "nietzsche": {
@@ -4176,6 +4631,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني، صاحب «هكذا تكلّم زرادشت»",
+  "country": "DE",
   "born": "1844-10-15",
   "died": "1900-08-25"
  },
@@ -4184,6 +4640,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، صاحب موسيقى «العرّاب»",
+  "country": "IT",
   "born": "1911-12-03",
   "died": "1979-04-10"
  },
@@ -4192,6 +4649,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر سوري، شاعر الحب والمرأة",
+  "country": "SY",
   "born": "1923-03-21",
   "died": "1998-04-30"
  },
@@ -4200,6 +4658,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "كيميائي ومخترع سويدي، مؤسّس جوائز نوبل",
+  "country": "SE",
   "born": "1833-10-21",
   "died": "1896-12-10"
  },
@@ -4208,6 +4667,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني تعبيري",
+  "country": "DE",
   "born": "1867-08-07",
   "died": "1956-04-15"
  },
@@ -4216,6 +4676,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ أمريكي، سيّد النهايات المفاجئة",
+  "country": "US",
   "born": "1862-09-11",
   "died": "1910-06-05"
  },
@@ -4224,6 +4685,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فلمنكي من عصر النهضة",
+  "country": "BE",
   "died": "1497-02-06"
  },
  "offenbach": {
@@ -4231,6 +4693,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب «حكايات هوفمان»",
+  "country": "FR",
   "born": "1819-06-20",
   "died": "1880-10-05"
  },
@@ -4239,6 +4702,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف كمان سوفييتي من أعظم عازفي القرن العشرين",
+  "country": "RU",
   "born": "1908-09-30",
   "died": "1974-10-24"
  },
@@ -4247,6 +4711,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة أمريكية، رسّامة الزهور والصحراء",
+  "country": "US",
   "born": "1887-11-15",
   "died": "1986-03-06"
  },
@@ -4255,6 +4720,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف كمان ومؤلّف نرويجي",
+  "country": "NO",
   "born": "1810-02-05",
   "died": "1880-08-17"
  },
@@ -4263,6 +4729,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي أمريكي، نوبل 1936",
+  "country": "US",
   "born": "1888-10-16",
   "died": "1953-11-27"
  },
@@ -4271,6 +4738,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، صاحب «كارمينا بورانا»",
+  "country": "DE",
   "born": "1895-07-10",
   "died": "1982-03-29"
  },
@@ -4279,6 +4747,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف إسباني، صاحب «تمرّد الجماهير»",
+  "country": "ES",
   "born": "1883-05-09",
   "died": "1955-10-18"
  },
@@ -4295,6 +4764,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب أيرلندي، صاحب «صورة دوريان غراي»",
+  "country": "IE",
   "born": "1854-10-16",
   "died": "1900-11-30"
  },
@@ -4303,6 +4773,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري نمساوي من رواد الحداثة في فيينا",
+  "country": "AT",
   "born": "1841-07-13",
   "died": "1918-04-11"
  },
@@ -4311,6 +4782,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، صاحب «كانون» الشهير",
+  "country": "DE",
   "died": "1706-03-09"
  },
  "paganini": {
@@ -4326,6 +4798,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، سيّد موسيقى عصر النهضة الكنسية",
+  "country": "IT",
   "died": "1594-02-02"
  },
  "paracelsus": {
@@ -4333,6 +4806,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "طبيب وكيميائي سويسري",
+  "country": "CH",
   "died": "1541-09-24"
  },
  "parmigianino": {
@@ -4340,6 +4814,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من التكلّفية",
+  "country": "IT",
   "born": "1503-01-11",
   "died": "1540-08-24"
  },
@@ -4348,6 +4823,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وعالم رياضيات فرنسي، صاحب «الخواطر»",
+  "country": "FR",
   "born": "1623-06-19",
   "died": "1662-08-19"
  },
@@ -4356,6 +4832,7 @@
   "role": "writer",
   "field": "literature",
   "note": "شاعر وروائي روسي، صاحب «دكتور جيفاغو»",
+  "country": "RU",
   "born": "1890-02-10",
   "died": "1960-05-30"
  },
@@ -4372,6 +4849,7 @@
   "role": "musician",
   "field": "music",
   "note": "مغنّي أوبرا (تينور) إيطالي",
+  "country": "IT",
   "born": "1935-10-12",
   "died": "2007-09-06"
  },
@@ -4380,6 +4858,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر مكسيكي، نوبل للآداب 1990",
+  "country": "MX",
   "born": "1914-03-31",
   "died": "1998-04-19"
  },
@@ -4388,6 +4867,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ورسّام إنجليزي، صاحب ثلاثية «غورمنغاست»",
+  "country": "GB",
   "born": "1911-07-09",
   "died": "1968-11-17"
  },
@@ -4396,6 +4876,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية أمريكية، صاحبة «الأرض الطيبة»، نوبل 1938",
+  "country": "US",
   "born": "1892-06-26",
   "died": "1973-03-06"
  },
@@ -4404,6 +4885,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي، صاحب «اليوميات» الشهيرة",
+  "country": "GB",
   "died": "1703-05-26"
  },
  "pergolesi": {
@@ -4411,6 +4893,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، صاحب «ستابات ماتر»",
+  "country": "IT",
   "born": "1710-01-04",
   "died": "1736-03-16"
  },
@@ -4419,6 +4902,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، صاحب «دافني» أول أوبرا في التاريخ",
+  "country": "IT",
   "born": "1561-08-20",
   "died": "1633-08-12"
  },
@@ -4427,6 +4911,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر برتغالي، صاحب «كتاب اللاطمأنينة»",
+  "country": "PT",
   "born": "1888-06-13",
   "died": "1935-11-30"
  },
@@ -4435,6 +4920,7 @@
   "role": "musician",
   "field": "music",
   "note": "مصمّم رقصات فرنسي-روسي، صمّم «بحيرة البجع» و«الجميلة النائمة»",
+  "country": "FR",
   "died": "1910-07-14"
  },
  "petrarch": {
@@ -4442,6 +4928,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إيطالي، أبو النزعة الإنسانية",
+  "country": "IT",
   "born": "1304-07-20",
   "died": "1374-07-19"
  },
@@ -4450,6 +4937,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فرنسي روسي المولد، من روّاد البنائية",
+  "country": "FR",
   "born": "1886-01-18",
   "died": "1962-04-12"
  },
@@ -4458,6 +4946,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أرجنتيني، مجدّد التانغو",
+  "country": "AR",
   "born": "1921-03-11",
   "died": "1992-07-04"
  },
@@ -4466,6 +4955,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إسباني، رائد التكعيبية وصاحب «غرنيكا»",
+  "country": "ES",
   "born": "1881-10-25",
   "died": "1973-04-08"
  },
@@ -4474,6 +4964,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي إيطالي، صاحب «ست شخصيات تبحث عن مؤلّف»",
+  "country": "IT",
   "born": "1867-06-28",
   "died": "1936-12-10"
  },
@@ -4482,6 +4973,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام انطباعي فرنسي دنماركي المولد",
+  "country": "FR",
   "born": "1830-07-10",
   "died": "1903-11-13"
  },
@@ -4490,6 +4982,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم فيزياء ألماني، أبو نظرية الكمّ",
+  "country": "DE",
   "born": "1858-04-23",
   "died": "1947-10-04"
  },
@@ -4498,6 +4991,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب وعالم طبيعة روماني، صاحب «التاريخ الطبيعي»، قضى في ثوران فيزوف",
+  "country": "RO",
   "died": "0079-08-24"
  },
  "plisetskaya": {
@@ -4505,6 +4999,7 @@
   "role": "musician",
   "field": "music",
   "note": "راقصة باليه روسية أسطورية",
+  "country": "RU",
   "born": "1925-11-20",
   "died": "2015-05-02"
  },
@@ -4513,6 +5008,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب وشاعر أمريكي، صاحب «الغراب»",
+  "country": "US",
   "born": "1809-01-19",
   "died": "1849-10-07"
  },
@@ -4521,6 +5017,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي، رائد التعبيرية التجريدية",
+  "country": "US",
   "born": "1912-01-28",
   "died": "1956-08-11"
  },
@@ -4529,6 +5026,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من أعلام التكلّفية (المانييرية)",
+  "country": "IT",
   "born": "1494-05-24",
   "died": "1557-01-02"
  },
@@ -4537,6 +5035,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي من «جماعة الستة»",
+  "country": "FR",
   "born": "1899-01-07",
   "died": "1963-01-30"
  },
@@ -4545,6 +5044,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد الكلاسيكية الفرنسية",
+  "country": "FR",
   "born": "1594-06-15",
   "died": "1665-11-19"
  },
@@ -4553,6 +5053,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إندونيسي، صاحب «رباعية بورو»",
+  "country": "ID",
   "born": "1925-02-06"
  },
  "prevert": {
@@ -4560,6 +5061,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، صاحب ديوان «كلمات»",
+  "country": "FR",
   "born": "1900-02-04",
   "died": "1977-04-11"
  },
@@ -4568,6 +5070,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، صاحب «روميو وجولييت» و«بيتر والذئب»",
+  "country": "RU",
   "born": "1891-04-23",
   "died": "1953-03-05"
  },
@@ -4576,6 +5079,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «البحث عن الزمن المفقود»",
+  "country": "FR",
   "born": "1871-07-10",
   "died": "1922-11-18"
  },
@@ -4584,6 +5088,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي رومانسي",
+  "country": "FR",
   "died": "1823-02-16"
  },
  "puccini": {
@@ -4599,6 +5104,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «ديدو وإينياس»",
+  "country": "GB",
   "born": "1659-09-10",
   "died": "1695-11-21"
  },
@@ -4615,6 +5121,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام جداريات فرنسي",
+  "country": "FR",
   "born": "1824-12-14",
   "died": "1898-10-24"
  },
@@ -4623,6 +5130,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إيطالي، نوبل 1959",
+  "country": "IT",
   "born": "1901-08-20"
  },
  "quercia": {
@@ -4630,6 +5138,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات إيطالي من النهضة المبكرة",
+  "country": "IT",
   "died": "1438-10-20"
  },
  "quevedo": {
@@ -4637,6 +5146,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر وكاتب إسباني من العصر الذهبي",
+  "country": "ES",
   "born": "1580-09-14",
   "died": "1645-09-08"
  },
@@ -4653,6 +5163,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي فرنسي، صاحب «فيدرا»",
+  "country": "FR",
   "died": "1699-04-21"
  },
  "radiguet": {
@@ -4660,6 +5171,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «الشيطان في الجسد»",
+  "country": "FR",
   "born": "1903-06-18"
  },
  "ramanujan": {
@@ -4667,6 +5179,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات هندي عبقري",
+  "country": "IN",
   "born": "1887-12-22",
   "died": "1920-04-26"
  },
@@ -4675,6 +5188,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ومنظّر موسيقي فرنسي",
+  "country": "FR",
   "born": "1683-09-25",
   "died": "1764-09-12"
  },
@@ -4683,6 +5197,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام كتالوني من الحداثة",
+  "country": "ES",
   "born": "1866-01-05",
   "died": "1932-02-29"
  },
@@ -4691,6 +5206,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مؤرّخ ألماني، أبو علم التاريخ الحديث",
+  "country": "DE",
   "born": "1795-12-21",
   "died": "1886-05-23"
  },
@@ -4699,6 +5215,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي من أعلام النهضة، صاحب «مدرسة أثينا»",
+  "country": "IT",
   "born": "1483-04-06",
   "died": "1520-04-06"
  },
@@ -4715,6 +5232,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي رمزي",
+  "country": "FR",
   "born": "1840-04-20",
   "died": "1916-07-06"
  },
@@ -4723,6 +5241,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ألماني، صاحب «كل شيء هادئ في الميدان الغربي»",
+  "country": "DE",
   "born": "1898-06-22",
   "died": "1970-09-25"
  },
@@ -4739,6 +5258,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي انطباعي، صاحب «حفلة راقصة في مولان دو لا غاليت»",
+  "country": "FR",
   "born": "1841-02-25",
   "died": "1919-12-03"
  },
@@ -4747,6 +5267,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي، صاحب «سحّابو المراكب على الفولغا»",
+  "country": "RU",
   "born": "1844-08-05",
   "died": "1930-09-29"
  },
@@ -4755,6 +5276,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إيطالي، صاحب «صنوبر روما»",
+  "country": "IT",
   "born": "1879-07-09",
   "died": "1936-04-18"
  },
@@ -4763,6 +5285,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي، أول رئيس للأكاديمية الملكية",
+  "country": "GB",
   "born": "1723-07-16",
   "died": "1792-02-23"
  },
@@ -4779,6 +5302,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، صاحب «هكذا تكلّم زرادشت»",
+  "country": "DE",
   "born": "1864-06-11",
   "died": "1949-09-08"
  },
@@ -4787,6 +5311,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو سوفييتي من أعظم العازفين",
+  "country": "RU",
   "born": "1915-03-20",
   "died": "1997-08-01"
  },
@@ -4795,6 +5320,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات ألماني، صاحب الهندسة الريمانية",
+  "country": "DE",
   "born": "1826-09-17",
   "died": "1866-07-20"
  },
@@ -4803,6 +5329,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر نمساوي، صاحب «رسائل إلى شاعر شاب»",
+  "country": "AT",
   "born": "1875-12-04",
   "died": "1926-12-29"
  },
@@ -4811,6 +5338,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، صاحب «فصل في الجحيم»",
+  "country": "FR",
   "born": "1854-10-20",
   "died": "1891-11-10"
  },
@@ -4827,6 +5355,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام جداريات مكسيكي",
+  "country": "MX",
   "born": "1886-12-08",
   "died": "1957-11-24"
  },
@@ -4835,6 +5364,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إيطالي لأدب الصغار",
+  "country": "IT",
   "born": "1920-10-23",
   "died": "1980-04-14"
  },
@@ -4843,6 +5373,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فرنسي، صاحب «المفكّر»",
+  "country": "FR",
   "born": "1840-11-12",
   "died": "1917-11-17"
  },
@@ -4851,6 +5382,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إسباني، صاحب «كونشرتو أرانخويث»",
+  "country": "ES",
   "born": "1901-11-22",
   "died": "1999-07-06"
  },
@@ -4859,6 +5391,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «جان كريستوف»، نوبل 1915",
+  "country": "FR",
   "born": "1866-01-29",
   "died": "1944-12-30"
  },
@@ -4867,6 +5400,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، أمير شعراء النهضة الفرنسية",
+  "country": "FR",
   "died": "1585-12-27"
  },
  "rossetti": {
@@ -4874,6 +5408,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام وشاعر إنجليزي، من مؤسّسي «ما قبل الرفائيلية»",
+  "country": "GB",
   "born": "1828-05-12",
   "died": "1882-04-09"
  },
@@ -4882,6 +5417,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف أوبرا إيطالي، صاحب «حلّاق إشبيلية»",
+  "country": "IT",
   "born": "1792-02-29",
   "died": "1868-11-13"
  },
@@ -4890,6 +5426,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي لاتفي المولد، صاحب لوحات الحقول اللونية",
+  "country": "US",
   "born": "1903-09-25",
   "died": "1970-02-25"
  },
@@ -4898,6 +5435,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وكاتب جنيفي، صاحب «العقد الاجتماعي»",
+  "country": "CH",
   "born": "1712-06-28",
   "died": "1778-07-02"
  },
@@ -4906,6 +5444,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي فطري، صاحب «الحلم»",
+  "country": "FR",
   "born": "1844-05-21",
   "died": "1910-09-02"
  },
@@ -4914,6 +5453,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلمنكي من أعلام الباروك",
+  "country": "BE",
   "born": "1577-06-28",
   "died": "1640-05-30"
  },
@@ -4922,6 +5462,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف بيانو بولندي-أمريكي من أعظم مفسّري شوبان",
+  "country": "PL",
   "born": "1887-01-28",
   "died": "1982-12-20"
  },
@@ -4930,6 +5471,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومستشرق ألماني، ترجم «مقامات الحريري» إلى الألمانية",
+  "country": "DE",
   "born": "1788-05-16",
   "died": "1866-01-31"
  },
@@ -4938,6 +5480,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر هولندي",
+  "country": "NL",
   "died": "1682-03-14"
  },
  "rulfo": {
@@ -4945,6 +5488,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي مكسيكي، صاحب «بيدرو بارامو»",
+  "country": "MX",
   "born": "1917-05-16",
   "died": "1986-01-07"
  },
@@ -4953,6 +5497,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر صوفي، صاحب «المثنوي»",
+  "country": "TR",
   "born": "1207-09-30",
   "died": "1273-12-17"
  },
@@ -4961,6 +5506,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ألماني رومانسي",
+  "country": "DE",
   "born": "1777-07-23",
   "died": "1810-12-02"
  },
@@ -4969,6 +5515,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "ناقد فني ومفكّر إنجليزي، صاحب «الرسّامون المحدثون»",
+  "country": "GB",
   "born": "1819-02-08",
   "died": "1900-01-20"
  },
@@ -4977,6 +5524,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف بريطاني، نوبل للآداب 1950",
+  "country": "GB",
   "born": "1872-05-18",
   "died": "1970-02-02"
  },
@@ -4985,6 +5533,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب وطيّار فرنسي، صاحب «الأمير الصغير»",
+  "country": "FR",
   "born": "1900-06-29",
   "died": "1944-07-31"
  },
@@ -4993,6 +5542,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ودبلوماسي فرنسي، نوبل 1960",
+  "country": "FR",
   "born": "1887-05-31",
   "died": "1975-09-20"
  },
@@ -5001,6 +5551,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "فنّانة فرنسية",
+  "country": "FR",
   "born": "1930-10-29",
   "died": "2002-05-21"
  },
@@ -5017,6 +5568,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ بريطاني ساخر",
+  "country": "GB",
   "born": "1870-12-18",
   "died": "1916-11-14"
  },
@@ -5025,6 +5577,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومسرحي مصري، صاحب «مأساة الحلّاج»",
+  "country": "EG",
   "born": "1931-05-03",
   "died": "1981-08-13"
  },
@@ -5040,6 +5593,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «الحارس في حقل الشوفان»",
+  "country": "US",
   "born": "1919-01-01",
   "died": "2010-01-27"
  },
@@ -5048,6 +5602,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فلسطيني",
+  "country": "PS",
   "born": "1939-05-11",
   "died": "2014-08-19"
  },
@@ -5056,6 +5611,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي",
+  "country": "US",
   "born": "1878-01-06",
   "died": "1967-07-22"
  },
@@ -5064,6 +5620,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي برتغالي، صاحب «العمى»",
+  "country": "PT",
   "born": "1922-11-16",
   "died": "2010-06-18"
  },
@@ -5072,6 +5629,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف كمان ومؤلّف إسباني، صاحب «ألحان غجرية»",
+  "country": "ES",
   "born": "1844-03-10",
   "died": "1908-09-20"
  },
@@ -5080,6 +5638,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام بورتريه أمريكي",
+  "country": "US",
   "born": "1856-01-12",
   "died": "1925-04-14"
  },
@@ -5088,6 +5647,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وأديب فرنسي، رائد الوجودية",
+  "country": "FR",
   "born": "1905-06-21",
   "died": "1980-04-15"
  },
@@ -5096,6 +5656,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف فرنسي، صاحب «جيمنوبيدي»",
+  "country": "FR",
   "born": "1866-05-17",
   "died": "1925-07-01"
  },
@@ -5119,6 +5680,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني من المثالية الألمانية",
+  "country": "DE",
   "died": "1854-08-20"
  },
  "schiele": {
@@ -5126,6 +5688,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام نمساوي تعبيري",
+  "country": "AT",
   "born": "1890-06-12",
   "died": "1918-10-31"
  },
@@ -5142,6 +5705,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف نمساوي، رائد الموسيقى اللامقامية",
+  "country": "AT",
   "born": "1874-09-13",
   "died": "1951-07-13"
  },
@@ -5150,6 +5714,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف ألماني، صاحب «العالم إرادةً وتمثّلاً»",
+  "country": "DE",
   "born": "1788-02-22",
   "died": "1860-09-21"
  },
@@ -5166,6 +5731,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب ورسّام بولندي",
+  "country": "PL",
   "born": "1892-07-12",
   "died": "1942-11-19"
  },
@@ -5182,6 +5748,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني من الباروك المبكر",
+  "country": "DE",
   "died": "1672-11-06"
  },
  "scorel": {
@@ -5189,6 +5756,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام هولندي من النهضة",
+  "country": "NL",
   "died": "1562-12-06"
  },
  "scriabin": {
@@ -5196,6 +5764,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف بيانو روسي، صاحب «قصيدة النشوة»",
+  "country": "RU",
   "born": "1872-01-06",
   "died": "1915-04-27"
  },
@@ -5204,6 +5773,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد التنقيطية",
+  "country": "FR",
   "born": "1859-12-02",
   "died": "1891-03-29"
  },
@@ -5219,6 +5789,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي أيرلندي، صاحب «بيغماليون»",
+  "country": "IE",
   "born": "1856-07-26",
   "died": "1950-11-02"
  },
@@ -5235,6 +5806,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي أيرلندي، صاحب «مدرسة الفضائح»",
+  "country": "IE",
   "born": "1751-10-30"
  },
  "shevchenko": {
@@ -5242,6 +5814,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ورسّام أوكراني، أبو الأدب الأوكراني الحديث",
+  "country": "UA",
   "died": "1861-03-10"
  },
  "shishkin": {
@@ -5249,6 +5822,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر روسي، رسّام الغابات",
+  "country": "RU",
   "born": "1832-01-25",
   "died": "1898-03-20"
  },
@@ -5257,6 +5831,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي، صاحب «الدون الهادئ»، نوبل 1965",
+  "country": "RU",
   "born": "1905-05-24"
  },
  "shostakovich": {
@@ -5264,6 +5839,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي، صاحب خمس عشرة سيمفونية",
+  "country": "RU",
   "born": "1906-09-25",
   "died": "1975-08-09"
  },
@@ -5280,6 +5856,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي بولندي، صاحب «إلى أين تذهب»",
+  "country": "PL",
   "born": "1846-05-05",
   "died": "1916-11-15"
  },
@@ -5288,6 +5865,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي تنقيطي",
+  "country": "FR",
   "born": "1863-11-11",
   "died": "1935-08-15"
  },
@@ -5296,6 +5874,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي بلجيكي، مبتكر المفتّش «ميغريه»",
+  "country": "BE",
   "born": "1903-02-13"
  },
  "sinan": {
@@ -5303,6 +5882,7 @@
   "role": "architect",
   "field": "art",
   "note": "كبير معماريي الدولة العثمانية، صاحب جامع السليمانية وجامع السليمية",
+  "country": "TR",
   "died": "1588-07-17"
  },
  "sinclair-lewis": {
@@ -5310,6 +5890,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، أول أمريكي ينال نوبل للآداب 1930",
+  "country": "US",
   "born": "1885-02-07",
   "died": "1951-01-10"
  },
@@ -5318,6 +5899,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام مناظر انطباعي",
+  "country": "GB",
   "born": "1839-10-30",
   "died": "1899-01-29"
  },
@@ -5326,6 +5908,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف تشيكي، صاحب «فلتافا» من «وطني»",
+  "country": "CZ",
   "born": "1824-03-02",
   "died": "1884-05-12"
  },
@@ -5334,6 +5917,7 @@
   "role": "architect",
   "field": "art",
   "note": "معماري إنجليزي، صاحب مبنى بنك إنجلترا",
+  "country": "GB",
   "died": "1837-01-20"
  },
  "solzhenitsyn": {
@@ -5341,6 +5925,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي، نوبل للآداب 1970",
+  "country": "RU",
   "born": "1918-12-11",
   "died": "2008-08-03"
  },
@@ -5349,6 +5934,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إسباني، رسّام ضوء البحر المتوسّط",
+  "country": "ES",
   "born": "1863-02-27",
   "died": "1923-08-10"
  },
@@ -5357,6 +5943,7 @@
   "role": "composer",
   "field": "music",
   "note": "ملحّن أمريكي، ملك المارشات",
+  "country": "US",
   "born": "1854-11-06",
   "died": "1932-03-06"
  },
@@ -5365,6 +5952,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام تعبيري من مدرسة باريس، بيلاروسي المولد",
+  "country": "BY",
   "born": "1893-01-13"
  },
  "spenser": {
@@ -5372,6 +5960,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، صاحب «ملكة الجن»",
+  "country": "GB",
   "died": "1599-01-13"
  },
  "spinoza": {
@@ -5379,6 +5968,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف هولندي، صاحب «الأخلاق»",
+  "country": "NL",
   "born": "1632-11-24",
   "died": "1677-02-21"
  },
@@ -5387,6 +5977,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة سويسرية، صاحبة «هايدي»",
+  "country": "CH",
   "born": "1827-06-12"
  },
  "steinbeck": {
@@ -5394,6 +5985,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «عناقيد الغضب»",
+  "country": "US",
   "born": "1902-02-27",
   "died": "1968-12-20"
  },
@@ -5402,6 +5994,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، صاحب «الأحمر والأسود»",
+  "country": "FR",
   "born": "1783-01-23",
   "died": "1842-03-23"
  },
@@ -5410,6 +6003,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي اسكتلندي، صاحب «جزيرة الكنز»",
+  "country": "GB",
   "born": "1850-11-13",
   "died": "1894-12-03"
  },
@@ -5418,6 +6012,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ورسّام نمساوي",
+  "country": "AT",
   "born": "1805-10-23",
   "died": "1868-01-28"
  },
@@ -5426,6 +6021,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أيرلندي، صاحب «دراكولا»",
+  "country": "IE",
   "born": "1847-11-08",
   "died": "1912-04-20"
  },
@@ -5442,6 +6038,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي وروائي سويدي",
+  "country": "SE",
   "born": "1849-01-22",
   "died": "1912-05-14"
  },
@@ -5450,6 +6047,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، شريك غيلبرت في الأوبريتات",
+  "country": "GB",
   "born": "1842-05-13",
   "died": "1900-11-22"
  },
@@ -5458,6 +6056,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي، أول من نال نوبل للآداب 1901",
+  "country": "FR",
   "died": "1907-09-06"
  },
  "surikov": {
@@ -5465,6 +6064,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي للتاريخ",
+  "country": "RU",
   "born": "1848-01-24",
   "died": "1916-03-19"
  },
@@ -5473,6 +6073,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف وعازف أرغن هولندي",
+  "country": "NL",
   "died": "1621-10-16"
  },
  "swift": {
@@ -5480,6 +6081,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أيرلندي ساخر، صاحب «رحلات غليفر»",
+  "country": "IE",
   "born": "1667-11-30",
   "died": "1745-10-19"
  },
@@ -5488,6 +6090,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة وروائية أمريكية، صاحبة «الناقوس الزجاجي»",
+  "country": "US",
   "born": "1932-10-27",
   "died": "1963-02-11"
  },
@@ -5496,6 +6099,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف بولندي",
+  "country": "PL",
   "born": "1882-10-06",
   "died": "1939-03-29"
  },
@@ -5520,6 +6124,7 @@
   "role": "musician",
   "field": "music",
   "note": "مطرب وملحّن سعودي، صوت الأرض",
+  "country": "SA",
   "born": "1940-08-05",
   "died": "2000-08-11"
  },
@@ -5528,6 +6133,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي من عصر النهضة",
+  "country": "GB",
   "died": "1585-11-23"
  },
  "taneyev": {
@@ -5535,6 +6141,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف روسي",
+  "country": "RU",
   "born": "1856-11-25"
  },
  "tanguy": {
@@ -5542,6 +6149,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي سريالي",
+  "country": "FR",
   "born": "1900-01-05",
   "died": "1955-01-15"
  },
@@ -5550,6 +6158,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف كمان ومؤلّف إيطالي، صاحب «سوناتا تريل الشيطان»",
+  "country": "IT",
   "born": "1692-04-08"
  },
  "tasso": {
@@ -5557,6 +6166,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إيطالي، صاحب «تحرير القدس»",
+  "country": "IT",
   "died": "1595-04-25"
  },
  "tatlin": {
@@ -5564,6 +6174,7 @@
   "role": "painter",
   "field": "art",
   "note": "فنّان ومعماري روسي، رائد البنائية",
+  "country": "RU",
   "born": "1885-12-28"
  },
  "tawfiq-al-hakim": {
@@ -5579,6 +6190,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي سوداني، صاحب «موسم الهجرة إلى الشمال»",
+  "country": "SD",
   "born": "1929-07-12",
   "died": "2009-02-18"
  },
@@ -5595,6 +6207,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة أمريكية",
+  "country": "US",
   "born": "1884-08-08"
  },
  "ted-hughes": {
@@ -5602,6 +6215,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي",
+  "country": "GB",
   "born": "1930-08-17",
   "died": "1998-10-28"
  },
@@ -5618,6 +6232,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، شاعر البلاط الفيكتوري",
+  "country": "GB",
   "born": "1809-08-06",
   "died": "1892-10-06"
  },
@@ -5634,6 +6249,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم أحياء إنجليزي، المدافع الأشهر عن نظرية داروين",
+  "country": "GB",
   "born": "1825-05-04",
   "died": "1895-06-29"
  },
@@ -5642,6 +6258,7 @@
   "role": "musician",
   "field": "music",
   "note": "عازف كمان فرنسي",
+  "country": "FR",
   "born": "1880-09-27",
   "died": "1953-09-01"
  },
@@ -5650,6 +6267,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر إنجليزي، صاحب «مرثية في باحة كنيسة ريفية»",
+  "country": "GB",
   "born": "1716-12-26",
   "died": "1771-07-30"
  },
@@ -5658,6 +6276,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وشاعر إنجليزي، صاحب «تِس»",
+  "country": "GB",
   "born": "1840-06-02",
   "died": "1928-01-11"
  },
@@ -5666,6 +6285,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي ألماني، صاحب «الجبل السحري»",
+  "country": "DE",
   "born": "1875-06-06",
   "died": "1955-08-12"
  },
@@ -5674,6 +6294,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "مفكّر إنجليزي، صاحب «يوتوبيا»",
+  "country": "GB",
   "born": "1478-02-07",
   "died": "1535-07-06"
  },
@@ -5682,6 +6303,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أمريكي، صاحب «والدن»",
+  "country": "US",
   "born": "1817-07-12",
   "died": "1862-05-06"
  },
@@ -5690,6 +6312,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "روائي ومسرحي أمريكي، صاحب «بلدتنا»",
+  "country": "US",
   "died": "1975-12-07"
  },
  "tieck": {
@@ -5697,6 +6320,7 @@
   "role": "writer",
   "field": "literature",
   "note": "أديب ألماني رومانسي",
+  "country": "DE",
   "born": "1773-05-31"
  },
  "tiepolo": {
@@ -5704,6 +6328,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، سيّد الجداريات",
+  "country": "IT",
   "born": "1696-03-05",
   "died": "1770-03-27"
  },
@@ -5712,6 +6337,7 @@
   "role": "playwright",
   "field": "literature",
   "note": "مسرحي إسباني، أول من كتب شخصية «دون جوان»",
+  "country": "ES",
   "died": "1648-03-12"
  },
  "titian": {
@@ -5719,6 +6345,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إيطالي، سيّد اللون في مدرسة البندقية",
+  "country": "IT",
   "died": "1576-08-27"
  },
  "tolkien": {
@@ -5726,6 +6353,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي، صاحب «سيد الخواتم»",
+  "country": "GB",
   "born": "1892-01-03",
   "died": "1973-09-02"
  },
@@ -5742,6 +6370,7 @@
   "role": "musician",
   "field": "music",
   "note": "قائد أوركسترا إيطالي من أعظم قادة القرن العشرين",
+  "country": "IT",
   "born": "1867-03-25",
   "died": "1957-01-16"
  },
@@ -5750,6 +6379,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، مصوّر ليالي مونمارتر",
+  "country": "FR",
   "born": "1864-11-24",
   "died": "1901-09-09"
  },
@@ -5758,6 +6388,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتبة ورسّامة فنلندية، مبتكرة «المومين»",
+  "country": "FI",
   "born": "1914-08-09",
   "died": "2001-06-27"
  },
@@ -5766,6 +6397,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي-بريطاني، صاحب «الأرض اليباب»",
+  "country": "US",
   "born": "1888-09-26",
   "died": "1965-01-04"
  },
@@ -5774,6 +6406,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعرة روسية",
+  "country": "RU",
   "born": "1892-10-08",
   "died": "1941-08-31"
  },
@@ -5798,6 +6431,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي، شاعر الضوء والبحر",
+  "country": "GB",
   "born": "1775-04-23",
   "died": "1851-12-19"
  },
@@ -5806,6 +6440,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "فنّانة فرنسية، مؤسّسة متحف الشمع في لندن",
+  "country": "FR",
   "born": "1761-12-01",
   "died": "1850-04-16"
  },
@@ -5814,6 +6449,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب أمريكي، صاحب «مغامرات توم سوير»",
+  "country": "US",
   "born": "1835-11-30",
   "died": "1910-04-21"
  },
@@ -5829,6 +6465,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية نرويجية، نوبل 1928",
+  "country": "NO",
   "born": "1882-05-20",
   "died": "1949-06-10"
  },
@@ -5837,6 +6474,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رسّام شوارع مونمارتر",
+  "country": "FR",
   "born": "1883-12-26",
   "died": "1955-11-05"
  },
@@ -5845,6 +6483,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة فرنسية، أمّ الرسّام موريس أوتريلو",
+  "country": "FR",
   "born": "1865-09-23",
   "died": "1938-04-07"
  },
@@ -5853,6 +6492,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومفكّر فرنسي، صاحب «المقبرة البحرية»",
+  "country": "FR",
   "born": "1871-10-30",
   "died": "1945-07-20"
  },
@@ -5861,6 +6501,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام سويسري-فرنسي",
+  "country": "CH",
   "born": "1865-12-28",
   "died": "1925-12-29"
  },
@@ -5869,6 +6510,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلمنكي، رسّام البلاط الإنجليزي",
+  "country": "BE",
   "born": "1599-03-22",
   "died": "1641-12-09"
  },
@@ -5877,6 +6519,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فلمنكي من روّاد الرسم الزيتي",
+  "country": "BE",
   "died": "1441-07-09"
  },
  "van-gogh": {
@@ -5884,6 +6527,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام هولندي، صاحب «ليلة النجوم» و«عبّاد الشمس»",
+  "country": "NL",
   "born": "1853-03-30",
   "died": "1890-07-29"
  },
@@ -5892,6 +6536,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ومعماري إيطالي، صاحب «سِيَر الفنانين»",
+  "country": "IT",
   "born": "1511-07-30",
   "died": "1574-06-27"
  },
@@ -5900,6 +6545,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف إنجليزي، صاحب «القبّرة الصاعدة»",
+  "country": "GB",
   "born": "1872-10-12",
   "died": "1958-08-26"
  },
@@ -5923,6 +6569,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي إيطالي، رائد الواقعية الإيطالية",
+  "country": "IT",
   "born": "1840-09-02",
   "died": "1922-01-27"
  },
@@ -5931,6 +6578,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي رمزي",
+  "country": "FR",
   "born": "1844-03-30",
   "died": "1896-01-08"
  },
@@ -5946,6 +6594,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات ورسّام فلورنسي، معلّم ليوناردو دا فينشي",
+  "country": "IT",
   "died": "1488-06-30"
  },
  "vigee-lebrun": {
@@ -5953,6 +6602,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّامة بورتريه فرنسية، رسّامة ماري أنطوانيت",
+  "country": "FR",
   "born": "1755-04-16",
   "died": "1842-03-30"
  },
@@ -5961,6 +6611,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر فرنسي رومانسي",
+  "country": "FR",
   "died": "1863-09-17"
  },
  "villa-lobos": {
@@ -5968,6 +6619,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف برازيلي، صاحب «باخيانات برازيلية»",
+  "country": "BR",
   "born": "1887-03-05",
   "died": "1959-11-17"
  },
@@ -5976,6 +6628,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائية إنجليزية، صاحبة «السيدة دالواي»",
+  "country": "GB",
   "born": "1882-01-25",
   "died": "1941-03-28"
  },
@@ -5992,6 +6645,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "كاتب وفيلسوف فرنسي من أعلام التنوير، صاحب «كانديد»",
+  "country": "FR",
   "born": "1694-11-21",
   "died": "1778-05-30"
  },
@@ -6000,6 +6654,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام ونحّات إيطالي، تلميذ مايكل أنجلو",
+  "country": "IT",
   "died": "1566-04-04"
  },
  "von-neumann": {
@@ -6007,6 +6662,7 @@
   "role": "scientist",
   "field": "thought",
   "note": "عالم رياضيات مجري-أمريكي",
+  "country": "HU",
   "born": "1903-12-28",
   "died": "1957-02-08"
  },
@@ -6015,6 +6671,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي أمريكي، صاحب «المسلخ رقم 5»",
+  "country": "US",
   "born": "1922-11-11",
   "died": "2007-04-11"
  },
@@ -6023,6 +6680,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام روسي رمزي",
+  "country": "RU",
   "born": "1856-03-17",
   "died": "1910-04-14"
  },
@@ -6031,6 +6689,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "لغوي وفيلسوف ألماني، مؤسّس جامعة برلين",
+  "country": "DE",
   "born": "1767-06-22",
   "died": "1835-04-08"
  },
@@ -6039,6 +6698,7 @@
   "role": "musician",
   "field": "music",
   "note": "مطرب لبناني، صوت لبنان",
+  "country": "LB",
   "born": "1921-11-01",
   "died": "2013-10-11"
  },
@@ -6055,6 +6715,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فنلندي، صاحب «سنوحي المصري»",
+  "country": "FI",
   "born": "1908-09-19",
   "died": "1979-08-26"
  },
@@ -6063,6 +6724,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي اسكتلندي، رائد الرواية التاريخية وصاحب «إيفانهو»",
+  "country": "GB",
   "born": "1771-08-15",
   "died": "1832-09-21"
  },
@@ -6071,6 +6733,7 @@
   "role": "painter",
   "field": "art",
   "note": "فنّان أمريكي، رائد فن البوب",
+  "country": "US",
   "born": "1928-08-06",
   "died": "1987-02-22"
  },
@@ -6079,6 +6742,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إنجليزي، صاحب «سيّدة شالوت»",
+  "country": "GB",
   "died": "1917-02-10"
  },
  "watteau": {
@@ -6086,6 +6750,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام فرنسي، رائد أسلوب الروكوكو",
+  "country": "FR",
   "born": "1684-10-10",
   "died": "1721-07-18"
  },
@@ -6094,6 +6759,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي",
+  "country": "US",
   "born": "1883-09-17"
  },
  "weber": {
@@ -6101,6 +6767,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف ألماني، صاحب أوبرا «الصيّاد الحرّ»",
+  "country": "DE",
   "born": "1786-11-18",
   "died": "1826-06-05"
  },
@@ -6109,6 +6776,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي وشاعر نمساوي",
+  "country": "AT",
   "born": "1890-09-10",
   "died": "1945-08-26"
  },
@@ -6117,6 +6785,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي، صاحب «أمّ الرسّام»",
+  "country": "US",
   "born": "1834-07-11",
   "died": "1903-07-17"
  },
@@ -6125,6 +6794,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وعالم رياضيات إنجليزي",
+  "country": "GB",
   "born": "1861-02-15",
   "died": "1947-12-30"
  },
@@ -6133,6 +6803,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أمريكي، صاحب «أوراق العشب»",
+  "country": "US",
   "born": "1819-05-31",
   "died": "1892-03-26"
  },
@@ -6141,6 +6812,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف وعالم نفس أمريكي",
+  "country": "US",
   "born": "1842-01-11",
   "died": "1910-08-26"
  },
@@ -6149,6 +6821,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر ومصمّم إنجليزي، رائد حركة «الفنون والحرف»",
+  "country": "GB",
   "died": "1896-10-03"
  },
  "wittgenstein": {
@@ -6156,6 +6829,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "فيلسوف نمساوي، صاحب «رسالة منطقية فلسفية»",
+  "country": "AT",
   "born": "1889-04-26",
   "died": "1951-04-29"
  },
@@ -6164,6 +6838,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب إنجليزي ساخر، صاحب شخصية «جيفز»",
+  "country": "GB",
   "died": "1975-02-14"
  },
  "wollstonecraft": {
@@ -6171,6 +6846,7 @@
   "role": "philosopher",
   "field": "thought",
   "note": "كاتبة ومفكّرة إنجليزية، والدة ماري شيلي",
+  "country": "GB",
   "died": "1797-09-10"
  },
  "wordsworth": {
@@ -6186,6 +6862,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام أمريكي، صاحب «عالم كريستينا»",
+  "country": "US",
   "born": "1917-07-12",
   "died": "2009-01-16"
  },
@@ -6194,6 +6871,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ مصري، صاحب «قنديل أم هاشم»",
+  "country": "EG",
   "born": "1905-01-07",
   "died": "1992-12-09"
  },
@@ -6202,6 +6880,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر أيرلندي، نوبل للآداب 1923",
+  "country": "IE",
   "born": "1865-06-13",
   "died": "1939-01-28"
  },
@@ -6210,6 +6889,7 @@
   "role": "poet",
   "field": "literature",
   "note": "شاعر روسي غنائي",
+  "country": "RU",
   "born": "1895-10-03",
   "died": "1925-12-28"
  },
@@ -6218,6 +6898,7 @@
   "role": "filmmaker",
   "field": "art",
   "note": "مخرج سينمائي مصري",
+  "country": "EG",
   "born": "1926-01-25",
   "died": "2008-07-27"
  },
@@ -6226,6 +6907,7 @@
   "role": "composer",
   "field": "music",
   "note": "عازف كمان ومؤلّف بلجيكي",
+  "country": "BE",
   "born": "1858-07-16",
   "died": "1931-05-12"
  },
@@ -6234,6 +6916,7 @@
   "role": "writer",
   "field": "literature",
   "note": "قاصّ مصري، سيّد القصة القصيرة العربية",
+  "country": "EG",
   "born": "1927-05-19",
   "died": "1991-08-01"
  },
@@ -6242,6 +6925,7 @@
   "role": "sculptor",
   "field": "art",
   "note": "نحّات فرنسي بيلاروسي المولد",
+  "country": "FR",
   "born": "1890-07-14"
  },
  "zamyatin": {
@@ -6249,6 +6933,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي روسي، صاحب «نحن»",
+  "country": "RU",
   "born": "1884-02-01",
   "died": "1937-03-10"
  },
@@ -6257,6 +6942,7 @@
   "role": "composer",
   "field": "music",
   "note": "مؤلّف تشيكي من الباروك",
+  "country": "CZ",
   "died": "1745-12-23"
  },
  "zola": {
@@ -6264,6 +6950,7 @@
   "role": "writer",
   "field": "literature",
   "note": "روائي فرنسي، رائد الطبيعية وصاحب «جرمينال»",
+  "country": "FR",
   "born": "1840-04-02",
   "died": "1902-09-29"
  },
@@ -6272,6 +6959,7 @@
   "role": "painter",
   "field": "art",
   "note": "رسّام إسباني من عصر الباروك",
+  "country": "ES",
   "died": "1664-08-27"
  },
  "zweig": {
@@ -6279,6 +6967,7 @@
   "role": "writer",
   "field": "literature",
   "note": "كاتب نمساوي، صاحب «رسالة من امرأة مجهولة»",
+  "country": "AT",
   "born": "1881-11-28",
   "died": "1942-02-22"
  }

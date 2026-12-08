@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-tarafa",
-  "title": "معلّقة طرفة بن العبد",
+  "title": "معلّقة طَرَفَة ابن العبد",
   "subtitle": "لخولة أطلال ببرقة ثهمد",
-  "author": "طرفة بن العبد البكري",
+  "author": "طَرَفَة ابن العبد البكري",
   "authorDates": "ت. نحو 564م",
   "language": "ar",
   "era": "العصر الجاهلي، البحرين وشرق الجزيرة",
@@ -16,7 +16,7 @@
   ],
   "cover": {
     "src": "/books/muallaqat-tarafa/cover.svg",
-    "alt": "غلاف معلّقة طرفة بن العبد بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة طَرَفَة ابن العبد بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#7a5a8c",
@@ -39,7 +39,7 @@
   },
   "rights": {
     "authorDeathYear": 564,
-    "authorDeathNote": "نحو 564م، قُتل شاباً في البحرين بأمر عمرو بن هند (تقريبي)",
+    "authorDeathNote": "نحو 564م، قُتل شاباً في البحرين بأمر عمرو ابن هند (تقريبي)",
     "firstPublicationYear": 560,
     "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
     "termBasis": "death",
@@ -106,12 +106,12 @@
     "promptPrefix": "Arabic manuscript painting reinterpreted as an oil painting, pre-Islamic eastern Arabia near the Gulf coast, violet dusk, sand and gold palette, gold-leaf accents, thin geometric border, contemplative tone, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـطرفة بن العبد في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـطَرَفَة ابن العبد في كل ظهور."
   },
   "characters": [
     {
       "id": "tarafa",
-      "name": "طرفة بن العبد",
+      "name": "طَرَفَة ابن العبد",
       "role": "الشاعر",
       "visual": "Young Bedouin poet about twenty-five, short black beard, intense eyes, dark red cloak over white tunic, black head-wrap"
     }

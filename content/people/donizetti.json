@@ -1,0 +1,127 @@
+{
+  "slug": "donizetti",
+  "name": "دونيزيتي",
+  "fullName": "غايتانو دونيزيتي",
+  "nameLatin": "Gaetano Donizetti",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف أوبرا"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1797,
+    "date": "1797-11-29",
+    "place": {
+      "name": "بيرغامو",
+      "country": "IT",
+      "lat": 45.7,
+      "lon": 9.67
+    }
+  },
+  "died": {
+    "year": 1848,
+    "date": "1848-04-08",
+    "place": {
+      "name": "بيرغامو",
+      "country": "IT",
+      "lat": 45.7,
+      "lon": 9.67
+    }
+  },
+  "summary": "من أعمدة «البل كانتو» الإيطالي، ألّف نحو سبعين أوبرا منها «لوتشيا دي لاميرمور» و«إكسير الحب».",
+  "bio": {
+    "early": [
+      "وُلد في بيرغامو لأسرة فقيرة، وتعلّم مجاناً في مدرسة الموسيقى التي أسّسها سيمون ماير."
+    ],
+    "life": [
+      "اشتهر بأوبرا «آنا بولينا» سنة 1830، ثم «إكسير الحب» 1832 و«لوتشيا دي لاميرمور» 1835 عن رواية والتر سكوت.",
+      "انتقل إلى باريس وقدّم «دون باسكوالي» سنة 1843."
+    ],
+    "death": [
+      "أصابه مرض عصبي سنة 1845، فأُعيد إلى بيرغامو وتوفي فيها سنة 1848."
+    ],
+    "distinction": [
+      "الغزارة: سبعون أوبرا في ثلاثين سنة.",
+      "الغناء: مشهد الجنون في «لوتشيا».",
+      "الكوميديا: خفّة «إكسير الحب»."
+    ]
+  },
+  "works": [
+    {
+      "title": "آنا بولينا",
+      "year": 1830,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "إكسير الحب",
+      "year": 1832,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "لوتشيا دي لاميرمور",
+      "year": 1835,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "دون باسكوالي",
+      "year": 1843,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بيرغامو",
+      "country": "IT",
+      "lat": 45.7,
+      "lon": 9.67,
+      "from": 1797,
+      "to": 1848,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "نابولي",
+      "country": "IT",
+      "lat": 40.85,
+      "lon": 14.27,
+      "from": 1822,
+      "to": 1838
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1838,
+      "to": 1845
+    }
+  ],
+  "relations": [
+    {
+      "to": "bellini",
+      "type": "rival",
+      "note": "تنافس دونيزيتي وبلّيني على مسارح إيطاليا وباريس، وكتب دونيزيتي قدّاساً في رثائه سنة 1835.",
+      "source": {
+        "name": "Wikipedia — Gaetano Donizetti",
+        "url": "https://en.wikipedia.org/wiki/Gaetano_Donizetti"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Gaetano Donizetti"
+    },
+    {
+      "name": "Wikipedia — Gaetano Donizetti",
+      "url": "https://en.wikipedia.org/wiki/Gaetano_Donizetti"
+    }
+  ]
+}

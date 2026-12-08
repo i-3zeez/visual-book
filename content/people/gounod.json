@@ -1,0 +1,135 @@
+{
+  "slug": "gounod",
+  "name": "غونو",
+  "fullName": "شارل غونو",
+  "nameLatin": "Charles Gounod",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT",
+    "GB"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1818,
+    "date": "1818-06-17",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1893,
+    "date": "1893-10-18",
+    "place": {
+      "name": "سان كلو",
+      "country": "FR",
+      "lat": 48.84,
+      "lon": 2.22
+    }
+  },
+  "summary": "صاحب أوبرا «فاوست» و«روميو وجولييت»، من أشهر مؤلّفي الأوبرا الفرنسية.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأب رسّام وأم عازفة بيانو، ودرس في معهد باريس، ونال جائزة روما سنة 1839."
+    ],
+    "life": [
+      "قدّم «فاوست» عن غوته سنة 1859 فصارت من أكثر الأوبرات عرضاً في العالم، ثم «روميو وجولييت» عن شكسبير سنة 1867.",
+      "أقام في لندن (1870–1874) أثناء الحرب، وكان أستاذاً وموجّهاً لبيزيه الشاب."
+    ],
+    "death": [
+      "توفي في سان كلو قرب باريس سنة 1893."
+    ],
+    "distinction": [
+      "اللحن: غنائية فرنسية رقيقة.",
+      "الأدب: أوبرات عن غوته وشكسبير.",
+      "الأستاذية: أثره في بيزيه وجيله."
+    ]
+  },
+  "works": [
+    {
+      "title": "فاوست",
+      "year": 1859,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "روميو وجولييت",
+      "year": 1867,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1818,
+      "note": "مولده"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1840,
+      "to": 1842,
+      "note": "جائزة روما"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1870,
+      "to": 1874
+    },
+    {
+      "name": "سان كلو",
+      "country": "FR",
+      "lat": 48.84,
+      "lon": 2.22,
+      "to": 1893,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "bizet",
+      "type": "taught",
+      "note": "عمل بيزيه الشاب مساعداً لغونو يعدّ له المدوّنات، وتأثّر به كثيراً.",
+      "source": {
+        "name": "Wikipedia — Georges Bizet",
+        "url": "https://en.wikipedia.org/wiki/Georges_Bizet"
+      }
+    },
+    {
+      "to": "goethe",
+      "type": "inspired",
+      "note": "بنى غونو أوبراه «فاوست» (1859) على مسرحية غوته.",
+      "source": {
+        "name": "Wikipedia — Faust (opera)",
+        "url": "https://en.wikipedia.org/wiki/Faust_(opera)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Charles Gounod"
+    },
+    {
+      "name": "Wikipedia — Charles Gounod",
+      "url": "https://en.wikipedia.org/wiki/Charles_Gounod"
+    }
+  ]
+}

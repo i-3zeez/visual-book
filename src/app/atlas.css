@@ -118,6 +118,7 @@
   padding: 0.2rem 0.7rem; font: inherit; font-size: 0.9rem; cursor: pointer; min-height: 34px;
 }
 .cmap-index button small { color: var(--muted); }
+.cmap-index .cmap-flag { margin-inline: 0 0.4em; vertical-align: -0.12em; }
 .cmap-index button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .cmap-index button[aria-pressed="true"] small { color: inherit; }
 
@@ -206,13 +207,13 @@
 
 /* اللمعة الذهبية (نفس شعاع globals.css) على أزرار الخريطة والأطلس وأشرطة الخط الزمني */
 :is([data-theme="light"], [data-theme="sepia"]) :where(.atlas-chips button, .cmap-index button, .tline-bar) {
-  --shine-hi: rgba(201, 164, 92, 0.5); --shine-lo: rgba(201, 164, 92, 0.14);
+  --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo);
 }
 [data-theme="dark"] :where(.atlas-chips button, .cmap-index button, .tline-bar) {
-  --shine-hi: rgba(255, 228, 170, 0.4); --shine-lo: rgba(232, 207, 150, 0.1);
+  --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo);
 }
 [data-theme] :where(.atlas-chips button[aria-checked="true"], .cmap-index button[aria-pressed="true"]) {
-  --shine-hi: rgba(255, 246, 222, 0.85); --shine-lo: rgba(255, 238, 196, 0.25);
+  --shine-hi: var(--shine-fill-hi); --shine-lo: var(--shine-fill-lo);
 }
 :where(.atlas-chips button, .cmap-index button) { position: relative; isolation: isolate; }
 .atlas-chips button::after, .cmap-index button::after, .tline-bar::after {

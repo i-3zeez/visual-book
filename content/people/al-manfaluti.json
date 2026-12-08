@@ -38,6 +38,9 @@
     { "title": "في سبيل التاج", "year": 1920, "kind": "مسرحية معرّبة" },
     { "title": "الفضيلة (بول وفرجيني)", "year": 1923, "kind": "رواية معرّبة" }
   ],
+  "relations": [
+    {"to": "rostand", "type": "translated", "note": "عرّب المنفلوطي «سيرانو دي برجراك» لروستان بعنوان «الشاعر».", "source": {"name": "Wikipedia — Mustafa Lutfi al-Manfaluti", "url": "https://en.wikipedia.org/wiki/Mustafa_Lutfi_al-Manfaluti"}}
+  ],
   "sources": [
     { "name": "Wikipedia — Mustafa Lutfi al-Manfaluti", "url": "https://en.wikipedia.org/wiki/Mustafa_Lutfi_al-Manfaluti" },
     { "name": "ويكيبيديا العربية — مصطفى لطفي المنفلوطي", "url": "https://ar.wikipedia.org/wiki/مصطفى_لطفي_المنفلوطي" }

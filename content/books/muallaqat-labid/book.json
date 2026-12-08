@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-labid",
-  "title": "معلّقة لبيد بن ربيعة",
+  "title": "معلّقة لبيد ابن ربيعة",
   "subtitle": "عفت الديار محلها فمقامها",
-  "author": "لبيد بن ربيعة العامري",
+  "author": "لبيد ابن ربيعة العامري",
   "authorDates": "ت. 41هـ / 661م",
   "language": "ar",
   "era": "العصر الجاهلي، نجد",
@@ -16,7 +16,7 @@
   ],
   "cover": {
     "src": "/books/muallaqat-labid/cover.svg",
-    "alt": "غلاف معلّقة لبيد بن ربيعة بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة لبيد ابن ربيعة بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#5f7f8f",
@@ -106,12 +106,12 @@
     "promptPrefix": "Arabic manuscript painting with soft watercolor treatment, Najd desert in spring rains, sage green, rain blue and cloud grey with light gold accents, gentle wildlife, thin geometric border, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـلبيد بن ربيعة في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـلبيد ابن ربيعة في كل ظهور."
   },
   "characters": [
     {
       "id": "labid",
-      "name": "لبيد بن ربيعة",
+      "name": "لبيد ابن ربيعة",
       "role": "الشاعر",
       "visual": "Dignified Bedouin poet in his forties, full dark beard, grey-blue cloak, white head-wrap, calm wise eyes"
     }

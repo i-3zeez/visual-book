@@ -1,0 +1,130 @@
+{
+  "slug": "al-nabigha",
+  "name": "النابغة الذبياني",
+  "fullName": "زياد بن معاوية الذبياني",
+  "nameLatin": "al-Nabigha al-Dhubyani",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "حَكَم الشعراء"
+  ],
+  "country": "SA",
+  "countries": [
+    "IQ",
+    "SY"
+  ],
+  "era": "العصر الجاهلي",
+  "schools": [
+    "jahili-poetry"
+  ],
+  "born": {
+    "year": 535,
+    "approx": true,
+    "label": "نحو 535م",
+    "place": {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0
+    }
+  },
+  "died": {
+    "year": 604,
+    "approx": true,
+    "label": "نحو 604م"
+  },
+  "summary": "شاعر الاعتذار والمديح، كانت تُضرب له قبّة حمراء في سوق عكاظ فيحكم بين الشعراء.",
+  "bio": {
+    "early": [
+      "نشأ في قبيلة ذبيان بنجد، ولُقّب النابغة لأنه نبغ في الشعر بعد أن كبر."
+    ],
+    "life": [
+      "اتّصل بملوك الحيرة المناذرة، وخاصّة النعمان بن المنذر، ثم غضب عليه النعمان فلجأ إلى الغساسنة في الشام، وكتب للنعمان «الاعتذاريات» حتى رضي عنه.",
+      "كان يحكم بين الشعراء في سوق عكاظ، وتُروى حكومته بين الأعشى وحسّان والخنساء."
+    ],
+    "death": [
+      "توفي نحو سنة 604 قبل الإسلام."
+    ],
+    "distinction": [
+      "الاعتذار: فنّ ابتكره وأتقنه.",
+      "النقد: أول حَكَم أدبي في تاريخ العرب.",
+      "الصفاء: لفظ سهل ومعنى محكم."
+    ]
+  },
+  "works": [
+    {
+      "title": "الاعتذاريات",
+      "kind": "قصائد"
+    },
+    {
+      "title": "المعلّقة",
+      "kind": "قصيدة",
+      "note": "يا دار ميّة بالعلياء فالسند"
+    },
+    {
+      "title": "ديوان النابغة",
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نجد",
+      "country": "SA",
+      "lat": 25.0,
+      "lon": 45.0,
+      "note": "ديار ذبيان"
+    },
+    {
+      "name": "الحيرة",
+      "country": "IQ",
+      "lat": 31.88,
+      "lon": 44.45,
+      "note": "بلاط النعمان بن المنذر"
+    },
+    {
+      "name": "بلاد الشام",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "note": "عند الغساسنة"
+    },
+    {
+      "name": "سوق عكاظ",
+      "country": "SA",
+      "lat": 21.27,
+      "lon": 40.4,
+      "note": "حكومته بين الشعراء"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-khansa",
+      "type": "met",
+      "note": "أنشدت الخنساء النابغة في عكاظ فقال لها: لولا أن الأعشى أنشدني قبلك لقلت إنك أشعر الجنّ والإنس.",
+      "source": {
+        "name": "Wikipedia — Al-Khansa",
+        "url": "https://en.wikipedia.org/wiki/Al-Khansa"
+      }
+    },
+    {
+      "to": "hassan-ibn-thabit",
+      "type": "met",
+      "note": "حكم النابغة في عكاظ بين حسّان والخنساء، وتُروى المحاورة بينهما في كتب الأدب.",
+      "source": {
+        "name": "Wikipedia — Hassan ibn Thabit",
+        "url": "https://en.wikipedia.org/wiki/Hassan_ibn_Thabit"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Nabigha al-Dhubyani"
+    },
+    {
+      "name": "Wikipedia — Al-Nabigha",
+      "url": "https://en.wikipedia.org/wiki/Al-Nabigha"
+    }
+  ]
+}

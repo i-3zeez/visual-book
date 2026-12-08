@@ -168,6 +168,7 @@
     }
   ],
   "relations": [
+    {"to": "czerny", "type": "taught", "note": "درس تشيرني على بيتهوفن من سنة 1801 وهو في العاشرة، وصار من أقرب تلاميذه.", "source": {"name": "Wikipedia — Carl Czerny", "url": "https://en.wikipedia.org/wiki/Carl_Czerny"}},
     {"to": "klimt", "type": "inspired", "note": "رسم كليمت «إفريز بيتهوفن» لمعرض انفصال فيينا سنة 1902 تفسيراً للسمفونية التاسعة.", "source": {"name": "Wikipedia — Beethoven Frieze", "url": "https://en.wikipedia.org/wiki/Beethoven_Frieze"}},
     {
       "to": "schubert",

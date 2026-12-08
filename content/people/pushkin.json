@@ -52,6 +52,7 @@
     { "name": "سانت بطرسبورغ", "country": "RU", "lat": 59.94, "lon": 30.31, "from": 1831, "to": 1837, "note": "سنواته الأخيرة ووفاته" }
   ],
   "relations": [
+    {"to": "salieri", "type": "wrote-about", "note": "كتب بوشكين مسرحية «موتسارت وسالييري» سنة 1830 فنشر أسطورة التسميم.", "source": {"name": "Wikipedia — Mozart and Salieri (play)", "url": "https://en.wikipedia.org/wiki/Mozart_and_Salieri_(play)"}},
     {
       "to": "tchaikovsky",
       "type": "inspired",

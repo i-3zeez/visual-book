@@ -30,7 +30,7 @@ export function cleanMoods(values: unknown[]): MoodId[] {
 }
 
 /** خانات الاقتراح الأربع */
-export type MoodSlot = "poem" | "reflection" | "art" | "book";
+export type MoodSlot = "poem" | "reflection" | "art" | "book" | "music";
 
 /** عنصر مقترح جاهز للعرض (يُحسب وقت البناء للمحتوى الثابت، وفي المتصفّح لمشاركات الزوّار) */
 export interface MoodPick {
@@ -47,6 +47,8 @@ export interface MoodPick {
   href: string;
   image?: { src: string; alt: string; overlayTitle?: boolean };
   visitor?: boolean;
+  /** للمقطوعات: تسجيل حرّ من كومنز يُشغَّل في البطاقة */
+  audio?: { sources: { src: string; type?: string }[]; credit: string; creditHref: string };
 }
 
 export type MoodPools = Record<MoodId, Record<MoodSlot, MoodPick[]>>;

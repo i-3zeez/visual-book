@@ -1259,3 +1259,35 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .featured:hover, .vs-invite:hover { transform: none; }
 }
+
+/* اقتراح الاستماع في «بمَ تشعر اليوم؟» (MoodPicker → ListenCard) */
+.mood-listen {
+  display: flex; align-items: center; gap: 0.9rem 1.4rem; flex-wrap: wrap; text-align: start;
+  margin: 0 0 1rem; padding: 1.1rem 1.3rem;
+  background: radial-gradient(120% 160% at 90% 0%, var(--ink-deep-2, #2a221a), var(--ink-deep, #1c1712) 60%);
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 45%, transparent);
+  border-radius: var(--radius); color: #efe6d3;
+  box-shadow: 0 24px 50px -30px rgba(28, 23, 18, 0.6);
+  animation: mood-in 0.5s var(--ease) both;
+  transition: transform 0.45s var(--ease);
+}
+@media (hover: hover) and (pointer: fine) { .mood-listen:hover { transform: scale(1.01); } }
+.mood-listen-note {
+  flex: none; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center;
+  font-size: 1.5rem; color: var(--gold, #c9a45c);
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 50%, transparent);
+  background: color-mix(in srgb, var(--gold, #c9a45c) 10%, transparent);
+}
+.mood-listen-text { flex: 1 1 14rem; min-width: 0; }
+.mood-listen .mood-card-kind { color: var(--gold, #c9a45c); }
+.mood-listen .mood-card-title { margin-top: 0.1rem; }
+.mood-listen .mood-card-title a { color: var(--gold-soft, #e8cf96); text-decoration: none; }
+.mood-listen .mood-card-title a:hover { color: #fff3d6; }
+.mood-listen .mood-card-by { color: #ddd2bd; }
+.mood-listen .mood-card-from { color: #b9ab93; font-size: 0.9rem; }
+.mood-listen .pp-player { flex: 1 1 16rem; margin: 0; }
+.mood-listen .pp-player-btn { width: 3rem; height: 3rem; background: var(--gold, #c9a45c); border-color: var(--gold, #c9a45c); color: #1c1712; }
+.mood-listen .pp-player-bar { flex: 1 1 8rem; background: rgba(255, 255, 255, 0.15); }
+.mood-listen .pp-player-bar span { background: var(--gold, #c9a45c); }
+.mood-listen .pp-player-credit { color: #b9ab93; }
+@media (prefers-reduced-motion: reduce) { .mood-listen { animation: none; } .mood-listen:hover { transform: none; } }

@@ -9,6 +9,7 @@ import {
   type DayKey,
   ALL_DAY_KEYS,
   MONTHS,
+  TYPE_VERBS,
   arNum,
   dayLabel,
   pickHighlights,
@@ -88,15 +89,6 @@ export function DayPicker({ day }: { day: DayKey }) {
   );
 }
 
-const TYPE_VERB: Record<DayItem["type"], string> = {
-  birth: "وُلد",
-  death: "رحل",
-  publication: "صدر",
-  premiere: "عرض أول",
-  exhibition: "معرض",
-  event: "حدث",
-};
-
 /** مختارات اليوم في الصفحة الرئيسية: تُجلب من /on-this-day/data/MM-DD.json */
 export function TodayWidget() {
   const today = useRiyadhToday();
@@ -118,13 +110,13 @@ export function TodayWidget() {
     <section className="otd-widget" aria-label="في مثل هذا اليوم">
       <div className="shelf-head">
         <h2 className="shelf-title"><Link href={`/on-this-day/${day}`}>في مثل هذا اليوم</Link></h2>
-        <p>{dayLabel(day)}: مواليد ورحيل وكتب وعروض أولى من تاريخ الأدب والفن.</p>
+        <p>{dayLabel(day)}: مواليد ورحيل وكتب وعروض أولى وأحداث من تاريخ الأدب والفن والعالم.</p>
       </div>
       <ul className="otd-widget-list">
         {items.map((it, i) => (
           <li key={i}>
             <span className="otd-year">{yearLabel(it.year)}</span>
-            <span className="otd-widget-kind">{TYPE_VERB[it.type]}</span>
+            <span className="otd-widget-kind">{TYPE_VERBS[it.type]}</span>
             <span className="otd-widget-text">
               {it.type === "birth" || it.type === "death" ? (
                 <>

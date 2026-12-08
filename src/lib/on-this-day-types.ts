@@ -22,7 +22,8 @@ export interface OtdPerson {
   died?: string;
 }
 
-export type OtdEventType = "publication" | "premiere" | "event" | "exhibition";
+/** history: الأحداث السياسية والتاريخية (قيام دول واستقلالها ومعارك ومعاهدات واكتشافات كبرى) */
+export type OtdEventType = "publication" | "premiere" | "event" | "exhibition" | "history";
 
 /** مدخل في content/on-this-day/events.json */
 export interface OtdEvent {
@@ -75,7 +76,19 @@ export const TYPE_SECTIONS: { type: DayItemType; title: string; icon: string }[]
   { type: "premiere", title: "عروض أولى", icon: "🎼" },
   { type: "exhibition", title: "معارض", icon: "🖼" },
   { type: "event", title: "أحداث ثقافية", icon: "🏛" },
+  { type: "history", title: "أحداث سياسية وتاريخية", icon: "⚑" },
 ];
+
+/** وصف قصير لنوع الذكرى في المختارات واللوحة الجانبية */
+export const TYPE_VERBS: Record<DayItemType, string> = {
+  birth: "وُلد",
+  death: "رحل",
+  publication: "صدر",
+  premiere: "عرض أول",
+  exhibition: "معرض",
+  event: "حدث ثقافي",
+  history: "حدث تاريخي",
+};
 
 export const MONTHS = [
   "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
@@ -119,7 +132,7 @@ export const yearLabel = (y: number) => (y < 0 ? `${arNum(-y)} ق.م` : y < 1000
 
 /** يختار عناصر متنوّعة الأنواع: صدور كتاب، ميلاد، عرض أول، رحيل… */
 export function pickHighlights(list: DayItem[], n: number): DayItem[] {
-  const order: DayItem["type"][] = ["publication", "birth", "premiere", "death", "event", "exhibition"];
+  const order: DayItem["type"][] = ["publication", "history", "birth", "premiere", "death", "event", "exhibition"];
   const byType = new Map(order.map((t) => [t, list.filter((x) => x.type === t)]));
   const out: DayItem[] = [];
   while (out.length < Math.min(n, list.length)) {

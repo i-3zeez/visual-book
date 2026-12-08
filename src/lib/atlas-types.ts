@@ -7,7 +7,7 @@ export const ATLAS_FIELDS = [
   { id: "literature", name: "الأدب", plural: "أدباء وشعراء" },
   { id: "philosophy", name: "الفكر", plural: "فلاسفة ومفكّرون" },
   { id: "science", name: "العلوم", plural: "علماء" },
-  { id: "painting", name: "الرسم", plural: "رسّامون" },
+  { id: "painting", name: "اللوحات الفنية", plural: "رسّامون" },
   { id: "music", name: "الموسيقى", plural: "موسيقيون" },
 ] as const;
 

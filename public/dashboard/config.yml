@@ -361,9 +361,9 @@ collections:
 
   # ———————————————————————— رفّ الرسم ————————————————————————
   - name: art
-    label: اللوحات (رفّ الرسم)
+    label: اللوحات الفنية
     label_singular: لوحة
-    description: لوحات رفّ «رسمات عالمية» (تحت رفّ الرسم). ارفع صورة اللوحة، أو اكتب اسم ملفها في ويكيميديا كومنز. رسمات الزوّار لا تُدار من هنا بل من صفحة المراجعة /admin.
+    description: لوحات رفّ «لوحات فنية عالمية» (تحت رفّ اللوحات الفنية). ارفع صورة اللوحة، أو اكتب اسم ملفها في ويكيميديا كومنز. رسمات الزوّار لا تُدار من هنا بل من صفحة المراجعة /admin.
     icon: palette
     folder: content/art
     format: json
@@ -642,7 +642,7 @@ collections:
           - { label: الشعر, value: poetry }
           - { label: الفلسفة, value: philosophy }
           - { label: العلوم, value: science }
-          - { label: الرسم, value: painting }
+          - { label: اللوحات الفنية, value: painting }
           - { label: الموسيقى, value: music }
       - { name: roles, label: الأدوار, widget: list, field: { name: role, label: دور, widget: string } }
       - { name: country, label: رمز الدولة (حرفان), widget: string, hint: "رمز الدولة الحديثة مثل IQ أو RU أو FR" }
@@ -838,7 +838,7 @@ collections:
         label: المجالات
         widget: select
         multiple: true
-        options: [{ label: الأدب, value: literature }, { label: الشعر, value: poetry }, { label: الفلسفة, value: philosophy }, { label: العلوم, value: science }, { label: الرسم, value: painting }, { label: الموسيقى, value: music }]
+        options: [{ label: الأدب, value: literature }, { label: الشعر, value: poetry }, { label: الفلسفة, value: philosophy }, { label: العلوم, value: science }, { label: اللوحات الفنية, value: painting }, { label: الموسيقى, value: music }]
       - name: period
         label: الفترة
         widget: object

@@ -17,7 +17,7 @@ export default async function AdminPage() {
       <main className="container vs-page">
         <section className="hero">
           <h1>مراجعة المشاركات</h1>
-          <p>خواطر الزوّار وقصائدهم ورسماتهم ومراجعاتهم للكتب لا تظهر في الموقع حتى تعتمدها من هنا.</p>
+          <p>خواطر الزوّار وقصائدهم ولوحاتهم الفنية ومراجعاتهم للكتب لا تظهر في الموقع حتى تعتمدها من هنا.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <AdminPanel books={books} />

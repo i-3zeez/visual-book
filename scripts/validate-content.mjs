@@ -80,6 +80,15 @@ for (const slug of await listBooks()) {
   }
 }
 
+// ——— روابط الصفحات القديمة: content/legacy-pages.json ———
+try {
+  const legacy = await readJson(path.join(path.dirname(BOOKS_DIR), "legacy-pages.json"));
+  for (const [slug, m] of Object.entries(legacy))
+    for (const [from, to] of Object.entries(m))
+      if (!(await exists(pageFile(slug, to)))) errors.push(`legacy-pages: ${slug} ${from} ← ${to} صفحة غير موجودة`);
+      else if (await exists(pageFile(slug, from))) warnings.push(`legacy-pages: ${slug} ${from} صفحة موجودة فعلاً؛ لن يُحوَّل رابطها`);
+} catch (e) { if (e.code !== "ENOENT") errors.push(`legacy-pages.json غير صالح (${e.message})`); }
+
 // ——— رفّ الرسم: content/art/<slug>.json ———
 const ART_DIR = path.join(path.dirname(BOOKS_DIR), "art");
 for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWith(".json"))) {

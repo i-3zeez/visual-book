@@ -1,0 +1,109 @@
+{
+  "slug": "al-qadi-al-jurjani",
+  "name": "القاضي الجرجاني",
+  "fullName": "أبو الحسن علي بن عبد العزيز الجرجاني",
+  "nameLatin": "al-Qadi al-Jurjani",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "ناقد",
+    "قاضٍ",
+    "شاعر"
+  ],
+  "country": "IR",
+  "countries": [
+    "IQ",
+    "SY"
+  ],
+  "era": "العصر البويهي",
+  "born": {
+    "year": 903,
+    "approx": true,
+    "label": "نحو 290هـ / 903م",
+    "place": {
+      "name": "جرجان",
+      "country": "IR",
+      "lat": 37.25,
+      "lon": 55.17
+    }
+  },
+  "died": {
+    "year": 1001,
+    "label": "392هـ / 1001م",
+    "place": {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43
+    }
+  },
+  "summary": "صاحب «الوساطة بين المتنبي وخصومه»، أعدل كتب النقد العربي القديم.",
+  "bio": {
+    "early": [
+      "وُلد في جرجان، ورحل صغيراً إلى العراق والشام في طلب العلم والأدب."
+    ],
+    "life": [
+      "اتّصل بالصاحب بن عبّاد فولّاه قضاء جرجان ثم قضاء القضاة في الريّ.",
+      "ألّف «الوساطة» حين اشتدّ الخلاف حول المتنبي، فوازن بين محاسنه وعيوبه بإنصاف، وبيّن أن كبار الشعراء لم يسلموا من الخطأ."
+    ],
+    "death": [
+      "توفي في الريّ سنة 1001 وهو قاضي قضاتها."
+    ],
+    "distinction": [
+      "الإنصاف: نقد بلا تعصّب.",
+      "الموازنة: الشاعر بين معاصريه وسابقيه.",
+      "الذوق: الطبع أصل الشعر."
+    ]
+  },
+  "works": [
+    {
+      "title": "الوساطة بين المتنبي وخصومه",
+      "kind": "نقد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "جرجان",
+      "country": "IR",
+      "lat": 37.25,
+      "lon": 55.17,
+      "note": "مولده"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "note": "طلب العلم"
+    },
+    {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43,
+      "to": 1001,
+      "note": "قضاء القضاة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-mutanabbi",
+      "type": "wrote-about",
+      "note": "ألّف القاضي الجرجاني «الوساطة بين المتنبي وخصومه» في الموازنة بين محاسن المتنبي ومآخذه.",
+      "source": {
+        "name": "Wikipedia — Al-Qadi al-Jurjani",
+        "url": "https://en.wikipedia.org/wiki/Al-Qadi_al-Jurjani"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Qadi al-Jurjani"
+    },
+    {
+      "name": "Wikipedia — Al-Qadi al-Jurjani",
+      "url": "https://en.wikipedia.org/wiki/Al-Qadi_al-Jurjani"
+    }
+  ]
+}

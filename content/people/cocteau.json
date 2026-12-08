@@ -1,0 +1,145 @@
+{
+  "slug": "cocteau",
+  "name": "كوكتو",
+  "fullName": "جان كوكتو",
+  "nameLatin": "Jean Cocteau",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "كاتب مسرحي",
+    "مخرج"
+  ],
+  "country": "FR",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1889,
+    "date": "1889-07-05",
+    "place": {
+      "name": "ميزون لافيت",
+      "country": "FR",
+      "lat": 48.95,
+      "lon": 2.15
+    }
+  },
+  "died": {
+    "year": 1963,
+    "date": "1963-10-11",
+    "place": {
+      "name": "ميي لا فوريه",
+      "country": "FR",
+      "lat": 48.4,
+      "lon": 2.47
+    }
+  },
+  "summary": "شاعر وروائي ومسرحي ومخرج سينمائي، جمع فنون عصره وتعاون مع كبار الموسيقيين والرسّامين.",
+  "bio": {
+    "early": [
+      "وُلد في ميزون لافيت قرب باريس لأسرة ميسورة، ونشر أول دواوينه في التاسعة عشرة."
+    ],
+    "life": [
+      "كتب قصة باليه «استعراض» سنة 1917 لفرقة دياغيليف بموسيقى ساتي وديكور بيكاسو.",
+      "كتب نصّ أوراتوريو سترافينسكي «أوديب ملكاً» سنة 1927، ورواية «الأطفال الرهيبون» سنة 1929.",
+      "أخرج أفلاماً شعرية منها «الجميلة والوحش» 1946 و«أورفيوس» 1950، وانتُخب في الأكاديمية الفرنسية سنة 1955."
+    ],
+    "death": [
+      "توفي في ميي لا فوريه سنة 1963."
+    ],
+    "distinction": [
+      "التعدّد: شاعر في كل الفنون.",
+      "السينما: الفيلم قصيدة مصوّرة.",
+      "الصداقة: جسر بين الموسيقيين والرسّامين."
+    ]
+  },
+  "works": [
+    {
+      "title": "استعراض",
+      "year": 1917,
+      "kind": "باليه",
+      "note": "قصة الباليه"
+    },
+    {
+      "title": "الأطفال الرهيبون",
+      "year": 1929,
+      "kind": "رواية"
+    },
+    {
+      "title": "الجميلة والوحش",
+      "year": 1946,
+      "kind": "فيلم"
+    },
+    {
+      "title": "أورفيوس",
+      "year": 1950,
+      "kind": "فيلم"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ميزون لافيت",
+      "country": "FR",
+      "lat": 48.95,
+      "lon": 2.15,
+      "from": 1889,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1900,
+      "to": 1955,
+      "note": "حياته الفنية"
+    },
+    {
+      "name": "ميي لا فوريه",
+      "country": "FR",
+      "lat": 48.4,
+      "lon": 2.47,
+      "from": 1947,
+      "to": 1963,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "satie",
+      "type": "collaborated",
+      "note": "كتب كوكتو قصة باليه «استعراض» (1917) بموسيقى ساتي.",
+      "source": {
+        "name": "Wikipedia — Parade (ballet)",
+        "url": "https://en.wikipedia.org/wiki/Parade_(ballet)"
+      }
+    },
+    {
+      "to": "stravinsky",
+      "type": "collaborated",
+      "note": "كتب كوكتو نصّ أوراتوريو سترافينسكي «أوديب ملكاً» سنة 1927.",
+      "source": {
+        "name": "Wikipedia — Oedipus rex (opera)",
+        "url": "https://en.wikipedia.org/wiki/Oedipus_rex_(opera)"
+      }
+    },
+    {
+      "to": "picasso",
+      "type": "friend",
+      "note": "جمعت كوكتو وبيكاسو صداقة طويلة منذ عملهما على «استعراض».",
+      "source": {
+        "name": "Wikipedia — Jean Cocteau",
+        "url": "https://en.wikipedia.org/wiki/Jean_Cocteau"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jean Cocteau"
+    },
+    {
+      "name": "Wikipedia — Jean Cocteau",
+      "url": "https://en.wikipedia.org/wiki/Jean_Cocteau"
+    }
+  ]
+}

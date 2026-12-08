@@ -1,0 +1,108 @@
+{
+  "slug": "ibn-shuhayd",
+  "name": "ابن شهيد",
+  "fullName": "أبو عامر أحمد بن عبد الملك بن شهيد",
+  "nameLatin": "Ibn Shuhayd",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "كاتب"
+  ],
+  "country": "ES",
+  "era": "الخلافة الأموية في الأندلس",
+  "schools": [
+    "andalusian"
+  ],
+  "born": {
+    "year": 992,
+    "label": "382هـ / 992م",
+    "place": {
+      "name": "قرطبة",
+      "country": "ES",
+      "lat": 37.88,
+      "lon": -4.78
+    }
+  },
+  "died": {
+    "year": 1035,
+    "label": "426هـ / 1035م",
+    "place": {
+      "name": "قرطبة",
+      "country": "ES",
+      "lat": 37.88,
+      "lon": -4.78
+    }
+  },
+  "summary": "أديب قرطبة، صاحب «رسالة التوابع والزوابع» التي يلقى فيها شياطين الشعراء في رحلة خيالية.",
+  "bio": {
+    "early": [
+      "وُلد في قرطبة لأسرة من وزراء بني أمية، فنشأ في الترف والأدب."
+    ],
+    "life": [
+      "عاش فتنة قرطبة وسقوط الخلافة، وتقلّب بين الحظوة والسجن.",
+      "كتب «رسالة التوابع والزوابع» يتخيّل فيها رحلة إلى عالم الجنّ يلقى فيه توابع امرئ القيس وأبي تمّام والبحتري والمتنبي ويحاورهم في الشعر، قبل «رسالة الغفران» للمعرّي.",
+      "صادق ابن حزم صداقة عمر، وكانا من أعلام قرطبة."
+    ],
+    "death": [
+      "أصابه الفالج في آخر حياته، وتوفي في قرطبة سنة 1035."
+    ],
+    "distinction": [
+      "الخيال: رحلة نقدية في عالم غيبي.",
+      "النقد: محاورة الشعراء الكبار.",
+      "البيان: نثر أندلسي رفيع."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسالة التوابع والزوابع",
+      "kind": "رسالة أدبية"
+    },
+    {
+      "title": "ديوان ابن شهيد",
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "قرطبة",
+      "country": "ES",
+      "lat": 37.88,
+      "lon": -4.78,
+      "from": 992,
+      "to": 1035,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-hazm",
+      "type": "friend",
+      "note": "جمعت ابن شهيد وابن حزم صداقة طويلة في قرطبة، وذكره ابن حزم في «طوق الحمامة».",
+      "source": {
+        "name": "Wikipedia — Ibn Shuhayd",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Shuhayd"
+      }
+    },
+    {
+      "to": "al-mutanabbi",
+      "type": "wrote-about",
+      "note": "حاور ابن شهيد تابع المتنبي في «رسالة التوابع والزوابع».",
+      "source": {
+        "name": "Wikipedia — Ibn Shuhayd",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Shuhayd"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibn Shuhayd"
+    },
+    {
+      "name": "Wikipedia — Ibn Shuhayd",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Shuhayd"
+    }
+  ]
+}

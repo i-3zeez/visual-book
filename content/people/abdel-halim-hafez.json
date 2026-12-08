@@ -1,0 +1,128 @@
+{
+  "slug": "abdel-halim-hafez",
+  "name": "عبد الحليم حافظ",
+  "fullName": "عبد الحليم علي شبانة",
+  "nameLatin": "Abdel Halim Hafez",
+  "epithet": "العندليب الأسمر",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مطرب",
+    "ممثّل"
+  ],
+  "country": "EG",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1929,
+    "date": "1929-06-21",
+    "place": {
+      "name": "الحلوات",
+      "country": "EG",
+      "lat": 30.6,
+      "lon": 31.6
+    }
+  },
+  "died": {
+    "year": 1977,
+    "date": "1977-03-30",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "العندليب الأسمر، صوت الرومانسية في الأغنية العربية في الخمسينيات والستينيات والسبعينيات.",
+  "bio": {
+    "early": [
+      "وُلد في قرية الحلوات بالشرقية، وتيتّم صغيراً فنشأ في ملجأ للأيتام، ثم درس في معهد الموسيقى العربية."
+    ],
+    "life": [
+      "اشتهر بأغنية «صافيني مرّة» سنة 1952، وتعاون مع كبار الملحّنين: محمد عبد الوهاب وبليغ حمدي ومحمد الموجي وكمال الطويل.",
+      "مثّل في نحو ستة عشر فيلماً، وصارت أغانيه الطويلة مثل «قارئة الفنجان» 1976 من أشهر الأغاني العربية.",
+      "عانى طوال حياته من مرض البلهارسيا وعلاجه."
+    ],
+    "death": [
+      "توفي في لندن سنة 1977 أثناء العلاج، وشيّعه في القاهرة جمع هائل."
+    ],
+    "distinction": [
+      "الإحساس: أداء يقترب من الحديث.",
+      "الرومانسية: صوت جيل كامل.",
+      "التعاون: جيل جديد من الملحّنين."
+    ]
+  },
+  "works": [
+    {
+      "title": "صافيني مرّة",
+      "year": 1952,
+      "kind": "أغنية"
+    },
+    {
+      "title": "أهواك",
+      "kind": "أغنية",
+      "note": "ألحان عبد الوهاب"
+    },
+    {
+      "title": "قارئة الفنجان",
+      "year": 1976,
+      "kind": "أغنية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "الحلوات",
+      "country": "EG",
+      "lat": 30.6,
+      "lon": 31.6,
+      "from": 1929,
+      "note": "مولده"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1940,
+      "to": 1977,
+      "note": "حياته الفنية"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "to": 1977,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "abdel-wahab",
+      "type": "collaborated",
+      "note": "لحّن محمد عبد الوهاب لعبد الحليم أغاني منها «أهواك» و«فاتت جنبنا».",
+      "source": {
+        "name": "Wikipedia — Abdel Halim Hafez",
+        "url": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez"
+      }
+    },
+    {
+      "to": "baligh-hamdi",
+      "type": "collaborated",
+      "note": "لحّن بليغ حمدي لعبد الحليم أغاني منها «سوّاح» و«زي الهوا».",
+      "source": {
+        "name": "Wikipedia — Abdel Halim Hafez",
+        "url": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Abdel Halim Hafez"
+    },
+    {
+      "name": "Wikipedia — Abdel Halim Hafez",
+      "url": "https://en.wikipedia.org/wiki/Abdel_Halim_Hafez"
+    }
+  ]
+}

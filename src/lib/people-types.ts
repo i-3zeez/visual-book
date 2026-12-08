@@ -34,7 +34,7 @@ export const FIELD_LABELS: Record<PersonField, string> = {
   poetry: "الشعر",
   philosophy: "الفلسفة",
   science: "العلوم",
-  painting: "الرسم",
+  painting: "اللوحات الفنية",
   music: "الموسيقى",
 };
 

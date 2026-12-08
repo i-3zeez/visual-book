@@ -38,7 +38,7 @@ export default async function ArtworkPage({ params }: Props) {
       <SiteHeader />
       <main className="container">
         <nav className="art-hero" aria-label="مسار التصفح">
-          <Link href="/shelves/art" className="btn">→ رفّ الرسم</Link>
+          <Link href="/shelves/art" className="btn">→ رفّ اللوحات الفنية</Link>
         </nav>
 
         <figure className="art-stage">
@@ -105,7 +105,7 @@ export default async function ArtworkPage({ params }: Props) {
               {(art.artist.dates || art.artist.origin) && (
                 <div><dt>حياته</dt><dd>{[art.artist.dates, art.artist.origin].filter(Boolean).join(" · ")}</dd></div>
               )}
-              <div><dt>تاريخ الرسم</dt><dd>{art.date}</dd></div>
+              <div><dt>تاريخ اللوحة</dt><dd>{art.date}</dd></div>
               {art.medium && <div><dt>الخامة</dt><dd>{art.medium}</dd></div>}
               {art.dimensions && <div><dt>الأبعاد</dt><dd>{art.dimensions}</dd></div>}
               {(art.location?.museum || art.location?.city) && (
@@ -120,8 +120,8 @@ export default async function ArtworkPage({ params }: Props) {
         </div>
 
         <nav className="art-nav" aria-label="لوحات أخرى">
-          {prev && <Link href={`/art/${prev.slug}`}><small>الرسمة السابقة</small><span className="art-nav-name">{prev.title}</span></Link>}
-          {next && <Link href={`/art/${next.slug}`} className="next"><small>الرسمة التالية</small><span className="art-nav-name">{next.title}</span></Link>}
+          {prev && <Link href={`/art/${prev.slug}`}><small>اللوحة السابقة</small><span className="art-nav-name">{prev.title}</span></Link>}
+          {next && <Link href={`/art/${next.slug}`} className="next"><small>اللوحة التالية</small><span className="art-nav-name">{next.title}</span></Link>}
         </nav>
       </main>
       <SiteFooter />

@@ -46,11 +46,11 @@ export const SHELVES = [
     ],
   },
   {
-    id: "art", name: "رفّ الرسم", short: "الرسم",
-    description: "روائع الرسم العالمي من الملكية العامة، ورسمات يشاركها مبدعو مَرقوم.",
+    id: "art", name: "رفّ اللوحات الفنية", short: "اللوحات الفنية",
+    description: "روائع اللوحات الفنية العالمية من الملكية العامة، ولوحات يشاركها مبدعو مَرقوم.",
     subs: [
-      { id: "world", name: "رسمات عالمية", source: "artworks", description: "روائع الرسم العالمي من الملكية العامة، لكل لوحة قصتها ورسّامها وتاريخها، بوصف عربي كامل." },
-      { id: "creators", name: "فرشاة المُبدعين", source: "visitors", visitorKind: "art", description: "رسمات شاركها زوّار مَرقوم، مع قصّة كل رسمة وأسلوبها ومناسبتها." },
+      { id: "world", name: "لوحات فنية عالمية", source: "artworks", description: "روائع اللوحات الفنية العالمية من الملكية العامة، لكل لوحة قصتها ورسّامها وتاريخها، بوصف عربي كامل." },
+      { id: "creators", name: "فرشاة المُبدعين", source: "visitors", visitorKind: "art", description: "لوحات فنية شاركها زوّار مَرقوم، مع قصّة كل لوحة وأسلوبها ومناسبتها." },
     ],
   },
 ] as const satisfies readonly ShelfDef[];

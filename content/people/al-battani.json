@@ -1,0 +1,121 @@
+{
+  "slug": "al-battani",
+  "name": "البتّاني",
+  "fullName": "أبو عبد الله محمد بن جابر بن سنان البتّاني",
+  "nameLatin": "al-Battani",
+  "epithet": "بطليموس العرب",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فلكي",
+    "رياضي"
+  ],
+  "country": "TR",
+  "countries": [
+    "SY",
+    "IQ"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 858,
+    "approx": true,
+    "label": "نحو 244هـ / 858م",
+    "place": {
+      "name": "حرّان",
+      "country": "TR",
+      "lat": 36.86,
+      "lon": 39.03
+    }
+  },
+  "died": {
+    "year": 929,
+    "label": "317هـ / 929م",
+    "place": {
+      "name": "سامرّاء",
+      "country": "IQ",
+      "lat": 34.2,
+      "lon": 43.87
+    }
+  },
+  "summary": "فلكي الرقّة الذي قاس طول السنة الشمسية بدقّة مدهشة، واستشهد به كوبرنيكوس.",
+  "bio": {
+    "early": [
+      "وُلد في حرّان أو قربها، وكان أبوه صانع آلات فلكية، فتعلّم منه صنعتها."
+    ],
+    "life": [
+      "رصد السماء في الرقّة على الفرات أكثر من أربعين عاماً، وصحّح كثيراً من قيم بطليموس.",
+      "حسب طول السنة الشمسية بفارق دقائق عن القيمة الحديثة، واستعمل الجيب والظلّ بدل الأوتار، وجمع أرصاده في «الزيج الصابئ»."
+    ],
+    "death": [
+      "توفي سنة 929 في قصر الجصّ قرب سامرّاء وهو عائد من بغداد."
+    ],
+    "distinction": [
+      "الرصد: أربعون عاماً من القياس.",
+      "المثلّثات: الجيب والظلّ في الفلك.",
+      "الأثر: تُرجم زيجه إلى اللاتينية وطُبع مرّات."
+    ]
+  },
+  "works": [
+    {
+      "title": "الزيج الصابئ",
+      "kind": "جداول فلكية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "حرّان",
+      "country": "TR",
+      "lat": 36.86,
+      "lon": 39.03,
+      "from": 858,
+      "note": "مولده"
+    },
+    {
+      "name": "الرقّة",
+      "country": "SY",
+      "lat": 35.95,
+      "lon": 39.01,
+      "from": 877,
+      "to": 918,
+      "note": "مرصده"
+    },
+    {
+      "name": "سامرّاء",
+      "country": "IQ",
+      "lat": 34.2,
+      "lon": 43.87,
+      "to": 929,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "copernicus",
+      "type": "influenced",
+      "note": "استشهد كوبرنيكوس بأرصاد البتّاني مرّات في «دوران الأفلاك السماوية».",
+      "source": {
+        "name": "Wikipedia — Al-Battani",
+        "url": "https://en.wikipedia.org/wiki/Al-Battani"
+      }
+    },
+    {
+      "to": "ptolemy",
+      "type": "wrote-about",
+      "note": "صحّح البتّاني في زيجه قيماً من «المجسطي» لبطليموس بأرصاده الجديدة.",
+      "source": {
+        "name": "Wikipedia — Al-Battani",
+        "url": "https://en.wikipedia.org/wiki/Al-Battani"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Battani"
+    },
+    {
+      "name": "Wikipedia — Al-Battani",
+      "url": "https://en.wikipedia.org/wiki/Al-Battani"
+    }
+  ]
+}

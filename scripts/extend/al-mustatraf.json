@@ -1,0 +1,138 @@
+{
+ "mode": "match",
+ "target": 1300,
+ "max": 1750,
+ "from": 0,
+ "skip": {},
+ "chapterTitles": {},
+ "existingChapter": {},
+ "defaultKind": "study",
+ "scenes": {
+  "0": [
+   {
+    "title": "العقل والذكاء",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "حكيم يتأمّل في رقّ مفتوح على ضوء قنديل في مكتبة مملوكية.",
+    "prompt": "Mamluk scholar contemplating an open manuscript by a brass lamp, library alcove"
+   }
+  ],
+  "1": [
+   {
+    "title": "مجلس العلم",
+    "kind": "study",
+    "mood": "وقار",
+    "description": "حلقة علم في رواق جامع، والطلاب متحلّقون حول شيخهم والكتب بين أيديهم.",
+    "prompt": "study circle under arches of a Cairo mosque arcade, students around a teacher, books on low stands"
+   }
+  ],
+  "2": [
+   {
+    "title": "الآداب والحكم",
+    "kind": "garden",
+    "mood": "سكينة",
+    "description": "حديقة دار قاهرية فيها فسقية ماء ولوح مكتوب عليه حكمة.",
+    "prompt": "Cairene courtyard garden with fountain and inscribed tablet, dusk light"
+   }
+  ],
+  "3": [
+   {
+    "title": "البيان والبلاغة",
+    "kind": "court",
+    "mood": "فصاحة",
+    "description": "خطيب يقف في مجلس حافل، والناس منصتون تحت سقف مزخرف.",
+    "prompt": "orator speaking in a richly decorated hall, listeners seated on carpets"
+   }
+  ],
+  "4": [
+   {
+    "title": "الأجوبة المسكتة",
+    "kind": "court",
+    "mood": "دعابة",
+    "description": "مجلس أمير فيه رجل بدوي يجيب بحضور بديهة والحاضرون مبتسمون.",
+    "prompt": "emir's majlis, bedouin man giving a witty reply, courtiers smiling"
+   }
+  ],
+  "5": [
+   {
+    "title": "محاسن الأخلاق",
+    "kind": "city",
+    "mood": "سكينة",
+    "description": "سوق قاهري هادئ عند الصباح، وتاجر يردّ الباقي إلى مشترٍ بابتسامة.",
+    "prompt": "morning Cairo market street, honest merchant returning change, mashrabiya windows"
+   }
+  ],
+  "6": [
+   {
+    "title": "الصحبة والمودة",
+    "kind": "room",
+    "mood": "أُنس",
+    "description": "صديقان يتسامران في قاعة بيت بمشربيّة ومخادّ وأباريق.",
+    "prompt": "two friends conversing in a qa'a with mashrabiya screens, cushions and ewers"
+   }
+  ],
+  "7": [
+   {
+    "title": "الجود والكرم",
+    "kind": "desert",
+    "mood": "كرم",
+    "description": "خيمة عربية في الصحراء ونار القِرى موقدة لاستقبال الضيوف ليلاً.",
+    "prompt": "bedouin tent at night with hospitality fire, guests approaching on camels"
+   }
+  ],
+  "8": [
+   {
+    "title": "البخلاء",
+    "kind": "room",
+    "mood": "دعابة",
+    "description": "رجل يحرس صرّة دراهمه في غرفة مقفلة على ضوء شمعة واحدة.",
+    "prompt": "miser guarding a pouch of coins by a single candle in a locked room, humorous"
+   }
+  ],
+  "9": [
+   {
+    "title": "الحلم والعفو",
+    "kind": "palace",
+    "mood": "وقار",
+    "description": "أمير يعفو عن رجل جاثٍ أمامه في إيوان قصر.",
+    "prompt": "emir pardoning a kneeling man in a palace iwan, calm gesture"
+   }
+  ],
+  "10": [
+   {
+    "title": "الوفاء بالعهد",
+    "kind": "desert",
+    "mood": "وفاء",
+    "description": "فارس يعود عند الغروب إلى خيمة وعد أن يرجع إليها، والقبيلة تنتظر.",
+    "prompt": "rider returning at sunset to a camp to keep his promise, tribe waiting"
+   }
+  ],
+  "11": [
+   {
+    "title": "أخبار الشجعان",
+    "kind": "field",
+    "mood": "حماسة",
+    "description": "فرسان عرب على خيولهم في سهل واسع وراياتهم تخفق.",
+    "prompt": "Arab knights on horseback on a wide plain, banners fluttering, dust"
+   }
+  ],
+  "12": [
+   {
+    "title": "الأسفار والوداع",
+    "kind": "desert",
+    "mood": "حنين",
+    "description": "قافلة تغادر عند الفجر، ومودّع يلوّح من بعيد.",
+    "prompt": "caravan departing at dawn, a figure waving farewell, long shadows"
+   }
+  ],
+  "13": [
+   {
+    "title": "عجائب الأرض",
+    "kind": "mountain",
+    "mood": "دهشة",
+    "description": "جبال وأنهار وبلاد بعيدة كما يتخيّلها جغرافيّو العصور الوسطى.",
+    "prompt": "fantastical medieval geography, mountains rivers and distant cities, map-like"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { adminConfigured, isAdmin, listSubmissions, moderate, setMoods, type ModerationAction } from "@/lib/submissions";
+import { adminKeyState, isAdmin, listSubmissions, moderate, setMoods, type ModerationAction } from "@/lib/submissions";
 import { cleanMoods } from "@/lib/moods";
 import type { SubmissionStatus } from "@/lib/submission-types";
 import { requestHost } from "@/lib/request-host";
@@ -9,9 +9,13 @@ export const dynamic = "force-dynamic";
 const noStore = { "Cache-Control": "private, no-store" };
 
 function guard(req: NextRequest) {
-  if (!adminConfigured()) {
+  const key = adminKeyState();
+  if (key.state !== "ok") {
+    const message = key.state === "short"
+      ? `مفتاح المراجعة MARQOM_ADMIN_KEY موجود لكنه قصير (${key.length} محارف)، والمطلوب ٨ محارف على الأقل. غيّره في إعدادات Netlify ثم أعِد النشر.`
+      : "مفتاح المراجعة MARQOM_ADMIN_KEY لم يصل إلى هذا النشر. إن كنت أضفته في Netlify فأعِد النشر (Deploys ← Trigger deploy ← Clear cache and deploy site) ليُقرأ.";
     return NextResponse.json(
-      { ok: false, message: "لوحة المراجعة غير مفعّلة بعد: أضِف المتغيّر MARQOM_ADMIN_KEY في إعدادات Netlify ثم أعِد النشر." },
+      { ok: false, message },
       { status: 503, headers: noStore },
     );
   }

@@ -71,7 +71,8 @@
         "commons": "Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga",
         "performer": "جون هاريسون (كمان)",
         "license": "CC BY-SA 4.0",
-        "part": "«الربيع»، الحركة الأولى"
+        "part": "«الربيع»، الحركة الأولى",
+        "intro": "/audio/vivaldi-spring-intro.mp3"
       }
     },
     {
@@ -99,10 +100,23 @@
       }
     },
     {
-      "title": "أورلاندو الغاضب",
-      "titleOriginal": "Orlando furioso",
-      "year": 1727,
-      "kind": "أوبرا"
+      "title": "«الخريف» من الفصول الأربعة",
+      "titleOriginal": "L'autunno, RV 293",
+      "year": 1725,
+      "kind": "كونشرتو للكمان (فا الكبير)",
+      "note": "الكونشرتو الثالث من «الفصول الأربعة»، في ثلاث حركات: أليغرو، ثم أداجيو مولتو، ثم أليغرو. يصوّر احتفال الفلاحين بالحصاد ورقصهم، ثم نومهم بعد السكر، ثم رحلة الصيد عند الفجر، وكل ذلك مستوحى من سونيتة كتبها فيفالدي لكل فصل.",
+      "audio": {
+        "src": "/audio/vivaldi-autumn.mp3",
+        "license": "تسجيل أرسله صاحب الموقع",
+        "part": "التسجيل الأول (4:31)"
+      },
+      "moreAudio": [
+        {
+          "src": "/audio/vivaldi-autumn-2.mp3",
+          "license": "تسجيل أرسله صاحب الموقع",
+          "part": "التسجيل الثاني (3:21)"
+        }
+      ]
     }
   ],
   "journeys": [

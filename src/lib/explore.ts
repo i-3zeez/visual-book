@@ -17,7 +17,7 @@ export const MAIN_SECTIONS: readonly { href: string; name: string; match: string
 /** صفحتا التعريف: تظهران أوّل القائمة العلوية قبل الرفوف */
 export const INTRO_SECTIONS: readonly { href: string; name: string }[] = [
   { href: "/about", name: "عن مرقوم" },
-  { href: "/owner-word", name: "كلمة المالك" },
+  { href: "/owner-word", name: "كلمة المؤسّس" },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

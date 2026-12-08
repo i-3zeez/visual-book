@@ -1,0 +1,31 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { TimeAtlas } from "@/components/atlas/TimeAtlas";
+import { countryNames, getAtlasEvents, getAtlasPeople, getEras } from "@/lib/atlas";
+import "../atlas.css";
+
+export const metadata: Metadata = {
+  title: "الأطلس الزمني الثقافي",
+  description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.",
+  alternates: { canonical: "/atlas" },
+};
+
+export default async function AtlasPage() {
+  const people = await getAtlasPeople();
+  return (
+    <>
+      <SiteHeader />
+      <main className="container atlas-page">
+        <header className="atlas-hero">
+          <p className="atlas-kicker">استكشف</p>
+          <h1>الأطلس الزمني الثقافي</h1>
+          <p className="lead">هل تعلم أن بيتهوفن وغوته تقابلا، وأن دوستويفسكي وُلد في العام الذي مات فيه نابليون؟ اختر حقبة أو سنة أو مبدعاً، وانظر مَن كان يعاصر مَن، وما الذي كان يجري في العالم من حولهم.</p>
+          <Link href="/map" className="btn">الخريطة الثقافية</Link>
+        </header>
+        <TimeAtlas people={people} events={await getAtlasEvents()} eras={getEras()} countryNames={countryNames()} />
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
+import { EXPLORE } from "@/lib/explore";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
@@ -45,6 +46,7 @@ export function SiteFooter() {
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
           ))}
+          {EXPLORE.map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
         </nav>
       </div>
       <div className="container footer-note">

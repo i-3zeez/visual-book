@@ -60,7 +60,7 @@ function ListenCard({ pick }: { pick: MoodPick }) {
       <div className="mood-listen-text">
         <div className="mood-card-kind">اقتراح استماع</div>
         <h3 className="mood-card-title"><Link href={pick.href}>{pick.title}</Link></h3>
-        <div className="mood-card-by">{pick.by}{pick.from && <span className="mood-card-from"> · {pick.from}</span>}</div>
+        <div className="mood-card-by"><Link href={pick.href} className="mood-listen-by" title={`سيرة ${pick.by}`}>{pick.by}</Link>{pick.from && <span className="mood-card-from"> · {pick.from}</span>}</div>
       </div>
       {pick.audio && (
         <WorkPlayer sources={pick.audio.sources} title={pick.title} credit={pick.audio.credit} creditHref={pick.audio.creditHref} />

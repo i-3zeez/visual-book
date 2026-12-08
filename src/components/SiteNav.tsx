@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
-import { EXPLORE, MAIN_SECTIONS } from "@/lib/explore";
+import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
@@ -48,6 +48,7 @@ export function SiteNav() {
   return (
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef}>
+        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={pathname === m.href || undefined}>{m.name}</Link>)}
         {shelves.map((s) =>
           s.subs ? (
             <div key={s.id} className="nav-group" data-open={open === s.id || undefined}>
@@ -118,6 +119,7 @@ export function SiteNav() {
         </button>
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
+            {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
             {shelves.map((s) =>
               s.subs ? (
                 <div key={s.id} className="nav-sheet-group" data-open={open === s.id || undefined}>

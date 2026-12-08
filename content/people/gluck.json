@@ -1,0 +1,140 @@
+{
+  "slug": "gluck",
+  "name": "غلوك",
+  "fullName": "كريستوف فيليبالد غلوك",
+  "nameLatin": "Christoph Willibald Gluck",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف أوبرا"
+  ],
+  "country": "DE",
+  "countries": [
+    "AT",
+    "FR",
+    "IT"
+  ],
+  "era": "الكلاسيكية",
+  "schools": [
+    "classical-music"
+  ],
+  "born": {
+    "year": 1714,
+    "date": "1714-07-02",
+    "place": {
+      "name": "إراسباخ",
+      "country": "DE",
+      "lat": 49.1,
+      "lon": 11.6
+    }
+  },
+  "died": {
+    "year": 1787,
+    "date": "1787-11-15",
+    "place": {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37
+    }
+  },
+  "summary": "مُصلح الأوبرا، أعاد الدراما إلى مركزها وجعل الموسيقى في خدمة الشعر، صاحب «أورفيو ويوريديتشي».",
+  "bio": {
+    "early": [
+      "وُلد في إراسباخ بألمانيا لحارس غابات، وهرب صغيراً ليدرس الموسيقى في براغ ثم ميلانو."
+    ],
+    "life": [
+      "ألّف أوبرات على الطريقة الإيطالية سنوات، ثم استقرّ في فيينا معلّماً في البلاط.",
+      "قدّم «أورفيو ويوريديتشي» سنة 1762 فأعلن إصلاح الأوبرا، ثم انتقل إلى باريس وقدّم «إيفيجيني في أوليس» 1774 برعاية تلميذته الملكة ماري أنطوانيت."
+    ],
+    "death": [
+      "عاد إلى فيينا، وتوفي فيها سنة 1787."
+    ],
+    "distinction": [
+      "الإصلاح: البساطة والصدق الدرامي.",
+      "الكورس: الجوقة جزء من الحدث.",
+      "الأثر: مهّد لموتسارت وفاغنر."
+    ]
+  },
+  "works": [
+    {
+      "title": "أورفيو ويوريديتشي",
+      "year": 1762,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "ألشيستي",
+      "year": 1767,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "إيفيجيني في أوليس",
+      "year": 1774,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إراسباخ",
+      "country": "DE",
+      "lat": 49.1,
+      "lon": 11.6,
+      "from": 1714,
+      "note": "مولده"
+    },
+    {
+      "name": "براغ",
+      "country": "CZ",
+      "lat": 50.08,
+      "lon": 14.44,
+      "note": "الدراسة"
+    },
+    {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19,
+      "from": 1737,
+      "to": 1745
+    },
+    {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37,
+      "from": 1752,
+      "to": 1787,
+      "note": "البلاط ووفاته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1774,
+      "to": 1779,
+      "note": "أوبراته الفرنسية"
+    }
+  ],
+  "relations": [
+    {
+      "to": "salieri",
+      "type": "patron",
+      "note": "رعى غلوك سالييري الشاب في فيينا وقدّمه إلى أوبرا باريس.",
+      "source": {
+        "name": "Wikipedia — Antonio Salieri",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Christoph Willibald Gluck"
+    },
+    {
+      "name": "Wikipedia — Christoph Willibald Gluck",
+      "url": "https://en.wikipedia.org/wiki/Christoph_Willibald_Gluck"
+    }
+  ]
+}

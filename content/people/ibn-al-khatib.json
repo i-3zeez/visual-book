@@ -113,6 +113,7 @@
     }
   ],
   "relations": [
+    {"to": "ibn-zamrak", "type": "taught", "note": "تتلمذ ابن زمرك على لسان الدين بن الخطيب الذي قرّبه وأدخله ديوان الإنشاء.", "source": {"name": "Wikipedia — Ibn Zamrak", "url": "https://en.wikipedia.org/wiki/Ibn_Zamrak"}},
     {
       "to": "ibn-khaldun",
       "type": "friend",

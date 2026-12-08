@@ -1,0 +1,133 @@
+{
+  "slug": "boccaccio",
+  "name": "بوكاتشيو",
+  "fullName": "جوفاني بوكاتشيو",
+  "nameLatin": "Giovanni Boccaccio",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "كاتب",
+    "شاعر",
+    "عالم"
+  ],
+  "country": "IT",
+  "era": "النهضة المبكرة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1313,
+    "label": "1313",
+    "place": {
+      "name": "تشيرتالدو",
+      "country": "IT",
+      "lat": 43.55,
+      "lon": 11.04
+    }
+  },
+  "died": {
+    "year": 1375,
+    "date": "1375-12-21",
+    "place": {
+      "name": "تشيرتالدو",
+      "country": "IT",
+      "lat": 43.55,
+      "lon": 11.04
+    }
+  },
+  "summary": "صاحب «الديكاميرون» مئة حكاية رواها عشرة شباب فرّوا من الطاعون، وأبو النثر القصصي الإيطالي.",
+  "bio": {
+    "early": [
+      "وُلد في تشيرتالدو أو فلورنسا لتاجر، وأرسله أبوه شاباً إلى نابولي ليتعلّم التجارة، فانصرف إلى الأدب."
+    ],
+    "life": [
+      "كتب في نابولي «فيلوستراتو» و«تيسيدا»، ثم عاد إلى فلورنسا.",
+      "كتب «الديكاميرون» (1349–1353) بعد طاعون 1348: عشرة شباب يروون مئة حكاية في عشرة أيام.",
+      "صادق بترارك منذ 1350، وشاركه إحياء الأدب القديم ودراسة اليونانية."
+    ],
+    "death": [
+      "أمضى سنواته الأخيرة في تشيرتالدو، وتوفي فيها سنة 1375."
+    ],
+    "distinction": [
+      "الحكاية: إطار قصصي يجمع مئة قصة.",
+      "النثر: لغة إيطالية سلسة.",
+      "الإنسانية: شريك بترارك في الإحياء."
+    ]
+  },
+  "works": [
+    {
+      "title": "فيلوستراتو",
+      "year": 1335,
+      "kind": "شعر"
+    },
+    {
+      "title": "تيسيدا",
+      "year": 1341,
+      "kind": "شعر"
+    },
+    {
+      "title": "الديكاميرون",
+      "titleOriginal": "Decameron",
+      "year": 1353,
+      "kind": "حكايات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "تشيرتالدو",
+      "country": "IT",
+      "lat": 43.55,
+      "lon": 11.04,
+      "from": 1313,
+      "to": 1375,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "نابولي",
+      "country": "IT",
+      "lat": 40.85,
+      "lon": 14.27,
+      "from": 1327,
+      "to": 1341,
+      "note": "شبابه"
+    },
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1341,
+      "to": 1362
+    }
+  ],
+  "relations": [
+    {
+      "to": "petrarch",
+      "type": "friend",
+      "note": "التقى بوكاتشيو ببترارك في فلورنسا سنة 1350 فبدأت صداقة دامت حتى وفاة بترارك.",
+      "source": {
+        "name": "Wikipedia — Giovanni Boccaccio",
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+      }
+    },
+    {
+      "to": "chaucer",
+      "type": "influenced",
+      "note": "بنى تشوسر «ترويلوس وكريسيدا» على «فيلوستراتو» و«حكاية الفارس» على «تيسيدا» لبوكاتشيو.",
+      "source": {
+        "name": "Wikipedia — Geoffrey Chaucer",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Chaucer"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Giovanni Boccaccio"
+    },
+    {
+      "name": "Wikipedia — Giovanni Boccaccio",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio"
+    }
+  ]
+}

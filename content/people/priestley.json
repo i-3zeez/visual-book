@@ -1,0 +1,143 @@
+{
+  "slug": "priestley",
+  "name": "بريستلي",
+  "fullName": "جوزيف بريستلي",
+  "nameLatin": "Joseph Priestley",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "كيميائي",
+    "مربٍّ"
+  ],
+  "country": "GB",
+  "countries": [
+    "US"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1733,
+    "date": "1733-03-24",
+    "place": {
+      "name": "بيرستال",
+      "country": "GB",
+      "lat": 53.73,
+      "lon": -1.66
+    }
+  },
+  "died": {
+    "year": 1804,
+    "date": "1804-02-06",
+    "place": {
+      "name": "نورثمبرلاند، بنسلفانيا",
+      "country": "US",
+      "lat": 40.89,
+      "lon": -76.8
+    }
+  },
+  "summary": "مكتشف الأكسجين سنة 1774 ومخترع المياه الغازية، ومن أعضاء «الجمعية القمرية».",
+  "bio": {
+    "early": [
+      "وُلد في بيرستال بيوركشاير لأسرة متواضعة، وتعلّم لغات كثيرة وعمل معلّماً."
+    ],
+    "life": [
+      "كتب «تاريخ الكهرباء» سنة 1767 بتشجيع فرانكلين، واخترع الماء الغازي في العام نفسه.",
+      "عزل الأكسجين سنة 1774 بتسخين أكسيد الزئبق، وزار لافوازييه في باريس وحدّثه بتجربته.",
+      "انضمّ في برمنغهام إلى «الجمعية القمرية» مع وات وبولتون، ثم أُحرق بيته في اضطرابات 1791 فهاجر إلى أمريكا سنة 1794."
+    ],
+    "death": [
+      "توفي في نورثمبرلاند ببنسلفانيا سنة 1804."
+    ],
+    "distinction": [
+      "الغازات: اكتشاف ثمانية غازات.",
+      "الهواء: الأكسجين يدعم الاشتعال والتنفّس.",
+      "الحوار: صداقة العلماء عبر البحار."
+    ]
+  },
+  "works": [
+    {
+      "title": "تاريخ الكهرباء وحالتها الراهنة",
+      "year": 1767,
+      "kind": "فيزياء"
+    },
+    {
+      "title": "تجارب ومشاهدات على أنواع الهواء",
+      "year": 1774,
+      "kind": "كيمياء"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بيرستال",
+      "country": "GB",
+      "lat": 53.73,
+      "lon": -1.66,
+      "from": 1733,
+      "note": "مولده"
+    },
+    {
+      "name": "برمنغهام",
+      "country": "GB",
+      "lat": 52.49,
+      "lon": -1.89,
+      "from": 1780,
+      "to": 1791,
+      "note": "الجمعية القمرية"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1774,
+      "note": "زيارة لافوازييه"
+    },
+    {
+      "name": "نورثمبرلاند، بنسلفانيا",
+      "country": "US",
+      "lat": 40.89,
+      "lon": -76.8,
+      "from": 1794,
+      "to": 1804,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "franklin",
+      "type": "friend",
+      "note": "تصادق بريستلي وفرانكلين في لندن، وشجّعه فرانكلين على كتابة «تاريخ الكهرباء».",
+      "source": {
+        "name": "Wikipedia — Joseph Priestley",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+      }
+    },
+    {
+      "to": "lavoisier",
+      "type": "rival",
+      "note": "أخبر بريستلي لافوازييه بتجربته على الأكسجين سنة 1774، ففسّرها لافوازييه تفسيراً جديداً رفضه بريستلي.",
+      "source": {
+        "name": "Wikipedia — Joseph Priestley",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+      }
+    },
+    {
+      "to": "james-watt",
+      "type": "friend",
+      "note": "جمعت الجمعية القمرية في برمنغهام بريستلي ووات وبولتون.",
+      "source": {
+        "name": "Wikipedia — Lunar Society of Birmingham",
+        "url": "https://en.wikipedia.org/wiki/Lunar_Society_of_Birmingham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Joseph Priestley"
+    },
+    {
+      "name": "Wikipedia — Joseph Priestley",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+    }
+  ]
+}

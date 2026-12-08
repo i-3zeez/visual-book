@@ -111,6 +111,7 @@
     }
   ],
   "relations": [
+    {"to": "holderlin", "type": "patron", "note": "نشر شيلر قصائد هولدرلين الأولى في مجلّاته وأوصى به معلّماً خاصاً.", "source": {"name": "Wikipedia — Friedrich Hölderlin", "url": "https://en.wikipedia.org/wiki/Friedrich_H%C3%B6lderlin"}},
     {
       "to": "goethe",
       "type": "friend",

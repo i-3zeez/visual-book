@@ -178,6 +178,7 @@
     }
   ],
   "relations": [
+    {"to": "hummel", "type": "taught", "note": "عاش هومل في بيت موتسارت تلميذاً بين 1786 و1788.", "source": {"name": "Wikipedia — Johann Nepomuk Hummel", "url": "https://en.wikipedia.org/wiki/Johann_Nepomuk_Hummel"}},
     {
       "to": "beethoven",
       "type": "influenced",

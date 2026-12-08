@@ -1,0 +1,102 @@
+{
+  "slug": "al-akhtal",
+  "name": "الأخطل",
+  "fullName": "غياث بن غوث التغلبي",
+  "nameLatin": "al-Akhtal",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "IQ",
+  "countries": [
+    "SY"
+  ],
+  "era": "العصر الأموي",
+  "born": {
+    "year": 640,
+    "approx": true,
+    "label": "نحو 19هـ / 640م",
+    "place": {
+      "name": "الحيرة",
+      "country": "IQ",
+      "lat": 31.88,
+      "lon": 44.45
+    }
+  },
+  "died": {
+    "year": 710,
+    "approx": true,
+    "label": "نحو 92هـ / 710م"
+  },
+  "summary": "أحد الثلاثة الكبار في شعر العصر الأموي مع جرير والفرزدق، وشاعر بلاط بني أمية.",
+  "bio": {
+    "early": [
+      "وُلد في الحيرة من قبيلة تغلب، ونشأ على النصرانية وهي دين قومه."
+    ],
+    "life": [
+      "اتّصل ببلاط الأمويين في دمشق منذ يزيد بن معاوية، وصار شاعر عبد الملك بن مروان المقرّب.",
+      "دخل في «النقائض» مع جرير، وانحاز إلى الفرزدق، فصار الثلاثة أعلام الشعر في عصرهم."
+    ],
+    "death": [
+      "توفي نحو سنة 710 في الجزيرة الفراتية."
+    ],
+    "distinction": [
+      "المديح: شاعر الدولة الأموية.",
+      "النقائض: طرف في أشهر مساجلة شعرية.",
+      "الوصف: براعة في وصف الخمر والطبيعة."
+    ]
+  },
+  "works": [
+    {
+      "title": "ديوان الأخطل",
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "الحيرة",
+      "country": "IQ",
+      "lat": 31.88,
+      "lon": 44.45,
+      "note": "مولده"
+    },
+    {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "note": "بلاط الأمويين"
+    }
+  ],
+  "relations": [
+    {
+      "to": "jarir",
+      "type": "rival",
+      "note": "تهاجى الأخطل وجرير في النقائض الشهيرة سنوات طويلة.",
+      "source": {
+        "name": "Wikipedia — Al-Akhtal",
+        "url": "https://en.wikipedia.org/wiki/Al-Akhtal"
+      }
+    },
+    {
+      "to": "al-farazdaq",
+      "type": "friend",
+      "note": "انحاز الأخطل إلى الفرزدق في خصومته مع جرير.",
+      "source": {
+        "name": "Wikipedia — Al-Akhtal",
+        "url": "https://en.wikipedia.org/wiki/Al-Akhtal"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Akhtal"
+    },
+    {
+      "name": "Wikipedia — Al-Akhtal",
+      "url": "https://en.wikipedia.org/wiki/Al-Akhtal"
+    }
+  ]
+}

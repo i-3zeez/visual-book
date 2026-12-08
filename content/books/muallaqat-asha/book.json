@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-asha",
+  "title": "معلّقة الأعشى",
+  "subtitle": "ودع هريرة أن الركب مرتحل",
+  "author": "الأعشى ميمون بن قيس",
+  "authorDates": "ت. نحو 629م / 7هـ",
+  "language": "ar",
+  "era": "العصر الجاهلي، اليمامة",
+  "year": 610,
+  "category": "معلّقات",
+  "description": "«ودّع هريرة إن الركب مرتحل»: قصيدة صنّاجة العرب، يودّع فيها هريرة ويصف مشيتها كمرّ السحابة، ثم يرسم سلسلة الهوى الشهيرة «علقتها عرضاً وعلقت رجلاً غيري»، ويصف البرق والسيل، ويختم بالفخر وتحذير يزيد بن مسهر: كناطح صخرة يوماً ليفلقها.",
+  "longDescription": [
+    "القصيدة كاملة في 64 بيتاً على البحر البسيط، موزّعة على 8 لوحات بحسب أغراضها: ودّع هريرة، الروضة وسلسلة الهوى، صدود هريرة، أيام الفتية، البلدة الموحشة، العارض والسيل، كناطح صخرة، نحن الفوارس.",
+    "النص برواية التبريزي في «شرح القصائد العشر»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-asha/cover.svg",
+    "alt": "غلاف معلّقة الأعشى بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#b0603a",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "القصائد العشر",
+    "البحر البسيط"
+  ],
+  "moods": [
+    "nostalgia"
+  ],
+  "source": {
+    "name": "شرح القصائد العشر للخطيب التبريزي (ت 502هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0525AH/blob/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid/0502IbnCaliTabriziShaybani.SharhQasaid.Shamela0037488-ara1",
+    "retrieved": "2026-12-08",
+    "sha256": "4c79fd2b84af472a6ec457cc52ae2395cc53ec0ef75e13d14a164d5112759866",
+    "license": "الشعر الجاهلي ورواية التبريزي في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+    "fidelityNote": "أُخذت الأبيات وحدها من شرح التبريزي (64 بيتاً) وتُرك الشرح، وهي في المصدر بين قوسين فأُخذت دون الشواهد والروايات الأخرى المذكورة في الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي. القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات."
+  },
+  "rights": {
+    "authorDeathYear": 629,
+    "authorDeathNote": "نحو 7هـ / 629م في اليمامة (تقريبي)",
+    "firstPublicationYear": 610,
+    "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "الخطيب التبريزي (ت 502هـ)، رواية الأبيات وشرحها",
+        "rightsStatus": "public-domain",
+        "deathYear": 1109,
+        "note": "أُخذت روايته للأبيات دون الشرح."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ورواية التبريزي ملك عام. النسخة الرقمية من الشاملة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0525AH/tree/master/data/0502IbnCaliTabriziShaybani/0502IbnCaliTabriziShaybani.SharhQasaid",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-08",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الثلاث») بعد عرض سجل الحقوق، والتنبيه إلى بيت القسم بالأنصاب عند النابغة وأبيات الخمر عند الأعشى."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات بمعالجة زيتية دافئة: اليمامة وسحبها، برتقالي الغروب ورمادي المطر وذهب. مجالس اللهو تُرسم موسيقى وسمراً بلا خمر.",
+    "promptPrefix": "Arabic manuscript painting reinterpreted as a warm oil painting, pre-Islamic Yamama, sunset orange, rain-cloud grey and gold palette, gold-leaf accents, thin geometric border, no text, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـالأعشى في كل ظهور."
+  },
+  "characters": [
+    {
+      "id": "asha",
+      "name": "الأعشى",
+      "role": "الشاعر",
+      "visual": "Middle-aged Bedouin poet with weak squinting eyes, greying beard, rust-orange cloak, carrying a small frame drum, white head-wrap"
+    }
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذه القصيدة."
+  }
+}

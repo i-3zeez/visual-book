@@ -1,0 +1,143 @@
+{
+  "slug": "coleridge",
+  "name": "كولريدج",
+  "fullName": "صموئيل تايلور كولريدج",
+  "nameLatin": "Samuel Taylor Coleridge",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "ناقد"
+  ],
+  "country": "GB",
+  "countries": [
+    "DE",
+    "MT"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1772,
+    "date": "1772-10-21",
+    "place": {
+      "name": "أوتري سانت ماري",
+      "country": "GB",
+      "lat": 50.75,
+      "lon": -3.28
+    }
+  },
+  "died": {
+    "year": 1834,
+    "date": "1834-07-25",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "شاعر «أنشودة البحّار القديم» و«قوبلاي خان»، وشريك وردزورث في إطلاق الرومانسية الإنجليزية.",
+  "bio": {
+    "early": [
+      "وُلد في أوتري سانت ماري ابناً أصغر لقسّ ومعلّم، وتيتّم صغيراً فدرس في لندن ثم كامبريدج."
+    ],
+    "life": [
+      "تعرّف على وردزورث سنة 1795، فعاشا متجاورين في سومرست ونشرا معاً «حكايات غنائية» سنة 1798.",
+      "سافر إلى ألمانيا ودرس فلسفتها، ثم أقام في مالطة، وكتب في النقد «سيرة أدبية» سنة 1817."
+    ],
+    "death": [
+      "عاش سنواته الأخيرة في هايغيت بلندن، وتوفي فيها سنة 1834."
+    ],
+    "distinction": [
+      "الخيال: نظرية في الخيال الشعري.",
+      "الغرائبي: شعر الأحلام والبحر.",
+      "النقد: من أعمق نقّاد شكسبير."
+    ]
+  },
+  "works": [
+    {
+      "title": "أنشودة البحّار القديم",
+      "year": 1798,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "قوبلاي خان",
+      "year": 1816,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "سيرة أدبية",
+      "year": 1817,
+      "kind": "نقد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أوتري سانت ماري",
+      "country": "GB",
+      "lat": 50.75,
+      "lon": -3.28,
+      "from": 1772,
+      "note": "مولده"
+    },
+    {
+      "name": "كامبريدج",
+      "country": "GB",
+      "lat": 52.2,
+      "lon": 0.12,
+      "from": 1791,
+      "to": 1794,
+      "note": "الدراسة"
+    },
+    {
+      "name": "نذر ستوي",
+      "country": "GB",
+      "lat": 51.15,
+      "lon": -3.16,
+      "from": 1797,
+      "to": 1798,
+      "note": "حكايات غنائية"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1816,
+      "to": 1834,
+      "note": "هايغيت ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "wordsworth",
+      "type": "collaborated",
+      "note": "نشر كولريدج ووردزورث معاً «حكايات غنائية» سنة 1798 فبدأت بها الرومانسية الإنجليزية.",
+      "source": {
+        "name": "Wikipedia — Lyrical Ballads",
+        "url": "https://en.wikipedia.org/wiki/Lyrical_Ballads"
+      }
+    },
+    {
+      "to": "shakespeare",
+      "type": "wrote-about",
+      "note": "ألقى كولريدج محاضرات شهيرة عن شكسبير بين 1808 و1819.",
+      "source": {
+        "name": "Wikipedia — Samuel Taylor Coleridge",
+        "url": "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Samuel Taylor Coleridge"
+    },
+    {
+      "name": "Wikipedia — Samuel Taylor Coleridge",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
+    }
+  ]
+}

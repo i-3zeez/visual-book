@@ -43,6 +43,7 @@
     }
   },
   "summary": "وزير غرناطة وأديبها ومؤرّخها، صاحب موشّح «جادك الغيث» و«الإحاطة في أخبار غرناطة».",
+  "portrait": {"src": "/portraits/ibn-al-khatib.svg", "alt": "رسم تخيّلي للسان الدين بن الخطيب بين أقواس غرناطة", "imagined": true},
   "bio": {
     "early": [
       "وُلد في لوشة قرب غرناطة، ودرس الأدب والطب والفقه على كبار علماء غرناطة."
@@ -113,6 +114,7 @@
     }
   ],
   "relations": [
+    {"to": "ibn-zamrak", "type": "taught", "note": "تتلمذ ابن زمرك على لسان الدين بن الخطيب الذي قرّبه وأدخله ديوان الإنشاء.", "source": {"name": "Wikipedia — Ibn Zamrak", "url": "https://en.wikipedia.org/wiki/Ibn_Zamrak"}},
     {
       "to": "ibn-khaldun",
       "type": "friend",

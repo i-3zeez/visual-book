@@ -31,15 +31,41 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-book .mag-cover { transform-origin: right center; transform-style: preserve-3d; transition: transform 0.75s cubic-bezier(0.2, 0.75, 0.25, 1), box-shadow 0.75s var(--ease); }
 .mag-leaves { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
 .mag-leaf {
-  position: absolute; inset: 1.5% 0.6% 1.5% 2%; border-radius: 3px 6px 6px 3px; transform-origin: right center;
+  position: absolute; inset: 1.5% 0.6% 1.5% 2%; border-radius: 3px 6px 6px 3px; transform-origin: right center; overflow: hidden;
+  /* ورق مجلّة صقيل: أبيض دافئ مع لمعة خفيفة وظلّ الكعب */
   background:
-    repeating-linear-gradient(to bottom, transparent 0 13px, color-mix(in srgb, #8a6a34 16%, transparent) 13px 14px) 12% 12% / 70% 72% no-repeat,
-    linear-gradient(to left, #e6d6b2 0%, #fbf4e3 9%, #f6ecd5 70%, #e9dbbc 100%);
-  box-shadow: -1px 0 0 rgba(120, 90, 40, 0.25), 0 1px 3px rgba(40, 30, 15, 0.18);
+    linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
+    linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
+  box-shadow: -1px 0 0 rgba(90, 70, 40, 0.22), 0 1px 3px rgba(40, 30, 15, 0.18);
   transform: translateX(calc(var(--i) * -0.6px));
   transition: transform 0.7s cubic-bezier(0.2, 0.75, 0.25, 1);
   transition-delay: calc(var(--i) * 35ms);
+  --ink: rgba(40, 32, 24, 0.38);
 }
+.mag-leaf > span { position: absolute; display: block; }
+/* ترويسة الصفحة: خطّ ذهبي ورقم الصفحة */
+.ml-head { inset: 5% 9% auto 7%; height: 2.2%; border-bottom: 1.5px solid var(--gold, #c9a45c);
+  background: linear-gradient(var(--ink), var(--ink)) right 0 top 0 / 18% 45% no-repeat, linear-gradient(var(--ink), var(--ink)) left 0 top 0 / 6% 45% no-repeat; opacity: 0.7; }
+/* العنوان: شريطان غامقان */
+.ml-title { inset: 11% 9% auto 22%; height: 7%;
+  background: linear-gradient(#2b2219, #2b2219) right top / 100% 42% no-repeat, linear-gradient(#2b2219, #2b2219) right bottom / 62% 42% no-repeat; opacity: 0.62; }
+/* صورة من العدد */
+.ml-pic { inset: 22% 9% auto 7%; height: 30%; border-radius: 2px; background: var(--pic) var(--pos) / cover, #b9a98a; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); }
+/* أعمدة النصّ: سطور رمادية في عمودين بينهما فاصل */
+.ml-cols { inset: 56% 9% 7% 7%;
+  background:
+    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px) right top / 47% 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px) left top / 47% 100% no-repeat;
+  opacity: 0.55; }
+/* تنويع التخطيط بين الصفحات */
+.mag-leaf-1 .ml-pic { inset: 11% 9% auto 7%; height: 42%; }
+.mag-leaf-1 .ml-title { inset: 57% 9% auto 30%; height: 6%; }
+.mag-leaf-1 .ml-cols { inset: 67% 9% 7% 7%; }
+.mag-leaf-2 .ml-pic { inset: 22% 9% auto 52%; height: 24%; }
+.mag-leaf-2 .ml-cols { inset: 22% 52% 7% 7%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px); }
+.mag-leaf-2 .ml-title { inset: 11% 9% auto 7%; }
+.mag-leaf-2::after { content: ""; position: absolute; inset: 50% 9% 7% 52%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px); opacity: 0.55; }
+.mag-book-small .ml-cols, .mag-book-small .mag-leaf-2::after { --ink: rgba(40, 32, 24, 0.42); }
 .mag-shine {
   position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0;
   background: linear-gradient(105deg, transparent 30%, rgba(255, 236, 180, 0.55) 46%, rgba(255, 250, 230, 0.85) 50%, rgba(255, 236, 180, 0.55) 54%, transparent 70%) -150% 0 / 250% 100% no-repeat;

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 6,
+  "chapter": "الأبيات 37–44",
+  "form": "verse",
+  "text": "له رداف وجوز مفأم عمل\nمنطق بسجال الماء متصل\n\nلم يلهني اللهو عنه حين أرقبه\nولا اللذاذة من كأس، ولا شغل\n\nفقلت للشرب في درنا وقد ثملوا:\nشيموا، وكيف يشم الشارب الثمل؟\n\nقالوا: نمار فبطن الخال جادهما\nفالعسجدية فالأبلاء فالرجل\n\nفالسفح يجري، فخنزير، فبرقته\nحتى تدافع منه الربو فالحبل\n\nحتى تحمل منه الماء تكلفة\nروض القطا فكثيب الغينة السهل\n\nيسقي ديارا لها قد أصبحت غرضا\nزورا تجانف عنها القود والرسل\n\nأبلغ يزيد بني شيبان مألكة\nأبا ثبيت، أما تنفك تأتكل؟",
+  "scene": {
+    "title": "العارض والسيل",
+    "description": "بات يرقب عارضاً كأن البرق في حافاته شعل، يقول للصحب: شيموا! فيسقي الأودية واحداً بعد واحد حتى يحمل الماء روض القطا.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "storm",
+    "mood": "مطر، دهشة"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/06.svg",
+    "alt": "بات يرقب عارضاً كأن البرق في حافاته شعل، يقول للصحب: شيموا! فيسقي الأودية واحداً بعد واحد حتى يحمل الماء روض القطا.",
+    "status": "placeholder",
+    "prompt": "A massive rain cloud at night lit by lightning like torches along its edges, valleys filling with streams one after another, watchers on a hill",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

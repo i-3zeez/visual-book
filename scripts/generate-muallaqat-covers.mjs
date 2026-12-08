@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * أغلفة SVG مؤقتة للمعلّقات الخمس المضافة (scripts/prepare_muallaqat.py): خلفية متدرّجة بلون كل قصيدة،
+ * أغلفة SVG مؤقتة للمعلّقات الثماني المضافة (scripts/prepare_muallaqat.py) و«العواصف» لجبران: خلفية متدرّجة بلون كل قصيدة،
  * زخرفة هندسية خفيفة، رمز يدلّ على القصيدة، وإطار ذهبي مزدوج. تُستبدل لاحقاً بلوحات مولّدة.
  * الاستخدام: node scripts/generate-muallaqat-covers.mjs
  */
@@ -30,6 +30,21 @@ ${Array.from({ length: 40 }, (_, k) => `<line x1="${(k * 53) % 600}" y1="${(k * 
   "muallaqat-harith": { bg: ["#0c1024", "#2a2450", "#8a5a3a"], sun: "#f0b860", motif: `
 <circle cx="440" cy="640" r="70" fill="#f0a040" opacity=".25"/><path d="M430,690 q10,-50 20,-10 q8,-40 18,10 Z" fill="#f6c060"/>
 <path d="M200,260 Q120,480 200,720" stroke="url(#gold)" stroke-width="6" fill="none"/><line x1="200" y1="260" x2="200" y2="720" stroke="#e8dcc0" stroke-width="1.5"/>`, ground: "#1a1626" },
+  // الأعشى: سحابة عارضة يشتعل البرق في حافاتها
+  "muallaqat-asha": { bg: ["#1e1612", "#5a3a2a", "#c07a40"], sun: "#f6d0a0", motif: `
+<path d="M90,360 Q140,280 240,300 Q300,230 390,280 Q490,260 520,350 Q540,420 450,420 L150,420 Q70,420 90,360 Z" fill="#3a3038" opacity=".9"/>
+<path d="M300,420 l-30,90 l40,-10 l-35,110" stroke="#f6e0a0" stroke-width="5" fill="none"/>`, ground: "#2c1e16" },
+  // النابغة: الفرات الفائض بأمواج ذهبية
+  "muallaqat-nabigha": { bg: ["#0c1224", "#263a66", "#8a7a5a"], sun: "#e8ecf6", motif: `
+${Array.from({ length: 6 }, (_, k) => `<path d="M40,${600 + k * 28} q40,-22 80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t80,0" stroke="url(#gold)" stroke-width="${2 + k * .4}" fill="none" opacity="${.4 + k * .1}"/>`).join("")}`, ground: "#101a30" },
+  // عبيد: عُقاب على كومة حجارة
+  "muallaqat-abid": { bg: ["#141610", "#3a3c2a", "#9a8a5a"], sun: "#eee6c8", motif: `
+<path d="M240,720 L270,640 L330,640 L360,720 Z" fill="#20221a"/>
+<path d="M300,640 L300,590 M300,590 Q230,520 150,540 Q220,560 300,600 Q380,560 450,540 Q370,520 300,590" stroke="#0c0d08" stroke-width="10" fill="#0c0d08"/>`, ground: "#22241a" },
+  // العواصف (جبران): أرزة تحت سماء عاصفة وبرق ذهبي
+  "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], sun: "#e8dcf0", motif: `
+<path d="M330,120 l-40,120 l50,-10 l-60,150" stroke="#f6e0a0" stroke-width="6" fill="none"/>
+<path d="M300,720 L300,560 M300,520 L190,600 L410,600 Z M300,470 L210,540 L390,540 Z M300,420 L230,480 L370,480 Z" stroke="#0c0a14" stroke-width="10" fill="#0c0a14"/>`, ground: "#1a1428" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

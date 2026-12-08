@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 3,
+  "chapter": "الأبيات 20–26",
+  "form": "verse",
+  "text": "فتلك تبلغني النعمان؛ أن له\nفضلا على الناس في الأدنى وفي البعد\n\nولا أرى فاعلا في الناس يشبهه\nوما أحاشي من الأقوام من أحد\n\nإلا سليمان إذ قال الإله له:\nقم في البرية فاحددها عن الفند\n\nوخيس الجن؛ إني قد أذنت لهم\nيبنون تدمر بالصفاح والعمد\n\nفمن أطاع فأعقبه بطاعته\nكما أطاعك، وادلله على الرشد\n\nومن عصاك فعاقبه معاقبة\nتنهى الظلوم، ولا تقعد على ضمد\n\nإلا لمثلك أو من أنت سابقه\nسبق الجواد إذا استولى على الأمد",
+  "scene": {
+    "title": "النعمان وسليمان",
+    "description": "تبلغه ناقته النعمان، فلا يرى في الناس من يشبهه إلا سليمان إذ قال له الإله: قم في البرية فاحددها عن الفند.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "palace",
+    "mood": "مدح، هيبة"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/03.svg",
+    "alt": "تبلغه ناقته النعمان، فلا يرى في الناس من يشبهه إلا سليمان إذ قال له الإله: قم في البرية فاحددها عن الفند.",
+    "status": "placeholder",
+    "prompt": "The grand Lakhmid palace of Hira at morning, a king on a carpeted throne receiving a traveler, columns and gilded arches",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

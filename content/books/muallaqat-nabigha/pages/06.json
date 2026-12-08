@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 6,
+  "chapter": "الأبيات 37–43",
+  "form": "verse",
+  "text": "فلا لعمر الذي قد زرته حججا\nوما هريق على الأنصاب من جسد\n\nوالمؤمن العائذات الطير يمسحها\nركبان مكة بين الغيل والسند\n\nما أن أتيت بشيء أنت تكرهه\nإذا فلا رفعت سوطي إلى يدي\n\nإذا فعاقبني ربي معاقبة\nقرت بها عين من بأتيك بالحسد\n\nهذا لأبرأ من قول قذفت به\nطارت نوافذه حرا على كبدي\n\nمهلا فداء لك الأقوام كلهم\nوما أثمر من مال ومن ولد\n\nلا تقذفني بركن لا كفاء له\nولو تأثفك الأعداء بالرفد",
+  "scene": {
+    "title": "القسم والبراءة",
+    "description": "يقسم أنه ما أتى بشيء يكرهه الملك، ويبرأ من قول قُذف به طارت نوافذه حرّاً على كبده، ويسأله ألّا يقذفه بركن لا كفاء له.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "court",
+    "mood": "اعتذار، صدق"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/06.svg",
+    "alt": "يقسم أنه ما أتى بشيء يكرهه الملك، ويبرأ من قول قُذف به طارت نوافذه حرّاً على كبده، ويسأله ألّا يقذفه بركن لا كفاء له.",
+    "status": "placeholder",
+    "prompt": "A poet bowing his head in earnest apology before a king in a lamp-lit hall, courtiers whispering behind columns",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

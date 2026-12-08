@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 5,
+  "chapter": "الأبيات 34–36",
+  "form": "verse",
+  "text": "لا يتنمى لها بالقيظ يركبها\nإلا الذين لهم فيما أتوا مهل\n\nجاوزتها بطليح جسرة سرح\nفي مرفقيها إذا استعرضتها فتل\n\nبل هل ترى عارضا قد بت أرمقه\nكأنما البرق في حافاته شعل",
+  "scene": {
+    "title": "البلدة الموحشة",
+    "description": "وبلدة مثل ظهر الترس موحشة، للجن بالليل في حافاتها زجل، جاوزها على ناقة صلبة سريعة.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "night",
+    "mood": "رهبة"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/05.svg",
+    "alt": "وبلدة مثل ظهر الترس موحشة، للجن بالليل في حافاتها زجل، جاوزها على ناقة صلبة سريعة.",
+    "status": "placeholder",
+    "prompt": "A flat round empty desert under moonlight like the back of a shield, eerie sounds suggested by swirling sand, a lone rider crossing it",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "solitude"
+  ]
+}

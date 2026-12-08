@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 8,
+  "chapter": "الأبيات 48–50",
+  "form": "verse",
+  "text": "أنبئت أن أبا قابوس أو عدني\nولا قرار على زأر من الأسد\n\nهذا الثناء فإن تسمع لقائله\nفما عرضت - أبينت اللعن - بالصفد\n\nها أن تاعذرة إلا تكن نفعت\nفإن صاحبها قد تاه في البلد",
+  "scene": {
+    "title": "هذا الثناء",
+    "description": "أنبئت أن أبا قابوس أوعدني، ولا قرار على زأر من الأسد. هذا الثناء فإن تسمع لقائله، وإلا تكن نفعت فإن صاحبها قد تاه في البلد.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "night",
+    "mood": "رجاء"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/08.svg",
+    "alt": "أنبئت أن أبا قابوس أوعدني، ولا قرار على زأر من الأسد. هذا الثناء فإن تسمع لقائله، وإلا تكن نفعت فإن صاحبها قد تاه في البلد.",
+    "status": "placeholder",
+    "prompt": "A lion's silhouette on a distant ridge under the moon, a lone traveler kneeling to present a scroll of verse; tense hope",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

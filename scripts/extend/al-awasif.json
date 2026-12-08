@@ -1,0 +1,205 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "from": 3,
+ "skip": {
+  "2": "تسخر من الدين والآلهة",
+  "5": "عقيدة الصلب",
+  "6": "عبادة في الهيكل",
+  "9": "تمجيد الانتحار",
+  "10": "«أعداء الآلهة» ومخاطبة المعتقد",
+  "11": "«ملابس الآلهة» وتصوير مريم",
+  "12": "«أبناء الآلهة»",
+  "16": "«مظاهر الله» بمعنى وحدة الوجود",
+  "19": "ظهور يسوع ليلة العيد",
+  "23": "تشبيه بنوح عليه السلام في الخمر",
+  "25": "حوار مع الشيطان",
+  "26": "قصة الصلبان",
+  "27": "التقمّص وتناسخ الأرواح",
+  "28": "نقد كنسي",
+  "29": "الكاهن والصليب",
+  "30": "«ابتسامة الله»"
+ },
+ "defaultKind": "study",
+ "scenes": {
+  "3": [
+   {
+    "title": "العبودية",
+    "kind": "city",
+    "mood": "قيد، تأمّل",
+    "description": "موكب طويل من البشر مقيّدين بسلاسل ذهبية يسيرون خلف بعضهم عبر العصور، من الخادم إلى الملك.",
+    "prompt": "An endless procession of figures through the ages chained by thin golden chains, each leading the next, Gibran-style symbolic watercolor",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الملك السجين",
+    "kind": "cave",
+    "mood": "أسر، كبرياء",
+    "description": "أسد مهيب خلف قضبان حديقة الحيوان، ورجل يقف أمامه متأمّلاً كأنه يرى نفسه.",
+    "prompt": "A majestic lion behind iron bars in a zoo, a man standing before it in contemplation as if seeing himself, sepia symbolist painting",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "أيها الليل",
+    "kind": "night",
+    "mood": "سكينة، وحي",
+    "description": "ليل لبناني عميق يلفّ الوادي بعباءة من النجوم، وشاعر يسهر وحيداً على صخرة.",
+    "prompt": "Deep night over a Lebanese valley wrapped in a mantle of stars, a lone poet on a rock, dreamy watercolor in deep blues",
+    "moods": [
+     "serenity",
+     "solitude"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الجنية الساحرة",
+    "kind": "forest",
+    "mood": "سحر، حيرة",
+    "description": "طيف امرأة من ضباب تقود الشاعر في غابة الأرز نحو مجهول لا يعرفه.",
+    "prompt": "A misty female spirit leading a man through a cedar forest toward an unknown light, Gibran-style ethereal figures, robed and modest",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "بين ليل وصباح",
+    "kind": "dawn",
+    "mood": "رجاء بعد يأس",
+    "description": "قلب يتكلّم في الظلام، ثم سفينة ملوّنة بألوان الشفق تبحر نحو الصباح.",
+    "prompt": "A small ship painted in sunset colors sailing out of darkness toward dawn, a glowing heart in the sky, symbolist watercolor",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "المخدّرات والمباضع",
+    "kind": "study",
+    "mood": "نقد، إصلاح",
+    "description": "طبيب يقف بمبضع لامع أمام مريض يرفض الدواء، رمزاً للشرق الذي يخاف الجراحة.",
+    "prompt": "A physician holding a shining scalpel beside a sleeping patient who refuses treatment, symbolic sepia painting",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "السرجين المفضض",
+    "kind": "alley",
+    "mood": "سخرية",
+    "description": "قرية لبنانية ووجيه يتباهى بثوب فضّي لامع والناس من حوله ينحنون.",
+    "prompt": "A Lebanese village street with a pompous notable in a glittering silver robe, villagers bowing, gently satirical watercolor"
+   }
+  ],
+  "17": [
+   {
+    "title": "في ظلام الليل",
+    "kind": "night",
+    "mood": "نداء، تضامن",
+    "description": "أصوات تتنادى في ظلام الجبل أيام المجاعة، وأيدٍ تمتد بالرغيف نحو البعيد.",
+    "prompt": "Voices calling across a dark mountain at night during famine, hands reaching out with bread toward distant villages, somber symbolist art",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "الأضراس المسوسة",
+    "kind": "room",
+    "mood": "سخرية، إصلاح",
+    "description": "طبيب أسنان يحمل كلّابة كبيرة، ووراءه خريطة أمّة تحتاج إلى قلع ما فسد فيها.",
+    "prompt": "A dentist holding large pliers before a symbolic map of a nation with decayed teeth, gentle satirical illustration"
+   }
+  ],
+  "20": [
+   {
+    "title": "الجبابرة",
+    "kind": "storm",
+    "mood": "قوة، تحوّل",
+    "description": "جبابرة من غيم يتصارعون فوق الأرض، والشاعر يشهد ولادة عالم جديد.",
+    "prompt": "Giant figures made of storm clouds wrestling above the earth, a lone poet watching a new world being born, dramatic symbolist painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "مات أهلي",
+    "kind": "mountain",
+    "mood": "فجيعة",
+    "description": "قرى جبل لبنان في سنوات المجاعة، والشاعر في المهجر البعيد يبكي أهله.",
+    "prompt": "Empty Lebanese mountain villages during famine, gaunt figures fading into mist, a distant exile weeping by a window across the sea, mournful watercolor",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "الأمم وذواتها",
+    "kind": "cosmos",
+    "mood": "تاريخ، يقظة",
+    "description": "ذوات الأمم أطياف عظيمة تستيقظ وتنام عبر القرون: مصر وآشور واليونان والعرب.",
+    "prompt": "Great sleeping and awakening giant figures representing ancient nations across centuries, pyramids, columns and desert, symbolic cosmic composition",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "العاصفة",
+    "kind": "storm",
+    "mood": "عزلة، حكمة",
+    "description": "شابّ يلجأ في ليلة عاصفة إلى صومعة ناسك في جبل لبنان، فيسمع منه حكمة العزلة.",
+    "prompt": "A young man seeking shelter from a violent mountain storm at a hermit's stone cell lit by two candles, Mount Lebanon, dramatic symbolist painting",
+    "moods": [
+     "solitude",
+     "contemplation"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "أنا غريب",
+    "kind": "dusk",
+    "mood": "غربة، حنين",
+    "description": "رجل وحيد على شاطئ عند الغروب يتأمّل وطناً سحرياً لا يعرفه.",
+    "prompt": "A solitary man on a shore at dusk gazing toward a dreamlike homeland on the horizon, soft violet watercolor",
+    "moods": [
+     "solitude",
+     "nostalgia"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "الكلام والمتكلّمون",
+    "kind": "garden",
+    "mood": "ملل، تأمّل",
+    "description": "شاعر يهرب من ضجيج المتكلّمين إلى حديقة صامتة يحرسها الصمت.",
+    "prompt": "A poet escaping from a crowd of chattering figures into a silent walled garden, Gibran-style symbolic watercolor",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ },
+ "book": {}
+}

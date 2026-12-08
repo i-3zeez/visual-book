@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 7,
+  "chapter": "الأبيات 40–48",
+  "form": "verse",
+  "text": "فأبصرت ثعلبا سريعا،\nودونه سبسب جديب\n\nفنفضت ريشها وولت\nفذاك من نهضة قريب\n\nفاشتال وارتاع من حسيس\nوفعله يفعل المذؤوب\n\nفنهضت نحوه حثيثة\nوحردت حرده تسيب\n\nفدب من رأيها دبيبا\nوالعين حملاقها مقلوب\n\nفأدركته، فطرحته\nوالصيد من تحتها مكروب\n\nفجدلته، فطرحته\nفكدحت وجهه الجبوب\n\nفعاودته، فرفعته\nفأرسلته وهو مكروب\n\nيضغو، ومخلبها في دفه\nلا بد حيزومه منقوب",
+  "scene": {
+    "title": "العُقاب والثعلب",
+    "description": "أبصرت العقاب ثعلباً سريعاً دونه سبسب جديب، فنفضت ريشها وانقضّت، فأدركته وطرحته، والصيد من تحتها مكروب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "field",
+    "mood": "صيد، مصير"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/07.svg",
+    "alt": "أبصرت العقاب ثعلباً سريعاً دونه سبسب جديب، فنفضت ريشها وانقضّت، فأدركته وطرحته، والصيد من تحتها مكروب.",
+    "status": "placeholder",
+    "prompt": "An eagle diving from the sky toward a fox running across a barren plain, wings spread wide, dust rising; dramatic but without blood",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

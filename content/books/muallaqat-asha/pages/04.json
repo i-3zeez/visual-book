@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 4,
+  "chapter": "الأبيات 26–33",
+  "form": "verse",
+  "text": "في فتية كسيوف الهند قد علموا\nأن هالك كل من يحفى وينتعل\n\nنازعتهم قضب الريحان متكئا\nوقهوة مزة راووقها خضل\n\nلا يستفيقون منها وهي راهنة\nإلا بهات، وإن علوا، وإن نهلوا\n\nيسعى بها ذو زجاجات له نطف\nمقلص أسفل السربال معتمل\n\nومستجيب تخال الصنج يسمعه\nإذا ترجع فيه القينة الفضل\n\nوالساحبات ذيول الريط آونة\nوالرافلات على أعجازها العجل\n\nمن كل ذلك يوم قد لهوت به\nوفي التجارب طول اللهو والغزل\n\nوبلدة مثل ظهر الترس موحشة\nللجن بالليل في حافاتها زجل",
+  "scene": {
+    "title": "أيام الفتية",
+    "description": "يتذكّر أيام شبابه مع فتية كسيوف الهند، يتنازعون الريحان في مجالس السمر، والصنج تجيبه القينة، وفي التجارب طول اللهو والغزل.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "night",
+    "mood": "لهو، شباب"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/04.svg",
+    "alt": "يتذكّر أيام شبابه مع فتية كسيوف الهند، يتنازعون الريحان في مجالس السمر، والصنج تجيبه القينة، وفي التجارب طول اللهو والغزل.",
+    "status": "placeholder",
+    "prompt": "A night gathering of young men lounging on cushions with sprigs of basil, a musician with a harp-like instrument, lamps glowing; no wine shown",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

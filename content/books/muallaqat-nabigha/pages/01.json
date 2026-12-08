@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-nabigha",
+  "number": 1,
+  "chapter": "الأبيات 1–6",
+  "form": "verse",
+  "text": "يا دار مية بالعلياء فالسند\nأقوت، وطال عليها سالف الأبد\n\nوقفت فيها أصيلا كي أسائلها\nعيت جوابا وما بالربع من أحد\n\nإلا أوارى لأيا ما أبينها\nوالنؤى كالحوض بالمظلومة الجلد\n\nردت عليه أقاصيه ولبده\nضرب الوليدة بالمسحاة في الثأد\n\nخلت سبيل أتى كان يحبسه\nورفعته إلى السجفين فالنضد\n\nأضحت خلاء، وأضحى أهلها احتملوا\nأخنى عليها الذي أخنى على لبد",
+  "scene": {
+    "title": "يا دار ميّة",
+    "description": "يقف أصيلاً على دار ميّة بالعلياء يسائلها فعيّت جواباً، لا شيء إلا الأواري والنؤي، وقد أخنى عليها الذي أخنى على لُبَد.",
+    "characters": [
+      "nabigha"
+    ],
+    "setting": "ruins",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/muallaqat-nabigha/images/01.svg",
+    "alt": "يقف أصيلاً على دار ميّة بالعلياء يسائلها فعيّت جواباً، لا شيء إلا الأواري والنؤي، وقد أخنى عليها الذي أخنى على لُبَد.",
+    "status": "placeholder",
+    "prompt": "Deserted campsite at late afternoon on high ground, faint tent-pole holes and a ring-shaped ditch, an old eagle perched on a rock, a poet asking the silence",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

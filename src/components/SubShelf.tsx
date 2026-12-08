@@ -70,7 +70,7 @@ async function ShelfPanel({ shelf }: { shelf: ShelfDef }) {
         <h2>{shelf.name}</h2>
         <p>{shelf.description}</p>
       </header>
-      <ShelfSortBar />
+      <ShelfSortBar shelf={shelf.id} />
       {shelf.subs ? (
         <SubShelfSections shelf={shelf} />
       ) : (

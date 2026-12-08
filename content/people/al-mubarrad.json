@@ -1,0 +1,117 @@
+{
+  "slug": "al-mubarrad",
+  "name": "المبرّد",
+  "fullName": "أبو العباس محمد بن يزيد المبرّد",
+  "nameLatin": "al-Mubarrad",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "نحوي",
+    "لغوي",
+    "أديب"
+  ],
+  "country": "IQ",
+  "era": "العصر العباسي",
+  "born": {
+    "year": 826,
+    "label": "210هـ / 826م",
+    "place": {
+      "name": "البصرة",
+      "country": "IQ",
+      "lat": 30.51,
+      "lon": 47.81
+    }
+  },
+  "died": {
+    "year": 898,
+    "label": "285هـ / 898م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "إمام نحاة البصرة في عصره، صاحب «الكامل في اللغة والأدب».",
+  "bio": {
+    "early": [
+      "وُلد في البصرة، وأخذ النحو عن تلاميذ سيبويه كالجرمي والمازني."
+    ],
+    "life": [
+      "انتقل إلى سامرّاء ثم بغداد، فصار شيخ النحو البصري فيها، وجرت بينه وبين ثعلب إمام الكوفيين منافسة طويلة.",
+      "ألّف «الكامل» مختارات من الأدب والخطب والشعر مع شرح لغوي، و«المقتضب» في النحو."
+    ],
+    "death": [
+      "توفي في بغداد سنة 898."
+    ],
+    "distinction": [
+      "الكامل: أحد أركان الأدب الأربعة.",
+      "النحو: ممثّل مدرسة البصرة.",
+      "التعليم: تخرّج عليه ابن المعتزّ وغيره."
+    ]
+  },
+  "works": [
+    {
+      "title": "الكامل في اللغة والأدب",
+      "kind": "أدب"
+    },
+    {
+      "title": "المقتضب",
+      "kind": "نحو"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "البصرة",
+      "country": "IQ",
+      "lat": 30.51,
+      "lon": 47.81,
+      "from": 826,
+      "note": "مولده"
+    },
+    {
+      "name": "سامرّاء",
+      "country": "IQ",
+      "lat": 34.2,
+      "lon": 43.87
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 898,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-al-mutazz",
+      "type": "taught",
+      "note": "تتلمذ ابن المعتزّ في صباه على المبرّد وثعلب.",
+      "source": {
+        "name": "Wikipedia — Ibn al-Mu'tazz",
+        "url": "https://en.wikipedia.org/wiki/Ibn_al-Mu'tazz"
+      }
+    },
+    {
+      "to": "sibawayh",
+      "type": "wrote-about",
+      "note": "شرح المبرّد «كتاب» سيبويه ودرّسه، ونقده في مسائل.",
+      "source": {
+        "name": "Wikipedia — Al-Mubarrad",
+        "url": "https://en.wikipedia.org/wiki/Al-Mubarrad"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Mubarrad"
+    },
+    {
+      "name": "Wikipedia — Al-Mubarrad",
+      "url": "https://en.wikipedia.org/wiki/Al-Mubarrad"
+    }
+  ]
+}

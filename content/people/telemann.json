@@ -1,0 +1,137 @@
+{
+  "slug": "telemann",
+  "name": "تيليمان",
+  "fullName": "غيورغ فيليب تيليمان",
+  "nameLatin": "Georg Philipp Telemann",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي"
+  ],
+  "country": "DE",
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1681,
+    "date": "1681-03-14",
+    "place": {
+      "name": "ماغدبورغ",
+      "country": "DE",
+      "lat": 52.13,
+      "lon": 11.62
+    }
+  },
+  "died": {
+    "year": 1767,
+    "date": "1767-06-25",
+    "place": {
+      "name": "هامبورغ",
+      "country": "DE",
+      "lat": 53.55,
+      "lon": 9.99
+    }
+  },
+  "summary": "أغزر مؤلّفي التاريخ، كتب آلاف الأعمال، وكان أشهر موسيقيي ألمانيا في عصره.",
+  "bio": {
+    "early": [
+      "وُلد في ماغدبورغ لأب قسّ، وعلّم نفسه الموسيقى صغيراً رغم معارضة أمه، ودرس القانون في لايبزيغ."
+    ],
+    "life": [
+      "أسّس في لايبزيغ جمعية موسيقية طلابية، وعمل في بلاطات ألمانية، ثم مديراً للموسيقى في فرانكفورت.",
+      "صار سنة 1721 مدير موسيقى مدينة هامبورغ وكنائسها الخمس، وبقي فيها ستاً وأربعين سنة يؤلّف وينشر ويقيم الحفلات العامة."
+    ],
+    "death": [
+      "توفي في هامبورغ في يونيو 1767 في السادسة والثمانين، وخلفه فيها ابن عمّاده كارل فيليب إيمانويل باخ."
+    ],
+    "distinction": [
+      "الغزارة: أكثر من ثلاثة آلاف عمل.",
+      "الأساليب: جمع الإيطالي والفرنسي والبولندي.",
+      "النشر: أول من نشر موسيقاه بنفسه للهواة."
+    ]
+  },
+  "works": [
+    {
+      "title": "موسيقى المائدة",
+      "year": 1733,
+      "kind": "موسيقى أوركسترا وحجرة"
+    },
+    {
+      "title": "الرباعيات الباريسية",
+      "year": 1730,
+      "kind": "موسيقى حجرة"
+    },
+    {
+      "title": "الكانتاتات السنوية",
+      "kind": "موسيقى دينية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ماغدبورغ",
+      "country": "DE",
+      "lat": 52.13,
+      "lon": 11.62,
+      "from": 1681,
+      "note": "مولده"
+    },
+    {
+      "name": "لايبزيغ",
+      "country": "DE",
+      "lat": 51.34,
+      "lon": 12.37,
+      "from": 1701,
+      "to": 1705,
+      "note": "دراسته"
+    },
+    {
+      "name": "فرانكفورت",
+      "country": "DE",
+      "lat": 50.11,
+      "lon": 8.68,
+      "from": 1712,
+      "to": 1721,
+      "note": "مدير الموسيقى"
+    },
+    {
+      "name": "هامبورغ",
+      "country": "DE",
+      "lat": 53.55,
+      "lon": 9.99,
+      "from": 1721,
+      "to": 1767,
+      "note": "مدير موسيقى المدينة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "bach",
+      "type": "friend",
+      "note": "كان تيليمان صديق باخ وعرّاب ابنه كارل فيليب إيمانويل الذي سُمّي باسمه.",
+      "source": {
+        "name": "Wikipedia — Georg Philipp Telemann",
+        "url": "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann"
+      }
+    },
+    {
+      "to": "handel",
+      "type": "friend",
+      "note": "تعارف تيليمان وهندل شابّين وتراسلا طوال حياتهما، وكان هندل يرسل إليه نباتات نادرة.",
+      "source": {
+        "name": "Wikipedia — Georg Philipp Telemann",
+        "url": "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Georg Philipp Telemann"
+    },
+    {
+      "name": "Wikipedia — Georg Philipp Telemann",
+      "url": "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann"
+    }
+  ]
+}

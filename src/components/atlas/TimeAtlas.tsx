@@ -1,6 +1,6 @@
 "use client";
 
-import { Flag, flagEmoji } from "@/components/Flag";
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -125,7 +125,7 @@ export function TimeAtlas({ people, events, eras, countryNames }: Props) {
             <span>أو مبدعاً لترى مَن عاصره:</span>
             <select value={focus?.slug ?? ""} onChange={(e) => e.target.value && setMode({ kind: "person", slug: e.target.value })}>
               <option value="">— اختر —</option>
-              {sorted.map((p) => <option key={p.slug} value={p.slug}>{p.name} {flagEmoji(p.country)}</option>)}
+              {sorted.map((p) => <option key={p.slug} value={p.slug}>{p.name}</option>)}
             </select>
           </label>
         </div>

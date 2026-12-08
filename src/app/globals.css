@@ -1309,7 +1309,7 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { .mood-listen { animation: none; } .mood-listen:hover { transform: none; } }
 /* علم الدولة بجوار أسماء الأعلام (src/components/Flag.tsx) */
 .flag {
-  display: inline-block; margin-inline-start: 0.4em; font-size: 0.85em; line-height: 1;
-  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
-  font-style: normal; font-weight: normal; vertical-align: 0.05em; cursor: default;
+  display: inline-block; width: 1.25em; height: auto; aspect-ratio: 4 / 3; margin-inline-start: 0.45em;
+  vertical-align: -0.1em; border-radius: 2px; object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.18);
 }

@@ -393,6 +393,7 @@ collections:
           - { name: nameLatin, label: الاسم بالحروف اللاتينية, widget: string, required: false }
           - { name: dates, label: سنوات حياته, widget: string, required: false, hint: "مثل 1853–1890" }
           - { name: origin, label: بلده, widget: string, required: false }
+          - { name: person, label: صفحته في موسوعة الأعلام, widget: string, required: false, hint: "الاسم المختصر لملف الرسّام في الأعلام، مثل monet" }
       - { name: date, label: تاريخ الرسم (للعرض), widget: string, hint: "مثل: نحو 1889" }
       - { name: year, label: السنة (رقم للترتيب), widget: number, value_type: int }
       - name: image

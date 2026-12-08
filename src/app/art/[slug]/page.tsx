@@ -82,6 +82,7 @@ export default async function ArtworkPage({ params }: Props) {
               <section className="section">
                 <h2>عن الرسّام</h2>
                 <div className="prose"><p>{art.artistNote}</p></div>
+                {art.artist.person && <p><Link href={`/people/${art.artist.person}`} className="btn">سيرته في موسوعة الأعلام ←</Link></p>}
               </section>
             )}
             <section className="section">
@@ -100,7 +101,7 @@ export default async function ArtworkPage({ params }: Props) {
 
           <aside className="art-facts" aria-label="بطاقة اللوحة">
             <dl>
-              <div><dt>الرسّام</dt><dd>{art.artist.name}{art.artist.nameLatin && <span className="latin">{art.artist.nameLatin}</span>}</dd></div>
+              <div><dt>الرسّام</dt><dd>{art.artist.person ? <Link href={`/people/${art.artist.person}`}>{art.artist.name}</Link> : art.artist.name}{art.artist.nameLatin && <span className="latin">{art.artist.nameLatin}</span>}</dd></div>
               {(art.artist.dates || art.artist.origin) && (
                 <div><dt>حياته</dt><dd>{[art.artist.dates, art.artist.origin].filter(Boolean).join(" · ")}</dd></div>
               )}

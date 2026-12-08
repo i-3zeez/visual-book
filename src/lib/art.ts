@@ -12,7 +12,8 @@ export interface Artwork {
   slug: string;
   title: string;
   originalTitle?: string;
-  artist: { name: string; nameLatin?: string; dates?: string; origin?: string };
+  /** person: الاسم المختصر لصفحة الرسّام في موسوعة الأعلام (content/people/<slug>.json) إن وُجدت */
+  artist: { name: string; nameLatin?: string; dates?: string; origin?: string; person?: string };
   /** تاريخ الرسم للعرض */
   date: string;
   /** سنة تقريبية للترتيب الزمني */

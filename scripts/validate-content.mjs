@@ -100,6 +100,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
   if (art.slug !== slug) errors.push(where(`slug (${art.slug}) لا يطابق اسم الملف`));
   for (const k of ["title", "date", "year", "summary", "description"]) if (!art[k]) errors.push(where(`الحقل ${k} مفقود`));
   if (!art.artist?.name) errors.push(where("اسم الرسّام مفقود"));
+  if (art.artist?.person && !(await exists(path.join(path.dirname(BOOKS_DIR), "people", `${art.artist.person}.json`)))) errors.push(where(`صفحة الرسّام غير موجودة في الأعلام: ${art.artist.person}`));
   checkMoods(art.moods, where);
   if (!(art.image?.commons || art.image?.src) || !art.image?.alt) errors.push(where("بيانات الصورة ناقصة (صورة مرفوعة أو اسم ملف كومنز، مع وصف الصورة)"));
   if (art.image?.src && !(await exists(publicPath(art.image.src)))) errors.push(where(`الصورة غير موجودة: ${art.image.src}`));

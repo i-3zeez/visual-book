@@ -46,6 +46,7 @@ export function SiteFooter() {
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
           ))}
+          <Link href="/magazine">مجلّة مَرقوم</Link>
           {EXPLORE.map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
         </nav>
       </div>

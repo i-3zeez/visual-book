@@ -441,6 +441,161 @@ collections:
           - { label: "☀ الأمل", value: hope }
           - { label: "🍂 التأمّل", value: contemplation }
 
+  # ———————————————————————— مجلّة مَرقوم ————————————————————————
+  - name: magazine_issues
+    label: المجلّة · الأعداد
+    label_singular: عدد
+    description: أعداد مجلّة مَرقوم الشهرية (/magazine). لكل عدد غلاف وافتتاحية وترتيب للمقالات. المقالات نفسها تُضاف من «المجلّة · المقالات».
+    icon: auto_stories
+    folder: content/magazine/issues
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "العدد {{number}} — {{month}}: {{title}}"
+    sortable_fields: [number, date]
+    media_folder: /public/uploads/magazine
+    public_folder: /uploads/magazine
+    preview_path: "/magazine/{{slug}}"
+    thumbnail: cover.src
+    fields:
+      - name: slug
+        label: معرّف العدد
+        hint: "السنة-الشهر بالأرقام الإنجليزية، مثل `2027-01`. لا يُغيَّر بعد الإنشاء."
+        widget: string
+        pattern: ["^\\d{4}-\\d{2}$", "بصيغة السنة-الشهر، مثل 2027-01"]
+      - { name: number, label: رقم العدد, widget: number, value_type: int }
+      - { name: title, label: عنوان العدد (فكرته), widget: string }
+      - { name: month, label: الشهر للعرض, widget: string, hint: "مثل: يناير ٢٠٢٧" }
+      - { name: hijri, label: ما يقابله هجرياً, widget: string, required: false, hint: "مثل: رجب – شعبان ١٤٤٨هـ" }
+      - { name: date, label: تاريخ الصدور, widget: datetime, time_format: false, format: "YYYY-MM-DD" }
+      - name: status
+        label: الحالة
+        widget: select
+        default: draft
+        hint: المسودّة لا تظهر في الموقع حتى تجعلها «منشور»
+        options:
+          - { label: منشور, value: published }
+          - { label: مسودّة, value: draft }
+      - { name: coverLine, label: عنوان الغلاف الرئيسي, widget: string }
+      - name: coverTeasers
+        label: عناوين الغلاف الفرعية
+        widget: list
+        required: false
+        field: { name: teaser, label: عنوان, widget: string }
+      - name: cover
+        label: صورة الغلاف
+        widget: object
+        fields:
+          - { name: src, label: صورة مرفوعة, widget: image, required: false, hint: ارفع الصورة هنا، أو اترك هذا فارغاً واكتب اسم ملف كومنز تحته }
+          - { name: commons, label: اسم الملف في ويكيميديا كومنز, widget: string, required: false, hint: "بدون كلمة File: — صور الملكية العامة فقط" }
+          - { name: alt, label: وصف الصورة (لمن لا يرى), widget: string }
+          - { name: caption, label: التعليق تحت الصورة, widget: string, required: false }
+          - { name: credit, label: حقوق الصورة, widget: string, required: false, hint: للصور المرفوعة (غير كومنز) }
+      - name: editorial
+        label: الافتتاحية
+        widget: list
+        field: { name: paragraph, label: فقرة, widget: text }
+      - { name: editorialBy, label: توقيع الافتتاحية, widget: string, required: false, default: أسرة تحرير مَرقوم }
+      - name: articles
+        label: ترتيب المقالات
+        hint: معرّفات المقالات بالترتيب الذي تظهر به في الفهرس. ما لم يُذكر هنا يظهر بعدها.
+        widget: relation
+        collection: magazine_articles
+        value_field: slug
+        search_fields: [title]
+        display_fields: [title]
+        multiple: true
+        required: false
+
+  - name: magazine_articles
+    label: المجلّة · المقالات
+    label_singular: مقال
+    description: مقالات المجلّة. كل مقال ينتمي إلى عدد، وله صورة رئيسية ونصّ ومصادر (إلزامية). اكتب بصياغتك، ووثّق كل معلومة بمصدرها.
+    icon: article
+    folder: content/magazine/articles
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{issue}} · {{section}}: {{title}}"
+    view_groups:
+      - label: العدد
+        field: issue
+    media_folder: /public/uploads/magazine
+    public_folder: /uploads/magazine
+    preview_path: "/magazine/{{issue}}/{{slug}}"
+    thumbnail: hero.src
+    fields:
+      - name: slug
+        label: معرّف المقال في الرابط
+        hint: "بالإنجليزية الصغيرة وشَرطات فقط، مثل `silk-road`. لا يُغيَّر بعد الإنشاء."
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "حروف إنجليزية صغيرة وأرقام وشَرطات فقط"]
+      - name: issue
+        label: العدد
+        widget: relation
+        collection: magazine_issues
+        value_field: slug
+        search_fields: [title, month]
+        display_fields: ["{{month}} — {{title}}"]
+      - name: section
+        label: الباب
+        widget: select
+        options: [تحقيق, أعلام, فنون, موسيقى, أدب, غرائب, لغة, تقويم, معلومات]
+      - { name: kicker, label: سطر تمهيدي فوق العنوان, widget: string, required: false }
+      - { name: title, label: العنوان, widget: string }
+      - { name: dek, label: المقدّمة القصيرة, widget: text, hint: تظهر تحت العنوان وفي فهرس العدد }
+      - { name: author, label: الكاتب, widget: string, required: false, hint: "يُترك فارغاً = أسرة تحرير مَرقوم" }
+      - { name: order, label: ترتيب في العدد, widget: number, value_type: int, required: false }
+      - name: status
+        label: الحالة
+        widget: select
+        default: published
+        options:
+          - { label: منشور, value: published }
+          - { label: مسودّة, value: draft }
+      - name: hero
+        label: الصورة الرئيسية
+        widget: object
+        fields:
+          - { name: src, label: صورة مرفوعة, widget: image, required: false, hint: ارفع الصورة هنا، أو اترك هذا فارغاً واكتب اسم ملف كومنز تحته }
+          - { name: commons, label: اسم الملف في ويكيميديا كومنز, widget: string, required: false, hint: "بدون كلمة File: — صور الملكية العامة فقط" }
+          - { name: alt, label: وصف الصورة (لمن لا يرى), widget: string }
+          - { name: caption, label: التعليق تحت الصورة, widget: string, required: false }
+          - { name: credit, label: حقوق الصورة, widget: string, required: false, hint: للصور المرفوعة (غير كومنز) }
+      - name: body
+        label: نصّ المقال
+        widget: markdown
+        hint: "فقرات تفصلها سطور فارغة. ## عنوان فرعي، > اقتباس بارز، - قائمة. صورة داخل النص: ![وصف](commons:اسم الملف \"تعليق\") أو ارفعها بزرّ الصورة."
+      - name: facts
+        label: هل تعلم؟
+        widget: list
+        required: false
+        field: { name: fact, label: معلومة, widget: text }
+      - name: people
+        label: أعلام المقال
+        hint: تظهر روابط إلى صفحاتهم في قسم السير متى وُجدت
+        widget: list
+        required: false
+        fields:
+          - { name: slug, label: معرّف العلَم (كما في content/people), widget: string }
+          - { name: name, label: الاسم, widget: string }
+      - name: related
+        label: روابط في مَرقوم
+        widget: list
+        required: false
+        fields:
+          - { name: label, label: النص, widget: string }
+          - { name: href, label: الرابط, widget: string, hint: "مثل /art/mona-lisa" }
+      - name: sources
+        label: المصادر
+        widget: list
+        fields:
+          - { name: title, label: العنوان, widget: string }
+          - { name: publisher, label: الناشر, widget: string, required: false }
+          - { name: url, label: الرابط, widget: string, required: false }
+
   # ———————————————————————— إعدادات الموقع ————————————————————————
   - name: site
     label: إعدادات الموقع

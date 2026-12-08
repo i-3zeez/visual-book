@@ -1,0 +1,44 @@
+import Link from "next/link";
+import { issueHref, magImageUrl, type Issue } from "@/lib/magazine";
+import { arabicNumber } from "@/lib/text";
+import "@/app/art.css";
+import "@/app/magazine.css";
+
+/** غلاف العدد: صورة كاملة، وترويسة المجلّة في أعلاه، وعناوين العدد في أسفله */
+export function MagazineCover({ issue, size = "large", link = true, eager }: {
+  issue: Issue; size?: "large" | "small"; link?: boolean; eager?: boolean;
+}) {
+  const width = size === "large" ? 900 : 420;
+  const inner = (
+    <>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={magImageUrl(issue.cover, width)}
+        srcSet={issue.cover.src ? undefined : `${magImageUrl(issue.cover, width)} 1x, ${magImageUrl(issue.cover, width * 2)} 2x`}
+        alt={issue.cover.alt}
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        referrerPolicy="no-referrer"
+      />
+      <div className="mag-cover-top">
+        <span className="mag-cover-mast">مَرقوم</span>
+        <span className="mag-cover-meta">
+          <span>المجلّة الشهرية</span>
+          <span>العدد {arabicNumber(issue.number)} · {issue.month}</span>
+        </span>
+      </div>
+      <div className="mag-cover-bottom">
+        <strong>{issue.coverLine}</strong>
+        {size === "large" && !!issue.coverTeasers?.length && (
+          <ul>{issue.coverTeasers.map((t) => <li key={t}>{t}</li>)}</ul>
+        )}
+      </div>
+    </>
+  );
+  const cls = `mag-cover mag-cover-${size}`;
+  return link ? (
+    <Link href={issueHref(issue.slug)} className={cls} aria-label={`العدد ${issue.number}: ${issue.title}`}>{inner}</Link>
+  ) : (
+    <div className={cls}>{inner}</div>
+  );
+}

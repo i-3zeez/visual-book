@@ -1,5 +1,6 @@
 import type { ShelfId } from "./shelves";
 import type { BookRights } from "./rights-rules.mjs";
+import type { MoodId } from "./moods";
 
 /**
  * أنواع بيانات المحتوى. هذه هي "العقدة" بين ملفات JSON في content/books والواجهة.
@@ -46,6 +47,8 @@ export interface Book {
   cover: { src: string; alt: string; overlayTitle?: boolean };
   accentColor?: string;
   tags?: string[];
+  /** المزاج الثقافي للعمل كاملاً (src/lib/moods.ts)؛ وسم الصفحات أدقّ ويُفضَّل */
+  moods?: MoodId[];
   source: BookSource;
   /** سجل حقوق الملكية الفكرية: لا يُنشر العمل إلا باعتماد يدوي في سجل مراجعاته (انظر docs/RIGHTS.md) */
   rights?: BookRights;
@@ -103,6 +106,8 @@ export interface Page {
     setting?: string;
     mood?: string;
   };
+  /** المزاج الثقافي للصفحة (src/lib/moods.ts): تُقترح مقطعاً لمن يختار هذا الشعور */
+  moods?: MoodId[];
   image?: {
     src: string;
     alt: string;

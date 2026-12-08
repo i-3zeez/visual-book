@@ -1,0 +1,97 @@
+import "server-only";
+import { cache } from "react";
+import { getBook, getBookSlugs, getPage } from "./books";
+import { artImageUrl, getAllArtworks } from "./art";
+import { DEFAULT_SHELF } from "./shelves";
+import { MOODS, isMoodId, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "./moods";
+import type { Book, Page } from "./types";
+
+/**
+ * مجمّع اقتراحات «المزاج الثقافي» من المحتوى الثابت، يُحسب وقت البناء.
+ * الكتب غير المعتمدة الحقوق لا تمرّ أصلاً (getBook يعيد null لها)، ولا المخفيّة.
+ */
+
+const SLOT_OF_SHELF: Record<string, MoodSlot> = { books: "book", poetry: "poem", reflections: "reflection" };
+
+/** مقتطف نثري قصير يُقطع عند حدّ كلمة */
+export function proseExcerpt(text: string, max = 230) {
+  const first = text.split(/\n\s*\n/).map((p) => p.trim()).find((p) => p.length > 40) ?? text.trim();
+  const flat = first.replace(/\s+/g, " ");
+  if (flat.length <= max) return flat;
+  const cut = flat.slice(0, max);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[،,؛:.]+$/, "")}…`;
+}
+
+/** أول بيتين من صفحة شعر: الشطران في سطرين، والبيت مفصول بسطر فارغ ← «صدر *** عجز» لكل بيت */
+export function verseExcerpt(text: string, verses = 2) {
+  return text
+    .split(/\n\s*\n/)
+    .map((b) => b.split("\n").map((s) => s.trim()).filter(Boolean))
+    .filter((b) => b.length)
+    .slice(0, verses)
+    .map((b) => (b.length === 2 ? `${b[0]} *** ${b[1]}` : b.join(" ")))
+    .join("\n");
+}
+
+const moodsOf = (v: unknown): MoodId[] => (Array.isArray(v) ? v.filter(isMoodId) : []);
+
+function pagePick(book: Book, id: string, page: Page, slot: MoodSlot): MoodPick {
+  const verse = page.form === "verse";
+  const scene = page.scene?.title;
+  const base = { key: `${book.slug}/${id}`, slot, by: book.author, href: `/books/${book.slug}/read/${id}` };
+  const excerpt = verse ? verseExcerpt(page.text) : proseExcerpt(page.text);
+  if (slot === "book") {
+    return {
+      ...base, title: book.title, from: scene ? `مقطع مقترح: ${scene}` : undefined, excerpt,
+      image: { src: book.cover.src, alt: book.cover.alt, overlayTitle: book.cover.overlayTitle },
+    };
+  }
+  return {
+    ...base,
+    title: scene ?? page.chapter ?? book.title,
+    from: slot === "poem" ? [book.title, page.chapter].filter(Boolean).join(" · ") : book.title,
+    excerpt, verse,
+  };
+}
+
+export const getMoodPools = cache(async (): Promise<MoodPools> => {
+  const pools = Object.fromEntries(
+    MOODS.map((m) => [m.id, { poem: [], reflection: [], art: [], book: [] }]),
+  ) as unknown as MoodPools;
+
+  const books = (await Promise.all((await getBookSlugs()).map(getBook))).filter(
+    (b): b is Book => !!b && b.status !== "hidden",
+  );
+  for (const book of books) {
+    const slot = SLOT_OF_SHELF[book.shelf ?? DEFAULT_SHELF];
+    if (!slot) continue;
+    const tagged = new Set<MoodId>();
+    for (const id of book.pages) {
+      const page = await getPage(book.slug, id);
+      const moods = moodsOf(page?.moods);
+      if (!page || !moods.length) continue;
+      const pick = pagePick(book, id, page, slot);
+      for (const m of moods) {
+        pools[m][slot].push(pick);
+        tagged.add(m);
+      }
+    }
+    // وسم الكتاب كاملاً يُستعمل لمزاجٍ لم تُوسم له صفحة بعينها: يُقترح من أول صفحة
+    for (const m of moodsOf(book.moods)) {
+      if (tagged.has(m) || !book.pages.length) continue;
+      const page = await getPage(book.slug, book.pages[0]);
+      if (page) pools[m][slot].push(pagePick(book, book.pages[0], page, slot));
+    }
+  }
+
+  for (const art of await getAllArtworks()) {
+    const pick: MoodPick = {
+      key: `art/${art.slug}`, slot: "art", title: art.title,
+      by: art.artist.name, from: [art.date, art.movement].filter(Boolean).join(" · "),
+      excerpt: art.summary, href: `/art/${art.slug}`,
+      image: { src: artImageUrl(art.image, 640), alt: art.image.alt },
+    };
+    for (const m of moodsOf(art.moods)) pools[m].art.push(pick);
+  }
+  return pools;
+});

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "book": "muqaddima-ibn-khaldun",
+  "number": 396,
+  "chapter": "فصل:",
+  "text": "النفس راغبة إذا رغبتها\nوإذا ترد إلى قليل تقنع\n\nوالله سبحانه هو الرزاق وهو الموفق بمنه وفضله والله أعلم.",
+  "scene": {
+    "title": "فصل: (٢)",
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "characters": [],
+    "setting": "palace",
+    "mood": "هيبة"
+  },
+  "image": {
+    "src": "/books/muqaddima-ibn-khaldun/images/396.svg",
+    "alt": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "status": "placeholder",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

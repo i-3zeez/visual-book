@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "book": "muqaddima-ibn-khaldun",
+  "number": 149,
+  "chapter": "فصل:",
+  "text": "وأما الزجر وهو ما يحدث من بعض الناس من التكلم بالغيب عند سنوح طائر أو حيوان والفكر فيه بعد مغيبه وهي قوة في النفس تبعث على الحرص والفكر فيما زجر فيه من مرئي أو مسموع وتكون قوته المخيلة كما قدمناه قوية فيبعثها في البحث مستعينا بما رآه أو سمعه فيؤديه ذلك إلى إدراك ما، كما تفعله القوة المتخيلة في النوم وعند ركود الحواس تتوسط بين المحسوس المرئي في يقظته وتجمعه مع ما عقلته فيكون عنها الرؤيا.",
+  "scene": {
+    "title": "فصل: (٤)",
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "characters": [],
+    "setting": "cosmos",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/muqaddima-ibn-khaldun/images/149.svg",
+    "alt": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "status": "placeholder",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

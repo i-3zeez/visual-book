@@ -1,0 +1,2434 @@
+{
+ "mode": "match",
+ "target": 1300,
+ "max": 1750,
+ "from": 0,
+ "skip": {
+  "112": "الملاحم والجفر: تنبؤات وجداول حروف",
+  "180": "علم الكلام: عرض لمذهب كلامي في الاعتقاد",
+  "186": "المتشابه وطوائف الاعتقاد: مسائل عقدية خلافية",
+  "198": "السحر والطلسمات",
+  "211": "الكيمياء (صنعة تحويل المعادن)",
+  "199": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "200": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "201": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "202": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "203": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "204": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "205": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "206": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "207": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "208": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "209": "أسرار الحروف والزايرجة: جداول وطلاسم",
+  "210": "أسرار الحروف والزايرجة: جداول وطلاسم"
+ },
+ "chapterTitles": {},
+ "existingChapter": {},
+ "defaultKind": "study",
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "study",
+    "mood": "تأمّل",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "ابن خلدون في خلوته بقلعة ابن سلامة يكتب المقدمة على ضوء قنديل.",
+    "prompt": "North African scholar in white burnous writing at a low desk by lamplight in a hilltop fortress, Maghrebi arches"
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة في فضل علم التاريخ وتحقيق مذاهبه والالماع لما يعرض ل",
+    "kind": "study",
+    "mood": "تأمّل",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "ابن خلدون في خلوته بقلعة ابن سلامة يكتب المقدمة على ضوء قنديل.",
+    "prompt": "North African scholar in white burnous writing at a low desk by lamplight in a hilltop fortress, Maghrebi arches"
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل",
+    "kind": "study",
+    "mood": "تأمّل",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "ابن خلدون في خلوته بقلعة ابن سلامة يكتب المقدمة على ضوء قنديل.",
+    "prompt": "North African scholar in white burnous writing at a low desk by lamplight in a hilltop fortress, Maghrebi arches"
+   }
+  ],
+  "3": [
+   {
+    "title": "الكتاب الأول في طبيعة العمران في الخليقة وما يعرض فيها من ال",
+    "kind": "study",
+    "mood": "تأمّل",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "ابن خلدون في خلوته بقلعة ابن سلامة يكتب المقدمة على ضوء قنديل.",
+    "prompt": "North African scholar in white burnous writing at a low desk by lamplight in a hilltop fortress, Maghrebi arches"
+   }
+  ],
+  "5": [
+   {
+    "title": "الأولى في أن الاجتماع الإنساني ضروري",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "6": [
+   {
+    "title": "المقدمة الثانية في قسط العمران من الأرض والإشارة إلى بعض ما ",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "7": [
+   {
+    "title": "تكملة لهذه المقدمة الثانية في أن الربع الشمالي من الأرض أكثر",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "8": [
+   {
+    "title": "تفصيل الكلام على هذه الجغرافيا",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "9": [
+   {
+    "title": "المقدمة الثالثة في المعتدل من الأقاليم والمنحرف وتأثير الهوا",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "10": [
+   {
+    "title": "المقدمة الرابعة في أثر الهواء في أخلاق البشر",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "11": [
+   {
+    "title": "المقدمة الخامسة في اختلاف أحوال العمران في الخصب والجوع وما ",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "12": [
+   {
+    "title": "المقدمة السادسة في أصناف المدركين من البشر بالفطرة أو الرياض",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "13": [
+   {
+    "title": "ولنذكر الآن تفسير حقيقة النبوة على ما شرحه كثير من المحققين ",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "14": [
+   {
+    "title": "أصناف النفوس البشرية",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "15": [
+   {
+    "title": "الوحي",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "16": [
+   {
+    "title": "الكهانة",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "17": [
+   {
+    "title": "الرؤيا",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "18": [
+   {
+    "title": "فصل:",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "19": [
+   {
+    "title": "فصل:",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "20": [
+   {
+    "title": "فصل",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "characters": [],
+    "description": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
+    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky"
+   }
+  ],
+  "22": [
+   {
+    "title": "أن أجيال البدو والحضر طبيعية",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "23": [
+   {
+    "title": "أن جيل العرب في الخلقة طبيعي",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "24": [
+   {
+    "title": "أن البدو أقدم من الحضر وسابق عليه وان البادية أصل العمران وا",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "25": [
+   {
+    "title": "أن أهل البدو أقرب إلى الخير من أهل الحضر",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "26": [
+   {
+    "title": "أن أهل البدو أقرب إلى الشجاعة من أهل الحضر",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "27": [
+   {
+    "title": "أن معاناة أهل الحضر للأحكام مفسدة للبأس فيهم ذاهبة بالمنعة م",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "28": [
+   {
+    "title": "أن سكنى البدو لا تكون إلا للقبائل أهل العصبية",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "29": [
+   {
+    "title": "أن العصبية إنما تكون من الالتحام بالنسب أو ما في معناه",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "30": [
+   {
+    "title": "أن الصريح من النسب إنما يوجد للمتوحشين في القفر من العرب ومن",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "31": [
+   {
+    "title": "اختلاط الأنساب كيف يقع",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "32": [
+   {
+    "title": "عشر في أن الرئاسة لا تزال في نصابها المخصوص من أهل العصبية",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "33": [
+   {
+    "title": "عشر في ان الرئاسة على أهل العصبية لا تكون في غير نسبهم",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "34": [
+   {
+    "title": "عشر في أن البيت والشرف بالاصالة والحقيقة لأهل العصبية ويكون ",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "35": [
+   {
+    "title": "عشر في أن البيت والشرف للموالي وأهل الاصطناع إنما هو بمواليه",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "36": [
+   {
+    "title": "عشر في أن نهاية الحسب في العقب الواحد أربعة اباء",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "37": [
+   {
+    "title": "عشر في أن الأمم الوحشية أقدر على التغلب ممن سواها",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "38": [
+   {
+    "title": "عشر في ان الغاية التي تجري إليها العصبية هي الملك",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "39": [
+   {
+    "title": "عشر في أن من عوائق الملك حصول الترف وانغماس القبيل في النعيم",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "40": [
+   {
+    "title": "عشر في أن من عوائق الملك المذلة للقبيل والانقياد إلى سواهم",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "41": [
+   {
+    "title": "أن من علامات الملك التنافس في الخلال الحميدة وبالعكس",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "42": [
+   {
+    "title": "أنه إذا كانت الأمة وحشية كان ملكها أوسع",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "43": [
+   {
+    "title": "أن الملك إذا ذهب عن بعض الشعوب من أمة فلا بد من عوده إلى شعب",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "44": [
+   {
+    "title": "أن المغلوب مولع أبدا بالاقتداء بالغالب في شعاره وزيه ونحلته ",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "45": [
+   {
+    "title": "أن الأمة إذا غلبت وصارت في ملك غيرها أسرع إليها الفناء",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "46": [
+   {
+    "title": "أن العرب لا يتغلبون إلا على البسائط",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "47": [
+   {
+    "title": "أن العرب إذا تغلبوا على أوطان أسرع إليها الخراب",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "48": [
+   {
+    "title": "أن العرب لا يحصل لهم الملك إلا بصبغة دينية من نبوة أو ولاية ",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "49": [
+   {
+    "title": "أن العرب أبعد الأمم عن سياسة الملك",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "50": [
+   {
+    "title": "أن البوادي من القبائل والعصائب مغلوبون لأهل الأمصار",
+    "kind": "desert",
+    "mood": "قوّة",
+    "characters": [],
+    "description": "خيام البدو في الصحراء، وفرسان القبيلة على تلّ عند الغروب.",
+    "prompt": "Bedouin tents in the desert at sunset, tribal horsemen on a ridge"
+   }
+  ],
+  "52": [
+   {
+    "title": "أن الملك والدولة العامة إنما يحصلان بالقبيل والعصبية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "53": [
+   {
+    "title": "أنه إذا استقرت الدولة وتمهدت فقد تستغني عن العصبية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "54": [
+   {
+    "title": "أنه قد يحدث لبعض أهل النصاب الملكي دولة تستغني عن العصبية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "55": [
+   {
+    "title": "أن الدول العامة الاستيلاء العظيمة الملك أصلها الدين اما من ن",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "56": [
+   {
+    "title": "أن الدعوة الدينية تزيد الدولة في أصلها قوة على قوة العصبية ا",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "57": [
+   {
+    "title": "أن الدعوة الدينية من غير عصبية لا تتم",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "58": [
+   {
+    "title": "أن كل دولة لها حصة من الممالك والأوطان لا تزيد عليها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "59": [
+   {
+    "title": "أن عظم الدولة واتساع نطاقها وطول أمدها على نسبة القائمين بها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "60": [
+   {
+    "title": "ان الأوطان الكثيرة القبائل والعصائب قل ان تستحكم فيها دولة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "61": [
+   {
+    "title": "ان من طبيعة الملك الانفراد بالمجد",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "62": [
+   {
+    "title": "عشر في ان من طبيعة الملك الترف",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "63": [
+   {
+    "title": "عشر في ان من طبيعة الملك الدعة والسكون",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "64": [
+   {
+    "title": "عشر في أنه إذا تحكمت طبيعة الملك من الانفراد بالمجد وحصول ال",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "65": [
+   {
+    "title": "عشر في أن الدولة لها أعمار طبيعية كما للأشخاص",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "66": [
+   {
+    "title": "عشر في انتقال الدولة من البداوة إلى الحضارة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "67": [
+   {
+    "title": "عشر في أن الترف يزيد الدولة في أولها قوة إلى قوتها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "68": [
+   {
+    "title": "عشر في أطوار الدولة واختلاف أحوالها وخلق أهلها باختلاف الأطو",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "69": [
+   {
+    "title": "عشر في أن آثار الدولة كلها على نسبة قوتها في أصلها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "70": [
+   {
+    "title": "عشر في استظهار صاحب الدولة على قومه وأهل عصبيته بالموالي وال",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "71": [
+   {
+    "title": "أحوال الموالي والمصطنعين في الدول",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "72": [
+   {
+    "title": "فيما يعرض في الدول من حجر السلطان والاستبداد عليه",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "73": [
+   {
+    "title": "ان المتغلبين على السلطان لا يشاركونه في اللقب الخاص بالملك",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "74": [
+   {
+    "title": "حقيقة الملك وأصنافه",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "75": [
+   {
+    "title": "أن إرهاف الحد مضر بالملك ومفسد له في الأكثر",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "76": [
+   {
+    "title": "معنى الخلافة والإمامة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "77": [
+   {
+    "title": "اختلاف الأمة في حكم هذا المنصب وشروطه",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "78": [
+   {
+    "title": "مذاهب الشيعة في حكم الإمامة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "79": [
+   {
+    "title": "انقلاب الخلافة إلى الملك",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "80": [
+   {
+    "title": "معنى البيعة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "81": [
+   {
+    "title": "ولاية العهد",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "82": [
+   {
+    "title": "الخطط الدينية الخلافية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "83": [
+   {
+    "title": "الحسبة والسكة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "84": [
+   {
+    "title": "اللقب بأمير المؤمنين وانه من سمات الخلافة وهو محدث منذ عهد ا",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "85": [
+   {
+    "title": "شرح اسم البابا والبطرك في الملة النصرانية واسم الكوهن عند ال",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "86": [
+   {
+    "title": "مراتب الملك والسلطان والقابها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "87": [
+   {
+    "title": "ديوان الأعمال والجبايات",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "88": [
+   {
+    "title": "ديوان الرسائل والكتابة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "89": [
+   {
+    "title": "التفاوت بين مراتب السيف والقلم في الدول",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "90": [
+   {
+    "title": "شارات الملك والسلطان الخاصة به",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "91": [
+   {
+    "title": "مقدار الدرهم والدينار الشرعيين",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "92": [
+   {
+    "title": "الفساطيط والسياج",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "93": [
+   {
+    "title": "المقصورة للصلاة والدعاء في الخطبة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "94": [
+   {
+    "title": "الحروب ومذاهب الأمم وترتيبها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "95": [
+   {
+    "title": "الجباية وسبب قلتها وكثرتها",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "96": [
+   {
+    "title": "ضرب المكوس أواخر الدولة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "97": [
+   {
+    "title": "أن التجارة من السلطان مضرة بالرعايا ومفسدة للجباية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "98": [
+   {
+    "title": "أن ثروة السلطان وحاشيته إنما تكون في وسط الدولة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "99": [
+   {
+    "title": "فصل:",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "100": [
+   {
+    "title": "أن نقص العطاء من السلطان نقص في الجباية",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "101": [
+   {
+    "title": "أن الظلم مؤذن بخراب العمران",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "102": [
+   {
+    "title": "أن الحجاب كيف يقع في الدول وفي أنه يعظم عند الهرم",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "103": [
+   {
+    "title": "انقسام الدولة الواحدة بدولتين",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "104": [
+   {
+    "title": "أن الهرم إذا نزل بالدولة لا يرتفع",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "105": [
+   {
+    "title": "كيفية طروق الخلل للدولة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "106": [
+   {
+    "title": "فصل في اتساع الدولة أولا إلى نهايته ثم تضايقه طورا بعد طور إ",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "107": [
+   {
+    "title": "حدوث الدولة وتجددها كيف يقع",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "108": [
+   {
+    "title": "ان الدولة المستجدة إنما تستولي على الدولة المستقرة بالمطاولة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "109": [
+   {
+    "title": "وفور العمران اخر الدولة وما يقع فيها من كثرة الموتان والمجاع",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "110": [
+   {
+    "title": "أن العمران البشري لا بد له من سياسة ينتظم بها أمره",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "111": [
+   {
+    "title": "أمر الفاطمي وما يذهب إليه الناس في شأنه وكشف الغطاء عن ذلك",
+    "kind": "palace",
+    "mood": "هيبة",
+    "characters": [],
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards"
+   }
+  ],
+  "114": [
+   {
+    "title": "أن الدول من المدن والأمصار وأنها إنما توجد ثانية عن الملك",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "115": [
+   {
+    "title": "أن الملك يدعو إلى نزول الأمصار",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "116": [
+   {
+    "title": "أن المدن العظيمة والهياكل المرتفعة إنما يشيدها الملك الكثير",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "117": [
+   {
+    "title": "أن الهياكل العظيمة جدا لا تستقل ببنائها الدولة الواحدة",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "118": [
+   {
+    "title": "فيما تجب مراعاته في أوضاع المدن وما يحدث إذا غفل عن المراعاة",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "119": [
+   {
+    "title": "المساجد والبيوت العظيمة في العالم",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "120": [
+   {
+    "title": "أن المدن والأمصار بإفريقية والمغرب قليلة",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "121": [
+   {
+    "title": "أن المباني والمصانع في الملة الإسلامية قليلة بالنسبة إلى قدر",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "122": [
+   {
+    "title": "أن المباني التي كانت تختطها العرب يسرع إليها الخراب إلا في ا",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "123": [
+   {
+    "title": "مبادي الخراب في الأمصار",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "124": [
+   {
+    "title": "عشر في ان تفاضل الأمصار والمدن في كثرة الرزق لأهلها ونفاق ال",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "125": [
+   {
+    "title": "عشر في أسعار المدن",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "126": [
+   {
+    "title": "عشر في قصور أهل البادية عن سكنى المصر الكثير العمران",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "127": [
+   {
+    "title": "عشر في أن الأقطار في اختلاف أحوالها بالرفه والفقر مثل الأمصا",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "128": [
+   {
+    "title": "عشر في تأثل العقار والضياع في الأمصار وحال فوائدها ومستغلاته",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "129": [
+   {
+    "title": "عشر في حاجات المتمولين من أهل الأمصار إلى الجاه والمدافعة",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "130": [
+   {
+    "title": "عشر في أن الحضارة في الأمصار من قبل الدول وأنها ترسخ باتصال ",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "131": [
+   {
+    "title": "عشر في أن الحضارة غاية العمران ونهاية لعمره وانها مؤذنة بفسا",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "132": [
+   {
+    "title": "عشر في أن الأمصار التي تكون كراسي للملك تخرب بخراب الدولة وا",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "133": [
+   {
+    "title": "اختصاص بعض الأمصار ببعض الصنائع دون بعض",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "134": [
+   {
+    "title": "وجود العصبية في الأمصار وتغلب بعضهم على بعض",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "135": [
+   {
+    "title": "لغات أهل الأمصار",
+    "kind": "city",
+    "mood": "عمران",
+    "characters": [],
+    "description": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
+    "prompt": "Walled North African medina with minarets and busy souks"
+   }
+  ],
+  "137": [
+   {
+    "title": "حقيقة الرزق والكسب وشرحهما وان الكسب هو قيمة الأعمال البشرية",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "138": [
+   {
+    "title": "وجوه المعاش وأصنافه ومذاهبه",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "139": [
+   {
+    "title": "أن الخدمة ليست من الطبيعي",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "140": [
+   {
+    "title": "ابتغاء الأموال من الدفائن والكنوز ليس بمعاش طبيعي",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "141": [
+   {
+    "title": "أن الجاه مفيد للمال",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "142": [
+   {
+    "title": "أن السعادة والكسب إنما يحصل غالبا لأهل الخضوع والتملق وان هذ",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "143": [
+   {
+    "title": "أن القائمين بأمور الدين من القضاء والفتيا والتدريس والإمامة ",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "144": [
+   {
+    "title": "أن الفلاحة من معاش المتضعين وأهل العافية من البدو",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "145": [
+   {
+    "title": "معنى التجارة ومذاهبها وأصنافها",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "146": [
+   {
+    "title": "أي أصناف الناس يحترف بالتجارة وأيهم ينبغي له اجتناب حرفها",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "147": [
+   {
+    "title": "عشر في أن خلق التجار نازلة عن خلق الأشراف والملوك",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "148": [
+   {
+    "title": "عشر في نقل التاجر للسلع",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "149": [
+   {
+    "title": "عشر في الاحتكار",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "150": [
+   {
+    "title": "عشر في أن رخص الأسعار مضر بالمحترفين بالرخص",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "151": [
+   {
+    "title": "عشر في أن خلق التجارة نازلة عن خلق الرؤساء وبعيدة من المروءة",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "152": [
+   {
+    "title": "عشر في أن الصنائع لا بد لها من العلم",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "153": [
+   {
+    "title": "عشر في أن الصنائع إنما تكمل بكمال العمران الحضري وكثرته",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "154": [
+   {
+    "title": "عشر في أن رسوخ الصنائع في الأمصار إنما هو برسوخ الحضارة وطول",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "155": [
+   {
+    "title": "عشر في أن الصنائع إنما تستجاد وتكثر إذا كثر طالبها",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "156": [
+   {
+    "title": "أن الأمصار إذا قاربت الخراب انتقضت منها الصنائع",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "157": [
+   {
+    "title": "أن العرب أبعد الناس عن الصنائع",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "158": [
+   {
+    "title": "فيمن حصلت له ملكة في صناعة فقل أن يجيد بعد في ملكة أخرى",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "159": [
+   {
+    "title": "الإشارة إلى أمهات الصنائع",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "160": [
+   {
+    "title": "صناعة الفلاحة",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "161": [
+   {
+    "title": "صناعة البناء",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "162": [
+   {
+    "title": "صناعة النجارة",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "163": [
+   {
+    "title": "صناعة الحياكة والخياطة",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "164": [
+   {
+    "title": "صناعة التوليد",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "165": [
+   {
+    "title": "صناعة الطب وانها محتاج إليها في الحواضر والأمصار دون البادية",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "166": [
+   {
+    "title": "أن الخط والكتابة من عداد الصنائع الإنسانية",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "167": [
+   {
+    "title": "صناعة الوراقة",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "168": [
+   {
+    "title": "صناعة الغناء",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "169": [
+   {
+    "title": "أن الصنائع تكسب صاحبها عقلا وخصوصا الكتابة والحساب",
+    "kind": "alley",
+    "mood": "كدّ",
+    "characters": [],
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys"
+   }
+  ],
+  "170": [
+   {
+    "title": "الباب السادس من الكتاب الأول في العلوم وأصنافها والتعليم وطر",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "171": [
+   {
+    "title": "أن العلم والتعليم طبيعي في العمران البشري",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "172": [
+   {
+    "title": "أن التعليم للعلم من جملة الصنائع",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "173": [
+   {
+    "title": "ان العلوم إنما تكثر حيث يكثر العمران وتعظم الحضارة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "174": [
+   {
+    "title": "أصناف العلوم الواقعة في العمران لهذا العهد",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "175": [
+   {
+    "title": "علوم القرآن من التفسير والقراءات",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "176": [
+   {
+    "title": "علوم الحديث",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "177": [
+   {
+    "title": "علم الفقه وما يتبعه من الفرائض",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "178": [
+   {
+    "title": "علم الفرائض",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "179": [
+   {
+    "title": "أصول الفقه وما يتعلق به من الجدل والخلافيات",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "181": [
+   {
+    "title": "عشر في أن عالم الحوادث الفعلية إنما يتم بالفكر",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "182": [
+   {
+    "title": "عشر في العقل التجريبي وكيفية حدوثه",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "183": [
+   {
+    "title": "عشر في علوم البشر وعلوم الملائكة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "184": [
+   {
+    "title": "عشر في علوم الأنبياء عليهم الصلاة والسلام",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "185": [
+   {
+    "title": "عشر في أن الإنسان جاهل بالذات عالم بالكسب",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "187": [
+   {
+    "title": "عشر في علم التصوف",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "188": [
+   {
+    "title": "عشر في علم تعبير الرؤيا",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "189": [
+   {
+    "title": "عشر في العلوم العقلية وأصنافها",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "190": [
+   {
+    "title": "العلوم العددية",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "191": [
+   {
+    "title": "العلوم الهندسية",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "192": [
+   {
+    "title": "علم الهيئة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "193": [
+   {
+    "title": "علم المنطق",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "194": [
+   {
+    "title": "الطبيعيات",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "195": [
+   {
+    "title": "علم الطب",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "196": [
+   {
+    "title": "الفلاحة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "197": [
+   {
+    "title": "علم الإلهيات",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "212": [
+   {
+    "title": "إبطال الفلسفة وفساد منتحلها",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "213": [
+   {
+    "title": "إبطال صناعة النجوم وضعف مداركها وفساد غايتها",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "214": [
+   {
+    "title": "انكار ثمرة الكيميا واستحالة وجودها وما ينشأ من المفاسد عن ان",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "215": [
+   {
+    "title": "أن كثرة التآليف في العلوم عائقة عن التحصيل",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "216": [
+   {
+    "title": "المقاصد التي ينبغي اعتمادها بالتأليف والغاء ما سواها",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "217": [
+   {
+    "title": "أن كثرة الاختصارات المؤلفة في العلوم مخلة بالتعليم",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "218": [
+   {
+    "title": "وجه الصواب في تعليم العلوم وطريق إفادته",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "219": [
+   {
+    "title": "أن العلوم الإلهية لا توسع فيها الأنظار ولا تفرع المسائل",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "220": [
+   {
+    "title": "تعليم الولدان واختلاف مذاهب الأمصار الإسلامية في طرقه",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "221": [
+   {
+    "title": "أن الشدة على المتعلمين مضرة بهم",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "222": [
+   {
+    "title": "أن الرحلة في طلب العلوم ولقاء المشيخة مزيد كمال في التعلم",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "223": [
+   {
+    "title": "أن العلماء من بين البشر أبعد عن السياسة ومذاهبها",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "224": [
+   {
+    "title": "أن حملة العلم في الإسلام أكثرهم العجم",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "225": [
+   {
+    "title": "أن العجمة إذا سبقت إلى اللسان قصرت بصاحبها في تحصيل العلوم ع",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "226": [
+   {
+    "title": "علوم اللسان العربي",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "227": [
+   {
+    "title": "علم النحو",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "228": [
+   {
+    "title": "علم اللغة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "229": [
+   {
+    "title": "علم البيان",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "230": [
+   {
+    "title": "علم الأدب",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "231": [
+   {
+    "title": "أن اللغة ملكة صناعية",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "232": [
+   {
+    "title": "أن لغة العرب لهذا العهد مستقلة مغايرة للغة مضر وحمير",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "233": [
+   {
+    "title": "أن لغة أهل الحضر والأمصار لغة قائمة بنفسها للغة مضر",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "234": [
+   {
+    "title": "تعليم اللسان المضري",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "235": [
+   {
+    "title": "أن ملكة هذا اللسان غير صناعة العربية ومستغنية عنها في التعلي",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "236": [
+   {
+    "title": "تفسير الذوق في مصطلح أهل البيان وتحقيق معناه وبيان أنه لا يح",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "237": [
+   {
+    "title": "أن أهل الأمصار على الإطلاق قاصرون في تحصيل هذه الملكة اللسان",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "238": [
+   {
+    "title": "انقسام الكلام إلى فني النظم والنثر",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "239": [
+   {
+    "title": "أنه لا تتفق الإجادة في فني المنظوم والمنثور معا إلا للأقل",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "240": [
+   {
+    "title": "صناعة الشعر ووجه تعلمه",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "241": [
+   {
+    "title": "أن صناعة النظم والنثر إنما هي في الألفاظ لا في المعاني",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "242": [
+   {
+    "title": "أن حصول هذه الملكة بكثرة الحفظ وجودتها بجودة المحفوظ",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "243": [
+   {
+    "title": "بيان المطبوع من الكلام والمصنوع وكيف جودة المصنوع أو قصوره",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "244": [
+   {
+    "title": "ترفع أهل المراتب عن انتحال الشعر",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "245": [
+   {
+    "title": "أشعار العرب وأهل الأمصار لهذا العهد",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "246": [
+   {
+    "title": "الموشحات والأزجال للأندلس",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "247": [
+   {
+    "title": "الموشحات والأزجال في المشرق",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ],
+  "248": [
+   {
+    "title": "خاتمة",
+    "kind": "study",
+    "mood": "معرفة",
+    "characters": [
+     "ibn-khaldun"
+    ],
+    "description": "حلقة علم في صحن مسجد جامع، والطلاب حول الشيخ والكتب مفتوحة.",
+    "prompt": "Study circle in the courtyard of a great mosque, students around a teacher with open books"
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "book": "muqaddima-ibn-khaldun",
+  "number": 213,
+  "chapter": "الفصل السادس في أن الدعوة الدينية من غير عصبية لا تتم",
+  "text": "ثم قتل لأربعين يوما من ظهور دعوته ومضى في الهالكين الأولين وأمثال ذلك كثير والغلط فيه من الغفلة عن اعتبار العصبية في مثلها وأما إن كان التلبيس فأحرى أن لا يتم له أمر وأن يبوء بإثمه وذلك جزاء الظالمين والله سبحانه وتعالى أعلم وبه التوفيق لا رب غيره ولا معبود سواه.",
+  "scene": {
+    "title": "أن الدعوة الدينية من غير عصبية لا تتم (٣)",
+    "description": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "characters": [],
+    "setting": "palace",
+    "mood": "هيبة"
+  },
+  "image": {
+    "src": "/books/muqaddima-ibn-khaldun/images/213.svg",
+    "alt": "بلاط سلطان مغربي بأقواسه وأعلامه، والحرس على الأبواب.",
+    "status": "placeholder",
+    "prompt": "Maghrebi sultan's court with horseshoe arches, banners and guards",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -91,6 +91,7 @@
     }
   ],
   "relations": [
+    {"to": "abbas-ibn-firnas", "type": "influenced", "note": "يُذكر أن عباس بن فرناس أول من فكّ كتاب «العروض» للخليل بالأندلس وعلّمه.", "source": {"name": "Wikipedia — Abbas ibn Firnas", "url": "https://en.wikipedia.org/wiki/Abbas_ibn_Firnas"}},
     {"to": "al-asmai", "type": "taught", "note": "أخذ الأصمعي اللغة والعروض عن الخليل ابن أحمد في البصرة.", "source": {"name": "Wikipedia — Al-Asma'i", "url": "https://en.wikipedia.org/wiki/Al-Asma'i"}},
     {
       "to": "sibawayh",

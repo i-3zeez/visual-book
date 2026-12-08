@@ -1,0 +1,120 @@
+{
+  "slug": "laplace",
+  "name": "لابلاس",
+  "fullName": "بيير سيمون لابلاس",
+  "nameLatin": "Pierre-Simon Laplace",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "رياضي",
+    "فلكي",
+    "فيزيائي"
+  ],
+  "country": "FR",
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1749,
+    "date": "1749-03-23",
+    "place": {
+      "name": "بومون أون أوج",
+      "country": "FR",
+      "lat": 49.28,
+      "lon": 0.12
+    }
+  },
+  "died": {
+    "year": 1827,
+    "date": "1827-03-05",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "«نيوتن فرنسا»، صاحب «الميكانيكا السماوية» ونظرية الاحتمالات التحليلية.",
+  "bio": {
+    "early": [
+      "وُلد في بومون أون أوج بنورماندي لأسرة متواضعة، ثم جاء إلى باريس شاباً فقدّمه دالمبير للتدريس في المدرسة العسكرية."
+    ],
+    "life": [
+      "عمل مع لافوازييه (1782–1783) في قياس الحرارة بمسعر الجليد.",
+      "أثبت استقرار النظام الشمسي، واقترح سنة 1796 أن الشمس والكواكب نشأت من سديم دوّار، ونشر «الميكانيكا السماوية» في خمسة أجزاء (1799–1825).",
+      "نشر «النظرية التحليلية للاحتمالات» سنة 1812."
+    ],
+    "death": [
+      "توفي في باريس سنة 1827."
+    ],
+    "distinction": [
+      "السماء: النظام الشمسي بالمعادلات.",
+      "الاحتمال: علم لحساب اليقين الجزئي.",
+      "المعادلة: معادلة لابلاس في الفيزياء."
+    ]
+  },
+  "works": [
+    {
+      "title": "عرض نظام العالم",
+      "year": 1796,
+      "kind": "فلك"
+    },
+    {
+      "title": "الميكانيكا السماوية",
+      "year": 1799,
+      "kind": "فلك"
+    },
+    {
+      "title": "النظرية التحليلية للاحتمالات",
+      "year": 1812,
+      "kind": "رياضيات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بومون أون أوج",
+      "country": "FR",
+      "lat": 49.28,
+      "lon": 0.12,
+      "from": 1749,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1768,
+      "to": 1827,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "lavoisier",
+      "type": "collaborated",
+      "note": "صمّم لابلاس ولافوازييه مسعر الجليد (1782–1783) وقاسا به حرارة التفاعلات والتنفّس.",
+      "source": {
+        "name": "Wikipedia — Ice calorimeter",
+        "url": "https://en.wikipedia.org/wiki/Ice_calorimeter"
+      }
+    },
+    {
+      "to": "lagrange",
+      "type": "friend",
+      "note": "كان لابلاس ولاغرانج زميلين في أكاديمية باريس، وتكاملت أبحاثهما في الميكانيكا السماوية.",
+      "source": {
+        "name": "Wikipedia — Pierre-Simon Laplace",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Pierre-Simon Laplace"
+    },
+    {
+      "name": "Wikipedia — Pierre-Simon Laplace",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace"
+    }
+  ]
+}

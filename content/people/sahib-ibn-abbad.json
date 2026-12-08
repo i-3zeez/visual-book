@@ -1,0 +1,128 @@
+{
+  "slug": "sahib-ibn-abbad",
+  "name": "الصاحب بن عبّاد",
+  "fullName": "أبو القاسم إسماعيل بن عبّاد",
+  "nameLatin": "al-Sahib ibn Abbad",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "وزير",
+    "أديب",
+    "لغوي"
+  ],
+  "country": "IR",
+  "era": "العصر البويهي",
+  "born": {
+    "year": 938,
+    "label": "326هـ / 938م",
+    "place": {
+      "name": "الطالقان",
+      "country": "IR",
+      "lat": 36.17,
+      "lon": 50.77
+    }
+  },
+  "died": {
+    "year": 995,
+    "date": "0995-03-30",
+    "place": {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43
+    }
+  },
+  "summary": "وزير البويهيين وراعي الأدب، صاحب «المحيط في اللغة»، ولُقّب الصاحب لصحبته ابن العميد.",
+  "bio": {
+    "early": [
+      "وُلد في الطالقان، وصحب الوزير ابن العميد في شبابه فتعلّم منه الكتابة، فلُقّب «الصاحب»."
+    ],
+    "life": [
+      "وزر لمؤيّد الدولة ثم لفخر الدولة البويهي في الريّ قرابة عشرين سنة، فكان مجلسه ملتقى العلماء والشعراء.",
+      "ألّف «المحيط في اللغة»، ويُروى أن مكتبته كانت تُحمل على أربعمئة بعير.",
+      "اشتهر بخصومته للمتنبي الذي لم يمدحه، فكتب «الكشف عن مساوئ المتنبي»."
+    ],
+    "death": [
+      "توفي في الريّ سنة 995."
+    ],
+    "distinction": [
+      "الرعاية: بلاط أدبي في الريّ.",
+      "اللغة: معجم المحيط.",
+      "الرسائل: نثر مسجوع بليغ."
+    ]
+  },
+  "works": [
+    {
+      "title": "المحيط في اللغة",
+      "kind": "معجم"
+    },
+    {
+      "title": "الكشف عن مساوئ المتنبي",
+      "kind": "نقد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "الطالقان",
+      "country": "IR",
+      "lat": 36.17,
+      "lon": 50.77,
+      "from": 938,
+      "note": "مولده"
+    },
+    {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43,
+      "from": 976,
+      "to": 995,
+      "note": "الوزارة ووفاته"
+    },
+    {
+      "name": "أصفهان",
+      "country": "IR",
+      "lat": 32.65,
+      "lon": 51.67
+    }
+  ],
+  "relations": [
+    {
+      "to": "abu-hayyan-al-tawhidi",
+      "type": "patron",
+      "note": "عمل التوحيدي ناسخاً عند الصاحب في الريّ ثم فارقه ساخطاً وهجاه في «أخلاق الوزيرين».",
+      "source": {
+        "name": "Wikipedia — Abu Hayyan al-Tawhidi",
+        "url": "https://en.wikipedia.org/wiki/Abu_Hayyan_al-Tawhidi"
+      }
+    },
+    {
+      "to": "al-mutanabbi",
+      "type": "wrote-about",
+      "note": "كتب الصاحب «الكشف عن مساوئ المتنبي» بعد أن امتنع المتنبي عن مدحه.",
+      "source": {
+        "name": "Wikipedia — Al-Sahib ibn 'Abbad",
+        "url": "https://en.wikipedia.org/wiki/Al-Sahib_ibn_'Abbad"
+      }
+    },
+    {
+      "to": "al-hamadhani",
+      "type": "patron",
+      "note": "قصد بديع الزمان الهمذاني الصاحبَ في الريّ شاباً فأكرمه.",
+      "source": {
+        "name": "Wikipedia — Badi' al-Zaman al-Hamadhani",
+        "url": "https://en.wikipedia.org/wiki/Badi'_al-Zaman_al-Hamadhani"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Sahib ibn Abbad"
+    },
+    {
+      "name": "Wikipedia — Al-Sahib ibn 'Abbad",
+      "url": "https://en.wikipedia.org/wiki/Al-Sahib_ibn_'Abbad"
+    }
+  ]
+}

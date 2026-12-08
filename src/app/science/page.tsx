@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople } from "@/lib/people";
@@ -35,6 +36,7 @@ export default async function SciencePage() {
           </div>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <LiveFilter placeholder="ابحث باسم عالِم أو مخترع…" label="بحث في العلماء" />
         <nav className="pp-toc pp-toc-center" aria-label="الحقب">
           {ERAS.filter((e) => people.some((p) => e.test(p.born?.year ?? 0))).map((e) => <a key={e.id} href={`#${e.id}`}>{e.name}</a>)}
         </nav>

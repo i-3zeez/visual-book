@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfBrowser, SubShelfContent, SubShelfNav } from "@/components/SubShelf";
 import { SHELVES, getSubShelf, type ShelfDef } from "@/lib/shelves";
@@ -35,6 +36,7 @@ export default async function SubShelfPage({ params }: Props) {
           <p>{sub.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <LiveFilter placeholder={`ابحث في ${sub.name}…`} label={`بحث في ${sub.name}`} />
         <ShelfBrowser current={shelf.id} currentSub={sub.id}>
         <SubShelfNav shelf={shelf} current={sub.id} />
         <ShelfSortBar />

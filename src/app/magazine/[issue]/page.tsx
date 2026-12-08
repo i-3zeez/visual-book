@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagazineCover } from "@/components/MagazineCover";
 import { articleHref, getIssue, getIssueArticles, getIssues, magImageUrl, readingMinutes } from "@/lib/magazine";
@@ -47,6 +48,7 @@ export default async function IssuePage({ params }: Props) {
           </div>
         </section>
 
+        <LiveFilter placeholder="ابحث في مقالات العدد…" label="بحث في العدد" />
         <section className="section">
           <h2>في هذا العدد</h2>
           <ol className="mag-toc">

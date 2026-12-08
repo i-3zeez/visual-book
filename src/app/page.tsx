@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllBooks } from "@/lib/books";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
@@ -36,6 +37,8 @@ export default async function LibraryPage() {
           <p>أدب عربي كما كُتب بلا اختصار ولا تحريف، تصحبه لوحات فنية تصوّر مشاهده وأنت تقرأ.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+
+        <LiveFilter placeholder="ابحث عن كتاب أو مؤلف أو لوحة…" label="بحث في المكتبة" />
 
         <ShelfBrowser home>
 

@@ -6,6 +6,7 @@ import { EXPLORE } from "@/lib/explore";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
+import { SiteSearch } from "./SiteSearch";
 
 export function SiteHeader() {
   return (
@@ -20,6 +21,7 @@ export function SiteHeader() {
           </Link>
           <div className="header-end">
             <SiteNav />
+            <SiteSearch />
             <MusicToggle />
             <ThemeToggle />
           </div>

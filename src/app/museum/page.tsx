@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, getAllSchools, schoolHref, type Person, type PersonField } from "@/lib/people";
@@ -46,6 +47,7 @@ export default async function MuseumPage() {
         </section>
 
         {/* اختصارات المجالس: الضغط ينقل الزائر بسلاسة إلى مجلسه */}
+        <LiveFilter placeholder="ابحث باسم علَم أو مدرسة أو عصر…" label="بحث في المتحف" />
         <nav className="pp-toc pp-toc-center pp-majlis-nav" aria-label="المجالس">
           {HALLS.filter((h) => people.some((p) => hallOf(p) === h.id)).map((h) => <a key={h.id} href={`#${h.id}`}>{h.name}</a>)}
           {!!schools.length && <a href="#schools">مجلس المدارس</a>}

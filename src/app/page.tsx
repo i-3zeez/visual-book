@@ -11,7 +11,6 @@ import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { arabicNumber } from "@/lib/text";
-import { TodayWidget } from "@/components/OnThisDay";
 import "@/app/on-this-day.css";
 import { getIssues, issueHref } from "@/lib/magazine";
 import { MagazineCover } from "@/components/MagazineCover";
@@ -58,8 +57,6 @@ export default async function LibraryPage() {
             </div>
           </section>
         )}
-
-        <TodayWidget />
 
         {issue && (
           <section className="mag-home" aria-label="مجلّة مَرقوم الشهرية">

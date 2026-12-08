@@ -119,8 +119,8 @@
   background: linear-gradient(110deg, transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%) 0% 0 / 400% 100% no-repeat;
 }
 .pp-chip, .pp-school, .pp-toc a { position: relative; isolation: isolate; }
-:is([data-theme="light"], [data-theme="sepia"]) :where(.pp-card, .pp-chip, .pp-school, .pp-toc a) { --shine-hi: rgba(201, 164, 92, 0.5); --shine-lo: rgba(201, 164, 92, 0.14); }
-[data-theme="dark"] :where(.pp-card, .pp-chip, .pp-school, .pp-toc a) { --shine-hi: rgba(255, 228, 170, 0.4); --shine-lo: rgba(232, 207, 150, 0.1); }
+:is([data-theme="light"], [data-theme="sepia"]) :where(.pp-card, .pp-chip, .pp-school, .pp-toc a) { --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo); }
+[data-theme="dark"] :where(.pp-card, .pp-chip, .pp-school, .pp-toc a) { --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo); }
 :is(.pp-card, .pp-chip, .pp-school, .pp-toc a):focus-visible::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
 @media (hover: hover) and (pointer: fine) {
   :is(.pp-card, .pp-chip, .pp-school, .pp-toc a):hover::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
@@ -396,9 +396,9 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 }
 .pp-school-chip::after {
   content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
-  background: linear-gradient(110deg, transparent 41%, rgba(201, 164, 92, 0.14) 46%, rgba(201, 164, 92, 0.5) 50%, rgba(201, 164, 92, 0.14) 54%, transparent 59%) 0% 0 / 400% 100% no-repeat;
+  background: linear-gradient(110deg, transparent 41%, var(--shine-ui-lo) 46%, var(--shine-ui-hi) 50%, var(--shine-ui-lo) 54%, transparent 59%) 0% 0 / 400% 100% no-repeat;
 }
-.pp-school-chip:hover { border-color: var(--gold, #c9a45c); background: color-mix(in srgb, var(--gold, #c9a45c) 16%, transparent); }
+.pp-school-chip:hover { border-color: var(--accent); background: var(--highlight); }
 .pp-school-chip:is(:hover, :focus-visible)::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }
 @media (max-width: 720px) { .pp-name-row { justify-content: center; } }
 @media (prefers-reduced-motion: reduce) { .pp-school-chip::after { display: none; } }
@@ -415,7 +415,7 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-zoom button { position: relative; overflow: hidden; font: inherit; font-size: 1.35rem; line-height: 1; width: 42px; height: 42px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); background: var(--surface); color: var(--accent); cursor: pointer; box-shadow: var(--shadow); transition: background .2s, color .2s, transform .2s; }
 .nw-zoom button:hover:not(:disabled) { background: var(--accent); color: var(--accent-ink); transform: scale(1.08); }
 .nw-zoom button:disabled { opacity: .35; cursor: default; }
-.nw-zoom button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255, 230, 160, .55) 50%, transparent 70%); background-size: 250% 100%; background-position: -100% 0; pointer-events: none; }
+.nw-zoom button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, var(--shine-ui-hi) 50%, transparent 70%); background-size: 250% 100%; background-position: -100% 0; pointer-events: none; }
 .nw-zoom button:hover:not(:disabled)::after { background-position: 200% 0; transition: background-position .7s ease; }
 .nw-help { position: absolute; z-index: 2; inset-block-end: 0.6rem; inset-inline: 0; pointer-events: none; margin: 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
 .pp-hall-more { margin-inline-start: auto; font-size: 0.92rem; color: var(--accent); border-bottom: 1px dotted currentColor; transition: color .2s, border-color .2s; }

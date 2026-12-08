@@ -252,7 +252,7 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
             <div>
               {ranked.map(([code, l]) => (
                 <button key={code} type="button" aria-pressed={selected === code} onClick={() => choose(code)}>
-                  {nameOf(code)} <small>{l.length}</small>
+                  <Flag code={code} className="cmap-flag" />{nameOf(code)} <small>{l.length}</small>
                 </button>
               ))}
             </div>

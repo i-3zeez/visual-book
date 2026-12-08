@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { Flag } from "./Flag";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { type DayItem, type DayKey, MONTHS, TYPE_VERBS } from "@/lib/on-this-day-types";
 
 /**
  * لوحة الساعة بجانب المكتبة (بدل القائمة الجانبية القديمة):
- * الساعة بنظام ١٢ ساعة (ص/م)، واليوم، والتاريخ بتقويم أم القرى والميلادي،
+ * الساعة بنظام ١٢ ساعة (ص/م) والثواني يمين الدقائق، واليوم، والتاريخ الهجري (أم القرى) والميلادي،
  * وتحتها «في مثل هذا اليوم» يتبدّل حدثها كل ١٠ ثوانٍ، ورابط إلى كل ما حدث في هذا اليوم.
  * الأرقام عربية مشرقية لزوّار المنطقة العربية، وإنجليزية لغيرهم (بحسب المنطقة الزمنية للجهاز).
  */
@@ -55,7 +56,35 @@ function fmt(locale: string, opts: Intl.DateTimeFormatOptions, d: Date) {
   }
 }
 
+/**
+ * على الشاشات العريضة تُزاح اللوحة أفقياً ليقع منتصفها تحت منتصف شعار مَرقوم في الترويسة تماماً،
+ * دون أن تتجاوز حافة الشاشة.
+ */
+function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const align = () => {
+      el.style.translate = "";
+      const brand = document.querySelector("header .brand");
+      if (!brand || window.innerWidth <= 900) return;
+      const b = brand.getBoundingClientRect();
+      const r = el.getBoundingClientRect();
+      let dx = b.left + b.width / 2 - (r.left + r.width / 2);
+      dx = Math.min(dx, window.innerWidth - 12 - r.right);
+      dx = Math.max(dx, 12 - r.left);
+      if (Math.abs(dx) >= 1) el.style.translate = `${Math.round(dx)}px 0`;
+    };
+    align();
+    const ro = new ResizeObserver(align);
+    ro.observe(document.documentElement);
+    return () => ro.disconnect();
+  }, [ref]);
+}
+
 export function DayPanel() {
+  const panelRef = useRef<HTMLElement>(null);
+  useAlignWithLogo(panelRef);
   const sec = useSyncExternalStore(subscribe, nowSecond, serverSecond);
   const arabic = useArabicDigits();
   const nu = arabic ? "arab" : "latn";
@@ -91,7 +120,7 @@ export function DayPanel() {
   }, [items]);
 
   if (!now || !day) {
-    return <aside className="day-panel day-panel-loading" aria-label="الساعة والتاريخ" />;
+    return <aside ref={panelRef} className="day-panel day-panel-loading" aria-label="الساعة والتاريخ" />;
   }
 
   const h = now.getHours();
@@ -107,11 +136,13 @@ export function DayPanel() {
   const yearText = it ? digits(it.year < 0 ? `${-it.year} ق.م` : `${it.year}م`) : "";
 
   return (
-    <aside className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
+    <aside ref={panelRef} className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
       <div className="dp-clock" dir="rtl">
         <time className="dp-time" dateTime={now.toISOString()}>
-          <span className="dp-hm" dir="ltr">{time}</span>
-          <span className="dp-sec" dir="ltr">{seconds}</span>
+          <span className="dp-hms" dir="ltr">
+            <span className="dp-hm">{time}</span>
+            <span className="dp-sec">{"\u200E:"}{seconds}</span>
+          </span>
           <span className="dp-period">{period}</span>
         </time>
         <div className="dp-weekday">{weekday}</div>
@@ -119,7 +150,7 @@ export function DayPanel() {
 
       <dl className="dp-dates">
         <div>
-          <dt>أم القرى</dt>
+          <dt>الهجري</dt>
           <dd>{hijri}</dd>
         </div>
         <div>
@@ -140,6 +171,7 @@ export function DayPanel() {
               {it.type === "birth" || it.type === "death" ? (
                 <>
                   {it.person?.href ? <Link href={it.person.href}>{it.person.name}</Link> : <strong>{it.person?.name}</strong>}
+                  <Flag code={it.person?.country} />
                   {it.text ? <> — {digits(it.text)}</> : null}
                 </>
               ) : digits(it.text)}

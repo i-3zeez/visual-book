@@ -18,3 +18,4 @@ export const MusicIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...bas
 export const MusicOffIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /><path d="M3.5 3.5l17 17" /></svg>);
 export const MenuIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M4 7h16M4 12h16M4 17h16" /></svg>);
 export const ChevronDownIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M6 9.5l6 6 6-6" /></svg>);
+export const SearchIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><circle cx="10.5" cy="10.5" r="6" /><path d="M15 15l5 5" /></svg>);

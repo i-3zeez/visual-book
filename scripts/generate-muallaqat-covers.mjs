@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * أغلفة SVG مؤقتة للمعلّقات الثماني المضافة (scripts/prepare_muallaqat.py) و«العواصف» لجبران: خلفية متدرّجة بلون كل قصيدة،
+ * أغلفة SVG مؤقتة للمعلّقات الثماني المضافة (scripts/prepare_muallaqat.py) و«العواصف» لجبران و«المسخ» لكافكا: خلفية متدرّجة بلون كل قصيدة،
  * زخرفة هندسية خفيفة، رمز يدلّ على القصيدة، وإطار ذهبي مزدوج. تُستبدل لاحقاً بلوحات مولّدة.
  * الاستخدام: node scripts/generate-muallaqat-covers.mjs
  */
@@ -45,6 +45,11 @@ ${Array.from({ length: 6 }, (_, k) => `<path d="M40,${600 + k * 28} q40,-22 80,0
   "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], sun: "#e8dcf0", motif: `
 <path d="M330,120 l-40,120 l50,-10 l-60,150" stroke="#f6e0a0" stroke-width="6" fill="none"/>
 <path d="M300,720 L300,560 M300,520 L190,600 L410,600 Z M300,470 L210,540 L390,540 Z M300,420 L230,480 L370,480 Z" stroke="#0c0a14" stroke-width="10" fill="#0c0a14"/>`, ground: "#1a1428" },
+  // المسخ (كافكا): نافذة مطيرة عند الفجر وظلّ داكن مبهم على جدار الغرفة
+  "the-metamorphosis": { bg: ["#121610", "#34402c", "#8a8460"], sun: "#e6e8d8", motif: `
+<rect x="330" y="250" width="170" height="250" fill="#9aa48c" opacity=".35" stroke="url(#gold)" stroke-width="6"/><line x1="415" y1="250" x2="415" y2="500" stroke="url(#gold)" stroke-width="4"/><line x1="330" y1="375" x2="500" y2="375" stroke="url(#gold)" stroke-width="4"/>
+${Array.from({ length: 18 }, (_, k) => `<line x1="${340 + (k * 37) % 150}" y1="${262 + (k * 59) % 220}" x2="${338 + (k * 37) % 150}" y2="${282 + (k * 59) % 220}" stroke="#e6eedc" stroke-opacity=".5" stroke-width="2"/>`).join("")}
+<ellipse cx="210" cy="640" rx="140" ry="70" fill="#0a0c08" opacity=".85"/><path d="M90,640 l-30,40 M120,670 l-20,45 M300,670 l20,45 M330,640 l30,40" stroke="#0a0c08" stroke-width="6" opacity=".7"/>`, ground: "#1e2418" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

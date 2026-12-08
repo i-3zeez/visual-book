@@ -1,0 +1,114 @@
+{
+  "slug": "nasif-al-yaziji",
+  "name": "ناصيف اليازجي",
+  "fullName": "ناصيف بن عبد الله اليازجي",
+  "nameLatin": "Nasif al-Yaziji",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "أديب",
+    "لغوي",
+    "شاعر"
+  ],
+  "country": "LB",
+  "era": "النهضة العربية",
+  "born": {
+    "year": 1800,
+    "date": "1800-03-25",
+    "place": {
+      "name": "كفرشيما",
+      "country": "LB",
+      "lat": 33.82,
+      "lon": 35.53
+    }
+  },
+  "died": {
+    "year": 1871,
+    "date": "1871-02-08",
+    "place": {
+      "name": "بيروت",
+      "country": "LB",
+      "lat": 33.89,
+      "lon": 35.5
+    }
+  },
+  "summary": "من روّاد النهضة العربية، أحيا فنّ المقامة في «مجمع البحرين» على طريقة الحريري.",
+  "bio": {
+    "early": [
+      "وُلد في كفرشيما بجبل لبنان، وعلّم نفسه بقراءة المخطوطات القديمة."
+    ],
+    "life": [
+      "عمل كاتباً للأمير بشير الشهابي في بيت الدين نحو اثنتي عشرة سنة.",
+      "انتقل إلى بيروت فدرّس العربية، وألّف «مجمع البحرين» في ستين مقامة على نهج الحريري، وكتباً في النحو والبلاغة."
+    ],
+    "death": [
+      "توفي في بيروت سنة 1871."
+    ],
+    "distinction": [
+      "الإحياء: إعادة الفصحى إلى الحياة.",
+      "المقامة: فنّ قديم بثوب جديد.",
+      "التعليم: كتب مدرسية لأجيال."
+    ]
+  },
+  "works": [
+    {
+      "title": "مجمع البحرين",
+      "year": 1856,
+      "kind": "مقامات"
+    },
+    {
+      "title": "نار القرى في شرح جوف الفرا",
+      "kind": "نحو"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كفرشيما",
+      "country": "LB",
+      "lat": 33.82,
+      "lon": 35.53,
+      "from": 1800,
+      "note": "مولده"
+    },
+    {
+      "name": "بيت الدين",
+      "country": "LB",
+      "lat": 33.69,
+      "lon": 35.58,
+      "from": 1828,
+      "to": 1840,
+      "note": "ديوان الأمير بشير"
+    },
+    {
+      "name": "بيروت",
+      "country": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "from": 1840,
+      "to": 1871,
+      "note": "التدريس ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-hariri",
+      "type": "wrote-about",
+      "note": "ألّف اليازجي «مجمع البحرين» محاكاةً لمقامات الحريري.",
+      "source": {
+        "name": "Wikipedia — Nasif al-Yaziji",
+        "url": "https://en.wikipedia.org/wiki/Nasif_al-Yaziji"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nasif al-Yaziji"
+    },
+    {
+      "name": "Wikipedia — Nasif al-Yaziji",
+      "url": "https://en.wikipedia.org/wiki/Nasif_al-Yaziji"
+    }
+  ]
+}

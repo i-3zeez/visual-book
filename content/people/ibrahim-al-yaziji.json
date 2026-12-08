@@ -1,0 +1,123 @@
+{
+  "slug": "ibrahim-al-yaziji",
+  "name": "إبراهيم اليازجي",
+  "fullName": "إبراهيم بن ناصيف اليازجي",
+  "nameLatin": "Ibrahim al-Yaziji",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "لغوي",
+    "صحفي",
+    "شاعر"
+  ],
+  "country": "LB",
+  "countries": [
+    "EG"
+  ],
+  "era": "النهضة العربية",
+  "born": {
+    "year": 1847,
+    "date": "1847-03-02",
+    "place": {
+      "name": "بيروت",
+      "country": "LB",
+      "lat": 33.89,
+      "lon": 35.5
+    }
+  },
+  "died": {
+    "year": 1906,
+    "date": "1906-12-28",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "summary": "لغوي النهضة وصاحب «تنبّهوا واستفيقوا أيها العرب»، وواضع حروف الطباعة العربية الحديثة.",
+  "bio": {
+    "early": [
+      "وُلد في بيروت ابناً لناصيف اليازجي، فأخذ عنه اللغة والأدب."
+    ],
+    "life": [
+      "درّس العربية في المدرسة البطريركية ببيروت، وكان من تلاميذه خليل مطران.",
+      "صمّم حروفاً عربية للطباعة أجمل وأوضح، وانتقل إلى القاهرة سنة 1894 فأسّس مجلتي «البيان» و«الضياء».",
+      "كتب «لغة الجرائد» في تصحيح أخطاء الصحافة، وقصيدته «تنبّهوا واستفيقوا أيها العرب» من أشهر قصائد النهضة."
+    ],
+    "death": [
+      "توفي في القاهرة سنة 1906، ونُقل جثمانه إلى بيروت."
+    ],
+    "distinction": [
+      "اللغة: حارس الفصحى في الصحافة.",
+      "الطباعة: حرف عربي جديد.",
+      "النهضة: نداء اليقظة."
+    ]
+  },
+  "works": [
+    {
+      "title": "لغة الجرائد",
+      "kind": "لغة"
+    },
+    {
+      "title": "مجلة الضياء",
+      "year": 1898,
+      "kind": "مجلة"
+    },
+    {
+      "title": "تنبّهوا واستفيقوا أيها العرب",
+      "kind": "قصيدة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بيروت",
+      "country": "LB",
+      "lat": 33.89,
+      "lon": 35.5,
+      "from": 1847,
+      "to": 1894,
+      "note": "مولده والتدريس"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1894,
+      "to": 1906,
+      "note": "الضياء ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "nasif-al-yaziji",
+      "type": "family",
+      "note": "إبراهيم ابن ناصيف اليازجي وتلميذه.",
+      "source": {
+        "name": "Wikipedia — Ibrahim al-Yaziji",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Yaziji"
+      }
+    },
+    {
+      "to": "khalil-mutran",
+      "type": "taught",
+      "note": "تتلمذ خليل مطران على إبراهيم اليازجي في المدرسة البطريركية ببيروت.",
+      "source": {
+        "name": "Wikipedia — Khalil Mutran",
+        "url": "https://en.wikipedia.org/wiki/Khalil_Mutran"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibrahim al-Yaziji"
+    },
+    {
+      "name": "Wikipedia — Ibrahim al-Yaziji",
+      "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Yaziji"
+    }
+  ]
+}

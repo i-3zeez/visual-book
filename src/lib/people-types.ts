@@ -15,6 +15,16 @@
  *  - النصوص عربية أصلية مكتوبة لمرقوم، لا منقولة من مصدر محفوظ الحقوق، مع ذكر المصادر.
  */
 
+/** صورة العلَم: من كومنز (commons) أو رسم محلي في public (src). imagined = صورة تخيّلية لا ملامح موثّقة */
+export interface Portrait {
+  commons?: string;
+  src?: string;
+  alt: string;
+  imagined?: boolean;
+  /** الترخيص إن لم يكن ملكية عامة، مثل «CC BY-SA 4.0 — المؤلف» */
+  license?: string;
+}
+
 export type PersonField = "literature" | "poetry" | "philosophy" | "science" | "painting" | "music";
 
 export const FIELD_LABELS: Record<PersonField, string> = {
@@ -141,7 +151,7 @@ export interface Person {
   /** سطر واحد يعرّف به */
   summary: string;
   /** صورة شخصية من ويكيميديا كومنز (ملكية عامة) */
-  portrait?: { commons: string; alt: string };
+  portrait?: Portrait;
   /** السيرة بأقسامها الخمسة */
   bio: {
     /** المولد والنشأة */

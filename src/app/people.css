@@ -105,6 +105,12 @@
   background: color-mix(in srgb, var(--accent) 14%, var(--surface));
 }
 .pp-portrait-lg { width: clamp(150px, 22vw, 220px); height: clamp(150px, 22vw, 220px); box-shadow: 0 0 0 4px var(--surface), 0 0 0 6px var(--accent), var(--shadow); }
+.pp-hero-portrait { display: grid; justify-items: center; gap: 0.6rem; }
+.pp-imagined {
+  font-size: 0.8rem; padding: 0.1rem 0.7rem; border-radius: 999px;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}
 .pp-portrait-lg .pp-mono { font-size: clamp(3.5rem, 7vw, 5.5rem); }
 
 /* ——— اللمعة الذهبية على البطاقات والشرائح (نفس شعاع الموقع) ——— */

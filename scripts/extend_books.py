@@ -202,6 +202,8 @@ def main(slug, sections_path):
             "narration": {"pronunciations": []},
             "editorialNotes": [],
         }
+        if sd.get("moods"):
+            page["moods"] = sd["moods"]
         dump(os.path.join(book_dir, "pages", f"{pid}.json"), page)
 
     # تحقّق من الأمانة: كل نص الأقسام المعتمدة موجود في الصفحات كما هو (بعد توحيد المسافات)

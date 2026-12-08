@@ -76,6 +76,9 @@
       "kind": "أول كتاب كبير مطبوع في أوروبا"
     }
   ],
+  "relations": [
+    {"to": "caxton", "type": "influenced", "note": "تعلّم كاكستون الطباعة في كولونيا سنة 1471 على طريقة غوتنبرغ ونقلها إلى إنجلترا.", "source": {"name": "Wikipedia — William Caxton", "url": "https://en.wikipedia.org/wiki/William_Caxton"}}
+  ],
   "journeys": [
     {
       "name": "ماينتس",

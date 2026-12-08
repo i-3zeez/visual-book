@@ -1,0 +1,147 @@
+{
+  "slug": "richard-strauss",
+  "name": "ريتشارد شتراوس",
+  "fullName": "ريتشارد شتراوس",
+  "nameLatin": "Richard Strauss",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي",
+    "قائد"
+  ],
+  "country": "DE",
+  "countries": [
+    "AT"
+  ],
+  "era": "أواخر الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1864,
+    "date": "1864-06-11",
+    "place": {
+      "name": "ميونخ",
+      "country": "DE",
+      "lat": 48.14,
+      "lon": 11.58
+    }
+  },
+  "died": {
+    "year": 1949,
+    "date": "1949-09-08",
+    "place": {
+      "name": "غارميش بارتنكيرشن",
+      "country": "DE",
+      "lat": 47.49,
+      "lon": 11.1
+    }
+  },
+  "summary": "سيّد القصيد السيمفوني والأوبرا الألمانية بعد فاغنر، صاحب «دون جوان» و«فارس الوردة».",
+  "bio": {
+    "early": [
+      "وُلد في ميونخ لعازف بوق في أوركسترا البلاط، فتعلّم الموسيقى صغيراً."
+    ],
+    "life": [
+      "اشتهر بقصائده السيمفونية «دون جوان» 1889 و«تيل أولنشبيغل» 1895.",
+      "اتّجه إلى الأوبرا فقدّم «إلكترا» 1909 عن سوفوكليس و«فارس الوردة» 1911، وأدار أوبرا فيينا (1919–1924)."
+    ],
+    "death": [
+      "كتب «الأغاني الأربع الأخيرة» سنة 1948، وتوفي في غارميش سنة 1949."
+    ],
+    "distinction": [
+      "الأوركسترا: ألوان صوتية باهرة.",
+      "الأوبرا: شراكة طويلة مع الشاعر هوفمانستال.",
+      "الوداع: الأغاني الأخيرة."
+    ]
+  },
+  "works": [
+    {
+      "title": "دون جوان",
+      "year": 1889,
+      "kind": "قصيد سيمفوني"
+    },
+    {
+      "title": "إلكترا",
+      "year": 1909,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "فارس الوردة",
+      "year": 1911,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "الأغاني الأربع الأخيرة",
+      "year": 1948,
+      "kind": "أغانٍ"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ميونخ",
+      "country": "DE",
+      "lat": 48.14,
+      "lon": 11.58,
+      "from": 1864,
+      "note": "مولده"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1898,
+      "to": 1918,
+      "note": "قائد أوبرا البلاط"
+    },
+    {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37,
+      "from": 1919,
+      "to": 1924,
+      "note": "أوبرا فيينا"
+    },
+    {
+      "name": "غارميش بارتنكيرشن",
+      "country": "DE",
+      "lat": 47.49,
+      "lon": 11.1,
+      "from": 1908,
+      "to": 1949,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "mahler",
+      "type": "rival",
+      "note": "جمع شتراوس ومالر تنافس ودّي، وقدّم كلٌّ منهما أعمال الآخر.",
+      "source": {
+        "name": "Wikipedia — Richard Strauss",
+        "url": "https://en.wikipedia.org/wiki/Richard_Strauss"
+      }
+    },
+    {
+      "to": "wagner",
+      "type": "wrote-about",
+      "note": "عدّ شتراوس نفسه وارث فاغنر، وقاد أعماله في بايرويت.",
+      "source": {
+        "name": "Wikipedia — Richard Strauss",
+        "url": "https://en.wikipedia.org/wiki/Richard_Strauss"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Richard Strauss"
+    },
+    {
+      "name": "Wikipedia — Richard Strauss",
+      "url": "https://en.wikipedia.org/wiki/Richard_Strauss"
+    }
+  ]
+}

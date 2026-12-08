@@ -27,6 +27,18 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
   const gesture = useRef<{ moved: number; pinchDist?: number; last?: { x: number; y: number } }>({ moved: 0 });
   const viewRef = useRef(view);
   viewRef.current = view;
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  /** لا تخرج اللوحة المكبّرة عن الشاشة: حوافها تبقى في متناول السحب */
+  const bound = useCallback((v: View): View => {
+    const el = stageRef.current, img = imgRef.current;
+    if (!el || !img || v.s <= 1) return v.s <= 1 ? FIT : v;
+    const W = el.clientWidth, H = el.clientHeight;
+    const mx = Math.max(0, (img.offsetWidth * v.s - W) / 2 + 24);
+    const my = Math.max(0, (img.offsetHeight * v.s - H) / 2 + 24);
+    return { s: v.s, x: clamp(v.x, -mx, mx), y: clamp(v.y, -my, my) };
+  }, []);
+  const pan = useCallback((dx: number, dy: number) => setView((v) => (v.s > 1 ? bound({ ...v, x: v.x + dx, y: v.y + dy }) : v)), [bound]);
 
   /** تكبير إلى المقياس s مع إبقاء النقطة (mx,my) من الشاشة ثابتة تحت المؤشّر */
   const zoomAt = useCallback((nextScale: number, mx?: number, my?: number) => {
@@ -42,9 +54,9 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
       if (s === MIN) return FIT;
       const qx = (px - cx - v.x) / v.s;
       const qy = (py - cy - v.y) / v.s;
-      return { s, x: px - cx - s * qx, y: py - cy - s * qy };
+      return bound({ s, x: px - cx - s * qx, y: py - cy - s * qy });
     });
-  }, []);
+  }, [bound]);
 
   const close = useCallback(() => {
     setOpen(false);
@@ -66,11 +78,7 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
       else if (e.key.startsWith("Arrow") && viewRef.current.s > 1) {
         e.preventDefault();
         const d = 60;
-        setView((v) => ({
-          ...v,
-          x: v.x + (e.key === "ArrowLeft" ? d : e.key === "ArrowRight" ? -d : 0),
-          y: v.y + (e.key === "ArrowUp" ? d : e.key === "ArrowDown" ? -d : 0),
-        }));
+        pan(e.key === "ArrowLeft" ? d : e.key === "ArrowRight" ? -d : 0, e.key === "ArrowUp" ? d : e.key === "ArrowDown" ? -d : 0);
       }
     };
     window.addEventListener("keydown", onKey);
@@ -78,20 +86,26 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
       document.body.style.overflow = prev;
       window.removeEventListener("keydown", onKey);
     };
-  }, [open, close, zoomAt]);
+  }, [open, close, zoomAt, pan]);
 
   // العجلة تحتاج مستمعاً غير سلبي لمنع تمرير الصفحة
   useEffect(() => {
     const el = stageRef.current;
     if (!open || !el) return;
+    // قرص لوحة اللمس (ctrlKey) يكبّر، والتمرير بإصبعين يحرّك اللوحة المكبّرة، والعجلة على اللوحة غير المكبّرة تكبّرها
     const onWheel = (e: WheelEvent) => {
       e.preventDefault();
+      if (!e.ctrlKey && viewRef.current.s > 1) {
+        const k = e.deltaMode === 1 ? 16 : 1;
+        pan(-e.deltaX * k, -e.deltaY * k);
+        return;
+      }
       const factor = Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0025));
       zoomAt(viewRef.current.s * factor, e.clientX, e.clientY);
     };
     el.addEventListener("wheel", onWheel, { passive: false });
     return () => el.removeEventListener("wheel", onWheel);
-  }, [open, zoomAt]);
+  }, [open, zoomAt, pan]);
 
   const onPointerDown = (e: React.PointerEvent) => {
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
@@ -121,7 +135,7 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
       const dy = e.clientY - g.last.y;
       g.moved += Math.abs(dx) + Math.abs(dy);
       g.last = { x: e.clientX, y: e.clientY };
-      if (viewRef.current.s > 1) setView((v) => ({ ...v, x: v.x + dx, y: v.y + dy }));
+      pan(dx, dy);
     }
   };
 
@@ -167,6 +181,7 @@ export function ArtZoom({ children, src, hiSrc, alt, title }: { children: ReactN
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
+              ref={imgRef}
               src={hiReady ? hiSrc : src}
               alt={alt}
               draggable={false}

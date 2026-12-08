@@ -53,12 +53,12 @@
 /* عارض التكبير داخل الصفحة */
 .art-lightbox {
   position: fixed; inset: 0; z-index: 1000; background: rgba(10, 9, 7, 0.94);
-  display: grid; grid-template-rows: 1fr auto; animation: art-lb-in 0.25s var(--ease);
+  display: grid; grid-template-rows: minmax(0, 1fr) auto; animation: art-lb-in 0.25s var(--ease);
 }
 @keyframes art-lb-in { from { opacity: 0; } }
 .art-lightbox-stage {
-  position: relative; overflow: hidden; touch-action: none; user-select: none;
-  display: grid; place-items: center; cursor: zoom-in; padding: 1.5rem;
+  position: relative; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  display: grid; place-items: center; cursor: zoom-in; padding: 1.5rem; min-height: 0; min-width: 0;
 }
 .art-lightbox-stage.zoomed { cursor: grab; }
 .art-lightbox-stage.zoomed.dragging { cursor: grabbing; }

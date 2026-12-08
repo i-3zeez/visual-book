@@ -71,6 +71,21 @@
 }
 .cmap-tip span { opacity: 0.8; font-size: 0.8rem; }
 @media (hover: none) { .cmap-tip { display: none; } }
+.cmap-svg[data-zoomed] { cursor: grab; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.cmap-svg[data-panning] { cursor: grabbing; }
+.cmap-svg[data-panning] .cmap-land, .cmap-svg[data-panning] .cmap-pin { pointer-events: none; }
+.cmap-zoom { position: absolute; inset-block-start: 0.8rem; inset-inline-start: 0.8rem; display: grid; gap: 0.4rem; }
+.cmap-zoom button {
+  position: relative; overflow: hidden; width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); background: var(--surface); color: var(--accent);
+  font-size: 1.4rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow);
+}
+.cmap-zoom button:disabled { opacity: 0.4; cursor: default; }
+.cmap-hint {
+  position: absolute; inset-block-start: 0.8rem; inset-inline-end: 0.8rem; margin: 0; max-width: 60%;
+  font-size: 0.8rem; padding: 0.2rem 0.7rem; border-radius: 999px; color: var(--muted, inherit);
+  background: color-mix(in srgb, var(--surface) 85%, transparent); pointer-events: none;
+}
 .cmap-reset { position: absolute; inset-block-end: 0.8rem; inset-inline-start: 0.8rem; min-height: 38px; padding: 0.3rem 1rem; font-size: 0.9rem; }
 
 .cmap-panel {

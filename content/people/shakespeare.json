@@ -119,6 +119,7 @@
     }
   ],
   "relations": [
+    {"to": "berlioz", "type": "inspired", "note": "كتب برليوز سمفونية «روميو وجولييت» وتزوّج الممثّلة الشكسبيرية هارييت سميثسون.", "source": {"name": "Wikipedia — Roméo et Juliette (Berlioz)", "url": "https://en.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Berlioz)"}},
     {"to": "mendelssohn", "type": "inspired", "note": "كتب مندلسون افتتاحية «حلم ليلة صيف» في السابعة عشرة ثم موسيقاها المسرحية كاملة.", "source": {"name": "Wikipedia — A Midsummer Night's Dream (Mendelssohn)", "url": "https://en.wikipedia.org/wiki/A_Midsummer_Night's_Dream_(Mendelssohn)"}},
     {
       "to": "verdi",

@@ -1,0 +1,100 @@
+{
+  "slug": "al-qasabgi",
+  "name": "محمد القصبجي",
+  "fullName": "محمد علي إبراهيم القصبجي",
+  "nameLatin": "Mohamed El Qasabgi",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "ملحّن",
+    "عازف عود"
+  ],
+  "country": "EG",
+  "era": "القرن العشرين",
+  "born": {
+    "year": 1892,
+    "date": "1892-04-15",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "died": {
+    "year": 1966,
+    "date": "1966-03-26",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "summary": "مجدّد اللحن المصري وعازف عود أم كلثوم الأول، صاحب «رقّ الحبيب».",
+  "bio": {
+    "early": [
+      "وُلد في القاهرة لأب ملحّن ومدرّس عود، ودرس في الأزهر ثم مدرسة المعلّمين، وعمل مدرّساً قبل أن يتفرّغ للموسيقى."
+    ],
+    "life": [
+      "لحّن لأم كلثوم منذ 1924 أغاني جديدة الطابع، أشهرها «إن كنت أسامح» و«رقّ الحبيب»، وأدخل المونولوج الغنائي الحديث.",
+      "لحّن لأسمهان «يا طيور»، وظلّ عازف العود في فرقة أم كلثوم حتى وفاته."
+    ],
+    "death": [
+      "توفي في القاهرة في مارس 1966."
+    ],
+    "distinction": [
+      "التجديد: المونولوج الغنائي الحديث.",
+      "العود: مدرسة في العزف.",
+      "الأثر: أستاذ جيل من الملحّنين."
+    ]
+  },
+  "works": [
+    {
+      "title": "إن كنت أسامح",
+      "year": 1928,
+      "kind": "لحن لأم كلثوم"
+    },
+    {
+      "title": "رقّ الحبيب",
+      "year": 1944,
+      "kind": "لحن لأم كلثوم"
+    },
+    {
+      "title": "يا طيور",
+      "kind": "لحن لأسمهان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1892,
+      "to": 1966,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "umm-kulthum",
+      "type": "collaborated",
+      "note": "لحّن القصبجي لأم كلثوم منذ 1924 وكان عازف العود في فرقتها حتى وفاته.",
+      "source": {
+        "name": "Wikipedia — Mohamed El Qasabgi",
+        "url": "https://en.wikipedia.org/wiki/Mohamed_El_Qasabgi"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Mohamed El Qasabgi"
+    },
+    {
+      "name": "Wikipedia — Mohamed El Qasabgi",
+      "url": "https://en.wikipedia.org/wiki/Mohamed_El_Qasabgi"
+    }
+  ]
+}

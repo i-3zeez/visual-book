@@ -1,0 +1,137 @@
+{
+  "slug": "tycho-brahe",
+  "name": "تيخو براهي",
+  "fullName": "تيخو براهي",
+  "nameLatin": "Tycho Brahe",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فلكي"
+  ],
+  "country": "DK",
+  "countries": [
+    "SE",
+    "CZ"
+  ],
+  "era": "النهضة",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1546,
+    "date": "1546-12-14",
+    "place": {
+      "name": "كنودستروب",
+      "country": "SE",
+      "lat": 55.97,
+      "lon": 13.1
+    }
+  },
+  "died": {
+    "year": 1601,
+    "date": "1601-10-24",
+    "place": {
+      "name": "براغ",
+      "country": "CZ",
+      "lat": 50.08,
+      "lon": 14.44
+    }
+  },
+  "summary": "أدقّ راصد للسماء قبل التلسكوب، بنى مرصد أورانيبورغ، وورث كبلر أرصاده فاستخرج منها قوانين الكواكب.",
+  "bio": {
+    "early": [
+      "وُلد لأسرة نبيلة دنماركية في كنودستروب، ودرس في كوبنهاغن ثم في جامعات ألمانيا، وشغف بالفلك بعد كسوف 1560."
+    ],
+    "life": [
+      "رصد سنة 1572 نجماً جديداً في ذات الكرسي وأثبت أنه أبعد من القمر، فهدم فكرة ثبات السماء.",
+      "منحه ملك الدنمارك جزيرة هفن فبنى فيها مرصدَي أورانيبورغ وستيرنبورغ، ورصد عشرين سنة بدقّة غير مسبوقة.",
+      "انتقل سنة 1599 إلى براغ رياضياً للإمبراطور رودولف الثاني، واستعان بكبلر سنة 1600."
+    ],
+    "death": [
+      "توفي في براغ في أكتوبر 1601، وأوصى كبلر بإتمام جداوله الرودولفية."
+    ],
+    "distinction": [
+      "الدقّة: أرصاد بالعين المجرّدة لم يسبقها شيء.",
+      "النجم الجديد: السماء تتغيّر.",
+      "الإرث: أساس قوانين كبلر."
+    ]
+  },
+  "works": [
+    {
+      "title": "في النجم الجديد",
+      "titleOriginal": "De Nova Stella",
+      "year": 1573,
+      "kind": "فلك"
+    },
+    {
+      "title": "أدوات الفلك المتجدّد",
+      "year": 1598,
+      "kind": "فلك"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كنودستروب",
+      "country": "SE",
+      "lat": 55.97,
+      "lon": 13.1,
+      "from": 1546,
+      "note": "مولده"
+    },
+    {
+      "name": "كوبنهاغن",
+      "country": "DK",
+      "lat": 55.68,
+      "lon": 12.57,
+      "note": "الدراسة"
+    },
+    {
+      "name": "جزيرة هفن",
+      "country": "SE",
+      "lat": 55.91,
+      "lon": 12.7,
+      "from": 1576,
+      "to": 1597,
+      "note": "مرصد أورانيبورغ"
+    },
+    {
+      "name": "براغ",
+      "country": "CZ",
+      "lat": 50.08,
+      "lon": 14.44,
+      "from": 1599,
+      "to": 1601,
+      "note": "رياضي الإمبراطور ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "kepler",
+      "type": "collaborated",
+      "note": "عمل كبلر مساعداً لتيخو في براغ سنة 1600، وورث أرصاده فاستخرج منها قوانين حركة الكواكب.",
+      "source": {
+        "name": "Wikipedia — Tycho Brahe",
+        "url": "https://en.wikipedia.org/wiki/Tycho_Brahe"
+      }
+    },
+    {
+      "to": "copernicus",
+      "type": "wrote-about",
+      "note": "ناقش تيخو نظام كوبرنيكوس وأُعجب بحساباته، لكنه اقترح نظاماً وسطاً خاصاً به.",
+      "source": {
+        "name": "Wikipedia — Tychonic system",
+        "url": "https://en.wikipedia.org/wiki/Tychonic_system"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Tycho Brahe"
+    },
+    {
+      "name": "Wikipedia — Tycho Brahe",
+      "url": "https://en.wikipedia.org/wiki/Tycho_Brahe"
+    }
+  ]
+}

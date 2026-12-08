@@ -1,0 +1,114 @@
+{
+  "slug": "hippocrates",
+  "name": "أبقراط",
+  "fullName": "أبقراط الكوسي",
+  "nameLatin": "Hippocrates",
+  "epithet": "أبو الطب",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "طبيب"
+  ],
+  "country": "GR",
+  "era": "العصر الكلاسيكي اليوناني",
+  "schools": [
+    "greek-philosophy"
+  ],
+  "born": {
+    "year": -460,
+    "approx": true,
+    "label": "نحو 460 ق.م",
+    "place": {
+      "name": "كوس",
+      "country": "GR",
+      "lat": 36.89,
+      "lon": 27.29
+    }
+  },
+  "died": {
+    "year": -370,
+    "approx": true,
+    "label": "نحو 370 ق.م",
+    "place": {
+      "name": "لاريسا",
+      "country": "GR",
+      "lat": 39.64,
+      "lon": 22.42
+    }
+  },
+  "summary": "أبو الطب، فصل الطب عن الخرافة وردّ المرض إلى أسباب طبيعية، وينسب إليه «القسَم» الطبي.",
+  "bio": {
+    "early": [
+      "وُلد في جزيرة كوس لأسرة أطباء، وتعلّم الطب على أبيه."
+    ],
+    "life": [
+      "علّم في مدرسة كوس الطبية وتنقّل في بلاد اليونان يمارس الطب ويعلّمه.",
+      "تُنسب إليه وإلى مدرسته «المجموعة الأبقراطية» في نحو ستين كتاباً، منها «الفصول» و«الأهوية والمياه والبلدان» و«القسَم»."
+    ],
+    "death": [
+      "تقول الروايات إنه توفي في لاريسا بتساليا شيخاً كبيراً."
+    ],
+    "distinction": [
+      "الملاحظة: وصف الأعراض وتطوّر المرض بدقّة.",
+      "الأخلاق: القسَم أصل أخلاقيات الطب.",
+      "الأثر: ترجمه حنين بن إسحاق وشرحه أطباء الإسلام."
+    ]
+  },
+  "works": [
+    {
+      "title": "الفصول",
+      "kind": "طب"
+    },
+    {
+      "title": "القسَم",
+      "kind": "أخلاقيات طبية"
+    },
+    {
+      "title": "الأهوية والمياه والبلدان",
+      "kind": "طب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كوس",
+      "country": "GR",
+      "lat": 36.89,
+      "lon": 27.29,
+      "note": "مولده ومدرسته"
+    },
+    {
+      "name": "أثينا",
+      "country": "GR",
+      "lat": 37.98,
+      "lon": 23.73
+    },
+    {
+      "name": "لاريسا",
+      "country": "GR",
+      "lat": 39.64,
+      "lon": 22.42,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "galen",
+      "type": "influenced",
+      "note": "عدّ جالينوس أبقراط إمام الطب وشرح كثيراً من كتبه.",
+      "source": {
+        "name": "Wikipedia — Galen",
+        "url": "https://en.wikipedia.org/wiki/Galen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Hippocrates"
+    },
+    {
+      "name": "Wikipedia — Hippocrates",
+      "url": "https://en.wikipedia.org/wiki/Hippocrates"
+    }
+  ]
+}

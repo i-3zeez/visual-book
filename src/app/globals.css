@@ -1380,3 +1380,12 @@ html, body { overflow-x: clip; }
 [data-theme="dark"] .back-step { background: color-mix(in srgb, var(--gold) 10%, var(--surface)); }
 [data-theme="dark"] .back-step strong { color: var(--gold-soft); }
 @media (prefers-reduced-motion: reduce) { .back-trail, .back-step, .back-step .back-arrow { animation: none; transition: none; } }
+
+/* عناوين صفحات الاستكشاف: ذهبي متوهّج كعنوان شبكة العلاقات */
+.atlas-hero h1, .otd .hero h1 {
+  background: linear-gradient(100deg, var(--accent) 20%, color-mix(in srgb, var(--accent) 55%, #fff3cf) 50%, var(--accent) 80%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: title-gold 6s ease-in-out infinite;
+}
+@keyframes title-gold { 50% { background-position: 100% 0; } }
+@media (prefers-reduced-motion: reduce) { .atlas-hero h1, .otd .hero h1 { animation: none; } }

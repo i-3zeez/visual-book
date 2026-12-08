@@ -298,12 +298,19 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw > .pp-chips { justify-content: center; margin: 1rem 0 1.2rem; }
 .nw-stage { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.2rem; align-items: start; }
 @media (max-width: 900px) { .nw-stage { grid-template-columns: 1fr; } }
-.nw-canvas { position: relative; min-width: 0; }
+.nw-canvas {
+  position: relative; min-width: 0; overflow: hidden; isolation: isolate;
+  border-radius: calc(var(--radius) * 1.4); border: 1px solid var(--line); box-shadow: var(--shadow);
+  background: radial-gradient(circle at center, color-mix(in srgb, var(--accent) 10%, var(--surface)), var(--surface) 75%);
+}
+/* خلفية الشبكة: خريطة العالم باهتة مع خطوط الطول والعرض */
+.nw-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; transition: transform 0.25s ease-out; }
+.nw-bg-land { color: color-mix(in srgb, var(--accent) 8%, transparent); }
+.nw-bg-grid line { stroke: color-mix(in srgb, var(--accent) 11%, transparent); stroke-width: 0.25; stroke-dasharray: 1.2 1.6; }
 .nw-svg {
+  position: relative; z-index: 1;
   touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none;
-  width: 100%; height: auto; aspect-ratio: 1; display: block; border-radius: calc(var(--radius) * 1.4);
-  background: radial-gradient(circle at center, color-mix(in srgb, var(--accent) 9%, var(--surface)), var(--surface) 70%);
-  border: 1px solid var(--line); box-shadow: var(--shadow);
+  width: 100%; height: auto; aspect-ratio: 1; display: block; background: none;
 }
 .nw-edge { fill: none; stroke: color-mix(in srgb, var(--accent) 38%, var(--line)); stroke-width: calc(1.3px * var(--k, 1)); opacity: 0.7; transition: opacity 0.25s, stroke 0.25s, stroke-width 0.25s; }
 .nw-edge[data-type="friend"], .nw-edge[data-type="met"], .nw-edge[data-type="collaborated"], .nw-edge[data-type="family"] { stroke-dasharray: calc(5px * var(--k, 1)) calc(5px * var(--k, 1)); }
@@ -401,13 +408,12 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-tools { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; justify-content: center; margin: 0 0 1rem; }
 .nw-search { flex: 0 1 22rem; font: inherit; padding: 0.55rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); transition: border-color .2s, box-shadow .2s; }
 .nw-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
-.nw-zoom { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--surface); }
-.nw-zoom button { position: relative; overflow: hidden; font: inherit; font-size: 1.2rem; width: 2.6rem; height: 2.4rem; border: 0; background: none; color: var(--accent); cursor: pointer; transition: background .2s, color .2s; }
-.nw-zoom button + button { border-inline-start: 1px solid var(--line); }
-.nw-zoom button:hover:not(:disabled) { background: var(--accent); color: var(--accent-ink); }
+.nw-zoom { position: absolute; z-index: 2; inset-block-start: 0.8rem; inset-inline-start: 0.8rem; display: grid; gap: 0.45rem; }
+.nw-zoom button { position: relative; overflow: hidden; font: inherit; font-size: 1.35rem; line-height: 1; width: 42px; height: 42px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); background: var(--surface); color: var(--accent); cursor: pointer; box-shadow: var(--shadow); transition: background .2s, color .2s, transform .2s; }
+.nw-zoom button:hover:not(:disabled) { background: var(--accent); color: var(--accent-ink); transform: scale(1.08); }
 .nw-zoom button:disabled { opacity: .35; cursor: default; }
 .nw-zoom button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255, 230, 160, .55) 50%, transparent 70%); background-size: 250% 100%; background-position: -100% 0; pointer-events: none; }
 .nw-zoom button:hover:not(:disabled)::after { background-position: 200% 0; transition: background-position .7s ease; }
-.nw-help { margin: 0.5rem 0 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
+.nw-help { position: absolute; z-index: 2; inset-block-end: 0.6rem; inset-inline: 0; pointer-events: none; margin: 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
 .pp-hall-more { margin-inline-start: auto; font-size: 0.92rem; color: var(--accent); border-bottom: 1px dotted currentColor; transition: color .2s, border-color .2s; }
 .pp-hall-more:hover { color: var(--ink); border-bottom-style: solid; }

@@ -21,7 +21,10 @@ export default async function AtlasPage() {
           <p className="atlas-kicker">استكشف</p>
           <h1>الأطلس الزمني الثقافي</h1>
           <p className="lead">هل تعلم أن بيتهوفن وغوته تقابلا، وأن دوستويفسكي وُلد في العام الذي مات فيه نابليون؟ اختر حقبة أو سنة أو مبدعاً، وانظر مَن كان يعاصر مَن، وما الذي كان يجري في العالم من حولهم.</p>
-          <Link href="/map" className="btn">الخريطة الثقافية</Link>
+          <div className="atlas-links">
+            <Link href="/map" className="btn">الخريطة الثقافية: أعلام كل بلد</Link>
+            <Link href="/network" className="btn">شبكة العلاقات: من أثّر في من؟</Link>
+          </div>
         </header>
         <TimeAtlas people={people} events={await getAtlasEvents()} eras={getEras()} countryNames={countryNames()} />
       </main>

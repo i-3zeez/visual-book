@@ -1,0 +1,116 @@
+{
+  "slug": "pythagoras",
+  "name": "فيثاغورس",
+  "fullName": "فيثاغورس الساموسي",
+  "nameLatin": "Pythagoras",
+  "fields": [
+    "philosophy",
+    "science"
+  ],
+  "roles": [
+    "فيلسوف",
+    "رياضي"
+  ],
+  "country": "GR",
+  "countries": [
+    "IT"
+  ],
+  "era": "العصر اليوناني القديم",
+  "schools": [
+    "greek-philosophy"
+  ],
+  "born": {
+    "year": -570,
+    "approx": true,
+    "label": "نحو 570 ق.م",
+    "place": {
+      "name": "ساموس",
+      "country": "GR",
+      "lat": 37.75,
+      "lon": 26.97
+    }
+  },
+  "died": {
+    "year": -495,
+    "approx": true,
+    "label": "نحو 495 ق.م",
+    "place": {
+      "name": "ميتابونتوم",
+      "country": "IT",
+      "lat": 40.39,
+      "lon": 16.82
+    }
+  },
+  "summary": "الفيلسوف الذي رأى العالم عدداً، تُنسب إليه المبرهنة الشهيرة واكتشاف النِّسب العددية في الأنغام.",
+  "bio": {
+    "early": [
+      "وُلد في جزيرة ساموس، ويُروى أنه رحل إلى مصر وبابل في طلب العلم."
+    ],
+    "life": [
+      "هاجر نحو 530 ق.م إلى كروتون في جنوب إيطاليا وأسّس جماعة تجمع الرياضيات والفلسفة ونظام العيش.",
+      "نسب إليه أتباعه مبرهنة المثلث القائم، واكتشاف أن الأبعاد الموسيقية المتآلفة نِسَبٌ عددية بسيطة."
+    ],
+    "death": [
+      "انتقل إلى ميتابونتوم بعد اضطرابات في كروتون وتوفي فيها."
+    ],
+    "distinction": [
+      "العدد: أصل الأشياء ونظامها.",
+      "الموسيقى: أول قانون رياضي للتناغم.",
+      "المدرسة: أثر طويل في أفلاطون ومن بعده."
+    ]
+  },
+  "works": [
+    {
+      "title": "مبرهنة فيثاغورس",
+      "kind": "رياضيات"
+    },
+    {
+      "title": "النِّسب الموسيقية",
+      "kind": "موسيقى ورياضيات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ساموس",
+      "country": "GR",
+      "lat": 37.75,
+      "lon": 26.97,
+      "note": "مولده"
+    },
+    {
+      "name": "كروتون",
+      "country": "IT",
+      "lat": 39.08,
+      "lon": 17.12,
+      "from": -530,
+      "note": "مدرسته"
+    },
+    {
+      "name": "ميتابونتوم",
+      "country": "IT",
+      "lat": 40.39,
+      "lon": 16.82,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "plato",
+      "type": "influenced",
+      "note": "تأثّر أفلاطون بالفيثاغوريين في الرياضيات ونظام الكون، ويظهر ذلك في محاورة «طيماوس».",
+      "source": {
+        "name": "Wikipedia — Pythagoreanism",
+        "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Pythagoras"
+    },
+    {
+      "name": "Wikipedia — Pythagoras",
+      "url": "https://en.wikipedia.org/wiki/Pythagoras"
+    }
+  ]
+}

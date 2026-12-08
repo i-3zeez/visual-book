@@ -1,0 +1,109 @@
+{
+  "slug": "leeuwenhoek",
+  "name": "ليفنهوك",
+  "fullName": "أنطوني فان ليفنهوك",
+  "nameLatin": "Antonie van Leeuwenhoek",
+  "epithet": "أبو علم الأحياء الدقيقة",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم",
+    "صانع عدسات"
+  ],
+  "country": "NL",
+  "era": "العصر الذهبي الهولندي",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1632,
+    "date": "1632-10-24",
+    "place": {
+      "name": "دلفت",
+      "country": "NL",
+      "lat": 52.01,
+      "lon": 4.36
+    }
+  },
+  "died": {
+    "year": 1723,
+    "date": "1723-08-26",
+    "place": {
+      "name": "دلفت",
+      "country": "NL",
+      "lat": 52.01,
+      "lon": 4.36
+    }
+  },
+  "summary": "تاجر أقمشة صنع مجاهر بيده فكان أول من رأى البكتيريا وخلايا الدم.",
+  "bio": {
+    "early": [
+      "وُلد في دلفت لصانع سلال، وعمل في متجر أقمشة في أمستردام ثم فتح متجره في دلفت."
+    ],
+    "life": [
+      "تعلّم صقل العدسات ليفحص جودة الأقمشة، فصنع مئات المجاهر الصغيرة بتكبير يزيد على مئتي مرة.",
+      "رأى سنة 1676 كائنات دقيقة في قطرة الماء سمّاها «الحُييوينات»، وكتب أكثر من 500 رسالة إلى الجمعية الملكية في لندن التي انتخبته عضواً سنة 1680.",
+      "زاره قيصر روسيا بطرس الأكبر سنة 1698 ليرى مجاهره."
+    ],
+    "death": [
+      "عاش حتى التسعين، وتوفي في دلفت سنة 1723."
+    ],
+    "distinction": [
+      "الرؤية: عالم خفيّ في قطرة ماء.",
+      "الصنعة: عدسات لم يُعرف سرّها.",
+      "الهواية: علم بلا جامعة."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسائل إلى الجمعية الملكية",
+      "kind": "رسائل علمية"
+    },
+    {
+      "title": "اكتشاف الكائنات الدقيقة",
+      "year": 1676,
+      "kind": "أحياء"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دلفت",
+      "country": "NL",
+      "lat": 52.01,
+      "lon": 4.36,
+      "from": 1632,
+      "to": 1723,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "أمستردام",
+      "country": "NL",
+      "lat": 52.37,
+      "lon": 4.9,
+      "from": 1648,
+      "to": 1654,
+      "note": "تعلّم التجارة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "vermeer",
+      "type": "met",
+      "note": "عُيّن ليفنهوك سنة 1676 قيّماً على تركة فيرمير بعد وفاته، وقد وُلدا في دلفت في الشهر نفسه.",
+      "source": {
+        "name": "Wikipedia — Antonie van Leeuwenhoek",
+        "url": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Antonie van Leeuwenhoek"
+    },
+    {
+      "name": "Wikipedia — Antonie van Leeuwenhoek",
+      "url": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+    }
+  ]
+}

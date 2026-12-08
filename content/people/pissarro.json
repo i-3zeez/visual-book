@@ -1,0 +1,144 @@
+{
+  "slug": "pissarro",
+  "name": "بيسارو",
+  "fullName": "كامي بيسارو",
+  "nameLatin": "Camille Pissarro",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "VI",
+    "GB"
+  ],
+  "era": "الانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1830,
+    "date": "1830-07-10",
+    "place": {
+      "name": "سانت توماس",
+      "country": "VI",
+      "lat": 18.34,
+      "lon": -64.93
+    }
+  },
+  "died": {
+    "year": 1903,
+    "date": "1903-11-13",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "أبو الانطباعيين وأستاذهم، الوحيد الذي شارك في معارضهم الثمانية كلها.",
+  "bio": {
+    "early": [
+      "وُلد في جزيرة سانت توماس بالكاريبي لتاجر فرنسي، ودرس في باريس، ثم عاد إلى الجزيرة قبل أن يقرّر أن يكون رسّاماً."
+    ],
+    "life": [
+      "استقرّ في فرنسا سنة 1855، ورسم الريف في بونتواز، ولجأ إلى لندن مع مونيه في حرب 1870.",
+      "شارك في معارض الانطباعيين الثمانية (1874–1886)، وكان معلّماً كريماً لسيزان وغوغان.",
+      "رسم في سنواته الأخيرة سلاسل لشوارع باريس، منها «بولفار مونمارتر» سنة 1897."
+    ],
+    "death": [
+      "توفي في باريس سنة 1903."
+    ],
+    "distinction": [
+      "الريف: الفلاحون والحقول بنور النهار.",
+      "الأستاذية: أبٌ لجيل من الرسّامين.",
+      "المدينة: شوارع باريس من النوافذ."
+    ]
+  },
+  "works": [
+    {
+      "title": "الأسطح الحمراء",
+      "year": 1877,
+      "kind": "لوحة"
+    },
+    {
+      "title": "بولفار مونمارتر",
+      "year": 1897,
+      "kind": "سلسلة لوحات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سانت توماس",
+      "country": "VI",
+      "lat": 18.34,
+      "lon": -64.93,
+      "from": 1830,
+      "note": "مولده"
+    },
+    {
+      "name": "بونتواز",
+      "country": "FR",
+      "lat": 49.05,
+      "lon": 2.1,
+      "from": 1866,
+      "to": 1883
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1870,
+      "to": 1871,
+      "note": "لجوء حرب 1870"
+    },
+    {
+      "name": "إراني",
+      "country": "FR",
+      "lat": 49.32,
+      "lon": 1.78,
+      "from": 1884,
+      "to": 1903
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "to": 1903,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "cezanne",
+      "type": "taught",
+      "note": "رسم سيزان إلى جانب بيسارو في بونتواز في السبعينيات فتعلّم منه الرسم في الهواء الطلق.",
+      "source": {
+        "name": "Wikipedia — Camille Pissarro",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "to": "monet",
+      "type": "friend",
+      "note": "لجأ بيسارو ومونيه معاً إلى لندن في حرب 1870 ودرسا هناك لوحات تيرنر.",
+      "source": {
+        "name": "Wikipedia — Camille Pissarro",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Camille Pissarro"
+    },
+    {
+      "name": "Wikipedia — Camille Pissarro",
+      "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+    }
+  ]
+}

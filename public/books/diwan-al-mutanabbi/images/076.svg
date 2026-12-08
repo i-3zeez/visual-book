@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#190d0b"/><stop offset="1" stop-color="#2d1b14"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f2c46b" stop-opacity=".5"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lampglow"><stop offset="0" stop-color="#f2c46b" stop-opacity=".55"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="799"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .12 0"/></filter>
+</defs>
+<rect width="1500" height="1000" fill="url(#sky)"/>
+<circle cx="750" cy="560" r="520" fill="url(#lampglow)" opacity=".5"/><path d="M0,0 L300,0 L300,1000 L272,1000 L272,520 Q272,260 150,190 Q28,260 28,520 L28,1000 L0,1000 Z" fill="#070504"/><path d="M300,0 L600,0 L600,1000 L572,1000 L572,520 Q572,260 450,190 Q328,260 328,520 L328,1000 L300,1000 Z" fill="#070504"/><path d="M600,0 L900,0 L900,1000 L872,1000 L872,520 Q872,260 750,190 Q628,260 628,520 L628,1000 L600,1000 Z" fill="#070504"/><path d="M900,0 L1200,0 L1200,1000 L1172,1000 L1172,520 Q1172,260 1050,190 Q928,260 928,520 L928,1000 L900,1000 Z" fill="#070504"/><path d="M1200,0 L1500,0 L1500,1000 L1472,1000 L1472,520 Q1472,260 1350,190 Q1228,260 1228,520 L1228,1000 L1200,1000 Z" fill="#070504"/><rect x="0" y="860" width="1500" height="140" fill="#321c13"/><path d="M640,860 L640,640 Q750,560 860,640 L860,860 Z" fill="#603824"/><circle cx="300" cy="420" r="140" fill="url(#lampglow)"/><path d="M284,434 Q300,390 316,434 Z" fill="#f2c46b"/><rect x="274" y="434" width="52" height="10" fill="#2a1a10"/><circle cx="1200" cy="420" r="140" fill="url(#lampglow)"/><path d="M1184,434 Q1200,390 1216,434 Z" fill="#f2c46b"/><rect x="1174" y="434" width="52" height="10" fill="#2a1a10"/>
+<rect width="1500" height="1000" filter="url(#grain)"/>
+<rect width="1500" height="1000" fill="url(#vig)"/>
+</svg>

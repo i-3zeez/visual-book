@@ -8,16 +8,16 @@
 .mag-cover {
   position: relative; isolation: isolate; overflow: hidden; display: block;
   aspect-ratio: 3 / 4; border-radius: 6px;
-  background: var(--ink-deep, #1c1712); color: #f4ecdb;
-  box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 60%, transparent), 0 30px 60px -28px rgba(28, 23, 18, 0.65);
+  background: var(--ink-deep, #111827); color: #f4ecdb;
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 60%, transparent), 0 30px 60px -28px rgba(17, 24, 39, 0.65);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 .mag-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
 .mag-cover::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(to bottom, rgba(18, 14, 10, 0.82) 0%, rgba(18, 14, 10, 0.15) 26%, transparent 45%),
-    linear-gradient(to top, rgba(18, 14, 10, 0.92) 0%, rgba(18, 14, 10, 0.55) 30%, transparent 55%);
+    linear-gradient(to bottom, rgba(9, 14, 27, 0.82) 0%, rgba(9, 14, 27, 0.15) 26%, transparent 45%),
+    linear-gradient(to top, rgba(9, 14, 27, 0.92) 0%, rgba(9, 14, 27, 0.55) 30%, transparent 55%);
 }
 /* إطار ذهبي رفيع داخل الغلاف */
 .mag-cover::after {
@@ -74,7 +74,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .mag-book:hover .mag-cover, .mag-book:focus-visible .mag-cover {
     transform: rotateY(74deg) translateZ(1px);
-    box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent), -10px 24px 40px -20px rgba(28, 23, 18, 0.6);
+    box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent), -10px 24px 40px -20px rgba(17, 24, 39, 0.6);
   }
   .mag-book:hover .mag-leaf, .mag-book:focus-visible .mag-leaf {
     transform: rotateY(calc(var(--i) * 1.2deg));
@@ -169,7 +169,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-toc-text { position: relative; display: flex; flex-direction: column; gap: 0.3rem; padding: 1.1rem 1.3rem 1.3rem; }
 .mag-toc-num {
   position: absolute; top: -1.6rem; left: 1.1rem; width: 3rem; height: 3rem; display: grid; place-items: center;
-  font-family: var(--font-display); font-size: 1.5rem; color: var(--ink-deep, #1c1712);
+  font-family: var(--font-display); font-size: 1.5rem; color: var(--ink-deep, #111827);
   background: var(--gold, var(--accent)); border-radius: 50%; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5);
 }
 .mag-toc-title { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.4; color: var(--ink); }

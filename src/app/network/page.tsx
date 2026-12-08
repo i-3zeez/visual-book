@@ -4,6 +4,7 @@ import { NetworkGraph, type NetNode } from "@/components/people/NetworkGraph";
 import { getAllPeople, getAllRelations, lifeSpan, type PersonField } from "@/lib/people";
 import { layoutNetwork } from "@/lib/network-layout";
 import { arabicNumber } from "@/lib/text";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "شبكة العلاقات الثقافية",

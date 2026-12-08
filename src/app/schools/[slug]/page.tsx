@@ -7,6 +7,7 @@ import { ArtGallery } from "@/components/Art";
 import { getAllArtworks } from "@/lib/art";
 import { FIELD_LABELS, getSchool, getSchoolMembers, getSchoolSlugs } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;

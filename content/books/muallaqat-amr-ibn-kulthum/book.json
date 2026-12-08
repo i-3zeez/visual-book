@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-amr-ibn-kulthum",
-  "title": "معلّقة عمرو بن كلثوم",
+  "title": "معلّقة عمرو ابن كلثوم",
   "subtitle": "ألا هبي بصحنك فاصبحينا",
-  "author": "عمرو بن كلثوم التغلبي",
+  "author": "عمرو ابن كلثوم التغلبي",
   "authorDates": "ت. نحو 584م",
   "language": "ar",
   "era": "العصر الجاهلي، الجزيرة الفراتية",
   "year": 570,
   "category": "معلّقات",
-  "description": "معلّقة الفخر والإباء: سيّد تغلب يخاطب الملك عمرو بن هند بعد أن قتله انتقاماً لأمّه، ويعدّد أمجاد قومه في الحرب والجوار والحِلم. قصيدة حفظها التغلبيون صغاراً وكباراً حتى قيل: ألهى بني تغلب عن كل مكرمة قصيدة قالها عمرو بن كلثوم.",
+  "description": "معلّقة الفخر والإباء: سيّد تغلب يخاطب الملك عمرو ابن هند بعد أن قتله انتقاماً لأمّه، ويعدّد أمجاد قومه في الحرب والجوار والحِلم. قصيدة حفظها التغلبيون صغاراً وكباراً حتى قيل: ألهى بني تغلب عن كل مكرمة قصيدة قالها عمرو ابن كلثوم.",
   "longDescription": [
     "القصيدة كاملة في 103 بيتاً على البحر الوافر، موزّعة على 10 لوحات بحسب أغراضها: صبوح الفجر، قفي قبل التفرق، أبا هند فلا تعجل علينا، الطعان، حمى الحيّ، ألا لا يجهلن أحد علينا، ميراث المجد، الدروع والخيل، الظعائن خلف الصفوف، ملأنا البر.",
     "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
   ],
   "cover": {
     "src": "/books/muallaqat-amr-ibn-kulthum/cover.svg",
-    "alt": "غلاف معلّقة عمرو بن كلثوم بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة عمرو ابن كلثوم بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#9a3b2e",
@@ -106,12 +106,12 @@
     "promptPrefix": "Epic Arabic manuscript painting reinterpreted as an oil painting, pre-Islamic Euphrates region, crimson, copper and gold palette, banners, horses and mail armor, gold-leaf accents, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعمرو بن كلثوم في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعمرو ابن كلثوم في كل ظهور."
   },
   "characters": [
     {
       "id": "amr",
-      "name": "عمرو بن كلثوم",
+      "name": "عمرو ابن كلثوم",
       "role": "الشاعر",
       "visual": "Proud tribal chief in his thirties, black beard, crimson cloak over mail armor, gold-hilted sword, commanding gaze"
     }

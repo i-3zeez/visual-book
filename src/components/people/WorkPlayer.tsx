@@ -146,7 +146,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
         />
       </span>
       {creditHref
-        ? <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز ↗" : credit}</a>
+        ? <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز" : credit}</a>
         : <span className="pp-player-credit">{failed ? "تعذّر التشغيل" : credit}</span>}
       {intro && <audio ref={introRef} preload="none" src={intro} data-work-audio />}
       <audio ref={ref} preload="none" data-work-audio onError={() => setFailed(true)}>

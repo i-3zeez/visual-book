@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "slug": "muallaqat-abid",
-  "title": "معلّقة عبيد بن الأبرص",
+  "title": "معلّقة عبيد ابن الأبرص",
   "subtitle": "أقفر من أهله ملحوب",
-  "author": "عبيد بن الأبرص الأسدي",
+  "author": "عبيد ابن الأبرص الأسدي",
   "authorDates": "ت. نحو 554م",
   "language": "ar",
   "era": "العصر الجاهلي، نجد",
@@ -16,7 +16,7 @@
   ],
   "cover": {
     "src": "/books/muallaqat-abid/cover.svg",
-    "alt": "غلاف معلّقة عبيد بن الأبرص بإطار زخرفي ذهبي",
+    "alt": "غلاف معلّقة عبيد ابن الأبرص بإطار زخرفي ذهبي",
     "overlayTitle": true
   },
   "accentColor": "#6a6a4a",
@@ -39,7 +39,7 @@
   },
   "rights": {
     "authorDeathYear": 554,
-    "authorDeathNote": "نحو 554م، قتله المنذر بن ماء السماء في يوم بؤسه (تقريبي)",
+    "authorDeathNote": "نحو 554م، قتله المنذر ابن ماء السماء في يوم بؤسه (تقريبي)",
     "firstPublicationYear": 550,
     "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
     "termBasis": "death",
@@ -103,12 +103,12 @@
     "promptPrefix": "Arabic manuscript painting with muted watercolor treatment, ancient Najd, olive, ash and pale gold palette, empty ruins, wide skies and birds of prey, thin geometric border, no text, 3:2 landscape",
     "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
     "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعبيد بن الأبرص في كل ظهور."
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـعبيد ابن الأبرص في كل ظهور."
   },
   "characters": [
     {
       "id": "abid",
-      "name": "عبيد بن الأبرص",
+      "name": "عبيد ابن الأبرص",
       "role": "الشاعر",
       "visual": "Old Bedouin poet with a white beard and weathered face, olive cloak, leaning on a staff, gentle sad eyes"
     }

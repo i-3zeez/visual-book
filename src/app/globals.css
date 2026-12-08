@@ -66,14 +66,15 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+/* حجم الخط الأساس: 17px بدل 16 (درجة أكبر في كل مكان، وتتبعه كل مقاسات rem) */
+html { -webkit-text-size-adjust: 100%; font-size: 106.25%; scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100dvh;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -201,7 +202,17 @@ button { font: inherit; color: inherit; }
 .book-hero .lead { font-size: 1.2rem; line-height: 2; color: var(--ink-soft); }
 .stats { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; color: var(--muted); margin: 1.4rem 0; font-size: 0.95rem; }
 .stats strong { color: var(--ink); font-weight: 700; }
-.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; margin-top: 1.6rem; }
+/* روابط سريعة بجانب «ابدأ القراءة» إلى أقسام الصفحة */
+.book-jumps { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin-inline-start: 0.6rem; }
+.book-jumps a {
+  color: var(--ink-soft); font-size: 1rem; padding: 0.2rem 0;
+  background: linear-gradient(var(--gold, var(--accent)), var(--gold, var(--accent))) 100% 100% / 0 1px no-repeat;
+  transition: background-size 0.35s var(--ease), color 0.25s var(--ease);
+}
+.book-jumps a::before { content: "✦ "; font-size: 0.65em; color: var(--gold, var(--accent)); }
+.book-jumps a:is(:hover, :focus-visible) { color: var(--accent); background-size: 100% 1px; }
+#toc, #cast, #reviews { scroll-margin-top: calc(var(--header-h) + 1rem); }
 
 .section { padding: 2rem 0; border-top: 1px solid var(--line); }
 .section h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.7rem; margin: 0 0 1.2rem; color: var(--accent); }
@@ -1320,12 +1331,10 @@ html, body { overflow-x: clip; }
   background: linear-gradient(var(--gold, #c9a45c), var(--gold, #c9a45c)) 100% 100% / 0 1px no-repeat;
   transition: background-size 0.35s var(--ease), color 0.25s var(--ease), text-shadow 0.25s var(--ease);
 }
-.mood-listen-by::after { content: "←"; position: absolute; inset-inline-end: -1.1em; font-weight: 400; opacity: 0; transition: opacity 0.25s var(--ease); }
 .mood-listen-by:is(:hover, :focus-visible) {
   color: #fff3d6; background-size: 100% 1px;
   text-shadow: 0 0 12px color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent);
 }
-.mood-listen-by:is(:hover, :focus-visible)::after { opacity: 1; }
 .mood-listen-note {
   flex: none; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center;
   font-size: 1.5rem; color: var(--gold, #c9a45c);
@@ -1383,3 +1392,18 @@ main :is(.pp-intro h1, .atlas-hero h1, .otd .hero h1) {
   text-shadow: none;
   filter: drop-shadow(0 0 12px color-mix(in srgb, var(--title-glow) 40%, transparent));
 }
+
+/* ——— الروابط الخارجية (تفتح في لسان جديد): سهم ↖ علامةً على الخروج، وتبيضّ عند المرور ———
+   تُلتقط تلقائياً بـ target=_blank + href يبدأ بـ http، فأي رابط خارجي يُضاف لاحقاً يأخذها.
+   روابط الصور مستثناة. */
+html a[target="_blank"][href^="http"]:not(:has(img)) { transition: color 0.2s var(--ease), border-color 0.2s var(--ease); }
+html a[target="_blank"][href^="http"]:not(:has(img))::after {
+  content: "↖"; display: inline-block; margin-inline-start: 0.25em; font-size: 0.8em; line-height: 1;
+  font-family: system-ui, sans-serif; unicode-bidi: isolate; text-decoration: none;
+  transition: transform 0.2s var(--ease);
+}
+html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: #fff; border-bottom-color: currentColor; }
+html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible)::after { transform: translate(-2px, -2px); }
+/* على السمات الفاتحة لا يُرى الأبيض، فيأخذ لون الحبر الأغمق */
+html:is([data-theme="light"], [data-theme="sepia"]) a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: var(--ink); }
+html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #fff; }

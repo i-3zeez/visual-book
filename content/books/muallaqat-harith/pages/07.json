@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 7,
+  "chapter": "الأبيات 58–64",
+  "form": "verse",
+  "text": "وفككنا غل امرئ القيس عنه\nبعدما طال حبسه والعناء\n\nومع الجون جون آل بني الأو\nس عنود كأنها دفواء\n\nما جزعنا تحت العجاجة إذ ول\nوا شلالا وإذ تلظى الصلاء\n\nوأقدناه رب غسان بالمن\nذر كرها إذ لا تكال الدماء\n\nوأتيناهم بتسعة أملا\nك كرام أسلابهم أغلاء\n\nوولدنا عمرو بن أم أناس\nمن قريب لما أتانا الحباء\n\nمثلها تخرج النصيحة للقو\nم فلاة من دونها أفلاء",
+  "scene": {
+    "title": "فككنا غلّ امرئ القيس",
+    "description": "فكّوا غلّ امرئ القيس بعد طول حبسه، وأقادوا ربّ غسّان، وولدوا عمرو بن أمّ أناس.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "palace",
+    "mood": "وفاء"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/07.svg",
+    "alt": "فكّوا غلّ امرئ القيس بعد طول حبسه، وأقادوا ربّ غسّان، وولدوا عمرو بن أمّ أناس.",
+    "status": "placeholder",
+    "prompt": "A royal prisoner's chains being struck off in a palace courtyard, guards stepping aside, golden light through arches",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

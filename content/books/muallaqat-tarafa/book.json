@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-tarafa",
+  "title": "معلّقة طرفة بن العبد",
+  "subtitle": "لخولة أطلال ببرقة ثهمد",
+  "author": "طرفة بن العبد البكري",
+  "authorDates": "ت. نحو 564م",
+  "language": "ar",
+  "era": "العصر الجاهلي، البحرين وشرق الجزيرة",
+  "year": 560,
+  "category": "معلّقات",
+  "description": "معلّقة الشاب الذي مات في السادسة والعشرين: يقف على أطلال خولة، ويصف ناقته في أطول وصف للناقة في الشعر العربي، ثم يتأمّل الموت والقبور، ويعاتب ابن عمّه، ويختم بأشهر بيت في الحكمة: «ستبدي لك الأيام ما كنت جاهلاً».",
+  "longDescription": [
+    "القصيدة كاملة في 103 بيتاً على البحر الطويل، موزّعة على 10 لوحات بحسب أغراضها: الأطلال وحدوج المالكية، الغزال الأحوى، الناقة الماضية، عين الناقة وقلبها، من فتى؟، اللائم والموت، قبر البخيل وقبر الغويّ، ظلم ذوي القربى، السيف والكرم، الوصية: ستبدي لك الأيام.",
+    "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-tarafa/cover.svg",
+    "alt": "غلاف معلّقة طرفة بن العبد بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#7a5a8c",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "الحكمة",
+    "البحر الطويل"
+  ],
+  "moods": [
+    "contemplation"
+  ],
+  "source": {
+    "name": "شرح المعلّقات السبع للزوزني (ت 486هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0500AH/blob/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+    "retrieved": "2026-12-08",
+    "sha256": "5405086e3448b49ccfe2f8d73479a5ef7bad7ac20bc3656f0ba224ae06469329",
+    "license": "الشعر الجاهلي ورواية الزوزني في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+    "fidelityNote": "أُخذت الأبيات وحدها من شرح الزوزني (103 بيتاً) وتُرك الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي. البيتان 21 («كأن كناسي ضالة يكنفانها») و22 («لها مرفقان أفتلان») ساقطان من نسخة الشاملة، وقد كُرّرت مكانهما الأبيات 23–25، فحُذف التكرار وأُخذ البيتان من نسخة ويكي مصدر المستخرجة في مستودع pierre-warnier/shannon-entropy، مع حذف ما فيهما من تنوين وحركات قليلة («ضالةٍ» → «ضالة») لتوحيدهما مع بقية النص غير المشكول، وحذف مسافة زائدة في «و أطر». القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات."
+  },
+  "rights": {
+    "authorDeathYear": 564,
+    "authorDeathNote": "نحو 564م، قُتل شاباً في البحرين بأمر عمرو بن هند (تقريبي)",
+    "firstPublicationYear": 560,
+    "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "الزوزني (ت 486هـ)، رواية الأبيات وشرحها",
+        "rightsStatus": "public-domain",
+        "deathYear": 1093,
+        "note": "أُخذت روايته للأبيات دون الشرح."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ورواية الزوزني ملك عام. النسخة الرقمية من الشاملة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0500AH/tree/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات العربية بمعالجة زيتية: صحراء البحرين وساحل الخليج، ألوان البنفسجي الغروبي والرمل والذهب. مشاهد الموت والقبور رمزية هادئة.",
+    "promptPrefix": "Arabic manuscript painting reinterpreted as an oil painting, pre-Islamic eastern Arabia near the Gulf coast, violet dusk, sand and gold palette, gold-leaf accents, thin geometric border, contemplative tone, no text, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـطرفة بن العبد في كل ظهور."
+  },
+  "characters": [
+    {
+      "id": "tarafa",
+      "name": "طرفة بن العبد",
+      "role": "الشاعر",
+      "visual": "Young Bedouin poet about twenty-five, short black beard, intense eyes, dark red cloak over white tunic, black head-wrap"
+    }
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذه القصيدة."
+  }
+}

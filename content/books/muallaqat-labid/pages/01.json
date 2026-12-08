@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 1,
+  "chapter": "الأبيات 1–9",
+  "form": "verse",
+  "text": "عفت الديار محلها فمقامها\nبمنى تأبد غولها فرجامها\n\nفمدافع الريان عرى رسمها\nخلقا كما ضمن الوحي سلامها\n\nدمن تجرم بعد عهد أنيسها\nحجج خلون حلالها وحرامها\n\nرزقت مرابيع النجوم وصابها\nودق الرواعد جودها فرهامها\n\nمن كل سارية وغاد مدجن\nوعشية متجاوب إرزامها\n\nفعلا فروع الأيهقان وأطفلت\nبالجلهتين ظباؤها ونعامها\n\nوالعين ساكنة على أطلائها\nعوذا تأجل بالفضاء بهامها\n\nوجلا السيول عن الطلول كأنها\nزبر تجد متونها أقلامها\n\nأو رجع واشمة أسف نئورها\nكففا تعرض فوقهن وشامها",
+  "scene": {
+    "title": "عفت الديار",
+    "description": "ديار منى قد عفت، وغسلتها أمطار الربيع حتى عادت كأنها كتاب تجدّد السيول متونه، والظباء والنعام ترعى حيث كان الحيّ.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "ruins",
+    "mood": "حنين، مطر"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/01.svg",
+    "alt": "ديار منى قد عفت، وغسلتها أمطار الربيع حتى عادت كأنها كتاب تجدّد السيول متونه، والظباء والنعام ترعى حيث كان الحيّ.",
+    "status": "placeholder",
+    "prompt": "Rain-washed ruins of an old encampment in a green spring valley, gazelles and ostriches grazing among faint traces, low grey clouds and silver rain",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

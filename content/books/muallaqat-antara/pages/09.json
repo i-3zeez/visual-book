@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 9,
+  "chapter": "الأبيات 71–75",
+  "form": "verse",
+  "text": "والخيل تقتحم الخبار عوابسا\nمن بين شيظمة وأجرد شيظم\n\nذلل ركابي حيث شئت مشايعي\nلبتي وأحفزه بأمر مبرم\n\nولقد خشيت بأن أموت ولم تدر\nللحرب دائرة على ابني ضمضم\n\nالشاتمي عرضي ولم أشتمهما\nوالناذرين إذا لم القهما دمي\n\nإن يفعلا فلقد تركت أباهما\nجزر السباع وكل نسر قشعم",
+  "scene": {
+    "title": "الخيل العوابس",
+    "description": "والخيل تقتحم الخبار عوابساً، وركابه ذلل حيث شاء، وقد خشي أن يموت ولم تدر الحرب دائرتها على ابني ضمضم.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "desert",
+    "mood": "ختام، ثقة"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/09.svg",
+    "alt": "والخيل تقتحم الخبار عوابساً، وركابه ذلل حيث شاء، وقد خشي أن يموت ولم تدر الحرب دائرتها على ابني ضمضم.",
+    "status": "placeholder",
+    "prompt": "Stern-faced horses crossing rough ground in a dust cloud, the knight riding at their head toward the horizon, red-gold sky",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 2,
+  "chapter": "الأبيات 7–12",
+  "form": "verse",
+  "text": "علقتها عرضا وأقتل قومها\nزعما لعمر أبيك ليس بمزعم\n\nولقد نزلت فلا تظني غيره\nمني بمنزلة المحب المكرم\n\nكيف المزار وقد تربع أهلها\nبعنيزتين وأهلنا بالغيلم\n\nإن كنت أزمعت الفراق فإنما\nزمت ركابكم بليل مظلم\n\nما راعني إلا حمولة أهلها\nوسط الديار تسف حب الخمخم\n\nفيها اثنتان وأربعون حلوبة\nسودا كخافية الغراب الأسحم",
+  "scene": {
+    "title": "علقتها عرضاً",
+    "description": "أحبّها عرضاً وهو يقاتل قومها، ثم راعه رحيل أهلها: اثنتان وأربعون حلوبة سوداً كخوافي الغراب.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "desert",
+    "mood": "حب، رحيل"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/02.svg",
+    "alt": "أحبّها عرضاً وهو يقاتل قومها، ثم راعه رحيل أهلها: اثنتان وأربعون حلوبة سوداً كخوافي الغراب.",
+    "status": "placeholder",
+    "prompt": "A departing camp at dawn, forty-two dark she-camels like raven feathers being led away, the knight watching from his horse on a ridge",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

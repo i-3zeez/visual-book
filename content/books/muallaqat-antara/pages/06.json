@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 6,
+  "chapter": "الأبيات 41–50",
+  "form": "verse",
+  "text": "وحليل غانية تركت مجدلا\nتمكو فريصته كشدق الأعلم\n\nسبقت يداي له بعاجل طعنة\nورشاش نافذة كلون العندم\n\nهلا سألت الخيل يابنة مالك\nإن كنت جاهلة بما لم تعلمي\n\nإذ لا أزال على رحالة سابح\nنهد تعاوره الكماة مكلم\n\nطورا يجرد للطعان وتارة\nيأوي إلى حصد القسي عرمرم\n\nيخبرك من شهد الوقيعة أنني\nأغشى الوغى وأعف عند المغنم\n\nومدجج كره الكماة نزاله\nلا ممعن هربا ولا مستسلم\n\nجادت له كفي بعاجل طعنة\nبمثقف صدق الكعوب مقوم\n\nفشككت بالرمح الأصم ثيابه\nليس الكريم على القنا بمحرم\n\nفتركته جزر السباع ينشنه\nيقضمن حسن بنانه والمعصم",
+  "scene": {
+    "title": "هلّا سألت الخيل",
+    "description": "هلّا سألت الخيل يا ابنة مالك؟ يخبرك من شهد الوقيعة أنه يغشى الوغى ويعفّ عند المغنم.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "storm",
+    "mood": "فروسية"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/06.svg",
+    "alt": "هلّا سألت الخيل يا ابنة مالك؟ يخبرك من شهد الوقيعة أنه يغشى الوغى ويعفّ عند المغنم.",
+    "status": "placeholder",
+    "prompt": "A black stallion and its dark-skinned rider charging through a symbolic storm of dust and spears, then turning away from piled spoils; noble restraint",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-amr-ibn-kulthum",
+  "number": 1,
+  "chapter": "الأبيات 1–8",
+  "form": "verse",
+  "text": "ألا هبي بصحنك فاصبحينا\nولا تبقي خمور الأندرينا\n\nمشعشعة كأن الحص فيها\nإذا ما الماء خالطها سخينا\n\nتجور بذي اللبانة عن هواه\nإذا ما ذاقها حتى يلينا\n\nترى اللحز الشحيح إذا أمرت\nعليه لماله فيها مهينا\n\nصبنت الكأس عنا أم عمرو\nوكان الكأس مجراها اليمينا\n\nوما شر الثلاثة أم عمرو\nبصاحبك الذي لا تصبحينا\n\nوكأس قد شربت ببعلبك\nوأخرى في دمشق وقاصرينا\n\nوإنا سوف تدركنا المنايا\nمقدرة لنا ومقدرينا",
+  "scene": {
+    "title": "صبوح الفجر",
+    "description": "يفتتح الشاعر بمجلس صبوح على عادة الجاهليين، ثم يذكّر بأن المنايا ستدركنا مقدّرة لنا ومقدّرين لها.",
+    "characters": [
+      "amr"
+    ],
+    "setting": "dawn",
+    "mood": "صحو، بداية"
+  },
+  "image": {
+    "src": "/books/muallaqat-amr-ibn-kulthum/images/01.svg",
+    "alt": "يفتتح الشاعر بمجلس صبوح على عادة الجاهليين، ثم يذكّر بأن المنايا ستدركنا مقدّرة لنا ومقدّرين لها.",
+    "status": "placeholder",
+    "prompt": "Dawn in a desert camp, copper cups on a woven rug catching first light, men rising from sleep, the sky turning rose and gold",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

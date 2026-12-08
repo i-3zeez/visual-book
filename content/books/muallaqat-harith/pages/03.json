@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 3,
+  "chapter": "الأبيات 15–23",
+  "form": "verse",
+  "text": "وأتانا من الحوادث والأنبا\nء خطب نعنى به ونساء\n\nإن إخواننا الأراقم يغلو\nن علينا في قيلهم إحفاء\n\nيخلطون البريء منا بذي الذن\nب ولا ينفع الخلي الخلاء\n\nزعموا أن كل من ضرب العي\nر موال لنا وأنا الولاء\n\nأجمعوا أمرهم عشاء فلما\nأصبحوا أصبحت لهم ضوضاء\n\nمن مناد ومن مجيب ومن تص\nهال خيل خلال ذاك رغاء\n\nأيها الناطق المرقش عنا\nعند عمرو وهل لذاك بقاء\n\nلا تخلنا على غراتك إنا\nقبل ما قد وشى بنا الأعداء\n\nفبقينا على الشناءة تنمي\nنا حصون وعزة قعساء",
+  "scene": {
+    "title": "أنباء الأراقم",
+    "description": "أتته أنباء إخواننا الأراقم من تغلب، يخلطون البريء بذي الذنب، وقد أجمعوا أمرهم عشاءً وتعالت أصواتهم.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "court",
+    "mood": "خصومة"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/03.svg",
+    "alt": "أتته أنباء إخواننا الأراقم من تغلب، يخلطون البريء بذي الذنب، وقد أجمعوا أمرهم عشاءً وتعالت أصواتهم.",
+    "status": "placeholder",
+    "prompt": "A crowded tent assembly at night, men shouting and gesturing in accusation, lamp light flickering on crimson hangings",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

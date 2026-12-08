@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-amr-ibn-kulthum",
+  "number": 9,
+  "chapter": "الأبيات 84–91",
+  "form": "verse",
+  "text": "على آثارنا بيض حسان\nنحاذر أن تقسم أو تهونا\n\nأخذن على بعولتهن عهدا\nإذا لاقوا كتائب معلمينا\n\nليستلبن أفراسا وبيضا\nوأسرى في الحديد مقرنينا\n\nترانا بارزين وكل حي\nقد اتخذوا مخافتنا قرينا\n\nإذا ما رحن يمشين الهوينى\nكما اضطربت متون الشاربينا\n\nيقتن جيادنا ويقلن لستم\nبعولتنا إذا لم تمنعونا\n\nظعائن من بني جشم بن بكر\nخلطن بميسم حسبا ودينا\n\nوما منع الظعائن مثل ضرب\nترى منه السواعد كالقلينا",
+  "scene": {
+    "title": "الظعائن خلف الصفوف",
+    "description": "وراءهم نساؤهم الحسان يأخذن على أزواجهن عهداً أن يثبتوا، ويقلن: لستم بعولتنا إذا لم تمنعونا.",
+    "characters": [
+      "amr"
+    ],
+    "setting": "desert",
+    "mood": "حمية"
+  },
+  "image": {
+    "src": "/books/muallaqat-amr-ibn-kulthum/images/09.svg",
+    "alt": "وراءهم نساؤهم الحسان يأخذن على أزواجهن عهداً أن يثبتوا، ويقلن: لستم بعولتنا إذا لم تمنعونا.",
+    "status": "placeholder",
+    "prompt": "Veiled women in curtained howdahs behind a line of mounted warriors, guiding horses, a solemn pledge before battle; dignified, no faces shown",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

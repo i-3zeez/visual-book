@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-labid",
+  "title": "معلّقة لبيد بن ربيعة",
+  "subtitle": "عفت الديار محلها فمقامها",
+  "author": "لبيد بن ربيعة العامري",
+  "authorDates": "ت. 41هـ / 661م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "year": 600,
+  "category": "معلّقات",
+  "description": "معلّقة الصحراء الحيّة: ديار عفت ومطر الربيع يغسلها، ثم الناقة تُشبَّه بحمار وحشي وأتانه وببقرة وحشية فقدت ولدها وباتت ليلة المطر، ثم الفخر بالقوم والكرم في الشتاء. قالها شاعر عاش حتى أدرك الإسلام وأسلم.",
+  "longDescription": [
+    "القصيدة كاملة في 88 بيتاً على البحر الكامل، موزّعة على 10 لوحات بحسب أغراضها: عفت الديار، الظعائن، نوار والناقة، الحمار الوحشي وأتانه، ليلة البقرة الوحشية، الصبح والكلاب، ليالي السمر، حماية الحيّ، المجالس والكرم في الشتاء، بيت رفيع سمكه.",
+    "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-labid/cover.svg",
+    "alt": "غلاف معلّقة لبيد بن ربيعة بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f7f8f",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "وصف الطبيعة",
+    "البحر الكامل"
+  ],
+  "moods": [
+    "serenity"
+  ],
+  "source": {
+    "name": "شرح المعلّقات السبع للزوزني (ت 486هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0500AH/blob/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+    "retrieved": "2026-12-08",
+    "sha256": "5405086e3448b49ccfe2f8d73479a5ef7bad7ac20bc3656f0ba224ae06469329",
+    "license": "الشعر الجاهلي ورواية الزوزني في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+    "fidelityNote": "أُخذت الأبيات وحدها من شرح الزوزني (88 بيتاً) وتُرك الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي. القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات."
+  },
+  "rights": {
+    "authorDeathYear": 661,
+    "authorDeathNote": "41هـ / 661م في الكوفة، أدرك الإسلام وأسلم",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "الزوزني (ت 486هـ)، رواية الأبيات وشرحها",
+        "rightsStatus": "public-domain",
+        "deathYear": 1093,
+        "note": "أُخذت روايته للأبيات دون الشرح."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ورواية الزوزني ملك عام. النسخة الرقمية من الشاملة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0500AH/tree/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 10,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات بمعالجة مائية: نجد في الربيع، أخضر الكلأ وأزرق المطر ورمادي الغيم مع ذهب خفيف. الحيوانات مرسومة بحنان، بلا دم.",
+    "promptPrefix": "Arabic manuscript painting with soft watercolor treatment, Najd desert in spring rains, sage green, rain blue and cloud grey with light gold accents, gentle wildlife, thin geometric border, no text, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـلبيد بن ربيعة في كل ظهور."
+  },
+  "characters": [
+    {
+      "id": "labid",
+      "name": "لبيد بن ربيعة",
+      "role": "الشاعر",
+      "visual": "Dignified Bedouin poet in his forties, full dark beard, grey-blue cloak, white head-wrap, calm wise eyes"
+    }
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذه القصيدة."
+  }
+}

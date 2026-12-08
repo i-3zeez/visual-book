@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-tarafa",
+  "number": 1,
+  "chapter": "الأبيات 1–5",
+  "form": "verse",
+  "text": "لخولة أطلال ببرقة ثهمد\nتلوح كباقي الوشم في ظاهر اليد\n\nوقوفا بها صحبي على مطيهم\nيقولون لا تهلك أسى وتجلد\n\nكأن حدوج المالكية غدوة\nخلايا سفين بالنواصف من دد\n\nعدولية أو من سفين ابن يامن\nيجور به الملاح طورا ويهتدي\n\nيشق حباب الماء حيزومها بها\nكما قسم الترب المفايل باليد",
+  "scene": {
+    "title": "الأطلال وحدوج المالكية",
+    "description": "يقف الشاعر وصحبه على أطلال خولة في برقة ثهمد، تلوح كبقايا الوشم في ظاهر اليد، وصحبه يقولون: لا تهلك أسى وتجلّد. ثم يتذكّر هوادج الحيّ غدوة الرحيل كأنها سفن عظيمة تشقّ حباب الماء.",
+    "characters": [
+      "tarafa"
+    ],
+    "setting": "ruins",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/muallaqat-tarafa/images/01.svg",
+    "alt": "يقف الشاعر وصحبه على أطلال خولة في برقة ثهمد، تلوح كبقايا الوشم في ظاهر اليد، وصحبه يقولون: لا تهلك أسى وتجلّد. ثم يتذكّر هوادج الحيّ غدوة الرحيل كأنها سفن عظيمة تشقّ حباب الماء.",
+    "status": "placeholder",
+    "prompt": "Faded traces of an abandoned camp on a gravel plain like old tattoo marks, a young poet weeping beside his halted companions on camels; in the distance a caravan of howdahs drifting like great ships on a mirage sea",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

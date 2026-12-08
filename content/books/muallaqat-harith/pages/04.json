@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 4,
+  "chapter": "الأبيات 24–33",
+  "form": "verse",
+  "text": "قبل ما اليوم بيضت بعيون الن\nاس فيها تغيظ وإباء\n\nوكأن المنون تردي بنا أر\nعن جونا ينجاب عنه العماء\n\nمكفهرا على الحوادث لا تر\nتوه للدهر مؤيد صماء\n\nإرمي بمثله جالت الخي\nل وتأبى لخصمها الإجلاء\n\nملك مقسط وأفضل من يم\nشي ومن دون ما لديه الثناء\n\nأيما خطة أردتم فأدو\nها إلينا تشفى بها الأملاء\n\nإن نبشتم ما بين ملحة فالصا\nقب فيه الأموات والأحياء\n\nأو نقشتم فالنقش يجشمه النا\nس وفيه الإسقام والإبراء\n\nأو سكتم عنا فكنا كمن أغ\nمض عينا في جفنها الأقذاء\n\nأو منعتم ما تسألون فمن حد\nثتموه له علينا العلاء",
+  "scene": {
+    "title": "مكفهرّ على الحوادث",
+    "description": "قومه كالجبل المكفهرّ على الحوادث لا تنال منه الدهور، ثم يتوجّه إلى الملك المقسط: أيّما خطّة أردتم فأدّوها إلينا.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "mountain",
+    "mood": "ثبات"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/04.svg",
+    "alt": "قومه كالجبل المكفهرّ على الحوادث لا تنال منه الدهور، ثم يتوجّه إلى الملك المقسط: أيّما خطّة أردتم فأدّوها إلينا.",
+    "status": "placeholder",
+    "prompt": "A massive dark mountain standing firm against storm clouds, a small group of tribesmen at its foot, symbolic steadfastness",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

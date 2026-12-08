@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "muallaqat-harith",
+  "title": "معلّقة الحارث بن حلّزة",
+  "subtitle": "آذنتنا ببينها أسماء",
+  "author": "الحارث بن حلّزة اليشكري",
+  "authorDates": "ت. نحو 570م",
+  "language": "ar",
+  "era": "العصر الجاهلي، الحيرة",
+  "year": 570,
+  "category": "معلّقات",
+  "description": "خطبة المحامي الشاعر: ارتجلها شيخ من بكر أمام الملك عمرو بن هند ردّاً على خصومهم من تغلب، يفنّد التهم ويعدّد مآثر قومه ويذكّر بحلف ذي المجاز. قيل إنه أنشدها متوكّئاً على قوسه حتى انتظمت في كفّه شظاياها.",
+  "longDescription": [
+    "القصيدة كاملة في 82 بيتاً على البحر الخفيف، موزّعة على 8 لوحات بحسب أغراضها: آذنتنا ببينها أسماء، الناقة كالنعامة، أنباء الأراقم، مكفهرّ على الحوادث، أيام بكر، آية الشقيقة، فككنا غلّ امرئ القيس، حلف ذي المجاز.",
+    "النص برواية الزوزني في «شرح المعلّقات السبع»، منقول كما هو دون اختصار أو تعديل، وغير مشكول كما في المصدر."
+  ],
+  "cover": {
+    "src": "/books/muallaqat-harith/cover.svg",
+    "alt": "غلاف معلّقة الحارث بن حلّزة بإطار زخرفي ذهبي",
+    "overlayTitle": true
+  },
+  "accentColor": "#a07a3a",
+  "tags": [
+    "شعر جاهلي",
+    "المعلّقات",
+    "الحجاج",
+    "البحر الخفيف"
+  ],
+  "moods": [
+    "contemplation"
+  ],
+  "source": {
+    "name": "شرح المعلّقات السبع للزوزني (ت 486هـ)، نسخة المكتبة الشاملة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0500AH/blob/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat/0486IbnAhmadZuzani.SharhMucallaqat.Shamela0011253-ara1",
+    "retrieved": "2026-12-08",
+    "sha256": "5405086e3448b49ccfe2f8d73479a5ef7bad7ac20bc3656f0ba224ae06469329",
+    "license": "الشعر الجاهلي ورواية الزوزني في الملكية العامة منذ قرون. النسخة الرقمية من المكتبة الشاملة عبر مدوّنة OpenITI.",
+    "fidelityNote": "أُخذت الأبيات وحدها من شرح الزوزني (82 بيتاً) وتُرك الشرح. حُذفت علامات صفحات المخطوط الرقمي (ms…، PageV…) وأرقام الحواشي الملتصقة بالكلمات، وفُصل الشطران بسطر جديد بدل النقاط. النص غير مشكول كما في المصدر، وفيه أخطاء نسخ قليلة تُركت كما هي. القصيدة كاملة بلا حذف، وفيها ما في الشعر الجاهلي من وصف الخمر ومجالسها والغزل، يُنقل كما هو ولا يُرسم في اللوحات."
+  },
+  "rights": {
+    "authorDeathYear": 570,
+    "authorDeathNote": "نحو 570م (تقريبي)",
+    "firstPublicationYear": 570,
+    "firstPublicationNote": "قيلت في الجاهلية ورُويت مشافهة ثم دُوّنت (تقريبي)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "الزوزني (ت 486هـ)، رواية الأبيات وشرحها",
+        "rightsStatus": "public-domain",
+        "deathYear": 1093,
+        "note": "أُخذت روايته للأبيات دون الشرح."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "لا يُعرف محقق هذه النسخة في بيانات المصدر. مدوّنة OpenITI تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain-open-edition",
+    "licenseDetails": "الشعر ورواية الزوزني ملك عام. النسخة الرقمية من الشاملة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: مطابقة الأبيات بطبعة قديمة في الملكية العامة أو التحقق من ترخيص النسخة الرقمية.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0500AH/tree/master/data/0486IbnAhmadZuzani/0486IbnAhmadZuzani.SharhMucallaqat",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بالمعيارين. التحفّظ على النسخة الرقمية (OpenITI غير تجارية) كسائر كتب الشاملة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات بمعالجة زيتية: مجالس الحيرة، ستائر حمراء وذهب وأزرق ليلي، نار هند في البعيد. الحرب رمزية بلا دم.",
+    "promptPrefix": "Arabic manuscript painting reinterpreted as an oil painting, Lakhmid court of Hira, crimson curtains, night blue and gold palette, distant fires, gold-leaf accents, no text, 3:2 landscape",
+    "negativePrompt": "cartoon, anime, childish, gore, blood, nudity, wine bottles, text, letters, watermark, modern objects, mosques, photorealistic 3D render",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة وصورة مرجعية واحدة لـالحارث بن حلّزة في كل ظهور."
+  },
+  "characters": [
+    {
+      "id": "harith",
+      "name": "الحارث بن حلّزة",
+      "role": "الشاعر",
+      "visual": "Old Bedouin orator, long white beard, leaning on a bow, brown cloak over white tunic, white head-wrap"
+    }
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذه القصيدة."
+  }
+}

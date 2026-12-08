@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 5,
+  "chapter": "الأبيات 36–45",
+  "form": "verse",
+  "text": "أفتلك أم وحشية مسبوعة\nخذلت وهادية الصوار قوامها\n\nخنساء ضيعت الفرير فلم يرم\nعرض الشقائق طوفها وبغامها\n\nلمعفر قهد تنازع شلوه\nغبس كواسب لا يمن طعامها\n\nصادفن منها غرة فأصبنها\nإن المنايا لا تطيش سهامها\n\nباتت وأسبل واكف من ديمة\nيروي الخمائل دائما تسجامها\n\nيعلو طريقة متنها متواتر\nفي ليلة كفر النجوم غمامها\n\nتجتاف أصلا قالصا متنبذا\nبعجوب أنقاء يميل هيامها\n\nوتضيء في وجه الظلام منيرة\nكجمانة البحري سل نظامها\n\nحتى إذا انحسر الظلام وأسفرت\nبكرت تزل عن الثرى أزلامها\n\nعلهت تردد في نهاء صعائد\nسبعا تؤاما كاملا أيامها",
+  "scene": {
+    "title": "ليلة البقرة الوحشية",
+    "description": "بقرة وحشية فقدت صغيرها، تبيت ليلة المطر تحت شجرة، والمطر ينهمر على ظهرها، وهي تضيء في وجه الظلام كلؤلؤة البحّار.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "storm",
+    "mood": "وحدة، أسى"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/05.svg",
+    "alt": "بقرة وحشية فقدت صغيرها، تبيت ليلة المطر تحت شجرة، والمطر ينهمر على ظهرها، وهي تضيء في وجه الظلام كلؤلؤة البحّار.",
+    "status": "placeholder",
+    "prompt": "A white wild oryx sheltering alone beneath a tree in a night rainstorm, glowing softly like a pearl in the darkness, rain streaming down",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "solitude",
+    "sorrow"
+  ]
+}

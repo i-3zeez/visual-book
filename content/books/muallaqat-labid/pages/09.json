@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 9,
+  "chapter": "الأبيات 70–77",
+  "form": "verse",
+  "text": "وكثيرة غربائها مجهولة\nترجى نوافلها ويخشى ذامها\n\nغلب تشذر بالذحول كأنها\nجن البدي رواسيا أقدامها\n\nأنكرت باطلها وبؤت بحقها\nعندي ولم يفخر علي كرامها\n\nوجزور أيسار دعوت لحتفها\nبمغالق متشابه أجسامها\n\nأدعو بهن لعاقر أو مطفل\nبذلت لجيران الجميع لحامها\n\nفالضيف والجار الجنيب كأنما\nهبطا تبالة مخصبا أهضامها\n\nتأوي إلى الأطناب كل رذية\nمثل البلية قالص أهدامها\n\nويكللون إذا الرياح تناوحت\nخلجا تمد شوارعا أيتامها",
+  "scene": {
+    "title": "المجالس والكرم في الشتاء",
+    "description": "في مجلس كثير الغرباء يحسم الخصومة بالحق، وفي الشتاء القارس ينحر الجزور ويطعم الضيف والجار والأرامل والأيتام.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "court",
+    "mood": "كرم"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/09.svg",
+    "alt": "في مجلس كثير الغرباء يحسم الخصومة بالحق، وفي الشتاء القارس ينحر الجزور ويطعم الضيف والجار والأرامل والأيتام.",
+    "status": "placeholder",
+    "prompt": "A great tent assembly of strangers in debate, and outside in winter wind a feast shared with guests, widows and orphans, generous warm firelight",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

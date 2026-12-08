@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 6,
+  "chapter": "الأبيات 46–53",
+  "form": "verse",
+  "text": "حتى إذا يئست وأسحق حالق\nلم يبله إرضاعها وفطامها\n\nفتوجست رز الأنيس فراعها\nعن ظهر غيب والأنيس سقامها\n\nفغدت كلا الفرجين تحسب أنه\nمولى المخافة خلفها وأمامها\n\nحتى إذا يئس الرماة وأرسلوا\nغضفا دواجن قافلا أعصامها\n\nفلحقن واعتكرت لها مدرية\nكالسمهرية حدها وتمامها\n\nلتذودهن وأيقنت إن لم تذد\nأن قد أحم مع الحتوف حمامها\n\nفتقصدت منها كساب فضرجت\nبدم وغودر في المكر سخامها\n\nفبتلك إذ رقص اللوامع بالضحى\nواجتاب أردية السراب إكامها",
+  "scene": {
+    "title": "الصبح والكلاب",
+    "description": "مع انحسار الظلام تتوجّس صوت الصيّادين، وتنقضّ الكلاب فتكرّ عليها البقرة بقرنيها كالرماح دفاعاً عن نفسها.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "dawn",
+    "mood": "خوف، نجاة"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/06.svg",
+    "alt": "مع انحسار الظلام تتوجّس صوت الصيّادين، وتنقضّ الكلاب فتكرّ عليها البقرة بقرنيها كالرماح دفاعاً عن نفسها.",
+    "status": "placeholder",
+    "prompt": "At pale dawn an oryx turning to face hunting dogs with her long spear-like horns, mist over the sand, tense and dramatic but without blood",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

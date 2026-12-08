@@ -5,6 +5,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfGrid } from "@/components/Shelf";
 import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
+import { ShelfSortBar } from "@/components/ShelfSort";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -32,6 +33,7 @@ export default async function ShelfPage({ params }: Props) {
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <ShelfBrowser current={shelf.id}>
+        <ShelfSortBar />
         {shelf.subs ? (
           <>
             <SubShelfSections shelf={shelf} />

@@ -7,6 +7,8 @@ import "@/app/visitors.css";
 import "@/app/art.css";
 import { Poem } from "./Poem";
 import { ShareGlyph } from "./ShareGlyph";
+import { useShelfSort } from "@/lib/preferences";
+import { sortByShelf } from "@/lib/sort";
 
 const COPY = {
   reflection: {
@@ -56,7 +58,15 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
     return () => { alive = false; };
   }, [kind]);
 
-  const shown = items && limit ? items.slice(0, limit) : items;
+  const [sort] = useShelfSort();
+  // الأقدمية لمشاركات الزوّار = تاريخ نشرها؛ المصنّف = الأسلوب أو نوع القصيدة
+  const ordered = items && sortByShelf(items, sort, (s) => ({
+    year: Date.parse(s.publishedAt || s.createdAt) || undefined,
+    category: s.style,
+    author: s.name,
+    title: s.title,
+  }));
+  const shown = ordered && limit ? ordered.slice(0, limit) : ordered;
   const more = !!(items && limit && moreHref && items.length > limit);
 
   return (

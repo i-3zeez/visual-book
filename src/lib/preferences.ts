@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useSyncExternalStore } from "react";
+import { isShelfSort, type ShelfSort } from "./sort";
 
 /**
  * تفضيلات القارئ وتقدّم القراءة، محفوظة في localStorage على جهاز المستخدم.
@@ -106,4 +107,18 @@ export function useProgress(slug: string) {
 
 export function saveProgress(slug: string, pageId: string, time: number) {
   writeKey(progressKey(slug), { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() });
+}
+
+// ——— ترتيب الرفوف (اختيار واحد لكل الرفوف، يبقى بين الزيارات) ———
+export const SHELF_SORT_KEY = "vb:shelf-sort";
+
+function getShelfSort(): ShelfSort {
+  const v = readKey<unknown>(SHELF_SORT_KEY, "default");
+  return isShelfSort(v) ? v : "default";
+}
+
+export function useShelfSort() {
+  const sort = useSyncExternalStore(subscribe, getShelfSort, () => "default" as ShelfSort);
+  const setSort = useCallback((s: ShelfSort) => writeKey(SHELF_SORT_KEY, s), []);
+  return [sort, setSort] as const;
 }

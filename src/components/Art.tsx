@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { artImageUrl, type ArtworkSummary } from "@/lib/art";
 import "@/app/art.css";
+import { SortedItems } from "./ShelfSort";
 
 /** صورة لوحة: تحجز مساحتها بنسبة أبعاد اللوحة قبل التحميل لتجنّب اهتزاز الصفحة */
 export function ArtImage({ art, width, eager }: { art: Pick<ArtworkSummary, "image">; width: number; eager?: boolean }) {
@@ -37,10 +38,16 @@ export function ArtCard({ art }: { art: ArtworkSummary }) {
 /** معرض اللوحات: أعمدة متدفقة تحفظ لكل لوحة نسبتها الأصلية */
 export function ArtGallery({ artworks, label, limit }: { artworks: ArtworkSummary[]; label: string; limit?: number }) {
   if (!artworks.length) return <div className="shelf-soon">قريباً على هذا الرفّ</div>;
-  const shown = limit ? artworks.slice(0, limit) : artworks;
   return (
     <section className="art-gallery" aria-label={label}>
-      {shown.map((a) => <ArtCard key={a.slug} art={a} />)}
+      <SortedItems
+        limit={limit}
+        items={artworks.map((a) => ({
+          id: a.slug,
+          keys: { year: a.year, category: a.movement, author: a.artist.name, title: a.title },
+          node: <ArtCard art={a} />,
+        }))}
+      />
     </section>
   );
 }

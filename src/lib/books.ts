@@ -118,6 +118,8 @@ export async function getAllBooks(): Promise<BookSummary[]> {
       pageCount: b.pageCount,
       status: b.status,
       tags: b.tags,
+      year: b.year,
+      category: b.category,
       pageIds: b.pages,
       shelf: b.shelf ?? DEFAULT_SHELF,
     }));

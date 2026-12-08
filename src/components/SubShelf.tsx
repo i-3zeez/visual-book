@@ -7,6 +7,7 @@ import { arabicNumber } from "@/lib/text";
 import { ShelfGrid } from "./Shelf";
 import { ArtGallery } from "./Art";
 import { VisitorWall } from "./VisitorWall";
+import { ShelfSortBar } from "./ShelfSort";
 
 /** أزرار الرفّين الفرعيّين تحت عنوان صفحة الرفّ */
 export function SubShelfNav({ shelf, current }: { shelf: ShelfDef; current?: string }) {
@@ -69,6 +70,7 @@ async function ShelfPanel({ shelf }: { shelf: ShelfDef }) {
         <h2>{shelf.name}</h2>
         <p>{shelf.description}</p>
       </header>
+      <ShelfSortBar />
       {shelf.subs ? (
         <SubShelfSections shelf={shelf} />
       ) : (

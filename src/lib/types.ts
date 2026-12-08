@@ -41,6 +41,10 @@ export interface Book {
   authorDates?: string;
   language: string;
   era?: string;
+  /** سنة تقريبية (ميلادية) للترتيب حسب الأقدمية: سنة التأليف أو أول نشر، وإلا سنة وفاة المؤلف */
+  year?: number;
+  /** المصنّف (نوع العمل) للترتيب والعرض، مثل: رواية رمزية، معلّقات، مقالات */
+  category?: string;
   description: string;
   longDescription?: string[];
   /** overlayTitle: كتابة العنوان والمؤلف فوق صورة الغلاف بخطوط الموقع */
@@ -132,5 +136,5 @@ export interface Page {
 /** نسخة مختصرة من الكتاب لصفحة المكتبة */
 export type BookSummary = Pick<
   Book,
-  "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags"
+  "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags" | "year" | "category"
 > & { pageIds: string[]; shelf: ShelfId };

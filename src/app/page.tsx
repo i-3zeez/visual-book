@@ -14,6 +14,7 @@ import { TodayWidget } from "@/components/OnThisDay";
 import "@/app/on-this-day.css";
 import { getIssues, issueHref } from "@/lib/magazine";
 import { MagazineCover } from "@/components/MagazineCover";
+import { ShelfSortBar } from "@/components/ShelfSort";
 import { MoodPicker } from "@/components/MoodPicker";
 import { getMoodPools } from "@/lib/mood-picks";
 
@@ -70,6 +71,8 @@ export default async function LibraryPage() {
             </div>
           </section>
         )}
+
+        <ShelfSortBar className="sort-bar-home" />
 
         {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">

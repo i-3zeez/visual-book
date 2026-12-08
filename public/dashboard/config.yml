@@ -104,6 +104,20 @@ collections:
         widget: list
         required: false
         field: { name: tag, label: وسم, widget: string }
+      - name: moods
+        label: المزاج الثقافي
+        hint: "يُقترح العمل لمن يختار هذا الشعور في «بمَ تشعر اليوم؟». الأدقّ أن توسم صفحات بعينها من مجموعة «صفحات الأعمال»."
+        widget: select
+        multiple: true
+        max: 3
+        required: false
+        options:
+          - { label: "🌧 الحنين", value: nostalgia }
+          - { label: "🌙 العزلة", value: solitude }
+          - { label: "🕊 السكينة", value: serenity }
+          - { label: "🥀 الحزن", value: sorrow }
+          - { label: "☀ الأمل", value: hope }
+          - { label: "🍂 التأمّل", value: contemplation }
       - name: source
         label: المصدر والحقوق
         widget: object
@@ -303,6 +317,20 @@ collections:
           - { name: title, label: عنوان المشهد, hint: يظهر في فهرس الصفحات, widget: string }
           - { name: description, label: وصف المشهد, widget: text, required: false }
           - { name: mood, label: الجوّ العام, widget: string, required: false }
+      - name: moods
+        label: المزاج الثقافي
+        hint: "تُقترح هذه الصفحة مقطعاً لمن يختار هذا الشعور في «بمَ تشعر اليوم؟» (حتى ثلاثة)."
+        widget: select
+        multiple: true
+        max: 3
+        required: false
+        options:
+          - { label: "🌧 الحنين", value: nostalgia }
+          - { label: "🌙 العزلة", value: solitude }
+          - { label: "🕊 السكينة", value: serenity }
+          - { label: "🥀 الحزن", value: sorrow }
+          - { label: "☀ الأمل", value: hope }
+          - { label: "🍂 التأمّل", value: contemplation }
       - name: image
         label: لوحة الصفحة
         widget: object
@@ -398,6 +426,20 @@ collections:
         widget: list
         required: false
         field: { name: tag, label: وسم, widget: string }
+      - name: moods
+        label: المزاج الثقافي
+        hint: "تُقترح اللوحة لمن يختار هذا الشعور في «بمَ تشعر اليوم؟» على الرئيسية."
+        widget: select
+        multiple: true
+        max: 3
+        required: false
+        options:
+          - { label: "🌧 الحنين", value: nostalgia }
+          - { label: "🌙 العزلة", value: solitude }
+          - { label: "🕊 السكينة", value: serenity }
+          - { label: "🥀 الحزن", value: sorrow }
+          - { label: "☀ الأمل", value: hope }
+          - { label: "🍂 التأمّل", value: contemplation }
 
   # ———————————————————————— مجلّة مَرقوم ————————————————————————
   - name: magazine_issues

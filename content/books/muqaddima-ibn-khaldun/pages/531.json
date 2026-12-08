@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "book": "muqaddima-ibn-khaldun",
+  "number": 531,
+  "chapter": "الفصل الثالث في أن الخدمة ليست من الطبيعي",
+  "text": "اعلم أن السلطان لا بد له من اتخاذ الخدمة في سائر أبواب الإمارة والملك الذي هو بسبيله من الجندي والشرطي والكاتب. ويستكفي في كل باب بمن المضيع ولو كان مأمونا فضرره بالتضييع أكثر من نفعه. فاعلم ذلك واتخذه قانونا في الاستكفاء بالخدمة. والله سبحانه وتعالى قادر على كل شيء.",
+  "scene": {
+    "title": "أن الخدمة ليست من الطبيعي",
+    "description": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "characters": [],
+    "setting": "alley",
+    "mood": "كدّ"
+  },
+  "image": {
+    "src": "/books/muqaddima-ibn-khaldun/images/531.svg",
+    "alt": "سوق الصنّاع: نجّار وبنّاء وحائك في أزقّة مسقوفة.",
+    "status": "placeholder",
+    "prompt": "Craftsmen's souk: carpenter, mason and weaver under covered alleys",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

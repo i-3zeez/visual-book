@@ -12,6 +12,8 @@ import { ArtGallery } from "@/components/Art";
 import { arabicNumber } from "@/lib/text";
 import { getIssues, issueHref } from "@/lib/magazine";
 import { MagazineCover } from "@/components/MagazineCover";
+import { MoodPicker } from "@/components/MoodPicker";
+import { getMoodPools } from "@/lib/mood-picks";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -19,6 +21,7 @@ export default async function LibraryPage() {
   const hasWorks = (id: string) => books.some((b) => b.shelf === id) || (id === "art" && artworks.length > 0);
   const featured = books[0];
   const issue = (await getIssues())[0];
+  const moodPools = await getMoodPools();
   return (
     <>
       <SiteHeader />
@@ -32,6 +35,8 @@ export default async function LibraryPage() {
         </section>
 
         <ShelfBrowser home>
+
+        <MoodPicker pools={moodPools} />
 
         {featured && (
           <section className="featured" aria-label="كتاب مختار">

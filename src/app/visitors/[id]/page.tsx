@@ -20,7 +20,8 @@ type Props = { params: Promise<{ id: string }> };
 /** مشاركة معتمدة فقط؛ غير المعتمدة لا وجود لها عند العموم */
 const load = cache(async (id: string) => {
   const s = await getSubmission(id, requestHost(await headers()));
-  return s && s.status === "approved" ? s : null;
+  // مراجعات الكتب تُعرض في صفحة الكتاب نفسه، لا في صفحة مستقلّة
+  return s && s.status === "approved" && s.kind !== "review" ? { ...s, kind: s.kind } : null;
 });
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

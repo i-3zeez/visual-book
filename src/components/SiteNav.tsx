@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
+import { EXPLORE } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
@@ -79,6 +80,27 @@ export function SiteNav() {
           ),
         )}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة</Link>
+        <div className="nav-group" data-open={open === "explore" || undefined}>
+          <button
+            type="button"
+            className="nav-trigger"
+            aria-expanded={open === "explore"}
+            aria-controls={`${uid}-explore`}
+            data-active={EXPLORE.some((e) => pathname === e.href) || undefined}
+            onClick={() => setOpen((o) => (o === "explore" ? null : "explore"))}
+          >
+            استكشف
+            <ChevronDownIcon className="nav-chev" />
+          </button>
+          <div className="nav-menu" id={`${uid}-explore`} inert={open !== "explore"}>
+            {EXPLORE.map((e) => (
+              <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
+                <span className="nav-menu-name">{e.name}</span>
+                <span className="nav-menu-desc">{e.description}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
       </nav>
 
       <div className="nav-mobile" ref={sheetRef}>
@@ -122,6 +144,26 @@ export function SiteNav() {
               ),
             )}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>مجلّة مَرقوم</Link>
+            <div className="nav-sheet-group" data-open={open === "explore" || undefined}>
+              <button
+                type="button"
+                className="nav-sheet-item"
+                aria-expanded={open === "explore"}
+                onClick={() => setOpen((o) => (o === "explore" ? null : "explore"))}
+              >
+                استكشف
+                <ChevronDownIcon className="nav-chev" />
+              </button>
+              <div className="nav-sheet-subs" inert={open !== "explore"}>
+                <div>
+                  {EXPLORE.map((e) => (
+                    <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
+                      {e.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
           </nav>
         </div>
       </div>

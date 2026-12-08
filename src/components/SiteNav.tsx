@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
-import { EXPLORE } from "@/lib/explore";
+import { EXPLORE, MAIN_SECTIONS } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
@@ -42,6 +42,7 @@ export function SiteNav() {
   // الانتقال إلى صفحة أخرى يغلق القوائم
   useEffect(closeAll, [pathname]);
 
+  const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
   const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
 
   return (
@@ -79,6 +80,7 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
+        {MAIN_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={mainActive(m.match) || undefined}>{m.name}</Link>)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         <div className="nav-group" data-open={open === "explore" || undefined}>
           <button
@@ -143,6 +145,7 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
+            {MAIN_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             <div className="nav-sheet-group" data-open={open === "explore" || undefined}>
               <button

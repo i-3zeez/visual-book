@@ -405,3 +405,5 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-zoom button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255, 230, 160, .55) 50%, transparent 70%); background-size: 250% 100%; background-position: -100% 0; pointer-events: none; }
 .nw-zoom button:hover:not(:disabled)::after { background-position: 200% 0; transition: background-position .7s ease; }
 .nw-help { margin: 0.5rem 0 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
+.pp-hall-more { margin-inline-start: auto; font-size: 0.92rem; color: var(--accent); border-bottom: 1px dotted currentColor; transition: color .2s, border-color .2s; }
+.pp-hall-more:hover { color: var(--ink); border-bottom-style: solid; }

@@ -12,8 +12,11 @@
   box-shadow: inset 0 0 0 8px var(--surface), var(--shadow);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
+.art-frame { position: relative; overflow: hidden; }
+/* الصورة مطلقة داخل الإطار، فلا تمدّ أبعادُها الإطار مهما كانت نسبتها */
 .art-frame img {
-  width: 100%; height: 100%; object-fit: contain; background: transparent;
+  position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px);
+  object-fit: contain; background: transparent;
   filter: drop-shadow(0 6px 10px rgba(12, 20, 38, 0.28));
 }
 .art-card:hover .art-frame { transform: translateY(-5px); }
@@ -29,6 +32,7 @@
 @media (max-width: 560px) {
   .art-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem; }
   .art-frame { padding: 9px; box-shadow: inset 0 0 0 5px var(--surface), var(--shadow); }
+  .art-frame img { inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); }
   .art-card h3 { font-size: 1.02rem; }
   .art-card .meta { font-size: 0.82rem; }
 }

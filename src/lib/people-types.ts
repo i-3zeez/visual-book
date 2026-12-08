@@ -16,6 +16,8 @@
  */
 
 /** صورة العلَم: من كومنز (commons) أو رسم محلي في public (src). imagined = صورة تخيّلية لا ملامح موثّقة */
+import { digitsFor } from "./digits";
+
 export interface Portrait {
   commons?: string;
   src?: string;
@@ -244,7 +246,11 @@ export const personHref = (slug: string) => `/people/${slug}`;
 export const schoolHref = (slug: string) => `/schools/${slug}`;
 
 /** «915–965م» أو «384–322 ق.م» */
-export function lifeSpan(p: Pick<Person, "born" | "died">) {
+export function lifeSpan(p: Pick<Person, "born" | "died"> & Partial<Pick<Person, "country" | "era">>) {
+  return digitsFor(p)(lifeSpanRaw(p));
+}
+
+function lifeSpanRaw(p: Pick<Person, "born" | "died">) {
   const fmt = (d?: LifeDate) => (d ? (d.label ?? `${d.approx ? "نحو " : ""}${Math.abs(d.year)}`) : "؟");
   const bce = (p.born?.year ?? 1) < 0 && (p.died?.year ?? 1) < 0;
   if (p.born?.label || p.died?.label) return `${fmt(p.born)} – ${fmt(p.died)}`;

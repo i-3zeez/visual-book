@@ -1,0 +1,60 @@
+{
+  "slug": "goethe",
+  "name": "غوته",
+  "fullName": "يوهان فولفغانغ فون غوته",
+  "nameLatin": "Johann Wolfgang von Goethe",
+  "epithet": "شاعر ألمانيا الأكبر",
+  "fields": ["literature", "poetry", "science"],
+  "roles": ["شاعر", "روائي", "كاتب مسرحي", "عالم طبيعة"],
+  "country": "DE",
+  "countries": ["IT"],
+  "era": "الكلاسيكية الألمانية والرومانسية",
+  "schools": ["romanticism"],
+  "born": { "year": 1749, "date": "1749-08-28", "place": { "name": "فرانكفورت", "country": "DE", "lat": 50.11, "lon": 8.68 } },
+  "died": { "year": 1832, "date": "1832-03-22", "place": { "name": "فايمار", "country": "DE", "lat": 50.98, "lon": 11.33 } },
+  "summary": "شاعر ألمانيا الأكبر وصاحب «فاوست»، وكتب «الديوان الشرقي للمؤلف الغربي» حواراً مع الشعر الفارسي والعربي.",
+  "bio": {
+    "early": [
+      "وُلد في فرانكفورت لأسرة ميسورة، وعلّمه أبوه اللغات والآداب في البيت، ثم درس القانون في لايبزيغ وستراسبورغ، لكن الشعر غلب عليه."
+    ],
+    "life": [
+      "اشتهر فجأة في أوروبا كلها بروايته «آلام فيرتر» سنة 1774، ثم دعاه دوق فايمار سنة 1775 فصار وزيراً ومستشاراً في بلاطه، وبقي في فايمار بقية عمره.",
+      "سافر إلى إيطاليا بين 1786 و1788 فتجدّد فنّه. وصادق الشاعر شيلر فكانت صداقتهما ذروة الأدب الألماني. ودرس النبات والألوان والجيولوجيا، وتأثّر بشعر حافظ الشيرازي فكتب «الديوان الشرقي»."
+    ],
+    "death": [
+      "أتمّ الجزء الثاني من «فاوست» قبل وفاته بأشهر، وتوفي في فايمار في مارس 1832 عن اثنين وثمانين عاماً."
+    ],
+    "distinction": [
+      "الشمول: شعر ورواية ومسرح وعلم وفلسفة في عمر واحد.",
+      "فاوست: من أعظم الأعمال المسرحية الشعرية في الأدب العالمي.",
+      "الأدب العالمي: صاغ فكرة «الأدب العالمي» وانفتح على آداب الشرق."
+    ]
+  },
+  "works": [
+    { "title": "آلام فيرتر", "year": 1774, "kind": "رواية" },
+    { "title": "ملك الجان", "titleOriginal": "Erlkönig", "year": 1782, "kind": "قصيدة" },
+    { "title": "إيغمونت", "year": 1788, "kind": "مسرحية" },
+    { "title": "فاوست (الجزء الأول)", "year": 1808, "kind": "مسرحية شعرية" },
+    { "title": "نظرية الألوان", "year": 1810, "kind": "علم" },
+    { "title": "الديوان الشرقي للمؤلف الغربي", "year": 1819, "kind": "ديوان" },
+    { "title": "فاوست (الجزء الثاني)", "year": 1832, "kind": "مسرحية شعرية" }
+  ],
+  "relations": [
+    {
+      "to": "schubert",
+      "type": "inspired",
+      "note": "لحّن شوبرت عشرات القصائد لغوته، أشهرها «غريتشن على المغزل» (1814) و«ملك الجان» (1815).",
+      "source": { "name": "Wikipedia — Erlkönig (Schubert)", "url": "https://en.wikipedia.org/wiki/Erlk%C3%B6nig_(Schubert)" }
+    },
+    {
+      "to": "beethoven",
+      "type": "met",
+      "note": "التقيا في منتجع تبليتسه في بوهيميا صيف 1812، وكان بيتهوفن قد ألّف قبلها موسيقى مسرحية غوته «إيغمونت» (1810).",
+      "source": { "name": "Wikipedia — Egmont (Beethoven)", "url": "https://en.wikipedia.org/wiki/Egmont_(Beethoven)" }
+    }
+  ],
+  "sources": [
+    { "name": "Encyclopaedia Britannica — Johann Wolfgang von Goethe", "url": "https://www.britannica.com/biography/Johann-Wolfgang-von-Goethe" },
+    { "name": "Wikipedia — Johann Wolfgang von Goethe", "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe" }
+  ]
+}

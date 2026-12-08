@@ -4,14 +4,44 @@
   "fullName": "ألكسندر سيرغييفيتش بوشكين",
   "nameLatin": "Alexander Pushkin",
   "epithet": "أبو الأدب الروسي الحديث",
-  "fields": ["poetry", "literature"],
-  "roles": ["شاعر", "روائي", "كاتب مسرحي"],
+  "fields": [
+    "poetry",
+    "literature"
+  ],
+  "roles": [
+    "شاعر",
+    "روائي",
+    "كاتب مسرحي"
+  ],
   "country": "RU",
-  "countries": ["MD", "UA"],
+  "countries": [
+    "MD",
+    "UA"
+  ],
   "era": "الرومانسية الروسية",
-  "born": { "year": 1799, "date": "1799-06-06", "place": { "name": "موسكو", "country": "RU", "lat": 55.76, "lon": 37.62 } },
-  "died": { "year": 1837, "date": "1837-02-10", "place": { "name": "سانت بطرسبورغ", "country": "RU", "lat": 59.94, "lon": 30.31 } },
-  "schools": ["romanticism"],
+  "born": {
+    "year": 1799,
+    "date": "1799-06-06",
+    "place": {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62
+    }
+  },
+  "died": {
+    "year": 1837,
+    "date": "1837-02-10",
+    "place": {
+      "name": "سانت بطرسبورغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31
+    }
+  },
+  "schools": [
+    "romanticism"
+  ],
   "summary": "شاعر روسيا الأكبر، صاغ لغتها الأدبية الحديثة، ومن قصصه ومسرحياته وُلدت أوبرات وباليهات كثيرة.",
   "bio": {
     "early": [
@@ -34,47 +64,235 @@
     ]
   },
   "works": [
-    { "title": "رسلان ولودميلا", "titleOriginal": "Руслан и Людмила", "year": 1820, "kind": "قصيدة ملحمية" },
-    { "title": "بوريس غودونوف", "titleOriginal": "Борис Годунов", "year": 1825, "kind": "مسرحية تاريخية" },
-    { "title": "يفغيني أونيغين", "titleOriginal": "Евгений Онегин", "year": 1833, "date": "1825–1832", "kind": "رواية شعرية" },
-    { "title": "الفارس النحاسي", "titleOriginal": "Медный всадник", "year": 1833, "kind": "قصيدة" },
-    { "title": "دبّوس البستوني", "titleOriginal": "Пиковая дама", "year": 1834, "kind": "قصة" },
-    { "title": "ابنة الضابط", "titleOriginal": "Капитанская дочка", "year": 1836, "kind": "رواية تاريخية", "ref": { "type": "book", "slug": "captains-daughter" } }
+    {
+      "title": "رسلان ولودميلا",
+      "titleOriginal": "Руслан и Людмила",
+      "year": 1820,
+      "kind": "قصيدة ملحمية"
+    },
+    {
+      "title": "بوريس غودونوف",
+      "titleOriginal": "Борис Годунов",
+      "year": 1825,
+      "kind": "مسرحية تاريخية"
+    },
+    {
+      "title": "يفغيني أونيغين",
+      "titleOriginal": "Евгений Онегин",
+      "year": 1833,
+      "date": "1825–1832",
+      "kind": "رواية شعرية"
+    },
+    {
+      "title": "الفارس النحاسي",
+      "titleOriginal": "Медный всадник",
+      "year": 1833,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "دبّوس البستوني",
+      "titleOriginal": "Пиковая дама",
+      "year": 1834,
+      "kind": "قصة"
+    },
+    {
+      "title": "ابنة الضابط",
+      "titleOriginal": "Капитанская дочка",
+      "year": 1836,
+      "kind": "رواية تاريخية",
+      "ref": {
+        "type": "book",
+        "slug": "captains-daughter"
+      }
+    }
   ],
   "journeys": [
-    { "name": "موسكو", "country": "RU", "lat": 55.76, "lon": 37.62, "from": 1799, "to": 1811, "note": "مولده وطفولته" },
-    { "name": "تسارسكوي سيلو", "country": "RU", "lat": 59.72, "lon": 30.4, "from": 1811, "to": 1817, "note": "مدرسة الليسيه" },
-    { "name": "سانت بطرسبورغ", "country": "RU", "lat": 59.94, "lon": 30.31, "from": 1817, "to": 1820 },
-    { "name": "كيشيناو", "country": "MD", "lat": 47.01, "lon": 28.86, "from": 1820, "to": 1823, "note": "المنفى الجنوبي" },
-    { "name": "أوديسا", "country": "UA", "lat": 46.48, "lon": 30.72, "from": 1823, "to": 1824 },
-    { "name": "ميخايلوفسكويه", "country": "RU", "lat": 57.06, "lon": 28.92, "from": 1824, "to": 1826, "note": "العزلة تحت الرقابة" },
-    { "name": "سانت بطرسبورغ", "country": "RU", "lat": 59.94, "lon": 30.31, "from": 1831, "to": 1837, "note": "سنواته الأخيرة ووفاته" }
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1799,
+      "to": 1811,
+      "note": "مولده وطفولته"
+    },
+    {
+      "name": "تسارسكوي سيلو",
+      "country": "RU",
+      "lat": 59.72,
+      "lon": 30.4,
+      "from": 1811,
+      "to": 1817,
+      "note": "مدرسة الليسيه"
+    },
+    {
+      "name": "سانت بطرسبورغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1817,
+      "to": 1820
+    },
+    {
+      "name": "كيشيناو",
+      "country": "MD",
+      "lat": 47.01,
+      "lon": 28.86,
+      "from": 1820,
+      "to": 1823,
+      "note": "المنفى الجنوبي"
+    },
+    {
+      "name": "أوديسا",
+      "country": "UA",
+      "lat": 46.48,
+      "lon": 30.72,
+      "from": 1823,
+      "to": 1824
+    },
+    {
+      "name": "ميخايلوفسكويه",
+      "country": "RU",
+      "lat": 57.06,
+      "lon": 28.92,
+      "from": 1824,
+      "to": 1826,
+      "note": "العزلة تحت الرقابة"
+    },
+    {
+      "name": "سانت بطرسبورغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1831,
+      "to": 1837,
+      "note": "سنواته الأخيرة ووفاته"
+    }
   ],
   "relations": [
     {
       "to": "tchaikovsky",
       "type": "inspired",
       "note": "أوبرا «يفغيني أونيغين» (1879) وأوبرا «دبّوس البستوني» (1890) لتشايكوفسكي مأخوذتان عن عمليه.",
-      "source": { "name": "Encyclopaedia Britannica — Eugene Onegin (opera)", "url": "https://www.britannica.com/topic/Eugene-Onegin-opera-by-Tchaikovsky" }
+      "source": {
+        "name": "Encyclopaedia Britannica — Eugene Onegin (opera)",
+        "url": "https://www.britannica.com/topic/Eugene-Onegin-opera-by-Tchaikovsky"
+      }
     },
     {
       "to": "dostoevsky",
       "type": "influenced",
       "note": "ألقى دوستويفسكي «خطاب بوشكين» الشهير سنة 1880 عند إزاحة الستار عن تمثاله في موسكو، وعدّه نبوءة الروح الروسية.",
-      "source": { "name": "Wikipedia — Pushkin Speech", "url": "https://en.wikipedia.org/wiki/Pushkin_Speech" }
+      "source": {
+        "name": "Wikipedia — Pushkin Speech",
+        "url": "https://en.wikipedia.org/wiki/Pushkin_Speech"
+      }
     },
     {
       "to": "rachmaninoff",
       "type": "inspired",
       "note": "أوبرا رحمانينوف الأولى «أليكو» (1892) مأخوذة عن قصيدة بوشكين «الغجر».",
-      "source": { "name": "Wikipedia — Aleko (opera)", "url": "https://en.wikipedia.org/wiki/Aleko_(opera)" }
+      "source": {
+        "name": "Wikipedia — Aleko (opera)",
+        "url": "https://en.wikipedia.org/wiki/Aleko_(opera)"
+      }
+    },
+    {
+      "to": "gogol",
+      "type": "influenced",
+      "note": "صادق بوشكين غوغول وشجّعه، ويُروى أنه أعطاه فكرتي «المفتّش العام» و«الأرواح الميتة».",
+      "source": {
+        "name": "Wikipedia — Nikolai Gogol",
+        "url": "https://en.wikipedia.org/wiki/Nikolai_Gogol"
+      }
+    },
+    {
+      "to": "glinka",
+      "type": "inspired",
+      "note": "أوبرا غلينكا «رسلان ولودميلا» (1842) مأخوذة عن قصيدة بوشكين.",
+      "source": {
+        "name": "Wikipedia — Ruslan and Lyudmila (opera)",
+        "url": "https://en.wikipedia.org/wiki/Ruslan_and_Lyudmila_(opera)"
+      }
+    },
+    {
+      "to": "mussorgsky",
+      "type": "inspired",
+      "note": "أوبرا موسورغسكي «بوريس غودونوف» (1874) مأخوذة عن مسرحية بوشكين.",
+      "source": {
+        "name": "Wikipedia — Boris Godunov (opera)",
+        "url": "https://en.wikipedia.org/wiki/Boris_Godunov_(opera)"
+      }
+    },
+    {
+      "to": "rimsky-korsakov",
+      "type": "inspired",
+      "note": "أخذ ريمسكي كورساكوف عن بوشكين أوبرات منها «حكاية القيصر سلطان» (1900) و«الديك الذهبي» (1909).",
+      "source": {
+        "name": "Wikipedia — The Golden Cockerel",
+        "url": "https://en.wikipedia.org/wiki/The_Golden_Cockerel"
+      }
     }
   ],
   "events": [
-    { "date": "1833-03-23", "title": "صدور «يفغيني أونيغين» كاملة في مجلد واحد", "kind": "publication" }
+    {
+      "date": "1833-03-23",
+      "title": "صدور «يفغيني أونيغين» كاملة في مجلد واحد",
+      "kind": "publication"
+    }
   ],
   "sources": [
-    { "name": "Encyclopaedia Britannica — Aleksandr Pushkin", "url": "https://www.britannica.com/biography/Aleksandr-Pushkin" },
-    { "name": "Wikipedia — Alexander Pushkin", "url": "https://en.wikipedia.org/wiki/Alexander_Pushkin" }
+    {
+      "name": "Encyclopaedia Britannica — Aleksandr Pushkin",
+      "url": "https://www.britannica.com/biography/Aleksandr-Pushkin"
+    },
+    {
+      "name": "Wikipedia — Alexander Pushkin",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Pushkin"
+    }
+  ],
+  "inspiredWorks": [
+    {
+      "title": "رسلان ولودميلا",
+      "by": "غلينكا",
+      "bySlug": "glinka",
+      "year": 1842,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "بوريس غودونوف",
+      "by": "موسورغسكي",
+      "bySlug": "mussorgsky",
+      "year": 1874,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "يفغيني أونيغين",
+      "by": "تشايكوفسكي",
+      "bySlug": "tchaikovsky",
+      "year": 1879,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "دبّوس البستوني",
+      "by": "تشايكوفسكي",
+      "bySlug": "tchaikovsky",
+      "year": 1890,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "أليكو",
+      "by": "رحمانينوف",
+      "bySlug": "rachmaninoff",
+      "year": 1893,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "الديك الذهبي",
+      "by": "ريمسكي كورساكوف",
+      "bySlug": "rimsky-korsakov",
+      "year": 1909,
+      "kind": "أوبرا"
+    }
   ]
 }

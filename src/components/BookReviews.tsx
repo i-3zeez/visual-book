@@ -1,5 +1,6 @@
 "use client";
 
+import type { WorkNoun } from "@/lib/work-noun";
 import { useEffect, useState } from "react";
 import { LIMITS, type PublicReview } from "@/lib/submission-types";
 import { arabicNumber } from "@/lib/text";
@@ -37,7 +38,8 @@ function formatDate(iso: string) {
 interface Data { count: number; average: number; items: PublicReview[] }
 
 /** مراجعات القرّاء: المتوسّط، ثم نموذج الكتابة، ثم المراجعات المعتمدة */
-export function BookReviews({ slug }: { slug: string }) {
+export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا" } }: { slug: string; noun?: WorkNoun }) {
+  const work = `${noun.demo} ${noun.noun}`;
   const [data, setData] = useState<Data | null>(null);
   const [rating, setRating] = useState(0);
   const [hover, setHover] = useState(0);
@@ -59,7 +61,7 @@ export function BookReviews({ slug }: { slug: string }) {
     e.preventDefault();
     setError(null);
     if (!rating) return setError("اختر تقييمك من نجمة إلى خمس نجوم.");
-    if (text.trim().length < LIMITS.reviewMin) return setError("اكتب تعليقاً قصيراً على الأقل عن الكتاب.");
+    if (text.trim().length < LIMITS.reviewMin) return setError(`اكتب تعليقاً قصيراً على الأقل عن ${work}.`);
     const fd = new FormData(e.currentTarget);
     fd.set("book", slug);
     fd.set("rating", String(rating));
@@ -91,7 +93,7 @@ export function BookReviews({ slug }: { slug: string }) {
             <span className="rv-muted">من ٥ · {reviewsWord(data.count)}</span>
           </>
         ) : (
-          <span className="rv-muted">لا مراجعات منشورة بعد. كن أوّل من يقيّم هذا الكتاب.</span>
+          <span className="rv-muted">لا مراجعات منشورة بعد. كن أوّل من يقيّم {work}.</span>
         )}
       </div>
 
@@ -135,7 +137,7 @@ export function BookReviews({ slug }: { slug: string }) {
               maxLength={LIMITS.review}
               value={text}
               onChange={(e) => setText(e.target.value)}
-              placeholder="ما الذي بقي معك من هذا الكتاب؟"
+              placeholder={`ما الذي تريد قوله عن ${work}؟`}
               required
             />
           </label>

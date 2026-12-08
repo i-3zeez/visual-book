@@ -2,12 +2,20 @@ import { NextResponse, type NextRequest } from "next/server";
 import { clean, createSubmission, listSubmissions, newId, rateLimited } from "@/lib/submissions";
 import { ANONYMOUS, LIMITS, type PublicReview, type Submission } from "@/lib/submission-types";
 import { clientIp, requestHost } from "@/lib/request-host";
-import { getBookSlugs } from "@/lib/books";
 
 export const dynamic = "force-dynamic";
 
 const SLUG_RE = /^[a-z0-9-]{1,80}$/;
 const fail = (message: string, status = 400) => NextResponse.json({ ok: false, message }, { status });
+
+/** مهلة لكل عملية تخزين: الأفضل أن يرى الزائر رسالة واضحة بسرعة من أن يعلق الزرّ على «يُرسَل…» */
+const STORE_TIMEOUT_MS = 8000;
+function withTimeout<T>(p: Promise<T>, stage: string): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error(`timeout: ${stage}`)), STORE_TIMEOUT_MS);
+    p.then((v) => { clearTimeout(t); resolve(v); }, (e) => { clearTimeout(t); reject(e); });
+  });
+}
 
 /**
  * مراجعات كتاب معيّن المعتمدة فقط، مع متوسّط التقييم وعددها.
@@ -17,7 +25,7 @@ export async function GET(req: NextRequest) {
   const book = req.nextUrl.searchParams.get("book") ?? "";
   if (!SLUG_RE.test(book)) return fail("الكتاب غير معروف.");
   try {
-    const items: PublicReview[] = (await listSubmissions("approved", requestHost(req.headers), "review", book)).map((s) => ({
+    const items: PublicReview[] = (await withTimeout(listSubmissions("approved", requestHost(req.headers), "review", book), "list")).map((s) => ({
       id: s.id, name: s.name, rating: s.rating ?? 0, text: s.text ?? "", publishedAt: s.reviewedAt ?? s.createdAt,
     }));
     const count = items.length;
@@ -48,9 +56,8 @@ export async function POST(req: NextRequest) {
 
   const book = clean(form.get("book"), 80);
   if (!SLUG_RE.test(book)) return fail("الكتاب غير معروف.");
-  // التحقّق من وجود الكتاب المنشور؛ إن تعذّرت قراءة المحتوى في بيئة الدالّة نكتفي بشكل المعرّف
-  const slugs = await getBookSlugs().catch(() => null);
-  if (slugs?.length && !slugs.includes(book)) return fail("الكتاب غير معروف.");
+  // لا نقرأ مجلد الكتب هنا: قراءته كانت تُدخل آلاف ملفات المحتوى في حزمة الدالّة فتبطئ إقلاعها على Netlify
+  // حتى تنتهي المهلة. المراجعة تبقى قيد الاعتماد اليدوي في /admin، وشكل المعرّف يكفي.
 
   const rating = Number(form.get("rating"));
   if (!Number.isInteger(rating) || rating < 1 || rating > 5) return fail("اختر تقييمك من نجمة إلى خمس نجوم.");
@@ -73,10 +80,15 @@ export async function POST(req: NextRequest) {
   };
 
   try {
-    if (await rateLimited(clientIp(req.headers), LIMITS.perHour, host)) {
+    // حدّ المشاركات حماية إضافية فقط: إن تعثّر التخزين فيه لا نُسقط المراجعة بسببه
+    const limited = await withTimeout(rateLimited(clientIp(req.headers), LIMITS.perHour, host), "rate").catch((e) => {
+      console.error("[reviews] rate check failed", e);
+      return false;
+    });
+    if (limited) {
       return fail("وصلَنا منك عدد كبير من المشاركات في ساعة واحدة. عُد بعد قليل.", 429);
     }
-    await createSubmission(review, null, host);
+    await withTimeout(createSubmission(review, null, host), "save");
   } catch (e) {
     console.error("[reviews] save failed", e);
     return fail("تعذّر حفظ المراجعة الآن. حاول بعد قليل.", 500);

@@ -88,6 +88,71 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
     }
   };
 
+  // ——— التحريك بالسحب والتكبير ———
+  // الفأرة: اسحب مباشرة. اللمس: اضغط مطوّلاً ثم اسحب (السحب العادي يبقى لتمرير الصفحة).
+  const zoomed = view[2] < width - 0.5;
+  const clampView = (x: number, y: number, w: number): [number, number, number, number] => {
+    const cw = Math.min(width, Math.max(w, 90));
+    const ch = cw * (height / width);
+    return [Math.min(Math.max(x, 0), width - cw), Math.min(Math.max(y, 0), height - ch), cw, ch];
+  };
+  const zoomBy = (k: number) => setView((v) => {
+    const w = v[2] / k;
+    return clampView(v[0] + v[2] / 2 - Math.min(width, Math.max(w, 90)) / 2, v[1] + v[3] / 2 - Math.min(width, Math.max(w, 90)) * (height / width) / 2, w);
+  });
+  const drag = useRef<{ id: number; sx: number; sy: number; v: [number, number, number, number]; active: boolean; moved: boolean; timer?: number } | null>(null);
+  const suppressClick = useRef(false);
+  const [panning, setPanning] = useState(false);
+  const endDrag = () => {
+    if (drag.current?.timer) window.clearTimeout(drag.current.timer);
+    drag.current = null;
+    setPanning(false);
+  };
+  const activate = (pointerId: number) => {
+    const d = drag.current;
+    if (!d || d.id !== pointerId) return;
+    d.active = true;
+    setPanning(true);
+    svgRef.current?.setPointerCapture?.(pointerId);
+    navigator.vibrate?.(12);
+  };
+  const onPointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (!zoomed || (e.pointerType === "mouse" && e.button !== 0)) return;
+    suppressClick.current = false;
+    drag.current = { id: e.pointerId, sx: e.clientX, sy: e.clientY, v: view, active: false, moved: false };
+    if (e.pointerType === "mouse" || e.pointerType === "pen") return; // الفأرة تبدأ مع أول حركة
+    const id = e.pointerId;
+    drag.current.timer = window.setTimeout(() => activate(id), 280);
+  };
+  const onPointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const dx = e.clientX - d.sx, dy = e.clientY - d.sy;
+    const dist = Math.hypot(dx, dy);
+    if (!d.active) {
+      if (e.pointerType === "touch") { if (dist > 10) endDrag(); return; } // يمرّر الصفحة قبل الضغط المطوّل
+      if (dist < 4) return;
+      activate(e.pointerId);
+    }
+    if (dist > 4) d.moved = true;
+    setHover(null);
+    const r = svgRef.current!.getBoundingClientRect();
+    const k = d.v[2] / r.width;
+    setView(clampView(d.v[0] - dx * k, d.v[1] - dy * k, d.v[2]));
+  };
+  const onPointerUp = () => {
+    if (drag.current?.moved) suppressClick.current = true;
+    endDrag();
+  };
+  // أثناء السحب باللمس: امنع تمرير الصفحة (يلزم مستمع غير سلبي)
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const stop = (ev: TouchEvent) => { if (drag.current?.active) ev.preventDefault(); };
+    svg.addEventListener("touchmove", stop, { passive: false });
+    return () => svg.removeEventListener("touchmove", stop);
+  }, []);
+
   const list = selected ? byCountry.get(selected) ?? [] : [];
   const stroke = view[2] / width; // سماكة الحدود ثابتة بصرياً مع التقريب
 
@@ -107,7 +172,15 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
           <svg
             ref={svgRef}
             className="cmap-svg"
+            data-zoomed={zoomed || undefined}
+            data-panning={panning || undefined}
             viewBox={view.join(" ")}
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={onPointerUp}
+            onPointerCancel={endDrag}
+            onClickCapture={(e) => { if (suppressClick.current) { suppressClick.current = false; e.stopPropagation(); } }}
+            onContextMenu={(e) => { if (zoomed) e.preventDefault(); }}
             role="img"
             aria-label="خريطة العالم: اضغط على دولة لترى أعلامها"
             onMouseLeave={() => setHover(null)}
@@ -154,8 +227,13 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
               <span>{byCountry.get(hover.code)?.length ? `${byCountry.get(hover.code)!.length} من الأعلام` : "لا أعلام بعد"}</span>
             </div>
           )}
-          {selected && (
-            <button type="button" className="btn cmap-reset" onClick={() => setSelected(null)}>عرض العالم كله</button>
+          <div className="cmap-zoom" role="group" aria-label="تكبير الخريطة">
+            <button type="button" onClick={() => zoomBy(1.6)} disabled={view[2] <= 90.5} aria-label="تكبير">+</button>
+            <button type="button" onClick={() => zoomBy(1 / 1.6)} disabled={!zoomed} aria-label="تصغير">−</button>
+          </div>
+          {zoomed && <p className="cmap-hint" aria-hidden>اسحب لتحريك الخريطة · على الجوال: اضغط مطوّلاً ثم اسحب</p>}
+          {(selected || zoomed) && (
+            <button type="button" className="btn cmap-reset" onClick={() => { setSelected(null); setView([0, 0, width, height]); }}>عرض العالم كله</button>
           )}
         </div>
 

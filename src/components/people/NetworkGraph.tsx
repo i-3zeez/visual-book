@@ -1,10 +1,12 @@
 "use client";
 
+import { Flag } from "@/components/Flag";
+import "@/app/people.css";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { FIELD_LABELS, personHref, relationLabel, type PersonField, type RelationType } from "@/lib/people-types";
 
-export interface NetNode { id: string; name: string; field: PersonField; span: string; x: number; y: number }
+export interface NetNode { id: string; name: string; country?: string; field: PersonField; span: string; x: number; y: number }
 export interface NetEdge { from: string; to: string; type: RelationType; note: string; source: { name: string; url?: string } }
 
 /**
@@ -82,7 +84,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
           {selNode ? (
             <>
               <div className="nw-panel-head">
-                <Link href={personHref(selNode.id)} className="nw-panel-name">{selNode.name}</Link>
+                <Link href={personHref(selNode.id)} className="nw-panel-name">{selNode.name}</Link><Flag code={selNode.country} />
                 <span className="nw-panel-span">{FIELD_LABELS[selNode.field]} · {selNode.span}</span>
               </div>
               <ul className="nw-rel-list">
@@ -92,7 +94,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
                   return (
                     <li key={i}>
                       <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out)}</span>{" "}
-                      <button type="button" className="nw-link" onClick={() => setSel(other.id)}>{other.name}</button>
+                      <button type="button" className="nw-link" onClick={() => setSel(other.id)}>{other.name}</button><Flag code={other.country} />
                       <p>{e.note}</p>
                       <small>المصدر: {e.source.url ? <a href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.name}</a> : e.source.name}</small>
                     </li>

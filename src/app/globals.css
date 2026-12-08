@@ -1263,3 +1263,10 @@ html, body { overflow-x: clip; }
   .featured:hover, .vs-invite:hover { transform: none; }
 }
 @media (max-width: 720px) { .sort-bar-inline { margin-inline: auto; margin-top: 0.5rem; } .shelf-panel-head { justify-content: center; text-align: center; } }
+
+/* علم الدولة بجوار أسماء الأعلام (src/components/Flag.tsx) */
+.flag {
+  display: inline-block; margin-inline-start: 0.4em; font-size: 0.85em; line-height: 1;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
+  font-style: normal; font-weight: normal; vertical-align: 0.05em; cursor: default;
+}

@@ -29,7 +29,7 @@ export default async function MusicPage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro pp-intro-music">
-          <div className="eyebrow">المتحف الأدبي · مجلس الموسيقى</div>
+          <div className="eyebrow">المتحف الثقافي · مجلس الموسيقى</div>
           <h1>الموسيقى</h1>
           <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله، وروابط إلى مدوّناته الموسيقية الحرّة في مكتبة IMSLP.</p>
           <div className="ornament" aria-hidden>♪</div>

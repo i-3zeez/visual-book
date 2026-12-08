@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -77,7 +78,7 @@ export default async function ArticlePage({ params }: Props) {
               {!!people.length && (
                 <div className="mag-related">
                   <h2>أعلام المقال</h2>
-                  <ul>{people.map((p) => <li key={p.slug}><Link href={p.href}>{p.name}</Link></li>)}</ul>
+                  <ul>{people.map((p) => <li key={p.slug}><Link href={p.href}>{p.name}</Link><Flag code={p.country} /></li>)}</ul>
                 </div>
               )}
               {!!a.related?.length && (

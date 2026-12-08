@@ -70,7 +70,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
   for (const p of await getAllPeople()) {
     const s = personScopes(p);
     out.push({
-      t: p.name, d: p.epithet ?? p.roles.slice(0, 2).join("، "), h: personHref(p.slug), k: "person", s,
+      t: p.name, d: p.epithet ?? p.roles.slice(0, 2).join("، "), h: personHref(p.slug), k: "person", s, f: p.country,
       x: [p.fullName, p.nameLatin, p.era, ...p.roles, ...p.fields.map((f) => FIELD_LABELS[f])].filter(Boolean).join(" "), w: 4,
     });
     const seen = new Set<string>();

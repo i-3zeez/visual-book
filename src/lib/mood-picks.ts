@@ -103,15 +103,15 @@ export const getMoodPools = cache(async (): Promise<MoodPools> => {
     for (const { person, work } of list) {
       const p = await getPerson(person);
       const w = p?.status === "hidden" ? undefined : p?.works.find((x) => x.title === work);
-      if (!p || !w?.audio) continue;
+      if (!p || !w?.audio || (!w.audio.src && !w.audio.commons)) continue;
       pools[mood].music.push({
         key: `music/${person}/${work}`, slot: "music", title: w.title, by: p.name,
         from: [w.kind, w.audio.part].filter(Boolean).join(" · "),
         excerpt: w.note, href: personHref(person),
         audio: {
-          sources: commonsAudioSources(w.audio.commons),
+          sources: w.audio.src ? [{ src: w.audio.src, type: "audio/mpeg" }] : commonsAudioSources(w.audio.commons!),
           credit: [w.audio.performer, w.audio.license].filter(Boolean).join(" · ") || "ويكيميديا كومنز",
-          creditHref: commonsPage(w.audio.commons),
+          creditHref: w.audio.commons ? commonsPage(w.audio.commons) : undefined,
         },
       });
     }

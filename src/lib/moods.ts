@@ -48,7 +48,7 @@ export interface MoodPick {
   image?: { src: string; alt: string; overlayTitle?: boolean };
   visitor?: boolean;
   /** للمقطوعات: تسجيل حرّ من كومنز يُشغَّل في البطاقة */
-  audio?: { sources: { src: string; type?: string }[]; credit: string; creditHref: string };
+  audio?: { sources: { src: string; type?: string }[]; credit: string; creditHref?: string };
 }
 
 export type MoodPools = Record<MoodId, Record<MoodSlot, MoodPick[]>>;

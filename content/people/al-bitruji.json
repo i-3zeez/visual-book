@@ -1,0 +1,100 @@
+{
+  "slug": "al-bitruji",
+  "name": "البطروجي",
+  "fullName": "نور الدين أبو إسحاق البطروجي",
+  "nameLatin": "al-Bitruji",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فلكي",
+    "فيلسوف"
+  ],
+  "country": "ES",
+  "era": "دولة الموحّدين",
+  "schools": [
+    "andalusian"
+  ],
+  "born": {
+    "year": 1150,
+    "approx": true,
+    "label": "القرن السادس الهجري",
+    "place": {
+      "name": "وادي بطروش",
+      "country": "ES",
+      "lat": 38.43,
+      "lon": -4.75
+    }
+  },
+  "died": {
+    "year": 1204,
+    "approx": true,
+    "label": "نحو 1204",
+    "place": {
+      "name": "إشبيلية",
+      "country": "ES",
+      "lat": 37.39,
+      "lon": -5.98
+    }
+  },
+  "summary": "فلكي أندلسي حاول بناء نظام للكون بديل عن أفلاك بطليموس، وتُرجم كتابه إلى اللاتينية والعبرية.",
+  "bio": {
+    "early": [
+      "نُسب إلى بطروش قرب قرطبة، وتتلمذ على الفيلسوف ابن طفيل في إشبيلية."
+    ],
+    "life": [
+      "ألّف «كتاب في الهيئة» محاولاً تفسير حركة الكواكب بأفلاك متّحدة المركز، نقداً لنموذج بطليموس، على نهج ابن طفيل وابن رشد.",
+      "ترجمه ميخائيل سكوت إلى اللاتينية سنة 1217، فصار موضع نقاش في جامعات أوروبا."
+    ],
+    "death": [
+      "توفي في إشبيلية نحو 1204."
+    ],
+    "distinction": [
+      "النقد: مساءلة بطليموس.",
+      "المدرسة: ثمرة فلسفة الأندلس.",
+      "الأثر: حاضر في فلك أوروبا الوسيطة."
+    ]
+  },
+  "works": [
+    {
+      "title": "كتاب في الهيئة",
+      "kind": "فلك"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "وادي بطروش",
+      "country": "ES",
+      "lat": 38.43,
+      "lon": -4.75,
+      "note": "نسبته"
+    },
+    {
+      "name": "إشبيلية",
+      "country": "ES",
+      "lat": 37.39,
+      "lon": -5.98,
+      "note": "التعلّم ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ptolemy",
+      "type": "wrote-about",
+      "note": "نقد البطروجي في «كتاب الهيئة» أفلاك بطليموس واقترح بديلاً عنها.",
+      "source": {
+        "name": "Wikipedia — Nur ad-Din al-Bitruji",
+        "url": "https://en.wikipedia.org/wiki/Nur_ad-Din_al-Bitruji"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — al-Bitruji"
+    },
+    {
+      "name": "Wikipedia — Nur ad-Din al-Bitruji",
+      "url": "https://en.wikipedia.org/wiki/Nur_ad-Din_al-Bitruji"
+    }
+  ]
+}

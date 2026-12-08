@@ -41,6 +41,7 @@
     { "name": "مراكش", "country": "MA", "lat": 31.63, "lon": -8.0, "to": 1185, "note": "في بلاط الموحّدين، ووفاته" }
   ],
   "relations": [
+    {"to": "al-bitruji", "type": "taught", "note": "تتلمذ البطروجي على ابن طفيل في الفلك والفلسفة، وصرّح بذلك في كتابه.", "source": {"name": "Wikipedia — Nur ad-Din al-Bitruji", "url": "https://en.wikipedia.org/wiki/Nur_ad-Din_al-Bitruji"}},
     {
       "to": "ibn-rushd",
       "type": "patron",

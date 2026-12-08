@@ -3,12 +3,12 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import "../owner.css";
 
 export const metadata: Metadata = {
-  title: "كلمة المالك",
-  description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مالك منصّة مَرقوم، عن فكرتها ورسالتها.",
+  title: "كلمة المؤسّس",
+  description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.",
   alternates: { canonical: "/owner-word" },
 };
 
-/** نصّ الكلمة كما كتبها المالك حرفياً، بعلامات ترقيمه وتشكيله */
+/** نصّ الكلمة كما كتبها المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */
 const PARAGRAPHS = [
   "لطالما آمنتُ بأنّ ما يتركه الإنسان من أدبٍ وفنٍّ وموسيقى ليس مجرّد أعمالٍ تنتمي إلى زمنٍ مضى، بل هو ذاكرةٌ حيّة، تحفظ ملامح الحضارات، وتروي حكاية الإنسان في بحثه الدائم عن المعنى والجمال.",
   "ومن هذا الإيمان، وُلدت «مرقوم».",
@@ -28,9 +28,8 @@ export default function OwnerWordPage() {
       <SiteHeader />
       <main className="container">
         <article className="owner-letter">
-          <header className="owner-head">
-            <div className="eyebrow">من صاحب المنصّة</div>
-            <h1>كلمة المالك</h1>
+          <header className="owner-head owner-head-navy">
+            <h1>كلمة المؤسّس</h1>
             <div className="ornament" aria-hidden>✦</div>
           </header>
           <div className="owner-body">

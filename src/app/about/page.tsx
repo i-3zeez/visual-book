@@ -124,7 +124,7 @@ export default function AboutPage() {
             ))}
           </div>
           <p className="about-more">
-            <Link href="/owner-word" className="btn btn-primary">اقرأ كلمة المالك</Link>
+            <Link href="/owner-word" className="btn btn-primary">اقرأ كلمة المؤسّس</Link>
           </p>
         </article>
       </main>

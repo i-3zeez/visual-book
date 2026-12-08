@@ -4,6 +4,8 @@ import { arabicNumber } from "@/lib/text";
 import "@/app/art.css";
 import "@/app/magazine.css";
 
+const LEAVES = 9;
+
 /** غلاف العدد: صورة كاملة، وترويسة المجلّة في أعلاه، وعناوين العدد في أسفله */
 export function MagazineCover({ issue, size = "large", link = true, eager }: {
   issue: Issue; size?: "large" | "small"; link?: boolean; eager?: boolean;
@@ -36,8 +38,15 @@ export function MagazineCover({ issue, size = "large", link = true, eager }: {
     </>
   );
   const cls = `mag-cover mag-cover-${size}`;
+  // الغلاف الرابط مجلّةٌ تنفتح عند المرور: الغلاف ينثني على كعبه (يمين، كالكتاب العربي) وتتقلّب الأوراق تحته
   return link ? (
-    <Link href={issueHref(issue.slug)} className={cls} aria-label={`العدد ${issue.number}: ${issue.title}`}>{inner}</Link>
+    <Link href={issueHref(issue.slug)} className={`mag-book mag-book-${size}`} aria-label={`العدد ${issue.number}: ${issue.title}`}>
+      <span className="mag-leaves" aria-hidden>
+        {Array.from({ length: LEAVES }, (_, i) => <span key={i} className="mag-leaf" style={{ "--i": i } as React.CSSProperties} />)}
+        <span className="mag-shine" />
+      </span>
+      <span className={cls}>{inner}<span className="mag-shine" aria-hidden /></span>
+    </Link>
   ) : (
     <div className={cls}>{inner}</div>
   );

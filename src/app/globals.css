@@ -1078,7 +1078,7 @@ html, body { overflow-x: clip; }
 }
 @media (prefers-reduced-motion: reduce) { .sort-options button { transition: none; } }
 /* ==========================================================================
-   اللمعة الذهبية — موحّدة على كل عنصر تفاعلي في الموقع
+   اللمعة — موحّدة على كل عنصر تفاعلي في الموقع (كحلي ليلي في الفاتح، أبيض زجاجي في الداكن)
    شعاع من ذهب المخطوطات يعبر العنصر من اليمين إلى اليسار (اتجاه القراءة)
    عند التمرير أو التركيز بلوحة المفاتيح، وعند اللمس على الجوال.
    الشعاع خلفية متحرّكة داخل العنصر نفسه (background-position)، فلا يحتاج
@@ -1086,21 +1086,30 @@ html, body { overflow-x: clip; }
    كل غلاف أو لوحة أو بطاقة أو زرّ يُضاف لاحقاً بالأصناف نفسها يأخذ التأثير تلقائياً.
    ========================================================================== */
 :root {
-  /* شعاع كريمي ساطع: للأغلفة والألواح الداكنة والأزرار الذهبية الممتلئة */
-  --shine-hi: rgba(255, 238, 196, 0.8);
-  --shine-lo: rgba(232, 207, 150, 0.2);
+  /* شعاع أبيض زجاجي: للأغلفة والألواح الداكنة والأزرار الممتلئة */
+  --shine-hi: rgba(255, 255, 255, 0.55);
+  --shine-lo: rgba(255, 255, 255, 0.14);
+  /* الأزرار والأيقونات الصغيرة: كحلي ليلي في الفاتح، أبيض زجاجي في الداكن */
+  --shine-ui-hi: rgba(58, 99, 181, 0.34);
+  --shine-ui-lo: rgba(58, 99, 181, 0.09);
+  --shine-fill-hi: rgba(255, 255, 255, 0.6);
+  --shine-fill-lo: rgba(255, 255, 255, 0.16);
   --shine-dur: 1.25s;
   --shine-ease: cubic-bezier(0.45, 0, 0.25, 1);
 }
-/* على الأسطح الفاتحة يختفي الكريمي، فيصير الشعاع ذهبياً صريحاً */
+[data-theme="dark"] {
+  --shine-ui-hi: rgba(255, 255, 255, 0.36);
+  --shine-ui-lo: rgba(255, 255, 255, 0.08);
+}
+/* على الأسطح الفاتحة يختفي الأبيض، فيصير الشعاع كحلياً ليلياً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
 ) {
-  --shine-hi: rgba(214, 180, 98, 0.55);
-  --shine-lo: rgba(43, 68, 112, 0.12);
+  --shine-hi: var(--shine-ui-hi);
+  --shine-lo: var(--shine-ui-lo);
 }
 [data-theme="dark"] :where(
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
@@ -1108,13 +1117,13 @@ html, body { overflow-x: clip; }
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
 ) {
-  --shine-hi: rgba(240, 214, 150, 0.42);
-  --shine-lo: rgba(140, 170, 225, 0.1);
+  --shine-hi: var(--shine-ui-hi);
+  --shine-lo: var(--shine-ui-lo);
 }
 /* العناصر الممتلئة بالذهب (الزر الرئيسي، الرفّ الحالي) تبقى بالشعاع الكريمي */
 [data-theme] :where(.btn-primary, [aria-current="page"], .player .play) {
-  --shine-hi: rgba(255, 246, 222, 0.85);
-  --shine-lo: rgba(255, 238, 196, 0.25);
+  --shine-hi: var(--shine-fill-hi);
+  --shine-lo: var(--shine-fill-lo);
 }
 
 /* المضيفون: ::after للأزرار والبطاقات والألواح، و ::before للأغلفة (::after فيها كعب الكتاب) */
@@ -1215,7 +1224,9 @@ html, body { overflow-x: clip; }
 @container (min-width: 1040px) { .mood-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .mood-card {
   background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
-  animation: mood-in 0.5s var(--ease) both;
+  /* backwards لا both: كي لا تحبس الحركة الختامية transform فيعمل التكبير عند التمرير */
+  animation: mood-in 0.5s var(--ease) backwards;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.25s var(--ease);
 }
 .mood-card:nth-child(2) { animation-delay: 0.06s; }
 .mood-card:nth-child(3) { animation-delay: 0.12s; }
@@ -1223,6 +1234,16 @@ html, body { overflow-x: clip; }
 @keyframes mood-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .mood-card { animation: none; } .mood-option:hover { transform: none; } }
 .mood-card:hover { border-color: var(--accent); }
+/* البطاقة تتمدّد قليلاً وترتفع عند وضع المؤشّر */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .mood-card:not(.mood-card-empty):hover {
+    transform: translateY(-4px) scale(1.025);
+    box-shadow: var(--shadow-hover, var(--shadow));
+    position: relative; z-index: 1;
+  }
+  .mood-card .mood-art img { transition: transform 0.6s var(--ease); }
+  .mood-card:hover .mood-art img { transform: scale(1.05); }
+}
 .mood-card-link { display: flex; flex-direction: column; height: 100%; padding: 1.1rem 1.15rem 1rem; color: inherit; text-decoration: none; }
 .mood-card-empty { padding: 1.1rem 1.15rem; color: var(--muted); }
 .mood-card-kind { color: var(--accent); font-size: 0.9rem; letter-spacing: 0.02em; }
@@ -1292,7 +1313,7 @@ html, body { overflow-x: clip; }
 /* شعاع ذهبي يعبر الشريط، وحلقة نبض حول رمز الموسيقى */
 .mood-listen::after {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(105deg, transparent 35%, rgba(232, 207, 150, 0.10) 45%, rgba(255, 238, 196, 0.22) 50%, rgba(232, 207, 150, 0.10) 55%, transparent 65%) 100% 0 / 300% 100% no-repeat;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.06) 45%, rgba(255, 255, 255, 0.2) 50%, rgba(255, 255, 255, 0.06) 55%, transparent 65%) 100% 0 / 300% 100% no-repeat;
 }
 .mood-listen-note { position: relative; transition: transform 0.45s var(--ease), background-color 0.3s var(--ease), color 0.3s var(--ease); }
 .mood-listen-note::before {
@@ -1362,24 +1383,41 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { .atlas-hero h1, .otd .hero h1 { animation: none; } }
 
 /* ==========================================================================
-   توهّج العناوين بالكحلي الليلي (كل الأقسام)
+   توهّج كحلي ليلي خلف عناوين الأقسام: في الوضع الداكن فقط.
+   الفاتح والبني بلا توهّج، والعناوين نفسها بلا ظلال في كل السمات.
    ========================================================================== */
-:root, [data-theme="light"], [data-theme="sepia"] { --title-glow: #3a63b5; }
+:root, [data-theme="light"], [data-theme="sepia"] { --title-glow: transparent; }
 [data-theme="dark"] { --title-glow: #4f76c0; }
-main h1 {
-  text-shadow:
-    0 0 14px color-mix(in srgb, var(--title-glow) 45%, transparent),
-    0 0 38px color-mix(in srgb, var(--title-glow) 28%, transparent);
-}
 :where(.atlas-hero, .pp-intro) { position: relative; isolation: isolate; }
-:where(.atlas-hero, .pp-intro)::before {
+[data-theme="dark"] :where(.atlas-hero, .pp-intro)::before {
   content: ""; position: absolute; z-index: -1; inset-inline: 0; top: 0.5rem; margin-inline: auto;
   width: min(560px, 92%); aspect-ratio: 2 / 1;
   background: radial-gradient(closest-side, color-mix(in srgb, var(--title-glow) 26%, transparent), transparent);
   pointer-events: none;
 }
-/* العناوين ذات التعبئة المتدرّجة: الظل النصّي يطمسها، فالتوهّج عبر drop-shadow */
-main :is(.pp-intro h1, .atlas-hero h1, .otd .hero h1) {
-  text-shadow: none;
-  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--title-glow) 40%, transparent));
+
+/* ==========================================================================
+   الوضع الفاتح: هالة كحلية ناعمة تتبع المؤشّر في كل الموقع (src/components/CursorGlow.tsx)
+   وتوهّج كحلي هادئ حول ما تحت المؤشّر. الداكن لا يتأثر.
+   ========================================================================== */
+.cursor-glow {
+  position: fixed; inset: 0; z-index: 60; pointer-events: none;
+  opacity: 0; transition: opacity 0.6s var(--ease);
+  background:
+    radial-gradient(260px circle at var(--gx, 50%) var(--gy, 50%), rgba(58, 99, 181, 0.13), transparent 70%),
+    radial-gradient(620px circle at var(--gx, 50%) var(--gy, 50%), rgba(43, 68, 112, 0.06), transparent 70%);
+  mix-blend-mode: multiply;
+}
+:is([data-theme="light"], [data-theme="sepia"]) .cursor-glow[data-on] { opacity: 1; }
+[data-theme="dark"] .cursor-glow { display: none; }
+@media print { .cursor-glow { display: none; } }
+
+@media (hover: hover) and (pointer: fine) {
+  :is([data-theme="light"], [data-theme="sepia"]) :is(.shelf-block, .section):hover::before {
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+    box-shadow: 0 0 0 4px rgba(58, 99, 181, 0.06), 0 22px 46px -26px rgba(43, 68, 112, 0.45);
+  }
+  :is([data-theme="light"], [data-theme="sepia"]) :is(.mood-card:not(.mood-card-empty), .cast-item, .featured):hover {
+    box-shadow: 0 0 0 3px rgba(58, 99, 181, 0.08), 0 20px 40px -22px rgba(43, 68, 112, 0.5);
+  }
 }

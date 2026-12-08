@@ -20,8 +20,12 @@ export const MUSIC_SRC = settings.music?.src || "/audio/marqom-theme-v4.mp3";
 export const MUSIC_VOLUME = Math.min(1, Math.max(0, (settings.music?.volume ?? 25) / 100));
 const MUTED_KEY = "vb:music-muted";
 const FADE_MS = 700;
-/** ظهور تدريجي عند بدء الموسيقى */
-const FADE_IN_MS = 3000;
+/**
+ * ظهور تدريجي عند بدء الموسيقى: قصير، وعلى منحنى يرتفع سريعاً في أوله (الجذر التربيعي)
+ * لأن الأذن تسمع الصوت بمقياس لوغاريتمي؛ الخفوت الخطّي الطويل من الصفر كان يُبقي
+ * الموسيقى شبه صامتة في ثانيتها الأولى فتبدو متأخرة.
+ */
+const FADE_IN_MS = 1200;
 
 interface MusicState {
   muted: boolean;
@@ -43,7 +47,7 @@ function set(patch: Partial<MusicState>) {
   listeners.forEach((l) => l());
 }
 
-function fadeTo(target: number, then?: () => void, ms = FADE_MS) {
+function fadeTo(target: number, then?: () => void, ms = FADE_MS, curve: (t: number) => number = (t) => t) {
   if (!audio) return;
   if (fadeTimer) clearInterval(fadeTimer);
   const a = audio;
@@ -52,7 +56,7 @@ function fadeTo(target: number, then?: () => void, ms = FADE_MS) {
   let i = 0;
   fadeTimer = setInterval(() => {
     i++;
-    a.volume = Math.min(1, Math.max(0, from + ((target - from) * i) / steps));
+    a.volume = Math.min(1, Math.max(0, from + (target - from) * curve(i / steps)));
     if (i >= steps) {
       if (fadeTimer) clearInterval(fadeTimer);
       fadeTimer = null;
@@ -73,7 +77,7 @@ async function tryPlay(): Promise<boolean> {
   audio.volume = 0;
   try {
     await audio.play();
-    fadeTo(MUSIC_VOLUME, undefined, FADE_IN_MS);
+    fadeTo(MUSIC_VOLUME, undefined, FADE_IN_MS, Math.sqrt);
     return true;
   } catch {
     return false;
@@ -86,7 +90,15 @@ function stop() {
   fadeTo(0, () => a.pause());
 }
 
-const UNLOCK_EVENTS = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"] as const;
+/**
+ * المتصفحات لا تسمح بالتشغيل إلا داخل حدث «تفعيل» حقيقي: في الجوّال هو رفع الإصبع
+ * (touchend / pointerup / click) لا لمسه (touchstart)، والتمرير لا يُعدّ تفاعلاً أصلاً.
+ * فنستمع لكل هذه الأحداث حتى تبدأ الموسيقى مع أول لمسة مكتملة بدل أن تنتظر نقرة لاحقة.
+ */
+const UNLOCK_EVENTS = [
+  "pointerdown", "pointerup", "mousedown", "touchstart", "touchend", "click",
+  "keydown", "keyup", "wheel", "scroll",
+] as const;
 
 function waitForInteraction() {
   const unlock = async () => {

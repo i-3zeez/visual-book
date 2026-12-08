@@ -85,6 +85,7 @@
     }
   ],
   "relations": [
+    {"to": "van-gogh", "type": "influenced", "note": "أُعجب فان غوخ بالمطبوعات اليابانية وكتب لأخيه ثيو عن «الموجة» لهوكوساي سنة 1888.", "source": {"name": "Wikipedia — Vincent van Gogh", "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"}},
     {
       "to": "monet",
       "type": "influenced",

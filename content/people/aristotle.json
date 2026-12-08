@@ -39,6 +39,7 @@
     { "title": "تاريخ الحيوان", "kind": "علم أحياء" }
   ],
   "relations": [
+    {"to": "sophocles", "type": "wrote-about", "note": "اتّخذ أرسطو في «فن الشعر» مسرحية سوفوكليس «أوديب ملكاً» نموذجاً للمأساة المحكمة.", "source": {"name": "Wikipedia — Poetics (Aristotle)", "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)"}},
     {
       "to": "al-farabi",
       "type": "influenced",

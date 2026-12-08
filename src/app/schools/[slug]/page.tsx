@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { PersonCard } from "@/components/people/PersonCard";
+import { ArtGallery } from "@/components/Art";
+import { getAllArtworks } from "@/lib/art";
+import { FIELD_LABELS, getSchool, getSchoolMembers, getSchoolSlugs } from "@/lib/people";
+import { toCard } from "@/lib/people-view";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return (await getSchoolSlugs()).map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const s = await getSchool((await params).slug);
+  return s ? { title: `${s.name} — المتحف الأدبي`, description: s.summary } : {};
+}
+
+export default async function SchoolPage({ params }: Props) {
+  const { slug } = await params;
+  const s = await getSchool(slug);
+  if (!s) notFound();
+  const members = await getSchoolMembers(slug);
+  const artSlugs = new Set(members.flatMap((m) => m.works.filter((w) => w.ref?.type === "art").map((w) => w.ref!.slug)));
+  const art = (await getAllArtworks()).filter((a) => artSlugs.has(a.slug));
+  return (
+    <>
+      <SiteHeader />
+      <main className="container">
+        <nav className="pp-crumbs" aria-label="مسار التصفح">
+          <Link href="/museum">المتحف الأدبي</Link><span aria-hidden>‹</span><Link href="/museum#schools">المدارس</Link>
+        </nav>
+        <section className="pp-intro">
+          <div className="eyebrow">{s.fields.map((f) => FIELD_LABELS[f]).join(" · ")} · {s.period.label ?? s.period.from}</div>
+          <h1>{s.name}</h1>
+          {s.nameLatin && <div className="pp-fullname latin">{s.nameLatin}</div>}
+          <p>{s.summary}</p>
+          <div className="ornament" aria-hidden>✦</div>
+        </section>
+        <div className="pp-body">
+          <section className="section"><h2>عن المدرسة</h2><div className="prose">{s.description.map((t, i) => <p key={i}>{t}</p>)}</div></section>
+          {!!s.traits?.length && (
+            <section className="section"><h2>سماتها</h2><ul className="pp-distinct">{s.traits.map((t) => <li key={t}>{t}</li>)}</ul></section>
+          )}
+          {!!members.length && (
+            <section className="section"><h2>من أعلامها</h2><div className="pp-grid">{members.map((m) => <PersonCard key={m.slug} p={toCard(m)} />)}</div></section>
+          )}
+          {!!art.length && <section className="section"><h2>من لوحاتها على مرقوم</h2><ArtGallery artworks={art} label={`لوحات ${s.name}`} /></section>}
+          <section className="section">
+            <h2>المصادر</h2>
+            <ul className="pp-sources">{s.sources.map((x, i) => <li key={i}>{x.url ? <a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a> : x.name}</li>)}</ul>
+          </section>
+        </div>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

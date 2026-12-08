@@ -1,0 +1,42 @@
+{
+  "slug": "andalusian",
+  "name": "الأدب والفكر الأندلسي",
+  "nameLatin": "Al-Andalus literature and thought",
+  "fields": [
+    "literature",
+    "poetry",
+    "philosophy",
+    "science"
+  ],
+  "period": {
+    "from": 756,
+    "to": 1492,
+    "label": "القرن الثامن – الخامس عشر الميلادي"
+  },
+  "countries": [
+    "ES",
+    "PT",
+    "MA"
+  ],
+  "summary": "ثقافة الأندلس العربية: شعر رقيق وموشّحات، وفلسفة وطب وفقه بلغت أوروبا عبر الترجمة.",
+  "description": [
+    "ازدهرت في قرطبة وإشبيلية وغرناطة حضارة عربية جمعت المشرق والمغرب، فكان لها شعرها ونثرها وعلماؤها. ابتكر الأندلسيون الموشّح والزجل، وكتبوا في الحب والطبيعة بلغة رقيقة.",
+    "وبلغت الفلسفة ذروتها مع ابن طفيل وابن رشد، وتُرجمت شروح ابن رشد لأرسطو إلى اللاتينية فأثّرت في الجامعات الأوروبية قروناً."
+  ],
+  "traits": [
+    "الموشّحات والزجل",
+    "وصف الطبيعة والحدائق",
+    "الجمع بين الأدب والفلسفة والطب",
+    "جسر بين الشرق والغرب"
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Al-Andalus",
+      "url": "https://www.britannica.com/place/al-Andalus"
+    },
+    {
+      "name": "Wikipedia — Al-Andalus",
+      "url": "https://en.wikipedia.org/wiki/Al-Andalus"
+    }
+  ]
+}

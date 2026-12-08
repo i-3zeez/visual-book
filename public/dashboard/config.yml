@@ -607,6 +607,242 @@ collections:
           - { name: publisher, label: الناشر, widget: string, required: false }
           - { name: url, label: الرابط, widget: string, required: false }
 
+  # ———————————————————————— الأعلام والمدارس (السير والمتحف والموسيقى) ————————————————————————
+  - name: people
+    label: الأعلام (السير الذاتية)
+    label_singular: علَم
+    description: سير الأدباء والشعراء والفلاسفة والعلماء والرسّامين والموسيقيين. تظهر في /people والمتحف الأدبي والموسيقى وشبكة العلاقات والخريطة والأطلس. كل علاقة تحتاج مصدراً يوثّقها.
+    icon: person_book
+    folder: content/people
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: name
+    summary: "{{name}} — {{summary}}"
+    sortable_fields: [name]
+    preview_path: "/people/{{slug}}"
+    fields:
+      - name: slug
+        label: معرّف العلَم في الرابط
+        hint: "بالإنجليزية الصغيرة وشَرطات، مثل `al-mutanabbi` أو `beethoven`. لا يُغيَّر بعد الإنشاء."
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "حروف إنجليزية صغيرة وأرقام وشَرطات فقط"]
+      - { name: name, label: الاسم المعروف, widget: string }
+      - { name: fullName, label: الاسم الكامل, widget: string, required: false }
+      - { name: nameLatin, label: الاسم بالحروف اللاتينية, widget: string, required: false }
+      - { name: epithet, label: لقب يظهر تحت الاسم, widget: string, required: false }
+      - { name: wikidata, label: معرّف ويكي بيانات (Q…), widget: string, required: false }
+      - name: fields
+        label: المجالات
+        widget: select
+        multiple: true
+        options:
+          - { label: الأدب, value: literature }
+          - { label: الشعر, value: poetry }
+          - { label: الفلسفة, value: philosophy }
+          - { label: العلوم, value: science }
+          - { label: الرسم, value: painting }
+          - { label: الموسيقى, value: music }
+      - { name: roles, label: الأدوار, widget: list, field: { name: role, label: دور, widget: string } }
+      - { name: country, label: رمز الدولة (حرفان), widget: string, hint: "رمز الدولة الحديثة مثل IQ أو RU أو FR" }
+      - { name: countries, label: دول أخرى, widget: list, required: false, field: { name: c, label: رمز, widget: string } }
+      - { name: era, label: العصر, widget: string, required: false }
+      - { name: schools, label: المدارس (معرّفاتها), widget: relation, collection: schools, value_field: slug, search_fields: [name], display_fields: [name], multiple: true, required: false }
+      - name: born
+        label: الميلاد
+        widget: object
+        required: false
+        fields:
+          - { name: year, label: السنة الميلادية (سالبة قبل الميلاد), widget: number, value_type: int }
+          - { name: date, label: التاريخ الكامل YYYY-MM-DD, widget: string, required: false }
+          - { name: approx, label: تقريبي, widget: boolean, required: false }
+          - { name: label, label: نص العرض, widget: string, required: false }
+          - name: place
+            label: المكان
+            widget: object
+            required: false
+            fields:
+              - { name: name, label: الاسم, widget: string }
+              - { name: country, label: رمز الدولة, widget: string }
+              - { name: lat, label: خط العرض, widget: number, value_type: float, required: false }
+              - { name: lon, label: خط الطول, widget: number, value_type: float, required: false }
+      - name: died
+        label: الوفاة
+        widget: object
+        required: false
+        fields:
+          - { name: year, label: السنة الميلادية (سالبة قبل الميلاد), widget: number, value_type: int }
+          - { name: date, label: التاريخ الكامل YYYY-MM-DD, widget: string, required: false }
+          - { name: approx, label: تقريبي, widget: boolean, required: false }
+          - { name: label, label: نص العرض, widget: string, required: false }
+          - name: place
+            label: المكان
+            widget: object
+            required: false
+            fields:
+              - { name: name, label: الاسم, widget: string }
+              - { name: country, label: رمز الدولة, widget: string }
+              - { name: lat, label: خط العرض, widget: number, value_type: float, required: false }
+              - { name: lon, label: خط الطول, widget: number, value_type: float, required: false }
+      - { name: summary, label: سطر تعريفي, widget: text }
+      - name: portrait
+        label: صورة شخصية (ويكيميديا كومنز، ملكية عامة)
+        widget: object
+        required: false
+        fields:
+          - { name: commons, label: اسم الملف في كومنز, widget: string }
+          - { name: alt, label: وصف الصورة, widget: string }
+      - name: bio
+        label: السيرة
+        widget: object
+        fields:
+          - { name: early, label: المولد والنشأة, widget: list, field: { name: p, label: فقرة, widget: text } }
+          - { name: life, label: قصة حياته, widget: list, field: { name: p, label: فقرة, widget: text } }
+          - { name: death, label: وفاته, widget: list, required: false, field: { name: p, label: فقرة, widget: text } }
+          - { name: distinction, label: ما تميّز به, widget: list, field: { name: p, label: فقرة, widget: text } }
+      - name: works
+        label: أعماله
+        widget: list
+        summary: "{{fields.title}}"
+        fields:
+          - { name: title, label: العنوان, widget: string }
+          - { name: titleOriginal, label: العنوان الأصلي, widget: string, required: false }
+          - { name: year, label: السنة, widget: number, value_type: int, required: false }
+          - { name: date, label: التاريخ (نص), widget: string, required: false }
+          - { name: kind, label: النوع, widget: string, required: false }
+          - { name: note, label: ملاحظة, widget: text, required: false }
+          - name: ref
+            label: رابط في مَرقوم
+            widget: object
+            required: false
+            fields:
+              - { name: type, label: النوع, widget: select, options: [{ label: كتاب, value: book }, { label: لوحة, value: art }] }
+              - { name: slug, label: المعرّف, widget: string }
+          - { name: imslp, label: رابط IMSLP, widget: string, required: false }
+      - name: journeys
+        label: أماكن حياته ورحلاته
+        widget: list
+        required: false
+        summary: "{{fields.name}}"
+        fields:
+          - { name: name, label: المكان, widget: string }
+          - { name: country, label: رمز الدولة, widget: string }
+          - { name: lat, label: خط العرض, widget: number, value_type: float, required: false }
+          - { name: lon, label: خط الطول, widget: number, value_type: float, required: false }
+          - { name: from, label: من سنة, widget: number, value_type: int, required: false }
+          - { name: to, label: إلى سنة, widget: number, value_type: int, required: false }
+          - { name: note, label: ملاحظة, widget: string, required: false }
+      - name: commentaries
+        label: شروح أبيات أو مقاطع
+        widget: list
+        required: false
+        fields:
+          - { name: text, label: النص, widget: text }
+          - { name: work, label: من عمل, widget: string, required: false }
+          - { name: explanation, label: الشرح, widget: text }
+      - name: relations
+        label: شبكة العلاقات
+        hint: تُكتب العلاقة في ملف أحد الطرفين فقط، والعكسية تظهر تلقائياً. المصدر إلزامي.
+        widget: list
+        required: false
+        summary: "{{fields.type}} → {{fields.to}}"
+        fields:
+          - { name: to, label: العلَم الآخر, widget: relation, collection: people, value_field: slug, search_fields: [name], display_fields: [name] }
+          - name: type
+            label: نوع العلاقة
+            widget: select
+            options:
+              - { label: أثّر في, value: influenced }
+              - { label: أستاذه (الآخر تلميذ), value: taught }
+              - { label: رعاه, value: patron }
+              - { label: ألهم عملاً لـ, value: inspired }
+              - { label: ترجم له, value: translated }
+              - { label: كتب عنه أو شرحه, value: wrote-about }
+              - { label: صداقة, value: friend }
+              - { label: خصومة أو منافسة, value: rival }
+              - { label: تعاون, value: collaborated }
+              - { label: لقاء أو مراسلة, value: met }
+              - { label: قرابة, value: family }
+          - { name: note, label: طبيعة العلاقة, widget: text }
+          - name: source
+            label: المصدر
+            widget: object
+            fields:
+              - { name: name, label: اسم المصدر, widget: string }
+              - { name: url, label: الرابط, widget: string, required: false }
+      - name: inspiredWorks
+        label: أعمال استُلهمت منه
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: العنوان, widget: string }
+          - { name: by, label: صاحبها, widget: string }
+          - { name: bySlug, label: معرّف صاحبها, widget: string, required: false }
+          - { name: year, label: السنة, widget: number, value_type: int, required: false }
+          - { name: kind, label: النوع, widget: string, required: false }
+          - { name: note, label: ملاحظة, widget: text, required: false }
+      - name: events
+        label: أحداث بتاريخ (لـ«في مثل هذا اليوم»)
+        widget: list
+        required: false
+        fields:
+          - { name: date, label: التاريخ YYYY-MM-DD, widget: string }
+          - { name: title, label: الحدث, widget: string }
+          - name: kind
+            label: النوع
+            widget: select
+            required: false
+            options: [{ label: صدور, value: publication }, { label: عرض أول, value: premiere }, { label: معرض, value: exhibition }, { label: آخر, value: other }]
+      - name: sources
+        label: المصادر
+        widget: list
+        fields:
+          - { name: name, label: اسم المصدر, widget: string }
+          - { name: url, label: الرابط, widget: string, required: false }
+      - { name: status, label: الحالة, widget: select, required: false, options: [{ label: منشور, value: published }, { label: مخفي, value: hidden }] }
+
+  - name: schools
+    label: المدارس والحركات
+    label_singular: مدرسة
+    description: المدارس الأدبية والفنية والموسيقية التي ينتمي إليها الأعلام.
+    icon: account_balance
+    folder: content/schools
+    format: json
+    extension: json
+    slug: "{{fields.slug}}"
+    identifier_field: name
+    summary: "{{name}}"
+    preview_path: "/schools/{{slug}}"
+    fields:
+      - name: slug
+        label: معرّف المدرسة
+        widget: string
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "حروف إنجليزية صغيرة وأرقام وشَرطات فقط"]
+      - { name: name, label: الاسم, widget: string }
+      - { name: nameLatin, label: الاسم باللاتينية, widget: string, required: false }
+      - name: fields
+        label: المجالات
+        widget: select
+        multiple: true
+        options: [{ label: الأدب, value: literature }, { label: الشعر, value: poetry }, { label: الفلسفة, value: philosophy }, { label: العلوم, value: science }, { label: الرسم, value: painting }, { label: الموسيقى, value: music }]
+      - name: period
+        label: الفترة
+        widget: object
+        fields:
+          - { name: from, label: من سنة, widget: number, value_type: int }
+          - { name: to, label: إلى سنة, widget: number, value_type: int, required: false }
+          - { name: label, label: نص العرض, widget: string, required: false }
+      - { name: countries, label: الدول, widget: list, required: false, field: { name: c, label: رمز, widget: string } }
+      - { name: summary, label: سطر تعريفي, widget: text }
+      - { name: description, label: الوصف, widget: list, field: { name: p, label: فقرة, widget: text } }
+      - { name: traits, label: السمات, widget: list, required: false, field: { name: t, label: سمة, widget: string } }
+      - name: sources
+        label: المصادر
+        widget: list
+        fields:
+          - { name: name, label: اسم المصدر, widget: string }
+          - { name: url, label: الرابط, widget: string, required: false }
+
   # ———————————————————————— إعدادات الموقع ————————————————————————
   - name: site
     label: إعدادات الموقع

@@ -1,0 +1,248 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { BookCover } from "@/components/BookCover";
+import { ArtGallery } from "@/components/Art";
+import { PersonCard, PersonPortrait } from "@/components/people/PersonCard";
+import { JourneyMap } from "@/components/people/JourneyMap";
+import { EgoNetwork } from "@/components/people/EgoNetwork";
+import { commonsImage, commonsPage, getAllArtworks } from "@/lib/art";
+import { getAllBooks } from "@/lib/books";
+import {
+  FIELD_LABELS, getAllPeople, getPeopleMap, getPeopleSlugs, getPerson, getRelations, getSchool,
+  personHref, schoolHref, type Person,
+} from "@/lib/people";
+import { toCard } from "@/lib/people-view";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  return (await getPeopleSlugs()).map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const p = await getPerson((await params).slug);
+  if (!p) return {};
+  return {
+    title: `${p.name} — المتحف الأدبي`,
+    description: p.summary,
+    ...(p.portrait ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
+  };
+}
+
+const Paras = ({ items }: { items?: string[] }) => <div className="prose">{items?.map((t, i) => <p key={i}>{t}</p>)}</div>;
+
+function Place({ d }: { d?: Person["born"] }) {
+  if (!d) return <>؟</>;
+  return <>{d.label ?? `${d.approx ? "نحو " : ""}${Math.abs(d.year)}${d.year < 0 ? " ق.م" : "م"}`}{d.place && <span className="pp-fact-place"> · {d.place.name}</span>}</>;
+}
+
+export default async function PersonPage({ params }: Props) {
+  const { slug } = await params;
+  const p = await getPerson(slug);
+  if (!p) notFound();
+
+  const [relations, peopleMap, books, artworks, all] = await Promise.all([
+    getRelations(slug), getPeopleMap(), getAllBooks(), getAllArtworks(), getAllPeople(),
+  ]);
+  const schools = (await Promise.all((p.schools ?? []).map(getSchool))).filter((s) => !!s);
+  const myBooks = p.works.flatMap((w) => (w.ref?.type === "book" ? books.filter((b) => b.slug === w.ref!.slug) : []));
+  const myArt = p.works.flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
+  const inspiredArt = (p.inspiredWorks ?? []).flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
+  const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0] }]));
+  // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
+  const from = p.born?.year ?? (p.died ? p.died.year - 60 : 0), to = p.died?.year ?? from + 60;
+  const contemporaries = all.filter((x) => x.slug !== p.slug && (x.born?.year ?? (x.died?.year ?? 0) - 60) <= to && (x.died?.year ?? (x.born ? x.born.year + 70 : 9999)) >= from).slice(0, 8);
+  const isPainter = p.fields.includes("painting");
+  const isMusician = p.fields.includes("music");
+
+  const toc = [
+    ["early", "المولد والنشأة"], ["life", "قصة حياته"], ["works", "قائمة أعماله"],
+    ...(p.journeys?.length ? [["journeys", "خريطة رحلاته"]] : []),
+    ...(p.commentaries?.length ? [["commentaries", "شروح أبياته"]] : []),
+    ...(p.inspiredWorks?.length ? [["inspired", isPainter ? "أعمال استلهمته" : "أعمال مستوحاة منه"]] : []),
+    ...(p.bio.death?.length ? [["death", "وفاته"]] : []),
+    ["distinction", "ما تميّز به"],
+    ...(relations.length ? [["network", "شبكة علاقاته"]] : []),
+    ["sources", "المصادر"],
+  ] as const;
+
+  return (
+    <>
+      <SiteHeader />
+      <main className="container pp-page" data-field={p.fields[0]}>
+        <nav className="pp-crumbs" aria-label="مسار التصفح">
+          <Link href="/museum">المتحف الأدبي</Link>
+          <span aria-hidden>‹</span>
+          <Link href={isMusician ? "/music" : "/people"}>{isMusician ? "الموسيقى" : "سير ذاتية"}</Link>
+        </nav>
+
+        <header className="pp-hero">
+          <PersonPortrait name={p.name} src={p.portrait ? commonsImage(p.portrait.commons, 600) : undefined} size="lg" />
+          <div className="pp-hero-text">
+            <div className="eyebrow">{p.roles.join(" · ")}</div>
+            <h1>{p.name}</h1>
+            {p.epithet && <div className="pp-epithet">{p.epithet}</div>}
+            {p.fullName && <div className="pp-fullname">{p.fullName}{p.nameLatin && <span className="latin"> · {p.nameLatin}</span>}</div>}
+            <p className="lead">{p.summary}</p>
+            <dl className="pp-facts">
+              <div><dt>المولد</dt><dd><Place d={p.born} /></dd></div>
+              <div><dt>الوفاة</dt><dd><Place d={p.died} /></dd></div>
+              {p.era && <div><dt>العصر</dt><dd>{p.era}</dd></div>}
+              <div><dt>المجال</dt><dd>{p.fields.map((f) => FIELD_LABELS[f]).join("، ")}</dd></div>
+              {!!schools.length && (
+                <div><dt>المدرسة</dt><dd>{schools.map((s, i) => <span key={s!.slug}>{i ? "، " : ""}<Link href={schoolHref(s!.slug)}>{s!.name}</Link></span>)}</dd></div>
+              )}
+            </dl>
+          </div>
+        </header>
+
+        <nav className="pp-toc" aria-label="أقسام السيرة">
+          {toc.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
+        </nav>
+
+        <div className="pp-body">
+          <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} /></section>
+          <section id="life" className="section"><h2>قصة حياته</h2><Paras items={p.bio.life} /></section>
+
+          <section id="works" className="section">
+            <h2>قائمة أعماله</h2>
+            {!!myBooks.length && (
+              <div className="pp-onsite">
+                <div className="pp-onsite-label">اقرأه على مرقوم</div>
+                <div className="pp-books">
+                  {myBooks.map((b) => (
+                    <Link key={b.slug} href={`/books/${b.slug}`} className="pp-book">
+                      <BookCover book={b} />
+                      <span>{b.title}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+            {!!myArt.length && (
+              <div className="pp-onsite">
+                <div className="pp-onsite-label">لوحاته في رفّ الرسم</div>
+                <ArtGallery artworks={myArt} label={`لوحات ${p.name}`} />
+              </div>
+            )}
+            <ol className="pp-works">
+              {p.works.map((w, i) => {
+                const href = w.ref ? (w.ref.type === "book" ? `/books/${w.ref.slug}` : `/art/${w.ref.slug}`) : null;
+                return (
+                  <li key={i}>
+                    <span className="pp-work-year">{w.date ?? w.year ?? ""}</span>
+                    <span className="pp-work-main">
+                      {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
+                      {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
+                      {w.kind && <span className="pp-work-kind">{w.kind}</span>}
+                      {href && <span className="pp-work-onsite">على مرقوم</span>}
+                      {w.note && <span className="pp-work-note">{w.note}</span>}
+                      {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP ↗</a>}
+                    </span>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+
+          {!!p.journeys?.length && (
+            <section id="journeys" className="section"><h2>خريطة رحلاته</h2><JourneyMap journeys={p.journeys} name={p.name} /></section>
+          )}
+
+          {!!p.commentaries?.length && (
+            <section id="commentaries" className="section">
+              <h2>شروح أبياته</h2>
+              <div className="pp-comments">
+                {p.commentaries.map((c, i) => (
+                  <article key={i} className="pp-comment">
+                    <blockquote className="pp-verse">
+                      {c.text.split("\n").map((h, k) => <span key={k}>{h}</span>)}
+                    </blockquote>
+                    {c.work && <div className="pp-comment-work">من قصيدة «{c.work}»</div>}
+                    <p>{c.explanation}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {!!p.inspiredWorks?.length && (
+            <section id="inspired" className="section">
+              <h2>{isPainter ? "أعمال استلهمته" : "أعمال مستوحاة منه"}</h2>
+              {!!inspiredArt.length && <ArtGallery artworks={inspiredArt} label="لوحات مستوحاة" />}
+              <div className="pp-inspired">
+                {p.inspiredWorks.map((w, i) => (
+                  <div key={i} className="cast-item pp-inspired-item">
+                    {w.image && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <a href={commonsPage(w.image.commons)} target="_blank" rel="noopener noreferrer"><img src={commonsImage(w.image.commons, 480)} alt={w.image.alt} loading="lazy" /></a>
+                    )}
+                    <strong>{w.ref ? <Link href={w.ref.type === "book" ? `/books/${w.ref.slug}` : `/art/${w.ref.slug}`}>{w.title}</Link> : w.title}</strong>
+                    <div className="pp-inspired-by">
+                      {w.kind && <>{w.kind} · </>}
+                      {w.bySlug && peopleMap.has(w.bySlug) ? <Link href={personHref(w.bySlug)}>{w.by}</Link> : w.by}
+                      {w.year && <> · {w.year}</>}
+                    </div>
+                    {w.note && <p>{w.note}</p>}
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {!!p.bio.death?.length && <section id="death" className="section"><h2>وفاته</h2><Paras items={p.bio.death} /></section>}
+
+          <section id="distinction" className="section">
+            <h2>ما تميّز به</h2>
+            <ul className="pp-distinct">{p.bio.distinction.map((t, i) => {
+              const [head, ...rest] = t.split(/:\s*/);
+              return <li key={i}>{rest.length ? <><strong>{head}</strong> {rest.join(": ")}</> : t}</li>;
+            })}</ul>
+          </section>
+
+          {!!relations.length && (
+            <section id="network" className="section">
+              <h2>شبكة علاقاته</h2>
+              <div className="pp-network">
+                <EgoNetwork center={{ slug: p.slug, name: p.name, field: p.fields[0] }} relations={relations} people={nodes} />
+                <ul className="pp-rels">
+                  {relations.map((r, i) => (
+                    <li key={i}>
+                      <span className="pp-rel-label" data-type={r.type}>{r.label}</span>{" "}
+                      <Link href={personHref(r.person)} className="pp-rel-name">{peopleMap.get(r.person)?.name}</Link>
+                      <p>{r.note}</p>
+                      <small>المصدر: {r.source.url ? <a href={r.source.url} target="_blank" rel="noopener noreferrer">{r.source.name}</a> : r.source.name}</small>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <p className="pp-more"><Link href={`/network#${p.slug}`} className="btn">الشبكة الثقافية كاملة ←</Link></p>
+            </section>
+          )}
+
+          {!!contemporaries.length && (
+            <section className="section">
+              <h2>عاصروه</h2>
+              <div className="pp-grid pp-grid-sm">{contemporaries.map((x) => <PersonCard key={x.slug} p={toCard(x)} />)}</div>
+            </section>
+          )}
+
+          <section id="sources" className="section">
+            <h2>المصادر</h2>
+            <ul className="pp-sources">
+              {p.sources.map((s, i) => <li key={i}>{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a> : s.name}</li>)}
+              {p.wikidata && <li><a href={`https://www.wikidata.org/wiki/${p.wikidata}`} target="_blank" rel="noopener noreferrer">ويكي بيانات ({p.wikidata})</a></li>}
+              {p.portrait && <li>الصورة: <a href={commonsPage(p.portrait.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a> (ملكية عامة)</li>}
+            </ul>
+            <p className="source-note">السيرة مكتوبة لمرقوم بصياغة أصلية اعتماداً على المصادر المذكورة.</p>
+          </section>
+        </div>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

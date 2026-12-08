@@ -39,7 +39,7 @@ export default async function SubShelfPage({ params }: Props) {
         <LiveFilter placeholder={`ابحث في ${sub.name}…`} label={`بحث في ${sub.name}`} />
         <ShelfBrowser current={shelf.id} currentSub={sub.id}>
         <SubShelfNav shelf={shelf} current={sub.id} />
-        <ShelfSortBar />
+        <ShelfSortBar shelf={shelf.id} />
         <SubShelfContent shelf={shelf} sub={sub} />
         </ShelfBrowser>
       </main>

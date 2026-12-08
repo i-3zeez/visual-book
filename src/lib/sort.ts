@@ -12,6 +12,14 @@ export const SHELF_SORTS: { id: ShelfSort; label: string; hint: string }[] = [
   { id: "author", label: "الكاتب", hint: "حسب اسم الكاتب أبجدياً" },
 ];
 
+/** اسم صاحب العمل بحسب الرفّ: الرسّام في رفّ الرسم، والشاعر في رفّ الشعر، والكاتب فيما سواهما */
+const AUTHOR_LABELS: Record<string, string> = { art: "الرسّام", poetry: "الشاعر" };
+
+export function shelfSorts(shelf?: string) {
+  const who = (shelf && AUTHOR_LABELS[shelf]) || "الكاتب";
+  return SHELF_SORTS.map((s) => (s.id === "author" ? { ...s, label: who, hint: `حسب اسم ${who} أبجدياً` } : s));
+}
+
 export const isShelfSort = (v: unknown): v is ShelfSort => SHELF_SORTS.some((s) => s.id === v);
 
 /** مفاتيح الترتيب لكل عمل. year رقم للمقارنة فقط (سنة ميلادية، أو وقت النشر لمشاركات الزوّار) */

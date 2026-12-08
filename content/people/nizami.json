@@ -1,0 +1,110 @@
+{
+  "slug": "nizami",
+  "name": "نظامي الكنجوي",
+  "fullName": "جمال الدين أبو محمد إلياس نظامي الكنجوي",
+  "nameLatin": "Nizami Ganjavi",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "AZ",
+  "era": "القرن الثاني عشر",
+  "born": {
+    "year": 1141,
+    "approx": true,
+    "label": "نحو 1141",
+    "place": {
+      "name": "كنجة",
+      "country": "AZ",
+      "lat": 40.68,
+      "lon": 46.36
+    }
+  },
+  "died": {
+    "year": 1209,
+    "approx": true,
+    "label": "نحو 1209",
+    "place": {
+      "name": "كنجة",
+      "country": "AZ",
+      "lat": 40.68,
+      "lon": 46.36
+    }
+  },
+  "summary": "صاحب «الخمسة» المنظومة بالفارسية، ومنها «ليلى والمجنون» و«خسرو وشيرين» و«إسكندرنامه».",
+  "bio": {
+    "early": [
+      "وُلد في كنجة في أذربيجان اليوم، وتيتّم صغيراً فربّاه خاله، وتعلّم العلوم والفلك والطب واللغة."
+    ],
+    "life": [
+      "عاش حياته كلها تقريباً في كنجة، وأهدى قصائده الطويلة إلى أمراء المنطقة دون أن يلازم بلاطاً.",
+      "نظم «ليلى والمجنون» سنة 1188 عن القصة العربية لقيس بن الملوّح، فصارت أشهر صورها في الأدب الفارسي والتركي."
+    ],
+    "death": [
+      "توفي في كنجة نحو سنة 1209."
+    ],
+    "distinction": [
+      "الحكاية الشعرية: قمّة المثنوي الفارسي.",
+      "الجسر: قصص عربية وفارسية في قالب واحد.",
+      "الأثر: مادة لا تنضب للمنمنمات."
+    ]
+  },
+  "works": [
+    {
+      "title": "مخزن الأسرار",
+      "kind": "مثنوي"
+    },
+    {
+      "title": "خسرو وشيرين",
+      "year": 1180,
+      "kind": "مثنوي"
+    },
+    {
+      "title": "ليلى والمجنون",
+      "year": 1188,
+      "kind": "مثنوي"
+    },
+    {
+      "title": "هفت پيكر",
+      "year": 1197,
+      "kind": "مثنوي"
+    },
+    {
+      "title": "إسكندرنامه",
+      "kind": "مثنوي"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كنجة",
+      "country": "AZ",
+      "lat": 40.68,
+      "lon": 46.36,
+      "from": 1141,
+      "to": 1209,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "sultan-muhammad",
+      "type": "inspired",
+      "note": "شارك سلطان محمد في تزويق «خمسة نظامي» للشاه طهماسب بين 1539 و1543.",
+      "source": {
+        "name": "Wikipedia — Khamsa of Nizami (British Library, Or. 2265)",
+        "url": "https://en.wikipedia.org/wiki/Khamsa_of_Nizami_(British_Library,_Or._2265)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nizami Ganjavi"
+    },
+    {
+      "name": "Wikipedia — Nizami Ganjavi",
+      "url": "https://en.wikipedia.org/wiki/Nizami_Ganjavi"
+    }
+  ]
+}

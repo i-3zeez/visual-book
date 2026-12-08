@@ -1,0 +1,126 @@
+{
+  "slug": "borges",
+  "name": "بورخيس",
+  "fullName": "خورخي لويس بورخيس",
+  "nameLatin": "Jorge Luis Borges",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "قاصّ",
+    "شاعر",
+    "كاتب مقالة"
+  ],
+  "country": "AR",
+  "countries": [
+    "CH"
+  ],
+  "era": "القرن العشرين",
+  "born": {
+    "year": 1899,
+    "date": "1899-08-24",
+    "place": {
+      "name": "بوينس آيرس",
+      "country": "AR",
+      "lat": -34.6,
+      "lon": -58.38
+    }
+  },
+  "died": {
+    "year": 1986,
+    "date": "1986-06-14",
+    "place": {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.14
+    }
+  },
+  "summary": "صاحب «المرايا والمتاهات»، قصص فلسفية قصيرة عن المكتبات اللانهائية والزمن، وأحبّ «ألف ليلة وليلة».",
+  "bio": {
+    "early": [
+      "وُلد في بوينس آيرس لأسرة مثقّفة، وتعلّم الإنجليزية قبل الإسبانية من جدّته، وعاش مراهقته في جنيف أثناء الحرب العالمية الأولى."
+    ],
+    "life": [
+      "عمل في مكتبة بلدية صغيرة، وكتب قصص «حكايات» سنة 1944 و«الألف» سنة 1949، ومنها «مكتبة بابل».",
+      "عُيّن مديراً للمكتبة الوطنية سنة 1955 وهو يفقد بصره، فقال: أعطاني الله الكتب والعمى معاً. واشتهر عالمياً في الستينيات."
+    ],
+    "death": [
+      "توفي في جنيف في يونيو 1986."
+    ],
+    "distinction": [
+      "المتاهة: الأدب لعبة فكرية.",
+      "الإيجاز: قصص قصيرة بأفكار ضخمة.",
+      "المكتبة: رمز الكون في أدبه."
+    ]
+  },
+  "works": [
+    {
+      "title": "حكايات",
+      "titleOriginal": "Ficciones",
+      "year": 1944,
+      "kind": "قصص"
+    },
+    {
+      "title": "الألف",
+      "titleOriginal": "El Aleph",
+      "year": 1949,
+      "kind": "قصص"
+    },
+    {
+      "title": "تحقيقات أخرى",
+      "year": 1952,
+      "kind": "مقالات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بوينس آيرس",
+      "country": "AR",
+      "lat": -34.6,
+      "lon": -58.38,
+      "from": 1899,
+      "to": 1985,
+      "note": "مولده والمكتبة الوطنية"
+    },
+    {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.14,
+      "from": 1914,
+      "to": 1919,
+      "note": "مراهقته"
+    },
+    {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.14,
+      "from": 1986,
+      "to": 1986,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "kafka",
+      "type": "wrote-about",
+      "note": "كتب بورخيس مقالته الشهيرة «كافكا وأسلافه» سنة 1951، وقدّم قصصه للقرّاء بالإسبانية.",
+      "source": {
+        "name": "Wikipedia — Kafka and His Precursors",
+        "url": "https://en.wikipedia.org/wiki/Kafka_and_His_Precursors"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jorge Luis Borges"
+    },
+    {
+      "name": "Wikipedia — Jorge Luis Borges",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+    }
+  ]
+}

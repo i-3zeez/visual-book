@@ -36,6 +36,9 @@
     { "title": "التعريف بابن خلدون ورحلته غرباً وشرقاً", "kind": "سيرة ذاتية" }
   ],
   "relations": [
+    {"to": "ibn-qutayba", "type": "wrote-about", "note": "عدّ ابن خلدون «أدب الكاتب» لابن قتيبة أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Ibn Qutaybah", "url": "https://en.wikipedia.org/wiki/Ibn_Qutaybah"}},
+    {"to": "al-mubarrad", "type": "wrote-about", "note": "عدّ ابن خلدون «الكامل» للمبرّد أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Al-Mubarrad", "url": "https://en.wikipedia.org/wiki/Al-Mubarrad"}},
+    {"to": "al-qali", "type": "wrote-about", "note": "عدّ ابن خلدون «الأمالي» لأبي علي القالي أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Abu Ali al-Qali", "url": "https://en.wikipedia.org/wiki/Abu_Ali_al-Qali"}},
     {"to": "al-masudi", "type": "wrote-about", "note": "وصف ابن خلدون المسعودي بأنه إمام للمؤرّخين، وانتقد في «المقدمة» بعض أخباره وأرقامه.", "source": {"name": "Wikipedia — Al-Mas'udi", "url": "https://en.wikipedia.org/wiki/Al-Mas'udi"}},
     {"to": "ibn-battuta", "type": "wrote-about", "note": "روى ابن خلدون في «المقدمة» خبر ابن بطوطة وما قاله الناس في عجائب رحلته، ودافع عن إمكان صدقها.", "source": {"name": "Wikipedia — Ibn Battuta", "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"}},
     {"to": "al-jahiz", "type": "wrote-about", "note": "عدّ ابن خلدون «البيان والتبيين» للجاحظ أحد أركان فنّ الأدب الأربعة.", "source": {"name": "Wikipedia — Al-Bayan wa-t-Tabyin", "url": "https://en.wikipedia.org/wiki/Al-Bayan_wa-t-Tabyin"}}

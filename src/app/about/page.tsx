@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AboutToc } from "@/components/AboutToc";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import "../owner.css";
 
@@ -101,16 +102,14 @@ export default function AboutPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container about-layout">
+        <AboutToc items={SECTIONS.map((s) => ({ id: `s${s.num}`, label: `${s.num}. ${s.title}` }))} />
         <article className="owner-letter about-page">
           <header className="owner-head">
             <div className="eyebrow">تعريف بالمنصّة</div>
             <h1>عن مَرقوم</h1>
             <div className="ornament" aria-hidden>✦</div>
           </header>
-          <nav className="about-toc" aria-label="أقسام الصفحة">
-            {SECTIONS.map((s) => <a key={s.num} href={`#s${s.num}`}>{s.num}. {s.title}</a>)}
-          </nav>
           <div className="owner-body">
             {SECTIONS.map((s) => (
               <section key={s.num} id={`s${s.num}`} className="about-section">

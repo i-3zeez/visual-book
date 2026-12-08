@@ -93,6 +93,7 @@
     }
   ],
   "relations": [
+    {"to": "maxwell", "type": "influenced", "note": "صاغ ماكسويل فكرة فاراداي عن خطوط القوة والمجال في معادلات رياضية، وتراسلا.", "source": {"name": "Wikipedia — James Clerk Maxwell", "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"}},
     {
       "to": "einstein",
       "type": "influenced",

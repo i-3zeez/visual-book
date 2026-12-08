@@ -1,0 +1,149 @@
+{
+  "slug": "leibniz",
+  "name": "لايبنتس",
+  "fullName": "غوتفريد فيلهلم لايبنتس",
+  "nameLatin": "Gottfried Wilhelm Leibniz",
+  "fields": [
+    "philosophy",
+    "science"
+  ],
+  "roles": [
+    "فيلسوف",
+    "رياضي",
+    "مخترع"
+  ],
+  "country": "DE",
+  "countries": [
+    "FR"
+  ],
+  "era": "عصر التنوير",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1646,
+    "date": "1646-07-01",
+    "place": {
+      "name": "لايبزيغ",
+      "country": "DE",
+      "lat": 51.34,
+      "lon": 12.37
+    }
+  },
+  "died": {
+    "year": 1716,
+    "date": "1716-11-14",
+    "place": {
+      "name": "هانوفر",
+      "country": "DE",
+      "lat": 52.37,
+      "lon": 9.73
+    }
+  },
+  "summary": "عبقري موسوعي ابتكر حساب التفاضل والتكامل بالرموز التي نستعملها اليوم، والنظام الثنائي.",
+  "bio": {
+    "early": [
+      "وُلد في لايبزيغ لأب أستاذ فلسفة الأخلاق، ومات أبوه وهو في السادسة فقرأ مكتبته كلها، ونال الدكتوراه في القانون في العشرين."
+    ],
+    "life": [
+      "عمل دبلوماسياً، وأقام في باريس بين 1672 و1676 فتعلّم الرياضيات الحديثة وابتكر حساب التفاضل والتكامل، وصنع آلة حاسبة تضرب وتقسم.",
+      "خدم بقية عمره أمراء هانوفر مؤرّخاً ومستشاراً، وكتب في الفلسفة والقانون واللغة والمنطق، وأسّس أكاديمية برلين للعلوم."
+    ],
+    "death": [
+      "توفي في هانوفر في نوفمبر 1716 مهمَلاً بعد نزاعه مع أنصار نيوتن."
+    ],
+    "distinction": [
+      "الرموز: dx و∫ ما زالت لغة التحليل.",
+      "الثنائي: النظام الذي تقوم عليه الحواسيب.",
+      "الموسوعية: آلاف الرسائل في كل علم."
+    ]
+  },
+  "works": [
+    {
+      "title": "طريقة جديدة للقيم العظمى والصغرى",
+      "year": 1684,
+      "kind": "رياضيات",
+      "note": "أول نشر للتفاضل"
+    },
+    {
+      "title": "الآلة الحاسبة المتدرّجة",
+      "year": 1673,
+      "kind": "اختراع"
+    },
+    {
+      "title": "مقالات في العدل الإلهي",
+      "year": 1710,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "المونادولوجيا",
+      "year": 1714,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لايبزيغ",
+      "country": "DE",
+      "lat": 51.34,
+      "lon": 12.37,
+      "from": 1646,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1672,
+      "to": 1676,
+      "note": "سنوات الرياضيات"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1673,
+      "note": "زيارة الجمعية الملكية"
+    },
+    {
+      "name": "هانوفر",
+      "country": "DE",
+      "lat": 52.37,
+      "lon": 9.73,
+      "from": 1676,
+      "to": 1716,
+      "note": "خدمة أمرائها ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "newton",
+      "type": "rival",
+      "note": "تنازع لايبنتس ونيوتن على أسبقية اختراع حساب التفاضل والتكامل في واحد من أشهر خلافات العلم، والراجح أن كلاً منهما توصّل إليه مستقلاً.",
+      "source": {
+        "name": "Wikipedia — Leibniz–Newton calculus controversy",
+        "url": "https://en.wikipedia.org/wiki/Leibniz%E2%80%93Newton_calculus_controversy"
+      }
+    },
+    {
+      "to": "euler",
+      "type": "influenced",
+      "note": "بنى أويلر تحليله على حساب لايبنتس ورموزه التي تعلّمها من يوهان برنولي تلميذ لايبنتس.",
+      "source": {
+        "name": "Wikipedia — Leonhard Euler",
+        "url": "https://en.wikipedia.org/wiki/Leonhard_Euler"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Gottfried Wilhelm Leibniz"
+    },
+    {
+      "name": "Wikipedia — Gottfried Wilhelm Leibniz",
+      "url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+    }
+  ]
+}

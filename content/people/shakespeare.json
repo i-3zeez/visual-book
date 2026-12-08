@@ -118,6 +118,7 @@
     }
   ],
   "relations": [
+    {"to": "mendelssohn", "type": "inspired", "note": "كتب مندلسون افتتاحية «حلم ليلة صيف» في السابعة عشرة ثم موسيقاها المسرحية كاملة.", "source": {"name": "Wikipedia — A Midsummer Night's Dream (Mendelssohn)", "url": "https://en.wikipedia.org/wiki/A_Midsummer_Night's_Dream_(Mendelssohn)"}},
     {
       "to": "verdi",
       "type": "inspired",

@@ -5,6 +5,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, schoolHref, getAllSchools } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "الموسيقى — أعلام الموسيقى الكلاسيكية",

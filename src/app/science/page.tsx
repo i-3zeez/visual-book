@@ -5,6 +5,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "العلماء والمخترعون",

@@ -5,6 +5,7 @@ import { PeopleBrowser } from "@/components/people/PeopleBrowser";
 import { getAllPeople, type PersonField } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "سير ذاتية — أعلام الأدب والفكر والفن",

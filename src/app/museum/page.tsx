@@ -6,6 +6,7 @@ import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, getAllSchools, schoolHref, type Person, type PersonField } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
+import "../people.css";
 
 export const metadata: Metadata = {
   title: "المتحف الثقافي",

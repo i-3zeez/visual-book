@@ -78,18 +78,24 @@ export interface Work {
   imslp?: string;
   /** للموسيقى: تسجيل حرّ الترخيص من ويكيميديا كومنز يُشغَّل بجوار العمل */
   audio?: WorkAudio;
+  /** تسجيلات أخرى للعمل نفسه (حركات أخرى مثلاً) */
+  moreAudio?: WorkAudio[];
 }
 
 /** تسجيل موسيقي من ويكيميديا كومنز (ملكية عامة أو ترخيص حرّ؛ يُذكر المؤدّي والترخيص) */
 export interface WorkAudio {
   /** اسم الملف في كومنز بدون File: */
-  commons: string;
+  commons?: string;
+  /** أو ملف صوت محلي في public/audio (حين لا يكون التسجيل من كومنز) */
+  src?: string;
   /** المؤدّي أو مصدر التسجيل، بالعربية */
   performer?: string;
   /** الترخيص كما في كومنز: «ملكية عامة»، CC0، CC BY-SA 4.0… */
   license: string;
   /** الجزء المسجّل إن لم يكن العمل كاملاً: «الحركة الأولى» */
   part?: string;
+  /** مقدّمة منطوقة تُسمع قبل المقطوعة (ملف محلي في public/audio)، والموسيقى تبقى من كومنز */
+  intro?: string;
 }
 
 export interface Source {

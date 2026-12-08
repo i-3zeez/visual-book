@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * أغلفة SVG مؤقتة للمعلّقات الثماني المضافة (scripts/prepare_muallaqat.py): خلفية متدرّجة بلون كل قصيدة،
+ * أغلفة SVG مؤقتة للمعلّقات الثماني المضافة (scripts/prepare_muallaqat.py) و«العواصف» لجبران: خلفية متدرّجة بلون كل قصيدة،
  * زخرفة هندسية خفيفة، رمز يدلّ على القصيدة، وإطار ذهبي مزدوج. تُستبدل لاحقاً بلوحات مولّدة.
  * الاستخدام: node scripts/generate-muallaqat-covers.mjs
  */
@@ -41,6 +41,10 @@ ${Array.from({ length: 6 }, (_, k) => `<path d="M40,${600 + k * 28} q40,-22 80,0
   "muallaqat-abid": { bg: ["#141610", "#3a3c2a", "#9a8a5a"], sun: "#eee6c8", motif: `
 <path d="M240,720 L270,640 L330,640 L360,720 Z" fill="#20221a"/>
 <path d="M300,640 L300,590 M300,590 Q230,520 150,540 Q220,560 300,600 Q380,560 450,540 Q370,520 300,590" stroke="#0c0d08" stroke-width="10" fill="#0c0d08"/>`, ground: "#22241a" },
+  // العواصف (جبران): أرزة تحت سماء عاصفة وبرق ذهبي
+  "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], sun: "#e8dcf0", motif: `
+<path d="M330,120 l-40,120 l50,-10 l-60,150" stroke="#f6e0a0" stroke-width="6" fill="none"/>
+<path d="M300,720 L300,560 M300,520 L190,600 L410,600 Z M300,470 L210,540 L390,540 Z M300,420 L230,480 L370,480 Z" stroke="#0c0a14" stroke-width="10" fill="#0c0a14"/>`, ground: "#1a1428" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

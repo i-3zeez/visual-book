@@ -1,0 +1,141 @@
+{
+  "slug": "schiller",
+  "name": "شيلر",
+  "fullName": "فريدريش شيلر",
+  "nameLatin": "Friedrich Schiller",
+  "fields": [
+    "poetry",
+    "literature",
+    "philosophy"
+  ],
+  "roles": [
+    "شاعر",
+    "مسرحي",
+    "مؤرّخ",
+    "فيلسوف"
+  ],
+  "country": "DE",
+  "era": "الكلاسيكية الألمانية",
+  "born": {
+    "year": 1759,
+    "date": "1759-11-10",
+    "place": {
+      "name": "مارباخ",
+      "country": "DE",
+      "lat": 48.94,
+      "lon": 9.26
+    }
+  },
+  "died": {
+    "year": 1805,
+    "date": "1805-05-09",
+    "place": {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33
+    }
+  },
+  "summary": "شاعر «نشيد الفرح» الذي صار خاتمة سمفونية بيتهوفن التاسعة، ومسرحي الحرية في «اللصوص» و«وليم تل».",
+  "bio": {
+    "early": [
+      "وُلد في مارباخ لأب ضابط، وأُلحق رغماً عنه بالأكاديمية العسكرية للدوق فدرس الطب."
+    ],
+    "life": [
+      "عُرضت مسرحيته الأولى «اللصوص» سنة 1782 فأثارت الحماسة، فهرب من خدمة الدوق، وكتب «نشيد الفرح» سنة 1785.",
+      "صار أستاذ التاريخ في ينا، ثم صادق غوته منذ 1794 فكانت عشر سنوات من أخصب التعاون في الأدب الألماني، وكتب «فالنشتاين» و«ماري ستيوارت» و«وليم تل»."
+    ],
+    "death": [
+      "أنهكه المرض، وتوفي في فايمار في مايو 1805 في الخامسة والأربعين."
+    ],
+    "distinction": [
+      "الحرية: موضوع مسرحه الأول والأخير.",
+      "الجمال: «رسائل في التربية الجمالية».",
+      "الصداقة: شراكة غوته وشيلر."
+    ]
+  },
+  "works": [
+    {
+      "title": "اللصوص",
+      "year": 1781,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "نشيد الفرح",
+      "year": 1785,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "فالنشتاين",
+      "year": 1799,
+      "kind": "ثلاثية مسرحية"
+    },
+    {
+      "title": "ماري ستيوارت",
+      "year": 1800,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "وليم تل",
+      "year": 1804,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "مارباخ",
+      "country": "DE",
+      "lat": 48.94,
+      "lon": 9.26,
+      "from": 1759,
+      "note": "مولده"
+    },
+    {
+      "name": "ينا",
+      "country": "DE",
+      "lat": 50.93,
+      "lon": 11.59,
+      "from": 1789,
+      "to": 1799,
+      "note": "أستاذ التاريخ"
+    },
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1799,
+      "to": 1805,
+      "note": "مع غوته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "goethe",
+      "type": "friend",
+      "note": "جمعت شيلر وغوته من 1794 حتى وفاة شيلر صداقة وتعاون غيّرا الأدب الألماني، ودُفنا متجاورين.",
+      "source": {
+        "name": "Wikipedia — Goethe–Schiller Monument",
+        "url": "https://en.wikipedia.org/wiki/Goethe%E2%80%93Schiller_Monument"
+      }
+    },
+    {
+      "to": "beethoven",
+      "type": "inspired",
+      "note": "جعل بيتهوفن «نشيد الفرح» لشيلر خاتمة سمفونيته التاسعة سنة 1824.",
+      "source": {
+        "name": "Wikipedia — Ode to Joy",
+        "url": "https://en.wikipedia.org/wiki/Ode_to_Joy"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Friedrich Schiller"
+    },
+    {
+      "name": "Wikipedia — Friedrich Schiller",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Schiller"
+    }
+  ]
+}

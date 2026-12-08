@@ -47,6 +47,9 @@
       "kind": "ملحمة"
     }
   ],
+  "relations": [
+    {"to": "virgil", "type": "influenced", "note": "بنى فيرجيل «الإنيادة» على نموذج الإلياذة والأوديسة.", "source": {"name": "Wikipedia — Aeneid", "url": "https://en.wikipedia.org/wiki/Aeneid"}}
+  ],
   "journeys": [
     {
       "name": "إزمير",

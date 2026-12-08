@@ -46,6 +46,7 @@
     { "name": "أمبواز", "country": "FR", "lat": 47.41, "lon": 0.98, "from": 1516, "to": 1519, "note": "ضيف ملك فرنسا ووفاته" }
   ],
   "relations": [
+    {"to": "raphael", "type": "influenced", "note": "درس رافائيل أعمال دافنشي في فلورنسا، وظهر أثر «الموناليزا» في بورتريهاته.", "source": {"name": "Wikipedia — Raphael", "url": "https://en.wikipedia.org/wiki/Raphael"}},
     {
       "to": "botticelli",
       "type": "met",

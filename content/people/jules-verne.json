@@ -78,6 +78,9 @@
       "kind": "رواية"
     }
   ],
+  "relations": [
+    {"to": "poe", "type": "wrote-about", "note": "كتب فيرن مقالة «إدغار بو وأعماله» سنة 1864، وكتب «أبو الهول الجليدي» (1897) تكملةً لرواية بو «آرثر غوردن بيم».", "source": {"name": "Wikipedia — An Antarctic Mystery", "url": "https://en.wikipedia.org/wiki/An_Antarctic_Mystery"}}
+  ],
   "journeys": [
     {
       "name": "نانت",

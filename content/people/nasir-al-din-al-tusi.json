@@ -1,0 +1,148 @@
+{
+  "slug": "nasir-al-din-al-tusi",
+  "name": "نصير الدين الطوسي",
+  "fullName": "أبو جعفر محمد بن محمد بن الحسن الطوسي",
+  "nameLatin": "Nasir al-Din al-Tusi",
+  "fields": [
+    "science",
+    "philosophy"
+  ],
+  "roles": [
+    "فلكي",
+    "رياضي",
+    "فيلسوف"
+  ],
+  "country": "IR",
+  "countries": [
+    "AZ",
+    "IQ"
+  ],
+  "era": "القرن الثالث عشر",
+  "born": {
+    "year": 1201,
+    "label": "597هـ / 1201م",
+    "place": {
+      "name": "طوس",
+      "country": "IR",
+      "lat": 36.48,
+      "lon": 59.52
+    }
+  },
+  "died": {
+    "year": 1274,
+    "label": "672هـ / 1274م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "مؤسس مرصد مراغة، أعاد بناء علم الفلك ووضع «مزدوجة الطوسي» وأسّس علم المثلثات علماً مستقلاً.",
+  "bio": {
+    "early": [
+      "وُلد في طوس وتعلّم على أبيه ثم في نيسابور، ودرس الرياضيات والفلسفة والفلك."
+    ],
+    "life": [
+      "عاش سنوات طويلة في قلاع الإسماعيلية في قهستان وألموت يؤلّف، ثم اتّصل بهولاكو بعد سقوطها سنة 1256.",
+      "أقنع هولاكو ببناء مرصد مراغة سنة 1259، فجمع فيه علماء من الصين إلى الأندلس ومكتبة ضخمة، وأخرج «الزيج الإيلخاني»."
+    ],
+    "death": [
+      "توفي في بغداد سنة 1274 ودُفن قرب الكاظمية."
+    ],
+    "distinction": [
+      "المزدوجة: حيلة هندسية تولّد حركة مستقيمة من دائرتين.",
+      "المثلثات: «كتاب الشكل القطّاع» أول عرض لها مستقلّة عن الفلك.",
+      "المؤسسة: مرصد مراغة نموذج للمؤسسة العلمية الجماعية."
+    ]
+  },
+  "works": [
+    {
+      "title": "التذكرة في علم الهيئة",
+      "kind": "فلك"
+    },
+    {
+      "title": "كتاب الشكل القطّاع",
+      "kind": "مثلثات"
+    },
+    {
+      "title": "الزيج الإيلخاني",
+      "kind": "جداول فلكية"
+    },
+    {
+      "title": "تحرير أصول إقليدس",
+      "kind": "هندسة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "طوس",
+      "country": "IR",
+      "lat": 36.48,
+      "lon": 59.52,
+      "from": 1201,
+      "note": "مولده"
+    },
+    {
+      "name": "نيسابور",
+      "country": "IR",
+      "lat": 36.21,
+      "lon": 58.8,
+      "note": "تعلّمه"
+    },
+    {
+      "name": "قلعة ألموت",
+      "country": "IR",
+      "lat": 36.44,
+      "lon": 50.59,
+      "from": 1236,
+      "to": 1256,
+      "note": "سنوات التأليف"
+    },
+    {
+      "name": "مراغة",
+      "country": "IR",
+      "lat": 37.39,
+      "lon": 46.24,
+      "from": 1259,
+      "note": "المرصد"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 1274,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "copernicus",
+      "type": "influenced",
+      "note": "يرى مؤرّخون أن «مزدوجة الطوسي» وصلت إلى كوبرنيكوس واستعملها في نموذجه.",
+      "source": {
+        "name": "Wikipedia — Tusi couple",
+        "url": "https://en.wikipedia.org/wiki/Tusi_couple"
+      }
+    },
+    {
+      "to": "omar-khayyam",
+      "type": "wrote-about",
+      "note": "ناقش الطوسي محاولة الخيّام في برهان مسلّمة التوازي وبنى عليها.",
+      "source": {
+        "name": "Wikipedia — Parallel postulate",
+        "url": "https://en.wikipedia.org/wiki/Parallel_postulate"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nasir al-Din al-Tusi"
+    },
+    {
+      "name": "Wikipedia — Nasir al-Din al-Tusi",
+      "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi"
+    }
+  ]
+}

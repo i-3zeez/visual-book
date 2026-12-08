@@ -1,0 +1,38 @@
+{
+  "slug": "house-of-wisdom",
+  "name": "بيت الحكمة وحركة الترجمة",
+  "nameLatin": "House of Wisdom",
+  "fields": [
+    "science",
+    "philosophy"
+  ],
+  "period": {
+    "from": 786,
+    "to": 1258,
+    "label": "أواخر القرن الثامن – منتصف الثالث عشر"
+  },
+  "countries": [
+    "IQ"
+  ],
+  "summary": "مؤسسة بغداد العلمية التي نقلت علوم اليونان والفرس والهند إلى العربية وأضافت إليها.",
+  "description": [
+    "نشأت في بغداد في عهد هارون الرشيد وازدهرت في عهد المأمون، خزانةً للكتب ومجلساً للمترجمين والعلماء.",
+    "نقل فيها مترجمون مثل حنين بن إسحاق وثابت بن قرّة كتب أرسطو وإقليدس وبطليموس وجالينوس، وكتب فيها الخوارزمي والكندي وبنو موسى أعمالاً أصيلة، فصارت العربية لغة العلم قروناً."
+  ],
+  "traits": [
+    "الترجمة من اليونانية والسريانية والفارسية",
+    "المصطلح العلمي العربي",
+    "الجمع بين النقل والإضافة",
+    "رعاية الخلفاء للعلم"
+  ],
+  "sources": [
+    {
+      "name": "Wikipedia — House of Wisdom",
+      "url": "https://en.wikipedia.org/wiki/House_of_Wisdom"
+    },
+    {
+      "name": "Wikipedia — Graeco-Arabic translation movement",
+      "url": "https://en.wikipedia.org/wiki/Graeco-Arabic_translation_movement"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "al-hamadhani",
+  "name": "بديع الزمان الهمذاني",
+  "fullName": "أبو الفضل أحمد بن الحسين الهمذاني",
+  "nameLatin": "Badi' al-Zaman al-Hamadhani",
+  "epithet": "بديع الزمان",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "أديب",
+    "كاتب مقامات"
+  ],
+  "country": "IR",
+  "countries": [
+    "AF"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 969,
+    "label": "358هـ / 969م",
+    "place": {
+      "name": "همذان",
+      "country": "IR",
+      "lat": 34.8,
+      "lon": 48.51
+    }
+  },
+  "died": {
+    "year": 1008,
+    "label": "398هـ / 1008م",
+    "place": {
+      "name": "هراة",
+      "country": "AF",
+      "lat": 34.35,
+      "lon": 62.2
+    }
+  },
+  "summary": "مبتكر فن المقامة، حكايات قصيرة مسجوعة يرويها عيسى بن هشام عن المحتال الظريف أبي الفتح الإسكندري.",
+  "bio": {
+    "early": [
+      "وُلد في همذان وتعلّم فيها على العلماء، وكان آية في الحفظ وسرعة البديهة."
+    ],
+    "life": [
+      "رحل شاباً إلى الريّ ثم نيسابور، واشتهر بمناظرته للأديب أبي بكر الخوارزمي التي انتصر فيها.",
+      "أملى في نيسابور مقاماته، نحو أربعمئة مقامة بقي منها اثنتان وخمسون، ثم استقرّ في هراة وتزوّج فيها."
+    ],
+    "death": [
+      "توفي في هراة سنة 1008 في الأربعين."
+    ],
+    "distinction": [
+      "الابتكار: أول من كتب المقامة.",
+      "السرد: راوٍ وبطل ثابتان في حكايات متعدّدة.",
+      "البديهة: يقرأ القصيدة مرّة فيحفظها."
+    ]
+  },
+  "works": [
+    {
+      "title": "المقامات",
+      "kind": "مقامات"
+    },
+    {
+      "title": "رسائل بديع الزمان",
+      "kind": "رسائل"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "همذان",
+      "country": "IR",
+      "lat": 34.8,
+      "lon": 48.51,
+      "from": 969,
+      "note": "مولده"
+    },
+    {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.43
+    },
+    {
+      "name": "نيسابور",
+      "country": "IR",
+      "lat": 36.21,
+      "lon": 58.8,
+      "from": 992,
+      "note": "المقامات والمناظرة"
+    },
+    {
+      "name": "هراة",
+      "country": "AF",
+      "lat": 34.35,
+      "lon": 62.2,
+      "to": 1008,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-hariri",
+      "type": "influenced",
+      "note": "سار الحريري على نهج الهمذاني في المقامات، وأقرّ في مقدّمته بفضله وسبقه.",
+      "source": {
+        "name": "Wikipedia — Maqama",
+        "url": "https://en.wikipedia.org/wiki/Maqama"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Badi' al-Zaman al-Hamadhani"
+    },
+    {
+      "name": "Wikipedia — Badi' al-Zaman al-Hamadhani",
+      "url": "https://en.wikipedia.org/wiki/Badi'_al-Zaman_al-Hamadhani"
+    }
+  ]
+}

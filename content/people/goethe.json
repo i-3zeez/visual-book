@@ -1,0 +1,173 @@
+{
+  "slug": "goethe",
+  "name": "غوته",
+  "fullName": "يوهان فولفغانغ فون غوته",
+  "nameLatin": "Johann Wolfgang von Goethe",
+  "fields": [
+    "literature",
+    "poetry",
+    "science"
+  ],
+  "roles": [
+    "شاعر",
+    "روائي",
+    "مسرحي",
+    "عالم طبيعة"
+  ],
+  "country": "DE",
+  "countries": [
+    "IT"
+  ],
+  "era": "الكلاسيكية الألمانية",
+  "born": {
+    "year": 1749,
+    "date": "1749-08-28",
+    "place": {
+      "name": "فرانكفورت",
+      "country": "DE",
+      "lat": 50.11,
+      "lon": 8.68
+    }
+  },
+  "died": {
+    "year": 1832,
+    "date": "1832-03-22",
+    "place": {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33
+    }
+  },
+  "summary": "أعظم أدباء الألمانية، صاحب «فاوست» و«آلام فرتر»، وكتب «الديوان الغربي الشرقي» محاوراً حافظ الشيرازي.",
+  "bio": {
+    "early": [
+      "وُلد في فرانكفورت لأسرة ميسورة، وتعلّم في البيت اللغات والرسم، ثم درس القانون في لايبزيغ وستراسبورغ."
+    ],
+    "life": [
+      "اشتهر شاباً برواية «آلام فرتر» سنة 1774، ثم دعاه دوق فايمار إليها سنة 1775 فصار وزيراً ومستشاراً وعاش فيها بقية عمره.",
+      "رحل إلى إيطاليا بين 1786 و1788 فتحوّل إلى الكلاسيكية، وعمل في البصريات والنبات، وأمضى نحو ستين عاماً في كتابة «فاوست».",
+      "قرأ ترجمة ديوان حافظ الشيرازي فكتب «الديوان الغربي الشرقي» سنة 1819 احتفاءً بالأدب الشرقي."
+    ],
+    "death": [
+      "توفي في فايمار في مارس 1832 بعد أن أتمّ الجزء الثاني من «فاوست»."
+    ],
+    "distinction": [
+      "الشمول: شاعر وروائي وعالم ورجل دولة.",
+      "فاوست: أشهر أعمال المسرح الألماني.",
+      "الأدب العالمي: صاغ فكرة «الأدب العالمي» Weltliteratur."
+    ]
+  },
+  "works": [
+    {
+      "title": "آلام فرتر",
+      "year": 1774,
+      "kind": "رواية"
+    },
+    {
+      "title": "فاوست — الجزء الأول",
+      "year": 1808,
+      "kind": "مسرحية شعرية"
+    },
+    {
+      "title": "الديوان الغربي الشرقي",
+      "year": 1819,
+      "kind": "شعر"
+    },
+    {
+      "title": "نظرية الألوان",
+      "year": 1810,
+      "kind": "علم"
+    },
+    {
+      "title": "فاوست — الجزء الثاني",
+      "year": 1832,
+      "kind": "مسرحية شعرية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فرانكفورت",
+      "country": "DE",
+      "lat": 50.11,
+      "lon": 8.68,
+      "from": 1749,
+      "to": 1765,
+      "note": "مولده"
+    },
+    {
+      "name": "لايبزيغ",
+      "country": "DE",
+      "lat": 51.34,
+      "lon": 12.37,
+      "from": 1765,
+      "to": 1768,
+      "note": "دراسة القانون"
+    },
+    {
+      "name": "ستراسبورغ",
+      "country": "FR",
+      "lat": 48.57,
+      "lon": 7.75,
+      "from": 1770,
+      "to": 1771
+    },
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1775,
+      "to": 1832,
+      "note": "مستقرّه"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1786,
+      "to": 1788,
+      "note": "الرحلة الإيطالية"
+    }
+  ],
+  "relations": [
+    {"to": "friedrich", "type": "met", "note": "زار غوته مرسم فريدريش في دريسدن وأعجب بلوحاته، وطلب منه دراسات للسحب.", "source": {"name": "Wikipedia — Caspar David Friedrich", "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"}},
+    {
+      "to": "beethoven",
+      "type": "met",
+      "note": "التقى غوته وبيتهوفن في منتجع تبليتسه سنة 1812، وكان بيتهوفن قد لحّن موسيقى «إغمونت».",
+      "source": {
+        "name": "Wikipedia — Goethe and Beethoven",
+        "url": "https://en.wikipedia.org/wiki/Goethe_and_Beethoven"
+      }
+    },
+    {
+      "to": "schubert",
+      "type": "inspired",
+      "note": "لحّن شوبرت عشرات القصائد لغوته، أشهرها «ملك الجان» و«غريتشن عند المغزل».",
+      "source": {
+        "name": "Wikipedia — Erlkönig (Schubert)",
+        "url": "https://en.wikipedia.org/wiki/Erlk%C3%B6nig_(Schubert)"
+      }
+    },
+    {
+      "to": "liszt",
+      "type": "inspired",
+      "note": "ألّف ليست «سمفونية فاوست» مستوحاة من مسرحية غوته.",
+      "source": {
+        "name": "Wikipedia — A Faust Symphony",
+        "url": "https://en.wikipedia.org/wiki/A_Faust_Symphony"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Johann Wolfgang von Goethe"
+    },
+    {
+      "name": "Wikipedia — Johann Wolfgang von Goethe",
+      "url": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+    }
+  ]
+}

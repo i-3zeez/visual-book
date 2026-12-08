@@ -36,6 +36,9 @@
     { "title": "مقالة في ضوء القمر", "kind": "بصريات وفلك" },
     { "title": "رسالة في الضوء", "kind": "بصريات" }
   ],
+  "relations": [
+    {"to": "kepler", "type": "influenced", "note": "وصلت بصريات ابن الهيثم إلى أوروبا عبر ترجمتها اللاتينية وكتاب فيتيلو، وبنى عليها كبلر نظريته في الإبصار.", "source": {"name": "Wikipedia — Book of Optics", "url": "https://en.wikipedia.org/wiki/Book_of_Optics"}}
+  ],
   "journeys": [
     { "name": "البصرة", "country": "IQ", "lat": 30.51, "lon": 47.81, "note": "مولده ونشأته" },
     { "name": "القاهرة", "country": "EG", "lat": 30.04, "lon": 31.24, "note": "استدعاه الحاكم بأمر الله" },

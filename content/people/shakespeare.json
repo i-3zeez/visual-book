@@ -1,0 +1,150 @@
+{
+  "slug": "shakespeare",
+  "name": "شكسبير",
+  "fullName": "وليم شكسبير",
+  "nameLatin": "William Shakespeare",
+  "epithet": "شاعر أفون",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "مسرحي",
+    "شاعر",
+    "ممثّل"
+  ],
+  "country": "GB",
+  "era": "عصر النهضة الإنجليزية",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1564,
+    "label": "1564",
+    "place": {
+      "name": "ستراتفورد أبون آفون",
+      "country": "GB",
+      "lat": 52.19,
+      "lon": -1.71
+    }
+  },
+  "died": {
+    "year": 1616,
+    "date": "1616-04-23",
+    "place": {
+      "name": "ستراتفورد أبون آفون",
+      "country": "GB",
+      "lat": 52.19,
+      "lon": -1.71
+    }
+  },
+  "summary": "أعظم كتّاب المسرح في الإنجليزية، كتب نحو أربعين مسرحية بين المأساة والملهاة والتاريخ.",
+  "bio": {
+    "early": [
+      "وُلد في ستراتفورد أبون آفون لأب صانع قفازات وعضو في مجلس البلدة، وتعلّم في مدرسة القواعد فيها، وتزوّج في الثامنة عشرة."
+    ],
+    "life": [
+      "انتقل إلى لندن نحو 1590 فصار ممثّلاً وكاتباً وشريكاً في فرقة «رجال اللورد تشامبرلين» التي بنت مسرح «الغلوب» سنة 1599.",
+      "كتب «روميو وجولييت» و«هاملت» و«عطيل» و«الملك لير» و«ماكبث»، إلى جانب 154 سونيتة."
+    ],
+    "death": [
+      "عاد إلى ستراتفورد نحو 1613، وتوفي فيها في أبريل 1616، وجمع زملاؤه مسرحياته بعد موته في «الفوليو الأول» سنة 1623."
+    ],
+    "distinction": [
+      "الشخصية: أبطال يتغيّرون ويتردّدون كالبشر.",
+      "اللغة: أضاف إلى الإنجليزية مئات الكلمات والتعابير.",
+      "الأثر: أوحت مسرحياته بأوبرات ولوحات وأفلام لا تُحصى."
+    ]
+  },
+  "works": [
+    {
+      "title": "روميو وجولييت",
+      "date": "نحو 1595",
+      "kind": "مأساة"
+    },
+    {
+      "title": "هاملت",
+      "date": "نحو 1600",
+      "kind": "مأساة"
+    },
+    {
+      "title": "عطيل",
+      "date": "نحو 1603",
+      "kind": "مأساة"
+    },
+    {
+      "title": "الملك لير",
+      "date": "نحو 1606",
+      "kind": "مأساة"
+    },
+    {
+      "title": "ماكبث",
+      "date": "نحو 1606",
+      "kind": "مأساة"
+    },
+    {
+      "title": "السونيتات",
+      "year": 1609,
+      "kind": "شعر"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ستراتفورد أبون آفون",
+      "country": "GB",
+      "lat": 52.19,
+      "lon": -1.71,
+      "from": 1564,
+      "to": 1590,
+      "note": "مولده"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1590,
+      "to": 1613,
+      "note": "المسرح والغلوب"
+    },
+    {
+      "name": "ستراتفورد أبون آفون",
+      "country": "GB",
+      "lat": 52.19,
+      "lon": -1.71,
+      "from": 1613,
+      "to": 1616,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {"to": "mendelssohn", "type": "inspired", "note": "كتب مندلسون افتتاحية «حلم ليلة صيف» في السابعة عشرة ثم موسيقاها المسرحية كاملة.", "source": {"name": "Wikipedia — A Midsummer Night's Dream (Mendelssohn)", "url": "https://en.wikipedia.org/wiki/A_Midsummer_Night's_Dream_(Mendelssohn)"}},
+    {
+      "to": "verdi",
+      "type": "inspired",
+      "note": "ألّف فيردي ثلاث أوبرات عن شكسبير: «ماكبث» و«عطيل» و«فالستاف».",
+      "source": {
+        "name": "Wikipedia — Verdi",
+        "url": "https://en.wikipedia.org/wiki/Verdi"
+      }
+    },
+    {
+      "to": "tchaikovsky",
+      "type": "inspired",
+      "note": "كتب تشايكوفسكي افتتاحية «روميو وجولييت» الخيالية مستوحاة من مسرحية شكسبير.",
+      "source": {
+        "name": "Wikipedia — Romeo and Juliet (Tchaikovsky)",
+        "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet_(Tchaikovsky)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — William Shakespeare"
+    },
+    {
+      "name": "Wikipedia — William Shakespeare",
+      "url": "https://en.wikipedia.org/wiki/William_Shakespeare"
+    }
+  ]
+}

@@ -99,6 +99,9 @@
       }
     }
   ],
+  "relations": [
+    {"to": "beethoven", "type": "influenced", "note": "عدّ بيتهوفن هندل أعظم المؤلّفين، وطلب مؤلّفاته وهو على فراش الموت.", "source": {"name": "Wikipedia — George Frideric Handel", "url": "https://en.wikipedia.org/wiki/George_Frideric_Handel"}}
+  ],
   "journeys": [
     {
       "name": "هاله",

@@ -1,0 +1,150 @@
+{
+  "slug": "copernicus",
+  "name": "كوبرنيكوس",
+  "fullName": "نيكولاس كوبرنيكوس",
+  "nameLatin": "Nicolaus Copernicus",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "فلكي",
+    "رياضي",
+    "طبيب"
+  ],
+  "country": "PL",
+  "countries": [
+    "IT"
+  ],
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance",
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1473,
+    "date": "1473-02-19",
+    "place": {
+      "name": "تورون",
+      "country": "PL",
+      "lat": 53.01,
+      "lon": 18.6
+    }
+  },
+  "died": {
+    "year": 1543,
+    "date": "1543-05-24",
+    "place": {
+      "name": "فرومبورك",
+      "country": "PL",
+      "lat": 54.36,
+      "lon": 19.68
+    }
+  },
+  "summary": "الفلكي الذي وضع الشمس في مركز الكون بدل الأرض، ففتح باب الثورة العلمية.",
+  "bio": {
+    "early": [
+      "وُلد في تورون لأسرة تجّار، ومات أبوه وهو في العاشرة فكفله خاله الأسقف، فدرس في جامعة كراكوف."
+    ],
+    "life": [
+      "درس القانون الكنسي والطب في بولونيا وبادوفا بإيطاليا، ثم عاد ليعمل قانونياً وطبيباً في كاتدرائية فرومبورك.",
+      "رصد السماء من برج في فرومبورك، وصاغ نموذجاً تدور فيه الأرض والكواكب حول الشمس، وتردّد سنوات في نشره."
+    ],
+    "death": [
+      "طُبع كتابه «في دوران الأفلاك السماوية» سنة 1543، ويُروى أن نسخته الأولى وصلته وهو على فراش الموت في فرومبورك في مايو من العام نفسه."
+    ],
+    "distinction": [
+      "مركزية الشمس: تبسيط حركة الكواكب بنموذج جديد.",
+      "الجرأة الهادئة: ثورة علمية كتبها رجل متحفّظ.",
+      "الاقتصاد: صاغ أيضاً مبدأً في العملة الرديئة."
+    ]
+  },
+  "works": [
+    {
+      "title": "الشرح المختصر",
+      "date": "نحو 1514",
+      "kind": "فلك",
+      "note": "مخطوطة وُزّعت على الأصدقاء"
+    },
+    {
+      "title": "في دوران الأفلاك السماوية",
+      "titleOriginal": "De revolutionibus orbium coelestium",
+      "year": 1543,
+      "kind": "فلك"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "تورون",
+      "country": "PL",
+      "lat": 53.01,
+      "lon": 18.6,
+      "from": 1473,
+      "note": "مولده"
+    },
+    {
+      "name": "كراكوف",
+      "country": "PL",
+      "lat": 50.06,
+      "lon": 19.94,
+      "from": 1491,
+      "to": 1495,
+      "note": "الجامعة"
+    },
+    {
+      "name": "بولونيا",
+      "country": "IT",
+      "lat": 44.49,
+      "lon": 11.34,
+      "from": 1496,
+      "to": 1501,
+      "note": "دراسته"
+    },
+    {
+      "name": "بادوفا",
+      "country": "IT",
+      "lat": 45.41,
+      "lon": 11.88,
+      "from": 1501,
+      "to": 1503,
+      "note": "الطب"
+    },
+    {
+      "name": "فرومبورك",
+      "country": "PL",
+      "lat": 54.36,
+      "lon": 19.68,
+      "from": 1510,
+      "to": 1543,
+      "note": "مرصده ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "kepler",
+      "type": "influenced",
+      "note": "تبنّى كبلر نموذج كوبرنيكوس منذ شبابه وطوّره إلى المدارات الإهليلجية.",
+      "source": {
+        "name": "Wikipedia — Johannes Kepler",
+        "url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+      }
+    },
+    {
+      "to": "galileo",
+      "type": "influenced",
+      "note": "دافع غاليليو عن نظام كوبرنيكوس بأرصاده بالمقراب.",
+      "source": {
+        "name": "Wikipedia — Galileo affair",
+        "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nicolaus Copernicus"
+    },
+    {
+      "name": "Wikipedia — Nicolaus Copernicus",
+      "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+    }
+  ]
+}

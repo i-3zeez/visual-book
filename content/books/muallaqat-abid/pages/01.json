@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 1,
+  "chapter": "الأبيات 1–6",
+  "form": "verse",
+  "text": "أقفر من أهله ملحوب\nفالقطبيات، فالذنوب\n\nفراكس، فثعالبات\nفذات فرفين، فالقليب\n\nفعردة فقفا حبر\nليس بها منهم عريب\n\nوبدلت من أهلها وحوشا\nوغيرت حالها الخطوب\n\nأرض توارثها شعوب،\nوكل من حلها محروب\n\nإما قتيل، وإما هالك،\nوالشيب شين لمن يشيب",
+  "scene": {
+    "title": "أقفر من أهله ملحوب",
+    "description": "أقفر ملحوب من أهله والقطبيات والذنوب، وتبدّلت الديار وحوشاً، وكل من حلّها محروب: إما قتيل وإما هالك، والشيب شين لمن يشيب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "ruins",
+    "mood": "فقد"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/01.svg",
+    "alt": "أقفر ملحوب من أهله والقطبيات والذنوب، وتبدّلت الديار وحوشاً، وكل من حلّها محروب: إما قتيل وإما هالك، والشيب شين لمن يشيب.",
+    "status": "placeholder",
+    "prompt": "A string of empty desert places with names fading like old ink, wild animals walking where tents stood, a grey old poet looking on",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "sorrow"
+  ]
+}

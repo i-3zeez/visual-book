@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 7,
+  "chapter": "الأبيات 45–52",
+  "form": "verse",
+  "text": "ألست منتهيا عن نحت أثلتنا\nولست ضائرها ما أطت الإبل\n\nكناطح صخرة يوما ليفلقها\nفلم يضرها، وأوهى قرنه الوعل\n\nتغري بنا رهط مسعود وإخوته\nعند اللقاء فتردى، ثم تعتزل\n\nلا أعرفنك أن جدت عداوتنا\nوالتمس النصر منكم عوض تحتمل\n\nتلزم أرماح ذي الجدين سورتنا\nعند اللقاء فترديهم وتعتزل\n\nلا تقعدن وقد أكلتها حطبا\nتعوذ من شرها يوما، وتبتهل\n\nسائل بني أسد عنا فقد علموا\nأن سوف يأتيك من أنبائنا شكل\n\nواسأل قشيرا وعبد الله كلهم\nواسأل رببعة عنا كيف نفتعل",
+  "scene": {
+    "title": "كناطح صخرة",
+    "description": "يبلغ يزيد بني شيبان: ألست منتهياً عن نحت أثلتنا؟ كناطح صخرة يوماً ليفلقها فلم يضرها وأوهى قرنه الوعل.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "mountain",
+    "mood": "تحذير"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/07.svg",
+    "alt": "يبلغ يزيد بني شيبان: ألست منتهياً عن نحت أثلتنا؟ كناطح صخرة يوماً ليفلقها فلم يضرها وأوهى قرنه الوعل.",
+    "status": "placeholder",
+    "prompt": "A mountain ibex ramming a huge boulder on a rocky slope, the rock unmoved and the ibex's horn cracked; symbolic, strong composition",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 2,
+  "chapter": "الأبيات 7–11",
+  "form": "verse",
+  "text": "عيناك دمعهما سروب\nكأن شانيهما شعيب\n\nواهية، أو معين ممعن\nمن هضبة دونها لهوب\n\nأو فلج ببطن واد\nللماء من تحته قسيب\n\nأو جدول في ظلال نخل\nللماء من تحته سكوب\n\nتصبو وأنى لك التصابي؟\nأنى وقد راعك المشيب؟",
+  "scene": {
+    "title": "عيناك دمعهما سروب",
+    "description": "عيناه تفيضان كأنهما قربة واهية أو جدول في ظلال نخل، وأنّى له التصابي وقد راعه المشيب؟",
+    "characters": [
+      "abid"
+    ],
+    "setting": "river",
+    "mood": "بكاء، شيب"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/02.svg",
+    "alt": "عيناه تفيضان كأنهما قربة واهية أو جدول في ظلال نخل، وأنّى له التصابي وقد راعه المشيب؟",
+    "status": "placeholder",
+    "prompt": "A slow stream running beneath palm shade, a leaking waterskin dripping on the sand, an old man with tears and white hair seated nearby",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

@@ -12,6 +12,8 @@ import { ArtGallery } from "@/components/Art";
 import { arabicNumber } from "@/lib/text";
 import { TodayWidget } from "@/components/OnThisDay";
 import "@/app/on-this-day.css";
+import { getIssues, issueHref } from "@/lib/magazine";
+import { MagazineCover } from "@/components/MagazineCover";
 import { MoodPicker } from "@/components/MoodPicker";
 import { getMoodPools } from "@/lib/mood-picks";
 
@@ -20,6 +22,7 @@ export default async function LibraryPage() {
   const artworks = await getAllArtworks();
   const hasWorks = (id: string) => books.some((b) => b.shelf === id) || (id === "art" && artworks.length > 0);
   const featured = books[0];
+  const issue = (await getIssues())[0];
   const moodPools = await getMoodPools();
   return (
     <>
@@ -53,6 +56,20 @@ export default async function LibraryPage() {
         )}
 
         <TodayWidget />
+
+        {issue && (
+          <section className="mag-home" aria-label="مجلّة مَرقوم">
+            <MagazineCover issue={issue} size="small" />
+            <div>
+              <div className="eyebrow">مجلّة مَرقوم الشهرية · العدد {arabicNumber(issue.number)} · {issue.month}</div>
+              <h2><Link href={issueHref(issue.slug)}>{issue.title}</Link></h2>
+              <p>{issue.coverLine}{issue.coverTeasers?.length ? `، و${issue.coverTeasers.join("، و")}.` : "."}</p>
+              <Link href={issueHref(issue.slug)} className="btn btn-primary">اقرأ العدد</Link>
+              {" "}
+              <Link href="/magazine" className="btn">كل الأعداد</Link>
+            </div>
+          </section>
+        )}
 
         {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
           <div key={s.id} id={s.id} className="shelf-block">

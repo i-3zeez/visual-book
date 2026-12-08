@@ -94,7 +94,7 @@ export default async function PersonPage({ params }: Props) {
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/museum">المتحف الثقافي</Link>
           <span aria-hidden>‹</span>
-          <Link href={isMusician ? "/music" : "/people"}>{isMusician ? "الموسيقى" : "سير ذاتية"}</Link>
+          <Link href={isMusician ? "/music" : "/museum"}>{isMusician ? "الموسيقى" : "المتحف الثقافي"}</Link>
         </nav>
 
         <header className="pp-hero">

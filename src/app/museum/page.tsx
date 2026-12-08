@@ -13,13 +13,13 @@ export const metadata: Metadata = {
   description: "موسوعة ثقافية تفاعلية تربط المبدع بعصره وبيئته وأعماله: سير، خرائط رحلات، شروح أبيات، لوحات مستوحاة، وشبكة علاقات موثّقة.",
 };
 
-const HALLS: { id: string; name: string; desc: string; fields: PersonField[]; href: string }[] = [
-  { id: "poets", name: "مجلس الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"], href: "/people" },
-  { id: "writers", name: "مجلس الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"], href: "/people" },
-  { id: "thinkers", name: "مجلس الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"], href: "/people" },
-  { id: "scientists", name: "مجلس العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"], href: "/science" },
-  { id: "painters", name: "مجلس الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"], href: "/people" },
-  { id: "musicians", name: "مجلس الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"], href: "/music" },
+const HALLS: { id: string; name: string; desc: string; fields: PersonField[] }[] = [
+  { id: "poets", name: "مجلس الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"] },
+  { id: "writers", name: "مجلس الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"] },
+  { id: "thinkers", name: "مجلس الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"] },
+  { id: "scientists", name: "مجلس العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"] },
+  { id: "painters", name: "مجلس الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"] },
+  { id: "musicians", name: "مجلس الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"] },
 ];
 
 export default async function MuseumPage() {
@@ -42,7 +42,6 @@ export default async function MuseumPage() {
             <span><strong>{arabicNumber(people.reduce((n, p) => n + (p.relations?.length ?? 0), 0))}</strong> علاقة موثّقة</span>
           </div>
           <div className="pp-intro-links">
-            <Link href="/people" className="btn btn-primary">كل السير</Link>
             <Link href="/network" className="btn">شبكة العلاقات الثقافية</Link>
           </div>
         </section>
@@ -63,6 +62,8 @@ export default async function MuseumPage() {
               <div className="pp-hall-head">
                 <h2>{h.name}</h2>
                 <span>{h.desc} · {arabicNumber(list.length)}</span>
+                {h.id === "scientists" && <Link href="/science" className="pp-hall-more">الخط الزمني للعلماء ومن أثّر في من ←</Link>}
+                {h.id === "musicians" && <Link href="/music" className="pp-hall-more">قاعة الموسيقى والتسجيلات ←</Link>}
               </div>
               <div className="pp-grid">{list.map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}</div>
             </section>

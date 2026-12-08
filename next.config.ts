@@ -88,6 +88,10 @@ const nextConfig: NextConfig = {
             { source: "/dashboard/:path*", headers: dashboardHeaders },
           ];
         },
+        // «سير ذاتية» دُمجت في «المتحف الثقافي»
+        async redirects() {
+          return [{ source: "/people", destination: "/museum", permanent: true }];
+        },
         async rewrites() {
           return [
             { source: "/dashboard", destination: "/dashboard/index.html" },

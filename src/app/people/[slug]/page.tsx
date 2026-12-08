@@ -16,6 +16,7 @@ import {
   personHref, schoolHref, type Person,
 } from "@/lib/people";
 import { portraitUrl, toCard } from "@/lib/people-view";
+import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
 

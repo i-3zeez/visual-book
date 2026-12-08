@@ -274,13 +274,17 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-map-land { color: color-mix(in srgb, var(--accent) 22%, var(--surface-2)); stroke: color-mix(in srgb, var(--accent) 40%, transparent); stroke-width: 0.08; }
 .pp-map-route { fill: none; stroke: var(--accent); stroke-linecap: round; stroke-linejoin: round; animation: pp-route 30s linear infinite; }
 @keyframes pp-route { to { stroke-dashoffset: -60; } }
-.pp-map-pt circle { fill: var(--accent); }
+.pp-map-pt circle, .pp-map-pt rect { fill: var(--accent); }
 .pp-map-pt .pp-map-halo { fill: color-mix(in srgb, var(--accent) 22%, transparent); }
 .pp-map-pt text { fill: var(--accent-ink); text-anchor: middle; font-weight: 700; font-family: inherit; }
 /* اسم المكان على الخريطة، بحدّ فاتح يفصله عن اليابسة */
 .pp-map-pt .pp-map-label { direction: rtl; fill: var(--ink); font-weight: 700; paint-order: stroke; stroke: var(--surface); stroke-linejoin: round; }
 .pp-map-pt .pp-map-label-r { text-anchor: end; }   /* في rtl: end = الحافة اليسرى، فيمتدّ النص يمين النقطة */
 .pp-map-pt .pp-map-label-l { text-anchor: start; } /* start = الحافة اليمنى، فيمتدّ النص يسار النقطة */
+.pp-map-thumb line { stroke: var(--accent); }
+.pp-map-thumb-ring { fill: var(--surface); stroke: var(--accent); stroke-width: 0.25; filter: drop-shadow(0 0.15px 0.4px rgba(0, 0, 0, 0.35)); }
+.pp-map-thumb image { transition: opacity 0.3s; }
+.pp-map figcaption a { color: inherit; text-decoration: underline dotted; }
 .pp-map-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .pp-map-legend li { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem; line-height: 1.7; color: var(--ink-soft); }
 .pp-map-num { display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.85rem; font-weight: 700; }

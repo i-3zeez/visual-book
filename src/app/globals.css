@@ -1360,3 +1360,19 @@ html, body { overflow-x: clip; }
 }
 @keyframes title-gold { 50% { background-position: 100% 0; } }
 @media (prefers-reduced-motion: reduce) { .atlas-hero h1, .otd .hero h1 { animation: none; } }
+
+/* ==========================================================================
+   معاينة فقط — لون مكمّل: كحلي ليلي (فرع للمقارنة، لا يُدمج)
+   ========================================================================== */
+:root {
+  --ink-deep: #111827;
+  --ink-deep-2: #1c2a44;
+}
+:root, [data-theme="light"] { --accent: #2b4470; --highlight: color-mix(in srgb, #2b4470 20%, transparent); }
+[data-theme="sepia"] { --accent: #2a3f66; --highlight: color-mix(in srgb, #2a3f66 20%, transparent); }
+body::after {
+  content: "معاينة: كحلي ليلي";
+  position: fixed; inset-inline-start: 12px; bottom: 12px; z-index: 9999;
+  padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; pointer-events: none;
+  background: #111827; color: #e8cf96; border: 1px solid #c9a45c;
+}

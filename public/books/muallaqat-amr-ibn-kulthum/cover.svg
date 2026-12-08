@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0f0c"/><stop offset=".6" stop-color="#5a1e16"/><stop offset="1" stop-color="#b0603a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0a8"/><stop offset=".5" stop-color="#c0a060"/><stop offset="1" stop-color="#806430"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<circle cx="330" cy="190" r="120" fill="#f4c890" opacity=".15"/><circle cx="330" cy="190" r="42" fill="#f4c890" opacity=".7"/>
+<path d="M0,720 C150,690 450,700 600,725 L600,900 L0,900 Z" fill="#2c140e"/>
+<line x1="300" y1="760" x2="300" y2="150" stroke="url(#gold)" stroke-width="7"/><path d="M300,150 l-14,40 l28,0 Z" fill="url(#gold)"/>
+<path d="M306,200 C380,190 420,240 480,220 L480,320 C420,340 380,290 306,300 Z" fill="#c03a2a" opacity=".9"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width=".8"/>
+</svg>

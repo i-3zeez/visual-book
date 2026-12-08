@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 7,
+  "chapter": "الأبيات 54–62",
+  "form": "verse",
+  "text": "أقضي اللبانة لا أفرط ريبة\nأو أن يلوم بحاجة لوامها\n\nأولم تكن تدري نوار بأنني\nوصال عقد حبائل جذامها\n\nتراك أمكنة إذا لم أرضها\nأو يعتلق بعض النفوس حمامها\n\nبل أنت لا تدرين كم من ليلة\nطلق لذيذ لهوها وندامها\n\nقد بت سامرها وغاية تاجر\nوافيت إذ رفعت وعز مدامها\n\nأغلي السباء بكل أدكن عاتق\nأو جونة قدحت وفض ختامها\n\nوصبوح صافية وجذب كرينة\nبموتر تأتاله إبهامها\n\nباكرت حاجتها الدجاج بسحرة\nلأعل منها حين هب نيامها\n\nوغداة ريح قد وزعت وقرة\nإذ أصبحت بيد الشمال زمامها",
+  "scene": {
+    "title": "ليالي السمر",
+    "description": "يقول لنوار: ألم تعلمي أني وصّال لحبال الودّ جذّامها؟ كم من ليلة طلقة سهرتها، وغداة ريح باردة دفعت بردها.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "night",
+    "mood": "سمر، فخر"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/07.svg",
+    "alt": "يقول لنوار: ألم تعلمي أني وصّال لحبال الودّ جذّامها؟ كم من ليلة طلقة سهرتها، وغداة ريح باردة دفعت بردها.",
+    "status": "placeholder",
+    "prompt": "A lively night gathering in a tent with lamps and music, a cold windy dawn outside where the north wind holds the reins; contrasts of warmth and cold",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

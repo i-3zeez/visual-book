@@ -1,0 +1,158 @@
+{
+  "slug": "thomas-mann",
+  "name": "توماس مان",
+  "fullName": "بول توماس مان",
+  "nameLatin": "Thomas Mann",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي",
+    "كاتب مقالات"
+  ],
+  "country": "DE",
+  "countries": [
+    "CH",
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1875,
+    "date": "1875-06-06",
+    "place": {
+      "name": "لوبيك",
+      "country": "DE",
+      "lat": 53.87,
+      "lon": 10.69
+    }
+  },
+  "died": {
+    "year": 1955,
+    "date": "1955-08-12",
+    "place": {
+      "name": "زيورخ",
+      "country": "CH",
+      "lat": 47.38,
+      "lon": 8.54
+    }
+  },
+  "summary": "أعظم روائيي ألمانيا في القرن العشرين، صاحب «آل بودنبروك» و«الجبل السحري»، ونوبل 1929.",
+  "bio": {
+    "early": [
+      "وُلد في لوبيك لأسرة تجّار عريقة، ثم انتقل إلى ميونخ بعد وفاة أبيه وتراجع تجارة الأسرة."
+    ],
+    "life": [
+      "نشر «آل بودنبروك» سنة 1901 عن انحدار أسرة تجارية، فنال بها نوبل للأدب سنة 1929، ثم «الموت في البندقية» 1912 و«الجبل السحري» 1924.",
+      "غادر ألمانيا سنة 1933 إلى سويسرا ثم أمريكا، فدرّس في برينستون وعاش في كاليفورنيا، وكتب «لوته في فايمار» عن غوته و«دكتور فاوستوس»."
+    ],
+    "death": [
+      "عاد إلى سويسرا سنة 1952، وتوفي في زيورخ سنة 1955."
+    ],
+    "distinction": [
+      "الأسرة: ملحمة جيل يتفكّك.",
+      "الفكر: رواية الأفكار والحوار الطويل.",
+      "المنفى: صوت ألمانيا الثقافية في الخارج."
+    ]
+  },
+  "works": [
+    {
+      "title": "آل بودنبروك",
+      "titleOriginal": "Buddenbrooks",
+      "year": 1901,
+      "kind": "رواية"
+    },
+    {
+      "title": "الموت في البندقية",
+      "year": 1912,
+      "kind": "رواية قصيرة"
+    },
+    {
+      "title": "الجبل السحري",
+      "year": 1924,
+      "kind": "رواية"
+    },
+    {
+      "title": "لوته في فايمار",
+      "year": 1939,
+      "kind": "رواية"
+    },
+    {
+      "title": "دكتور فاوستوس",
+      "year": 1947,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لوبيك",
+      "country": "DE",
+      "lat": 53.87,
+      "lon": 10.69,
+      "from": 1875,
+      "note": "مولده"
+    },
+    {
+      "name": "ميونخ",
+      "country": "DE",
+      "lat": 48.14,
+      "lon": 11.58,
+      "from": 1894,
+      "to": 1933
+    },
+    {
+      "name": "برنستون",
+      "country": "US",
+      "lat": 40.35,
+      "lon": -74.66,
+      "from": 1938,
+      "to": 1941
+    },
+    {
+      "name": "لوس أنجلوس",
+      "country": "US",
+      "lat": 34.05,
+      "lon": -118.24,
+      "from": 1942,
+      "to": 1952,
+      "note": "المنفى"
+    },
+    {
+      "name": "زيورخ",
+      "country": "CH",
+      "lat": 47.38,
+      "lon": 8.54,
+      "from": 1952,
+      "to": 1955,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "goethe",
+      "type": "wrote-about",
+      "note": "كتب توماس مان رواية «لوته في فايمار» (1939) عن غوته، ومقالات كثيرة عنه.",
+      "source": {
+        "name": "Wikipedia — Lotte in Weimar: The Beloved Returns",
+        "url": "https://en.wikipedia.org/wiki/Lotte_in_Weimar%3A_The_Beloved_Returns"
+      }
+    },
+    {
+      "to": "wagner",
+      "type": "wrote-about",
+      "note": "ألقى مان محاضرته «آلام ريتشارد فاغنر وعظمته» سنة 1933.",
+      "source": {
+        "name": "Wikipedia — Thomas Mann",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Mann"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Thomas Mann"
+    },
+    {
+      "name": "Wikipedia — Thomas Mann",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Mann"
+    }
+  ]
+}

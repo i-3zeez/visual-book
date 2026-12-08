@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 4,
+  "chapter": "الأبيات 20–26",
+  "form": "verse",
+  "text": "والله ليس له شريك\nعلام ما أخفت القلوب\n\nأفلح بما شئت، فقد يبلغ بال\nضعف، وقد يخدع الأريب\n\nلا يعظ الناس من لا يعظ ال\nدهر، ولا ينفع التلبيب\n\nإلا سجيات ما القلوب\nوكم يصيرن شائنا حبيب\n\nساعد بأرض إذا كنت بها\nولا تقل إنني غريب\n\nقد يوصل النازح النائي، وقد\nيقطع ذو السهمة القريب\n\nوالمرء ما عاش في تكذيب\nطول الحياة له تعذيب",
+  "scene": {
+    "title": "والله ليس له شريك",
+    "description": "والله ليس له شريك، علّام ما أخفت القلوب. ثم حكم: ساعد بأرض إذا كنت بها، قد يوصل النازح النائي وقد يُقطع القريب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "dawn",
+    "mood": "إيمان، حكمة"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/04.svg",
+    "alt": "والله ليس له شريك، علّام ما أخفت القلوب. ثم حكم: ساعد بأرض إذا كنت بها، قد يوصل النازح النائي وقد يُقطع القريب.",
+    "status": "placeholder",
+    "prompt": "First light of dawn spreading over a silent desert, a single traveler greeting strangers at a well, soft gold rising behind the dunes",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope",
+    "contemplation"
+  ]
+}

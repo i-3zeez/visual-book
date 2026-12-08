@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 2,
+  "chapter": "الأبيات 9–14",
+  "form": "verse",
+  "text": "غير أني قد أستعين على الهم\nإذا خف بالثوي النجاء\n\nبزفوف كأنها هقلة أ\nم رئال دوية سقفاء\n\nآنست نبأة وأفزعها الق\nناص عصرا وقد دنا الإمساء\n\nفترى خلفها من الرجع والوق\nع منينا كأنه إهباء\n\nوطراقا من خلفهن طراق\nساقطات ألوت بها الصحراء\n\nأتلهى بها الهواجر إذ كل\nابن هم بلية عمياء",
+  "scene": {
+    "title": "الناقة كالنعامة",
+    "description": "يستعين على الهمّ بناقة سريعة كأنها نعامة أم رئال، تتلهّى بها الهواجر.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "desert",
+    "mood": "عزم"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/02.svg",
+    "alt": "يستعين على الهمّ بناقة سريعة كأنها نعامة أم رئال، تتلهّى بها الهواجر.",
+    "status": "placeholder",
+    "prompt": "A swift she-camel racing through midday heat like an ostrich mother running with her chicks, heat shimmer, bright sand",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const names = items.filter((x) => x.person).slice(0, 4).map((x) => x.person!.name).join("، ");
   return {
     title: `في مثل هذا اليوم: ${dayLabel(day)}`,
-    description: `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى${names ? `: ${names}` : ""}.`,
+    description: `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى والعالم${names ? `: ${names}` : ""}.`,
     alternates: { canonical: `/on-this-day/${day}` },
   };
 }
@@ -89,7 +89,7 @@ export default async function OnThisDayPage({ params }: Props) {
           <div className="otd-eyebrow">في مثل هذا اليوم <TodayBadge day={day} /></div>
           <h1>{dayLabel(day)}</h1>
           <p>
-            {arNum(items.length)} ذكرى من تاريخ الأدب والفن والموسيقى
+            {arNum(items.length)} ذكرى من تاريخ الأدب والفن والموسيقى والعالم
             {fields.length ? `: ${fields.map((f) => FIELD_LABELS[f]).join("، ")}` : ""}.
           </p>
           <nav className="otd-nav" aria-label="تصفّح الأيام">

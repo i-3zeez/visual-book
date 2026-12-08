@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 1,
+  "chapter": "الأبيات 1–8",
+  "form": "verse",
+  "text": "آذنتنا ببينها أسماء\nرب ثاو يمل منه الثواء\n\nبعد عهد لها ببرقة شما\nء فأدنى ديارها الخلصاء\n\nفالمحياة فالصفاح فأعنا\nق فتاق فعاذب فالوفاء\n\nفرياض القطا فأودية الشر\nبب فالشعبتان فالأبلاء\n\nلا أرى من عهدت فيها فأبكي ال\nيوم دلها وما يحير البكاء\n\nوبعينيك أوقدت هند النا\nر أخيرا تلوي بها العلياء\n\nفتنورت نارها من بعيد\nبخزازى هيهات منك الصلاء\n\nأوقدتها بين العقيق فشخصي\nن بعود كما يلوح الضياء",
+  "scene": {
+    "title": "آذنتنا ببينها أسماء",
+    "description": "آذنتنا أسماء بالفراق، ولم يبقَ من عهدها إلا منازل خالية، ونار هند تتّقد في البعيد بين العقيق وشخصين فيراها الشاعر من بعيد.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "night",
+    "mood": "فراق، حنين"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/01.svg",
+    "alt": "آذنتنا أسماء بالفراق، ولم يبقَ من عهدها إلا منازل خالية، ونار هند تتّقد في البعيد بين العقيق وشخصين فيراها الشاعر من بعيد.",
+    "status": "placeholder",
+    "prompt": "A distant fire glowing on a dark horizon between hills, an old man watching it from empty campsites under a deep blue night",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

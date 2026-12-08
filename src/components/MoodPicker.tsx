@@ -14,7 +14,21 @@ import { visitorShelf } from "@/lib/shelves";
  * يختار الزائر شعوره، فيقترح مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف.
  * المحتوى الثابت يأتي محسوباً من الخادم (pools)، ومشاركات الزوّار المعتمدة تُجلب عند أول اختيار.
  * الاختيار يُحفظ في الرابط (?mood=…) ليُشارك، و«اقتراح آخر» يعيد الخلط.
+ * الاقتراحات نفسها تُحفظ في sessionStorage، فتبقى كما هي عند العودة من القصيدة أو اللوحة
+ * ولا تتبدّل إلا بزرّ «اقترح عليّ غيرها» أو باختيار شعور آخر.
  */
+
+const STORE_KEY = "marqom-mood-picks";
+type Picks = Partial<Record<MoodSlot, MoodPick>>;
+
+function readStored(m: MoodId): Picks | null {
+  try {
+    const raw = sessionStorage.getItem(STORE_KEY);
+    if (!raw) return null;
+    const d = JSON.parse(raw) as { mood?: string; picks?: Picks };
+    return d.mood === m && d.picks ? d.picks : null;
+  } catch { return null; }
+}
 
 const SLOTS: { id: MoodSlot; label: string }[] = [
   { id: "poem", label: "قصيدة" },
@@ -99,7 +113,7 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
 
 export function MoodPicker({ pools }: { pools: MoodPools }) {
   const [mood, setMood] = useState<MoodId | null>(null);
-  const [picks, setPicks] = useState<Partial<Record<MoodSlot, MoodPick>>>({});
+  const [picks, setPicks] = useState<Picks>({});
   const [visitors, setVisitors] = useState<MoodPick[] | null>(null);
   const [visitorMoods, setVisitorMoods] = useState<Record<string, MoodId[]>>({});
   const loading = useRef(false);
@@ -142,16 +156,24 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
   };
 
-  // رابط مشارَك ?mood=hope يفتح على ذلك الشعور
+  // رابط مشارَك ?mood=hope يفتح على ذلك الشعور؛ وعند العودة إلى الصفحة تُستعاد الاقتراحات نفسها
   useEffect(() => {
     const m = new URL(window.location.href).searchParams.get("mood");
     if (isMoodId(m)) {
       setMood(m);
-      shuffle(m);
+      const stored = readStored(m);
+      if (stored) setPicks(stored);
+      else shuffle(m);
       loadVisitors();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // حفظ الاقتراحات الحالية لتثبت بعد التنقّل
+  useEffect(() => {
+    if (!mood || !Object.keys(picks).length) return;
+    try { sessionStorage.setItem(STORE_KEY, JSON.stringify({ mood, picks })); } catch { /* تصفّح خاص */ }
+  }, [mood, picks]);
 
   // حين تصل مشاركات الزوّار نملأ أيّ خانة كانت فارغة دون تبديل ما يقرؤه الزائر
   useEffect(() => {

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-asha",
+  "number": 3,
+  "chapter": "الأبيات 20–25",
+  "form": "verse",
+  "text": "أأن رأت رجلا أعشى أضربه\nريب المنون، ودهر مفند خبل\n\nقالت هريرة لما جئت زائرها:\nويلي عليك، وويلي منك يا رجل\n\nإما ترينا حفاة لا نعال لنا\nإنا كذلك ما نحفى وننتعل\n\nوقد أخالس رب البيت غفلته\nوقد يحاذر مني، ثم ما يئل\n\nوقد أقود الصبا يوما فيتبعني\nوقد يصاحبني ذو الشرة الغزل\n\nوقد غدوت إلى الحانوت يتبعني\nشاو مشل شلول شلشل شول",
+  "scene": {
+    "title": "صدود هريرة",
+    "description": "صدّت هريرة عنه لما رأته أعشى أضرّ به ريب المنون، وقالت: ويلي عليك وويلي منك يا رجل. فيذكّرها بشبابه وأيامه.",
+    "characters": [
+      "asha"
+    ],
+    "setting": "dusk",
+    "mood": "أسى، شيب"
+  },
+  "image": {
+    "src": "/books/muallaqat-asha/images/03.svg",
+    "alt": "صدّت هريرة عنه لما رأته أعشى أضرّ به ريب المنون، وقالت: ويلي عليك وويلي منك يا رجل. فيذكّرها بشبابه وأيامه.",
+    "status": "placeholder",
+    "prompt": "An aging poet with weak eyes standing outside a tent at dusk, a woman turning away behind the curtain, long shadows and fading light",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

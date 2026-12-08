@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-antara",
+  "number": 1,
+  "chapter": "الأبيات 1–6",
+  "form": "verse",
+  "text": "هل غادر الشعراء من متردم\nأم هل عرفت الدار بعد توهم\n\nيا دار عبلة بالجواء تكلمي\nوعمي صباحا دار عبلة واسلمي\n\nفوقفت فيها ناقتي وكأنها\nفدن لأقضي حاجة المتلوم\n\nوتحل عبلة بالجواء وأهلنا\nبالحزن فالصمان فالمتثلم\n\nحييت من طلل تقادم عهده\nأقوى وأقفر بعد أم الهيثم\n\nحلت بأرض الزائرين فأصبحت\nعسرا علي طلابك ابنة مخرم",
+  "scene": {
+    "title": "يا دار عبلة",
+    "description": "هل ترك الشعراء من متردَّم؟ يقف عنترة بناقته على دار عبلة بالجواء ويسألها أن تتكلّم، ويحيّي الطلل الذي أقفر بعد أم الهيثم.",
+    "characters": [
+      "antara"
+    ],
+    "setting": "ruins",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/muallaqat-antara/images/01.svg",
+    "alt": "هل ترك الشعراء من متردَّم؟ يقف عنترة بناقته على دار عبلة بالجواء ويسألها أن تتكلّم، ويحيّي الطلل الذي أقفر بعد أم الهيثم.",
+    "status": "placeholder",
+    "prompt": "A dark-skinned knight halting his she-camel before silent ruins in a wide valley at morning, addressing the empty dwelling as if it could answer",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

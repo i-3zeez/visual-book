@@ -1,0 +1,139 @@
+{
+  "slug": "bellini",
+  "name": "بلّيني",
+  "fullName": "فينتشنزو بلّيني",
+  "nameLatin": "Vincenzo Bellini",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف أوبرا"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1801,
+    "date": "1801-11-03",
+    "place": {
+      "name": "كاتانيا",
+      "country": "IT",
+      "lat": 37.5,
+      "lon": 15.09
+    }
+  },
+  "died": {
+    "year": 1835,
+    "date": "1835-09-23",
+    "place": {
+      "name": "بوتو",
+      "country": "FR",
+      "lat": 48.88,
+      "lon": 2.24
+    }
+  },
+  "summary": "شاعر اللحن في الأوبرا الإيطالية، صاحب «نورما» و«المتزهّدون»، مات في الرابعة والثلاثين.",
+  "bio": {
+    "early": [
+      "وُلد في كاتانيا بصقلية لأسرة موسيقيين، ودرس في معهد نابولي."
+    ],
+    "life": [
+      "نجح في ميلانو بأوبرا «القرصان» 1827، ثم «النائمة» و«نورما» سنة 1831.",
+      "انتقل إلى باريس سنة 1833 وصادق شوبان، وقدّم آخر أعماله «المتزهّدون» سنة 1835."
+    ],
+    "death": [
+      "توفي في بوتو قرب باريس في سبتمبر 1835 في الرابعة والثلاثين."
+    ],
+    "distinction": [
+      "اللحن: جمل غنائية طويلة متّصلة.",
+      "البيل كانتو: ذروة الغناء الإيطالي الجميل.",
+      "الأثر: ألهم شوبان أسلوبه الغنائي في البيانو."
+    ]
+  },
+  "works": [
+    {
+      "title": "النائمة",
+      "year": 1831,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "نورما",
+      "year": 1831,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "المتزهّدون",
+      "titleOriginal": "I puritani",
+      "year": 1835,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كاتانيا",
+      "country": "IT",
+      "lat": 37.5,
+      "lon": 15.09,
+      "from": 1801,
+      "note": "مولده"
+    },
+    {
+      "name": "نابولي",
+      "country": "IT",
+      "lat": 40.85,
+      "lon": 14.27,
+      "from": 1819,
+      "to": 1827,
+      "note": "الدراسة"
+    },
+    {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19,
+      "from": 1827,
+      "to": 1833
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1833,
+      "to": 1835
+    },
+    {
+      "name": "بوتو",
+      "country": "FR",
+      "lat": 48.88,
+      "lon": 2.24,
+      "to": 1835,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "chopin",
+      "type": "friend",
+      "note": "تصادق بلّيني وشوبان في باريس، وتأثّر شوبان بألحانه الغنائية، ودُفن قربه في مقبرة بير لاشيز.",
+      "source": {
+        "name": "Wikipedia — Vincenzo Bellini",
+        "url": "https://en.wikipedia.org/wiki/Vincenzo_Bellini"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Vincenzo Bellini"
+    },
+    {
+      "name": "Wikipedia — Vincenzo Bellini",
+      "url": "https://en.wikipedia.org/wiki/Vincenzo_Bellini"
+    }
+  ]
+}

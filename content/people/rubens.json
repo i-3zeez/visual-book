@@ -1,0 +1,142 @@
+{
+  "slug": "rubens",
+  "name": "روبنز",
+  "fullName": "بيتر باول روبنز",
+  "nameLatin": "Peter Paul Rubens",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام",
+    "دبلوماسي"
+  ],
+  "country": "BE",
+  "countries": [
+    "IT",
+    "ES",
+    "FR",
+    "GB"
+  ],
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1577,
+    "date": "1577-06-28",
+    "place": {
+      "name": "زيغن",
+      "country": "DE",
+      "lat": 50.87,
+      "lon": 8.02
+    }
+  },
+  "died": {
+    "year": 1640,
+    "date": "1640-05-30",
+    "place": {
+      "name": "أنتويرب",
+      "country": "BE",
+      "lat": 51.22,
+      "lon": 4.4
+    }
+  },
+  "summary": "أعظم رسّامي الباروك الفلمنكي، بألوانه الحيّة وحركته المتدفّقة، ودبلوماسي بين ملوك أوروبا.",
+  "portrait": {"commons": "Sir Peter Paul Rubens - Portrait of the Artist - Google Art Project.jpg", "alt": "روبنز في صورته الذاتية"},
+  "bio": {
+    "early": [
+      "وُلد في زيغن بألمانيا لأسرة من أنتويرب، وعادت به أمه إلى أنتويرب بعد وفاة أبيه، فتعلّم اللاتينية والرسم."
+    ],
+    "life": [
+      "أقام في إيطاليا (1600–1608) في خدمة دوق مانتوفا، ودرس تيتيان ومايكل أنجلو.",
+      "عاد إلى أنتويرب فأسّس مرسماً كبيراً، ورسم لملكة فرنسا ماري دي ميديشي دورة من 24 لوحة (1622–1625).",
+      "حمل مهامّ دبلوماسية بين إسبانيا وإنجلترا، فمنحه ملكا البلدين لقب الفروسية."
+    ],
+    "death": [
+      "توفي في أنتويرب في مايو 1640، وبيته فيها متحف اليوم."
+    ],
+    "distinction": [
+      "الحركة: أجساد وألوان في اندفاع دائم.",
+      "المرسم: إنتاج ضخم بفريق من التلاميذ.",
+      "الدبلوماسية: فنّان في خدمة السلام."
+    ]
+  },
+  "works": [
+    {
+      "title": "دورة ماري دي ميديشي",
+      "year": 1625,
+      "kind": "سلسلة لوحات"
+    },
+    {
+      "title": "حديقة الحب",
+      "year": 1633,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "زيغن",
+      "country": "DE",
+      "lat": 50.87,
+      "lon": 8.02,
+      "from": 1577,
+      "note": "مولده"
+    },
+    {
+      "name": "مانتوفا",
+      "country": "IT",
+      "lat": 45.16,
+      "lon": 10.79,
+      "from": 1600,
+      "to": 1608,
+      "note": "في خدمة الدوق"
+    },
+    {
+      "name": "أنتويرب",
+      "country": "BE",
+      "lat": 51.22,
+      "lon": 4.4,
+      "from": 1608,
+      "to": 1640,
+      "note": "مرسمه ووفاته"
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1628,
+      "to": 1629,
+      "note": "مهمّة دبلوماسية"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1629,
+      "to": 1630,
+      "note": "مهمّة دبلوماسية"
+    }
+  ],
+  "relations": [
+    {
+      "to": "velazquez",
+      "type": "met",
+      "note": "التقى روبنز بفيلاسكيث في مدريد سنة 1628–1629، فزارا معاً مجموعات الملك، ونصحه بالسفر إلى إيطاليا.",
+      "source": {
+        "name": "Wikipedia — Peter Paul Rubens",
+        "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Peter Paul Rubens"
+    },
+    {
+      "name": "Wikipedia — Peter Paul Rubens",
+      "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+    }
+  ]
+}

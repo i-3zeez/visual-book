@@ -1,0 +1,123 @@
+{
+  "slug": "baudelaire",
+  "name": "بودلير",
+  "fullName": "شارل بودلير",
+  "nameLatin": "Charles Baudelaire",
+  "fields": [
+    "poetry",
+    "literature"
+  ],
+  "roles": [
+    "شاعر",
+    "ناقد",
+    "مترجم"
+  ],
+  "country": "FR",
+  "countries": [
+    "BE",
+    "MU"
+  ],
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1821,
+    "date": "1821-04-09",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1867,
+    "date": "1867-08-31",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "شاعر الحداثة الأول، صاحب «أزهار الشر» وقصائد النثر، ومترجم إدغار آلن بو إلى الفرنسية.",
+  "bio": {
+    "early": [
+      "وُلد في باريس، وتوفي أبوه وهو في السادسة، وأرسلته أسرته في رحلة بحرية إلى موريشيوس سنة 1841 لتبعده عن حياة باريس."
+    ],
+    "life": [
+      "كتب في نقد الفن مقالات «الصالونات»، وترجم أعمال بو في خمسة مجلدات بين 1848 و1865.",
+      "نشر ديوان «أزهار الشر» سنة 1857 فحوكم وحُذفت منه قصائد، ثم كتب قصائد نثر جُمعت في «سأم باريس»."
+    ],
+    "death": [
+      "أقام في بروكسل (1864–1866) وأصيب بجلطة، فعاد إلى باريس وتوفي فيها سنة 1867."
+    ],
+    "distinction": [
+      "المدينة: شعر الحياة الحديثة.",
+      "قصيدة النثر: شكل جديد للشعر.",
+      "الترجمة: بو بالفرنسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "أزهار الشر",
+      "year": 1857,
+      "kind": "ديوان"
+    },
+    {
+      "title": "سأم باريس",
+      "year": 1869,
+      "kind": "قصائد نثر"
+    },
+    {
+      "title": "ترجمات إدغار آلن بو",
+      "year": 1856,
+      "kind": "ترجمة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1821,
+      "to": 1867,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "موريشيوس",
+      "country": "MU",
+      "lat": -20.16,
+      "lon": 57.5,
+      "from": 1841,
+      "note": "رحلته البحرية"
+    },
+    {
+      "name": "بروكسل",
+      "country": "BE",
+      "lat": 50.85,
+      "lon": 4.35,
+      "from": 1864,
+      "to": 1866
+    }
+  ],
+  "relations": [
+    {
+      "to": "poe",
+      "type": "translated",
+      "note": "ترجم بودلير قصص بو إلى الفرنسية بين 1848 و1865 فصار بو مشهوراً في أوروبا.",
+      "source": {
+        "name": "Wikipedia — Charles Baudelaire",
+        "url": "https://en.wikipedia.org/wiki/Charles_Baudelaire"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Charles Baudelaire"
+    },
+    {
+      "name": "Wikipedia — Charles Baudelaire",
+      "url": "https://en.wikipedia.org/wiki/Charles_Baudelaire"
+    }
+  ]
+}

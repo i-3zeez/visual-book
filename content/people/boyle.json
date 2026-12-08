@@ -1,0 +1,136 @@
+{
+  "slug": "boyle",
+  "name": "بويل",
+  "fullName": "روبرت بويل",
+  "nameLatin": "Robert Boyle",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "كيميائي",
+    "فيزيائي"
+  ],
+  "country": "IE",
+  "countries": [
+    "GB"
+  ],
+  "era": "القرن السابع عشر",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1627,
+    "date": "1627-01-25",
+    "place": {
+      "name": "ليزمور",
+      "country": "IE",
+      "lat": 52.14,
+      "lon": -7.93
+    }
+  },
+  "died": {
+    "year": 1691,
+    "date": "1691-12-31",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "أبو الكيمياء الحديثة، صاحب قانون بويل في الغازات، ومن مؤسّسي الجمعية الملكية.",
+  "portrait": {"commons": "The Shannon Portrait of the Hon Robert Boyle.jpg", "alt": "روبرت بويل بريشة يوهان كيرسبوم"},
+  "bio": {
+    "early": [
+      "وُلد في قلعة ليزمور بأيرلندا ابناً لإيرل كورك، ودرس في إيتون ثم جال أوروبا مع معلّمه."
+    ],
+    "life": [
+      "استقرّ في أكسفورد سنة 1656 وصنع مع مساعده هوك مضخّة هواء، فدرس بها الفراغ والاحتراق والصوت.",
+      "نشر «الكيميائي المتشكّك» سنة 1661 فدعا إلى التجربة بدل نظريات العناصر الأربعة، وأعلن سنة 1662 قانون الضغط والحجم.",
+      "كان من المؤسّسين الأوائل للجمعية الملكية في لندن سنة 1660."
+    ],
+    "death": [
+      "انتقل إلى لندن سنة 1668 وتوفي فيها آخر سنة 1691."
+    ],
+    "distinction": [
+      "التجربة: المنهج التجريبي في الكيمياء.",
+      "الغازات: أول قانون كمّي لسلوكها.",
+      "المؤسسة: ركن من أركان الجمعية الملكية."
+    ]
+  },
+  "works": [
+    {
+      "title": "الكيميائي المتشكّك",
+      "titleOriginal": "The Sceptical Chymist",
+      "year": 1661,
+      "kind": "كيمياء"
+    },
+    {
+      "title": "تجارب جديدة فيزيائية ميكانيكية في نابض الهواء",
+      "year": 1660,
+      "kind": "فيزياء"
+    },
+    {
+      "title": "قانون بويل",
+      "year": 1662,
+      "kind": "فيزياء"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ليزمور",
+      "country": "IE",
+      "lat": 52.14,
+      "lon": -7.93,
+      "from": 1627,
+      "note": "مولده"
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1656,
+      "to": 1668,
+      "note": "مختبره"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1668,
+      "to": 1691,
+      "note": "الجمعية الملكية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hooke",
+      "type": "collaborated",
+      "note": "عمل هوك مساعداً لبويل في أكسفورد وبنى له مضخّة الهواء سنة 1659.",
+      "source": {
+        "name": "Wikipedia — Robert Hooke",
+        "url": "https://en.wikipedia.org/wiki/Robert_Hooke"
+      }
+    },
+    {
+      "to": "newton",
+      "type": "influenced",
+      "note": "قرأ نيوتن كتب بويل في الكيمياء وراسله في طبيعة الهواء والمادة.",
+      "source": {
+        "name": "Wikipedia — Robert Boyle",
+        "url": "https://en.wikipedia.org/wiki/Robert_Boyle"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Robert Boyle"
+    },
+    {
+      "name": "Wikipedia — Robert Boyle",
+      "url": "https://en.wikipedia.org/wiki/Robert_Boyle"
+    }
+  ]
+}

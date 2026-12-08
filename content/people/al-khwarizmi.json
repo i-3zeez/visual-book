@@ -1,7 +1,7 @@
 {
   "slug": "al-khwarizmi",
   "name": "الخوارزمي",
-  "fullName": "أبو عبد الله محمد بن موسى الخوارزمي",
+  "fullName": "أبو عبد الله محمد ابن موسى الخوارزمي",
   "nameLatin": "al-Khwarizmi",
   "epithet": "أبو الجبر",
   "fields": ["science"],
@@ -34,6 +34,7 @@
     { "title": "صورة الأرض", "kind": "جغرافيا" }
   ],
   "relations": [
+    {"to": "fibonacci", "type": "influenced", "note": "تعلّم فيبوناتشي الحساب الهندي العربي الذي نشره الخوارزمي، وعرضه لأوروبا في «كتاب الحساب».", "source": {"name": "Wikipedia — Fibonacci", "url": "https://en.wikipedia.org/wiki/Fibonacci"}},
     {"to": "omar-khayyam", "type": "influenced", "note": "بنى الخيّام جبره على أساس الخوارزمي، ومضى إلى تصنيف المعادلات التكعيبية وحلّها.", "source": {"name": "Wikipedia — Omar Khayyam", "url": "https://en.wikipedia.org/wiki/Omar_Khayyam"}}
   ],
   "sources": [

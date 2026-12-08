@@ -1,0 +1,137 @@
+{
+  "slug": "ibn-al-khatib",
+  "name": "لسان الدين ابن الخطيب",
+  "fullName": "محمد ابن عبد الله ابن سعيد السلماني",
+  "nameLatin": "Lisan al-Din ibn al-Khatib",
+  "epithet": "ذو الوزارتين",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "وزير",
+    "مؤرّخ",
+    "شاعر",
+    "طبيب"
+  ],
+  "country": "ES",
+  "countries": [
+    "MA"
+  ],
+  "era": "دولة بني الأحمر في غرناطة",
+  "schools": [
+    "andalusian"
+  ],
+  "born": {
+    "year": 1313,
+    "date": "1313-11-16",
+    "place": {
+      "name": "لوشة",
+      "country": "ES",
+      "lat": 37.17,
+      "lon": -4.15
+    }
+  },
+  "died": {
+    "year": 1374,
+    "label": "776هـ / 1374م",
+    "place": {
+      "name": "فاس",
+      "country": "MA",
+      "lat": 34.03,
+      "lon": -5.0
+    }
+  },
+  "summary": "وزير غرناطة وأديبها ومؤرّخها، صاحب موشّح «جادك الغيث» و«الإحاطة في أخبار غرناطة».",
+  "portrait": {"src": "/portraits/ibn-al-khatib.svg", "alt": "رسم تخيّلي للسان الدين ابن الخطيب بين أقواس غرناطة", "imagined": true},
+  "bio": {
+    "early": [
+      "وُلد في لوشة قرب غرناطة، ودرس الأدب والطب والفقه على كبار علماء غرناطة."
+    ],
+    "life": [
+      "كتب في ديوان الإنشاء ثم صار وزيراً للسلطان يوسف الأول ثم لابنه محمد الخامس، فلُقّب ذا الوزارتين: السيف والقلم.",
+      "رافق محمد الخامس في منفاه بالمغرب (1359–1362) وأقام في سلا، ثم عاد معه إلى الحكم، ونُقشت بعض أشعاره على جدران الحمراء.",
+      "ألّف «الإحاطة في أخبار غرناطة» و«ريحانة الكتّاب» وكتباً في الطب والتاريخ."
+    ],
+    "death": [
+      "فرّ إلى المغرب سنة 1371 بعد مكائد في البلاط، فسُجن في فاس وقُتل فيها سنة 1374."
+    ],
+    "distinction": [
+      "الوزارة: أديب في قمّة الدولة.",
+      "الموشّح: «جادك الغيث إذا الغيث همى» من عيون الموشّحات.",
+      "التاريخ: سجلّ غرناطة الأخير."
+    ]
+  },
+  "works": [
+    {
+      "title": "الإحاطة في أخبار غرناطة",
+      "kind": "تاريخ"
+    },
+    {
+      "title": "جادك الغيث",
+      "kind": "موشّح"
+    },
+    {
+      "title": "ريحانة الكتّاب",
+      "kind": "رسائل"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لوشة",
+      "country": "ES",
+      "lat": 37.17,
+      "lon": -4.15,
+      "from": 1313,
+      "note": "مولده"
+    },
+    {
+      "name": "غرناطة",
+      "country": "ES",
+      "lat": 37.18,
+      "lon": -3.6,
+      "from": 1340,
+      "to": 1371,
+      "note": "الوزارة"
+    },
+    {
+      "name": "سلا",
+      "country": "MA",
+      "lat": 34.05,
+      "lon": -6.8,
+      "from": 1359,
+      "to": 1362,
+      "note": "المنفى مع محمد الخامس"
+    },
+    {
+      "name": "فاس",
+      "country": "MA",
+      "lat": 34.03,
+      "lon": -5.0,
+      "from": 1371,
+      "to": 1374,
+      "note": "سجنه ووفاته"
+    }
+  ],
+  "relations": [
+    {"to": "ibn-zamrak", "type": "taught", "note": "تتلمذ ابن زمرك على لسان الدين ابن الخطيب الذي قرّبه وأدخله ديوان الإنشاء.", "source": {"name": "Wikipedia — Ibn Zamrak", "url": "https://en.wikipedia.org/wiki/Ibn_Zamrak"}},
+    {
+      "to": "ibn-khaldun",
+      "type": "friend",
+      "note": "جمعت ابن الخطيب وابن خلدون صداقة ومراسلات طويلة، واستقبله في غرناطة سنة 1364.",
+      "source": {
+        "name": "Wikipedia — Ibn Khaldun",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Lisan al-Din ibn al-Khatib"
+    },
+    {
+      "name": "Wikipedia — Lisan al-Din ibn al-Khatib",
+      "url": "https://en.wikipedia.org/wiki/Lisan_al-Din_ibn_al-Khatib"
+    }
+  ]
+}

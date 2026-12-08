@@ -1,0 +1,130 @@
+{
+  "slug": "walter-scott",
+  "name": "والتر سكوت",
+  "fullName": "السير والتر سكوت",
+  "nameLatin": "Walter Scott",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "روائي",
+    "شاعر"
+  ],
+  "country": "GB",
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1771,
+    "date": "1771-08-15",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "died": {
+    "year": 1832,
+    "date": "1832-09-21",
+    "place": {
+      "name": "أبوتسفورد",
+      "country": "GB",
+      "lat": 55.6,
+      "lon": -2.78
+    }
+  },
+  "summary": "مبتكر الرواية التاريخية، صاحب «آيفنهو» و«الطلسم» التي صوّر فيها صلاح الدين نبيلاً كريماً.",
+  "bio": {
+    "early": [
+      "وُلد في إدنبرة، وأصابه شلل الأطفال صغيراً فقضى طفولته في الريف يسمع حكايات الحدود الأسكتلندية."
+    ],
+    "life": [
+      "عمل محامياً، واشتهر أولاً بقصائد سردية مثل «سيدة البحيرة» 1810.",
+      "نشر «ويفرلي» سنة 1814 بلا اسم، ثم توالت رواياته التاريخية: «آيفنهو» 1819 و«الطلسم» 1825.",
+      "أفلست دار النشر التي شارك فيها سنة 1826، فكتب بلا توقّف ليسدّد ديونه."
+    ],
+    "death": [
+      "أنهكه العمل، وتوفي في بيته أبوتسفورد سنة 1832."
+    ],
+    "distinction": [
+      "التاريخ: الرواية التاريخية الحديثة.",
+      "الأثر: ألهم بوشكين وهوغو ودوما.",
+      "المكان: أسكتلندا في الأدب العالمي."
+    ]
+  },
+  "works": [
+    {
+      "title": "سيدة البحيرة",
+      "year": 1810,
+      "kind": "شعر"
+    },
+    {
+      "title": "ويفرلي",
+      "year": 1814,
+      "kind": "رواية"
+    },
+    {
+      "title": "آيفنهو",
+      "year": 1819,
+      "kind": "رواية"
+    },
+    {
+      "title": "الطلسم",
+      "year": 1825,
+      "kind": "رواية",
+      "note": "صلاح الدين وريتشارد قلب الأسد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19,
+      "from": 1771,
+      "note": "مولده والمحاماة"
+    },
+    {
+      "name": "أبوتسفورد",
+      "country": "GB",
+      "lat": 55.6,
+      "lon": -2.78,
+      "from": 1812,
+      "to": 1832,
+      "note": "بيته ووفاته"
+    }
+  ],
+  "relations": [
+    {"to": "donizetti", "type": "inspired", "note": "بنى دونيزيتي أوبرا «لوتشيا دي لاميرمور» (1835) على رواية سكوت «عروس لاميرمور».", "source": {"name": "Wikipedia — Lucia di Lammermoor", "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor"}},
+    {
+      "to": "jane-austen",
+      "type": "wrote-about",
+      "note": "كتب سكوت سنة 1815 مراجعة لرواية «إيما» أشاد فيها بواقعية أوستن.",
+      "source": {
+        "name": "Wikipedia — Emma (novel)",
+        "url": "https://en.wikipedia.org/wiki/Emma_(novel)"
+      }
+    },
+    {
+      "to": "byron",
+      "type": "friend",
+      "note": "تصادق سكوت وبايرون منذ لقائهما في لندن سنة 1815 على اختلاف أسلوبيهما.",
+      "source": {
+        "name": "Wikipedia — Walter Scott",
+        "url": "https://en.wikipedia.org/wiki/Walter_Scott"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Walter Scott"
+    },
+    {
+      "name": "Wikipedia — Walter Scott",
+      "url": "https://en.wikipedia.org/wiki/Walter_Scott"
+    }
+  ]
+}

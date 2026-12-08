@@ -83,7 +83,7 @@
 .search-scope:hover { border-color: var(--gold); color: var(--ink); }
 .search-scope[aria-selected="true"] {
   background: linear-gradient(180deg, var(--gold-soft), var(--gold));
-  border-color: var(--gold); color: #1c1712;
+  border-color: var(--gold); color: #111827;
   box-shadow: 0 4px 14px -6px color-mix(in srgb, var(--gold) 80%, transparent);
 }
 
@@ -154,16 +154,16 @@
 
 /* اللمعة الذهبية (نفس شعاع globals.css) على الرقائق والنتائج */
 [data-theme] :where(.search-scope, .search-hit) {
-  --shine-hi: rgba(201, 164, 92, 0.5);
-  --shine-lo: rgba(201, 164, 92, 0.14);
+  --shine-hi: var(--shine-ui-hi);
+  --shine-lo: var(--shine-ui-lo);
 }
 [data-theme="dark"] :where(.search-scope, .search-hit) {
-  --shine-hi: rgba(255, 228, 170, 0.4);
-  --shine-lo: rgba(232, 207, 150, 0.1);
+  --shine-hi: var(--shine-ui-hi);
+  --shine-lo: var(--shine-ui-lo);
 }
 [data-theme] .search-scope[aria-selected="true"] {
-  --shine-hi: rgba(255, 246, 222, 0.85);
-  --shine-lo: rgba(255, 238, 196, 0.25);
+  --shine-hi: var(--shine-fill-hi);
+  --shine-lo: var(--shine-fill-lo);
 }
 .search-scope::after, .search-hit::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
@@ -208,18 +208,18 @@
   background: var(--surface);
   border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line));
   border-radius: 999px;
-  box-shadow: 0 10px 30px -18px rgba(60, 40, 20, 0.45), inset 0 1px 0 color-mix(in srgb, #fff 40%, transparent);
+  box-shadow: 0 10px 30px -18px rgba(17, 28, 52, 0.45), inset 0 1px 0 color-mix(in srgb, #fff 40%, transparent);
   transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
 }
 .live-filter:focus-within {
   border-color: var(--gold);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 18%, transparent), 0 14px 36px -18px rgba(60, 40, 20, 0.55);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 18%, transparent), 0 14px 36px -18px rgba(17, 28, 52, 0.55);
 }
 /* لمعة ذهبية تعبر الحقل عند التمرير أو التركيز */
 .live-filter::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, rgba(201, 164, 92, 0.14) 46%, rgba(201, 164, 92, 0.45) 50%, rgba(201, 164, 92, 0.14) 54%, transparent 59%)
+      transparent 41%, var(--shine-ui-lo) 46%, var(--shine-ui-hi) 50%, var(--shine-ui-lo) 54%, transparent 59%)
     0% 0 / 400% 100% no-repeat;
 }
 .live-filter:focus-within::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }

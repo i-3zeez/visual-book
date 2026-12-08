@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 3,
+  "chapter": "الأبيات 12–19",
+  "form": "verse",
+  "text": "أن يك حول منها أهلها\nفلا بدئ، ولا عجيب\n\nأو يك قد أقفر منها جوها\nوعادها المحل والجدوب\n\nفكل ذي نعمة مخلوسها\nوكل ذي أمل مكذوب\n\nوكل ذي إبل موروث\nوكل ذي سلب مسلوب\n\nوكل ذي غيبة يؤوب\nوغائب الموت لا يؤوب\n\nأعاقر مثل ذات رحم؟\nأو غانم مثل من يخيب؟\n\nمن يسأل الناس يحرموه\nوسائل الله لا يخيب\n\nبالله يدرك كل خير\nوالقول في بعضه تلغيب",
+  "scene": {
+    "title": "كل ذي غيبة يؤوب",
+    "description": "كل ذي نعمة مخلوسها، وكل ذي أمل مكذوب، وكل ذي إبل موروث، وكل ذي غيبة يؤوب وغائب الموت لا يؤوب. من يسأل الناس يحرموه وسائل الله لا يخيب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "cosmos",
+    "mood": "حكمة"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/03.svg",
+    "alt": "كل ذي نعمة مخلوسها، وكل ذي أمل مكذوب، وكل ذي إبل موروث، وكل ذي غيبة يؤوب وغائب الموت لا يؤوب. من يسأل الناس يحرموه وسائل الله لا يخيب.",
+    "status": "placeholder",
+    "prompt": "A vast starry night over the desert, a returning traveler's lantern on one path and an empty path that leads into darkness; quiet and profound",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

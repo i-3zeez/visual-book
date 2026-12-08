@@ -39,6 +39,8 @@
     { "title": "تاريخ الحيوان", "kind": "علم أحياء" }
   ],
   "relations": [
+    {"to": "euripides", "type": "wrote-about", "note": "وصف أرسطو في «فن الشعر» يوربيديس بأنه «أكثر الشعراء مأساوية».", "source": {"name": "Wikipedia — Poetics (Aristotle)", "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)"}},
+    {"to": "sophocles", "type": "wrote-about", "note": "اتّخذ أرسطو في «فن الشعر» مسرحية سوفوكليس «أوديب ملكاً» نموذجاً للمأساة المحكمة.", "source": {"name": "Wikipedia — Poetics (Aristotle)", "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)"}},
     {
       "to": "al-farabi",
       "type": "influenced",

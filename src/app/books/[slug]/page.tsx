@@ -25,6 +25,8 @@ export default async function BookPage({ params }: Props) {
   const book = await getBook(slug);
   if (!book) notFound();
   const toc = await getTableOfContents(slug);
+  const noun = workNoun(book.category, book.shelf);
+  const hasCast = !!book.characters?.length;
 
   return (
     <>
@@ -46,7 +48,13 @@ export default async function BookPage({ params }: Props) {
               {book.status === "sample" && <span className="badge">نسخة تجريبية</span>}
               {book.tags?.map((t) => <span key={t} className="badge">{t}</span>)}
             </div>
-            <ReadActions slug={slug} pageIds={book.pages} />
+            <ReadActions slug={slug} pageIds={book.pages}>
+              <nav className="book-jumps" aria-label="انتقل إلى">
+                {toc.length > 0 && <a href="#toc">الفهرس</a>}
+                {hasCast && <a href="#cast">شخوص {noun.noun}</a>}
+                <a href="#reviews">مراجعات القرّاء</a>
+              </nav>
+            </ReadActions>
           </div>
         </section>
 
@@ -57,8 +65,8 @@ export default async function BookPage({ params }: Props) {
           </section>
         )}
 
-        <section className="section">
-          <h2>الصفحات</h2>
+        <section className="section" id="toc">
+          <h2>الفهرس</h2>
           <ol className="toc">
             {toc.map((p, i) => (
               <li key={p.id}>
@@ -76,11 +84,11 @@ export default async function BookPage({ params }: Props) {
           </ol>
         </section>
 
-        {book.characters?.length ? (
-          <section className="section">
-            <h2>الشخصيات</h2>
+        {hasCast ? (
+          <section className="section" id="cast">
+            <h2>شخوص {noun.noun}</h2>
             <div className="cast">
-              {book.characters.map((c) => (
+              {(book.characters ?? []).map((c) => (
                 <div key={c.id} className="cast-item">
                   <strong>{c.spoken ?? c.name}</strong>
                   <p>{c.role}</p>
@@ -90,7 +98,7 @@ export default async function BookPage({ params }: Props) {
           </section>
         ) : null}
 
-        <BookReviews slug={slug} noun={workNoun(book.category, book.shelf)} />
+        <BookReviews slug={slug} noun={noun} />
 
         <section className="section">
           <h2>المصدر والترخيص</h2>

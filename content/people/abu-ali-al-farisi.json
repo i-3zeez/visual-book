@@ -1,0 +1,124 @@
+{
+  "slug": "abu-ali-al-farisi",
+  "name": "أبو علي الفارسي",
+  "fullName": "أبو علي الحسن ابن أحمد الفارسي",
+  "nameLatin": "Abu Ali al-Farisi",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "نحوي",
+    "لغوي"
+  ],
+  "country": "IR",
+  "countries": [
+    "IQ",
+    "SY"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 900,
+    "label": "288هـ / 900م",
+    "place": {
+      "name": "فسا",
+      "country": "IR",
+      "lat": 28.94,
+      "lon": 53.65
+    }
+  },
+  "died": {
+    "year": 987,
+    "label": "377هـ / 987م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "أبرز نحاة القرن الرابع الهجري، صاحب «الإيضاح» و«الحجّة»، وشيخ ابن جنّي.",
+  "portrait": {"src": "/portraits/abu-ali-al-farisi.svg", "alt": "رسم تخيّلي لأبي علي الفارسي مع كتب النحو", "imagined": true},
+  "bio": {
+    "early": [
+      "وُلد في فسا بفارس، وقدم بغداد شاباً فأخذ عن الزجّاج وابن السرّاج."
+    ],
+    "life": [
+      "أقام في حلب عند سيف الدولة، ثم في شيراز عند عضد الدولة البويهي الذي تتلمذ عليه، فألّف له «الإيضاح» و«التكملة».",
+      "ألّف «الحجّة» في الاحتجاج للقراءات السبع، ولزمه ابن جنّي أربعين سنة."
+    ],
+    "death": [
+      "عاد إلى بغداد وتوفي فيها سنة 987."
+    ],
+    "distinction": [
+      "القياس: توسيع القياس في النحو.",
+      "التعليل: البحث في علل القراءات.",
+      "المدرسة: أستاذ جيل من النحاة."
+    ]
+  },
+  "works": [
+    {
+      "title": "الإيضاح",
+      "kind": "نحو"
+    },
+    {
+      "title": "التكملة",
+      "kind": "صرف"
+    },
+    {
+      "title": "الحجّة للقرّاء السبعة",
+      "kind": "قراءات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فسا",
+      "country": "IR",
+      "lat": 28.94,
+      "lon": 53.65,
+      "from": 900,
+      "note": "مولده"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 987,
+      "note": "الطلب ووفاته"
+    },
+    {
+      "name": "حلب",
+      "country": "SY",
+      "lat": 36.2,
+      "lon": 37.16,
+      "note": "بلاط سيف الدولة"
+    },
+    {
+      "name": "شيراز",
+      "country": "IR",
+      "lat": 29.59,
+      "lon": 52.58,
+      "note": "بلاط عضد الدولة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-jinni",
+      "type": "taught",
+      "note": "لزم ابن جنّي أبا علي الفارسي نحو أربعين سنة وخلفه في مجلسه ببغداد.",
+      "source": {
+        "name": "Wikipedia — Ibn Jinni",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Jinni"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Abu Ali al-Farisi"
+    },
+    {
+      "name": "Wikipedia — Abu Ali al-Farisi",
+      "url": "https://en.wikipedia.org/wiki/Abu_Ali_al-Farisi"
+    }
+  ]
+}

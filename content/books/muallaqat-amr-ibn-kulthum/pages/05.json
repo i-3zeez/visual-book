@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-amr-ibn-kulthum",
+  "number": 5,
+  "chapter": "الأبيات 45–51",
+  "form": "verse",
+  "text": "إذا ما عي بالإسناف حي\nمن الهول المشبه أن يكونا\n\nنصبنا مثل رهوة ذات حد\nمحافظة وكنا السابقينا\n\nبشبان يرون القتل مجدا\nوشيب في الحروب مجربينا\n\nحديا الناس كلهم جميعا\nمقارعة بنيهم عن بنينا\n\nفأما يوم خشيتنا عليهم\nفتصبح خيلنا عصبا ثبينا\n\nوأما يوم لا نخشى عليهم\nفنمعن غارة متلبينا\n\nبرأس من بني جشم بن بكر\nندق به السهولة والحزونا",
+  "scene": {
+    "title": "حمى الحيّ",
+    "description": "إذا عجز حيّ عن حماية نفسه نصبوا كالهضبة ذات الحدّ، بشبّان يرون القتل مجداً وشيب في الحروب مجرّبين.",
+    "characters": [
+      "amr"
+    ],
+    "setting": "mountain",
+    "mood": "منعة"
+  },
+  "image": {
+    "src": "/books/muallaqat-amr-ibn-kulthum/images/05.svg",
+    "alt": "إذا عجز حيّ عن حماية نفسه نصبوا كالهضبة ذات الحدّ، بشبّان يرون القتل مجداً وشيب في الحروب مجرّبين.",
+    "status": "placeholder",
+    "prompt": "A fortified hilltop camp like a sharp ridge, young warriors and grey-bearded veterans standing guard together at sunset",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

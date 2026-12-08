@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-amr-ibn-kulthum",
+  "number": 6,
+  "chapter": "الأبيات 52–60",
+  "form": "verse",
+  "text": "ألا لا يعلم الأقوام أنا\nتضعضعنا وأنا قد ونينا\n\nألا لا يجهلن أحد علينا\nفنجهل فوق جهل الجاهلينا\n\nبأي مشيئة عمرو بن هند\nنكون لقيلكم فيها قطينا\n\nبأي مشيئة عمرو بن هند\nتطيع بنا الوشاة وتزدرينا\n\nتهددنا وأوعدنا رويدا\nمتى كنا لأمك مقتوينا\n\nفإن قناتنا يا عمرو أعيت\nعلى الأعداء قبلك أن تلينا\n\nإذا عض الثقاف بها اشمأزت\nوولته عشوزنة زبونا\n\nعشوزنة إذا انقلبت أرنت\nتشج قفا المثقف والجبينا\n\nفهل حدثت في جشم بن بكر\nبنقص في خطوب الأولينا",
+  "scene": {
+    "title": "ألا لا يجهلن أحد علينا",
+    "description": "البيت الأشهر في الإباء: ألا لا يجهلن أحد علينا. ثم يسأل الملك: بأيّ مشيئة تطيع بنا الوشاة؟ إن قناتنا أعيت من قبلك أن تلين.",
+    "characters": [
+      "amr"
+    ],
+    "setting": "palace",
+    "mood": "إباء"
+  },
+  "image": {
+    "src": "/books/muallaqat-amr-ibn-kulthum/images/06.svg",
+    "alt": "البيت الأشهر في الإباء: ألا لا يجهلن أحد علينا. ثم يسأل الملك: بأيّ مشيئة تطيع بنا الوشاة؟ إن قناتنا أعيت من قبلك أن تلين.",
+    "status": "placeholder",
+    "prompt": "A tall unbending spear planted before a royal tent, its shaft refusing to bend in the craftsman's clamp, the king's guards watching; symbolic",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-labid",
+  "number": 8,
+  "chapter": "الأبيات 63–69",
+  "form": "verse",
+  "text": "ولقد حميت الحي تحمل شكتي\nفرط وشاحي إذ غدوت لجامها\n\nفعلوت مرتقبا على ذي هبوة\nحرج إلى أعلامهن قتامها\n\nحتى إذا ألقت يدا في كافر\nوأجن عورات الثغور ظلامها\n\nأسهلت وانتصبت كجذع منيفة\nجرداء يحصر دونها جرامها\n\nرفعتها طرد النعام وشله\nحتى إذا سخنت وخف عظامها\n\nقلقت رحالتها وأسبل نحرها\nوابتل من زبد الحميم حزامها\n\nترقى وتطعن في العنان وتنتحي\nورد الحمامة إذ أجد حمامها",
+  "scene": {
+    "title": "حماية الحيّ",
+    "description": "يحمي الحيّ على فرس سريعة، يعلو مرقباً على جبل مغبرّ حتى يلقي الليل يده، ثم ينزل وفرسه كجذع نخلة سامقة.",
+    "characters": [
+      "labid"
+    ],
+    "setting": "mountain",
+    "mood": "شجاعة"
+  },
+  "image": {
+    "src": "/books/muallaqat-labid/images/08.svg",
+    "alt": "يحمي الحيّ على فرس سريعة، يعلو مرقباً على جبل مغبرّ حتى يلقي الليل يده، ثم ينزل وفرسه كجذع نخلة سامقة.",
+    "status": "placeholder",
+    "prompt": "A rider on a tall mare watching from a dusty mountain lookout as night falls, then descending, the horse tall as a palm trunk",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

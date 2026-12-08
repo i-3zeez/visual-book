@@ -14,7 +14,7 @@
 }
 .art-frame img {
   width: 100%; height: 100%; object-fit: contain; background: transparent;
-  filter: drop-shadow(0 6px 10px rgba(30, 20, 10, 0.28));
+  filter: drop-shadow(0 6px 10px rgba(12, 20, 38, 0.28));
 }
 .art-card:hover .art-frame { transform: translateY(-5px); }
 .art-card-text { display: grid; gap: 0.15rem; }
@@ -45,7 +45,7 @@
 .art-zoom-hint {
   position: absolute; inset-block-end: 14px; inset-inline-start: 14px; z-index: 2;
   padding: 0.25rem 0.8rem; border-radius: 999px; font-size: 0.9rem;
-  background: rgba(20, 16, 10, 0.62); color: #fff6e2; opacity: 0; transition: opacity 0.25s;
+  background: rgba(10, 16, 30, 0.62); color: #fff6e2; opacity: 0; transition: opacity 0.25s;
 }
 .art-zoom-trigger:hover .art-zoom-hint, .art-zoom-trigger:focus-visible .art-zoom-hint { opacity: 1; }
 @media (hover: none) { .art-zoom-hint { opacity: 1; } }
@@ -71,7 +71,7 @@
 .art-lightbox-preload { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .art-lightbox-bar {
   position: absolute; inset-block-start: 14px; inset-inline-end: 14px; display: flex; align-items: center; gap: 0.3rem;
-  padding: 0.3rem; border-radius: 999px; background: rgba(30, 26, 20, 0.85); border: 1px solid rgba(201, 164, 92, 0.4);
+  padding: 0.3rem; border-radius: 999px; background: rgba(17, 24, 39, 0.85); border: 1px solid rgba(201, 164, 92, 0.4);
 }
 .art-lightbox-bar button {
   width: 42px; height: 42px; border-radius: 50%; border: 0; background: transparent; color: #f3e6c6;

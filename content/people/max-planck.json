@@ -101,6 +101,7 @@
     }
   ],
   "relations": [
+    {"to": "meitner", "type": "taught", "note": "حضرت مايتنر محاضرات بلانك في برلين وصارت مساعدته سنة 1912.", "source": {"name": "Wikipedia — Lise Meitner", "url": "https://en.wikipedia.org/wiki/Lise_Meitner"}},
     {
       "to": "einstein",
       "type": "patron",

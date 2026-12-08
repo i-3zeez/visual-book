@@ -1,0 +1,119 @@
+{
+  "slug": "hunayn-ibn-ishaq",
+  "name": "حنين بن إسحاق",
+  "fullName": "أبو زيد حنين بن إسحاق العبادي",
+  "nameLatin": "Hunayn ibn Ishaq",
+  "epithet": "شيخ المترجمين",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "مترجم",
+    "طبيب"
+  ],
+  "country": "IQ",
+  "era": "العصر العباسي",
+  "schools": [
+    "house-of-wisdom"
+  ],
+  "born": {
+    "year": 809,
+    "label": "194هـ / 809م",
+    "place": {
+      "name": "الحيرة",
+      "country": "IQ",
+      "lat": 31.88,
+      "lon": 44.45
+    }
+  },
+  "died": {
+    "year": 873,
+    "label": "260هـ / 873م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "summary": "شيخ المترجمين في بيت الحكمة، نقل إلى العربية معظم كتب جالينوس وكثيراً من كتب أبقراط وأرسطو.",
+  "bio": {
+    "early": [
+      "وُلد في الحيرة لأب صيدلاني من نصارى العِباد، ودرس الطب في بغداد، ثم رحل إلى بلاد الروم فأتقن اليونانية."
+    ],
+    "life": [
+      "عاد إلى بغداد فصار كبير المترجمين، يعمل لبني موسى ثم للخليفة المتوكّل، ويقال إنه كان يُعطى وزن ما يترجمه ذهباً.",
+      "ترجم نحو مئة كتاب لجالينوس، وأسّس منهجاً يقارن المخطوطات ويترجم المعنى لا اللفظ، وألّف «العشر مقالات في العين» و«المسائل في الطب»."
+    ],
+    "death": [
+      "توفي في بغداد سنة 873، وأتمّ ابنه إسحاق وابن أخته حبيش ترجماته."
+    ],
+    "distinction": [
+      "المنهج: مقارنة النسخ قبل الترجمة.",
+      "المصطلح: لغة علمية عربية دقيقة.",
+      "العين: أقدم كتاب منهجي في طب العيون."
+    ]
+  },
+  "works": [
+    {
+      "title": "العشر مقالات في العين",
+      "kind": "طب"
+    },
+    {
+      "title": "المسائل في الطب",
+      "kind": "طب"
+    },
+    {
+      "title": "ترجمات جالينوس",
+      "kind": "ترجمة",
+      "note": "نحو مئة كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "الحيرة",
+      "country": "IQ",
+      "lat": 31.88,
+      "lon": 44.45,
+      "from": 809,
+      "note": "مولده"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "to": 873,
+      "note": "بيت الحكمة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "galen",
+      "type": "translated",
+      "note": "ترجم حنين معظم مؤلّفات جالينوس إلى العربية والسريانية.",
+      "source": {
+        "name": "Wikipedia — Hunayn ibn Ishaq",
+        "url": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq"
+      }
+    },
+    {
+      "to": "hippocrates",
+      "type": "translated",
+      "note": "ترجم حنين «الفصول» وكتباً أخرى لأبقراط إلى العربية.",
+      "source": {
+        "name": "Wikipedia — Hunayn ibn Ishaq",
+        "url": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Hunayn ibn Ishaq"
+    },
+    {
+      "name": "Wikipedia — Hunayn ibn Ishaq",
+      "url": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq"
+    }
+  ]
+}

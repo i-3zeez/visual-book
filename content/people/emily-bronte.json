@@ -1,0 +1,121 @@
+{
+  "slug": "emily-bronte",
+  "name": "إميلي برونتي",
+  "fullName": "إميلي جين برونتي",
+  "nameLatin": "Emily Brontë",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "روائية",
+    "شاعرة"
+  ],
+  "country": "GB",
+  "countries": [
+    "BE"
+  ],
+  "era": "العصر الفيكتوري",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1818,
+    "date": "1818-07-30",
+    "place": {
+      "name": "ثورنتون",
+      "country": "GB",
+      "lat": 53.79,
+      "lon": -1.85
+    }
+  },
+  "died": {
+    "year": 1848,
+    "date": "1848-12-19",
+    "place": {
+      "name": "هاورث",
+      "country": "GB",
+      "lat": 53.83,
+      "lon": -1.96
+    }
+  },
+  "summary": "صاحبة «مرتفعات وذرينغ»، روايتها الوحيدة التي صارت من أعظم روايات الإنجليزية.",
+  "bio": {
+    "early": [
+      "وُلدت في ثورنتون ونشأت في هاورث بين المستنقعات التي أحبّتها، وكتبت مع أختها آن قصص عالم «غوندال» الخيالي."
+    ],
+    "life": [
+      "درست مع شارلوت في بروكسل سنة 1842، ثم عادت لترعى بيت أبيها.",
+      "نشرت الأخوات ديوان شعر مشتركاً سنة 1846، ثم نشرت «مرتفعات وذرينغ» سنة 1847 باسم مستعار «إليس بل»."
+    ],
+    "death": [
+      "مرضت بالسلّ بعد جنازة أخيها برانويل، وتوفيت في هاورث في ديسمبر 1848 في الثلاثين."
+    ],
+    "distinction": [
+      "العاطفة: حبّ عاصف يتجاوز الموت.",
+      "المكان: المستنقعات شخصية من شخصيات الرواية.",
+      "البناء: رواة متعدّدون وزمن متداخل."
+    ]
+  },
+  "works": [
+    {
+      "title": "قصائد كورير وإليس وآكتون بل",
+      "year": 1846,
+      "kind": "شعر"
+    },
+    {
+      "title": "مرتفعات وذرينغ",
+      "titleOriginal": "Wuthering Heights",
+      "year": 1847,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ثورنتون",
+      "country": "GB",
+      "lat": 53.79,
+      "lon": -1.85,
+      "from": 1818,
+      "note": "مولدها"
+    },
+    {
+      "name": "هاورث",
+      "country": "GB",
+      "lat": 53.83,
+      "lon": -1.96,
+      "from": 1820,
+      "to": 1848,
+      "note": "بيتها ووفاتها"
+    },
+    {
+      "name": "بروكسل",
+      "country": "BE",
+      "lat": 50.85,
+      "lon": 4.35,
+      "from": 1842,
+      "to": 1842,
+      "note": "الدراسة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "charlotte-bronte",
+      "type": "family",
+      "note": "إميلي أخت شارلوت برونتي، ونشرتا معاً ديوان شعر سنة 1846.",
+      "source": {
+        "name": "Wikipedia — Emily Brontë",
+        "url": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Emily Brontë"
+    },
+    {
+      "name": "Wikipedia — Emily Brontë",
+      "url": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB"
+    }
+  ]
+}

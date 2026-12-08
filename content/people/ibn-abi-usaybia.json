@@ -1,0 +1,119 @@
+{
+  "slug": "ibn-abi-usaybia",
+  "name": "ابن أبي أُصيبعة",
+  "fullName": "موفّق الدين أحمد ابن القاسم الخزرجي",
+  "nameLatin": "Ibn Abi Usaybi'a",
+  "fields": [
+    "science",
+    "literature"
+  ],
+  "roles": [
+    "طبيب",
+    "مؤرّخ"
+  ],
+  "country": "SY",
+  "countries": [
+    "EG"
+  ],
+  "era": "العصر الأيوبي",
+  "born": {
+    "year": 1203,
+    "label": "600هـ / 1203م",
+    "place": {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29
+    }
+  },
+  "died": {
+    "year": 1270,
+    "label": "668هـ / 1270م",
+    "place": {
+      "name": "صلخد",
+      "country": "SY",
+      "lat": 32.49,
+      "lon": 36.71
+    }
+  },
+  "summary": "مؤرّخ الطب العربي، صاحب «عيون الأنباء في طبقات الأطباء» في تراجم نحو 380 طبيباً.",
+  "portrait": {"src": "/portraits/ibn-abi-usaybia.svg", "alt": "رسم تخيّلي لابن أبي أصيبعة مع قارورة الطبيب", "imagined": true},
+  "bio": {
+    "early": [
+      "وُلد في دمشق لأسرة أطباء، فدرس الطب في البيمارستان النوري، وتعلّم النبات على ابن البيطار."
+    ],
+    "life": [
+      "عمل في البيمارستان الناصري بالقاهرة سنة 1236، ثم عاد إلى الشام طبيباً لأمير صلخد.",
+      "ألّف «عيون الأنباء في طبقات الأطباء» من أطباء اليونان إلى معاصريه، فصار المرجع الأول في تاريخ الطب العربي."
+    ],
+    "death": [
+      "توفي في صلخد بحوران سنة 1270."
+    ],
+    "distinction": [
+      "التأريخ: سجلّ الطب من أبقراط إلى عصره.",
+      "الشهادة: أخبار سمعها من أطباء عصره مباشرة.",
+      "النصوص: حفظ قوائم مؤلّفات الأطباء."
+    ]
+  },
+  "works": [
+    {
+      "title": "عيون الأنباء في طبقات الأطباء",
+      "kind": "تراجم"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "from": 1203,
+      "note": "مولده والبيمارستان النوري"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1236,
+      "note": "البيمارستان الناصري"
+    },
+    {
+      "name": "صلخد",
+      "country": "SY",
+      "lat": 32.49,
+      "lon": 36.71,
+      "to": 1270,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-sina",
+      "type": "wrote-about",
+      "note": "ترجم ابن أبي أصيبعة لابن سينا ترجمة مطوّلة نقل فيها سيرته الذاتية.",
+      "source": {
+        "name": "Wikipedia — Ibn Abi Usaybi'a",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Abi_Usaybi'a"
+      }
+    },
+    {
+      "to": "al-razi",
+      "type": "wrote-about",
+      "note": "ترجم ابن أبي أصيبعة للرازي وعدّد مؤلّفاته في «عيون الأنباء».",
+      "source": {
+        "name": "Wikipedia — Ibn Abi Usaybi'a",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Abi_Usaybi'a"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibn Abi Usaybi'a"
+    },
+    {
+      "name": "Wikipedia — Ibn Abi Usaybi'a",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Abi_Usaybi'a"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { type DayItem, type DayKey, MONTHS, TYPE_VERBS } from "@/lib/on-this-day-types";
+
+/**
+ * لوحة الساعة بجانب المكتبة (بدل القائمة الجانبية القديمة):
+ * الساعة بنظام ١٢ ساعة (ص/م)، واليوم، والتاريخ بتقويم أم القرى والميلادي،
+ * وتحتها «في مثل هذا اليوم» يتبدّل حدثها كل ١٠ ثوانٍ، ورابط إلى كل ما حدث في هذا اليوم.
+ * الأرقام عربية مشرقية لزوّار المنطقة العربية، وإنجليزية لغيرهم (بحسب المنطقة الزمنية للجهاز).
+ */
+
+const ROTATE_MS = 10_000;
+
+/** المناطق الزمنية للدول العربية: زوّارها يرون الأرقام العربية المشرقية */
+const ARAB_ZONES = new Set([
+  "Asia/Riyadh", "Asia/Dubai", "Asia/Kuwait", "Asia/Qatar", "Asia/Bahrain", "Asia/Muscat", "Asia/Aden",
+  "Asia/Baghdad", "Asia/Damascus", "Asia/Beirut", "Asia/Amman", "Asia/Gaza", "Asia/Hebron",
+  "Africa/Cairo", "Africa/Khartoum", "Africa/Tripoli", "Africa/Tunis", "Africa/Algiers", "Africa/Casablanca",
+  "Africa/El_Aaiun", "Africa/Nouakchott", "Africa/Mogadishu", "Africa/Djibouti", "Indian/Comoro",
+]);
+
+const EAST = "٠١٢٣٤٥٦٧٨٩";
+const WEST_TO_EAST = (s: string) => s.replace(/[0-9]/g, (d) => EAST[+d]);
+const EAST_TO_WEST = (s: string) => s.replace(/[٠-٩]/g, (d) => String(EAST.indexOf(d)));
+
+// كل ثانية تتغيّر اللقطة فيُعاد الرسم؛ على الخادم لا شيء (الصفحات ثابتة مبنية مسبقاً)
+const subscribe = (cb: () => void) => {
+  const id = setInterval(cb, 1000);
+  return () => clearInterval(id);
+};
+const nowSecond = () => Math.floor(Date.now() / 1000);
+const serverSecond = () => null;
+
+function useArabicDigits() {
+  return useSyncExternalStore(
+    () => () => {},
+    () => {
+      try {
+        return ARAB_ZONES.has(Intl.DateTimeFormat().resolvedOptions().timeZone);
+      } catch {
+        return true;
+      }
+    },
+    () => true,
+  );
+}
+
+function fmt(locale: string, opts: Intl.DateTimeFormatOptions, d: Date) {
+  try {
+    return new Intl.DateTimeFormat(locale, opts).format(d);
+  } catch {
+    return "";
+  }
+}
+
+export function DayPanel() {
+  const sec = useSyncExternalStore(subscribe, nowSecond, serverSecond);
+  const arabic = useArabicDigits();
+  const nu = arabic ? "arab" : "latn";
+  const digits = arabic ? WEST_TO_EAST : EAST_TO_WEST;
+
+  const now = sec === null ? null : new Date(sec * 1000);
+  const day = now
+    ? (`${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}` as DayKey)
+    : null;
+
+  const [items, setItems] = useState<DayItem[] | null>(null);
+  const [idx, setIdx] = useState(0);
+
+  useEffect(() => {
+    if (!day) return;
+    let alive = true;
+    fetch(`/on-this-day/data/${day}.json`)
+      .then((r) => (r.ok ? r.json() : []))
+      .then((list: DayItem[]) => {
+        if (!alive) return;
+        // يبدأ من موضع عشوائي كي لا يرى الزائر الحدث نفسه أولاً في كل صفحة
+        setItems(list);
+        setIdx(list.length ? Math.floor(Math.random() * list.length) : 0);
+      })
+      .catch(() => alive && setItems([]));
+    return () => { alive = false; };
+  }, [day]);
+
+  useEffect(() => {
+    if (!items || items.length < 2) return;
+    const id = setInterval(() => setIdx((i) => (i + 1) % items.length), ROTATE_MS);
+    return () => clearInterval(id);
+  }, [items]);
+
+  if (!now || !day) {
+    return <aside className="day-panel day-panel-loading" aria-label="الساعة والتاريخ" />;
+  }
+
+  const h = now.getHours();
+  const time = digits(`${h % 12 || 12}:${String(now.getMinutes()).padStart(2, "0")}`);
+  const seconds = digits(String(now.getSeconds()).padStart(2, "0"));
+  const period = h < 12 ? "ص" : "م";
+  const weekday = fmt("ar-SA", { weekday: "long" }, now);
+  const hijri = digits(fmt(`ar-SA-u-ca-islamic-umalqura-nu-${nu}`, { day: "numeric", month: "long", year: "numeric" }, now));
+  const greg = digits(`${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}م`);
+  const dayName = digits(`${Number(day.slice(3))} ${MONTHS[Number(day.slice(0, 2)) - 1]}`);
+
+  const it = items?.length ? items[idx % items.length] : null;
+  const yearText = it ? digits(it.year < 0 ? `${-it.year} ق.م` : `${it.year}م`) : "";
+
+  return (
+    <aside className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
+      <div className="dp-clock" dir="rtl">
+        <time className="dp-time" dateTime={now.toISOString()}>
+          <span className="dp-hm" dir="ltr">{time}</span>
+          <span className="dp-sec" dir="ltr">{seconds}</span>
+          <span className="dp-period">{period}</span>
+        </time>
+        <div className="dp-weekday">{weekday}</div>
+      </div>
+
+      <dl className="dp-dates">
+        <div>
+          <dt>أم القرى</dt>
+          <dd>{hijri}</dd>
+        </div>
+        <div>
+          <dt>الميلادي</dt>
+          <dd>{greg}</dd>
+        </div>
+      </dl>
+
+      <section className="dp-otd" aria-label="في مثل هذا اليوم">
+        <h2 className="dp-otd-title"><span aria-hidden>✦</span> في مثل هذا اليوم</h2>
+        {it ? (
+          <div key={`${day}-${idx}`} className="dp-event">
+            <div className="dp-event-meta">
+              <span className="dp-event-year">{yearText}</span>
+              <span className="dp-event-kind">{TYPE_VERBS[it.type]}</span>
+            </div>
+            <p className="dp-event-text">
+              {it.type === "birth" || it.type === "death" ? (
+                <>
+                  {it.person?.href ? <Link href={it.person.href}>{it.person.name}</Link> : <strong>{it.person?.name}</strong>}
+                  {it.text ? <> — {digits(it.text)}</> : null}
+                </>
+              ) : digits(it.text)}
+            </p>
+          </div>
+        ) : (
+          <p className="dp-event-empty">{items ? "لا ذكرى مسجّلة لهذا اليوم بعد." : "…"}</p>
+        )}
+        {items && items.length > 1 && (
+          <div className="dp-dots" aria-hidden>
+            <span style={{ width: `${((idx % items.length) + 1) / items.length * 100}%` }} />
+          </div>
+        )}
+        <Link className="btn dp-all" href={`/on-this-day/${day}`}>كل ما حدث في {dayName}</Link>
+      </section>
+    </aside>
+  );
+}

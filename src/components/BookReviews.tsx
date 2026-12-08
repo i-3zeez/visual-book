@@ -66,14 +66,26 @@ export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا
     fd.set("book", slug);
     fd.set("rating", String(rating));
     setState("sending");
+    // لا يبقى الزرّ معلّقاً: بعد ٢٠ ثانية نتوقّف ونخبر الزائر
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 20_000);
     try {
-      const res = await fetch("/api/reviews", { method: "POST", body: fd });
+      const res = await fetch("/api/reviews", { method: "POST", body: fd, signal: ctrl.signal });
       const d = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string };
-      if (!res.ok || !d.ok) throw new Error(d.message ?? "تعذّر الإرسال. حاول بعد قليل.");
+      if (!res.ok || !d.ok) throw new Error(d.message || "تعذّر الإرسال. حاول بعد قليل.");
       setState("done");
     } catch (err) {
       setState("idle");
-      setError(err instanceof Error ? err.message : "تعذّر الإرسال. حاول بعد قليل.");
+      const aborted = err instanceof DOMException && err.name === "AbortError";
+      setError(
+        aborted
+          ? "استغرق الإرسال وقتاً أطول من المعتاد. حاول مرة أخرى بعد قليل."
+          : err instanceof TypeError
+            ? "تعذّر الاتصال. تأكّد من الإنترنت وحاول مرة أخرى."
+            : err instanceof Error ? err.message : "تعذّر الإرسال. حاول بعد قليل.",
+      );
+    } finally {
+      clearTimeout(timer);
     }
   }
 

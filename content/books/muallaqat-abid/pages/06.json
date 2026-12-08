@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-abid",
+  "number": 6,
+  "chapter": "الأبيات 34–39",
+  "form": "verse",
+  "text": "فذاك عصر، وقد أراني\nتحملني نهدة سرحوب\n\nمضبر خلقها تضبيرا\nينشق عن وجهها السبيب\n\nزيتية نائم عروقها\nولين أسرها رطيب\n\nكأنها لقوة طلوب\nتخر في وكرها القلوب\n\nباتت على إرم عذوبا\nكأنها شيخة رقوب\n\nفأصبحت في غداة قرة\nيسقط عن ريشها الضريب",
+  "scene": {
+    "title": "الفرس كالعُقاب",
+    "description": "يتذكّر عصر شبابه وفرسه النهدة السرحوب كأنها لقوة طلوب، باتت على إرم كأنها شيخة رقوب، فأصبحت في غداة قرّة يسقط عن ريشها الضريب.",
+    "characters": [
+      "abid"
+    ],
+    "setting": "mountain",
+    "mood": "قوة"
+  },
+  "image": {
+    "src": "/books/muallaqat-abid/images/06.svg",
+    "alt": "يتذكّر عصر شبابه وفرسه النهدة السرحوب كأنها لقوة طلوب، باتت على إرم كأنها شيخة رقوب، فأصبحت في غداة قرّة يسقط عن ريشها الضريب.",
+    "status": "placeholder",
+    "prompt": "A great eagle perched on a stone cairn through a frosty night, ice falling from her feathers at dawn; beside it a tall mare with flowing mane",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

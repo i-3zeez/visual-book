@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { useProgress } from "@/lib/preferences";
 import { arabicNumber } from "@/lib/text";
@@ -22,12 +23,12 @@ export function BookProgress({ slug, pageIds }: { slug: string; pageIds: string[
 }
 
 /** أزرار "ابدأ القراءة" أو "تابع من حيث توقفت" */
-export function ReadActions({ slug, pageIds }: { slug: string; pageIds: string[] }) {
+export function ReadActions({ slug, pageIds, children }: { slug: string; pageIds: string[]; children?: ReactNode }) {
   const progress = useProgress(slug);
   const firstPage = pageIds[0];
   const valid = progress && pageIds.includes(progress.pageId) ? progress : null;
   const resume = valid && (valid.pageId !== firstPage || valid.time > 0) ? valid : null;
-  if (!firstPage) return <div className="actions"><span className="badge">الصفحات قيد الإعداد</span></div>;
+  if (!firstPage) return <div className="actions"><span className="badge">الصفحات قيد الإعداد</span>{children}</div>;
   return (
     <div className="actions">
       {resume ? (
@@ -40,6 +41,7 @@ export function ReadActions({ slug, pageIds }: { slug: string; pageIds: string[]
       ) : (
         <Link className="btn btn-primary" href={`/books/${slug}/read/${firstPage}`}>ابدأ القراءة</Link>
       )}
+      {children}
     </div>
   );
 }

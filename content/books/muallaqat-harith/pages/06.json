@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "muallaqat-harith",
+  "number": 6,
+  "chapter": "الأبيات 47–57",
+  "form": "verse",
+  "text": "أيها الناطق المبلغ عنا\nعند عمرو وهل لذاك انتهاء\n\nمن لنا عنده من الخير آيا\nت ثلاث في كلهن القضاء\n\nآية شارق الشقيقة إذ جا\nءت معد لكل حي لواء\n\nحول قيس مستلئمين بكبش\nقرظي كأنه عبلاء\n\nوصتيت من العواتك لا تن\nهاه إلا مبيضة رعلاء\n\nفرددناهم بطعن كما يخ\nرج من خربة المزاد الماء\n\nوحملناهم على حزم ثهلا\nن شلالا ودمي الأنساء\n\nوجبهناهم بطعن كما تن\nهز في جمة الطوي الدلاء\n\nوفعلنا بهم كما علم الله\nوما إن للحائنين دماء\n\nثم حجرا أعني ابن أم قطام\nوله فارسية خضراء\n\nأسد في اللقاء ورد هموس\nوربيع إن شمرت غبراء",
+  "scene": {
+    "title": "آية الشقيقة",
+    "description": "يسأل المبلّغ: من لنا عنده من الخير آيات؟ يوم الشقيقة حين جاءت معدّ بكبش كتيبة فرددناهم بطعن.",
+    "characters": [
+      "harith"
+    ],
+    "setting": "storm",
+    "mood": "ملحمة"
+  },
+  "image": {
+    "src": "/books/muallaqat-harith/images/06.svg",
+    "alt": "يسأل المبلّغ: من لنا عنده من الخير آيات؟ يوم الشقيقة حين جاءت معدّ بكبش كتيبة فرددناهم بطعن.",
+    "status": "placeholder",
+    "prompt": "Symbolic clash at sunrise at a sandy plain, mounted warriors pushing back a massed column, dust like a storm, no gore",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": []
+}

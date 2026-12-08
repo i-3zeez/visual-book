@@ -91,6 +91,7 @@
     }
   ],
   "relations": [
+    {"to": "al-asmai", "type": "taught", "note": "أخذ الأصمعي اللغة والعروض عن الخليل بن أحمد في البصرة.", "source": {"name": "Wikipedia — Al-Asma'i", "url": "https://en.wikipedia.org/wiki/Al-Asma'i"}},
     {
       "to": "sibawayh",
       "type": "taught",

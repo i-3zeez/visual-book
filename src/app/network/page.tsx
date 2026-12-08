@@ -24,7 +24,7 @@ export default async function NetworkPage() {
   const degree = new Map<string, number>();
   for (const e of edges) { degree.set(e.from, (degree.get(e.from) ?? 0) + 1); degree.set(e.to, (degree.get(e.to) ?? 0) + 1); }
   const lz = labelZooms(list.map((p) => ({ id: p.slug, name: p.name, x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y, degree: degree.get(p.slug) ?? 0 })));
-  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, country: p.country, field: p.fields[0], span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y, deg: degree.get(p.slug) ?? 0, lz: lz.get(p.slug) ?? 9 }));
+  const nodes: NetNode[] = list.map((p) => ({ id: p.slug, name: p.name, country: p.country, field: p.fields[0], roles: (p.roles ?? []).slice(0, 2), span: lifeSpan(p), x: pos.get(p.slug)!.x, y: pos.get(p.slug)!.y, deg: degree.get(p.slug) ?? 0, lz: lz.get(p.slug) ?? 9 }));
   const fields = ORDER.filter((f) => nodes.some((n) => n.field === f));
   return (
     <>

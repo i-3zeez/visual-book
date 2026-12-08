@@ -7,7 +7,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FIELD_LABELS, personHref, relationLabel, type PersonField, type RelationType } from "@/lib/people-types";
 
 export interface NetNode {
-  id: string; name: string; country?: string; field: PersonField; span: string; x: number; y: number;
+  id: string; name: string; country?: string; field: PersonField; span: string;
+  /** التخصّص: أول صفتين من roles */
+  roles: string[]; x: number; y: number;
   /** عدد العلاقات */
   deg: number;
   /** أصغر تكبير يظهر عنده الاسم دون تداخل (انظر labelZooms) */
@@ -247,7 +249,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
             <>
               <div className="nw-panel-head">
                 <Link href={personHref(selNode.id)} className="nw-panel-name">{selNode.name}</Link><Flag code={selNode.country} />
-                <span className="nw-panel-span">{FIELD_LABELS[selNode.field]} · {selNode.span}</span>
+                <span className="nw-panel-span">{selNode.roles.length ? selNode.roles.join("، ") : FIELD_LABELS[selNode.field]} · {selNode.span}</span>
               </div>
               <ul className="nw-rel-list">
                 {selEdges.map((e, i) => {
@@ -257,6 +259,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
                     <li key={i}>
                       <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out)}</span>{" "}
                       <button type="button" className="nw-link" onClick={() => select(other.id)}>{other.name}</button><Flag code={other.country} />
+                      {other.roles[0] && <span className="nw-role">{other.roles[0]}</span>}
                       <p>{e.note}</p>
                       <small>المصدر: {e.source.url ? <a href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.name}</a> : e.source.name}</small>
                     </li>

@@ -8,7 +8,7 @@ import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
 
 export const metadata: Metadata = {
-  title: "المتحف الأدبي",
+  title: "المتحف الثقافي",
   description: "موسوعة ثقافية تفاعلية تربط المبدع بعصره وبيئته وأعماله: سير، خرائط رحلات، شروح أبيات، لوحات مستوحاة، وشبكة علاقات موثّقة.",
 };
 
@@ -33,7 +33,7 @@ export default async function MuseumPage() {
       <main className="container">
         <section className="pp-intro pp-intro-museum">
           <div className="eyebrow">موسوعة مرقوم الثقافية</div>
-          <h1>المتحف الأدبي</h1>
+          <h1>المتحف الثقافي</h1>
           <p>ادخل إلى عالم كل مبدع: سيرته، وعصره، وخريطة رحلاته، وأعماله على مرقوم، والشروح الأدبية لأبياته، واللوحات والمقطوعات التي استلهمته، ومن أثّر فيه ومن تأثّر به.</p>
           <div className="pp-stats">
             <span><strong>{arabicNumber(people.length)}</strong> علَماً</span>

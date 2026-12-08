@@ -1,5 +1,5 @@
 /* ==========================================================================
-   الأعلام: سير ذاتية، المتحف الأدبي، الموسيقى، المدارس، شبكة العلاقات
+   الأعلام: سير ذاتية، المتحف الثقافي، الموسيقى، المدارس، شبكة العلاقات
    لكل مجال لونٌ هادئ من ألوان المخطوطات، والذهب هو الخيط الجامع.
    ========================================================================== */
 :root {
@@ -335,3 +335,26 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-player-credit { font-size: 0.82rem; color: var(--muted); border-bottom: 1px dotted transparent; }
 .pp-player-credit:hover { color: var(--accent); border-bottom-color: currentColor; }
 @media (prefers-reduced-motion: reduce) { .pp-player-btn, .pp-player-bar span { transition: none; } }
+
+/* الاسم الكبير ومدرسته بجانبه */
+.pp-name-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.9rem; }
+.pp-name-row h1 { margin-bottom: 0; }
+.pp-name-schools { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
+.pp-school-chip {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: 0.15rem 0.85rem 0.25rem; border-radius: 999px; font-size: 0.98rem; line-height: 1.7;
+  color: var(--accent); text-decoration: none;
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 55%, var(--line));
+  background: color-mix(in srgb, var(--gold, #c9a45c) 9%, transparent);
+  transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
+}
+.pp-school-chip::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(110deg, transparent 41%, rgba(201, 164, 92, 0.14) 46%, rgba(201, 164, 92, 0.5) 50%, rgba(201, 164, 92, 0.14) 54%, transparent 59%) 0% 0 / 400% 100% no-repeat;
+}
+.pp-school-chip:hover { border-color: var(--gold, #c9a45c); background: color-mix(in srgb, var(--gold, #c9a45c) 16%, transparent); }
+.pp-school-chip:is(:hover, :focus-visible)::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }
+@media (max-width: 720px) { .pp-name-row { justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .pp-school-chip::after { display: none; } }
+.pp-hero h1 .flag { font-size: 0.5em; vertical-align: 0.35em; }
+.pp-fullname .latin { display: inline-block; }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Flag } from "../Flag";
 import { FIELD_LABELS, personHref, type PersonField } from "@/lib/people-types";
 import "@/app/people.css";
 
@@ -42,7 +43,7 @@ export function PersonCard({ p }: { p: PersonCardData }) {
     <Link href={personHref(p.slug)} className="pp-card" data-field={p.fields[0]}>
       <PersonPortrait name={p.name} src={p.portrait} imagined={p.imagined} />
       <span className="pp-card-text">
-        <span className="pp-card-name">{p.name}</span>
+        <span className="pp-card-name">{p.name}<Flag code={p.country} /></span>
         {p.epithet && <span className="pp-card-epithet">{p.epithet}</span>}
         <span className="pp-card-meta">{p.roles.slice(0, 2).join("، ")} · {p.span}</span>
         <span className="pp-card-tags">

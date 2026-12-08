@@ -1,5 +1,6 @@
 "use client";
 
+import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore } from "react";
@@ -128,7 +129,7 @@ export function TodayWidget() {
             <span className="otd-widget-text">
               {it.type === "birth" || it.type === "death" ? (
                 <>
-                  <strong>{it.person?.name}</strong>
+                  <strong>{it.person?.name}<Flag code={it.person?.country} /></strong>
                   {it.text ? <> — {it.text}</> : null}
                 </>
               ) : it.text}

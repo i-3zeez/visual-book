@@ -21,7 +21,7 @@ export default async function PeoplePage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro">
-          <div className="eyebrow">المتحف الأدبي</div>
+          <div className="eyebrow">المتحف الثقافي</div>
           <h1>سِيَرٌ ذاتية</h1>
           <p>{arabicNumber(people.length)} علَماً من الأدباء والشعراء والفلاسفة والعلماء والرسّامين والموسيقيين: كيف نشؤوا، وماذا عاشوا، وما الذي تركوه، وبمَ تفرّدوا.</p>
           <div className="pp-intro-links">

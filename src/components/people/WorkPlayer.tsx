@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import "@/app/people.css";
 
 /**
  * زرّ تشغيل مقطوعة بجوار العمل في قائمة الأعمال. مقطوعة واحدة فقط تعمل في الصفحة:

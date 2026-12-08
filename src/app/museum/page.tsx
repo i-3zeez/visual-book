@@ -50,7 +50,7 @@ export default async function MuseumPage() {
         <LiveFilter placeholder="ابحث باسم علَم أو مدرسة أو عصر…" label="بحث في المتحف" />
         <nav className="pp-toc pp-toc-center pp-majlis-nav" aria-label="المجالس">
           {HALLS.filter((h) => people.some((p) => hallOf(p) === h.id)).map((h) => <a key={h.id} href={`#${h.id}`}>{h.name}</a>)}
-          {!!schools.length && <a href="#schools">مجلس المدارس</a>}
+          {!!schools.length && <a href="#schools">المدارس الأدبية والفنية</a>}
         </nav>
 
         {HALLS.map((h) => {
@@ -72,7 +72,7 @@ export default async function MuseumPage() {
 
         {!!schools.length && (
           <section id="schools" className="pp-hall">
-            <div className="pp-hall-head"><h2>مجلس المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المبدعين</span></div>
+            <div className="pp-hall-head"><h2>المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المبدعين</span></div>
             <div className="pp-schools">
               {schools.map((s) => (
                 <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school">

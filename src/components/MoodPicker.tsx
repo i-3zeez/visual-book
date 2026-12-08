@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { BookCover } from "./BookCover";
 import { WorkPlayer } from "./people/WorkPlayer";
 import { Poem } from "./Poem";
-import { MOODS, isMoodId, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
+import { MOODS, isMoodId, moodOfDay, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
 import type { PublicSubmission } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 
@@ -113,6 +113,7 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
 
 export function MoodPicker({ pools }: { pools: MoodPools }) {
   const [mood, setMood] = useState<MoodId | null>(null);
+  const [today, setToday] = useState<MoodId | null>(null);
   const [picks, setPicks] = useState<Picks>({});
   const [visitors, setVisitors] = useState<MoodPick[] | null>(null);
   const [visitorMoods, setVisitorMoods] = useState<Record<string, MoodId[]>>({});
@@ -157,15 +158,17 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
   };
 
   // رابط مشارَك ?mood=hope يفتح على ذلك الشعور؛ وعند العودة إلى الصفحة تُستعاد الاقتراحات نفسها
+  // وإن لم يحدّد الرابط شعوراً يُعرض «شعور اليوم» (يتغيّر كل يوم ويتكرّر كل أسبوع)
   useEffect(() => {
-    const m = new URL(window.location.href).searchParams.get("mood");
-    if (isMoodId(m)) {
-      setMood(m);
-      const stored = readStored(m);
-      if (stored) setPicks(stored);
-      else shuffle(m);
-      loadVisitors();
-    }
+    const day = moodOfDay();
+    setToday(day);
+    const q = new URL(window.location.href).searchParams.get("mood");
+    const m = isMoodId(q) ? q : day;
+    setMood(m);
+    const stored = readStored(m);
+    if (stored) setPicks(stored);
+    else shuffle(m);
+    loadVisitors();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -203,6 +206,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
           >
             <span className="mood-emoji" aria-hidden>{m.emoji}</span>
             <span className="mood-name">{m.name}</span>
+            {today === m.id && <span className="mood-today">شعور اليوم</span>}
           </button>
         ))}
       </div>

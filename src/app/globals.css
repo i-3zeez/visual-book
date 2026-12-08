@@ -569,12 +569,12 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 .header-end { display: flex; align-items: center; gap: 0.5rem; }
 .site-nav { display: flex; gap: 0.15rem; }
 .site-nav > a, .nav-trigger {
-  padding: 0.3rem 0.85rem; border-radius: 999px; color: var(--ink-soft); font-size: 1rem;
+  padding: 0.3rem 0.6rem; border-radius: 999px; white-space: nowrap; color: var(--ink-soft); font-size: 1rem;
   transition: color 0.25s, background 0.25s;
 }
 .site-nav > a:hover, .nav-trigger:hover, .nav-group[data-open] .nav-trigger { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .site-nav > a[data-active], .nav-trigger[data-active] { color: var(--accent); }
-@media (max-width: 720px) { .site-nav { display: none; } }
+@media (max-width: 1180px) { .site-nav { display: none; } }
 
 /* ——— القائمة المنسدلة للرفوف الفرعية ——— */
 .nav-group { position: relative; }
@@ -614,7 +614,7 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 
 /* الجوال: زرّ ☰ ولوح ينسدل تحت الترويسة، وفيه تنفتح الفروع باللمس */
 .nav-mobile { display: none; }
-@media (max-width: 720px) { .nav-mobile { display: block; } }
+@media (max-width: 1180px) { .nav-mobile { display: block; } }
 .nav-burger svg { width: 24px; height: 24px; }
 .nav-sheet {
   position: absolute; top: 100%; left: 0; right: 0; z-index: 40;
@@ -900,7 +900,8 @@ html, body { overflow-x: clip; }
 .dp-clock { text-align: center; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
 .dp-time { display: inline-flex; align-items: baseline; gap: 0.35rem; font-family: var(--font-display); color: var(--ink); line-height: 1; }
 .dp-hm { font-size: clamp(2.4rem, 4vw, 3rem); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
-.dp-sec { font-size: 1rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.4em; }
+.dp-hms { display: inline-flex; align-items: baseline; }
+.dp-sec { font-size: 1.15rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.7em; }
 .dp-period { font-size: 1.35rem; color: var(--gold, var(--accent)); }
 .dp-weekday { margin-top: 0.45rem; font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
 .dp-dates { margin: 0; display: grid; gap: 0.55rem; }
@@ -1079,16 +1080,20 @@ html, body { overflow-x: clip; }
   --shine-hi: rgba(255, 255, 255, 0.55);
   --shine-lo: rgba(255, 255, 255, 0.14);
   /* الأزرار والأيقونات الصغيرة: كحلي ليلي في الفاتح، أبيض زجاجي في الداكن */
-  --shine-ui-hi: rgba(58, 99, 181, 0.34);
-  --shine-ui-lo: rgba(58, 99, 181, 0.09);
+  /* بريق فاتح في القلب يحفّه كحلي ليلي (نظير الشعاع الذهبي القديم) */
+  --shine-ui-hi: rgba(226, 234, 252, 0.95);
+  --shine-ui-lo: rgba(58, 99, 181, 0.26);
+  /* توهّج كحلي حول العنصر عند التمرير */
+  --glow-ui: 0 0 0 1px rgba(58, 99, 181, 0.28), 0 0 18px -2px rgba(58, 99, 181, 0.45);
   --shine-fill-hi: rgba(255, 255, 255, 0.6);
   --shine-fill-lo: rgba(255, 255, 255, 0.16);
   --shine-dur: 1.25s;
   --shine-ease: cubic-bezier(0.45, 0, 0.25, 1);
 }
 [data-theme="dark"] {
-  --shine-ui-hi: rgba(255, 255, 255, 0.36);
-  --shine-ui-lo: rgba(255, 255, 255, 0.08);
+  --shine-ui-hi: rgba(255, 255, 255, 0.42);
+  --shine-ui-lo: rgba(140, 170, 230, 0.14);
+  --glow-ui: 0 0 0 1px rgba(110, 145, 215, 0.35), 0 0 20px -2px rgba(79, 118, 192, 0.6);
 }
 /* على الأسطح الفاتحة يختفي الأبيض، فيصير الشعاع كحلياً ليلياً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
@@ -1203,6 +1208,7 @@ html, body { overflow-x: clip; }
 .mood-option[aria-pressed="true"] { border-color: var(--accent); background: var(--highlight); box-shadow: inset 0 0 0 1px var(--accent); }
 .mood-emoji { font-size: 1.9rem; line-height: 1.2; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
 .mood-name { font-family: var(--font-display); font-size: 1.25rem; }
+.mood-today { font-size: 0.75rem; color: var(--accent); line-height: 1; margin-top: -0.15rem; }
 @media (max-width: 720px) { .mood-options { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .mood-result:empty { display: none; }
@@ -1230,8 +1236,6 @@ html, body { overflow-x: clip; }
     box-shadow: var(--shadow-hover, var(--shadow));
     position: relative; z-index: 1;
   }
-  .mood-card .mood-art img { transition: transform 0.6s var(--ease); }
-  .mood-card:hover .mood-art img { transform: scale(1.05); }
 }
 .mood-card-link { display: flex; flex-direction: column; height: 100%; padding: 1.1rem 1.15rem 1rem; color: inherit; text-decoration: none; }
 .mood-card-empty { padding: 1.1rem 1.15rem; color: var(--muted); }
@@ -1423,3 +1427,59 @@ html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible):
 /* على السمات الفاتحة لا يُرى الأبيض، فيأخذ لون الحبر الأغمق */
 html:is([data-theme="light"], [data-theme="sepia"]) a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: var(--ink); }
 html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #fff; }
+
+/* ==========================================================================
+   بطاقات «بمَ تشعر اليوم؟»: الكتاب ينفتح كما في قسم الكتب، واللوحة ترتفع وتعبرها لمعة كما في قسم اللوحات الفنية
+   ========================================================================== */
+.mood-book-cover { position: relative; perspective: 900px; margin-bottom: 0.9rem !important; }
+.mood-book-cover::before {
+  content: ""; position: absolute; z-index: 0; inset: 2% 3% 2% 1%;
+  border-radius: 8px 2px 2px 8px;
+  background:
+    linear-gradient(to right, var(--gold) 0 2px, transparent 2px),
+    repeating-linear-gradient(to right, #f4ecda 0 3px, #e2d3b2 3px 4px);
+  box-shadow: 0 14px 26px -14px rgba(17, 24, 39, 0.55);
+  opacity: 0; transition: opacity 0.35s var(--ease);
+}
+.mood-book-cover .book-cover { position: relative; z-index: 1; transform-origin: right center; transform-style: preserve-3d; transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+.mood-book-cover::after {
+  content: ""; position: absolute; z-index: 2; top: 100%; inset-inline-start: 18%;
+  width: 14px; height: 0; margin-top: -6px;
+  background:
+    var(--pattern-star) center 9px / 9px 9px no-repeat,
+    linear-gradient(var(--gold), color-mix(in srgb, var(--gold) 70%, #6b4f22));
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 7px), 0 100%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  transition: height 0.45s var(--ease) 0.08s;
+}
+.mood-art { position: relative; isolation: isolate; transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease); }
+.mood-art::after {
+  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(110deg,
+      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+    0% 0 / 400% 100% no-repeat;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .mood-card:hover .mood-book-cover .book-cover {
+    transform: rotateY(32deg) translateY(-4px);
+    box-shadow: -18px 18px 30px -16px rgba(17, 24, 39, 0.6);
+  }
+  .mood-card:hover .mood-book-cover::before { opacity: 1; }
+  .mood-card:hover .mood-book-cover::after { height: 26px; }
+  .mood-card:hover .mood-art { transform: translateY(-5px); box-shadow: var(--shadow); }
+  .mood-card:hover .mood-art::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
+}
+
+/* توهّج كحلي حول الأزرار والأقسام والرقائق عند التمرير، مع شعاع اللمعة */
+@media (hover: hover) and (pointer: fine) {
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .site-nav > a, .nav-trigger,
+      .nav-menu a, .toc a, .player .rate, .segmented button, .subshelf-head a.more, .mood-option,
+      .cmap-index button, .atlas-chips button, .search-scope, .pp-chip, .pp-school-chip, .cmap-zoom button):hover {
+    box-shadow: var(--glow-ui);
+  }
+}
+@media (hover: none) {
+  :is(.btn, .icon-btn, .shelf-nav a, .site-nav > a, .nav-trigger, .mood-option, .cmap-index button, .atlas-chips button):active {
+    box-shadow: var(--glow-ui);
+  }
+}

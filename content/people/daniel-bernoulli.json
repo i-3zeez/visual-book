@@ -1,0 +1,121 @@
+{
+  "slug": "daniel-bernoulli",
+  "name": "دانيال برنولي",
+  "fullName": "دانيال برنولي",
+  "nameLatin": "Daniel Bernoulli",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "رياضي",
+    "فيزيائي"
+  ],
+  "country": "CH",
+  "countries": [
+    "RU",
+    "NL"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1700,
+    "date": "1700-02-08",
+    "place": {
+      "name": "خرونينغن",
+      "country": "NL",
+      "lat": 53.22,
+      "lon": 6.57
+    }
+  },
+  "died": {
+    "year": 1782,
+    "date": "1782-03-17",
+    "place": {
+      "name": "بازل",
+      "country": "CH",
+      "lat": 47.56,
+      "lon": 7.59
+    }
+  },
+  "summary": "صاحب «مبدأ برنولي» في الموائع الذي تقوم عليه أجنحة الطائرات.",
+  "bio": {
+    "early": [
+      "وُلد في خرونينغن حيث كان أبوه يوهان أستاذاً، ودرس الطب والرياضيات في بازل."
+    ],
+    "life": [
+      "عمل في أكاديمية سانت بطرسبرغ (1725–1733) مع صديقه أويلر.",
+      "نشر «الهيدروديناميكا» سنة 1738 وفيها المبدأ المعروف باسمه، وبدايات النظرية الحركية للغازات."
+    ],
+    "death": [
+      "عاد إلى بازل أستاذاً، وتوفي فيها سنة 1782."
+    ],
+    "distinction": [
+      "الموائع: السرعة والضغط وجهان لمعادلة واحدة.",
+      "الغازات: الحرارة حركة الجزيئات.",
+      "الاحتمال: فكرة «المنفعة» في القرار."
+    ]
+  },
+  "works": [
+    {
+      "title": "الهيدروديناميكا",
+      "year": 1738,
+      "kind": "فيزياء"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "خرونينغن",
+      "country": "NL",
+      "lat": 53.22,
+      "lon": 6.57,
+      "from": 1700,
+      "note": "مولده"
+    },
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1725,
+      "to": 1733,
+      "note": "الأكاديمية"
+    },
+    {
+      "name": "بازل",
+      "country": "CH",
+      "lat": 47.56,
+      "lon": 7.59,
+      "from": 1733,
+      "to": 1782,
+      "note": "الأستاذية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "johann-bernoulli",
+      "type": "family",
+      "note": "دانيال ابن يوهان برنولي، وتنافسا حتى طرده أبوه من البيت لفوزه عليه بجائزة.",
+      "source": {
+        "name": "Wikipedia — Daniel Bernoulli",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Bernoulli"
+      }
+    },
+    {
+      "to": "euler",
+      "type": "friend",
+      "note": "عمل دانيال برنولي وأويلر معاً في سانت بطرسبرغ وبقيا صديقين يتراسلان.",
+      "source": {
+        "name": "Wikipedia — Daniel Bernoulli",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Bernoulli"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Daniel Bernoulli"
+    },
+    {
+      "name": "Wikipedia — Daniel Bernoulli",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Bernoulli"
+    }
+  ]
+}

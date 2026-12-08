@@ -1,0 +1,127 @@
+{
+  "slug": "champollion",
+  "name": "شامبليون",
+  "fullName": "جان فرانسوا شامبليون",
+  "nameLatin": "Jean-François Champollion",
+  "fields": [
+    "science",
+    "literature"
+  ],
+  "roles": [
+    "عالم مصريات",
+    "لغوي"
+  ],
+  "country": "FR",
+  "countries": [
+    "EG"
+  ],
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1790,
+    "date": "1790-12-23",
+    "place": {
+      "name": "فيجاك",
+      "country": "FR",
+      "lat": 44.61,
+      "lon": 2.03
+    }
+  },
+  "died": {
+    "year": 1832,
+    "date": "1832-03-04",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "فكّ رموز الكتابة الهيروغليفية سنة 1822 فأعاد صوت مصر القديمة، ومؤسّس علم المصريات.",
+  "bio": {
+    "early": [
+      "وُلد في فيجاك، وتعلّم مع أخيه في غرونوبل لغات الشرق: العبرية والعربية والسريانية والقبطية."
+    ],
+    "life": [
+      "درس في باريس، ثم درّس في غرونوبل، وعمل سنوات على نصوص حجر رشيد مستعيناً بالقبطية.",
+      "أعلن في «رسالة إلى السيد داسييه» سنة 1822 أن الهيروغليفية تجمع رموزاً صوتية ومعنوية، وفكّ أسماء الملوك.",
+      "صار أمين المجموعة المصرية في اللوفر، وقاد بعثة إلى مصر (1828–1829) فقرأ النقوش في مواضعها."
+    ],
+    "death": [
+      "توفي في باريس سنة 1832 في الحادية والأربعين."
+    ],
+    "distinction": [
+      "الفكّ: لغة صامتة تتكلّم.",
+      "القبطية: مفتاح اللغة القديمة.",
+      "المصريات: علم جديد."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسالة إلى السيد داسييه",
+      "year": 1822,
+      "kind": "لغويات"
+    },
+    {
+      "title": "موجز النظام الهيروغليفي",
+      "year": 1824,
+      "kind": "لغويات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فيجاك",
+      "country": "FR",
+      "lat": 44.61,
+      "lon": 2.03,
+      "from": 1790,
+      "note": "مولده"
+    },
+    {
+      "name": "غرونوبل",
+      "country": "FR",
+      "lat": 45.19,
+      "lon": 5.72,
+      "from": 1801,
+      "to": 1821,
+      "note": "الدراسة والتدريس"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1821,
+      "to": 1832,
+      "note": "الفكّ ووفاته"
+    },
+    {
+      "name": "الأقصر (طيبة)",
+      "country": "EG",
+      "lat": 25.7,
+      "lon": 32.64,
+      "from": 1828,
+      "to": 1829,
+      "note": "بعثة مصر"
+    }
+  ],
+  "relations": [
+    {
+      "to": "thomas-young",
+      "type": "rival",
+      "note": "تنافس شامبليون ويونغ في فكّ رموز حجر رشيد، وأنكر كلٌّ منهما فضل الآخر.",
+      "source": {
+        "name": "Wikipedia — Jean-François Champollion",
+        "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jean-François Champollion"
+    },
+    {
+      "name": "Wikipedia — Jean-François Champollion",
+      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+    }
+  ]
+}

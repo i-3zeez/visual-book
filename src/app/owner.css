@@ -1,0 +1,126 @@
+/* ==========================================================================
+   صفحتا «كلمة المؤسّس» و«عن مَرقوم» — رسالة بحبر وذهب على ورق المخطوطة
+   ========================================================================== */
+.owner-letter {
+  position: relative;
+  max-width: 46rem; margin: 3rem auto 4rem; padding: clamp(2rem, 6vw, 4rem) clamp(1.3rem, 6vw, 4.2rem);
+  background:
+    radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, var(--gold) 9%, transparent), transparent 60%),
+    var(--surface);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line));
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), inset 0 0 0 6px var(--surface), inset 0 0 0 7px color-mix(in srgb, var(--gold) 35%, transparent);
+  animation: owner-rise 0.9s var(--ease) both;
+}
+/* زخرفة نجمة ثمانية في الزوايا */
+.owner-letter::before, .owner-letter::after {
+  content: "✦"; position: absolute; top: 0.9rem; color: var(--gold); font-size: 1.1rem; opacity: 0.85;
+}
+.owner-letter::before { right: 1.1rem; }
+.owner-letter::after { left: 1.1rem; }
+
+.owner-head { text-align: center; margin-bottom: 2rem; }
+.owner-head .eyebrow { color: var(--gold); letter-spacing: 0.05em; font-size: 0.95rem; }
+.owner-head h1 {
+  font-family: var(--font-display); font-weight: 400; margin: 0.2rem 0 0;
+  font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.35;
+  background: linear-gradient(100deg, var(--gold) 20%, var(--gold-soft) 45%, var(--gold) 70%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: owner-shine 6s ease-in-out infinite;
+}
+.owner-head .ornament { color: var(--gold); max-width: 16rem; margin-inline: auto; }
+
+.owner-body p {
+  font-size: 1.24rem; line-height: 2.15; color: var(--ink-soft); margin: 0 0 1.3rem;
+  text-align: justify; text-justify: inter-word;
+}
+.owner-body p:first-child::first-letter { color: var(--gold); font-size: 1.15em; }
+.owner-body .owner-pull {
+  text-align: center; font-family: var(--font-display); font-size: clamp(1.5rem, 3.6vw, 1.9rem);
+  color: var(--ink); line-height: 1.8; margin: 1.8rem 0;
+}
+.owner-body .owner-welcome {
+  text-align: center; color: var(--ink); font-weight: 700; margin-top: 2.2rem;
+  padding-top: 1.6rem; border-top: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+}
+
+.owner-sign { margin-top: 2.4rem; text-align: left; }
+.owner-sign p { margin: 0; line-height: 1.9; }
+.owner-wish { color: var(--muted); font-size: 1.15rem; }
+.owner-name { font-family: var(--font-display); font-size: 1.7rem; color: var(--gold); }
+.owner-role { color: var(--ink-soft); font-size: 1.05rem; }
+
+/* «عن مَرقوم»: فهرس جانبي يتتبّع القسم الحالي (لون كحلي يناسب السمات الثلاث) */
+.about-layout { --spy: #2b4470; }
+[data-theme="sepia"] .about-layout { --spy: #2a3f66; }
+[data-theme="dark"] .about-layout { --spy: #8fa9d8; }
+.about-spy a {
+  display: block; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.6; white-space: nowrap;
+  transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+.about-spy a:hover { color: var(--spy); }
+.about-spy a[data-active] {
+  color: var(--spy); font-weight: 700;
+  background: color-mix(in srgb, var(--spy) 14%, transparent);
+}
+@media (min-width: 1101px) {
+  .about-layout { display: grid; grid-template-columns: 15rem minmax(0, 46rem); justify-content: center; gap: 2.5rem; align-items: start; }
+  .about-layout .owner-letter { margin-inline: 0; }
+  .about-spy { position: sticky; top: calc(var(--header-h) + 2rem); margin-top: 3rem; }
+  .about-spy-list {
+    display: grid; gap: 0.15rem; padding: 0.8rem 0;
+    border-inline-start: 1px solid var(--line);
+  }
+  .about-spy a {
+    padding: 0.45rem 1rem; margin-inline-start: -1px;
+    border-inline-start: 3px solid transparent; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  }
+  .about-spy a[data-active] { border-inline-start-color: var(--spy); }
+}
+@media (max-width: 1100px) {
+  .about-spy {
+    position: sticky; top: var(--header-h); z-index: 20; margin: 0 -1.25rem;
+    background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .about-spy-list { display: flex; gap: 0.4rem; overflow-x: auto; padding: 0.6rem 1.25rem; scrollbar-width: none; }
+  .about-spy-list::-webkit-scrollbar { display: none; }
+  .about-spy a { padding: 0.3rem 0.85rem; border-radius: 999px; border: 1px solid var(--line); font-size: 0.92rem; }
+  .about-spy a[data-active] { border-color: var(--spy); }
+}
+.about-section { scroll-margin-top: calc(var(--header-h) + 4rem); }
+.about-section + .about-section {
+  margin-top: 2.2rem; padding-top: 2rem; border-top: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
+}
+.about-section h2 {
+  font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 3.4vw, 1.9rem);
+  color: var(--ink); margin: 0 0 1rem; line-height: 1.5;
+}
+.about-num { color: var(--gold); }
+.owner-body .about-section p:first-child::first-letter { color: inherit; font-size: inherit; }
+.about-list { list-style: none; padding: 0; margin: 0 0 1.3rem; display: grid; gap: 0.55rem; }
+.about-list li {
+  position: relative; padding-inline-start: 1.6rem; font-size: 1.18rem; line-height: 1.95; color: var(--ink-soft);
+}
+.about-list li::before { content: "✦"; position: absolute; inset-inline-start: 0; top: 0.1em; color: var(--gold); font-size: 0.8em; }
+.about-more { text-align: center; margin: 2.2rem 0 0; }
+
+@keyframes owner-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes owner-shine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .owner-letter, .owner-head h1 { animation: none; }
+}
+
+/* السمات الفاتحة: ذهب أعمق ليبقى العنوان والتوقيع واضحين على الورق */
+[data-theme="light"] .owner-letter, [data-theme="sepia"] .owner-letter { --gold: #a47b2f; --gold-soft: #c9a45c; }
+
+/* عنوانا «كلمة المؤسّس» و«عن مرقوم»: كحلي يلمع ويتوهّج في الفاتح والبنّي، وذهبي متوهّج في الليلي */
+[data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1 {
+  background-image: linear-gradient(100deg, #1c2f52 20%, #4f6fa6 45%, #1c2f52 70%);
+  filter: drop-shadow(0 0 14px rgba(43, 68, 112, 0.35));
+}
+[data-theme="dark"] .owner-head h1 {
+  background-image: linear-gradient(100deg, #b8873a 20%, #f1d79c 45%, #b8873a 70%);
+  filter: drop-shadow(0 0 16px rgba(201, 164, 92, 0.45));
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "hummel",
+  "name": "هومل",
+  "fullName": "يوهان نيبوموك هومل",
+  "nameLatin": "Johann Nepomuk Hummel",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي",
+    "عازف بيانو"
+  ],
+  "country": "AT",
+  "countries": [
+    "DE",
+    "SK"
+  ],
+  "era": "الكلاسيكية والرومانسية",
+  "schools": [
+    "classical-music"
+  ],
+  "born": {
+    "year": 1778,
+    "date": "1778-11-14",
+    "place": {
+      "name": "براتيسلافا",
+      "country": "SK",
+      "lat": 48.15,
+      "lon": 17.11
+    }
+  },
+  "died": {
+    "year": 1837,
+    "date": "1837-10-17",
+    "place": {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33
+    }
+  },
+  "summary": "تلميذ موتسارت وأشهر عازفي البيانو في زمنه، جسر بين الكلاسيكية والرومانسية.",
+  "bio": {
+    "early": [
+      "وُلد في براتيسلافا، وانتقل مع أبيه إلى فيينا، فعاش في بيت موتسارت تلميذاً بين 1786 و1788."
+    ],
+    "life": [
+      "جال أوروبا طفلاً معجزة، ثم خلف هايدن في بلاط إسترهازي (1804–1811).",
+      "صار قائد موسيقى البلاط في فايمار (1819–1837) وصادق غوته، ونشر كتاباً كبيراً في تعليم البيانو سنة 1828.",
+      "تنافس مع بيتهوفن طويلاً، ثم زاره في مرضه الأخير سنة 1827 فتصالحا."
+    ],
+    "death": [
+      "توفي في فايمار سنة 1837."
+    ],
+    "distinction": [
+      "البيانو: أسلوب لامع أثّر في شوبان وليست.",
+      "الجسر: من موتسارت إلى الرومانسيين.",
+      "التعليم: منهج للعزف."
+    ]
+  },
+  "works": [
+    {
+      "title": "كونشرتو البوق",
+      "year": 1803,
+      "kind": "كونشرتو"
+    },
+    {
+      "title": "خماسية البيانو «السلمون المرقّط»",
+      "year": 1802,
+      "kind": "موسيقى حجرة"
+    },
+    {
+      "title": "التعليم النظري والعملي للبيانو",
+      "year": 1828,
+      "kind": "كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "براتيسلافا",
+      "country": "SK",
+      "lat": 48.15,
+      "lon": 17.11,
+      "from": 1778,
+      "note": "مولده"
+    },
+    {
+      "name": "فيينا",
+      "country": "AT",
+      "lat": 48.21,
+      "lon": 16.37,
+      "from": 1786,
+      "to": 1804,
+      "note": "عند موتسارت"
+    },
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1819,
+      "to": 1837,
+      "note": "قائد البلاط ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "rival",
+      "note": "تنافس هومل وبيتهوفن في فيينا، ثم تصالحا عند فراش بيتهوفن الأخير سنة 1827.",
+      "source": {
+        "name": "Wikipedia — Johann Nepomuk Hummel",
+        "url": "https://en.wikipedia.org/wiki/Johann_Nepomuk_Hummel"
+      }
+    },
+    {
+      "to": "goethe",
+      "type": "friend",
+      "note": "صادق هومل غوته في فايمار وعزف في بيته مراراً.",
+      "source": {
+        "name": "Wikipedia — Johann Nepomuk Hummel",
+        "url": "https://en.wikipedia.org/wiki/Johann_Nepomuk_Hummel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Johann Nepomuk Hummel"
+    },
+    {
+      "name": "Wikipedia — Johann Nepomuk Hummel",
+      "url": "https://en.wikipedia.org/wiki/Johann_Nepomuk_Hummel"
+    }
+  ]
+}

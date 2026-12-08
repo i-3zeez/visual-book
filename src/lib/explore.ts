@@ -10,8 +10,14 @@ export interface ExploreLink {
 
 /** أقسام رئيسية تظهر مباشرة في القائمة العلوية بجوار الرفوف */
 export const MAIN_SECTIONS: readonly { href: string; name: string; match: string[] }[] = [
-  { href: "/museum", name: "المتحف الثقافي", match: ["/museum", "/people", "/science", "/schools"] },
   { href: "/music", name: "الموسيقى", match: ["/music"] },
+  { href: "/museum", name: "المتحف الثقافي", match: ["/museum", "/people", "/science", "/schools"] },
+];
+
+/** صفحتا التعريف: تظهران أوّل القائمة العلوية قبل الرفوف */
+export const INTRO_SECTIONS: readonly { href: string; name: string }[] = [
+  { href: "/about", name: "عن مرقوم" },
+  { href: "/owner-word", name: "كلمة المؤسّس" },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

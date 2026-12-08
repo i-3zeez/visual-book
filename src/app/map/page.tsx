@@ -7,7 +7,7 @@ import "../atlas.css";
 
 export const metadata: Metadata = {
   title: "الخريطة الثقافية",
-  description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفكر والرسم والموسيقى.",
+  description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفكر واللوحات الفنية والموسيقى.",
   alternates: { canonical: "/map" },
 };
 

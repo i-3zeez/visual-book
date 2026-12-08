@@ -104,6 +104,7 @@
     }
   ],
   "relations": [
+    {"to": "prokofiev", "type": "patron", "note": "كلّف دياغيليف بروكوفييف بباليهات منها «المهرّج» 1921 و«الابن الضالّ» 1929.", "source": {"name": "Wikipedia — Sergei Prokofiev", "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev"}},
     {
       "to": "stravinsky",
       "type": "patron",

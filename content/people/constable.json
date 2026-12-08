@@ -1,0 +1,106 @@
+{
+  "slug": "constable",
+  "name": "كونستابل",
+  "fullName": "جون كونستابل",
+  "nameLatin": "John Constable",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "GB",
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1776,
+    "date": "1776-06-11",
+    "place": {
+      "name": "إيست بيرغولت",
+      "country": "GB",
+      "lat": 51.97,
+      "lon": 1.02
+    }
+  },
+  "died": {
+    "year": 1837,
+    "date": "1837-03-31",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "رسّام الريف الإنجليزي والسحاب، صاحب «عربة القشّ» التي أدهشت باريس سنة 1824.",
+  "bio": {
+    "early": [
+      "وُلد في إيست بيرغولت بسوفولك لصاحب مطحنة، ورسم ريف وادي ستور منذ صغره."
+    ],
+    "life": [
+      "دخل مدرسة الأكاديمية الملكية سنة 1799، وأصرّ على رسم الطبيعة كما هي بعيداً عن المثالية.",
+      "رسم «عربة القشّ» سنة 1821 فنالت الميدالية الذهبية في صالون باريس 1824، ورسم دراسات للسحاب بأدقّ التفاصيل."
+    ],
+    "death": [
+      "توفي في لندن سنة 1837."
+    ],
+    "distinction": [
+      "الطبيعة: الريف كما هو.",
+      "السحاب: علم الجوّ في اللوحة.",
+      "الأثر: ألهم رسّامي فرنسا."
+    ]
+  },
+  "works": [
+    {
+      "title": "عربة القشّ",
+      "year": 1821,
+      "kind": "لوحة"
+    },
+    {
+      "title": "كاتدرائية سالزبري",
+      "year": 1823,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إيست بيرغولت",
+      "country": "GB",
+      "lat": 51.97,
+      "lon": 1.02,
+      "from": 1776,
+      "note": "مولده"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1799,
+      "to": 1837,
+      "note": "الأكاديمية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "turner",
+      "type": "rival",
+      "note": "تنافس كونستابل وتيرنر في معارض الأكاديمية الملكية، وأشهر ذلك عرض 1832.",
+      "source": {
+        "name": "Wikipedia — John Constable",
+        "url": "https://en.wikipedia.org/wiki/John_Constable"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — John Constable"
+    },
+    {
+      "name": "Wikipedia — John Constable",
+      "url": "https://en.wikipedia.org/wiki/John_Constable"
+    }
+  ]
+}

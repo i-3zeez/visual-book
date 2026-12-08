@@ -155,7 +155,7 @@ export default async function PersonPage({ params }: Props) {
             )}
             {!!myArt.length && (
               <div className="pp-onsite">
-                <div className="pp-onsite-label">لوحاته في رفّ الرسم</div>
+                <div className="pp-onsite-label">لوحاته في رفّ اللوحات الفنية</div>
                 <ArtGallery artworks={myArt} label={`لوحات ${p.name}`} />
               </div>
             )}

@@ -13,7 +13,7 @@ export const SEARCH_SCOPES = [
   { id: "books", name: "الكتب" },
   { id: "poetry", name: "الشعر" },
   { id: "reflections", name: "الخواطر" },
-  { id: "art", name: "الرسم" },
+  { id: "art", name: "اللوحات الفنية" },
   { id: "people", name: "الأعلام" },
   { id: "music", name: "الموسيقى" },
   { id: "science", name: "العلماء" },

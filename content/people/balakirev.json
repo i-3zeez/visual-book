@@ -1,0 +1,132 @@
+{
+  "slug": "balakirev",
+  "name": "بالاكيرف",
+  "fullName": "ميلي ألكسيفيتش بالاكيرف",
+  "nameLatin": "Mily Balakirev",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف موسيقي",
+    "عازف بيانو",
+    "قائد"
+  ],
+  "country": "RU",
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1837,
+    "date": "1837-01-02",
+    "place": {
+      "name": "نيجني نوفغورود",
+      "country": "RU",
+      "lat": 56.33,
+      "lon": 44.0
+    }
+  },
+  "died": {
+    "year": 1910,
+    "date": "1910-05-29",
+    "place": {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31
+    }
+  },
+  "summary": "قائد «الخمسة الأقوياء» ومعلّمهم، وصاحب «إسلامي» أصعب قطع البيانو في عصره.",
+  "bio": {
+    "early": [
+      "وُلد في نيجني نوفغورود، وتعلّم الموسيقى في مكتبة راعيه أوليبيشيف، ثم قدم سانت بطرسبرغ وقابل غلينكا سنة 1855."
+    ],
+    "life": [
+      "جمع حوله موسورغسكي وريمسكي-كورساكوف وبورودين وكوي، فكان يوجّههم ويراجع أعمالهم، وأسّس «مدرسة الموسيقى الحرّة» سنة 1862.",
+      "جمع الأغاني الشعبية في رحلة على الفولغا، وزار القوقاز فكتب «إسلامي» سنة 1869 على ألحان قوقازية، ثم «تمارا»."
+    ],
+    "death": [
+      "انقطع عن الموسيقى سنوات ثم عاد، وتوفي في سانت بطرسبرغ سنة 1910."
+    ],
+    "distinction": [
+      "القيادة: مدرسة قومية روسية بلا معاهد.",
+      "الشرق: ألحان القوقاز في البيانو.",
+      "الإرث: حفظ أعمال غلينكا ونشرها."
+    ]
+  },
+  "works": [
+    {
+      "title": "إسلامي",
+      "year": 1869,
+      "kind": "بيانو",
+      "note": "فانتازيا شرقية"
+    },
+    {
+      "title": "تمارا",
+      "year": 1882,
+      "kind": "قصيد سيمفوني"
+    },
+    {
+      "title": "السيمفونية الأولى",
+      "year": 1897,
+      "kind": "سيمفونية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نيجني نوفغورود",
+      "country": "RU",
+      "lat": 56.33,
+      "lon": 44.0,
+      "from": 1837,
+      "note": "مولده"
+    },
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1855,
+      "to": 1910,
+      "note": "الخمسة الأقوياء ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rimsky-korsakov",
+      "type": "taught",
+      "note": "أشرف بالاكيرف على ريمسكي-كورساكوف الشاب ووجّهه في تأليف سيمفونيته الأولى.",
+      "source": {
+        "name": "Wikipedia — Mily Balakirev",
+        "url": "https://en.wikipedia.org/wiki/Mily_Balakirev"
+      }
+    },
+    {
+      "to": "mussorgsky",
+      "type": "taught",
+      "note": "علّم بالاكيرف موسورغسكي أصول التأليف في أواخر الخمسينيات من القرن التاسع عشر.",
+      "source": {
+        "name": "Wikipedia — Mily Balakirev",
+        "url": "https://en.wikipedia.org/wiki/Mily_Balakirev"
+      }
+    },
+    {
+      "to": "glinka",
+      "type": "met",
+      "note": "التقى بالاكيرف بغلينكا سنة 1855 فشجّعه على السير في طريق الموسيقى الروسية.",
+      "source": {
+        "name": "Wikipedia — Mily Balakirev",
+        "url": "https://en.wikipedia.org/wiki/Mily_Balakirev"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Mily Balakirev"
+    },
+    {
+      "name": "Wikipedia — Mily Balakirev",
+      "url": "https://en.wikipedia.org/wiki/Mily_Balakirev"
+    }
+  ]
+}

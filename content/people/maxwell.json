@@ -105,6 +105,7 @@
     }
   ],
   "relations": [
+    {"to": "hertz", "type": "influenced", "note": "أثبت هيرتز بالتجربة سنة 1887 الموجات الكهرومغناطيسية التي تنبّأت بها معادلات ماكسويل.", "source": {"name": "Wikipedia — Heinrich Hertz", "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"}},
     {
       "to": "einstein",
       "type": "influenced",

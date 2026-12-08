@@ -118,6 +118,7 @@
     }
   ],
   "relations": [
+    {"to": "lister", "type": "influenced", "note": "بنى ليستر طريقته في التعقيم على أبحاث باستير في الجراثيم، وكتب له سنة 1874 شاكراً.", "source": {"name": "Wikipedia — Joseph Lister", "url": "https://en.wikipedia.org/wiki/Joseph_Lister"}},
     {
       "to": "robert-koch",
       "type": "rival",

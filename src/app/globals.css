@@ -441,7 +441,20 @@ button { font: inherit; color: inherit; }
   box-shadow: 0 0 0 var(--frame-pad, 14px) transparent, 0 0 0 calc(var(--frame-pad, 14px) + 1px) transparent;
   transition: box-shadow var(--hover-dur) var(--ease), background-color var(--hover-dur) var(--ease), border-color var(--hover-dur) var(--ease), transform var(--hover-dur) var(--ease);
 }
-.shelf-block, .section { border-radius: 0; position: relative; --frame-pad: 18px; --frame-fill: var(--surface); }
+.shelf-block, .section { border-radius: 0; position: relative; isolation: isolate; --frame-pad: 18px; --frame-fill: var(--surface); box-shadow: none; }
+/* الإطار يُرسم داخل حدود القسم عمودياً (لا يتداخل مع ما فوقه أو تحته ولا مع شريط الأقسام)
+   ويمتدّ أفقياً قليلاً إلى الهامش */
+.shelf-block::before, .section::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 0.6rem calc(-1 * var(--frame-pad));
+  border-radius: var(--radius);
+  background: var(--frame-fill);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.35);
+  opacity: 0; transform: scale(0.985);
+  transition: opacity var(--hover-dur) var(--ease), transform var(--hover-dur) var(--ease);
+}
+@media (max-width: 640px) { .shelf-block::before, .section::before { inset-inline: -0.6rem; } }
 .toc a { box-shadow: inset 0 0 0 1px transparent; transition: background 0.25s, box-shadow 0.25s; }
 
 .featured, .cast-item, .book-placeholder, .shelf-soon {
@@ -468,13 +481,8 @@ button { font: inherit; color: inherit; }
 
 
   /* الإطار المستطيل */
-  .shelf-block:hover, .section:hover {
-    background-color: var(--frame-fill); border-top-color: transparent;
-    border-radius: var(--radius); z-index: 1;
-    box-shadow: 0 0 0 var(--frame-pad) var(--frame-fill),
-                0 0 0 calc(var(--frame-pad) + 1.5px) color-mix(in srgb, var(--accent) 45%, var(--line)),
-                0 18px 40px -24px rgba(0, 0, 0, 0.35);
-  }
+  .shelf-block:hover, .section:hover { border-top-color: transparent; }
+  .shelf-block:hover::before, .section:hover::before { opacity: 1; transform: none; }
   .toc a:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, var(--line)); }
 
   /* الكتاب المختار وبطاقات الشخصيات */
@@ -527,6 +535,10 @@ button { font: inherit; color: inherit; }
 .player { view-transition-name: player; }
 ::view-transition-old(site-header.page-out), ::view-transition-new(site-header.page-in) { animation: none; }
 ::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.25s; }
+/* أدوات الاستكشاف الثقيلة (الخريطة، الأطلس، الشبكة): تلاشٍ قصير بلا انزلاق
+   فيبدو الانتقال فورياً (QuickNav يضع data-vt="quick" عند الضغط) */
+html[data-vt="quick"]::view-transition-old(.page-out) { animation: 110ms ease-out both vb-fade-out; }
+html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out both vb-fade-in; }
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
 @keyframes vb-slide-out { to { transform: translateX(120px); } }
@@ -1055,7 +1067,10 @@ html, body { overflow-x: clip; }
 .sort-options button:hover { color: var(--accent); }
 .sort-options button[aria-checked="true"] { background: var(--accent); color: var(--accent-ink); }
 .sort-options button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.sort-bar-home { margin-top: 0.4rem; }
+/* داخل سطر عنوان الرفّ: في طرفه الأيسر */
+.sort-bar-inline { margin: 0 0 0 0; margin-inline-start: auto; align-self: center; font-size: 0.9rem; }
+.shelf-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.4rem; }
+.shelf-panel-head > div { flex: 1 1 20rem; }
 @media (max-width: 560px) {
   .sort-bar { gap: 0.4rem; }
   .sort-options { width: 100%; justify-content: space-between; }
@@ -1259,7 +1274,39 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .featured:hover, .vs-invite:hover { transform: none; }
 }
+@media (max-width: 720px) { .sort-bar-inline { margin-inline: auto; margin-top: 0.5rem; } .shelf-panel-head { justify-content: center; text-align: center; } }
 
+/* اقتراح الاستماع في «بمَ تشعر اليوم؟» (MoodPicker → ListenCard) */
+.mood-listen {
+  display: flex; align-items: center; gap: 0.9rem 1.4rem; flex-wrap: wrap; text-align: start;
+  margin: 0 0 1rem; padding: 1.1rem 1.3rem;
+  background: radial-gradient(120% 160% at 90% 0%, var(--ink-deep-2, #2a221a), var(--ink-deep, #1c1712) 60%);
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 45%, transparent);
+  border-radius: var(--radius); color: #efe6d3;
+  box-shadow: 0 24px 50px -30px rgba(28, 23, 18, 0.6);
+  animation: mood-in 0.5s var(--ease) both;
+  transition: transform 0.45s var(--ease);
+}
+@media (hover: hover) and (pointer: fine) { .mood-listen:hover { transform: scale(1.01); } }
+.mood-listen-note {
+  flex: none; width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center;
+  font-size: 1.5rem; color: var(--gold, #c9a45c);
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 50%, transparent);
+  background: color-mix(in srgb, var(--gold, #c9a45c) 10%, transparent);
+}
+.mood-listen-text { flex: 1 1 14rem; min-width: 0; }
+.mood-listen .mood-card-kind { color: var(--gold, #c9a45c); }
+.mood-listen .mood-card-title { margin-top: 0.1rem; }
+.mood-listen .mood-card-title a { color: var(--gold-soft, #e8cf96); text-decoration: none; }
+.mood-listen .mood-card-title a:hover { color: #fff3d6; }
+.mood-listen .mood-card-by { color: #ddd2bd; }
+.mood-listen .mood-card-from { color: #b9ab93; font-size: 0.9rem; }
+.mood-listen .pp-player { flex: 1 1 16rem; margin: 0; }
+.mood-listen .pp-player-btn { width: 3rem; height: 3rem; background: var(--gold, #c9a45c); border-color: var(--gold, #c9a45c); color: #1c1712; }
+.mood-listen .pp-player-bar { flex: 1 1 8rem; background: rgba(255, 255, 255, 0.15); }
+.mood-listen .pp-player-bar span { background: var(--gold, #c9a45c); }
+.mood-listen .pp-player-credit { color: #b9ab93; }
+@media (prefers-reduced-motion: reduce) { .mood-listen { animation: none; } .mood-listen:hover { transform: none; } }
 /* علم الدولة بجوار أسماء الأعلام (src/components/Flag.tsx) */
 .flag {
   display: inline-block; margin-inline-start: 0.4em; font-size: 0.85em; line-height: 1;

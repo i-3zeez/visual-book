@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BookCover } from "./BookCover";
+import { WorkPlayer } from "./people/WorkPlayer";
 import { Poem } from "./Poem";
 import { MOODS, isMoodId, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
 import type { PublicSubmission } from "@/lib/submission-types";
@@ -20,7 +21,10 @@ const SLOTS: { id: MoodSlot; label: string }[] = [
   { id: "reflection", label: "خاطرة" },
   { id: "art", label: "لوحة" },
   { id: "book", label: "كتاب" },
+  { id: "music", label: "اقتراح استماع" },
 ];
+/** خانات البطاقات الأربع؛ المقطوعة تُعرض شريطاً عريضاً فوقها */
+const CARD_SLOTS = SLOTS.filter((s) => s.id !== "music");
 
 function firstLines(text: string, n: number) {
   return text.split("\n").map((l) => l.trim()).filter(Boolean).slice(0, n).join("\n");
@@ -47,6 +51,23 @@ const pickOne = <T,>(list: T[], avoid?: T) => {
   const options = list.length > 1 && avoid !== undefined ? list.filter((x) => x !== avoid) : list;
   return options.length ? options[Math.floor(Math.random() * options.length)] : undefined;
 };
+
+/** اقتراح الاستماع: شريط عريض فيه زرّ تشغيل التسجيل نفسه، والعنوان يفتح سيرة المؤلّف */
+function ListenCard({ pick }: { pick: MoodPick }) {
+  return (
+    <article className="mood-listen">
+      <span className="mood-listen-note" aria-hidden>♫</span>
+      <div className="mood-listen-text">
+        <div className="mood-card-kind">اقتراح استماع</div>
+        <h3 className="mood-card-title"><Link href={pick.href}>{pick.title}</Link></h3>
+        <div className="mood-card-by">{pick.by}{pick.from && <span className="mood-card-from"> · {pick.from}</span>}</div>
+      </div>
+      {pick.audio && (
+        <WorkPlayer sources={pick.audio.sources} title={pick.title} credit={pick.audio.credit} creditHref={pick.audio.creditHref} />
+      )}
+    </article>
+  );
+}
 
 function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
   return (
@@ -150,7 +171,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
       <div className="mood-head">
         <div className="eyebrow">المزاج الثقافي</div>
         <h2 id="mood-title">بمَ تشعر اليوم؟</h2>
-        <p>اختر شعورك، ويقترح عليك مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف.</p>
+        <p>اختر شعورك، ويقترح عليك مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف، ومقطوعة تسمعها.</p>
       </div>
       <div className="mood-options" role="group" aria-label="اختر شعورك">
         {MOODS.map((m) => (
@@ -168,8 +189,9 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
         {current && (
           <>
             <p className="mood-line"><span aria-hidden>{current.emoji}</span> {current.line}</p>
+            {picks.music && <ListenCard key={picks.music.key} pick={picks.music} />}
             <div className="mood-grid">
-              {SLOTS.map(({ id, label }) => {
+              {CARD_SLOTS.map(({ id, label }) => {
                 const p = picks[id];
                 return p
                   ? <PickCard key={`${id}-${p.key}`} pick={p} label={label} />

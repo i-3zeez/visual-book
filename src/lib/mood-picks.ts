@@ -5,6 +5,10 @@ import { artImageUrl, getAllArtworks } from "./art";
 import { DEFAULT_SHELF } from "./shelves";
 import { MOODS, isMoodId, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "./moods";
 import type { Book, Page } from "./types";
+import { getPerson, personHref } from "./people";
+import { commonsAudioSources } from "./commons-audio";
+import { commonsPage } from "./art";
+import { MOOD_MUSIC } from "./mood-music";
 
 /**
  * مجمّع اقتراحات «المزاج الثقافي» من المحتوى الثابت، يُحسب وقت البناء.
@@ -56,7 +60,7 @@ function pagePick(book: Book, id: string, page: Page, slot: MoodSlot): MoodPick 
 
 export const getMoodPools = cache(async (): Promise<MoodPools> => {
   const pools = Object.fromEntries(
-    MOODS.map((m) => [m.id, { poem: [], reflection: [], art: [], book: [] }]),
+    MOODS.map((m) => [m.id, { poem: [], reflection: [], art: [], book: [], music: [] }]),
   ) as unknown as MoodPools;
 
   const books = (await Promise.all((await getBookSlugs()).map(getBook))).filter(
@@ -92,6 +96,25 @@ export const getMoodPools = cache(async (): Promise<MoodPools> => {
       image: { src: artImageUrl(art.image, 640), alt: art.image.alt },
     };
     for (const m of moodsOf(art.moods)) pools[m].art.push(pick);
+  }
+
+  // اقتراح استماع: مقطوعات لها تسجيل حرّ في كومنز
+  for (const [mood, list] of Object.entries(MOOD_MUSIC) as [MoodId, { person: string; work: string }[]][]) {
+    for (const { person, work } of list) {
+      const p = await getPerson(person);
+      const w = p?.status === "hidden" ? undefined : p?.works.find((x) => x.title === work);
+      if (!p || !w?.audio || (!w.audio.src && !w.audio.commons)) continue;
+      pools[mood].music.push({
+        key: `music/${person}/${work}`, slot: "music", title: w.title, by: p.name,
+        from: [w.kind, w.audio.part].filter(Boolean).join(" · "),
+        excerpt: w.note, href: personHref(person),
+        audio: {
+          sources: w.audio.src ? [{ src: w.audio.src, type: "audio/mpeg" }] : commonsAudioSources(w.audio.commons!),
+          credit: [w.audio.performer, w.audio.license].filter(Boolean).join(" · ") || "ويكيميديا كومنز",
+          creditHref: w.audio.commons ? commonsPage(w.audio.commons) : undefined,
+        },
+      });
+    }
   }
   return pools;
 });

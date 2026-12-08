@@ -24,6 +24,7 @@
 .atlas-hero { text-align: center; padding: 2.6rem 0 1.6rem; }
 .atlas-kicker { color: var(--accent); letter-spacing: 0.08em; margin: 0; font-size: 0.95rem; }
 .atlas-hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); margin: 0.2rem 0 0.6rem; }
+.atlas-links { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; }
 .atlas-hero .lead { max-width: 42rem; margin: 0 auto 1.2rem; font-size: 1.15rem; line-height: 1.95; color: var(--ink-soft); }
 .atlas-credit { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 1.6rem; }
 .muted { color: var(--muted); }

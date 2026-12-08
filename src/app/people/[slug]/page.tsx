@@ -147,14 +147,16 @@ export default async function PersonPage({ params }: Props) {
                       {w.kind && <span className="pp-work-kind">{w.kind}</span>}
                       {href && <span className="pp-work-onsite">على مرقوم</span>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
-                      {w.audio && (
+                      {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (
                         <WorkPlayer
-                          sources={commonsAudioSources(w.audio.commons)}
-                          title={w.title}
-                          credit={[w.audio.part, w.audio.performer, w.audio.license].filter(Boolean).join(" · ")}
-                          creditHref={commonsPage(w.audio.commons)}
+                          key={k}
+                          sources={au.src ? [{ src: au.src, type: "audio/mpeg" }] : commonsAudioSources(au.commons!)}
+                          intro={au.intro}
+                          title={au.part ? `${w.title}: ${au.part}` : w.title}
+                          credit={[au.part, au.performer, au.license].filter(Boolean).join(" · ")}
+                          creditHref={au.commons ? commonsPage(au.commons) : undefined}
                         />
-                      )}
+                      ))}
                       {w.imslp && <a className="pp-work-score" href={w.imslp} target="_blank" rel="noopener noreferrer">المدوّنة الموسيقية في IMSLP ↗</a>}
                     </span>
                   </li>

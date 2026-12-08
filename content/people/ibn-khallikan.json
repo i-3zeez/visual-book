@@ -1,0 +1,126 @@
+{
+  "slug": "ibn-khallikan",
+  "name": "ابن خلّكان",
+  "fullName": "شمس الدين أحمد بن محمد بن خلّكان",
+  "nameLatin": "Ibn Khallikan",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "مؤرّخ",
+    "قاضٍ"
+  ],
+  "country": "IQ",
+  "countries": [
+    "SY",
+    "EG"
+  ],
+  "era": "العصر الأيوبي والمملوكي",
+  "born": {
+    "year": 1211,
+    "label": "608هـ / 1211م",
+    "place": {
+      "name": "أربيل",
+      "country": "IQ",
+      "lat": 36.19,
+      "lon": 44.01
+    }
+  },
+  "died": {
+    "year": 1282,
+    "label": "681هـ / 1282م",
+    "place": {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29
+    }
+  },
+  "summary": "قاضي قضاة دمشق، وصاحب «وفيات الأعيان» أشهر معجم تراجم في التراث العربي.",
+  "bio": {
+    "early": [
+      "وُلد في أربيل لأسرة علم، ودرس فيها ثم في حلب ودمشق على كبار العلماء."
+    ],
+    "life": [
+      "انتقل إلى القاهرة فعمل نائباً للقضاء، وبدأ هناك جمع «وفيات الأعيان وأنباء أبناء الزمان».",
+      "تولّى قضاء القضاة في دمشق سنة 1261، وأتمّ كتابه سنة 1274، وفيه تراجم أكثر من ثمانمئة علَم من الشعراء والعلماء والأمراء."
+    ],
+    "death": [
+      "توفي في دمشق سنة 1282 ودُفن في سفح قاسيون."
+    ],
+    "distinction": [
+      "الضبط: تحرير الأسماء والأنساب وتواريخ الوفاة.",
+      "الأدب: تراجم مطعّمة بالشعر والطرائف.",
+      "الإنصاف: لم يترجم إلا لمن تحقّق من سيرته."
+    ]
+  },
+  "works": [
+    {
+      "title": "وفيات الأعيان وأنباء أبناء الزمان",
+      "year": 1274,
+      "kind": "تراجم"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أربيل",
+      "country": "IQ",
+      "lat": 36.19,
+      "lon": 44.01,
+      "from": 1211,
+      "note": "مولده"
+    },
+    {
+      "name": "حلب",
+      "country": "SY",
+      "lat": 36.2,
+      "lon": 37.16,
+      "note": "الطلب"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "note": "نيابة القضاء"
+    },
+    {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "from": 1261,
+      "to": 1282,
+      "note": "قضاء القضاة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-mutanabbi",
+      "type": "wrote-about",
+      "note": "ترجم ابن خلّكان للمتنبي في «وفيات الأعيان» ترجمة مطوّلة بشعره وأخباره.",
+      "source": {
+        "name": "Wikipedia — Ibn Khallikan",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khallikan"
+      }
+    },
+    {
+      "to": "al-tabari",
+      "type": "wrote-about",
+      "note": "ترجم ابن خلّكان للطبري في «وفيات الأعيان» ووصفه بالإمام في فنون كثيرة.",
+      "source": {
+        "name": "Wikipedia — Ibn Khallikan",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khallikan"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ibn Khallikan"
+    },
+    {
+      "name": "Wikipedia — Ibn Khallikan",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Khallikan"
+    }
+  ]
+}

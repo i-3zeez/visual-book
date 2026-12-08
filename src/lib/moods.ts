@@ -18,6 +18,14 @@ export const MOODS = [
 ] as const;
 
 export type MoodId = (typeof MOODS)[number]["id"];
+
+/**
+ * شعور اليوم: يُعرض تلقائياً حين يفتح الزائر الواجهة دون أن يختار.
+ * دورة أسبوعية ثابتة (حسب يوم الأسبوع بتوقيت جهاز الزائر)، لا يتكرّر فيها شعور يومين متتاليين،
+ * وتعود كل أسبوع. المفتاح getDay(): 0 الأحد … 6 السبت.
+ */
+export const WEEKLY_MOODS = ["hope", "contemplation", "nostalgia", "sorrow", "solitude", "serenity", "contemplation"] as const satisfies readonly MoodId[];
+export const moodOfDay = (d = new Date()): MoodId => WEEKLY_MOODS[d.getDay()];
 export const MOOD_IDS = MOODS.map((m) => m.id) as readonly MoodId[];
 export const isMoodId = (v: unknown): v is MoodId => typeof v === "string" && (MOOD_IDS as readonly string[]).includes(v);
 export const getMood = (id: string) => MOODS.find((m) => m.id === id) ?? null;

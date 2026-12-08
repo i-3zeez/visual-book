@@ -527,6 +527,10 @@ button { font: inherit; color: inherit; }
 .player { view-transition-name: player; }
 ::view-transition-old(site-header.page-out), ::view-transition-new(site-header.page-in) { animation: none; }
 ::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.25s; }
+/* أدوات الاستكشاف الثقيلة (الخريطة، الأطلس، الشبكة): تلاشٍ قصير بلا انزلاق
+   فيبدو الانتقال فورياً (QuickNav يضع data-vt="quick" عند الضغط) */
+html[data-vt="quick"]::view-transition-old(.page-out) { animation: 110ms ease-out both vb-fade-out; }
+html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out both vb-fade-in; }
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
 @keyframes vb-slide-out { to { transform: translateX(120px); } }

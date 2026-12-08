@@ -874,71 +874,58 @@ html, body { overflow-x: clip; }
 .hero .hero-parent:hover { text-decoration: underline; text-underline-offset: 6px; }
 
 /* ==========================================================================
-   قائمة الأقسام الجانبية — تلتصق بجانب الصفحة وتنزل وترتفع مع التمرير
+   لوحة الساعة بجانب المكتبة: الوقت والتاريخان و«في مثل هذا اليوم» المتبدّل
    ========================================================================== */
-.with-side { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; }
+.with-side { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; }
 .side-main { min-width: 0; }
-.side-nav {
+.day-panel {
   position: sticky; top: calc(var(--header-h) + 1.25rem);
-  max-height: calc(100dvh - var(--header-h) - 2.5rem); overflow-y: auto; scrollbar-width: thin;
-  padding: 1.1rem 0.8rem 1.2rem; border-radius: var(--radius);
+  display: grid; gap: 1rem; padding: 1.3rem 1.1rem 1.2rem; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--line);
+  border-top: 3px solid var(--gold, var(--accent));
   box-shadow: 0 18px 40px -30px rgba(17, 24, 39, 0.45);
 }
-.side-nav-title {
-  font-family: var(--font-display); color: var(--accent); font-size: 1.25rem;
-  padding: 0 0.6rem 0.6rem; margin-bottom: 0.4rem; border-bottom: 1px solid var(--line);
-}
-.side-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
-.side-nav ul ul { margin: 0.15rem 0 0.35rem; padding-inline-start: 0.9rem; border-inline-start: 1px dashed var(--line); margin-inline-start: 0.9rem; }
-.side-nav ul ul .side-link { font-size: 0.95rem; min-height: 36px; }
-.side-nav .side-link {
-  width: 100%; font: inherit; text-align: start; border: 0; background: none; cursor: pointer;
-  position: relative; display: flex; align-items: center; gap: 0.6rem; min-height: 42px;
-  padding: 0.35rem 0.75rem; border-radius: var(--radius-sm); color: var(--ink-soft); font-size: 1.05rem;
-  transition: background 0.25s, color 0.25s, padding 0.3s var(--ease);
-}
-/* نجمة مَرقوم الصغيرة قبل كل قسم */
-.side-nav .side-link::before {
-  content: ""; flex: none; width: 9px; height: 9px; background: currentColor; opacity: 0.35;
-  clip-path: polygon(50% 0, 64% 21%, 85% 15%, 79% 36%, 100% 50%, 79% 64%, 85% 85%, 64% 79%, 50% 100%, 36% 79%, 15% 85%, 21% 64%, 0 50%, 21% 36%, 15% 15%, 36% 21%);
-  transition: transform 0.5s var(--ease), opacity 0.25s;
-}
-.side-nav .side-link[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
-.side-nav .side-link[aria-current="page"]::before { opacity: 1; }
-@media (hover: hover) and (pointer: fine) {
-  .side-nav .side-link:not([aria-current="page"]):hover { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); padding-inline-start: 1.05rem; }
-  .side-nav .side-link:hover::before { opacity: 1; transform: rotate(45deg); }
-}
+.day-panel-loading { min-height: 22rem; }
+.dp-clock { text-align: center; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
+.dp-time { display: inline-flex; align-items: baseline; gap: 0.35rem; font-family: var(--font-display); color: var(--ink); line-height: 1; }
+.dp-hm { font-size: clamp(2.4rem, 4vw, 3rem); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.dp-sec { font-size: 1rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.4em; }
+.dp-period { font-size: 1.35rem; color: var(--gold, var(--accent)); }
+.dp-weekday { margin-top: 0.45rem; font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
+.dp-dates { margin: 0; display: grid; gap: 0.55rem; }
+.dp-dates > div { display: grid; gap: 0.1rem; }
+.dp-dates dt { font-size: 0.82rem; color: var(--muted); }
+.dp-dates dd { margin: 0; font-size: 1.05rem; color: var(--ink); }
+.dp-otd { display: grid; gap: 0.6rem; padding-top: 0.9rem; border-top: 1px solid var(--line); }
+.dp-otd-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--accent); }
+.dp-otd-title span { color: var(--gold, var(--accent)); font-size: 0.8em; }
+.dp-event { min-height: 9.5rem; animation: dp-in 0.7s var(--ease) both; }
+@keyframes dp-in { from { opacity: 0; transform: translateY(8px); filter: blur(2px); } }
+.dp-event-meta { display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 0.3rem; }
+.dp-event-year { font-family: var(--font-display); font-size: 1.35rem; color: var(--gold, var(--accent)); }
+.dp-event-kind { font-size: 0.82rem; color: var(--muted); }
+.dp-event-text { margin: 0; line-height: 1.85; color: var(--ink-soft); font-size: 0.98rem; }
+.dp-event-text a, .dp-event-text strong { color: var(--ink); font-weight: 700; }
+.dp-event-empty { margin: 0; color: var(--muted); }
+.dp-dots { height: 2px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.dp-dots span { display: block; height: 100%; background: var(--gold, var(--accent)); transition: width 0.6s var(--ease); }
+.dp-all { justify-self: stretch; text-align: center; font-size: 0.95rem; }
 
-/* الشاشات الضيّقة: القائمة تصير شريطاً أفقياً ملتصقاً أسفل الترويسة */
+/* الشاشات الضيّقة: اللوحة فوق المحتوى بعرض كامل، غير ملتصقة */
 @media (max-width: 900px) {
   .with-side { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .side-nav {
-    top: var(--header-h); z-index: 20; max-height: none; overflow: visible;
-    margin-inline: -1.25rem; padding: 0.55rem 1.25rem; border-radius: 0; border-inline: 0;
-    background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(10px); box-shadow: none;
-    display: flex; gap: 0.4rem; overflow-x: auto; scrollbar-width: none;
-  }
-  .side-nav::-webkit-scrollbar { display: none; }
-  .side-nav-title { display: none; }
-  .side-nav ul, .side-nav li { display: contents; }
-  .side-nav ul ul { display: none; }
-  .side-nav .side-link { flex: none; width: auto; min-height: 38px; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; font-size: 0.98rem; }
-  .side-nav .side-link::before { display: none; }
+  .day-panel { position: static; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+  .day-panel-loading { min-height: 14rem; }
+  .dp-clock { border-bottom: 0; padding-bottom: 0; }
+  .dp-otd { grid-column: 1 / -1; }
+  .dp-event { min-height: 7.5rem; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .side-nav .side-link, .side-nav .side-link::before { transition: none; }
+@media (max-width: 480px) {
+  .day-panel { grid-template-columns: minmax(0, 1fr); }
+  .dp-clock { padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
+  .dp-dates { text-align: center; }
 }
-
-/* الرفوف الفرعية في القائمة الجانبية: مطويّة، وتتمدّد بنعومة عند فتح رفّها */
-.side-subs { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.45s var(--ease), opacity 0.35s var(--ease); }
-.side-subs > ul { overflow: hidden; min-height: 0; }
-.side-group[data-open] > .side-subs { grid-template-rows: 1fr; opacity: 1; }
-.side-chev { width: 15px; height: 15px; margin-inline-start: auto; opacity: 0.55; transition: transform 0.4s var(--ease), opacity 0.25s; }
-.side-group[data-open] > .side-link .side-chev { transform: rotate(180deg); opacity: 0.9; }
-@media (max-width: 900px) { .side-subs, .side-chev { display: none; } }
-@media (prefers-reduced-motion: reduce) { .side-subs, .side-chev { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .dp-event { animation: none; } .dp-dots span { transition: none; } }
 
 /* صفحة الرفّ الرئيسي: معاينتان متتاليتان طولياً، واحدة لكل رفّ فرعي */
 .subshelf-panels { display: grid; gap: 1.8rem; padding-bottom: 3rem; }
@@ -962,13 +949,6 @@ html, body { overflow-x: clip; }
 
 .footer-brand .footer-owner { margin-top: 0.25rem; font-size: 0.92rem; color: var(--accent); }
 
-/* تبديل المحتوى في مكانه عند اختيار رفّ من القائمة الجانبية */
-.side-swap { animation: side-swap-in 0.45s var(--ease) both; }
-@keyframes side-swap-in { from { opacity: 0; transform: translateY(10px); } }
-.shelf-panel-head { margin: 0 0 1.4rem; }
-.shelf-panel-head h2 { margin: 0 0 0.3rem; font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 4vw, 2.6rem); color: var(--ink); }
-.shelf-panel-head p { margin: 0; color: var(--muted); line-height: 1.9; }
-@media (prefers-reduced-motion: reduce) { .side-swap { animation: none; } }
 
 /* مسافة تحت الغلاف تتّسع لشريطة العلامة فلا تغطّي العنوان */
 .book-card { gap: 2rem; }
@@ -1069,8 +1049,6 @@ html, body { overflow-x: clip; }
 .sort-options button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* داخل سطر عنوان الرفّ: في طرفه الأيسر */
 .sort-bar-inline { margin: 0 0 0 0; margin-inline-start: auto; align-self: center; font-size: 0.9rem; }
-.shelf-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.4rem; }
-.shelf-panel-head > div { flex: 1 1 20rem; }
 @media (max-width: 560px) {
   .sort-bar { gap: 0.4rem; }
   .sort-options { width: 100%; justify-content: space-between; }
@@ -1094,7 +1072,7 @@ html, body { overflow-x: clip; }
 }
 /* على الأسطح الفاتحة يختفي الكريمي، فيصير الشعاع ذهبياً صريحاً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
@@ -1103,7 +1081,7 @@ html, body { overflow-x: clip; }
   --shine-lo: rgba(43, 68, 112, 0.12);
 }
 [data-theme="dark"] :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
@@ -1119,14 +1097,14 @@ html, body { overflow-x: clip; }
 
 /* المضيفون: ::after للأزرار والبطاقات والألواح، و ::before للأغلفة (::after فيها كعب الكتاب) */
 :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .subshelf-head a.more, .featured, .vs-invite
 ) { position: relative; isolation: isolate; }
 
 .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
-.side-nav .side-link::after, .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
+.site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
 .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
 .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
 .player .rate::after, .player .play::after, .pp-player-btn::after, .cmap-zoom button::after, .segmented button::after, .subshelf-head a.more::after,
@@ -1143,7 +1121,7 @@ html, body { overflow-x: clip; }
 .subshelf-panel::after, .featured::after, .vs-invite::after { --shine-dur: 1.8s; opacity: 0.7; }
 
 /* التشغيل: التمرير بالفأرة أو التركيز بلوحة المفاتيح */
-:is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+:is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
     .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
     .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .subshelf-head a.more):focus-visible::after,
 .art-nav a:focus-visible .art-nav-name::after,
@@ -1152,7 +1130,7 @@ html, body { overflow-x: clip; }
   background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease);
 }
 @media (hover: hover) and (pointer: fine) {
-  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a,
       .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
       .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
       .segmented button, .subshelf-head a.more, .featured, .vs-invite):hover::after,
@@ -1164,7 +1142,7 @@ html, body { overflow-x: clip; }
 }
 /* الجوال: لمعة قصيرة لحظة اللمس */
 @media (hover: none) {
-  :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .side-nav .side-link,
+  :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
       .nav-sheet-item, .nav-sheet-subs a, .toc a, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
       .segmented button, .subshelf-head a.more):active::after,
   .art-card:active .art-frame::after, .book-card:active .book-cover::before {
@@ -1173,7 +1151,7 @@ html, body { overflow-x: clip; }
 }
 @media (prefers-reduced-motion: reduce) {
   .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
-  .side-nav .side-link::after, .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
+  .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
   .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
   .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
   .player .rate::after, .player .play::after, .pp-player-btn::after, .cmap-zoom button::after, .segmented button::after, .subshelf-head a.more::after,
@@ -1274,7 +1252,7 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   .featured:hover, .vs-invite:hover { transform: none; }
 }
-@media (max-width: 720px) { .sort-bar-inline { margin-inline: auto; margin-top: 0.5rem; } .shelf-panel-head { justify-content: center; text-align: center; } }
+@media (max-width: 720px) { .sort-bar-inline { margin-inline: auto; margin-top: 0.5rem; } }
 
 /* اقتراح الاستماع في «بمَ تشعر اليوم؟» (MoodPicker → ListenCard) */
 .mood-listen {

@@ -87,3 +87,8 @@
 .acc-code { font-size: 1.8rem !important; letter-spacing: 0.4em; text-align: center; }
 .acc-form textarea { min-height: 5rem; }
 .acc-terms { margin-top: 1.2rem; } .acc-terms a { color: var(--gold, var(--accent)); text-underline-offset: 4px; }
+
+/* «انضمّ إلى مَرقوم» و«حسابي»: كحلي صافٍ في الفاتح والبنّي، بلا لمعان */
+:is([data-theme="light"], [data-theme="sepia"]) .acc-card h1 {
+  color: var(--accent); -webkit-text-fill-color: currentColor; background: none; text-shadow: none; filter: none; animation: none;
+}

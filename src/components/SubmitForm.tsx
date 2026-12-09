@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { accessToken, useMe } from "@/lib/auth";
+import { accessToken, requireMember, useMe } from "@/lib/auth";
 import { LIMITS, type SubmissionKind } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 import { Poem } from "./Poem";
@@ -85,6 +85,9 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
   const [error, setError] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const me = useMe();
+  // النشر للأعضاء فقط: الزائر يُحوَّل لصفحة الدخول ثم يرجع هنا
+  const [member, setMember] = useState(false);
+  useEffect(() => { setMember(requireMember()); }, []);
 
   useEffect(() => () => { if (img) URL.revokeObjectURL(img.url); }, [img]);
 
@@ -153,6 +156,8 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       </div>
     );
   }
+
+  if (!member) return <p className="acc-muted" style={{ textAlign: "center" }} aria-live="polite">لحظات…</p>;
 
   return (
     <form className="vs-form" onSubmit={onSubmit} noValidate={false}>

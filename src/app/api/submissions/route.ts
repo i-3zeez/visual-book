@@ -58,7 +58,9 @@ export async function POST(req: NextRequest) {
     name: clean(form.get("name"), LIMITS.name) || ANONYMOUS,
     title: clean(form.get("title"), LIMITS.title),
   };
+  // النشر للأعضاء فقط (حين تكون الحسابات مفعّلة)
   const user = await userFromRequest(req.headers);
+  if (process.env.NEXT_PUBLIC_SUPABASE_URL && !user) return fail("سجّل دخولك أولاً لتنشر عملك.", 401);
   if (user) base.userId = user.id;
   const moods = cleanMoods(form.getAll("moods"));
   if (moods.length) base.moods = moods;

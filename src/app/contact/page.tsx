@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { PolicyNav, PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -24,8 +25,9 @@ export default function ContactPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
-        <article className="owner-letter">
+      <main className="container about-layout">
+        <PolicyNav current="/contact" />
+        <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>تواصل معنا</h1>
             <div className="ornament" aria-hidden>✦</div>
@@ -43,9 +45,7 @@ export default function ContactPage() {
             <p>نسعى إلى الاطّلاع على رسائلكم والتجاوب معها في أقرب وقتٍ ممكن.</p>
             <p className="owner-welcome">معًا، نمنح الثقافة حياةً أخرى.</p>
           </div>
-          <footer className="owner-sign">
-            <p className="owner-name">إدارة منصّة مَرقوم</p>
-          </footer>
+          <PolicySign />
         </article>
       </main>
       <SiteFooter />

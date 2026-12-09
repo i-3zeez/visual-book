@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { PolicyNav, PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -31,14 +32,14 @@ export default function TermsPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
-        <article className="owner-letter">
+      <main className="container about-layout">
+        <PolicyNav current="/terms" />
+        <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>شروط الاستخدام</h1>
             <div className="ornament" aria-hidden>✦</div>
           </header>
           <div className="owner-body">
-            <p className="owner-pull">أهلًا بكم في منصّة مَرقوم، الفضاء الثقافي الذي يجمع الأدب والفنون والمَعرفة الإنسانيّة.</p>
             <p>تُنظّم هذه الشروط العلاقة بين المنصّة ومُستخدميها، ويُعدّ استخدام الخدمات بعد الاطّلاع عليها وقبولها موافقةً على الالتزام بأحكامها.</p>
 
             <h2 className="vision-h">الاستخدام المشروع</h2>
@@ -60,6 +61,7 @@ export default function TermsPage() {
               </section>
             ))}
           </div>
+          <PolicySign />
         </article>
       </main>
       <SiteFooter />

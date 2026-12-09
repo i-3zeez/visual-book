@@ -16,6 +16,7 @@ import { getIssues, issueHref } from "@/lib/magazine";
 import { MagazineCover } from "@/components/MagazineCover";
 import { ShelfSortBar } from "@/components/ShelfSort";
 import { MoodPicker } from "@/components/MoodPicker";
+import { DailyDua } from "@/components/DailyDua";
 import { getMoodPools } from "@/lib/mood-picks";
 
 export default async function LibraryPage() {
@@ -36,6 +37,8 @@ export default async function LibraryPage() {
           <p className="home-lead">منصّة ثقافيّة تجمع كنوز الأدب والفنون والموسيقى،<br />وتفتح آفاقًا لاكتشاف الحضارات والإبداع الإنساني عبرَ العصور في تجربةٍ رقميّة مُتَفَرِّدة.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+
+        <DailyDua />
 
         <LiveFilter global placeholder="ابحث عن أي شيء" label="ابحث في كل مَرقوم" />
 

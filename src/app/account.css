@@ -86,3 +86,4 @@
 .fav-btn[aria-pressed="true"] svg { fill: currentColor; }
 .acc-code { font-size: 1.8rem !important; letter-spacing: 0.4em; text-align: center; }
 .acc-form textarea { min-height: 5rem; }
+.acc-terms { margin-top: 1.2rem; } .acc-terms a { color: var(--gold, var(--accent)); text-underline-offset: 4px; }

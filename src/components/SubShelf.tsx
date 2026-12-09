@@ -7,6 +7,17 @@ import { arabicNumber } from "@/lib/text";
 import { ShelfGrid } from "./Shelf";
 import { ArtGallery } from "./Art";
 import { VisitorWall } from "./VisitorWall";
+import { PersonCard } from "./people/PersonCard";
+import { getAllPeople } from "@/lib/people";
+import { toCard } from "@/lib/people-view";
+import { isArabPerson } from "@/lib/digits";
+
+/** شعراء العربية المحدثون (من وُلد منذ 1850) مرتّبين بالمولد: يظهرون في رفّ الشعر ببطاقاتهم */
+async function modernPoets() {
+  return (await getAllPeople("poetry"))
+    .filter((p) => p.status !== "hidden" && isArabPerson(p) && (p.born?.year ?? 0) >= 1850)
+    .sort((a, b) => (a.born?.year ?? 0) - (b.born?.year ?? 0));
+}
 
 /** أزرار الرفّين الفرعيّين تحت عنوان صفحة الرفّ */
 export function SubShelfNav({ shelf, current }: { shelf: ShelfDef; current?: string }) {
@@ -27,6 +38,14 @@ export async function SubShelfContent({ shelf, sub, preview }: { shelf: ShelfDef
   if (sub.source === "visitors") {
     return <VisitorWall kind={sub.visitorKind!} limit={preview ? 4 : undefined} compact={preview} />;
   }
+  if (sub.source === "poets") {
+    const poets = await modernPoets();
+    return (
+      <div className="pp-grid" aria-label={sub.name}>
+        {(preview ? poets.slice(-6).reverse() : poets).map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}
+      </div>
+    );
+  }
   if (sub.source === "artworks") {
     const artworks = await getAllArtworks();
     return <ArtGallery artworks={artworks} label={sub.name} limit={preview ? 6 : undefined} />;
@@ -40,6 +59,7 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
   const counts = await Promise.all(
     (shelf.subs ?? []).map(async (sub) =>
       sub.source === "artworks" ? (await getAllArtworks()).length
+        : sub.source === "poets" ? (await modernPoets()).length
         : sub.source === "books" ? (await getAllBooks()).filter((b) => b.shelf === shelf.id).length
         : null),
   );

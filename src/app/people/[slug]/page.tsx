@@ -189,6 +189,7 @@ export default async function PersonPage({ params }: Props) {
                 );
               })}
             </ol>
+            {p.rightsNote && <p className="pp-rights-note">{p.rightsNote}</p>}
           </section>
 
           {!!p.journeys?.length && (

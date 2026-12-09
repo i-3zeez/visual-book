@@ -194,6 +194,8 @@ export interface Person {
   /** أحداث أخرى بتاريخ (صدور كتاب، عرض أول...) لـ«في مثل هذا اليوم» والأطلس الزمني */
   events?: { date: string; title: string; kind?: "publication" | "premiere" | "exhibition" | "other" }[];
   sources: Source[];
+  /** ملاحظة الحقوق: لماذا نعرض مقتطفات لا النص كاملاً (لمن أعماله محفوظة الحقوق) — تظهر تحت قائمة أعماله */
+  rightsNote?: string;
   /** hidden: لا يظهر في القوائم */
   status?: "published" | "hidden";
 }

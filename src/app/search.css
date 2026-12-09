@@ -168,7 +168,7 @@
 .search-scope::after, .search-hit::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+      transparent 34%, var(--shine-lo) 44%, var(--shine-hi) 50%, var(--shine-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
 }
 .search-hit[data-active]::after,
@@ -219,7 +219,7 @@
 .live-filter::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, var(--shine-ui-lo) 46%, var(--shine-ui-hi) 50%, var(--shine-ui-lo) 54%, transparent 59%)
+      transparent 34%, var(--shine-ui-lo) 44%, var(--shine-ui-hi) 50%, var(--shine-ui-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
 }
 .live-filter:focus-within::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }

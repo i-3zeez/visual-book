@@ -7,9 +7,10 @@
  *  - "books": أعمال content/books التي shelf فيها يساوي معرّف الرفّ الأب
  *  - "artworks": لوحات content/art
  *  - "visitors": مشاركات الزوّار المعتمدة من النوع visitorKind
+ *  - "poets": بطاقات شعراء العربية المحدثين من content/people (أعمالهم محفوظة الحقوق غالباً: سيرة ودواوين ومقتطفات)
  */
 
-export type SubShelfSource = "books" | "artworks" | "visitors";
+export type SubShelfSource = "books" | "artworks" | "visitors" | "poets";
 
 export interface SubShelf {
   id: string;
@@ -34,6 +35,7 @@ export const SHELVES = [
     description: "روائع الشعر العربي بنصّها الكامل، وقصائد يكتبها مبدعو مَرقوم.",
     subs: [
       { id: "classics", name: "روائع الشعر العربي", source: "books", description: "المعلّقات وعيون الشعر العربي القديم، بنصّها الكامل مضبوطاً بالشكل." },
+      { id: "modern", name: "شعراء العربية المحدثون", source: "poets", description: "بطاقات شعراء العصر الحديث: سيرهم وعناوين دواوينهم ومقتطفات قصيرة من أشعارهم، فقصائدهم ما زالت محفوظة الحقوق." },
       { id: "creators", name: "أشعار المُبدعين", source: "visitors", visitorKind: "poem", description: "قصائد كتبها زوّار مَرقوم: فصيحاً وتفعيلةً ونبطياً، تُنشر بعد مراجعتها." },
     ],
   },

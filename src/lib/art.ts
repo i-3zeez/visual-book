@@ -13,7 +13,7 @@ export interface Artwork {
   title: string;
   originalTitle?: string;
   /** person: الاسم المختصر لصفحة الرسّام في موسوعة الأعلام (content/people/<slug>.json) إن وُجدت */
-  artist: { name: string; nameLatin?: string; dates?: string; origin?: string; person?: string };
+  artist: { name: string; nameLatin?: string; dates?: string; origin?: string; person?: string; /** "female" للرسّامات: «الرسّامة»، «حياتها» */ gender?: "female" };
   /** تاريخ الرسم للعرض */
   date: string;
   /** سنة تقريبية للترتيب الزمني */

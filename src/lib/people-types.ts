@@ -144,6 +144,8 @@ export interface Person {
   /** معرّف ويكي بيانات (Q...) */
   wikidata?: string;
   fields: PersonField[];
+  /** "female" للنساء: تُؤنَّث بها عناوين السيرة وتسميات العلاقات («قصة حياتها»). الافتراضي مذكّر */
+  gender?: "female";
   /** أدواره بالعربية: شاعر، روائي، مؤلّف موسيقي، فيلسوف... */
   roles: string[];
   /** دولة النسبة الأساسية (ISO alpha-2 للدولة الحديثة)؛ للخريطة الثقافية */
@@ -237,10 +239,30 @@ const LABELS: Record<RelationType, [out: string, inn: string]> = {
   family: ["قرابة", "قرابة"],
 };
 
-/** نصّ العلاقة من جهة صاحب الصفحة */
-export function relationLabel(type: RelationType, outgoing: boolean) {
-  return LABELS[type][outgoing ? 0 : 1];
+/** صيغ المؤنّث حين تكون صاحبة الصفحة امرأة */
+const LABELS_F: Record<RelationType, [out: string, inn: string]> = {
+  influenced: ["أثّرت في", "تأثّرت بـ"],
+  taught: ["أستاذة", "تلميذة"],
+  patron: ["راعية لـ", "في رعاية"],
+  inspired: ["ألهمت", "استلهمت من"],
+  translated: ["ترجمت لـ", "ترجمها"],
+  "wrote-about": ["كتبت عن", "كتب عنها"],
+  friend: ["صديقة", "صديقة"],
+  rival: ["خصومة", "خصومة"],
+  collaborated: ["تعاون", "تعاون"],
+  met: ["تواصلت مع", "تواصلت مع"],
+  family: ["قرابة", "قرابة"],
+};
+
+/** نصّ العلاقة من جهة صاحب الصفحة (female: صاحبة الصفحة امرأة) */
+export function relationLabel(type: RelationType, outgoing: boolean, female = false) {
+  return (female ? LABELS_F : LABELS)[type][outgoing ? 0 : 1];
 }
+
+export const isFemale = (p?: { gender?: string } | null) => p?.gender === "female";
+
+/** يختار صيغة المذكّر أو المؤنّث حسب جنس العلَم: g(p)("حياته", "حياتها") */
+export const g = (p?: { gender?: string } | null) => (m: string, f: string) => (isFemale(p) ? f : m);
 
 export const personHref = (slug: string) => `/people/${slug}`;
 export const schoolHref = (slug: string) => `/schools/${slug}`;

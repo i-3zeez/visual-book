@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Flag } from "./Flag";
 import { DayWeather } from "./DayWeather";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { type DayItem, type DayKey, MONTHS, TYPE_VERBS } from "@/lib/on-this-day-types";
+import { type DayItem, type DayKey, MONTHS, typeVerb } from "@/lib/on-this-day-types";
 
 /**
  * لوحة الساعة بجانب المكتبة (بدل القائمة الجانبية القديمة):
@@ -169,7 +169,7 @@ export function DayPanel() {
           <div key={`${day}-${idx}`} className="dp-event">
             <div className="dp-event-meta">
               <span className="dp-event-year">{yearText}</span>
-              <span className="dp-event-kind">{TYPE_VERBS[it.type]}</span>
+              <span className="dp-event-kind">{typeVerb(it)}</span>
             </div>
             <p className="dp-event-text">
               {it.type === "birth" || it.type === "death" ? (

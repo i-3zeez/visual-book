@@ -192,6 +192,10 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
     for (const c of p.countries ?? []) if (!ISO2.test(c)) errors.push(where(`رمز دولة غير صحيح في countries: ${c}`));
     if (!p.fields?.length || p.fields.some((f) => !FIELDS.includes(f))) errors.push(where(`fields يجب أن تكون من: ${FIELDS.join("، ")}`));
     if (!p.roles?.length) errors.push(where("roles مفقودة"));
+    if (p.gender !== undefined && p.gender !== "female") errors.push(where(`gender إمّا "female" أو يُحذف (${p.gender})`));
+    // صفة مؤنّثة بلا gender: عناوين السيرة ستُكتب بالمذكّر («قصة حياته»)
+    if (!p.gender && (p.roles ?? []).some((r) => /ة$/.test(r.split(" ")[0]) && !["راوية", "علّامة", "رحّالة"].includes(r.split(" ")[0])))
+      warnings.push(where(`الأدوار مؤنّثة (${p.roles.join("، ")}): أضف "gender": "female"`));
     if (!p.born && !p.died) errors.push(where("يلزم تاريخ الميلاد أو الوفاة على الأقل"));
     checkDate(where, p.born, "الميلاد");
     checkDate(where, p.died, "الوفاة");

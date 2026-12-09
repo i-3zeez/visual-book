@@ -12,6 +12,8 @@ export type OtdField = "literature" | "thought" | "art" | "music";
 export interface OtdPerson {
   name: string;
   role: OtdRole;
+  /** "female" للنساء: تُؤنَّث صفتها وفعلها («شاعرة»، «وُلدت») */
+  gender?: "female";
   field: OtdField;
   /** تعريف قصير بالعلَم يظهر تحت اسمه */
   note: string;
@@ -41,7 +43,7 @@ export interface DayItem {
   year: number;
   type: DayItemType;
   field?: OtdField;
-  person?: { slug: string; name: string; role?: string; href?: string; country?: string };
+  person?: { slug: string; name: string; role?: string; href?: string; country?: string; female?: boolean };
   text: string;
 }
 
@@ -60,6 +62,20 @@ export const ROLE_LABELS: Record<OtdRole, string> = {
   filmmaker: "مخرج",
   composer: "مؤلّف موسيقي",
   musician: "موسيقي",
+};
+
+export const ROLE_LABELS_F: Record<OtdRole, string> = {
+  writer: "أديبة",
+  poet: "شاعرة",
+  playwright: "كاتبة مسرحية",
+  philosopher: "مفكّرة",
+  scientist: "عالِمة",
+  painter: "رسّامة",
+  sculptor: "نحّاتة",
+  architect: "معمارية",
+  filmmaker: "مخرجة",
+  composer: "مؤلّفة موسيقية",
+  musician: "موسيقية",
 };
 
 export const FIELD_LABELS: Record<OtdField, string> = {
@@ -89,6 +105,13 @@ export const TYPE_VERBS: Record<DayItemType, string> = {
   event: "حدث ثقافي",
   history: "حدث تاريخي",
 };
+
+/** فعل الميلاد والرحيل للمؤنّث */
+export const TYPE_VERBS_F: Partial<Record<DayItemType, string>> = { birth: "وُلدت", death: "رحلت" };
+
+/** فعل الذكرى بحسب صاحبها */
+export const typeVerb = (it: Pick<DayItem, "type" | "person">) =>
+  (it.person?.female && TYPE_VERBS_F[it.type]) || TYPE_VERBS[it.type];
 
 export const MONTHS = [
   "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",

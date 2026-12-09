@@ -10,6 +10,8 @@ export interface NetNode {
   id: string; name: string; country?: string; field: PersonField; span: string;
   /** التخصّص: أول صفتين من roles */
   roles: string[]; x: number; y: number;
+  /** امرأة: تُؤنَّث تسميات علاقاتها وزرّ سيرتها */
+  female?: boolean;
   /** عدد العلاقات */
   deg: number;
   /** أصغر تكبير يظهر عنده الاسم دون تداخل (انظر labelZooms) */
@@ -257,7 +259,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
                   const other = byId.get(out ? e.to : e.from)!;
                   return (
                     <li key={i}>
-                      <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out)}</span>{" "}
+                      <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out, selNode.female)}</span>{" "}
                       <button type="button" className="nw-link" onClick={() => select(other.id)}>{other.name}</button><Flag code={other.country} />
                       {other.roles[0] && <span className="nw-role">{other.roles[0]}</span>}
                       <p>{e.note}</p>
@@ -266,7 +268,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
                   );
                 })}
               </ul>
-              <Link href={personHref(selNode.id)} className="btn btn-primary">سيرته في المتحف ←</Link>
+              <Link href={personHref(selNode.id)} className="btn btn-primary">{selNode.female ? "سيرتها" : "سيرته"} في المتحف ←</Link>
             </>
           ) : (
             <p className="nw-hint">اضغط على أي اسم لترى علاقاته موثّقة بمصادرها، ومرّر عليه لتضيء شبكته.</p>

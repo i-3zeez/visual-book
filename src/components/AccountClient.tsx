@@ -140,7 +140,7 @@ function SignIn() {
     <section className="acc-card acc-signin">
       <div className="vs-star" aria-hidden>✦</div>
       <h1>ادخل إلى مَرقوم</h1>
-      <p className="acc-muted">بحسابك تُحفظ مفضّلتك وموضع قراءتك على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك.</p>
+      <p className="acc-muted">بحسابك يُحفظ تقدّمك في الكتب والقصائد والموسيقى من حيث توقّفت، ومفضّلتك، على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك. بلا حساب يبدأ كل شيء من أوله في كل زيارة.</p>
 
       {sentTo ? (
         <form className="acc-form" onSubmit={verifyCode} noValidate>
@@ -369,7 +369,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
       <section className="acc-card" aria-labelledby="acc-read">
         <h2 id="acc-read">أقرأ الآن</h2>
         {reading === null ? <p className="acc-muted">…</p> : readingBooks.length === 0 ? (
-          <p className="acc-muted">ابدأ أيّ كتاب وسيُحفظ موضعك هنا وعلى كل أجهزتك.</p>
+          <p className="acc-muted">ابدأ أيّ كتاب أو قصيدة وسيُحفظ موضعك هنا وعلى كل أجهزتك.</p>
         ) : (
           <ul className="acc-books">
             {readingBooks.map(({ book: b, p }) => {

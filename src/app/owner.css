@@ -167,10 +167,18 @@
   filter: none; animation: none; text-shadow: none;
 }
 .policy-page .owner-body .vision-h { color: var(--ink); }
-:is([data-theme="light"], [data-theme="sepia"]) .policy-page .owner-body p:first-child::first-letter { color: var(--accent); }
+.policy-page .owner-body p:first-child::first-letter { color: inherit; font-size: inherit; }
 .policy-page .owner-sign { text-align: left; }
 .policy-page .owner-sign + .report-cta { margin-top: 1.6rem; }
 .owner-body .policy-end {
   color: var(--ink); margin-top: 2.2rem; padding-top: 1.6rem;
   border-top: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
 }
+
+/* الفهرس الجانبي: تظليل خفيف عند المرور كقائمة «استكشف»، بلا لمعة ولا توهّج */
+.about-spy a::after { display: none !important; }
+.about-spy a:hover { box-shadow: none !important; transform: none; }
+.about-spy a:not([data-active]):hover, .about-spy a:not([data-active]):focus-visible {
+  background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--spy);
+}
+@media (min-width: 1101px) { .about-spy a { border-radius: 0 var(--radius-sm) var(--radius-sm) 0; } }

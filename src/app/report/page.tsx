@@ -36,7 +36,7 @@ const MAIL_BODY = [
   "سَبَب الإبلاغ: ",
   "الرجاء إرفاق المستندات أو المصادر المؤيّدة للبلاغ (إن وُجِدَت) فهذا سيُساعد كثيراً في آليّة الإبلاغ",
 ].join("\n\n");
-const MAILTO = `mailto:info@marqom.net?subject=${encodeURIComponent("بلاغ عن محتوى")}&body=${encodeURIComponent(MAIL_BODY)}`;
+const MAILTO = `mailto:report@marqom.net?subject=${encodeURIComponent("بلاغ عن محتوى")}&body=${encodeURIComponent(MAIL_BODY)}`;
 
 export default function ReportPage() {
   return (

@@ -39,7 +39,7 @@ export default function ContactPage() {
               {TOPICS.map((t) => <li key={t}>{t}</li>)}
             </ul>
             <p className="contact-mail">
-              عبر الإيميل: <a href="mailto:info@marqom.net" dir="ltr">info@Marqom.net</a>
+              عبر الإيميل: <a href="mailto:info@marqom.net" dir="ltr">info@marqom.net</a>
             </p>
             <p>نسعى إلى الاطّلاع على رسائلكم والتجاوب معها في أقرب وقتٍ ممكن.</p>
           </div>

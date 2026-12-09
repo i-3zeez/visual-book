@@ -90,7 +90,7 @@
   .about-spy a[data-active] { border-color: var(--spy); }
 }
 .about-section { scroll-margin-top: calc(var(--header-h) + 4rem); }
-.about-section + .about-section {
+.about-section + .about-section, .about-intro + .about-section {
   margin-top: 2.2rem; padding-top: 2rem; border-top: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
 }
 .about-section h2 {

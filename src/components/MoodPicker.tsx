@@ -176,7 +176,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
       <div className="mood-head">
         <div className="eyebrow">المزاج الثقافي</div>
         <h2 id="mood-title">بمَ تشعر اليوم؟</h2>
-        <p>اختر شعورك، ويقترح عليك مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف، ومقطوعة تسمعها.</p>
+        <p>شعورك اليوم، يصاحبك به مَرقوم .. فقط قم بتسميته، وستأتيكَ المُقتَرَحات بناءً عليه</p>
       </div>
       <div className="mood-options" role="group" aria-label="اختر شعورك">
         {MOODS.map((m) => (

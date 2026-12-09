@@ -222,9 +222,10 @@
       transparent 34%, var(--shine-ui-lo) 44%, var(--shine-ui-hi) 50%, var(--shine-ui-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
 }
-.live-filter:focus-within::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }
+/* لمعة زجاجية بيضاء هادئة: أبطأ من باقي العناصر لأن الخانة عريضة */
+.live-filter:focus-within::after { background-position: 100% 0; transition: background-position 3s var(--shine-ease, ease); }
 @media (hover: hover) and (pointer: fine) {
-  .live-filter:hover::after { background-position: 100% 0; transition: background-position 1.25s var(--shine-ease, ease); }
+  .live-filter:hover::after { background-position: 100% 0; transition: background-position 3s var(--shine-ease, ease); }
 }
 .live-filter-icon { width: 22px; height: 22px; flex: none; color: var(--gold); }
 .live-filter .search-input-wrap input,
@@ -237,6 +238,21 @@
   animation: search-fade 0.2s var(--ease) both;
 }
 .live-filter-clear { width: 34px; height: 34px; flex: none; }
+
+/* نتائج البحث الشامل تحت خانة الرئيسية: فوق لوحة الساعة وكل ما تحتها */
+.live-filter:has(.live-results) { z-index: 60; }
+.live-results {
+  position: absolute; z-index: 30; inset: calc(100% + 0.5rem) 0 auto;
+  list-style: none; margin: 0; padding: 0.4rem;
+  max-height: min(26rem, 60vh); overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line));
+  border-radius: calc(var(--radius) * 1.2);
+  box-shadow: 0 30px 70px -28px rgba(10, 14, 26, 0.6);
+  animation: search-fade 0.18s var(--ease) both;
+  text-align: start;
+  display: grid; gap: 2px;
+}
 .live-filter-clear svg { width: 18px; height: 18px; }
 
 /* ما لا يطابق يختفي؛ والزوائد (المختارات، «قريباً»، «عرض الكل») تغيب أثناء البحث */

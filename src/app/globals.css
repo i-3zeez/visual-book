@@ -1600,3 +1600,57 @@ body:has(.home-hero)::before {
 [data-theme="dark"] body:has(.home-hero)::before { opacity: 0.11; }
 .home-hero::after { content: none; }
 @media (max-width: 760px) { body:has(.home-hero)::before { display: none; } }
+
+/* سهم «انتقل» صغير يظهر بجانب الاسم أو العنوان عند المرور عليه (طلب أبو سعود).
+   السهم جزء من السطر (inline-block يتّسع من صفر)، فلا يطفو فوق شيء ولا يغطّي ما بجانبه. */
+:is(
+  .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+  .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+  .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title
+)::after {
+  content: "←";
+  display: inline-block;
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  vertical-align: baseline;
+  text-align: end;
+  font-family: var(--font-body, inherit);
+  font-size: 0.8em;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--gold);
+  transform: translateX(0.3em);
+  transition: width 0.22s var(--ease, ease), opacity 0.22s var(--ease, ease), transform 0.22s var(--ease, ease);
+  pointer-events: none;
+}
+@media (hover: hover) {
+  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
+  .pp-card:hover .pp-card-name::after,
+  .book-card:hover h3 a::after,
+  .art-card:hover .art-card-text h3 a::after,
+  .search-hit:hover .search-hit-title::after,
+  .upcoming-card:hover .upcoming-name::after,
+  .pp-school:hover strong::after,
+  a:hover > .mag-toc-title::after,
+  a:hover > .mag-mini-title::after {
+    width: 1.3em;
+    opacity: 1;
+    transform: none;
+  }
+}
+:is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+    .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
+.pp-card:focus-visible .pp-card-name::after,
+.search-hit[data-active] .search-hit-title::after,
+.upcoming-card:focus-visible .upcoming-name::after,
+.pp-school:focus-visible strong::after,
+a:focus-visible > :is(.mag-toc-title, .mag-mini-title)::after {
+  width: 1.3em; opacity: 1; transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+      .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title)::after { transition: none; }
+}

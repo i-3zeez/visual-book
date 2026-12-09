@@ -9,6 +9,7 @@ import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
 import { QuickNav } from "@/components/QuickNav";
 import { CursorGlow } from "@/components/CursorGlow";
+import { ScrollMemory } from "@/components/ScrollMemory";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <BackgroundMusic />
         <QuickNav />
         <CursorGlow />
+        <ScrollMemory />
       </body>
     </html>
   );

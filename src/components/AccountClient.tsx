@@ -170,7 +170,7 @@ function SignIn() {
         </>
       )}
       <p className="acc-muted acc-small acc-terms">
-        بدخولك توافق على <Link href="/terms">شروط الاستخدام</Link> و<Link href="/publishing-policy">سياسة النشر</Link>.
+        بدخولك توافق على <Link href="/terms">شروط الاستخدام</Link> و<Link href="/privacy">سياسة الخصوصيّة</Link> و<Link href="/publishing-policy">سياسة النشر</Link>.
       </p>
     </section>
   );

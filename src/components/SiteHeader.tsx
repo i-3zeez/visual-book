@@ -55,6 +55,7 @@ export function SiteFooter() {
           <Link href="/vision">رؤية المنصّة</Link>
           <Link href="/publishing-policy">سياسة النشر</Link>
           <Link href="/terms">شروط الاستخدام</Link>
+          <Link href="/privacy">سياسة الخصوصيّة</Link>
           <Link href="/contact">تواصل معنا</Link>
           <Link href="/report">الإبلاغ عن محتوى</Link>
         </nav>

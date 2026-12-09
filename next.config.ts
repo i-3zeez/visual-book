@@ -97,7 +97,11 @@ const nextConfig: NextConfig = {
         },
         // «سير ذاتية» دُمجت في «المتحف الثقافي»
         async redirects() {
-          return [{ source: "/people", destination: "/museum", permanent: true }];
+          return [
+            { source: "/people", destination: "/museum", permanent: true },
+            // كلمة المؤسّس انتقلت إلى المسار الذي اختاره المؤسّس
+            { source: "/owner-word", destination: "/founder", permanent: true },
+          ];
         },
         async rewrites() {
           return [

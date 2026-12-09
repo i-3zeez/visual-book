@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Flag } from "./Flag";
+import { DayWeather } from "./DayWeather";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { type DayItem, type DayKey, MONTHS, TYPE_VERBS } from "@/lib/on-this-day-types";
 
@@ -145,7 +146,10 @@ export function DayPanel() {
           </span>
           <span className={h < 12 ? "dp-period" : "dp-period dp-pm"}>{period}</span>
         </time>
-        <div className="dp-weekday">{weekday}</div>
+        <div className="dp-day-row">
+          <div className="dp-weekday">{weekday}</div>
+          <DayWeather digits={digits} />
+        </div>
       </div>
 
       <dl className="dp-dates">

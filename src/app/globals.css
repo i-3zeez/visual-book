@@ -905,7 +905,18 @@ html, body { overflow-x: clip; }
 .dp-period { font-size: 1.35rem; color: var(--gold, var(--accent)); }
 .dp-period.dp-pm { color: #1f3a6b; }
 [data-theme="dark"] .dp-period.dp-pm { color: #7d9fe0; }
-.dp-weekday { margin-top: 0.45rem; font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
+.dp-weekday { font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
+.dp-day-row { margin-top: 0.45rem; display: flex; align-items: center; justify-content: center; gap: 0.9rem; min-height: 2rem; }
+.dp-weather { display: inline-flex; align-items: center; gap: 0.3rem; padding-inline-start: 0.9rem; border-inline-start: 1px solid var(--line); animation: dp-in 0.7s var(--ease) both; }
+.dp-temp { font-family: var(--font-display); font-size: 1.25rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+.wx-icon { flex: none; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.wx-sun { stroke: var(--gold, #c9a45c); fill: none; }
+.wx-sun circle { fill: color-mix(in srgb, var(--gold, #c9a45c) 28%, transparent); }
+.wx-moon { stroke: var(--gold, #c9a45c); fill: color-mix(in srgb, var(--gold, #c9a45c) 18%, transparent); }
+.wx-cloud { stroke: var(--accent); fill: var(--surface); }
+.wx-rain { stroke: #4a78b8; }
+.wx-snow { fill: #8fb0d8; stroke: none; }
+.wx-bolt { fill: var(--gold, #c9a45c); stroke: none; }
 .dp-dates { margin: 0; display: grid; gap: 0.55rem; }
 .dp-dates > div { display: grid; gap: 0.1rem; }
 .dp-dates dt { font-size: 0.82rem; color: var(--muted); }
@@ -939,7 +950,7 @@ html, body { overflow-x: clip; }
   .dp-clock { padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
   .dp-dates { text-align: center; }
 }
-@media (prefers-reduced-motion: reduce) { .dp-event { animation: none; } .dp-dots span { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .dp-event, .dp-weather { animation: none; } .dp-dots span { transition: none; } }
 
 /* صفحة الرفّ الرئيسي: معاينتان متتاليتان طولياً، واحدة لكل رفّ فرعي */
 .subshelf-panels { display: grid; gap: 1.8rem; padding-bottom: 3rem; }

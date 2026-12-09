@@ -3,14 +3,20 @@
 import { useEffect } from "react";
 import { hasStoredSession, useSession } from "@/lib/auth";
 import { pushProgress, syncReading } from "@/lib/account";
-import { localProgressSlugs } from "@/lib/preferences";
+import { localProgressSlugs, settleProgressStore } from "@/lib/preferences";
 
-/** للعضو المسجَّل فقط: يدمج مواضع القراءة مع حسابه مرة في كل جلسة تصفّح، ويرفع كل موضع جديد بعد ثوانٍ */
+/**
+ * للعضو المسجَّل فقط: يدمج مواضع القراءة والاستماع مع حسابه مرة في كل جلسة تصفّح، ويرفع كل موضع جديد بعد ثوانٍ.
+ * للزائر: يمسح ما بقي على الجهاز من تقدّم قديم (التقدّم للأعضاء فقط).
+ */
 export function ReadingSync() {
   const { session } = useSession();
 
+  useEffect(() => { settleProgressStore(hasStoredSession()); }, []);
+
   useEffect(() => {
     if (!session) return;
+    settleProgressStore(true);
     try {
       if (!sessionStorage.getItem("vb:synced")) {
         syncReading(localProgressSlugs()).then(() => sessionStorage.setItem("vb:synced", "1")).catch(() => undefined);

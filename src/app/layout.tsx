@@ -11,6 +11,7 @@ import { QuickNav } from "@/components/QuickNav";
 import { CursorGlow } from "@/components/CursorGlow";
 import { ScrollMemory } from "@/components/ScrollMemory";
 import { ReadingSync } from "@/components/ReadingSync";
+import { SameLinkReload } from "@/components/SameLinkReload";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CursorGlow />
         <ScrollMemory />
         <ReadingSync />
+        <SameLinkReload />
       </body>
     </html>
   );

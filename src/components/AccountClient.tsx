@@ -70,6 +70,23 @@ function SignIn() {
     }
   }, []);
 
+  // الرجوع من صفحة قوقل بزرّ الرجوع يعيد الصفحة من ذاكرة المتصفّح والزرّ معلّق؛ نعيده لحاله
+  useEffect(() => {
+    const reset = (e: PageTransitionEvent) => { if (e.persisted) setBusy(false); };
+    const onVisible = () => { if (document.visibilityState === "visible") setBusy(false); };
+    window.addEventListener("pageshow", reset);
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      window.removeEventListener("pageshow", reset);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
+  /** اتصال معلّق لا يُبقي الزرّ على «لحظات…»: بعد ١٥ ثانية نعرض خطأ ونعيد الزرّ */
+  function withTimeout<T>(p: Promise<T>, ms = 15000): Promise<T> {
+    return Promise.race([p, new Promise<T>((_, rej) => setTimeout(() => rej(new TypeError("timeout")), ms))]);
+  }
+
   async function sendLink(e: React.FormEvent) {
     e.preventDefault();
     setError(null);
@@ -78,7 +95,7 @@ function SignIn() {
     setBusy(true);
     try {
       const sb = await getSupabase();
-      const { error } = await sb.auth.signInWithOtp({ email: addr, options: { emailRedirectTo: callbackUrl(), shouldCreateUser: true } });
+      const { error } = await withTimeout(sb.auth.signInWithOtp({ email: addr, options: { emailRedirectTo: callbackUrl(), shouldCreateUser: true } }));
       if (error) throw error;
       setSentTo(addr);
     } catch (err) {
@@ -97,7 +114,7 @@ function SignIn() {
     setBusy(true);
     try {
       const sb = await getSupabase();
-      const { error } = await sb.auth.verifyOtp({ email: sentTo!, token, type: "email" });
+      const { error } = await withTimeout(sb.auth.verifyOtp({ email: sentTo!, token, type: "email" }));
       if (error) throw error;
     } catch (err) {
       setError(errMsg(err, "الرمز غير صحيح أو انتهت صلاحيته."));
@@ -123,7 +140,7 @@ function SignIn() {
     <section className="acc-card acc-signin">
       <div className="vs-star" aria-hidden>✦</div>
       <h1>ادخل إلى مَرقوم</h1>
-      <p className="acc-muted">بحسابك تُحفظ مفضّلتك وموضع قراءتك على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك.</p>
+      <p className="acc-muted">بحسابك يُحفظ تقدّمك في الكتب والقصائد والموسيقى من حيث توقّفت، ومفضّلتك، على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك. بلا حساب يبدأ كل شيء من أوله في كل زيارة.</p>
 
       {sentTo ? (
         <form className="acc-form" onSubmit={verifyCode} noValidate>
@@ -164,7 +181,7 @@ function SignIn() {
               <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="name@example.com" />
             </label>
             {error && <p className="vs-error" role="alert">{error}</p>}
-            <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? "يُرسَل…" : "أرسل لي رابط الدخول"}</button>
+            <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? "لحظات…" : "أرسل لي رابط الدخول"}</button>
             <p className="acc-muted acc-small">بلا كلمة مرور: يصلك رابط تضغطه فتدخل. أول دخول يُنشئ حسابك تلقائياً.</p>
           </form>
         </>
@@ -352,7 +369,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
       <section className="acc-card" aria-labelledby="acc-read">
         <h2 id="acc-read">أقرأ الآن</h2>
         {reading === null ? <p className="acc-muted">…</p> : readingBooks.length === 0 ? (
-          <p className="acc-muted">ابدأ أيّ كتاب وسيُحفظ موضعك هنا وعلى كل أجهزتك.</p>
+          <p className="acc-muted">ابدأ أيّ كتاب أو قصيدة وسيُحفظ موضعك هنا وعلى كل أجهزتك.</p>
         ) : (
           <ul className="acc-books">
             {readingBooks.map(({ book: b, p }) => {

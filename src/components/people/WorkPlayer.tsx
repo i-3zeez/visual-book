@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import "@/app/people.css";
+import { getProgress, saveProgress } from "@/lib/preferences";
 
 /**
  * زرّ تشغيل مقطوعة بجوار العمل في قائمة الأعمال. مقطوعة واحدة فقط تعمل في الصفحة:
@@ -27,6 +28,10 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
   const introRef = useRef<HTMLAudioElement>(null);
   const [inIntro, setInIntro] = useState(false);
   const introDone = useRef(false);
+  /** موضع الاستماع المحفوظ (للعضو بين الزيارات، وللزائر داخل الجلسة فقط) */
+  const key = `track:${sources[0]?.src ?? title}`.slice(0, 120);
+  const resume = useRef(0);
+  const [resumeAt, setResumeAt] = useState(0);
 
   // مستوى الصوت مشترك بين المقطوعات ومحفوظ في المتصفح
   useEffect(() => {
@@ -61,6 +66,35 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
     };
   }, []);
 
+  // يكمل المستمع من حيث توقّف
+  useEffect(() => {
+    const a = ref.current;
+    if (!a) return;
+    const saved = getProgress(key)?.time ?? 0;
+    if (saved > 2) { resume.current = saved; setResumeAt(saved); }
+    const apply = () => {
+      if (!resume.current || !a.duration) return;
+      if (resume.current < a.duration - 3) { a.currentTime = resume.current; setProgress(resume.current / a.duration); }
+      resume.current = 0;
+    };
+    let last = 0;
+    const save = (t: number) => { last = Date.now(); saveProgress(key, "-", t); };
+    const onTime = () => { if (Date.now() - last > 5000 && a.currentTime > 0) save(a.currentTime); };
+    const onPause = () => { if (a.currentTime > 0 && !a.ended) save(a.currentTime); };
+    const onEnd = () => { save(0); setResumeAt(0); };
+    a.addEventListener("loadedmetadata", apply);
+    a.addEventListener("timeupdate", onTime);
+    a.addEventListener("pause", onPause);
+    a.addEventListener("ended", onEnd);
+    if (a.readyState >= 1) apply();
+    return () => {
+      a.removeEventListener("loadedmetadata", apply);
+      a.removeEventListener("timeupdate", onTime);
+      a.removeEventListener("pause", onPause);
+      a.removeEventListener("ended", onEnd);
+    };
+  }, [key]);
+
   // المقدّمة المنطوقة: تُسمع أول مرة، وعند انتهائها تبدأ المقطوعة مباشرة
   useEffect(() => {
     const i = introRef.current;
@@ -82,6 +116,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
     if (!a) return;
     const i = introRef.current;
     if (i && inIntro) { if (i.paused) i.play().catch(() => setFailed(true)); else i.pause(); return; }
+    if (resumeAt) introDone.current = true;
     if (i && !introDone.current && a.paused && a.currentTime === 0) { i.play().catch(() => { introDone.current = true; a.play().catch(() => setFailed(true)); }); return; }
     if (a.paused) a.play().catch(() => setFailed(true));
     else a.pause();
@@ -129,7 +164,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
         onChange={(e) => seekTo(Number(e.target.value) / 1000)}
         disabled={failed}
       />
-      <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : "0:00"}</span>
+      <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : resumeAt ? fmt(resumeAt) : "0:00"}</span>
       <span className="pp-player-vol">
         <button type="button" className="pp-player-mute" onClick={() => changeVolume(volume ? 0 : lastVol.current)} aria-label={volume ? "كتم الصوت" : "إعادة الصوت"}>
           <svg viewBox="0 0 24 24" aria-hidden>

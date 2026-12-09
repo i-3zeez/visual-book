@@ -4,8 +4,9 @@ import { useCallback, useSyncExternalStore } from "react";
 import { isShelfSort, type ShelfSort } from "./sort";
 
 /**
- * تفضيلات القارئ وتقدّم القراءة، محفوظة في localStorage على جهاز المستخدم.
- * للعضو المسجَّل يتزامن موضع القراءة مع حسابه (src/lib/account.ts).
+ * تفضيلات القارئ (localStorage) وتقدّم القراءة والاستماع.
+ * التقدّم للعضو فقط: يُحفظ على الجهاز ويتزامن مع حسابه (src/lib/account.ts).
+ * الزائر يبقى تقدّمه ما دامت الصفحة مفتوحة (sessionStorage) ثم يضيع، فيرجع كل شيء من أوله.
  */
 
 export type Theme = "light" | "sepia" | "dark";
@@ -37,6 +38,7 @@ export const RATES = [0.75, 0.9, 1, 1.15, 1.25, 1.5];
 export const FONT_SCALES = [0.85, 0.95, 1, 1.1, 1.25, 1.4, 1.6];
 
 import { legacyPageId } from "./legacy-pages";
+import { hasStoredSession } from "./auth";
 
 export const PREFS_KEY = "vb:prefs";
 const progressKey = (slug: string) => `vb:progress:${slug}`;
@@ -57,9 +59,15 @@ function subscribe(cb: () => void) {
 function emit() {
   listeners.forEach((l) => l());
 }
-function readKey<T>(key: string, fallback: T, merge = false): T {
+/** مكان حفظ التقدّم: الجهاز للعضو، والجلسة الحالية فقط للزائر */
+function progressStore(): Storage | null {
+  try { return hasStoredSession() ? localStorage : sessionStorage; } catch { return null; }
+}
+const local = (): Storage | null => { try { return localStorage; } catch { return null; } };
+
+function readKey<T>(key: string, fallback: T, merge = false, store: Storage | null = local()): T {
   let raw: string | null = null;
-  try { raw = localStorage.getItem(key); } catch { /* وضع التصفح الخاص */ }
+  try { raw = store?.getItem(key) ?? null; } catch { /* وضع التصفح الخاص */ }
   const hit = cacheMap.get(key);
   if (hit && hit.raw === raw) return hit.value as T;
   let value: T = fallback;
@@ -72,8 +80,8 @@ function readKey<T>(key: string, fallback: T, merge = false): T {
   cacheMap.set(key, { raw, value });
   return value;
 }
-function writeKey(key: string, value: unknown) {
-  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* المساحة ممتلئة أو ممنوعة */ }
+function writeKey(key: string, value: unknown, store: Storage | null = local()) {
+  try { store?.setItem(key, JSON.stringify(value)); } catch { /* المساحة ممتلئة أو ممنوعة */ }
   emit();
 }
 
@@ -99,12 +107,13 @@ export interface Progress {
 }
 
 export function getProgress(slug: string): Progress | null {
-  const saved = readKey<Progress | null>(progressKey(slug), null);
+  const store = progressStore();
+  const saved = readKey<Progress | null>(progressKey(slug), null, false, store);
   // بعد إكمال الكتب تغيّرت أرقام الصفحات: نقل موضع القراءة القديم إلى صفحته الجديدة مع ثانية التوقف نفسها
   const moved = saved && legacyPageId(slug, saved.pageId);
   if (!saved || !moved) return saved;
-  try { localStorage.setItem(progressKey(slug), JSON.stringify({ ...saved, pageId: moved })); } catch { /* ممنوع */ }
-  return readKey<Progress | null>(progressKey(slug), null);
+  try { store?.setItem(progressKey(slug), JSON.stringify({ ...saved, pageId: moved })); } catch { /* ممنوع */ }
+  return readKey<Progress | null>(progressKey(slug), null, false, store);
 }
 
 export function useProgress(slug: string) {
@@ -113,26 +122,53 @@ export function useProgress(slug: string) {
 }
 
 export function saveProgress(slug: string, pageId: string, time: number) {
-  writeKey(progressKey(slug), { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() });
+  writeKey(progressKey(slug), { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() }, progressStore());
   // للعضو المسجَّل: يُرفع الموضع إلى حسابه (انظر ReadingSync)
   try { window.dispatchEvent(new CustomEvent("vb:progress", { detail: slug })); } catch { /* خادم */ }
 }
 
 /** كتابة موضع جاء من الحساب (أحدث من الجهاز) دون إعادة رفعه */
 export function writeProgress(slug: string, p: Progress) {
-  writeKey(progressKey(slug), p);
+  writeKey(progressKey(slug), p, progressStore());
 }
 
-/** الكتب التي لها موضع قراءة محفوظ على هذا الجهاز */
-export function localProgressSlugs(): string[] {
+function progressKeys(store: Storage | null): string[] {
   const out: string[] = [];
   try {
-    for (let i = 0; i < localStorage.length; i++) {
-      const k = localStorage.key(i);
-      if (k?.startsWith("vb:progress:")) out.push(k.slice("vb:progress:".length));
+    for (let i = 0; store && i < store.length; i++) {
+      const k = store.key(i);
+      if (k?.startsWith("vb:progress:")) out.push(k);
     }
   } catch { /* ممنوع */ }
   return out;
+}
+
+/** الكتب (والمقطوعات track:…) التي لها موضع محفوظ */
+export function localProgressSlugs(): string[] {
+  return progressKeys(progressStore()).map((k) => k.slice("vb:progress:".length));
+}
+
+/**
+ * عند الدخول: ما قرأه في هذه الجلسة قبل دخوله ينتقل إلى الجهاز ليتزامن مع حسابه.
+ * للزائر: يُمسح أي تقدّم قديم بقي على الجهاز من قبل، فلا يُحفظ له شيء بين الزيارات.
+ */
+export function settleProgressStore(member: boolean) {
+  const ls = local();
+  let ss: Storage | null = null;
+  try { ss = sessionStorage; } catch { /* ممنوع */ }
+  if (member) {
+    for (const k of progressKeys(ss)) {
+      try {
+        const s = JSON.parse(ss!.getItem(k) || "null") as Progress | null;
+        const l = JSON.parse(ls?.getItem(k) || "null") as Progress | null;
+        if (s && (!l || s.updatedAt > l.updatedAt)) ls?.setItem(k, JSON.stringify(s));
+        ss!.removeItem(k);
+      } catch { /* تالف */ }
+    }
+  } else {
+    for (const k of progressKeys(ls)) { try { ls!.removeItem(k); } catch { /* ممنوع */ } }
+  }
+  emit();
 }
 
 // ——— ترتيب الرفوف (اختيار واحد لكل الرفوف، يبقى بين الزيارات) ———

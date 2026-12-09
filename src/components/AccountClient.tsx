@@ -70,6 +70,23 @@ function SignIn() {
     }
   }, []);
 
+  // الرجوع من صفحة قوقل بزرّ الرجوع يعيد الصفحة من ذاكرة المتصفّح والزرّ معلّق؛ نعيده لحاله
+  useEffect(() => {
+    const reset = (e: PageTransitionEvent) => { if (e.persisted) setBusy(false); };
+    const onVisible = () => { if (document.visibilityState === "visible") setBusy(false); };
+    window.addEventListener("pageshow", reset);
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      window.removeEventListener("pageshow", reset);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, []);
+
+  /** اتصال معلّق لا يُبقي الزرّ على «لحظات…»: بعد ١٥ ثانية نعرض خطأ ونعيد الزرّ */
+  function withTimeout<T>(p: Promise<T>, ms = 15000): Promise<T> {
+    return Promise.race([p, new Promise<T>((_, rej) => setTimeout(() => rej(new TypeError("timeout")), ms))]);
+  }
+
   async function sendLink(e: React.FormEvent) {
     e.preventDefault();
     setError(null);
@@ -78,7 +95,7 @@ function SignIn() {
     setBusy(true);
     try {
       const sb = await getSupabase();
-      const { error } = await sb.auth.signInWithOtp({ email: addr, options: { emailRedirectTo: callbackUrl(), shouldCreateUser: true } });
+      const { error } = await withTimeout(sb.auth.signInWithOtp({ email: addr, options: { emailRedirectTo: callbackUrl(), shouldCreateUser: true } }));
       if (error) throw error;
       setSentTo(addr);
     } catch (err) {
@@ -97,7 +114,7 @@ function SignIn() {
     setBusy(true);
     try {
       const sb = await getSupabase();
-      const { error } = await sb.auth.verifyOtp({ email: sentTo!, token, type: "email" });
+      const { error } = await withTimeout(sb.auth.verifyOtp({ email: sentTo!, token, type: "email" }));
       if (error) throw error;
     } catch (err) {
       setError(errMsg(err, "الرمز غير صحيح أو انتهت صلاحيته."));

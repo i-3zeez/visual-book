@@ -244,3 +244,4 @@
 .rv-head strong { color: var(--ink); }
 .rv-item p { margin: 0; color: var(--ink-soft); line-height: 2; white-space: pre-line; }
 .adm-facts .rv-stars { font-size: 1.15rem; }
+.vs-consent a { color: var(--gold, var(--accent)); text-underline-offset: 4px; }

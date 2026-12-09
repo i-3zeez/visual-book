@@ -53,6 +53,7 @@ export function SiteFooter() {
           <Link href="/magazine">المجلّة الشهرية</Link>
           {EXPLORE.filter((e) => e.href !== "/on-this-day").map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
           <Link href="/vision">رؤية المنصّة</Link>
+          <Link href="/publishing-policy">سياسة النشر</Link>
           <Link href="/contact">تواصل معنا</Link>
           <Link href="/report">الإبلاغ عن محتوى</Link>
         </nav>

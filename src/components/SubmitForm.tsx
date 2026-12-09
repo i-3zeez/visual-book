@@ -274,7 +274,8 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       <label className="vs-consent">
         <input type="checkbox" name="consent" value="yes" required />
         <span>
-          أقرّ بأن {c.own}، وأوافق على نشرها في منصّة مَرقوم بعد مراجعتها.
+          أقرّ بأن {c.own}، وأوافق على نشرها في منصّة مَرقوم بعد مراجعتها وفق{" "}
+          <a href="/publishing-policy" target="_blank" rel="noopener">سياسة النشر</a>.
         </span>
       </label>
 

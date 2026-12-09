@@ -18,8 +18,8 @@ export function SiteHeader() {
             <span className="brand-mark">مَرقوم</span>
             <span className="brand-sub">MARQOM</span>
           </Link>
+          <SiteNav />
           <div className="header-end">
-            <SiteNav />
             <SiteSearch />
             <MusicToggle />
             <ThemeToggle />

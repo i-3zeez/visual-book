@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { StickyBar } from "@/components/StickyBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getBook, getBookSlugs, getTableOfContents } from "@/lib/books";
@@ -50,6 +51,7 @@ export default async function BookPage({ params }: Props) {
               {book.status === "sample" && <span className="badge">نسخة تجريبية</span>}
               {book.tags?.map((t) => <span key={t} className="badge">{t}</span>)}
             </div>
+            <StickyBar>
             <ReadActions slug={slug} pageIds={book.pages}>
               <FavoriteButton slug={slug} />
               <nav className="book-jumps" aria-label="انتقل إلى">
@@ -58,6 +60,7 @@ export default async function BookPage({ params }: Props) {
                 <a href="#reviews">مراجعات القرّاء</a>
               </nav>
             </ReadActions>
+            </StickyBar>
           </div>
         </section>
 

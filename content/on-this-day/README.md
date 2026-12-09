@@ -6,7 +6,7 @@
   الحقول: `name`، `role` (writer, poet, playwright, philosopher, scientist, painter, sculptor, architect, filmmaker, composer, musician)،
   `field` (literature, thought, art, music)، `note` تعريف قصير، `country` رمز الدولة بحرفين (ISO، مثل `FR`) لعرض العلم، و`born`/`died` بصيغة `YYYY-MM-DD` (السنوات قبل 1000 بأربع خانات: `0965-09-23`).
   اترك التاريخ إن لم يكن اليوم معروفاً بيقين.
-- `events.json`: صدور الكتب (`publication`) والعروض الأولى (`premiere`) والمعارض (`exhibition`) والأحداث الثقافية (`event`)،
+- `events.json`: صدور الكتب (`publication`) والعروض الأولى (`premiere`) والمعارض (`exhibition`) والأحداث الثقافية (`event`)، والأحداث التاريخية الكبرى (`history`: اختراعات واكتشافات، استقلال الدول وتحريرها، الحروب والمعارك الفاصلة، بلا تفاصيل سياسية)،
   لكل حدث `date` و`text` و`person` اختياري.
 
 إن وُجد للعلَم ملف سيرة في `content/people/<slug>.json` فتاريخا `born.date` و`died.date` واسمه هناك هي المعتمدة،

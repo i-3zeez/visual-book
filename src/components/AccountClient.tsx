@@ -164,7 +164,7 @@ function SignIn() {
               <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="name@example.com" />
             </label>
             {error && <p className="vs-error" role="alert">{error}</p>}
-            <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? "يُرسَل…" : "أرسل لي رابط الدخول"}</button>
+            <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? "لحظات…" : "أرسل لي رابط الدخول"}</button>
             <p className="acc-muted acc-small">بلا كلمة مرور: يصلك رابط تضغطه فتدخل. أول دخول يُنشئ حسابك تلقائياً.</p>
           </form>
         </>

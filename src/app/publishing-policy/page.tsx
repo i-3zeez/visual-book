@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { PolicyNav, PolicySign } from "@/components/PolicyNav";
+import { PolicySign } from "@/components/PolicyNav";
+import { PageToc } from "@/components/PageToc";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ export default function PublishingPolicyPage() {
     <>
       <SiteHeader />
       <main className="container about-layout">
-        <PolicyNav current="/publishing-policy" />
+        <PageToc />
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>سياسة النشر</h1>

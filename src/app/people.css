@@ -420,3 +420,9 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-help { position: absolute; z-index: 2; inset-block-end: 0.6rem; inset-inline: 0; pointer-events: none; margin: 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
 .pp-hall-more { margin-inline-start: auto; font-size: 0.92rem; color: var(--accent); border-bottom: 1px dotted currentColor; transition: color .2s, border-color .2s; }
 .pp-hall-more:hover { color: var(--ink); border-bottom-style: solid; }
+
+/* أشرطة الوصول السريع (المتحف، الموسيقى، العلماء، السير): تنزل مع التمرير تحت الترويسة مباشرة،
+   ويُظلَّل زرّ القسم الحالي (src/components/TocSpy.tsx) */
+.pp-toc { top: var(--header-h, 64px); }
+.pp-toc a[data-active] { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+:where(.pp-hall, .pp-body .section, [id]) { scroll-margin-top: calc(var(--header-h, 64px) + 4.2rem); }

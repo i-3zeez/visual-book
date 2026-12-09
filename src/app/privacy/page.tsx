@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { PolicyNav, PolicySign } from "@/components/PolicyNav";
+import { PolicySign } from "@/components/PolicyNav";
+import { PageToc } from "@/components/PageToc";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -35,7 +36,7 @@ export default function PrivacyPage() {
     <>
       <SiteHeader />
       <main className="container about-layout">
-        <PolicyNav current="/privacy" />
+        <PageToc />
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>سياسة الخصوصيّة</h1>

@@ -1,8 +1,13 @@
 "use client";
 
 import "@/app/search.css";
-import { useEffect, useRef, useState } from "react";
-import { normalize, normalizeWithMap } from "@/lib/search";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
+import { KIND_LABELS, normalize, normalizeWithMap, search, type PreparedEntry, type SearchHit } from "@/lib/search";
+import { loadSearchIndex } from "@/lib/search-load";
+import { Flag } from "./Flag";
+import { Highlight } from "./SiteSearch";
 import { arabicNumber } from "@/lib/text";
 import { CloseIcon, SearchIcon } from "./Icons";
 
@@ -25,8 +30,33 @@ function titleOf(el: Element) {
  * ويظهر داخل الحقل إكمالٌ باهت لأول عنوان مطابق (Tab أو ← لقبوله).
  * يعمل على بطاقات الصفحة كما رُسمت من الخادم، فيكفي وضعه أعلى أي صفحة قائمة.
  */
-export function LiveFilter({ placeholder = "ابحث في هذا القسم…", label = "بحث في القسم" }: { placeholder?: string; label?: string }) {
+export function LiveFilter({ placeholder = "ابحث في هذا القسم…", label = "بحث في القسم", global = false }: {
+  placeholder?: string;
+  label?: string;
+  /** يبحث أيضاً في كل أقسام الموقع (أعلام، لوحات، موسيقى، شعر، خواطر، مجلّة…) ويعرض النتائج تحت الخانة */
+  global?: boolean;
+}) {
   const [q, setQ] = useState("");
+  const router = useRouter();
+  const uid = useId();
+  const [index, setIndex] = useState<PreparedEntry[] | null>(null);
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(-1);
+  const deferred = useDeferredValue(q);
+  const wantIndex = () => { if (global && !index) loadSearchIndex().then(setIndex, () => {}); };
+  const hits: SearchHit[] = useMemo(
+    () => (global && index && deferred.trim() ? search(index, deferred, "all", 8) : []),
+    [global, index, deferred],
+  );
+  useEffect(() => setActive(-1), [deferred]);
+  // النقر خارج الخانة يطوي النتائج
+  useEffect(() => {
+    if (!global) return;
+    const onDown = (e: PointerEvent) => { if (!boxRef.current?.contains(e.target as Node)) setOpen(false); };
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [global]);
+  const showHits = global && open && hits.length > 0;
   const [count, setCount] = useState<number | null>(null);
   const [completion, setCompletion] = useState("");
   const boxRef = useRef<HTMLDivElement>(null);
@@ -84,6 +114,10 @@ export function LiveFilter({ placeholder = "ابحث في هذا القسم…",
   }, []);
 
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (showHits && e.key === "ArrowDown") { e.preventDefault(); setActive((a) => Math.min(a + 1, hits.length - 1)); return; }
+    if (showHits && e.key === "ArrowUp") { e.preventDefault(); setActive((a) => Math.max(a - 1, -1)); return; }
+    if (showHits && e.key === "Enter" && active >= 0) { e.preventDefault(); router.push(hits[active].entry.h); return; }
+    if (e.key === "Escape" && showHits) { setOpen(false); return; }
     if ((e.key === "Tab" || e.key === "ArrowLeft") && completion && e.currentTarget.selectionStart === q.length) {
       e.preventDefault();
       setQ(q + completion);
@@ -108,11 +142,20 @@ export function LiveFilter({ placeholder = "ابحث في هذا القسم…",
           placeholder={placeholder}
           aria-label={label}
           value={q}
-          onChange={(e) => setQ(e.target.value)}
+          onChange={(e) => { setQ(e.target.value); setOpen(true); wantIndex(); }}
+          onFocus={() => { setOpen(true); wantIndex(); }}
+          onPointerEnter={wantIndex}
           onKeyDown={onKeyDown}
+          {...(global ? {
+            role: "combobox",
+            "aria-expanded": showHits,
+            "aria-controls": `${uid}-list`,
+            "aria-autocomplete": "list" as const,
+            "aria-activedescendant": showHits && active >= 0 ? `${uid}-o${active}` : undefined,
+          } : {})}
         />
       </div>
-      {count !== null && (
+      {count !== null && !showHits && (
         <span className="live-filter-count" aria-live="polite">
           {count ? `${arabicNumber(count)} ${count === 1 ? "نتيجة" : count === 2 ? "نتيجتان" : count <= 10 ? "نتائج" : "نتيجة"}` : "لا نتائج"}
         </span>
@@ -121,6 +164,28 @@ export function LiveFilter({ placeholder = "ابحث في هذا القسم…",
         <button type="button" className="icon-btn live-filter-clear" aria-label="مسح البحث" onClick={() => setQ("")}>
           <CloseIcon />
         </button>
+      )}
+      {showHits && (
+        <ul className="live-results" role="listbox" id={`${uid}-list`} aria-label="نتائج من كل أقسام مَرقوم">
+          {hits.map((h, i) => (
+            <li key={`${h.entry.h}|${h.entry.t}`} role="option" id={`${uid}-o${i}`} aria-selected={i === active}>
+              <Link
+                href={h.entry.h}
+                className="search-hit"
+                data-active={i === active || undefined}
+                tabIndex={-1}
+                onPointerMove={() => setActive(i)}
+                onClick={() => setOpen(false)}
+              >
+                <span className="search-hit-main">
+                  <span className="search-hit-title"><Highlight text={h.entry.t} mark={h.mark} /><Flag code={h.entry.f} /></span>
+                  {h.entry.d && <span className="search-hit-sub">{h.entry.d}</span>}
+                </span>
+                <span className="search-hit-kind" data-kind={h.entry.k}>{KIND_LABELS[h.entry.k]}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       )}
     </div>
   );

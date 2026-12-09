@@ -37,7 +37,7 @@ export default async function LibraryPage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
-        <LiveFilter placeholder="ابحث عن كتاب أو مؤلف أو لوحة…" label="بحث في المكتبة" />
+        <LiveFilter global placeholder="ابحث عن أي شيء" label="ابحث في كل مَرقوم" />
 
         <ShelfBrowser home>
 

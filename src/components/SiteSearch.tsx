@@ -6,23 +6,16 @@ import { usePathname, useRouter } from "next/navigation";
 import { createPortal } from "react-dom";
 import { useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
 import {
-  KIND_LABELS, SEARCH_SCOPES, prepare, scopeForPath, search,
-  type PreparedEntry, type SearchEntry, type SearchHit, type SearchScope,
+  KIND_LABELS, SEARCH_SCOPES, scopeForPath, search,
+  type PreparedEntry, type SearchHit, type SearchScope,
 } from "@/lib/search";
+import { loadSearchIndex } from "@/lib/search-load";
 import { CloseIcon, SearchIcon } from "./Icons";
 import { Flag } from "./Flag";
 
-/** الفهرس يُحمَّل مرة واحدة في الجلسة ويُشارك بين كل الصفحات */
-let indexPromise: Promise<PreparedEntry[]> | null = null;
-function loadIndex() {
-  indexPromise ??= fetch("/search-index.json")
-    .then((r) => (r.ok ? (r.json() as Promise<SearchEntry[]>) : Promise.reject(r.status)))
-    .then(prepare)
-    .catch((e) => { indexPromise = null; throw e; });
-  return indexPromise;
-}
+const loadIndex = loadSearchIndex;
 
-function Highlight({ text, mark }: { text: string; mark?: [number, number] }) {
+export function Highlight({ text, mark }: { text: string; mark?: [number, number] }) {
   if (!mark) return <>{text}</>;
   return <>{text.slice(0, mark[0])}<mark>{text.slice(mark[0], mark[1])}</mark>{text.slice(mark[1])}</>;
 }

@@ -42,7 +42,6 @@ export default function ContactPage() {
               عبر الإيميل: <a href="mailto:info@marqom.net" dir="ltr">info@Marqom.net</a>
             </p>
             <p>نسعى إلى الاطّلاع على رسائلكم والتجاوب معها في أقرب وقتٍ ممكن.</p>
-            <p className="owner-welcome">معًا، نمنح الثقافة حياةً أخرى.</p>
           </div>
           <PolicySign />
         </article>

@@ -35,7 +35,7 @@ export default async function MuseumPage() {
         <section className="pp-intro pp-intro-museum">
           <div className="eyebrow">موسوعة مَرقوم الثقافية</div>
           <h1>المتحف الثقافي</h1>
-          <p>ادخل إلى عالم كل مبدع: سيرته، وعصره، وخريطة رحلاته، وأعماله على مَرقوم، والشروح الأدبية لأبياته، واللوحات والمقطوعات التي استلهمته، ومن أثّر فيه ومن تأثّر به.</p>
+          <p>ادخل إلى عالم كل مُبدع: سيرته، وعصره، وخريطة رحلاته، وأعماله على مَرقوم، والشروح الأدبية لأبياته، واللوحات والمقطوعات التي استلهمته، ومن أثّر فيه ومن تأثّر به.</p>
           <div className="pp-stats">
             <span><strong>{arabicNumber(people.length)}</strong> علَماً</span>
             <span><strong>{arabicNumber(schools.length)}</strong> مدرسة وحركة</span>
@@ -72,7 +72,7 @@ export default async function MuseumPage() {
 
         {!!schools.length && (
           <section id="schools" className="pp-hall">
-            <div className="pp-hall-head"><h2>المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المبدعين</span></div>
+            <div className="pp-hall-head"><h2>المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المُبدعين</span></div>
             <div className="pp-schools">
               {schools.map((s) => (
                 <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school">

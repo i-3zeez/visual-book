@@ -108,7 +108,7 @@ export async function syncReading(localSlugs: string[]): Promise<string[]> {
   return [...new Set([...localSlugs, ...remote.keys()])];
 }
 
-/** حذف الحساب: الصورة، ثم مشاركاته في مَرقوم، ثم المستخدم نفسه (وتُحذف جداوله معه) */
+/** حذف الحساب: الصورة، ثم مشاركاته في مَرقوم، ثم المُستَخدِم نفسه (وتُحذف جداوله معه) */
 export async function deleteAccount(token: string) {
   const { sb, id } = await uid();
   await sb.storage.from("avatars").remove([`${id}/avatar.webp`]).catch(() => undefined);

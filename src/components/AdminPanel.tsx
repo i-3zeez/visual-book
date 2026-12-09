@@ -148,7 +148,7 @@ export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
               {s.kind === "art" && (
                 <dl className="adm-facts">
                   <dt>عن الرسمة</dt><dd>{s.about || "—"}</dd>
-                  <dt>الأسلوب المستخدم</dt><dd>{s.style || "—"}</dd>
+                  <dt>الأسلوب المُستَخدِم</dt><dd>{s.style || "—"}</dd>
                   <dt>مناسبة الرسمة</dt><dd>{s.occasion || "—"}</dd>
                   <dt>تاريخ الرسمة</dt><dd>{s.date || "—"}</dd>
                 </dl>

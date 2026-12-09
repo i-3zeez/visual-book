@@ -122,7 +122,7 @@ export interface Page {
   audio?: { src: string; duration?: number; status?: AssetStatus };
   narration?: {
     pronunciations?: { word: string; spoken: string; reason?: string }[];
-    /** النص المشكول المستخدم في الإلقاء، عنصر لكل كلمة معروضة (قد يكون فارغاً أو أكثر من كلمة عند التصويب) */
+    /** النص المشكول المُستَخدِم في الإلقاء، عنصر لكل كلمة معروضة (قد يكون فارغاً أو أكثر من كلمة عند التصويب) */
     vocalized?: string[];
   };
   editorialNotes?: { original: string; suggested: string; note: string }[];

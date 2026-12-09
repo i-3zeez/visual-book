@@ -74,7 +74,7 @@ export default async function VisitorPage({ params }: Props) {
               {s.about && <div className="vs-prose">{s.about}</div>}
               <aside className="art-facts">
                 <dl>
-                  {s.style && (<><dt>الأسلوب المستخدم</dt><dd>{s.style}</dd></>)}
+                  {s.style && (<><dt>الأسلوب المُستَخدِم</dt><dd>{s.style}</dd></>)}
                   {s.occasion && (<><dt>مناسبة الرسمة</dt><dd>{s.occasion}</dd></>)}
                   {s.date && (<><dt>تاريخ الرسمة</dt><dd>{s.date}</dd></>)}
                   <dt>نُشرت في مَرقوم</dt><dd>{formatDate(s.reviewedAt ?? s.createdAt)}</dd>

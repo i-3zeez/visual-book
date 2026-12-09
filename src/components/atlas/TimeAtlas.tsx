@@ -148,12 +148,12 @@ export function TimeAtlas({ people, events, eras, countryNames }: Props) {
       <header className="tatlas-head">
         <h2>{title}</h2>
         <p>
-          {era?.note ?? (focus ? `${focus.name} (${fmtLife(focus)}) ومَن عاش في زمانه من المبدعين، والأحداث التي شهدها.` : `مَن كان على قيد الحياة سنة ${fmtYear(year)} من المبدعين، وما جرى في العالم حولها.`)}
+          {era?.note ?? (focus ? `${focus.name} (${fmtLife(focus)}) ومَن عاش في زمانه من المُبدعين، والأحداث التي شهدها.` : `مَن كان على قيد الحياة سنة ${fmtYear(year)} من المُبدعين، وما جرى في العالم حولها.`)}
         </p>
         <p className="muted">{rows.length ? `${rows.length} من الأعلام · ${evs.length} من الأحداث` : "لا أعلام في هذه المدّة بعد."}</p>
       </header>
 
-      {/* الخط الزمني: شريط لكل مبدع من مولده إلى وفاته */}
+      {/* الخط الزمني: شريط لكل مُبدع من مولده إلى وفاته */}
       <div className="tline" style={{ "--rows": rows.length } as React.CSSProperties}>
         <div className="tline-axis" aria-hidden>
           {ticks.map((t) => <span key={t} style={{ insetInlineStart: pos(t) }}>{fmtYear(t)}</span>)}

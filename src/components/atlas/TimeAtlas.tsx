@@ -26,7 +26,7 @@ const EVENT_KIND = { politics: "حدث تاريخي", culture: "حدث ثقاف�
 
 /**
  * الأطلس الزمني الثقافي: يختار الزائر حقبة أو سنة أو مبدعاً بعينه، فيرى مَن عاصر مَن في الأدب
- * والفكر والرسم والموسيقى على خطّ زمني، مع الأحداث التاريخية الواقعة في المدّة نفسها.
+ * والفِكر والرسم والموسيقى على خطّ زمني، مع الأحداث التاريخية الواقعة في المدّة نفسها.
  */
 export function TimeAtlas({ people, events, eras, countryNames }: Props) {
   const [mode, setMode] = useState<Mode>({ kind: "era", id: eras.find((e) => e.id === "enlightenment")?.id ?? eras[0].id });

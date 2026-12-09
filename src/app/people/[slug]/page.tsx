@@ -18,7 +18,8 @@ import { type LifeDate,
   personHref, schoolHref, type Person,
 } from "@/lib/people";
 import { portraitUrl, toCard } from "@/lib/people-view";
-import { g } from "@/lib/people-types";
+import { g, type Work } from "@/lib/people-types";
+import { getShelf, getSubShelf } from "@/lib/shelves";
 import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -38,6 +39,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ...(p.portrait?.commons ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
   };
 }
+
+/** تطبيع عربي للمطابقة: بلا تشكيل، والهمزات ألفاً، و«ابن» = «بن» */
+const norm = (t: string) => t
+  .replace(/[\u064B-\u065F\u0670\u0640]/g, "")
+  .replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
+  .replace(/(^|\s)ابن(?=\s)/g, "$1بن").replace(/[«»"()،,.]/g, " ").replace(/\s+/g, " ").trim();
+const sameTitle = (a: string, b: string) => {
+  const x = norm(a), y = norm(b);
+  return x === y || (Math.min(x.length, y.length) >= 4 && (x.includes(y) || y.includes(x)));
+};
 
 const Paras = ({ items }: { items?: string[] }) => <div className="prose">{items?.map((t, i) => <p key={i}>{t}</p>)}</div>;
 
@@ -72,8 +83,36 @@ export default async function PersonPage({ params }: Props) {
     getRelations(slug), getPeopleMap(), getAllBooks(), getAllArtworks(), getAllPeople(),
   ]);
   const schools = (await Promise.all((p.schools ?? []).map(getSchool))).filter((s) => !!s);
-  const myBooks = p.works.flatMap((w) => (w.ref?.type === "book" ? books.filter((b) => b.slug === w.ref!.slug) : []));
-  const myArt = p.works.flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
+  // كل عمل له على مَرقوم: المربوط صراحةً، واللوحات المنسوبة إليه، والكتب التي مؤلّفها هو
+  const pn = norm(p.name);
+  const onsite: { ref: NonNullable<Work["ref"]>; title: string; year?: number; kind: string }[] = [
+    ...artworks.filter((a) => a.artist.person === p.slug).map((a) => ({ ref: { type: "art" as const, slug: a.slug }, title: a.title, year: a.year, kind: "لوحة" })),
+    ...books.filter((b) => pn.length >= 4 && norm(b.author).startsWith(pn)).map((b) => ({ ref: { type: "book" as const, slug: b.slug }, title: b.title, kind: b.shelf === "poetry" ? "قصيدة" : "كتاب" })),
+  ];
+  const taken = new Set(p.works.flatMap((w) => (w.ref ? [`${w.ref.type}:${w.ref.slug}`] : [])));
+  const works: Work[] = p.works.map((w) => {
+    if (w.ref) return w;
+    const hit = onsite.find((o) => !taken.has(`${o.ref.type}:${o.ref.slug}`) && sameTitle(o.title, w.title));
+    if (!hit) return w;
+    taken.add(`${hit.ref.type}:${hit.ref.slug}`);
+    return { ...w, ref: hit.ref };
+  });
+  for (const o of onsite) if (!taken.has(`${o.ref.type}:${o.ref.slug}`)) { taken.add(`${o.ref.type}:${o.ref.slug}`); 
+    // يُدرج في موضعه الزمني من القائمة، وإلا في آخرها
+    const at = o.year === undefined ? -1 : works.findIndex((w) => w.year !== undefined && w.year > o.year!);
+    works.splice(at < 0 ? works.length : at, 0, { title: o.title, year: o.year, kind: o.kind, ref: o.ref });
+  }
+  /** رابط العمل على مَرقوم واسم القسم الذي هو فيه */
+  const where = (ref: NonNullable<Work["ref"]>) => {
+    if (ref.type === "art") return { href: `/art/${ref.slug}`, verb: "شاهدها", section: getShelf("art")!.name };
+    const b = books.find((x) => x.slug === ref.slug);
+    const shelf = getShelf(b?.shelf ?? "books")!;
+    const sub = shelf.subs?.find((s) => s.source === "books");
+    const section = sub ? getSubShelf(shelf.id, sub.id)!.sub.name : shelf.name;
+    return { href: `/books/${ref.slug}`, verb: b?.shelf === "poetry" ? "اقرأها" : "اقرأه", section };
+  };
+  const myBooks = works.flatMap((w) => (w.ref?.type === "book" ? books.filter((b) => b.slug === w.ref!.slug) : []));
+  const myArt = works.flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
   const inspiredArt = (p.inspiredWorks ?? []).flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
   const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0], country: x.country }]));
   // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
@@ -162,8 +201,9 @@ export default async function PersonPage({ params }: Props) {
               </div>
             )}
             <ol className="pp-works">
-              {p.works.map((w, i) => {
-                const href = w.ref ? (w.ref.type === "book" ? `/books/${w.ref.slug}` : `/art/${w.ref.slug}`) : null;
+              {works.map((w, i) => {
+                const at = w.ref ? where(w.ref) : null;
+                const href = at?.href;
                 return (
                   <li key={i}>
                     <span className="pp-work-year">{w.date ?? (w.year !== undefined ? D(w.year) : "")}</span>
@@ -171,7 +211,7 @@ export default async function PersonPage({ params }: Props) {
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
                       {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
                       {w.kind && <span className="pp-work-kind">{w.kind}</span>}
-                      {href && <span className="pp-work-onsite">على مَرقوم</span>}
+                      {at && <Link href={at.href} className="pp-work-onsite">{at.verb} في {at.section} ←</Link>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
                       {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (
                         <WorkPlayer

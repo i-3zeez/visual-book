@@ -80,7 +80,7 @@ export const ROLE_LABELS_F: Record<OtdRole, string> = {
 
 export const FIELD_LABELS: Record<OtdField, string> = {
   literature: "الأدب",
-  thought: "الفكر والعلوم",
+  thought: "الفِكر والعلوم",
   art: "الفنون",
   music: "الموسيقى",
 };

@@ -123,3 +123,12 @@ export function useMe() {
 
 /** رابط الرجوع بعد الدخول: صفحة «حسابي» على النطاق نفسه */
 export const callbackUrl = () => `${location.origin}/account`;
+
+/** صفحة يرجع إليها الزائر بعد تسجيله (انظر AccountClient و MembersOnly) */
+export const NEXT_KEY = "vb:after-login";
+export function requireMember(): boolean {
+  if (!authEnabled || hasStoredSession()) return true;
+  try { localStorage.setItem(NEXT_KEY, JSON.stringify({ href: location.pathname + location.search, at: Date.now() })); } catch { /* ممنوع */ }
+  location.replace("/account");
+  return false;
+}

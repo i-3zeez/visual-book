@@ -156,3 +156,21 @@
 .report-mail { margin-top: 0.7rem; font-size: 0.9rem; color: var(--muted); }
 .report-mail a { color: var(--gold); text-decoration: none; unicode-bidi: isolate; }
 .owner-body .policy-link { color: var(--gold); text-underline-offset: 5px; }
+
+/* ==========================================================================
+   صفحات الرؤية والسياسات (رؤية المنصّة، سياسة النشر، الشروط، الخصوصيّة، تواصل معنا، الإبلاغ):
+   تنسيق موحّد — العنوان والتوقيع كحليان صافيان بلا لمعان في الفاتح والبنّي،
+   عناوين الأقسام بالأسود، والحرف الأول كحلي.
+   ========================================================================== */
+:is([data-theme="light"], [data-theme="sepia"]) .policy-page :is(.owner-head h1, .owner-name) {
+  background: none; color: var(--accent); -webkit-text-fill-color: currentColor;
+  filter: none; animation: none; text-shadow: none;
+}
+.policy-page .owner-body .vision-h { color: var(--ink); }
+:is([data-theme="light"], [data-theme="sepia"]) .policy-page .owner-body p:first-child::first-letter { color: var(--accent); }
+.policy-page .owner-sign { text-align: left; }
+.policy-page .owner-sign + .report-cta { margin-top: 1.6rem; }
+.owner-body .policy-end {
+  color: var(--ink); margin-top: 2.2rem; padding-top: 1.6rem;
+  border-top: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+}

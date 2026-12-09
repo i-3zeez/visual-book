@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { PolicyNav, PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -33,8 +34,9 @@ export default function PrivacyPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
-        <article className="owner-letter">
+      <main className="container about-layout">
+        <PolicyNav current="/privacy" />
+        <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>سياسة الخصوصيّة</h1>
             <div className="ornament" aria-hidden>✦</div>
@@ -57,11 +59,12 @@ export default function PrivacyPage() {
 
             <h2 className="vision-h">تحديث السياسة</h2>
             <p>قد تُحدَّث هذه السياسة بما يتناسب مع تَطَوّر خدمات المنصّة والمُتَطَلَّبات النظاميّة، وتُنشَر النسخة المُحَدَّثة عبر الموقع.</p>
-            <p>
+            <p className="policy-end">
               وللاستفسارات المُتَعَلِّقة بالخصوصيّة والبيانات الشخصيّة، يُرجى التواصل مع إدارة مَرقوم عبر صفحة{" "}
               <Link href="/contact" className="policy-link">«تواصل معنا»</Link>.
             </p>
           </div>
+          <PolicySign />
         </article>
       </main>
       <SiteFooter />

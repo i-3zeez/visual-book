@@ -58,6 +58,11 @@ export function ScrollMemory() {
     window.addEventListener("wheel", userMove, { passive: true });
     window.addEventListener("touchstart", userMove, { passive: true });
     window.addEventListener("keydown", userMove);
+    // رجوع إلى صفحة حُمّلت من جديد (لا تنقّلاً داخلياً): المتصفح لا يعيد الموضع لأننا أوقفنا استعادته، فنعيده نحن
+    try {
+      const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+      if (nav?.type === "back_forward") onPop();
+    } catch { /* متصفح قديم */ }
     return () => {
       stop();
       window.removeEventListener("scroll", onScroll);

@@ -8,6 +8,7 @@ import {
   type Profile,
 } from "@/lib/account";
 import { getProgress, localProgressSlugs } from "@/lib/preferences";
+import { NEXT_KEY } from "@/lib/auth";
 import { KIND_LABEL, type MyEntry } from "@/lib/submission-types";
 import { arabicNumber } from "@/lib/text";
 import { Stars } from "./BookReviews";
@@ -31,7 +32,24 @@ export function AccountClient({ books }: { books: AccountBook[] }) {
     );
   }
   if (!ready) return <p className="acc-muted acc-center" aria-live="polite">لحظة…</p>;
+  if (session && returnTo()) return <p className="acc-muted acc-center" aria-live="polite">لحظات…</p>;
   return session ? <Dashboard books={books} email={session.user.email ?? ""} /> : <SignIn />;
+}
+
+/**
+ * بعد الدخول: إن جاء الزائر من صفحة تطلب عضوية (مثل «انشر رسمتك») يرجع إليها.
+ * الوجهة محفوظة في localStorage ساعة واحدة (رابط الإيميل قد يُفتح في تبويب آخر).
+ */
+function returnTo(): boolean {
+  try {
+    const raw = localStorage.getItem(NEXT_KEY);
+    if (!raw) return false;
+    localStorage.removeItem(NEXT_KEY);
+    const { href, at } = JSON.parse(raw) as { href: string; at: number };
+    if (Date.now() - at > 3600_000 || !href.startsWith("/") || href.startsWith("//")) return false;
+    location.replace(href);
+    return true;
+  } catch { return false; }
 }
 
 // ——————————————————— الدخول ———————————————————
@@ -139,8 +157,8 @@ function SignIn() {
   return (
     <section className="acc-card acc-signin">
       <div className="vs-star" aria-hidden>✦</div>
-      <h1>ادخل إلى مَرقوم</h1>
-      <p className="acc-muted">بحسابك يُحفظ تقدّمك في الكتب والقصائد والموسيقى من حيث توقّفت، ومفضّلتك، على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك. بلا حساب يبدأ كل شيء من أوله في كل زيارة.</p>
+      <h1>انضمّ إلى مَرقوم</h1>
+      <p className="acc-muted">بحسابك تُحفظ مفضّلتك وموضع قراءتك على كل أجهزتك، وتُنسب لك رسماتك ومراجعاتك.</p>
 
       {sentTo ? (
         <form className="acc-form" onSubmit={verifyCode} noValidate>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { PolicyNav, PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -21,8 +22,9 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
-        <article className="owner-letter">
+      <main className="container about-layout">
+        <PolicyNav current="/publishing-policy" />
+        <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>سياسة النشر</h1>
             <div className="ornament" aria-hidden>✦</div>
@@ -58,6 +60,7 @@ export default function PublishingPolicyPage() {
 
             <p className="owner-welcome">في مَرقوم، نؤمن بأنّ إبداع اليوم قد يكون إرثُ الغد.</p>
           </div>
+          <PolicySign />
         </article>
       </main>
       <SiteFooter />

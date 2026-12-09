@@ -118,6 +118,7 @@
     }
   ],
   "relations": [
+    {"to": "taqi-al-din", "type": "influenced", "note": "سار مرصد إسطنبول الذي أنشأه تقي الدين على تقاليد مرصد مراغة الذي أسّسه الطوسي، في آلاته ومكتبته وتنظيم الرصد.", "source": {"name": "Wikipedia — Constantinople observatory of Taqi ad-Din", "url": "https://en.wikipedia.org/wiki/Constantinople_observatory_of_Taqi_ad-Din"}},
     {"to": "ptolemy", "type": "wrote-about", "note": "نقد الطوسي في «التذكرة» نموذج بطليموس واقترح بديلاً بمزدوجته.", "source": {"name": "Wikipedia — Nasir al-Din al-Tusi", "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi"}},
     {
       "to": "copernicus",

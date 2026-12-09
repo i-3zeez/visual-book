@@ -1,0 +1,129 @@
+{
+  "slug": "levitan",
+  "name": "ليفيتان",
+  "fullName": "إسحاق إيليتش ليفيتان",
+  "nameLatin": "Isaac Levitan",
+  "epithet": "شاعر المنظر الطبيعي الروسي",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "RU",
+  "countries": [
+    "LT"
+  ],
+  "era": "القرن التاسع عشر",
+  "schools": [
+    "realism"
+  ],
+  "born": {
+    "year": 1860,
+    "date": "1860-08-30",
+    "place": {
+      "name": "كيبارتاي",
+      "country": "LT",
+      "lat": 54.65,
+      "lon": 22.75
+    }
+  },
+  "died": {
+    "year": 1900,
+    "date": "1900-08-04",
+    "place": {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.75,
+      "lon": 37.62
+    }
+  },
+  "summary": "رسّام المزاج الهادئ في الطبيعة الروسية: خريف ذهبي، وثلج يذوب، وأنهار ساكنة.",
+  "bio": {
+    "early": [
+      "وُلد في بلدة صغيرة في ليتوانيا لأسرة فقيرة، وانتقلت أسرته إلى موسكو، ومات أبواه وهو فتى، فعاش في فقر شديد وهو يدرس الرسم."
+    ],
+    "life": [
+      "تتلمذ في مدرسة موسكو للرسم على أليكسي سافراسوف وفاسيلي بولينوف، وصار من «الجوّالين»، جماعة الواقعيين الروس.",
+      "رسم الطبيعة لا كما تُرى فقط بل كما تُحسّ، فسُمّيت لوحاته «لوحات المزاج». ومنها «الخريف الذهبي» و«مارس»، وصار أستاذاً للمنظر الطبيعي في المدرسة التي تخرّج فيها."
+    ],
+    "death": [
+      "أنهكه مرض القلب، فتوفي في موسكو في أغسطس 1900 وهو في التاسعة والثلاثين."
+    ],
+    "distinction": [
+      "أعمق رسّامي المنظر الطبيعي الروسي إحساساً.",
+      "صداقة طويلة مع تشيخوف.",
+      "مزج الواقعية بضوء الانطباعيين."
+    ]
+  },
+  "works": [
+    {
+      "title": "مارس",
+      "year": 1895,
+      "kind": "لوحة",
+      "ref": {
+        "type": "art",
+        "slug": "march-levitan"
+      }
+    },
+    {
+      "title": "الخريف الذهبي",
+      "year": 1895,
+      "kind": "لوحة",
+      "ref": {
+        "type": "art",
+        "slug": "golden-autumn"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "to": "chekhov",
+      "type": "friend",
+      "note": "جمعت ليفيتان وتشيخوف صداقة امتدّت من شبابهما حتى وفاتهما، وقضيا صيفيات متجاورة.",
+      "source": {
+        "name": "Wikipedia — Isaac Levitan",
+        "url": "https://en.wikipedia.org/wiki/Isaac_Levitan"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كيبارتاي",
+      "country": "LT",
+      "lat": 54.65,
+      "lon": 22.75,
+      "from": 1860,
+      "to": 1870,
+      "note": "مولده"
+    },
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.75,
+      "lon": 37.62,
+      "from": 1870,
+      "to": 1900,
+      "note": "دراسته وحياته"
+    },
+    {
+      "name": "ضيعة غوركا، تفير",
+      "country": "RU",
+      "lat": 57.1,
+      "lon": 34.6,
+      "from": 1894,
+      "to": 1895,
+      "note": "رسم «مارس»"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Isaac Levitan",
+      "url": "https://www.britannica.com/biography/Isaak-Ilich-Levitan"
+    },
+    {
+      "name": "Wikipedia — Isaac Levitan",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Levitan"
+    }
+  ]
+}

@@ -16,13 +16,13 @@ const exists = (p) => access(p).then(() => true, () => false);
 const publicPath = (src) => path.join(PUBLIC_DIR, src.replace(/^\//, ""));
 const rightsReport = [];
 // المزاج الثقافي: يطابق MOODS في src/lib/moods.ts
-const MOOD_IDS = ["nostalgia", "solitude", "serenity", "sorrow", "hope", "contemplation"];
+const MOOD_IDS = ["nostalgia",  "solitude",  "serenity",  "sorrow",  "hope",  "contemplation",  "love",  "wisdom",  "exile",  "pride",  "joy",  "wonder",  "loyalty",  "generosity",  "patience",  "loss",  "ambition",  "freedom",  "tenderness",  "revolt",  "anxiety",  "innocence",  "friendship",  "perplexity"];
 const checkMoods = (moods, at) => {
   if (moods == null) return;
   if (!Array.isArray(moods)) return errors.push(at("الحقل moods يجب أن يكون قائمة"));
   const bad = moods.filter((m) => !MOOD_IDS.includes(m));
   if (bad.length) errors.push(at(`مزاج غير معروف: ${bad.join("، ")}`));
-  if (moods.length > 3) warnings.push(at("أكثر من ثلاثة أمزجة يُضعف الاقتراح؛ اختر أقربها"));
+  if (moods.length > 5) warnings.push(at("أكثر من خمسة أمزجة يُضعف الاقتراح؛ اختر أقربها"));
 };
 
 for (const slug of await listBooks()) {

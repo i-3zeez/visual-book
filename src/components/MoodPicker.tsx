@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BookCover } from "./BookCover";
 import { WorkPlayer } from "./people/WorkPlayer";
 import { Poem } from "./Poem";
-import { MOODS, isMoodId, moodOfDay, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
+import { MOODS, isMoodId, moodsOfDay, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
 import type { PublicSubmission } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 
@@ -101,7 +101,9 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
 
 export function MoodPicker({ pools }: { pools: MoodPools }) {
   const [mood, setMood] = useState<MoodId | null>(null);
-  const [today, setToday] = useState<MoodId | null>(null);
+  const eligible = useMemo(() => MOODS.map((m) => m.id).filter((id) => SLOTS.filter(({ id: s }) => pools[id][s].length > 0).length >= 3), [pools]);
+  // أمزجة اليوم تُحسب في المتصفّح بتاريخ جهاز الزائر؛ قبلها نعرض أول ستة حتى لا تقفز الصفحة
+  const [dayMoods, setDayMoods] = useState<MoodId[]>(() => eligible.slice(0, 6));
   const [picks, setPicks] = useState<Picks>({});
   const [visitors, setVisitors] = useState<MoodPick[] | null>(null);
   const [visitorMoods, setVisitorMoods] = useState<Record<string, MoodId[]>>({});
@@ -142,16 +144,16 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
   };
 
-  // «شعور اليوم» شارة تلميح فقط، لا يُختار تلقائياً؛ ونمسح ?mood القديم من الرابط حتى لا يعلق بعد التحديث
+  // نختار أمزجة اليوم، ونمسح ?mood القديم من الرابط حتى لا يعلق بعد التحديث
   useEffect(() => {
-    setToday(moodOfDay());
+    setDayMoods(moodsOfDay(eligible));
     const url = new URL(window.location.href);
     if (url.searchParams.has("mood")) {
       url.searchParams.delete("mood");
       window.history.replaceState(window.history.state, "", url);
     }
     try { sessionStorage.removeItem("marqom-mood-picks"); } catch { /* تصفّح خاص */ }
-  }, []);
+  }, [eligible]);
 
   const clear = () => {
     setMood(null);
@@ -179,14 +181,13 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
         <p>شعورك اليوم، يصاحبك به مَرقوم .. فقط قم بتسميته، وستأتيكَ المُقتَرَحات بناءً عليه</p>
       </div>
       <div className="mood-options" role="group" aria-label="اختر شعورك">
-        {MOODS.map((m) => (
+        {dayMoods.map((id) => MOODS.find((m) => m.id === id)!).map((m) => (
           <button
             key={m.id} type="button" className="mood-option" aria-pressed={mood === m.id}
             onClick={() => (mood === m.id ? clear() : choose(m.id))}
           >
             <span className="mood-emoji" aria-hidden>{m.emoji}</span>
             <span className="mood-name">{m.name}</span>
-            {today === m.id && <span className="mood-today">شعور اليوم</span>}
           </button>
         ))}
       </div>

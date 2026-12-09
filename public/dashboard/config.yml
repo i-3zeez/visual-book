@@ -120,7 +120,7 @@ collections:
         hint: "يُقترح العمل لمن يختار هذا الشعور في «بمَ تشعر اليوم؟». الأدقّ أن توسم صفحات بعينها من مجموعة «صفحات الأعمال»."
         widget: select
         multiple: true
-        max: 3
+        max: 5
         required: false
         options:
           - { label: "🌧 الحنين", value: nostalgia }
@@ -129,6 +129,24 @@ collections:
           - { label: "🥀 الحزن", value: sorrow }
           - { label: "☀ الأمل", value: hope }
           - { label: "🍂 التأمّل", value: contemplation }
+          - { label: "🌹 الحب", value: love }
+          - { label: "🦉 الحكمة", value: wisdom }
+          - { label: "🧳 الغربة", value: exile }
+          - { label: "🐎 العزّة", value: pride }
+          - { label: "🌼 البهجة", value: joy }
+          - { label: "✨ الدهشة", value: wonder }
+          - { label: "🤝 الوفاء", value: loyalty }
+          - { label: "🌾 الكرم", value: generosity }
+          - { label: "⏳ الصبر", value: patience }
+          - { label: "🕯 الفقد", value: loss }
+          - { label: "🏔 الطموح", value: ambition }
+          - { label: "🗝 الحرية", value: freedom }
+          - { label: "🌸 الحنان", value: tenderness }
+          - { label: "🔥 الثورة", value: revolt }
+          - { label: "🌀 القلق", value: anxiety }
+          - { label: "🐣 البراءة", value: innocence }
+          - { label: "☕ الصداقة", value: friendship }
+          - { label: "🌫 الحيرة", value: perplexity }
       - name: source
         label: المصدر والحقوق
         widget: object
@@ -333,7 +351,7 @@ collections:
         hint: "تُقترح هذه الصفحة مقطعاً لمن يختار هذا الشعور في «بمَ تشعر اليوم؟» (حتى ثلاثة)."
         widget: select
         multiple: true
-        max: 3
+        max: 5
         required: false
         options:
           - { label: "🌧 الحنين", value: nostalgia }
@@ -342,6 +360,24 @@ collections:
           - { label: "🥀 الحزن", value: sorrow }
           - { label: "☀ الأمل", value: hope }
           - { label: "🍂 التأمّل", value: contemplation }
+          - { label: "🌹 الحب", value: love }
+          - { label: "🦉 الحكمة", value: wisdom }
+          - { label: "🧳 الغربة", value: exile }
+          - { label: "🐎 العزّة", value: pride }
+          - { label: "🌼 البهجة", value: joy }
+          - { label: "✨ الدهشة", value: wonder }
+          - { label: "🤝 الوفاء", value: loyalty }
+          - { label: "🌾 الكرم", value: generosity }
+          - { label: "⏳ الصبر", value: patience }
+          - { label: "🕯 الفقد", value: loss }
+          - { label: "🏔 الطموح", value: ambition }
+          - { label: "🗝 الحرية", value: freedom }
+          - { label: "🌸 الحنان", value: tenderness }
+          - { label: "🔥 الثورة", value: revolt }
+          - { label: "🌀 القلق", value: anxiety }
+          - { label: "🐣 البراءة", value: innocence }
+          - { label: "☕ الصداقة", value: friendship }
+          - { label: "🌫 الحيرة", value: perplexity }
       - name: image
         label: لوحة الصفحة
         widget: object
@@ -443,7 +479,7 @@ collections:
         hint: "تُقترح اللوحة لمن يختار هذا الشعور في «بمَ تشعر اليوم؟» على الرئيسية."
         widget: select
         multiple: true
-        max: 3
+        max: 5
         required: false
         options:
           - { label: "🌧 الحنين", value: nostalgia }
@@ -452,6 +488,24 @@ collections:
           - { label: "🥀 الحزن", value: sorrow }
           - { label: "☀ الأمل", value: hope }
           - { label: "🍂 التأمّل", value: contemplation }
+          - { label: "🌹 الحب", value: love }
+          - { label: "🦉 الحكمة", value: wisdom }
+          - { label: "🧳 الغربة", value: exile }
+          - { label: "🐎 العزّة", value: pride }
+          - { label: "🌼 البهجة", value: joy }
+          - { label: "✨ الدهشة", value: wonder }
+          - { label: "🤝 الوفاء", value: loyalty }
+          - { label: "🌾 الكرم", value: generosity }
+          - { label: "⏳ الصبر", value: patience }
+          - { label: "🕯 الفقد", value: loss }
+          - { label: "🏔 الطموح", value: ambition }
+          - { label: "🗝 الحرية", value: freedom }
+          - { label: "🌸 الحنان", value: tenderness }
+          - { label: "🔥 الثورة", value: revolt }
+          - { label: "🌀 القلق", value: anxiety }
+          - { label: "🐣 البراءة", value: innocence }
+          - { label: "☕ الصداقة", value: friendship }
+          - { label: "🌫 الحيرة", value: perplexity }
 
   # ———————————————————————— مجلّة مَرقوم ————————————————————————
   - name: magazine_issues

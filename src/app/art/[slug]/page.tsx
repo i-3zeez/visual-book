@@ -5,6 +5,7 @@ import { artImageUrl, commonsPage, getAllArtworks, getArtSlugs, getArtwork } fro
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ArtImage } from "@/components/Art";
 import { ArtZoom } from "@/components/ArtZoom";
+import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -56,20 +57,30 @@ export default async function ArtworkPage({ params }: Props) {
           <div className="ornament" aria-hidden>✦</div>
         </header>
 
+        <nav className="pp-toc pp-toc-center" aria-label="أقسام اللوحة">
+          {[
+            ["about", "اللوحة"],
+            ...(art.context?.length ? [["story", "قصتها وتاريخها"]] : []),
+            ...(art.details?.length ? [["details", "تأمّل في التفاصيل"]] : []),
+            ...(art.artistNote ? [["artist", "عن الرسّام"]] : []),
+            ["rights", "المصدر والحقوق"],
+          ].map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
+        </nav>
+
         <div className="art-body">
           <div>
-            <section className="section">
+            <section className="section" id="about">
               <h2>اللوحة</h2>
               <div className="prose">{art.description.map((p, k) => <p key={k}>{p}</p>)}</div>
             </section>
             {!!art.context?.length && (
-              <section className="section">
+              <section className="section" id="story">
                 <h2>قصتها وتاريخها</h2>
                 <div className="prose">{art.context.map((p, k) => <p key={k}>{p}</p>)}</div>
               </section>
             )}
             {!!art.details?.length && (
-              <section className="section">
+              <section className="section" id="details">
                 <h2>تأمّل في التفاصيل</h2>
                 <div className="art-details">
                   {art.details.map((d) => (
@@ -79,13 +90,13 @@ export default async function ArtworkPage({ params }: Props) {
               </section>
             )}
             {art.artistNote && (
-              <section className="section">
+              <section className="section" id="artist">
                 <h2>عن الرسّام</h2>
                 <div className="prose"><p>{art.artistNote}</p></div>
                 {art.artist.person && <p><Link href={`/people/${art.artist.person}`} className="btn">{art.artist.gender === "female" ? "سيرتها" : "سيرته"} في موسوعة الأعلام ←</Link></p>}
               </section>
             )}
-            <section className="section">
+            <section className="section" id="rights">
               <h2>المصدر والحقوق</h2>
               {art.image.commons ? (
                 <p className="source-note">

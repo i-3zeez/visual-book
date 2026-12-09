@@ -326,7 +326,7 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw-node:hover text, .nw-node:focus-visible text { opacity: 1; font-weight: 700; }
 .nw-node[data-sel] text { fill: var(--accent); font-weight: 700; }
 .nw-node[data-dim] { opacity: 0.15; }
-.nw-panel { position: sticky; top: 1rem; padding: 1.2rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--accent); max-height: calc(100vh - 2rem); overflow: auto; }
+.nw-panel { position: sticky; top: calc(var(--header-h, 64px) + 1rem); scroll-margin-top: calc(var(--header-h, 64px) + 1rem); padding: 1.2rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--accent); max-height: calc(100vh - var(--header-h, 64px) - 2rem); overflow: auto; }
 .nw-panel-head { display: grid; margin-bottom: 0.8rem; }
 .nw-panel-name { font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); }
 .nw-panel-span { color: var(--muted); }

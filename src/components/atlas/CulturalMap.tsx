@@ -3,6 +3,7 @@
 import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { revealPanel } from "@/lib/reveal-panel";
 import {
   ATLAS_FIELDS, fmtLife, type AtlasField, type AtlasPerson, type MapCountry,
 } from "@/lib/atlas-types";
@@ -83,10 +84,8 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
 
   const choose = (code: string) => {
     setSelected((s) => (s === code ? null : code));
-    // على الجوال: انزل إلى قائمة الأعلام
-    if (window.matchMedia("(max-width: 860px)").matches) {
-      requestAnimationFrame(() => panelRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
-    }
+    // اعرض النتيجة فوراً: الشريط الجانبي يصعد إلى أسماء البلد
+    revealPanel(panelRef.current);
   };
 
   // ——— التحريك بالسحب والتكبير ———

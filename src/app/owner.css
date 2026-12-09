@@ -149,3 +149,9 @@
 }
 .owner-body .vision-h:first-child { margin-top: 0; }
 .owner-body .vision-h::after { content: ""; flex: 1; height: 1px; background: color-mix(in srgb, var(--gold) 35%, transparent); }
+
+/* صفحة «الإبلاغ عن محتوى»: زرّ تقديم البلاغ */
+.report-cta { text-align: center; }
+.report-cta .btn { font-size: 1.1rem; padding-inline: 2.4rem; }
+.report-mail { margin-top: 0.7rem; font-size: 0.9rem; color: var(--muted); }
+.report-mail a { color: var(--gold); text-decoration: none; unicode-bidi: isolate; }

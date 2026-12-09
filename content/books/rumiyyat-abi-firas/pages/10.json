@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "rumiyyat-abi-firas",
+  "number": 10,
+  "chapter": "مصابي جليل والعزاء جميل (الأبيات ٢١–٢٥)",
+  "form": "verse",
+  "text": "لقيت نجوم الأفق وهي صوارم،\nوخضت سواد الليل، وهو خيول\n\nولم أرع للنفس الكريمة خلة،\nعشية لم يعطف علي خليل\n\nولكن لقيت الموت، حتى تركتها،\nوفيها وفي حد الحسام فلول\n\nومن لم يوق الله فهو ممزق!\nومن لم يعز الله، فهو ذليل!\n\nومن لم يرده الله، في الأمر كله،\nفليس لمخلوق إليه سبيل",
+  "scene": {
+    "title": "يا أمّتا",
+    "description": "أمّ عربية تنتظر عند باب دارها في حلب، وتنظر إلى الطريق.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rumiyyat-abi-firas/images/10.svg",
+    "alt": "أمّ عربية تنتظر عند باب دارها في حلب، وتنظر إلى الطريق.",
+    "status": "placeholder",
+    "prompt": "An Arab mother waiting at the door of her house in Aleppo, looking down the road",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "tenderness",
+    "patience"
+  ]
+}

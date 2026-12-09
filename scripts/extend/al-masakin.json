@@ -1,0 +1,244 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "skip": {
+  "0": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "1": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "4": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "6": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "8": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "10": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "12": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "14": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "16": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "18": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "20": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "22": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "24": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "26": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "28": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "30": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "32": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "34": "ليس من نص الكتاب (عنوان أو هوامش فارغة)",
+  "2": "«الفاتحة» بقلم محمد سعيد العريان، ليست من نص الرافعي"
+ },
+ "defaultKind": "study",
+ "chapterTitles": {
+  "3": "صفحة من كمال النبوّة وأخلاق سيّد الخلق",
+  "15": "الشيخ علي",
+  "17": "في وحي الروح",
+  "31": "الحرب",
+  "33": "الجمال والحب",
+  "35": "الدين ولادة ثانية"
+ },
+ "scenes": {
+  "3": [
+   {
+    "title": "كمال النبوّة",
+    "kind": "desert",
+    "mood": "رحمة، زهد",
+    "description": "رجل على ناقة في صحراء الحجاز يقسم ما بيده بين الفقراء تحت شمس الأصيل.",
+    "prompt": "A humble figure in the Hejaz desert at dusk sharing bread with the poor, seen from afar, no faces",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "صفحة من الغيب",
+    "kind": "night",
+    "mood": "تأمّل",
+    "description": "سماء ليلية عميقة فوق قرية مصرية، ونجم واحد ساطع.",
+    "prompt": "Deep night sky over an Egyptian village, one bright star",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "صفحة من الحكمة",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "كتاب مفتوح تحت سراج على حصير.",
+    "prompt": "An open book under an oil lamp on a straw mat",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "مقدّمة الطبعة الثانية",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "الرافعي جالس إلى مكتبه في طنطا يكتب، وخلفه نافذة على شارع فقير.",
+    "prompt": "An Egyptian writer at his desk in Tanta writing, window onto a poor street",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "مقدّمة الطبعة الأولى",
+    "kind": "alley",
+    "mood": "شفقة",
+    "description": "زقاق ضيّق في طنطا، وأطفال حفاة عند باب بيت طيني.",
+    "prompt": "A narrow alley in Tanta, barefoot children by a mud-brick doorway",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "غرض الكتاب",
+    "kind": "study",
+    "mood": "رحمة",
+    "description": "يد تمسك قلماً فوق ورقة، وعلى الطاولة رغيف خبز.",
+    "prompt": "A hand holding a pen over paper, a loaf of bread on the table",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الشيخ علي",
+    "kind": "alley",
+    "mood": "حكمة، فقر",
+    "description": "شيخ فقير بعمامة بيضاء وثوب مرقّع يمشي في السوق بعينين تبتسمان.",
+    "prompt": "A poor old sheikh in a patched robe and white turban walking through a market with smiling eyes",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "في وحي الروح",
+    "kind": "dawn",
+    "mood": "صفاء",
+    "description": "فجر على حقول الدلتا، وطيور بيضاء تطير فوق الماء.",
+    "prompt": "Dawn over Nile delta fields, white egrets over the water",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الفقر والفقير",
+    "kind": "alley",
+    "mood": "فقر، صبر",
+    "description": "أسرة فقيرة تتقاسم رغيفاً واحداً في غرفة خالية.",
+    "prompt": "A poor family sharing one loaf in a bare room, warm light",
+    "moods": [
+     "patience",
+     "generosity"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "مسكينة! مسكينة!",
+    "kind": "alley",
+    "mood": "حزن",
+    "description": "امرأة فقيرة ملتحفة بالسواد تحمل طفلها على باب مسجد.",
+    "prompt": "A poor woman wrapped in black carrying her child at a mosque door",
+    "moods": [
+     "sorrow",
+     "tenderness"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "لؤم المال",
+    "kind": "palace",
+    "mood": "قسوة",
+    "description": "يد مكتنزة تقبض على كيس ذهب، وفي الظلّ أيدٍ نحيلة ممدودة.",
+    "prompt": "A plump hand gripping a bag of gold, thin hands reaching from the shadow",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "وهم الحياة والسعادة",
+    "kind": "field",
+    "mood": "تأمّل",
+    "description": "فلاح يستريح تحت شجرة جمّيز عند الظهيرة.",
+    "prompt": "A peasant resting under a sycamore tree at noon",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "سحق اللؤلؤة",
+    "kind": "shore",
+    "mood": "أسى",
+    "description": "لؤلؤة بيضاء على صخر عند البحر، والموج يقترب منها.",
+    "prompt": "A white pearl on a rock by the sea, waves approaching",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "الحظ",
+    "kind": "city",
+    "mood": "حيرة",
+    "description": "عجلة خشبية كبيرة في ساحة سوق، والناس يرفعون أبصارهم إليها.",
+    "prompt": "A large wooden wheel in a market square, people looking up at it",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "الحرب",
+    "kind": "storm",
+    "mood": "فزع",
+    "description": "دخان بعيد في الأفق، وفي المقدّمة قرية مصرية تنتظر أخبار الحرب.",
+    "prompt": "Distant smoke on the horizon, an Egyptian village in the foreground awaiting war news",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "الجمال والحب",
+    "kind": "garden",
+    "mood": "رقّة",
+    "description": "وردة بيضاء في حديقة بيت قديم، وضوء ناعم.",
+    "prompt": "A white rose in the garden of an old house, soft light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "الدين ولادة ثانية",
+    "kind": "dawn",
+    "mood": "سكينة",
+    "description": "مئذنة تشرق عليها شمس الفجر فوق بيوت طينية.",
+    "prompt": "A minaret lit by the dawn sun above mud-brick houses",
+    "moods": [
+     "serenity",
+     "hope"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "rumiyyat-abi-firas",
+  "number": 11,
+  "chapter": "أقول وقد ناحت بقربي حمامة",
+  "form": "verse",
+  "text": "أقول وقد ناحت بقربي حمامة:\nأيا جارتا هل بات حالك حالي؟\n\nمعاذ الهوى! ماذقت طارقة النوى،\nولا خطرت منك الهموم ببال\n\nأتحمل محزون الفؤاد قوادم\nعلى غصن نائي المسافة عال؟\n\nأيا جارتا، ما أنصف الدهر بيننا!\nتعالي أقاسمك الهموم، تعالي!\n\nتعالي تري روحا لدي ضعيفة،\nتردد في جسم يعذب بالي\n\nأيضحك مأسور، وتبكي طليقة،\nويسكت محزون، ويندب سال؟\n\nلقد كنت أولى منك بالدمع مقلة؛\nولكن دمعي في الحوادث غال!",
+  "scene": {
+    "title": "أيا جارتا",
+    "description": "حمامة تنوح على غصن عالٍ قرب نافذة سجن، والأسير يحادثها.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rumiyyat-abi-firas/images/11.svg",
+    "alt": "حمامة تنوح على غصن عالٍ قرب نافذة سجن، والأسير يحادثها.",
+    "status": "placeholder",
+    "prompt": "A dove cooing on a high branch near a prison window, the captive speaking to it",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "sorrow"
+  ]
+}

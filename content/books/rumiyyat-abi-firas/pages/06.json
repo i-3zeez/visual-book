@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "rumiyyat-abi-firas",
+  "number": 6,
+  "chapter": "لأيّكم أذكر (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "لأيكمم أذكر؟\nوفي أيكم أفكر؟\n\nوكم لي على بلدتي،\nبكاء ومستعبر؟\n\nففي حلب عدتي،\nوعزي، والمفخر\n\nوفي «منبج»، من رضا\nه، أنفس ما أذخر\n\nومن حبه زلفة،\nبها يكرم المحشر\n\nوأصبية، كالفراخ،\nأكبرهم أصغر\n\nوقوم ألفناهم،\nوغصن الصبا أخضر\n\nيخيل لي أمرهم\nكأنهم حضر\n\nفحزني لا ينقضي،\nودمعي ما يفتر\n\nوما هذه أدمعي،\nولا ذا الذي أضمر",
+  "scene": {
+    "title": "ففي حلب عُدّتي",
+    "description": "حلب وقلعتها في ضوء الصباح، وأطفال صغار عند باب دار.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rumiyyat-abi-firas/images/06.svg",
+    "alt": "حلب وقلعتها في ضوء الصباح، وأطفال صغار عند باب دار.",
+    "status": "placeholder",
+    "prompt": "Aleppo and its citadel in morning light, little children at the door of a house",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "tenderness"
+  ]
+}

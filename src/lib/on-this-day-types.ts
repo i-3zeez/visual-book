@@ -92,7 +92,7 @@ export const TYPE_SECTIONS: { type: DayItemType; title: string; icon: string }[]
   { type: "premiere", title: "عروض أولى", icon: "🎼" },
   { type: "exhibition", title: "معارض", icon: "🖼" },
   { type: "event", title: "أحداث ثقافية", icon: "🏛" },
-  { type: "history", title: "أحداث سياسية وتاريخية", icon: "⚑" },
+  { type: "history", title: "أحداث تاريخية واختراعات", icon: "⚑" },
 ];
 
 /** وصف قصير لنوع الذكرى في المختارات واللوحة الجانبية */

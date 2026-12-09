@@ -1,0 +1,101 @@
+{
+  "slug": "abd-al-qahir-al-jurjani",
+  "name": "عبد القاهر الجرجاني",
+  "fullName": "أبو بكر عبد القاهر بن عبد الرحمن الجرجاني",
+  "nameLatin": "Abd al-Qahir al-Jurjani",
+  "epithet": "واضع علم البلاغة",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "نحوي",
+    "بلاغي"
+  ],
+  "country": "IR",
+  "era": "العصر العباسي",
+  "born": {
+    "year": 1009,
+    "approx": true,
+    "label": "نحو 400هـ / 1009م",
+    "place": {
+      "name": "جرجان",
+      "country": "IR",
+      "lat": 36.84,
+      "lon": 54.44
+    }
+  },
+  "died": {
+    "year": 1078,
+    "label": "471هـ / 1078م",
+    "place": {
+      "name": "جرجان",
+      "country": "IR",
+      "lat": 36.84,
+      "lon": 54.44
+    }
+  },
+  "summary": "إمام البلاغة العربية، صاحب «دلائل الإعجاز» و«أسرار البلاغة» ونظرية «النظم».",
+  "bio": {
+    "early": [
+      "وُلد في جرجان على بحر قزوين، ولم يغادرها طلباً للعلم، بل تعلّم فيها على أبي الحسين محمد بن الحسين الفارسي، ابن أخت أبي علي الفارسي."
+    ],
+    "life": [
+      "قرأ كتب النحو واللغة والشعر قراءة عميقة، وانتهى إلى أن بلاغة الكلام ليست في الألفاظ وحدها ولا في المعاني وحدها، بل في «النظم»: تعلّق الكلم بعضها ببعض على قوانين النحو.",
+      "شرح «الإيضاح» لأبي علي الفارسي في كتابه «المقتصد»، وألّف «العوامل المئة» للمبتدئين، وجعل «أسرار البلاغة» للتشبيه والاستعارة."
+    ],
+    "death": [
+      "توفي في جرجان سنة 471هـ."
+    ],
+    "distinction": [
+      "نظرية النظم.",
+      "تأسيس علمَي المعاني والبيان.",
+      "تحليل الشعر بعين الناقد اللغوي."
+    ]
+  },
+  "works": [
+    {
+      "title": "دلائل الإعجاز",
+      "kind": "كتاب في البلاغة"
+    },
+    {
+      "title": "أسرار البلاغة",
+      "kind": "كتاب في البلاغة"
+    },
+    {
+      "title": "المقتصد في شرح الإيضاح",
+      "kind": "كتاب في النحو"
+    }
+  ],
+  "relations": [
+    {
+      "to": "abu-ali-al-farisi",
+      "type": "wrote-about",
+      "note": "شرح عبد القاهر كتاب «الإيضاح» لأبي علي الفارسي في «المقتصد»، وتعلّم على ابن أخته.",
+      "source": {
+        "name": "Wikipedia — Abd al-Qahir al-Jurjani",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Qahir_al-Jurjani"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "name": "جرجان",
+      "country": "IR",
+      "lat": 36.84,
+      "lon": 54.44,
+      "from": 1009,
+      "to": 1078,
+      "note": "عاش فيها عمره كلّه"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — ʿAbd al-Qāhir al-Jurjānī",
+      "url": "https://www.britannica.com/biography/Abd-al-Qahir-al-Jurjani"
+    },
+    {
+      "name": "Wikipedia — Abd al-Qahir al-Jurjani",
+      "url": "https://en.wikipedia.org/wiki/Abd_al-Qahir_al-Jurjani"
+    }
+  ]
+}

@@ -45,6 +45,22 @@ ${Array.from({ length: 6 }, (_, k) => `<path d="M40,${600 + k * 28} q40,-22 80,0
   "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], sun: "#e8dcf0", motif: `
 <path d="M330,120 l-40,120 l50,-10 l-60,150" stroke="#f6e0a0" stroke-width="6" fill="none"/>
 <path d="M300,720 L300,560 M300,520 L190,600 L410,600 Z M300,470 L210,540 L390,540 Z M300,420 L230,480 L370,480 Z" stroke="#0c0a14" stroke-width="10" fill="#0c0a14"/>`, ground: "#1a1428" },
+  // الأدب الكبير (ابن المقفّع): كتاب مفتوح وقلم تحت قنديل ذهبي
+  "al-adab-al-kabir": { bg: ["#1c140c", "#4a3420", "#a07a46"], sun: "#f4dca0", motif: `
+<path d="M160,640 Q300,600 300,640 Q300,600 440,640 L440,700 Q300,660 300,700 Q300,660 160,700 Z" fill="#efe4c8" stroke="url(#gold)" stroke-width="3"/>
+<line x1="380" y1="520" x2="320" y2="640" stroke="url(#gold)" stroke-width="6"/>
+<path d="M300,330 l-30,60 l60,0 Z" fill="url(#gold)"/><circle cx="300" cy="420" r="26" fill="#f6d690" opacity=".8"/>`, ground: "#24180e" },
+  // المساكين (الرافعي): رغيف خبز ويد ممدودة تحت هلال
+  "al-masakin": { bg: ["#16120e", "#3e3226", "#8a7458"], sun: "#efe2c4", motif: `
+<ellipse cx="300" cy="640" rx="110" ry="40" fill="#c8945a" stroke="url(#gold)" stroke-width="3"/>
+<path d="M250,632 q50,-20 100,0" stroke="#7a5430" stroke-width="4" fill="none"/>
+<path d="M420,760 Q400,700 360,680 L330,672 Q320,668 326,660 L380,664" stroke="#e8d2b0" stroke-width="10" fill="none" stroke-linecap="round"/>`, ground: "#221a12" },
+  // روميّات أبي فراس: حمامة على غصن أمام نافذة سجن
+  "rumiyyat-abi-firas": { bg: ["#0a0e1c", "#22305a", "#6a6a8a"], sun: "#e6ecf8", motif: `
+<path d="M200,720 L200,430 Q300,330 400,430 L400,720 Z" fill="#070a14" stroke="url(#gold)" stroke-width="4"/>
+${[240, 280, 320, 360].map((x) => `<line x1="${x}" y1="400" x2="${x}" y2="720" stroke="url(#gold)" stroke-width="4"/>`).join("")}
+<path d="M120,470 Q200,460 260,480" stroke="#3a2a1a" stroke-width="7" fill="none"/>
+<path d="M160,458 q20,-26 46,-10 q14,-6 22,2 l-12,6 q-8,18 -36,16 q-16,-2 -20,-14 Z" fill="#eef0f6"/>`, ground: "#0c1222" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

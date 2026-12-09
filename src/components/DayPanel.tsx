@@ -143,7 +143,7 @@ export function DayPanel() {
             <span className="dp-hm">{time}</span>
             <span className="dp-sec">{"\u200E:"}{seconds}</span>
           </span>
-          <span className="dp-period">{period}</span>
+          <span className={h < 12 ? "dp-period" : "dp-period dp-pm"}>{period}</span>
         </time>
         <div className="dp-weekday">{weekday}</div>
       </div>

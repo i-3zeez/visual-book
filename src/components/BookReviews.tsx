@@ -4,6 +4,8 @@ import type { WorkNoun } from "@/lib/work-noun";
 import { useEffect, useState } from "react";
 import { LIMITS, type PublicReview } from "@/lib/submission-types";
 import { arabicNumber } from "@/lib/text";
+import { accessToken, authEnabled, useMe } from "@/lib/auth";
+import Link from "next/link";
 import "@/app/visitors.css";
 
 /** نجوم للعرض فقط؛ value قد يكون كسراً (٤٫٥) فتُملأ النجمة جزئياً */
@@ -47,6 +49,10 @@ export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا
   const [text, setText] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState<string | null>(null);
+  const [replaced, setReplaced] = useState(false);
+  const me = useMe();
+  // اسم العضو يُملأ تلقائياً ويبقى قابلاً للتعديل
+  useEffect(() => { if (me?.name) setName((n) => n || me.name); }, [me?.name]);
 
   useEffect(() => {
     let alive = true;
@@ -70,9 +76,13 @@ export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 20_000);
     try {
-      const res = await fetch("/api/reviews", { method: "POST", body: fd, signal: ctrl.signal });
-      const d = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string };
+      const token = await accessToken();
+      const res = await fetch("/api/reviews", {
+        method: "POST", body: fd, signal: ctrl.signal, headers: token ? { Authorization: `Bearer ${token}` } : undefined,
+      });
+      const d = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string; replaced?: boolean };
       if (!res.ok || !d.ok) throw new Error(d.message || "تعذّر الإرسال. حاول بعد قليل.");
+      setReplaced(!!d.replaced);
       setState("done");
     } catch (err) {
       setState("idle");
@@ -112,8 +122,8 @@ export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا
       {state === "done" ? (
         <div className="vs-thanks rv-thanks" role="status">
           <div className="vs-star" aria-hidden>✦</div>
-          <h2>وصلت مراجعتك، شكراً لك</h2>
-          <p>تُنشر هنا بعد مراجعتها.</p>
+          <h2>{replaced ? "حدّثنا مراجعتك، شكراً لك" : "وصلت مراجعتك، شكراً لك"}</h2>
+          <p>{replaced ? "حلّت محلّ مراجعتك السابقة، وتُنشر هنا بعد مراجعتها." : "تُنشر هنا بعد مراجعتها."}</p>
         </div>
       ) : (
         <form className="vs-form rv-form" onSubmit={submit} noValidate>
@@ -164,7 +174,12 @@ export function BookReviews({ slug, noun = { noun: "الكتاب", demo: "هذا
             <button className="btn btn-primary vs-submit" type="submit" disabled={state === "sending"}>
               {state === "sending" ? "يُرسَل…" : "أرسل مراجعتك"}
             </button>
-            <span className="vs-note">تُنشر بعد مراجعتها.</span>
+            <span className="vs-note">
+              تُنشر بعد مراجعتها.
+              {authEnabled && (me
+                ? " مراجعة واحدة لكل عضو: إن كتبت ثانية حلّت محلّ الأولى."
+                : <> <Link href="/account">سجّل دخولك</Link> لتُحفظ مراجعتك في حسابك.</>)}
+            </span>
           </div>
         </form>
       )}

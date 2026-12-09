@@ -14,15 +14,22 @@ const isDev = process.env.NODE_ENV !== "production";
  * - الخطوط والصوت والموسيقى: من الموقع نفسه فقط.
  * - 'unsafe-inline' للسكربت لازم لسكربتات Next.js المضمّنة وسكربت الوضع الليلي في layout.tsx.
  */
+/** حسابات الزوّار (Supabase): المتصفّح يكلّمه مباشرة، وصور قوقل الشخصية تظهر كما هي */
+const supabaseOrigin = (() => {
+  try { return new URL(process.env.NEXT_PUBLIC_SUPABASE_URL ?? "").origin; } catch { return ""; }
+})();
+const authConnect = supabaseOrigin ? ` ${supabaseOrigin} ${supabaseOrigin.replace(/^https:/, "wss:")}` : "";
+const authImg = supabaseOrigin ? ` ${supabaseOrigin} https://*.googleusercontent.com` : "";
+
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://*.wikimedia.org",
+  `img-src 'self' data: blob: https://*.wikimedia.org${authImg}`,
   "font-src 'self' data:",
   // تسجيلات الأعمال الموسيقية في صفحات الأعلام من ويكيميديا كومنز
   "media-src 'self' blob: https://upload.wikimedia.org",
-  `connect-src 'self'${isDev ? " ws:" : ""}`,
+  `connect-src 'self'${authConnect}${isDev ? " ws:" : ""}`,
   "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",
@@ -90,7 +97,11 @@ const nextConfig: NextConfig = {
         },
         // «سير ذاتية» دُمجت في «المتحف الثقافي»
         async redirects() {
-          return [{ source: "/people", destination: "/museum", permanent: true }];
+          return [
+            { source: "/people", destination: "/museum", permanent: true },
+            // كلمة المؤسّس انتقلت إلى المسار الذي اختاره المؤسّس
+            { source: "/owner-word", destination: "/founder", permanent: true },
+          ];
         },
         async rewrites() {
           return [

@@ -30,6 +30,8 @@ export interface Submission {
   /** مراجعة الكتاب: معرّف الكتاب (slug) والتقييم من ١ إلى ٥ */
   book?: string;
   rating?: number;
+  /** صاحب المشاركة إن كان عضواً مسجَّلاً (لا يظهر للعموم) */
+  userId?: string;
 }
 
 /** ما يُعرض للعموم بعد الاعتماد */
@@ -80,3 +82,16 @@ export const LIMITS = {
 export const KIND_LABEL: Record<EntryKind, string> = { reflection: "خاطرة", art: "رسمة", poem: "قصيدة", review: "مراجعة كتاب" };
 export const isSubmissionKind = (k: unknown): k is SubmissionKind => k === "reflection" || k === "art" || k === "poem";
 export const ANONYMOUS = "زائر من مَرقوم";
+
+/** مشاركة العضو كما تظهر له في صفحة «حسابي» مع حالتها */
+export interface MyEntry {
+  id: string;
+  kind: EntryKind;
+  status: SubmissionStatus;
+  createdAt: string;
+  title: string;
+  text?: string;
+  image?: Submission["image"];
+  book?: string;
+  rating?: number;
+}

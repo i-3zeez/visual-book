@@ -5,7 +5,7 @@ import { isShelfSort, type ShelfSort } from "./sort";
 
 /**
  * تفضيلات القارئ وتقدّم القراءة، محفوظة في localStorage على جهاز المستخدم.
- * لا توجد حسابات أو خادم في هذه المرحلة؛ يمكن لاحقاً مزامنتها مع حساب المستخدم.
+ * للعضو المسجَّل يتزامن موضع القراءة مع حسابه (src/lib/account.ts).
  */
 
 export type Theme = "light" | "sepia" | "dark";
@@ -114,6 +114,25 @@ export function useProgress(slug: string) {
 
 export function saveProgress(slug: string, pageId: string, time: number) {
   writeKey(progressKey(slug), { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() });
+  // للعضو المسجَّل: يُرفع الموضع إلى حسابه (انظر ReadingSync)
+  try { window.dispatchEvent(new CustomEvent("vb:progress", { detail: slug })); } catch { /* خادم */ }
+}
+
+/** كتابة موضع جاء من الحساب (أحدث من الجهاز) دون إعادة رفعه */
+export function writeProgress(slug: string, p: Progress) {
+  writeKey(progressKey(slug), p);
+}
+
+/** الكتب التي لها موضع قراءة محفوظ على هذا الجهاز */
+export function localProgressSlugs(): string[] {
+  const out: string[] = [];
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k?.startsWith("vb:progress:")) out.push(k.slice("vb:progress:".length));
+    }
+  } catch { /* ممنوع */ }
+  return out;
 }
 
 // ——— ترتيب الرفوف (اختيار واحد لكل الرفوف، يبقى بين الزيارات) ———

@@ -72,14 +72,15 @@
 .vs-label i, .vs-optional legend i { font-style: normal; font-weight: 400; color: var(--muted); font-size: 0.85rem; }
 .vs-label .req { font-weight: 400; color: var(--accent); font-size: 0.85rem; }
 .field-count { margin-inline-start: auto; font-weight: 400; font-size: 0.8rem; color: var(--muted); }
-.vs-form input:not([type="checkbox"]):not([type="file"]), .vs-form textarea {
+.vs-form input:not([type="checkbox"]):not([type="file"]), .vs-form textarea,
+.acc-form input:not([type="checkbox"]):not([type="file"]), .acc-form textarea {
   width: 100%; font: inherit; font-size: 1.05rem; color: var(--ink);
   background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-sm);
   padding: 0.7rem 0.9rem; transition: border-color 0.2s, box-shadow 0.2s;
 }
-.vs-form textarea { line-height: 2; resize: vertical; min-height: 7rem; }
-.vs-form input::placeholder, .vs-form textarea::placeholder { color: var(--muted); opacity: 0.8; }
-.vs-form input:focus-visible, .vs-form textarea:focus-visible {
+.vs-form textarea, .acc-form textarea { line-height: 2; resize: vertical; min-height: 7rem; }
+.vs-form input::placeholder, .vs-form textarea::placeholder, .acc-form input::placeholder, .acc-form textarea::placeholder { color: var(--muted); opacity: 0.8; }
+.vs-form input:focus-visible, .vs-form textarea:focus-visible, .acc-form input:focus-visible, .acc-form textarea:focus-visible {
   outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--highlight);
 }
 
@@ -243,3 +244,4 @@
 .rv-head strong { color: var(--ink); }
 .rv-item p { margin: 0; color: var(--ink-soft); line-height: 2; white-space: pre-line; }
 .adm-facts .rv-stars { font-size: 1.15rem; }
+.vs-consent a { color: var(--gold, var(--accent)); text-underline-offset: 4px; }

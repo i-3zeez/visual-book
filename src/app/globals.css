@@ -903,6 +903,8 @@ html, body { overflow-x: clip; }
 .dp-hms { display: inline-flex; align-items: baseline; }
 .dp-sec { font-size: 1.15rem; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.7em; }
 .dp-period { font-size: 1.35rem; color: var(--gold, var(--accent)); }
+.dp-period.dp-pm { color: #1f3a6b; }
+[data-theme="dark"] .dp-period.dp-pm { color: #7d9fe0; }
 .dp-weekday { margin-top: 0.45rem; font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
 .dp-dates { margin: 0; display: grid; gap: 0.55rem; }
 .dp-dates > div { display: grid; gap: 0.1rem; }
@@ -1487,3 +1489,10 @@ html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { 
 /* القائمة المنسدلة: بلا لمعة ولا توهّج إطلاقاً */
 .nav-menu a::after, .nav-sheet-item::after, .nav-sheet-subs a::after { display: none !important; }
 .nav-menu a:hover, .nav-sheet-item:hover, .nav-sheet-subs a:hover { box-shadow: none !important; }
+
+/* زرّ «حسابي» في الترويسة: صورة العضو أو أوّل حرف من اسمه */
+.account-btn img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px var(--gold, var(--accent)); }
+.account-initial {
+  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--gold, var(--accent)); color: var(--ink-deep, #111827); font-family: var(--font-display); font-size: 1rem; line-height: 1;
+}

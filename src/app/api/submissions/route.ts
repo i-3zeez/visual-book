@@ -5,6 +5,7 @@ import {
 import { ANONYMOUS, LIMITS, isSubmissionKind, type Submission, type SubmissionKind } from "@/lib/submission-types";
 import { clientIp, requestHost } from "@/lib/request-host";
 import { cleanMoods } from "@/lib/moods";
+import { userFromRequest } from "@/lib/auth-server";
 
 export const dynamic = "force-dynamic";
 
@@ -57,6 +58,8 @@ export async function POST(req: NextRequest) {
     name: clean(form.get("name"), LIMITS.name) || ANONYMOUS,
     title: clean(form.get("title"), LIMITS.title),
   };
+  const user = await userFromRequest(req.headers);
+  if (user) base.userId = user.id;
   const moods = cleanMoods(form.getAll("moods"));
   if (moods.length) base.moods = moods;
 

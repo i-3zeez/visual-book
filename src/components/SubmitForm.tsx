@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { accessToken, useMe } from "@/lib/auth";
 import { LIMITS, type SubmissionKind } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 import { Poem } from "./Poem";
@@ -83,6 +84,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const me = useMe();
 
   useEffect(() => () => { if (img) URL.revokeObjectURL(img.url); }, [img]);
 
@@ -123,7 +125,9 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
     }
     setState("sending");
     try {
-      const res = await fetch("/api/submissions", { method: "POST", body: fd });
+      // العضو المسجَّل تُنسب مشاركته إلى حسابه وتظهر في صفحة «حسابي»
+      const token = await accessToken();
+      const res = await fetch("/api/submissions", { method: "POST", body: fd, headers: token ? { Authorization: `Bearer ${token}` } : undefined });
       const data = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string };
       if (!res.ok || !data.ok) throw new Error(data.message || "تعذّر الإرسال. حاول مرة أخرى.");
       setState("done");
@@ -186,7 +190,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
         </label>
         <label className="vs-field">
           <span className="vs-label">{c.nameLabel} <i>اختياري</i></span>
-          <input name="name" maxLength={LIMITS.name} placeholder="يظهر كما تكتبه، أو «زائر من مَرقوم»" autoComplete="nickname" />
+          <input name="name" maxLength={LIMITS.name} placeholder="يظهر كما تكتبه، أو «زائر من مَرقوم»" autoComplete="nickname" defaultValue={me?.name ?? ""} key={me?.name ?? ""} />
         </label>
       </div>
 
@@ -270,7 +274,8 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       <label className="vs-consent">
         <input type="checkbox" name="consent" value="yes" required />
         <span>
-          أقرّ بأن {c.own}، وأوافق على نشرها في منصّة مَرقوم بعد مراجعتها.
+          أقرّ بأن {c.own}، وأوافق على نشرها في منصّة مَرقوم بعد مراجعتها وفق{" "}
+          <a href="/publishing-policy" target="_blank" rel="noopener">سياسة النشر</a>.
         </span>
       </label>
 

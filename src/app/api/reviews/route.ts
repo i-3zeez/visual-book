@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { clean, createSubmission, listSubmissions, newId, rateLimited } from "@/lib/submissions";
+import { clean, createSubmission, findUserReview, listSubmissions, moderate, newId, rateLimited } from "@/lib/submissions";
+import { userFromRequest } from "@/lib/auth-server";
 import { ANONYMOUS, LIMITS, type PublicReview, type Submission } from "@/lib/submission-types";
 import { clientIp, requestHost } from "@/lib/request-host";
 
@@ -67,8 +68,11 @@ export async function POST(req: NextRequest) {
   if (text.length > LIMITS.review) return fail("التعليق أطول من الحدّ المسموح.");
 
   const host = requestHost(req.headers);
+  // العضو المسجَّل له مراجعة واحدة لكل كتاب: الجديدة تحلّ محلّ السابقة وتعود للمراجعة
+  const user = await userFromRequest(req.headers);
+  const previous = user ? await withTimeout(findUserReview(user.id, book, host), "mine").catch(() => null) : null;
   const review: Submission = {
-    id: newId(),
+    id: previous?.id ?? newId(),
     kind: "review",
     status: "pending",
     createdAt: new Date().toISOString(),
@@ -77,6 +81,7 @@ export async function POST(req: NextRequest) {
     text,
     book,
     rating,
+    ...(user ? { userId: user.id } : {}),
   };
 
   try {
@@ -88,10 +93,11 @@ export async function POST(req: NextRequest) {
     if (limited) {
       return fail("وصلَنا منك عدد كبير من المشاركات في ساعة واحدة. عُد بعد قليل.", 429);
     }
+    if (previous) await withTimeout(moderate(previous.id, "delete", host), "replace");
     await withTimeout(createSubmission(review, null, host), "save");
   } catch (e) {
     console.error("[reviews] save failed", e);
     return fail("تعذّر حفظ المراجعة الآن. حاول بعد قليل.", 500);
   }
-  return NextResponse.json({ ok: true, id: review.id });
+  return NextResponse.json({ ok: true, id: review.id, replaced: !!previous });
 }

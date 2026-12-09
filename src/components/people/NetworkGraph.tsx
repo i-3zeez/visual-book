@@ -4,6 +4,7 @@ import { Flag } from "@/components/Flag";
 import "@/app/people.css";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { revealPanel } from "@/lib/reveal-panel";
 import { FIELD_LABELS, personHref, relationLabel, type PersonField, type RelationType } from "@/lib/people-types";
 
 export interface NetNode {
@@ -84,7 +85,8 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
     const w = Math.min(vbRef.current.w, 1000 / 2.6);
     animateTo({ w, x: n.x - w / 2, y: n.y - w / 2 });
   }, [byId, animateTo]);
-  const select = useCallback((id: string | null) => { setSel(id); if (id) focusOn(id); }, [focusOn]);
+  const panelRef = useRef<HTMLElement>(null);
+  const select = useCallback((id: string | null) => { setSel(id); if (id) { focusOn(id); revealPanel(panelRef.current); } }, [focusOn]);
 
   // التكبير: Ctrl + العجلة أو قرص لوحة اللمس. والتمرير بإصبعين يحرّك الشبكة متى كانت مكبّرة
   useEffect(() => {
@@ -246,7 +248,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
         </svg>
         <p className="nw-help">{zoomed ? "اسحب لتحريك الشبكة، ومرّر بإصبعين لتتنقّل فيها" : "كبّر بالأزرار أو بالنقر المزدوج أو Ctrl مع العجلة لتظهر كل الأسماء"}</p>
         </div>
-        <aside className="nw-panel" aria-live="polite">
+        <aside className="nw-panel" ref={panelRef} aria-live="polite">
           {selNode ? (
             <>
               <div className="nw-panel-head">

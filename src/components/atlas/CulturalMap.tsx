@@ -3,6 +3,7 @@
 import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { revealPanel } from "@/lib/reveal-panel";
 import {
   ATLAS_FIELDS, fmtLife, type AtlasField, type AtlasPerson, type MapCountry,
 } from "@/lib/atlas-types";
@@ -19,7 +20,7 @@ type Props = {
 type Filter = "all" | AtlasField;
 
 /**
- * الخريطة الثقافية: يضغط الزائر على دولة فتظهر أهم أعلامها في الأدب والفكر واللوحات الفنية والموسيقى.
+ * الخريطة الثقافية: يضغط الزائر على دولة فتظهر أهم أعلامها في الأدب والفِكر واللوحات الفنية والموسيقى.
  * الخريطة SVG مستضافة ذاتياً (لا مزوّد خرائط خارجي). تتقرّب الخريطة إلى الدولة المختارة،
  * ويُحفظ الاختيار في الرابط (?c=RU) ليمكن مشاركته.
  */
@@ -83,10 +84,8 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
 
   const choose = (code: string) => {
     setSelected((s) => (s === code ? null : code));
-    // على الجوال: انزل إلى قائمة الأعلام
-    if (window.matchMedia("(max-width: 860px)").matches) {
-      requestAnimationFrame(() => panelRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
-    }
+    // اعرض النتيجة فوراً: الشريط الجانبي يصعد إلى أسماء البلد
+    revealPanel(panelRef.current);
   };
 
   // ——— التحريك بالسحب والتكبير ———
@@ -244,7 +243,7 @@ export function CulturalMap({ width, height, countries, people, extraNames }: Pr
           ) : (
             <div className="cmap-intro">
               <h2>اختر بلداً</h2>
-              <p>اضغط على أي بلد مُلوَّن في الخريطة لترى أبرز أعلامه في الأدب والفكر واللوحات الفنية والموسيقى. كلما اشتدّ اللون كثُر الأعلام.</p>
+              <p>اضغط على أي بلد مُلوَّن في الخريطة لترى أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى. كلما اشتدّ اللون كثُر الأعلام.</p>
             </div>
           )}
           <nav className="cmap-index" aria-label="البلدان">

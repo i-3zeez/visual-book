@@ -31,7 +31,7 @@
   transition: border-color 0.25s, box-shadow 0.3s var(--ease), transform 0.25s var(--ease);
 }
 .otd-item:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-.otd-item[data-field="music"] { border-inline-start-color: #7b5ea7; }
+.otd-item[data-field="music"] { border-inline-start-color: #2b4470; }
 .otd-item[data-field="art"] { border-inline-start-color: #b4573e; }
 .otd-item[data-field="thought"] { border-inline-start-color: #3f7a6b; }
 .otd-when { display: flex; flex-direction: column; gap: 0.1rem; text-align: center; }

@@ -1,17 +1,17 @@
 /* ——— الخريطة الثقافية والأطلس الزمني ——— */
 :root {
   --f-literature: #9c7740;
-  --f-philosophy: #5b6f8a;
+  --f-philosophy: #7a5a8c;
   --f-science: #4f7d6a;
   --f-painting: #a3523f;
-  --f-music: #7a5a8c;
+  --f-music: #2b4470;
 }
 [data-theme="dark"] {
   --f-literature: #c9a45c;
-  --f-philosophy: #8ea3c2;
+  --f-philosophy: #b18fc4;
   --f-science: #7fb39b;
   --f-painting: #d4836c;
-  --f-music: #b18fc4;
+  --f-music: #8aa6d8;
 }
 [data-field="literature"] { --fc: var(--f-literature); }
 [data-field="philosophy"] { --fc: var(--f-philosophy); }

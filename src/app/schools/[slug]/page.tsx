@@ -50,7 +50,7 @@ export default async function SchoolPage({ params }: Props) {
           {!!members.length && (
             <section className="section"><h2>من أعلامها</h2><div className="pp-grid">{members.map((m) => <PersonCard key={m.slug} p={toCard(m)} />)}</div></section>
           )}
-          {!!art.length && <section className="section"><h2>من لوحاتها على مرقوم</h2><ArtGallery artworks={art} label={`لوحات ${s.name}`} /></section>}
+          {!!art.length && <section className="section"><h2>من لوحاتها على مَرقوم</h2><ArtGallery artworks={art} label={`لوحات ${s.name}`} /></section>}
           <section className="section">
             <h2>المصادر</h2>
             <ul className="pp-sources">{s.sources.map((x, i) => <li key={i}>{x.url ? <a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a> : x.name}</li>)}</ul>

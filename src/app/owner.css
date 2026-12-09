@@ -121,7 +121,7 @@
 /* السمات الفاتحة: ذهب أعمق ليبقى العنوان والتوقيع واضحين على الورق */
 [data-theme="light"] .owner-letter, [data-theme="sepia"] .owner-letter { --gold: #a47b2f; --gold-soft: #c9a45c; }
 
-/* عنوانا «كلمة المؤسّس» و«عن مرقوم»: كحلي يلمع ويتوهّج في الفاتح والبنّي، وذهبي متوهّج في الليلي */
+/* عنوانا «كلمة المؤسّس» و«عن مَرقوم»: كحلي يلمع ويتوهّج في الفاتح والبنّي، وذهبي متوهّج في الليلي */
 [data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1,
 [data-theme="light"] .owner-name, [data-theme="sepia"] .owner-name {
   background-image: linear-gradient(100deg, #1c2f52 20%, #4f6fa6 45%, #1c2f52 70%);

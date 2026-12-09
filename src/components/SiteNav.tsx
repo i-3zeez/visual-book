@@ -48,7 +48,7 @@ export function SiteNav() {
   return (
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef}>
-        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={pathname === m.href || undefined}>{m.name}</Link>)}
+        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
         {shelves.map((s) =>
           s.subs ? (
             <div key={s.id} className="nav-group" data-open={open === s.id || undefined}>

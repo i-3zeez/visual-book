@@ -1512,3 +1512,10 @@ html[data-theme="light"] .mood-listen a[target="_blank"][href^="http"]:not(:has(
   width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
   background: var(--gold, var(--accent)); color: var(--ink-deep, #111827); font-family: var(--font-display); font-size: 1rem; line-height: 1;
 }
+
+/* اسم «مَرقوم» الكبير في الواجهة: كحلي صافٍ في الفاتح والبنّي، بلا توهّج ولا لمعان */
+:is([data-theme="light"], [data-theme="sepia"]) .home-hero h1 {
+  color: var(--accent); -webkit-text-fill-color: currentColor; background: none;
+  text-shadow: none; filter: none; animation: none;
+}
+:is([data-theme="light"], [data-theme="sepia"]) .home-hero::before { content: none; }

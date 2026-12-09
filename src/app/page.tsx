@@ -29,7 +29,7 @@ export default async function LibraryPage() {
     <>
       <SiteHeader />
       <main className="container">
-        <section className="hero">
+        <section className="hero home-hero">
           <LogoMark size={56} />
           <h1>مَرقوم</h1>
           <div className="hero-tag">نصوصٌ خالدة، تُقرأ وتُرى</div>

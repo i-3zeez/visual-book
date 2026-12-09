@@ -144,7 +144,7 @@ export default async function PersonPage({ params }: Props) {
             <h2>{G("قائمة أعماله", "قائمة أعمالها")}</h2>
             {!!myBooks.length && (
               <div className="pp-onsite">
-                <div className="pp-onsite-label">{G("اقرأه على مرقوم", "اقرأها على مرقوم")}</div>
+                <div className="pp-onsite-label">{G("اقرأه على مَرقوم", "اقرأها على مَرقوم")}</div>
                 <div className="pp-books">
                   {myBooks.map((b) => (
                     <Link key={b.slug} href={`/books/${b.slug}`} className="pp-book">
@@ -171,7 +171,7 @@ export default async function PersonPage({ params }: Props) {
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
                       {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
                       {w.kind && <span className="pp-work-kind">{w.kind}</span>}
-                      {href && <span className="pp-work-onsite">على مرقوم</span>}
+                      {href && <span className="pp-work-onsite">على مَرقوم</span>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
                       {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (
                         <WorkPlayer
@@ -281,7 +281,7 @@ export default async function PersonPage({ params }: Props) {
               {p.portrait?.commons && <li>{p.portrait.imagined ? "الصورة التخيّلية" : "الصورة"}: <a href={commonsPage(p.portrait.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a> ({p.portrait.license ?? "ملكية عامة"})</li>}
               {p.portrait?.src && <li>الصورة التخيّلية: رسم توضيحي من إعداد مَرقوم، لا يمثّل ملامح موثّقة</li>}
             </ul>
-            <p className="source-note">السيرة مكتوبة لمرقوم بصياغة أصلية اعتماداً على المصادر المذكورة.</p>
+            <p className="source-note">السيرة مكتوبة لمَرقوم بصياغة أصلية اعتماداً على المصادر المذكورة.</p>
           </section>
         </div>
       </main>

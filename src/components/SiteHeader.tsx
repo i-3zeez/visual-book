@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { IntentLink as Link } from "./IntentLink";
 import { ViewTransition } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SHELVES } from "@/lib/shelves";
@@ -44,14 +44,13 @@ export function SiteFooter() {
           <p className="footer-owner">إشراف بمُلكيّة خاصّة لـ : عبدالعزيز الدوسري (أبو سعود)</p>
         </div>
         <nav className="footer-nav" aria-label="الرفوف">
-          <Link href="/">المكتبة</Link>
           {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href}>{m.name}</Link>)}
           {SHELVES.map((s) => (
             <Link key={s.id} href={`/shelves/${s.id}`}>{s.name}</Link>
           ))}
           {MAIN_SECTIONS.map((m) => <Link key={m.href} href={m.href}>{m.name}</Link>)}
           <Link href="/magazine">المجلّة الشهرية</Link>
-          {EXPLORE.map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
+          {EXPLORE.filter((e) => e.href !== "/on-this-day").map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
         </nav>
       </div>
       <div className="container footer-note">

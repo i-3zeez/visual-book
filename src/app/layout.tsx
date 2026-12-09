@@ -12,6 +12,7 @@ import { CursorGlow } from "@/components/CursorGlow";
 import { ScrollMemory } from "@/components/ScrollMemory";
 import { ReadingSync } from "@/components/ReadingSync";
 import { SameLinkReload } from "@/components/SameLinkReload";
+import { TocSpy } from "@/components/TocSpy";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ScrollMemory />
         <ReadingSync />
         <SameLinkReload />
+        <TocSpy />
       </body>
     </html>
   );

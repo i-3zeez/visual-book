@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { PolicyNav, PolicySign } from "@/components/PolicyNav";
+import { PolicySign } from "@/components/PolicyNav";
+import { PageToc } from "@/components/PageToc";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function VisionPage() {
     <>
       <SiteHeader />
       <main className="container about-layout">
-        <PolicyNav current="/vision" />
+        <PageToc />
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>رؤية المنصّة</h1>
@@ -43,7 +44,7 @@ export default function VisionPage() {
             <h2 className="vision-h">فلسفتنا</h2>
             <p>نؤمن بأنّ الثقافة ليست مجرّد ذاكرةٍ للماضي، بل وعيٌ بالحاضر واستشرافٌ للمستقبل، وأنّ كلّ نصٍّ ولوحةٍ ولحنٍ يحمل شيئًا من حكاية الإنسان.</p>
           </div>
-          <PolicySign text="أسرة مَرقوم — بِكُم تَنمو ولَكُم تَروي." />
+          <PolicySign text="أُسرَة مَرقوم — بِكُم تَنمو ولَكُم تَروي." />
         </article>
       </main>
       <SiteFooter />

@@ -11,6 +11,7 @@ import { SettingsSheet } from "./SettingsSheet";
 import { BookIcon, ImageIcon, NextIcon, PrevIcon, SettingsIcon } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
 import { MusicToggle } from "./BackgroundMusic";
+import { LogoMark } from "./Logo";
 
 export interface ReaderProps {
   slug: string;
@@ -22,6 +23,9 @@ export interface ReaderProps {
   total: number;
   prevId: string | null;
   nextId: string | null;
+  /** القسم الذي فيه العمل (الكتب، الشعر، الخواطر) لرابط الرجوع */
+  shelfHref: string;
+  shelfName: string;
 }
 
 /**
@@ -29,7 +33,7 @@ export interface ReaderProps {
  * أُلغي الإلقاء الصوتي من المنصة (2026-12-07)؛ حقول audio/timing/narration في المحتوى
  * باقية دون استعمال، ويمكن استرجاع المشغّل من تاريخ git عند الحاجة.
  */
-export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, nextId }: ReaderProps) {
+export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, nextId, shelfHref, shelfName }: ReaderProps) {
   const router = useRouter();
   const [prefs, update] = usePreferences();
   const [settingsOpen, setSettingsOpen] = useState(false);
@@ -109,6 +113,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
       data-motion={prefs.motion ? "on" : "off"}
     >
       <header className="reader-bar">
+        <Link href="/" className="brand reader-brand" aria-label="منصّة مَرقوم — الرئيسية">
+          <LogoMark />
+          <span className="brand-mark">مَرقوم</span>
+        </Link>
         <Link href={`/books/${slug}`} className="icon-btn" aria-label={`العودة إلى صفحة ${bookTitle}`} title="صفحة الكتاب">
           <BookIcon />
         </Link>
@@ -153,11 +161,12 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           <PageText text={page.text} activeIndex={-1} />
           <div className="page-end">
             <div className="ornament" aria-hidden>✦</div>
-            {nextId ? (
-              <Link className="btn" href={href(nextId)}>الصفحة التالية</Link>
-            ) : (
-              <p>انتهت الصفحات المتاحة من هذه النسخة التجريبية.<br /><Link className="btn" href={`/books/${slug}`} style={{ marginTop: "1rem" }}>العودة إلى الكتاب</Link></p>
-            )}
+            {!nextId && <p>انتهت الصفحات المتاحة من هذه النسخة التجريبية.</p>}
+            <div className="page-end-nav">
+              {nextId ? <Link className="btn" href={href(nextId)}>الصفحة التالية</Link> : <Link className="btn" href={`/books/${slug}`}>العودة إلى الكتاب</Link>}
+              {prevId && <Link className="btn" href={href(prevId)}>الصفحة السابقة</Link>}
+            </div>
+            <Link className="page-end-back" href={shelfHref}>الرجوع إلى «{shelfName}»</Link>
           </div>
           {page.editorialNotes?.length ? (
             <details className="notes">
@@ -172,15 +181,13 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
         </article>
       </main>
 
-      <nav className="player compact" aria-label="التنقل بين الصفحات">
-        <div className="player-inner">
-          <button className="icon-btn" onClick={() => goTo(prevId)} disabled={!prevId} aria-label="الصفحة السابقة"><PrevIcon /></button>
-          <span style={{ color: "var(--muted)", fontSize: "0.95rem" }}>
-            {arabicNumber(index + 1)} / {arabicNumber(total)}
-          </span>
-          <button className="icon-btn" onClick={() => goTo(nextId)} disabled={!nextId} aria-label="الصفحة التالية"><NextIcon /></button>
-        </div>
-      </nav>
+      {/* السهمان على جانبي الصفحة: الأيمن (السابقة) من الصفحة الثانية، والأيسر (التالية) حتى آخر صفحة */}
+      {prevId && (
+        <button className="page-arrow page-arrow-prev" onClick={() => goTo(prevId)} aria-label="الصفحة السابقة" title="الصفحة السابقة"><PrevIcon /></button>
+      )}
+      {nextId && (
+        <button className="page-arrow page-arrow-next" onClick={() => goTo(nextId)} aria-label="الصفحة التالية" title="الصفحة التالية"><NextIcon /></button>
+      )}
 
       {settingsOpen && <SettingsSheet prefs={prefs} update={update} onClose={() => setSettingsOpen(false)} />}
 

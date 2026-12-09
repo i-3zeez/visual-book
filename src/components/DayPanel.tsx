@@ -71,7 +71,11 @@ function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
       if (!brand || window.innerWidth <= 900) return;
       const b = brand.getBoundingClientRect();
       const r = el.getBoundingClientRect();
-      let dx = b.left + b.width / 2 - (r.left + r.width / 2);
+      // الموضع الذي كان فيه الشعار قبل نقله إلى أقصى اليمين: يمين حاوية الصفحة (1180px)
+      const vw = document.documentElement.clientWidth;
+      const cw = Math.min(1180, vw - 40);
+      const oldCenter = (vw + cw) / 2 - b.width / 2;
+      let dx = oldCenter - (r.left + r.width / 2);
       dx = Math.min(dx, window.innerWidth - 12 - r.right);
       dx = Math.max(dx, 12 - r.left);
       if (Math.abs(dx) >= 1) el.style.translate = `${Math.round(dx)}px 0`;

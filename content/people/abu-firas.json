@@ -39,7 +39,11 @@
     }
   },
   "summary": "الأمير الفارس الذي كتب في أسره عند الروم «الروميّات»، ومنها «أراك عصيّ الدمع شيمتك الصبر».",
-  "portrait": {"commons": "Abou Feras al-Hamdani (Syrian Post, 1963).jpg", "alt": "أبو فراس الحمداني على طابع سوري (1963)", "imagined": true},
+  "portrait": {
+    "commons": "Abou Feras al-Hamdani (Syrian Post, 1963).jpg",
+    "alt": "أبو فراس الحمداني على طابع سوري (1963)",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في الموصل لأسرة بني حمدان، وقُتل أبوه وهو صغير، فربّاه ابن عمّه وزوج أخته سيف الدولة الحمداني في حلب."
@@ -60,7 +64,11 @@
   "works": [
     {
       "title": "الروميّات",
-      "kind": "قصائد"
+      "kind": "قصائد",
+      "ref": {
+        "type": "book",
+        "slug": "rumiyyat-abi-firas"
+      }
     },
     {
       "title": "أراك عصيّ الدمع",

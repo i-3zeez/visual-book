@@ -4,15 +4,46 @@
   "fullName": "عبد الله ابن المقفّع (روزبه ابن داذويه)",
   "nameLatin": "Ibn al-Muqaffa",
   "epithet": "رائد النثر الفنّي العربي",
-  "fields": ["literature"],
-  "roles": ["كاتب", "مترجم"],
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "كاتب",
+    "مترجم"
+  ],
   "country": "IR",
-  "countries": ["IQ"],
+  "countries": [
+    "IQ"
+  ],
   "era": "أواخر العصر الأموي وأول العباسي",
-  "born": { "year": 724, "approx": true, "label": "نحو 106هـ / 724م", "place": { "name": "جور (فيروزآباد) في فارس", "country": "IR", "lat": 28.85, "lon": 52.53 } },
-  "died": { "year": 759, "approx": true, "label": "نحو 142هـ / 759م", "place": { "name": "البصرة", "country": "IQ", "lat": 30.51, "lon": 47.81 } },
+  "born": {
+    "year": 724,
+    "approx": true,
+    "label": "نحو 106هـ / 724م",
+    "place": {
+      "name": "جور (فيروزآباد) في فارس",
+      "country": "IR",
+      "lat": 28.85,
+      "lon": 52.53
+    }
+  },
+  "died": {
+    "year": 759,
+    "approx": true,
+    "label": "نحو 142هـ / 759م",
+    "place": {
+      "name": "البصرة",
+      "country": "IQ",
+      "lat": 30.51,
+      "lon": 47.81
+    }
+  },
   "summary": "الكاتب الذي نقل «كليلة ودمنة» إلى العربية، ووضع للنثر العربي أسلوباً واضحاً رشيقاً صار مثالاً للكتّاب بعده.",
-  "portrait": {"commons": "Ibn al-Muqaffa' by Khalil Gibran.png", "alt": "ابن المقفّع كما رسمه جبران خليل جبران (1917)", "imagined": true},
+  "portrait": {
+    "commons": "Ibn al-Muqaffa' by Khalil Gibran.png",
+    "alt": "ابن المقفّع كما رسمه جبران خليل جبران (1917)",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد روزبه ابن داذويه في جور من بلاد فارس لأسرة فارسية. كان أبوه يتولّى الخراج للحجّاج ابن يوسف في العراق، واتُّهم باختلاس شيء من المال فعوقب حتى تشنّجت يداه، فلُقّب بالمقفّع.",
@@ -32,13 +63,40 @@
     ]
   },
   "works": [
-    { "title": "كليلة ودمنة", "kind": "حكايات (ترجمة وتأليف)", "ref": { "type": "book", "slug": "kalila-wa-dimna" } },
-    { "title": "الأدب الكبير", "kind": "رسالة في الأخلاق والسياسة" },
-    { "title": "الأدب الصغير", "kind": "حِكم وآداب" },
-    { "title": "رسالة الصحابة", "kind": "رسالة سياسية", "note": "نصائح للخليفة في إدارة الجند والقضاء والخراج." }
+    {
+      "title": "كليلة ودمنة",
+      "kind": "حكايات (ترجمة وتأليف)",
+      "ref": {
+        "type": "book",
+        "slug": "kalila-wa-dimna"
+      }
+    },
+    {
+      "title": "الأدب الكبير",
+      "kind": "رسالة في الأخلاق والسياسة",
+      "ref": {
+        "type": "book",
+        "slug": "al-adab-al-kabir"
+      }
+    },
+    {
+      "title": "الأدب الصغير",
+      "kind": "حِكم وآداب"
+    },
+    {
+      "title": "رسالة الصحابة",
+      "kind": "رسالة سياسية",
+      "note": "نصائح للخليفة في إدارة الجند والقضاء والخراج."
+    }
   ],
   "sources": [
-    { "name": "Encyclopaedia Britannica — Ibn al-Muqaffaʿ", "url": "https://www.britannica.com/biography/Ibn-al-Muqaffa" },
-    { "name": "Wikipedia — Ibn al-Muqaffa'", "url": "https://en.wikipedia.org/wiki/Ibn_al-Muqaffa%27" }
+    {
+      "name": "Encyclopaedia Britannica — Ibn al-Muqaffaʿ",
+      "url": "https://www.britannica.com/biography/Ibn-al-Muqaffa"
+    },
+    {
+      "name": "Wikipedia — Ibn al-Muqaffa'",
+      "url": "https://en.wikipedia.org/wiki/Ibn_al-Muqaffa%27"
+    }
   ]
 }

@@ -41,7 +41,7 @@ export default function OwnerWordPage() {
           <footer className="owner-sign">
             <p className="owner-wish">أطيَب الأماني ..</p>
             <p className="owner-name">عبدالعزيز الدوسري (أبو سعود)</p>
-            <p className="owner-role">مالك المنصّة.</p>
+            <p className="owner-role">مؤسّس المنصّة.</p>
           </footer>
         </article>
       </main>

@@ -13,22 +13,10 @@ import { visitorShelf } from "@/lib/shelves";
  * «بمَ تشعر اليوم؟» — المزاج الثقافي.
  * يختار الزائر شعوره، فيقترح مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف.
  * المحتوى الثابت يأتي محسوباً من الخادم (pools)، ومشاركات الزوّار المعتمدة تُجلب عند أول اختيار.
- * الاختيار يُحفظ في الرابط (?mood=…) ليُشارك، و«اقتراح آخر» يعيد الخلط.
- * الاقتراحات نفسها تُحفظ في sessionStorage، فتبقى كما هي عند العودة من القصيدة أو اللوحة
- * ولا تتبدّل إلا بزرّ «اقترح عليّ غيرها» أو باختيار شعور آخر.
+ * لا يُحفظ الاختيار: كل فتح أو تحديث أو تنقّل يبدأ بلا شعور محدّد، والضغط على الشعور المحدّد مرة ثانية يلغيه.
  */
 
-const STORE_KEY = "marqom-mood-picks";
 type Picks = Partial<Record<MoodSlot, MoodPick>>;
-
-function readStored(m: MoodId): Picks | null {
-  try {
-    const raw = sessionStorage.getItem(STORE_KEY);
-    if (!raw) return null;
-    const d = JSON.parse(raw) as { mood?: string; picks?: Picks };
-    return d.mood === m && d.picks ? d.picks : null;
-  } catch { return null; }
-}
 
 const SLOTS: { id: MoodSlot; label: string }[] = [
   { id: "poem", label: "قصيدة" },
@@ -151,32 +139,24 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
     setMood(m);
     shuffle(m);
     loadVisitors();
-    const url = new URL(window.location.href);
-    url.searchParams.set("mood", m);
-    window.history.replaceState(null, "", url);
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
   };
 
-  // رابط مشارَك ?mood=hope يفتح على ذلك الشعور؛ وعند العودة إلى الصفحة تُستعاد الاقتراحات نفسها
-  // وإن لم يحدّد الرابط شعوراً يُعرض «شعور اليوم» (يتغيّر كل يوم ويتكرّر كل أسبوع)
+  // «شعور اليوم» شارة تلميح فقط، لا يُختار تلقائياً؛ ونمسح ?mood القديم من الرابط حتى لا يعلق بعد التحديث
   useEffect(() => {
-    const day = moodOfDay();
-    setToday(day);
-    const q = new URL(window.location.href).searchParams.get("mood");
-    const m = isMoodId(q) ? q : day;
-    setMood(m);
-    const stored = readStored(m);
-    if (stored) setPicks(stored);
-    else shuffle(m);
-    loadVisitors();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    setToday(moodOfDay());
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("mood")) {
+      url.searchParams.delete("mood");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    try { sessionStorage.removeItem("marqom-mood-picks"); } catch { /* تصفّح خاص */ }
   }, []);
 
-  // حفظ الاقتراحات الحالية لتثبت بعد التنقّل
-  useEffect(() => {
-    if (!mood || !Object.keys(picks).length) return;
-    try { sessionStorage.setItem(STORE_KEY, JSON.stringify({ mood, picks })); } catch { /* تصفّح خاص */ }
-  }, [mood, picks]);
+  const clear = () => {
+    setMood(null);
+    setPicks({});
+  };
 
   // حين تصل مشاركات الزوّار نملأ أيّ خانة كانت فارغة دون تبديل ما يقرؤه الزائر
   useEffect(() => {
@@ -202,7 +182,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
         {MOODS.map((m) => (
           <button
             key={m.id} type="button" className="mood-option" aria-pressed={mood === m.id}
-            onClick={() => (mood === m.id ? shuffle(m.id, picks) : choose(m.id))}
+            onClick={() => (mood === m.id ? clear() : choose(m.id))}
           >
             <span className="mood-emoji" aria-hidden>{m.emoji}</span>
             <span className="mood-name">{m.name}</span>

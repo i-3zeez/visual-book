@@ -105,7 +105,6 @@ export default function AboutPage() {
         <AboutToc items={SECTIONS.map((s) => ({ id: `s${s.num}`, label: `${s.num}. ${s.title}` }))} />
         <article className="owner-letter about-page">
           <header className="owner-head">
-            <div className="eyebrow">تعريف بالمنصّة</div>
             <h1>عن مَرقوم</h1>
             <div className="ornament" aria-hidden>✦</div>
           </header>

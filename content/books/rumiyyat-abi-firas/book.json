@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "rumiyyat-abi-firas",
+  "title": "من روميّات أبي فراس",
+  "subtitle": "قصائد الأسر",
+  "author": "أبو فراس الحمداني",
+  "authorDates": "320–357هـ / 932–968م",
+  "language": "ar",
+  "era": "العصر العباسي، الدولة الحمدانية في حلب",
+  "year": 962,
+  "category": "شعر",
+  "description": "قصائد كتبها الأمير الفارس أبو فراس وهو أسير عند الروم في القسطنطينية: «أراك عصيّ الدمع»، و«أقول وقد ناحت بقربي حمامة»، وحنينه إلى حلب وأمّه، وصبره على الأسر.",
+  "longDescription": [
+    "أُسر أبو فراس، ابن عمّ سيف الدولة، في إحدى المعارك مع الروم، وبقي أسيراً سنوات، فقال في أسره أصدق شعره، وسُمّيت هذه القصائد «الروميّات».",
+    "تضمّ هذه المختارات خمس قصائد بنصّها في الديوان، منها رائيّته الشهيرة وحمائميّته، بترتيبها في الديوان."
+  ],
+  "cover": {
+    "src": "/books/rumiyyat-abi-firas/cover.svg",
+    "alt": "غلاف روميّات أبي فراس: حمامة على غصن أمام نافذة سجن ذهبية",
+    "overlayTitle": true
+  },
+  "accentColor": "#3e4a6a",
+  "tags": [
+    "شعر عباسي",
+    "الروميّات",
+    "الفروسية",
+    "الحنين"
+  ],
+  "moods": [
+    "exile",
+    "pride",
+    "patience",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "ديوان أبي فراس الحمداني، نسخة الشعر العربي (ShamAY) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0375AH/blob/master/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+    "retrieved": "2026-12-09",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 357هـ.",
+    "fidelityNote": "الأبيات كما في المصدر بعد حذف أرقام الصفحات والمخطوط، وتحويل علامة الاقتباس ' ' إلى «»، وحذف المسافة قبل علامات الترقيم. صُحّحت ثلاثة أخطاء نسخ ظاهرة في الرائيّة بمقابلة الرواية المشهورة: «الكرم» ← «الكرم الفقرُ»، و«است» ← «لست»، و«أوالردى» ← «أو الردى». وحُذف من الرائيّة بيت واحد يعرّض بأحد الصحابة («ولا خير في دفع الردى بمذلّة…»)، مراعاةً لجمهور المنصّة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 12,
+  "pages": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات بمعالجة مائية: سجن على ضفّة البوسفور، وحمامة على غصن، وفارس عربي ودروع، وحلب البعيدة، أزرق ليلي ونيلي وذهب. بلا دم.",
+    "promptPrefix": "Arabic manuscript painting with soft watercolor, deep night blue and gold, Byzantine fortress by the sea, a captive Arab knight-poet, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 968,
+    "authorDeathNote": "357هـ / 968م، حمص",
+    "firstPublicationYear": 968,
+    "firstPublicationNote": "الديوان مجموع بعد وفاته",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "موقع الشعر العربي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر ملك عام منذ قرون.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0375AH/blob/master/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+        "date": "2026-12-09"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-09",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الشعر ملك عام. حُذف بيت يعرّض بصحابي وسُجّل في ملاحظة الأمانة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

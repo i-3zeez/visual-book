@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-masakin",
+  "number": 1,
+  "chapter": "صفحة من كمال النبوّة وأخلاق سيّد الخلق",
+  "text": "كان رسول الله\n\nصلى الله عليه وسلم\n\nيقول في بعض دعائه: «اللهم أحيني مسكينا، وأمتني مسكينا، واحشرني في زمرة المساكين.» فقال له أنس بن مالك رضي الله عنه: يا رسول الله، إنك لتكثر من هذا الدعاء! قال: «يا أنس، إن رحمة الله لا تفارقهم طرفة عين.»\n\nوخير - عليه الصلاة والسلام - أن يكون له مثل أحد ذهبا، فقال: «لا يا رب، أجوع يوما فأدعوك، وأشبع يوما فأحمدك.»",
+  "scene": {
+    "title": "كمال النبوّة",
+    "description": "رجل على ناقة في صحراء الحجاز يقسم ما بيده بين الفقراء تحت شمس الأصيل.",
+    "characters": [],
+    "setting": "desert",
+    "mood": "رحمة، زهد"
+  },
+  "image": {
+    "src": "/books/al-masakin/images/001.svg",
+    "alt": "رجل على ناقة في صحراء الحجاز يقسم ما بيده بين الفقراء تحت شمس الأصيل.",
+    "status": "placeholder",
+    "prompt": "A humble figure in the Hejaz desert at dusk sharing bread with the poor, seen from afar, no faces",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity"
+  ]
+}

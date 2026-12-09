@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "rumiyyat-abi-firas",
+  "number": 7,
+  "chapter": "لأيّكم أذكر (الأبيات ١١–١٨)",
+  "form": "verse",
+  "text": "ولكن أداري الدموع،\nوأستر ما أستر\n\nمخافة قول الوشا\nة، مثلك لا يصبر\n\nأيا غفلتا، كيف لا\nأرجي الذي أحذر؟\n\nوماذا القنوط الذي\nأراه فأستشعر؟\n\nأما من بلاني به،\nعلى كشفه أقدر؟\n\nبلى، إن لي سيدا\nمواهبه أكثر\n\nوإني غزير الذنوب،\nوإحسانه أغزر\n\nبذنبي أوردتني،\nومن فضلك المصدر",
+  "scene": {
+    "title": "ففي حلب عُدّتي",
+    "description": "حلب وقلعتها في ضوء الصباح، وأطفال صغار عند باب دار.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rumiyyat-abi-firas/images/07.svg",
+    "alt": "حلب وقلعتها في ضوء الصباح، وأطفال صغار عند باب دار.",
+    "status": "placeholder",
+    "prompt": "Aleppo and its citadel in morning light, little children at the door of a house",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "tenderness"
+  ]
+}

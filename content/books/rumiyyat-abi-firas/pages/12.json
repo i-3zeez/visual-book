@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "rumiyyat-abi-firas",
+  "number": 12,
+  "chapter": "ولله عندي في الإسار",
+  "form": "verse",
+  "text": "ولله عندي في الإسار وغيره\nمواهب، لم يخصص بها أحد قبلي!\n\nحللت عقودا، أعجز الناس حلها،\nوما زال عقدي لا يذم ولا حلي\n\nإذا عاينتني الروم كفر صيدها،\nكأنهم أسرى لدي وفي كبلي\n\nوأوسع، أيا ما حللت، كرامة،\nكأنني من أهلي نقلت إلى أهلي\n\nفقل لبني عمي، وأبلغ بني أبي:\nبأني في نعماء يشكرها مثلي\n\nوما شاء ربي غير نشر محاسني،\nوأن يعرفوا ما قد عرفت من الفضل",
+  "scene": {
+    "title": "مواهب في الإسار",
+    "description": "الأسير مكرّماً في قاعة بيزنطية، يُقدَّم له الطعام والكتب.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rumiyyat-abi-firas/images/12.svg",
+    "alt": "الأسير مكرّماً في قاعة بيزنطية، يُقدَّم له الطعام والكتب.",
+    "status": "placeholder",
+    "prompt": "The captive treated with honour in a Byzantine hall, offered food and books",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "patience"
+  ]
+}

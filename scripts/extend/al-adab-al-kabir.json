@@ -1,0 +1,70 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "scenes": {
+  "0": [
+   {
+    "title": "وصية الأوّلين",
+    "kind": "study",
+    "mood": "حكمة، وقار",
+    "description": "كاتب عباسي في مجلس علم يقرأ صحائف قديمة كتبها الأوّلون على الرقّ والصخر.",
+    "prompt": "An Abbasid scholar reading ancient scrolls and inscribed stones by lamplight",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأصول والفصول",
+    "kind": "study",
+    "mood": "تأدّب",
+    "description": "معلّم وتلميذ في رواق، والمعلّم يشير إلى شجرة جذورها ظاهرة وأغصانها ممتدّة.",
+    "prompt": "A teacher and student under an arcade, the teacher pointing at a tree with visible roots and wide branches",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أدب الإمارة",
+    "kind": "palace",
+    "mood": "عدل، حزم",
+    "description": "أمير شاب في مجلسه يصغي إلى العلماء، ومن حوله أعيان الرعية.",
+    "prompt": "A young Abbasid emir in his council listening to scholars, notables of the people around",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "صحبة السلطان",
+    "kind": "court",
+    "mood": "حذر، أدب",
+    "description": "وزير متأدّب يقف قريباً من سلطان على عرشه، يزن كلماته قبل أن ينطق.",
+    "prompt": "A careful vizier standing near a sultan on his throne, weighing his words",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الصديق",
+    "kind": "garden",
+    "mood": "وفاء، مودّة",
+    "description": "صديقان يتحادثان في حديقة بغدادية عند نافورة، ويد أحدهما على كتف الآخر.",
+    "prompt": "Two friends talking in a Baghdad garden by a fountain, one hand on the other's shoulder",
+    "moods": [
+     "friendship",
+     "loyalty"
+    ]
+   }
+  ]
+ },
+ "from": 0
+}

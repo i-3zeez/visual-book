@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-masakin",
+  "number": 3,
+  "chapter": "صفحة من الحكمة",
+  "text": "قال الفيلسوف ديوجينيس الكلبي - وهو ذاك الذي رآه الإسكندر الأكبر فقال فيه: «لو لم أكن الإسكندر، لوددت أن أكون ديوجينيس.»:\n\nينبغي أن تقدر ثروة الإنسان لا بأمواله ومستغلاته؛ بل بعدد الأشياء التي يستطيع أن يعيش غير محتاج إليها.",
+  "scene": {
+    "title": "صفحة من الحكمة",
+    "description": "كتاب مفتوح تحت سراج على حصير.",
+    "characters": [],
+    "setting": "study",
+    "mood": "حكمة"
+  },
+  "image": {
+    "src": "/books/al-masakin/images/003.svg",
+    "alt": "كتاب مفتوح تحت سراج على حصير.",
+    "status": "placeholder",
+    "prompt": "An open book under an oil lamp on a straw mat",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

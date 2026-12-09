@@ -63,13 +63,14 @@ export const getPeopleMap = cache(async () => new Map((await getAllPeople()).map
 export const getRelations = cache(async (slug: string): Promise<RelationView[]> => {
   const all = await getAllPeople();
   const live = new Set(all.map((p) => p.slug));
+  const female = all.find((p) => p.slug === slug)?.gender === "female";
   const out: RelationView[] = [];
   for (const p of all) {
     for (const r of p.relations ?? []) {
       if (p.slug === slug && live.has(r.to))
-        out.push({ person: r.to, type: r.type, outgoing: true, label: relationLabel(r.type, true), note: r.note, source: r.source });
+        out.push({ person: r.to, type: r.type, outgoing: true, label: relationLabel(r.type, true, female), note: r.note, source: r.source });
       else if (r.to === slug)
-        out.push({ person: p.slug, type: r.type, outgoing: false, label: relationLabel(r.type, false), note: r.note, source: r.source });
+        out.push({ person: p.slug, type: r.type, outgoing: false, label: relationLabel(r.type, false, female), note: r.note, source: r.source });
     }
   }
   return out;

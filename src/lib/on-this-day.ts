@@ -8,6 +8,7 @@ import {
   type OtdPerson,
   ALL_DAY_KEYS,
   ROLE_LABELS,
+  ROLE_LABELS_F,
 } from "./on-this-day-types";
 
 /**
@@ -24,6 +25,7 @@ const PEOPLE_DIR = path.join(ROOT, "content", "people");
 
 interface BioFile {
   name?: string;
+  gender?: string;
   country?: string;
   born?: { date?: string };
   died?: { date?: string };
@@ -63,10 +65,12 @@ function build(): Map<DayKey, DayItem[]> {
   const personRef = (slug: string) => {
     const p = people[slug];
     const bio = bios.get(slug);
+    const female = (bio?.gender ?? p?.gender) === "female";
     return {
       slug,
       name: bio?.name || p?.name || slug,
-      role: p ? ROLE_LABELS[p.role] : undefined,
+      role: p ? (female ? ROLE_LABELS_F : ROLE_LABELS)[p.role] : undefined,
+      female,
       href: bio ? `/people/${slug}` : undefined,
       country: bio?.country ?? p?.country,
     };
@@ -98,7 +102,7 @@ function build(): Map<DayKey, DayItem[]> {
   // أعلام السير الذين ليسوا في الفهرس الخفيف: نأخذ تواريخهم من ملفاتهم مباشرة
   for (const [slug, bio] of bios) {
     if (people[slug]) continue;
-    const ref = { slug, name: bio.name || slug, href: `/people/${slug}`, country: bio.country };
+    const ref = { slug, name: bio.name || slug, href: `/people/${slug}`, country: bio.country, female: bio.gender === "female" };
     if (isFullDate(bio.born?.date)) push(bio.born.date, { type: "birth", person: ref, text: "" });
     if (isFullDate(bio.died?.date)) push(bio.died.date, { type: "death", person: ref, text: "" });
   }

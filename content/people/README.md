@@ -16,6 +16,7 @@
 | `wikidata` | معرّف ويكي بيانات `Q…` (اختياري) |
 | `fields` | من: `literature` `poetry` `philosophy` `science` `painting` `music` |
 | `roles` | الأدوار بالعربية: شاعر، روائي، مؤلّف موسيقي… |
+| `gender` | `"female"` للنساء فقط (يُحذف للرجال): تُؤنَّث به عناوين السيرة («قصة حياتها»، «ما تميّزت به») وتسميات العلاقات. التحقق ينبّه إن كانت الأدوار مؤنّثة بلا هذا الحقل |
 | `country` / `countries` | رمز ISO 3166-1 alpha-2 للدولة **الحديثة** (`IQ`, `RU`, `FR`) |
 | `born` / `died` | `{ year, date?: "YYYY-MM-DD", approx?, label?, place?: { name, country, lat, lon } }` — السنة ميلادية، سالبة قبل الميلاد |
 | `era` / `schools` | الحقبة بالعربية، و slugs المدارس |

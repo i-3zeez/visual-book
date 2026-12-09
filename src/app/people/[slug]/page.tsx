@@ -18,6 +18,7 @@ import { type LifeDate,
   personHref, schoolHref, type Person,
 } from "@/lib/people";
 import { portraitUrl, toCard } from "@/lib/people-view";
+import { g } from "@/lib/people-types";
 import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -81,14 +82,15 @@ export default async function PersonPage({ params }: Props) {
   const isPainter = p.fields.includes("painting");
   const isMusician = p.fields.includes("music");
 
+  const G = g(p);
   const toc = [
-    ["early", "المولد والنشأة"], ["life", "قصة حياته"], ["works", "قائمة أعماله"],
-    ...(p.journeys?.length ? [["journeys", "خريطة رحلاته"]] : []),
-    ...(p.commentaries?.length ? [["commentaries", "شروح أبياته"]] : []),
-    ...(p.inspiredWorks?.length ? [["inspired", isPainter ? "أعمال استلهمته" : "أعمال مستوحاة منه"]] : []),
-    ...(p.bio.death?.length ? [["death", "وفاته"]] : []),
-    ["distinction", "ما تميّز به"],
-    ...(relations.length ? [["network", "شبكة علاقاته"]] : []),
+    ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
+    ...(p.journeys?.length ? [["journeys", G("خريطة رحلاته", "خريطة رحلاتها")]] : []),
+    ...(p.commentaries?.length ? [["commentaries", G("شروح أبياته", "شروح أبياتها")]] : []),
+    ...(p.inspiredWorks?.length ? [["inspired", isPainter ? G("أعمال استلهمته", "أعمال استلهمتها") : G("أعمال مستوحاة منه", "أعمال مستوحاة منها")]] : []),
+    ...(p.bio.death?.length ? [["death", G("وفاته", "وفاتها")]] : []),
+    ["distinction", G("ما تميّز به", "ما تميّزت به")],
+    ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
     ["sources", "المصادر"],
   ] as const;
 
@@ -136,13 +138,13 @@ export default async function PersonPage({ params }: Props) {
 
         <div className="pp-body">
           <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} /></section>
-          <section id="life" className="section"><h2>قصة حياته</h2><Paras items={p.bio.life} /></section>
+          <section id="life" className="section"><h2>{G("قصة حياته", "قصة حياتها")}</h2><Paras items={p.bio.life} /></section>
 
           <section id="works" className="section">
-            <h2>قائمة أعماله</h2>
+            <h2>{G("قائمة أعماله", "قائمة أعمالها")}</h2>
             {!!myBooks.length && (
               <div className="pp-onsite">
-                <div className="pp-onsite-label">اقرأه على مرقوم</div>
+                <div className="pp-onsite-label">{G("اقرأه على مرقوم", "اقرأها على مرقوم")}</div>
                 <div className="pp-books">
                   {myBooks.map((b) => (
                     <Link key={b.slug} href={`/books/${b.slug}`} className="pp-book">
@@ -155,7 +157,7 @@ export default async function PersonPage({ params }: Props) {
             )}
             {!!myArt.length && (
               <div className="pp-onsite">
-                <div className="pp-onsite-label">لوحاته في رفّ اللوحات الفنية</div>
+                <div className="pp-onsite-label">{G("لوحاته", "لوحاتها")} في رفّ اللوحات الفنية</div>
                 <ArtGallery artworks={myArt} label={`لوحات ${p.name}`} />
               </div>
             )}
@@ -190,12 +192,12 @@ export default async function PersonPage({ params }: Props) {
           </section>
 
           {!!p.journeys?.length && (
-            <section id="journeys" className="section"><h2>خريطة رحلاته</h2><JourneyMap journeys={p.journeys} name={p.name} arabDigits={arab} /></section>
+            <section id="journeys" className="section"><h2>{G("خريطة رحلاته", "خريطة رحلاتها")}</h2><JourneyMap journeys={p.journeys} name={p.name} arabDigits={arab} /></section>
           )}
 
           {!!p.commentaries?.length && (
             <section id="commentaries" className="section">
-              <h2>شروح أبياته</h2>
+              <h2>{G("شروح أبياته", "شروح أبياتها")}</h2>
               <div className="pp-comments">
                 {p.commentaries.map((c, i) => (
                   <article key={i} className="pp-comment">
@@ -212,7 +214,7 @@ export default async function PersonPage({ params }: Props) {
 
           {!!p.inspiredWorks?.length && (
             <section id="inspired" className="section">
-              <h2>{isPainter ? "أعمال استلهمته" : "أعمال مستوحاة منه"}</h2>
+              <h2>{isPainter ? G("أعمال استلهمته", "أعمال استلهمتها") : G("أعمال مستوحاة منه", "أعمال مستوحاة منها")}</h2>
               {!!inspiredArt.length && <ArtGallery artworks={inspiredArt} label="لوحات مستوحاة" />}
               <div className="pp-inspired">
                 {p.inspiredWorks.map((w, i) => (
@@ -234,10 +236,10 @@ export default async function PersonPage({ params }: Props) {
             </section>
           )}
 
-          {!!p.bio.death?.length && <section id="death" className="section"><h2>وفاته</h2><Paras items={p.bio.death} /></section>}
+          {!!p.bio.death?.length && <section id="death" className="section"><h2>{G("وفاته", "وفاتها")}</h2><Paras items={p.bio.death} /></section>}
 
           <section id="distinction" className="section">
-            <h2>ما تميّز به</h2>
+            <h2>{G("ما تميّز به", "ما تميّزت به")}</h2>
             <ul className="pp-distinct">{p.bio.distinction.map((t, i) => {
               const [head, ...rest] = t.split(/:\s*/);
               return <li key={i}>{rest.length ? <><strong>{head}</strong> {rest.join(": ")}</> : t}</li>;
@@ -246,7 +248,7 @@ export default async function PersonPage({ params }: Props) {
 
           {!!relations.length && (
             <section id="network" className="section">
-              <h2>شبكة علاقاته</h2>
+              <h2>{G("شبكة علاقاته", "شبكة علاقاتها")}</h2>
               <div className="pp-network">
                 <EgoNetwork center={{ slug: p.slug, name: p.name, field: p.fields[0] }} relations={relations} people={nodes} />
                 <ul className="pp-rels">
@@ -266,7 +268,7 @@ export default async function PersonPage({ params }: Props) {
 
           {!!contemporaries.length && (
             <section className="section">
-              <h2>عاصروه</h2>
+              <h2>{G("عاصروه", "عاصروها")}</h2>
               <div className="pp-grid pp-grid-sm">{contemporaries.map((x) => <PersonCard key={x.slug} p={toCard(x)} />)}</div>
             </section>
           )}

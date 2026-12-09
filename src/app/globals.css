@@ -1590,8 +1590,13 @@ body:has(.home-hero)::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: var(--accent);
   --mashrabiya: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='-28 -28 56 56'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Crect x='-16' y='-16' width='32' height='32'/%3E%3Crect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/%3E%3Ccircle r='9'/%3E%3Cpath d='M-28 0 H-22 M22 0 H28 M0 -28 V-22 M0 22 V28'/%3E%3C/g%3E%3Cpath d='M0 -5 L3.5 0 L0 5 L-3.5 0Z'/%3E%3C/svg%3E");
-  -webkit-mask: var(--mashrabiya) center top / 56px 56px; mask: var(--mashrabiya) center top / 56px 56px;
-  opacity: 0.11;
+  --mash-sides: linear-gradient(to right, #000 0, #000 max(40px, calc(50% - 760px)), transparent max(110px, calc(50% - 600px)), transparent min(calc(100% - 110px), calc(50% + 600px)), #000 min(calc(100% - 40px), calc(50% + 760px)), #000 100%);
+  -webkit-mask: var(--mashrabiya) center top / 56px 56px, var(--mash-sides);
+  -webkit-mask-composite: source-in;
+  mask: var(--mashrabiya) center top / 56px 56px, var(--mash-sides);
+  mask-composite: intersect;
+  opacity: 0.14;
 }
-[data-theme="dark"] body:has(.home-hero)::before { opacity: 0.09; }
+[data-theme="dark"] body:has(.home-hero)::before { opacity: 0.11; }
 .home-hero::after { content: none; }
+@media (max-width: 760px) { body:has(.home-hero)::before { display: none; } }

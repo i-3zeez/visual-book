@@ -1,4 +1,5 @@
 import Link from "next/link";
+import "@/app/people.css";
 import { getAllBooks } from "@/lib/books";
 import { getAllArtworks } from "@/lib/art";
 import { SHELVES, subHref, type ShelfDef, type SubShelf } from "@/lib/shelves";
@@ -65,6 +66,11 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
   );
   return (
     <div className="subshelf-panels">
+      {(shelf.subs?.length ?? 0) > 1 && (
+        <nav className="pp-toc pp-toc-center" aria-label={`أقسام ${shelf.name}`}>
+          {shelf.subs!.map((sub) => <a key={sub.id} href={`#sub-${sub.id}`}>{sub.name}</a>)}
+        </nav>
+      )}
       {shelf.subs?.map((sub, i) => (
         <section key={sub.id} className="subshelf-panel" aria-labelledby={`sub-${sub.id}`}>
           <div className="subshelf-head">

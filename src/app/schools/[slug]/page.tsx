@@ -28,6 +28,13 @@ export default async function SchoolPage({ params }: Props) {
   const members = await getSchoolMembers(slug);
   const artSlugs = new Set(members.flatMap((m) => m.works.filter((w) => w.ref?.type === "art").map((w) => w.ref!.slug)));
   const art = (await getAllArtworks()).filter((a) => artSlugs.has(a.slug));
+  const toc = [
+    ["about", "عن المدرسة"],
+    ...(s.traits?.length ? [["traits", "سماتها"]] : []),
+    ...(members.length ? [["people", "من أعلامها"]] : []),
+    ...(art.length ? [["art", "لوحاتها"]] : []),
+    ["sources", "المصادر"],
+  ];
   return (
     <>
       <SiteHeader />
@@ -42,16 +49,19 @@ export default async function SchoolPage({ params }: Props) {
           <p>{s.summary}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <nav className="pp-toc pp-toc-center" aria-label="أقسام المدرسة">
+          {toc.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
+        </nav>
         <div className="pp-body">
-          <section className="section"><h2>عن المدرسة</h2><div className="prose">{s.description.map((t, i) => <p key={i}>{t}</p>)}</div></section>
+          <section className="section" id="about"><h2>عن المدرسة</h2><div className="prose">{s.description.map((t, i) => <p key={i}>{t}</p>)}</div></section>
           {!!s.traits?.length && (
-            <section className="section"><h2>سماتها</h2><ul className="pp-distinct">{s.traits.map((t) => <li key={t}>{t}</li>)}</ul></section>
+            <section className="section" id="traits"><h2>سماتها</h2><ul className="pp-distinct">{s.traits.map((t) => <li key={t}>{t}</li>)}</ul></section>
           )}
           {!!members.length && (
-            <section className="section"><h2>من أعلامها</h2><div className="pp-grid">{members.map((m) => <PersonCard key={m.slug} p={toCard(m)} />)}</div></section>
+            <section className="section" id="people"><h2>من أعلامها</h2><div className="pp-grid">{members.map((m) => <PersonCard key={m.slug} p={toCard(m)} />)}</div></section>
           )}
-          {!!art.length && <section className="section"><h2>من لوحاتها على مَرقوم</h2><ArtGallery artworks={art} label={`لوحات ${s.name}`} /></section>}
-          <section className="section">
+          {!!art.length && <section className="section" id="art"><h2>من لوحاتها على مَرقوم</h2><ArtGallery artworks={art} label={`لوحات ${s.name}`} /></section>}
+          <section className="section" id="sources">
             <h2>المصادر</h2>
             <ul className="pp-sources">{s.sources.map((x, i) => <li key={i}>{x.url ? <a href={x.url} target="_blank" rel="noopener noreferrer">{x.name}</a> : x.name}</li>)}</ul>
           </section>

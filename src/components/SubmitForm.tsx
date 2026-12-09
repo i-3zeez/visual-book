@@ -252,7 +252,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
           </label>
           <div className="vs-row">
             <label className="vs-field">
-              <span className="vs-label">الأسلوب المستخدم</span>
+              <span className="vs-label">الأسلوب المُستَخدِم</span>
               <input name="style" list="vs-styles" maxLength={LIMITS.style} placeholder="اختر أو اكتب: ألوان مائية، فحم…" />
               <datalist id="vs-styles">{STYLES.map((s) => <option key={s} value={s} />)}</datalist>
             </label>

@@ -60,7 +60,7 @@ export default function ReportPage() {
               {FIELDS.map((f) => <li key={f}>{f}</li>)}
             </ul>
             <p>تُراجع إدارة مَرقوم البلاغات بعناية، وتتّخذ الإجراء المناسب وفق طبيعة كلّ حالة، مع مراعاة خصوصيّة الأطراف المعنيّة وحقوقهم.</p>
-            <p className="owner-welcome">نشكر لكم مساهمتكم في صون الأمانة الثقافيّة والمَعرفيّة.</p>
+            <p className="owner-welcome">نشكر لكم مساهمتكم في صَون الأمانة الثقافيّة والمَعرفيّة.</p>
             <p className="report-cta"><a className="btn btn-primary" href={MAILTO}>تقديم بلاغ</a></p>
           </div>
           <PolicySign />

@@ -200,7 +200,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
           <button type="button" onClick={() => animateTo(FULL)} aria-label="عرض الشبكة كاملة" disabled={!zoomed}>⤢</button>
         </div>
         <svg
-          ref={svgRef} viewBox={`${vb.x} ${vb.y} ${vb.w} ${vb.w}`} className="nw-svg" role="img" aria-label="شبكة العلاقات بين المبدعين"
+          ref={svgRef} viewBox={`${vb.x} ${vb.y} ${vb.w} ${vb.w}`} className="nw-svg" role="img" aria-label="شبكة العلاقات بين المُبدعين"
           data-zoomed={zoomed || undefined} data-dragging={dragged.current || undefined}
           style={{ "--k": k } as React.CSSProperties}
           onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}

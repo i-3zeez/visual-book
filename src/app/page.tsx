@@ -32,8 +32,8 @@ export default async function LibraryPage() {
         <section className="hero home-hero">
           <LogoMark size={56} />
           <h1>مَرقوم</h1>
-          <div className="hero-tag">نصوصٌ خالدة، تُقرأ وتُرى</div>
-          <p>أدب عربي كما كُتب بلا اختصار ولا تحريف، تصحبه لوحات فنية تصوّر مشاهده وأنت تقرأ.</p>
+          <div className="hero-tag">إرثُ الثقافة وفَضاءُ المَعرفة.</div>
+          <p>منصّة ثقافيّة تجمع كنوز الأدب والفنون والموسيقى، وتفتح آفاقًا لاكتشاف الحضارات والإبداع الإنساني عبرَ العصور في تجربةٍ رقميّة مُتَفَرِّدة.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 

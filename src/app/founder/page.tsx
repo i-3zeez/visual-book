@@ -35,7 +35,11 @@ export default function OwnerWordPage() {
           <div className="owner-body">
             {PARAGRAPHS.map((p, i) => (
               <p key={i} className={i === 1 ? "owner-pull" : undefined}>
-                {p.split("\n").map((line, k) => <span key={k}>{k > 0 && <br />}{line}</span>)}
+                {p.split("\n").map((line, k) =>
+                  i === 0 && k === 0
+                    ? /* أول حرف بلون بنّي */
+                      <span key={k}><LeadLetter text={line} /></span>
+                    : <span key={k}>{k > 0 && <br />}{line}</span>)}
               </p>
             ))}
             <p className="owner-welcome">{WELCOME}</p>
@@ -50,4 +54,14 @@ export default function OwnerWordPage() {
       <SiteFooter />
     </>
   );
+}
+
+/** أول حرف بلون مختلف مع بقاء وصله بما بعده: الحرف في صندوق مستقل (inline-block) يُشكَّل وحده،
+ *  ووصلة ZWJ على الجانبين تُبقي شكله الأوّلي وشكل الحرف التالي موصولاً. (::first-letter وتلوين
+ *  الحرف داخل الكلمة يقسمان الحرف العربي إلى لونين.) */
+function LeadLetter({ text }: { text: string }) {
+  const first = text[0];
+  const joins = !"اأإآدذرزوؤةء ".includes(first) && /[\u0621-\u064A]/.test(first) && /[\u0621-\u064A]/.test(text[1] ?? "");
+  const zwj = joins ? "\u200d" : "";
+  return <><span className="lead-letter">{first}{zwj}</span>{zwj}{text.slice(1)}</>;
 }

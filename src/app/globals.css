@@ -1583,3 +1583,15 @@ html[data-theme="light"] .mood-listen a[target="_blank"][href^="http"]:not(:has(
 .daily-dua { max-width: 46rem; min-height: 4.2rem; margin: -0.6rem auto 1.6rem; text-align: center; padding-inline: 1rem; }
 .daily-dua-label { display: block; font-size: 0.85rem; color: var(--gold); letter-spacing: 0.02em; }
 .daily-dua p { margin: 0.15rem 0 0; color: var(--accent); font-size: clamp(1.1rem, 2.1vw, 1.35rem); line-height: 1.8; text-wrap: balance; }
+
+/* خلفية المشربيّة في الرئيسية فقط: شبكة من نجمة الشعار ودائرته ومعيّنه، بلون التمييز (تتبع الوضع الفاتح والداكن)،
+   وتحلّ محلّ نقشة الهيرو القديمة خلف «مَرقوم» حتى تكون النقشة واحدة في الصفحة كلها */
+body:has(.home-hero)::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: var(--accent);
+  --mashrabiya: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='-28 -28 56 56'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Crect x='-16' y='-16' width='32' height='32'/%3E%3Crect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/%3E%3Ccircle r='9'/%3E%3Cpath d='M-28 0 H-22 M22 0 H28 M0 -28 V-22 M0 22 V28'/%3E%3C/g%3E%3Cpath d='M0 -5 L3.5 0 L0 5 L-3.5 0Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--mashrabiya) center top / 56px 56px; mask: var(--mashrabiya) center top / 56px 56px;
+  opacity: 0.11;
+}
+[data-theme="dark"] body:has(.home-hero)::before { opacity: 0.09; }
+.home-hero::after { content: none; }

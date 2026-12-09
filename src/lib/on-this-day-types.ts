@@ -45,7 +45,14 @@ export interface DayItem {
   field?: OtdField;
   person?: { slug: string; name: string; role?: string; href?: string; country?: string; female?: boolean };
   text: string;
+  /** أعمال مذكورة في الذكرى (أو لصاحبها) موجودة على مَرقوم: رابط سريع بجوارها */
+  works?: DayWork[];
 }
+
+export interface DayWork { title: string; href: string; kind: "book" | "art" }
+
+/** نص الرابط السريع للعمل */
+export const workVerb = (w: DayWork) => (w.kind === "book" ? "اقرأ" : "شاهد");
 
 /** «MM-DD» */
 export type DayKey = `${string}-${string}`;

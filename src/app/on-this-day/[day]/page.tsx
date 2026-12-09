@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Flag } from "@/components/Flag";
+import { DayWorks } from "@/components/DayWorks";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -60,10 +61,11 @@ function Item({ it }: { it: DayItem }) {
               {it.person?.role && <span className="otd-role">{it.person.role}</span>}
             </div>
             {it.text && <p>{it.text}</p>}
+            <DayWorks works={it.works} />
           </>
         ) : (
           <>
-            <p className="otd-event-text">{it.text}</p>
+            <p className="otd-event-text">{it.text} <DayWorks works={it.works} /></p>
             {it.person?.href && <Link href={it.person.href} className="otd-more-link">سيرة {it.person.name}</Link>}
           </>
         )}

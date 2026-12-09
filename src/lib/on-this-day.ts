@@ -1,8 +1,11 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
+import { normalize } from "./search";
+import { evaluateRights } from "./rights-rules.mjs";
 import {
   type DayItem,
+  type DayWork,
   type DayKey,
   type OtdEvent,
   type OtdPerson,
@@ -22,6 +25,8 @@ import {
 const ROOT = process.cwd();
 const OTD_DIR = path.join(ROOT, "content", "on-this-day");
 const PEOPLE_DIR = path.join(ROOT, "content", "people");
+const BOOKS_DIR = path.join(ROOT, "content", "books");
+const ART_DIR = path.join(ROOT, "content", "art");
 
 interface BioFile {
   name?: string;
@@ -29,6 +34,48 @@ interface BioFile {
   country?: string;
   born?: { date?: string };
   died?: { date?: string };
+  works?: { ref?: { type?: string; slug?: string } }[];
+}
+
+interface CatalogWork extends DayWork { norm: string; person?: string }
+
+const listJsonDir = (dir: string) => (fs.existsSync(dir) ? fs.readdirSync(dir) : []);
+
+/** الكتب المعتمدة واللوحات على المنصّة، مع صاحب كل عمل إن عُرف */
+function readCatalog(bios: Map<string, BioFile>): CatalogWork[] {
+  const owner = new Map<string, string>();
+  for (const [slug, bio] of bios) for (const w of bio.works ?? []) if (w.ref?.slug) owner.set(`${w.ref.type}:${w.ref.slug}`, slug);
+  const out: CatalogWork[] = [];
+  for (const slug of listJsonDir(BOOKS_DIR)) {
+    try {
+      const b = readJson<{ title: string }>(path.join(BOOKS_DIR, slug, "book.json"));
+      if (!evaluateRights(b).publishable) continue;
+      out.push({ title: b.title, href: `/books/${slug}`, kind: "book", norm: normalize(b.title), person: owner.get(`book:${slug}`) });
+    } catch { /* ليس مجلد كتاب */ }
+  }
+  for (const f of listJsonDir(ART_DIR)) {
+    if (!f.endsWith(".json")) continue;
+    const slug = f.slice(0, -5);
+    try {
+      const a = readJson<{ title: string; artist?: { person?: string } }>(path.join(ART_DIR, f));
+      out.push({ title: a.title, href: `/art/${slug}`, kind: "art", norm: normalize(a.title), person: a.artist?.person ?? owner.get(`art:${slug}`) });
+    } catch { /* ملف غير صالح */ }
+  }
+  return out;
+}
+
+/** أعمال الذكرى على المنصّة: ما ذُكر عنوانه بين «» في نصّها، وإلا فأعمال صاحبها في ذكرى ميلاده ورحيله */
+function worksFor(item: Omit<DayItem, "year" | "date">, catalog: CatalogWork[]): DayWork[] | undefined {
+  const found: CatalogWork[] = [];
+  for (const [, q] of item.text.matchAll(/«([^»]+)»/g)) {
+    const nq = normalize(q);
+    const w = catalog.find((c) => c.norm === nq) ?? catalog.find((c) => c.norm.length > 4 && nq.includes(c.norm));
+    if (w && !found.includes(w)) found.push(w);
+  }
+  if (!found.length && (item.type === "birth" || item.type === "death") && item.person) {
+    found.push(...catalog.filter((c) => c.person === item.person!.slug));
+  }
+  return found.length ? found.slice(0, 2).map(({ title, href, kind }) => ({ title, href, kind })) : undefined;
 }
 
 function readJson<T>(file: string): T {
@@ -60,6 +107,7 @@ function build(): Map<DayKey, DayItem[]> {
   const people = readJson<Record<string, OtdPerson>>(path.join(OTD_DIR, "people.json"));
   const events = readJson<OtdEvent[]>(path.join(OTD_DIR, "events.json"));
   const bios = readBios();
+  const catalog = readCatalog(bios);
   const days = new Map<DayKey, DayItem[]>(ALL_DAY_KEYS.map((d) => [d, []]));
 
   const personRef = (slug: string) => {
@@ -77,7 +125,8 @@ function build(): Map<DayKey, DayItem[]> {
   };
 
   const push = (date: string, item: Omit<DayItem, "year" | "date">) => {
-    days.get(dayOf(date))?.push({ ...item, date, year: yearOf(date) });
+    const works = worksFor(item, catalog);
+    days.get(dayOf(date))?.push({ ...item, ...(works && { works }), date, year: yearOf(date) });
   };
 
   for (const [slug, p] of Object.entries(people)) {

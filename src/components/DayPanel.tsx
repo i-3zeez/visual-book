@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Flag } from "./Flag";
 import { DayWeather } from "./DayWeather";
+import { DayWorks } from "./DayWorks";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { type DayItem, type DayKey, MONTHS, typeVerb } from "@/lib/on-this-day-types";
 
@@ -183,6 +184,7 @@ export function DayPanel() {
                   {it.text ? <> — {digits(it.text)}</> : null}
                 </>
               ) : digits(it.text)}
+              <DayWorks works={it.works} />
             </p>
           </div>
         ) : (

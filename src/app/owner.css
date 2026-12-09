@@ -58,6 +58,7 @@
   animation: owner-shine 6s ease-in-out infinite;
 }
 .owner-role { color: var(--ink-soft); font-size: 1.05rem; }
+.owner-date { color: var(--muted); font-size: 0.95rem; margin-top: 0.2rem; }
 
 /* «عن مَرقوم»: فهرس جانبي يتتبّع القسم الحالي (لون كحلي يناسب السمات الثلاث) */
 .about-layout { --spy: #2b4470; }
@@ -203,7 +204,3 @@
   font-size: clamp(1.5rem, 3vw, 1.9rem); color: var(--gold); margin: 0 0 1rem;
 }
 .owner-dedication-title::before, .owner-dedication-title::after { content: "✦"; font-size: 0.55em; margin-inline: 0.6em; vertical-align: middle; opacity: 0.8; }
-.owner-dedication-sign { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px solid color-mix(in srgb, var(--gold) 30%, transparent); }
-.owner-body .owner-dedication-sign p { margin: 0.15rem 0; color: var(--ink-soft); font-size: 1rem; }
-.owner-body .owner-dedication-sign .owner-dedication-name { font-family: var(--font-display); font-size: 1.35rem; color: var(--gold); }
-.owner-body .owner-dedication-sign .owner-dedication-date { color: var(--muted); font-size: 0.95rem; }

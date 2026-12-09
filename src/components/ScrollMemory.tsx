@@ -32,7 +32,14 @@ export function ScrollMemory() {
     const onScroll = () => { if (!restoring && !frame) frame = requestAnimationFrame(persist); };
 
     const stop = () => { if (restoring) cancelAnimationFrame(restoring); restoring = 0; };
+    // الضغط على رابط مرساة (#قسم) في الصفحة نفسها يطلق popstate أيضاً: هذا انتقال للقسم لا رجوع
+    let hashJump = 0;
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as Element | null)?.closest?.("a[href*='#']") as HTMLAnchorElement | null;
+      if (a && a.hash && a.pathname === location.pathname) hashJump = performance.now();
+    };
     const onPop = () => {
+      if (performance.now() - hashJump < 1000) { hashJump = 0; return; }
       stop();
       const target = saved[here()];
       if (!target) return;
@@ -55,6 +62,7 @@ export function ScrollMemory() {
 
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("popstate", onPop);
+    window.addEventListener("click", onClick, true);
     window.addEventListener("wheel", userMove, { passive: true });
     window.addEventListener("touchstart", userMove, { passive: true });
     window.addEventListener("keydown", userMove);
@@ -67,6 +75,7 @@ export function ScrollMemory() {
       stop();
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("popstate", onPop);
+      window.removeEventListener("click", onClick, true);
       window.removeEventListener("wheel", userMove);
       window.removeEventListener("touchstart", userMove);
       window.removeEventListener("keydown", userMove);

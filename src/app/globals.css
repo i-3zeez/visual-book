@@ -280,6 +280,29 @@ button { font: inherit; color: inherit; }
   width: min(1400px, 100%); margin-inline: auto;
   padding: clamp(1rem, 3vw, 2.5rem) clamp(1rem, 3vw, 2.5rem) calc(var(--player-h) + 2rem);
 }
+/* سهما التنقّل بين الصفحات على جانبي القارئ (بدل الشريط السفلي) */
+.reader-main { padding-inline: clamp(3.75rem, 5vw, 5rem); padding-bottom: 3rem; }
+.page-arrow {
+  position: fixed; top: 50%; z-index: 35; transform: translateY(-50%);
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 92%, transparent);
+  color: var(--ink); cursor: pointer; box-shadow: var(--shadow); backdrop-filter: blur(8px);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.page-arrow svg { width: 22px; height: 22px; }
+.page-arrow:hover, .page-arrow:focus-visible { color: var(--accent); border-color: var(--accent); }
+.page-arrow-prev { right: max(0.6rem, env(safe-area-inset-right)); }
+.page-arrow-next { left: max(0.6rem, env(safe-area-inset-left)); }
+@media (max-width: 760px) {
+  .reader-main { padding-inline: 1rem; padding-bottom: 5.5rem; }
+  .page-arrow { top: auto; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: none; width: 44px; height: 44px; }
+}
+.page-end-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.page-end-back { display: inline-block; margin-top: 1.75rem; color: var(--accent); border-bottom: 1px solid currentColor; }
+.reader-brand { flex: none; margin-inline-end: 0.25rem; }
+.reader-brand .brand-mark { font-size: 1.5rem; font-weight: 700; }
+@media (max-width: 420px) { .reader-brand .brand-mark { display: none; } }
+@media print { .page-arrow { display: none !important; } }
 .reader-main.no-image { grid-template-columns: minmax(0, 1fr); max-width: calc(var(--measure) + 5rem); }
 
 /* اللوحة مع حركة التقريب البطيء (Ken Burns) */
@@ -1528,3 +1551,11 @@ html[data-theme="light"] .mood-listen a[target="_blank"][href^="http"]:not(:has(
   text-shadow: none; filter: none; animation: none;
 }
 :is([data-theme="light"], [data-theme="sepia"]) .home-hero::before { content: none; }
+
+/* العناوين المتدرّجة (background-clip: text) تقصّ ما يخرج من صندوقها، كذيل التاء المربوطة
+   وحركات الخط الكبير: نوسّع الصندوق بحشوة ونعوّضها بهامش سالب فلا يتغيّر التخطيط */
+.owner-name { padding: 0.1em 0.3em 0.25em; }
+.pp-intro h1, .atlas-hero h1, .otd .hero h1, .owner-head h1 {
+  padding: 0.12em 0.35em 0.3em; margin-inline: -0.35em; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+.pp-intro h1, .atlas-hero h1, .otd .hero h1 { margin-block-end: -0.3em; }

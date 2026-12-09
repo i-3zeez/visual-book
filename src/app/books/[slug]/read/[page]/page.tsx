@@ -1,3 +1,4 @@
+import { DEFAULT_SHELF, getShelf } from "@/lib/shelves";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getBook, getBookSlugs, getPage } from "@/lib/books";
@@ -36,6 +37,7 @@ export default async function ReadPage({ params }: Props) {
   }
   if (!book || !page) notFound();
   const index = book.pages.indexOf(id);
+  const shelf = getShelf(book.shelf ?? DEFAULT_SHELF) ?? getShelf(DEFAULT_SHELF)!;
   return (
     <Reader
       key={id}
@@ -48,6 +50,8 @@ export default async function ReadPage({ params }: Props) {
       total={book.pages.length}
       prevId={book.pages[index - 1] ?? null}
       nextId={book.pages[index + 1] ?? null}
+      shelfHref={`/shelves/${shelf.id}`}
+      shelfName={shelf.short}
     />
   );
 }

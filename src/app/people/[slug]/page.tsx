@@ -20,6 +20,7 @@ import { type LifeDate,
 import { portraitUrl, toCard } from "@/lib/people-view";
 import { g, type Work } from "@/lib/people-types";
 import { getShelf, getSubShelf } from "@/lib/shelves";
+import { workType } from "@/lib/work-type";
 import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -210,7 +211,8 @@ export default async function PersonPage({ params }: Props) {
                     <span className="pp-work-main">
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
                       {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
-                      {w.kind && <span className="pp-work-kind">{w.kind}</span>}
+                      {(() => { const t = workType(w.kind, p.fields); return <span className="pp-work-type" data-type={t}>{t}</span>; })()}
+                      {w.kind && w.kind !== workType(w.kind, p.fields) && <span className="pp-work-kind">{w.kind}</span>}
                       {at && <Link href={at.href} className="pp-work-onsite">{at.verb} في {at.section} ←</Link>}
                       {w.note && <span className="pp-work-note">{w.note}</span>}
                       {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (

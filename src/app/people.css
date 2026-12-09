@@ -84,8 +84,12 @@
 .pp-card-text { display: grid; gap: 0.1rem; min-width: 0; }
 .pp-card-name { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.35; color: var(--ink); }
 .pp-card-epithet { color: var(--f); font-size: 0.92rem; line-height: 1.5; }
-.pp-card-meta { color: var(--muted); font-size: 0.88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.pp-card-tags { display: flex; gap: 0.3rem; margin-top: 0.25rem; }
+.pp-card-meta { color: var(--muted); font-size: 0.88rem; line-height: 1.6; }
+.pp-card-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.25rem; }
+.pp-card .pp-tag { white-space: nowrap; }
+/* الاسم: خطّ أصغر قليلاً ويبقى العلم ملاصقاً لآخر كلمة */
+.pp-card-name { font-size: 1.3rem !important; text-wrap: balance; }
+.pp-card-name .flag { vertical-align: -0.05em; }
 .pp-tag { font-size: 0.75rem; padding: 0.05rem 0.55rem; border-radius: 999px; color: var(--f); background: color-mix(in srgb, var(--f) 12%, transparent); }
 
 /* الصورة الشخصية أو الحرف الأول داخل نجمة ثمانية ذهبية */
@@ -196,7 +200,7 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
 }
 .pp-toc a:hover { border-color: var(--accent); color: var(--accent); }
 .pp-toc-center { justify-content: center; mask-image: none; }
-.pp-body .section { scroll-margin-top: 4rem; }
+.pp-body .section { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
 .pp-body .section h2::before { content: "✦ "; font-size: 0.75em; opacity: 0.8; }
 
 /* قائمة الأعمال */
@@ -207,6 +211,14 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
 .pp-work-title { font-size: 1.15rem; color: var(--ink); font-weight: 700; }
 a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-work-kind { font-size: 0.8rem; padding: 0.05rem 0.55rem; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+/* نوع العمل: شارة ملوّنة تميّزه عن التصنيف التفصيلي */
+.pp-work-type { --t: var(--accent); font-size: 0.8rem; font-weight: 700; padding: 0.05rem 0.6rem; border-radius: 999px; color: var(--t); border: 1px solid color-mix(in srgb, var(--t) 45%, transparent); background: color-mix(in srgb, var(--t) 10%, transparent); }
+.pp-work-type[data-type="شعر"] { --t: var(--f-poetry); }
+.pp-work-type[data-type="رواية"], .pp-work-type[data-type="قصة"], .pp-work-type[data-type="مسرحية"] { --t: var(--f-literature); }
+.pp-work-type[data-type="خاطرة"], .pp-work-type[data-type="رسائل"] { --t: var(--f-philosophy); }
+.pp-work-type[data-type="موسيقى"] { --t: var(--f-music); }
+.pp-work-type[data-type="لوحة"] { --t: var(--f-painting); }
+.pp-work-type[data-type="اختراع"], .pp-work-type[data-type="اكتشاف"] { --t: var(--f-science); }
 .pp-work-onsite { font-size: 0.8rem; padding: 0.05rem 0.6rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); white-space: nowrap; transition: filter 0.2s, transform 0.2s; }
 .pp-work-onsite:hover, .pp-work-onsite:focus-visible { filter: brightness(1.12); transform: translateY(-1px); }
 .pp-work-note { flex-basis: 100%; color: var(--muted); font-size: 0.95rem; line-height: 1.7; }

@@ -219,7 +219,7 @@
 .atlas-chips button::after, .cmap-index button::after, .tline-bar::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+      transparent 34%, var(--shine-lo) 44%, var(--shine-hi) 50%, var(--shine-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
 }
 :is(.atlas-chips button, .cmap-index button, .tline-bar):focus-visible::after {

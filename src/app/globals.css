@@ -609,7 +609,7 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 }
 .nav-menu-name { font-size: 1.08rem; }
 .nav-menu-desc { font-size: 0.82rem; color: var(--muted); }
-.nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); }
+.nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
 .nav-menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
 
 /* الجوال: زرّ ☰ ولوح ينسدل تحت الترويسة، وفيه تنفتح الفروع باللمس */
@@ -1080,20 +1080,20 @@ html, body { overflow-x: clip; }
   --shine-hi: rgba(255, 255, 255, 0.55);
   --shine-lo: rgba(255, 255, 255, 0.14);
   /* الأزرار والأيقونات الصغيرة: كحلي ليلي في الفاتح، أبيض زجاجي في الداكن */
-  /* بريق فاتح في القلب يحفّه كحلي ليلي (نظير الشعاع الذهبي القديم) */
-  --shine-ui-hi: rgba(226, 234, 252, 0.95);
-  --shine-ui-lo: rgba(58, 99, 181, 0.26);
-  /* توهّج كحلي حول العنصر عند التمرير */
-  --glow-ui: 0 0 0 1px rgba(58, 99, 181, 0.28), 0 0 18px -2px rgba(58, 99, 181, 0.45);
+  /* شعاع زجاجي أبيض خفيف في كل السمات */
+  --shine-ui-hi: rgba(255, 255, 255, 0.85);
+  --shine-ui-lo: rgba(255, 255, 255, 0.28);
+  /* حافّة زجاجية ناعمة حول العنصر عند التمرير (بلا لون) */
+  --glow-ui: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 6px 16px -10px rgba(17, 24, 39, 0.28);
   --shine-fill-hi: rgba(255, 255, 255, 0.6);
   --shine-fill-lo: rgba(255, 255, 255, 0.16);
-  --shine-dur: 1.25s;
-  --shine-ease: cubic-bezier(0.45, 0, 0.25, 1);
+  --shine-dur: 1.7s;
+  --shine-ease: cubic-bezier(0.33, 0, 0.2, 1);
 }
 [data-theme="dark"] {
-  --shine-ui-hi: rgba(255, 255, 255, 0.42);
-  --shine-ui-lo: rgba(140, 170, 230, 0.14);
-  --glow-ui: 0 0 0 1px rgba(110, 145, 215, 0.35), 0 0 20px -2px rgba(79, 118, 192, 0.6);
+  --shine-ui-hi: rgba(255, 255, 255, 0.26);
+  --shine-ui-lo: rgba(255, 255, 255, 0.07);
+  --glow-ui: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.07);
 }
 /* على الأسطح الفاتحة يختفي الأبيض، فيصير الشعاع كحلياً ليلياً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
@@ -1138,7 +1138,7 @@ html, body { overflow-x: clip; }
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
   border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+      transparent 34%, var(--shine-lo) 44%, var(--shine-hi) 50%, var(--shine-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
   transition: none;
 }
@@ -1456,7 +1456,7 @@ html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { 
 .mood-art::after {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
   background: linear-gradient(110deg,
-      transparent 41%, var(--shine-lo) 46%, var(--shine-hi) 50%, var(--shine-lo) 54%, transparent 59%)
+      transparent 34%, var(--shine-lo) 44%, var(--shine-hi) 50%, var(--shine-lo) 56%, transparent 66%)
     0% 0 / 400% 100% no-repeat;
 }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -1473,7 +1473,7 @@ html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { 
 /* توهّج كحلي حول الأزرار والأقسام والرقائق عند التمرير، مع شعاع اللمعة */
 @media (hover: hover) and (pointer: fine) {
   :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .site-nav > a, .nav-trigger,
-      .nav-menu a, .toc a, .player .rate, .segmented button, .subshelf-head a.more, .mood-option,
+      .toc a, .player .rate, .segmented button, .subshelf-head a.more, .mood-option,
       .cmap-index button, .atlas-chips button, .search-scope, .pp-chip, .pp-school-chip, .cmap-zoom button):hover {
     box-shadow: var(--glow-ui);
   }
@@ -1483,3 +1483,7 @@ html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { 
     box-shadow: var(--glow-ui);
   }
 }
+
+/* القائمة المنسدلة: بلا لمعة ولا توهّج إطلاقاً */
+.nav-menu a::after, .nav-sheet-item::after, .nav-sheet-subs a::after { display: none !important; }
+.nav-menu a:hover, .nav-sheet-item:hover, .nav-sheet-subs a:hover { box-shadow: none !important; }

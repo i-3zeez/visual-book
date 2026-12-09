@@ -22,6 +22,13 @@ const PARAGRAPHS = [
 ];
 const WELCOME = "أهلًا بكم في مَرقوم، حيثُ لا ينتهي أثرُ الماضي، ولا يتوقّف إبداعُ الحاضر.";
 
+/** الإهداء كما كتبه المؤسّس */
+const DEDICATION = [
+  "إلى ابنيَّ، «سعودٍ وفيصلٍ»، حياتي الباقية وبَقَاءُ حياتي؛ أُهدي هذا الصَّرح، راجيًا أن أورثكما شغفَ المَعرفة، وحُبَّ الأَدَب، وتَذَوُّقَ الجمال، وأن تجدا فيما أتركه لكما من أثرٍ ما يُثري عقولكما ويُهذِّب وجدانكما.",
+  "وإلى أمِّهما، رفيقةِ الدربِ وشريكةِ المسير، أُهدي ثمرةَ هذا الشَّغَف، عِرفانًا بمحبَّتك، وامتنانًا لوجودك، وتقديرًا لكلِّ ما تبذلينه في سبيلِ أُسرتنا.",
+  "فإن كانَ للإنسانِ أن يتركَ أثرًا في هذه الحياة، فأنتم أجملُ أثري، وأعزُّ ما أهدَتني إيَّاه الحياة.",
+];
+
 export default function OwnerWordPage() {
   return (
     <>
@@ -43,6 +50,16 @@ export default function OwnerWordPage() {
               </p>
             ))}
             <p className="owner-welcome">{WELCOME}</p>
+            <aside className="owner-dedication" aria-label="إهداء">
+              <h2 className="owner-dedication-title">إهداء من القلب</h2>
+              {DEDICATION.map((p, i) => <p key={i}>{p}</p>)}
+              <div className="owner-dedication-sign">
+                <p>بكلِّ الحُبِّ والامتنان،</p>
+                <p className="owner-dedication-name">عبدالعزيز الدوسري (أبو سعود)</p>
+                <p>مؤسّس المنصّة</p>
+                <p className="owner-dedication-date">٠١-٠١-٢٠٢٧م</p>
+              </div>
+            </aside>
           </div>
           <footer className="owner-sign">
             <p className="owner-wish">أطيَب الأماني ..</p>

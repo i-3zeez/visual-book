@@ -48,7 +48,13 @@
 .owner-sign { margin-top: 2.4rem; text-align: left; }
 .owner-sign p { margin: 0; line-height: 1.9; }
 .owner-wish { color: var(--muted); font-size: 1.15rem; }
-.owner-name { font-family: var(--font-display); font-size: 1.7rem; color: var(--gold); }
+.owner-name {
+  font-family: var(--font-display); font-size: 1.7rem; width: fit-content; margin-inline-start: auto !important;
+  background: linear-gradient(100deg, var(--gold) 20%, var(--gold-soft) 45%, var(--gold) 70%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: owner-shine 6s ease-in-out infinite;
+}
 .owner-role { color: var(--ink-soft); font-size: 1.05rem; }
 
 /* «عن مَرقوم»: فهرس جانبي يتتبّع القسم الحالي (لون كحلي يناسب السمات الثلاث) */
@@ -109,18 +115,19 @@
 @keyframes owner-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @keyframes owner-shine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .owner-letter, .owner-head h1 { animation: none; }
+  .owner-letter, .owner-head h1, .owner-name { animation: none; }
 }
 
 /* السمات الفاتحة: ذهب أعمق ليبقى العنوان والتوقيع واضحين على الورق */
 [data-theme="light"] .owner-letter, [data-theme="sepia"] .owner-letter { --gold: #a47b2f; --gold-soft: #c9a45c; }
 
 /* عنوانا «كلمة المؤسّس» و«عن مرقوم»: كحلي يلمع ويتوهّج في الفاتح والبنّي، وذهبي متوهّج في الليلي */
-[data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1 {
+[data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1,
+[data-theme="light"] .owner-name, [data-theme="sepia"] .owner-name {
   background-image: linear-gradient(100deg, #1c2f52 20%, #4f6fa6 45%, #1c2f52 70%);
   filter: drop-shadow(0 0 14px rgba(43, 68, 112, 0.35));
 }
-[data-theme="dark"] .owner-head h1 {
+[data-theme="dark"] .owner-head h1, [data-theme="dark"] .owner-name {
   background-image: linear-gradient(100deg, #b8873a 20%, #f1d79c 45%, #b8873a 70%);
   filter: drop-shadow(0 0 16px rgba(201, 164, 92, 0.45));
 }

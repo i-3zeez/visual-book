@@ -52,6 +52,7 @@ export function SiteFooter() {
           {MAIN_SECTIONS.map((m) => <Link key={m.href} href={m.href}>{m.name}</Link>)}
           <Link href="/magazine">المجلّة الشهرية</Link>
           {EXPLORE.filter((e) => e.href !== "/on-this-day").map((e) => <Link key={e.href} href={e.href}>{e.name}</Link>)}
+          <Link href="/vision">رؤية المنصّة</Link>
           <Link href="/contact">تواصل معنا</Link>
         </nav>
       </div>

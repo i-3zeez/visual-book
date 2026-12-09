@@ -141,3 +141,11 @@
   border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); unicode-bidi: isolate;
 }
 .contact-mail a:hover { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+
+/* صفحة «رؤية المنصّة»: عناوين الأقسام بالذهب */
+.owner-body .vision-h {
+  font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 4vw, 2rem);
+  color: var(--gold); margin: 1.8rem 0 0.5rem; display: flex; align-items: center; gap: 0.6rem;
+}
+.owner-body .vision-h:first-child { margin-top: 0; }
+.owner-body .vision-h::after { content: ""; flex: 1; height: 1px; background: color-mix(in srgb, var(--gold) 35%, transparent); }

@@ -7,14 +7,14 @@ import { useEffect, useState } from "react";
  * على الشاشات العريضة شريط ثابت على اليمين، وعلى الجوال شريط أفقي ثابت تحت الترويسة.
  */
 export function AboutToc({ items }: { items: { id: string; label: string }[] }) {
-  const [active, setActive] = useState(items[0]?.id);
+  const [active, setActive] = useState<string | undefined>(undefined);
 
   useEffect(() => {
     let frame = 0;
     const update = () => {
       frame = 0;
       const line = window.innerHeight * 0.3;
-      let current = items[0]?.id;
+      let current: string | undefined;
       for (const it of items) {
         const el = document.getElementById(it.id);
         if (el && el.getBoundingClientRect().top <= line) current = it.id;

@@ -7,6 +7,8 @@ import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
 import { arabicNumber } from "@/lib/text";
 import { BookReviews } from "@/components/BookReviews";
+import { FavoriteButton } from "@/components/FavoriteButton";
+import "../../account.css";
 import { workNoun } from "@/lib/work-noun";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -49,6 +51,7 @@ export default async function BookPage({ params }: Props) {
               {book.tags?.map((t) => <span key={t} className="badge">{t}</span>)}
             </div>
             <ReadActions slug={slug} pageIds={book.pages}>
+              <FavoriteButton slug={slug} />
               <nav className="book-jumps" aria-label="انتقل إلى">
                 {toc.length > 0 && <a href="#toc">الفهرس</a>}
                 {hasCast && <a href="#cast">شخوص {noun.noun}</a>}

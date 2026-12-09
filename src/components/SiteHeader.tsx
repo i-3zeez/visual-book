@@ -7,6 +7,7 @@ import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
 import { SiteSearch } from "./SiteSearch";
+import { AccountButton } from "./AccountButton";
 
 export function SiteHeader() {
   return (
@@ -24,6 +25,7 @@ export function SiteHeader() {
             <SiteSearch />
             <MusicToggle />
             <ThemeToggle />
+            <AccountButton />
           </div>
         </div>
       </header>
@@ -40,8 +42,7 @@ export function SiteFooter() {
             <LogoMark size={26} />
             <span className="brand-mark">مَرقوم</span>
           </Link>
-          <p>منصّة مَرقوم: نصوص أدبية خالدة كما كُتبت، تُقرأ وتُرى.</p>
-          <p className="footer-owner">إشراف بمُلكيّة خاصّة لـ : عبدالعزيز الدوسري (أبو سعود)</p>
+          <p className="footer-owner">تأسيس وإشراف: عبدالعزيز الدوسري (أبو سعود).</p>
         </div>
         <nav className="footer-nav" aria-label="الرفوف">
           {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href}>{m.name}</Link>)}
@@ -54,7 +55,7 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="container footer-note">
-        نموذج أولي — النصوص من الملكية العامة، والصور والأصوات الحالية مؤقتة لأغراض العرض.
+        © 2026 منصّة ثقافية، جميع الحقوق الخاصّة بالمنصّة محفوظة، وتَظَلّ حقوق الأعمال الأدبيّة والفَنّيّة لأصحابها وِفقَ الأنظمة والتراخيص المعمولِ بها.
       </div>
     </footer>
   );

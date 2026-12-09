@@ -122,6 +122,44 @@ export async function createSubmission(s: Submission, image: ArrayBuffer | null,
   const kv = await getKV(host);
   if (image) await kv.setBytes(`img/${s.id}`, image);
   await kv.setJSON(`pending/${s.id}`, s);
+  if (s.userId) await addToUser(kv, s.userId, s.id);
+}
+
+// ——— مشاركات كل عضو: فهرس صغير user/<id> بمعرّفات مشاركاته ———
+const userKey = (userId: string) => `user/${userId}`;
+async function addToUser(kv: KV, userId: string, id: string) {
+  const ids = (await kv.getJSON<string[]>(userKey(userId))) ?? [];
+  if (!ids.includes(id)) await kv.setJSON(userKey(userId), [id, ...ids].slice(0, 500));
+}
+
+export async function listUserEntries(userId: string, host?: string | null): Promise<Submission[]> {
+  const kv = await getKV(host);
+  const ids = (await kv.getJSON<string[]>(userKey(userId))) ?? [];
+  const items = await Promise.all(ids.map((id) => getSubmission(id, host)));
+  return items.filter((s): s is Submission => !!s && s.userId === userId);
+}
+
+/** مراجعة العضو السابقة لهذا الكتاب (مراجعة واحدة لكل عضو في كل كتاب) */
+export async function findUserReview(userId: string, book: string, host?: string | null) {
+  return (await listUserEntries(userId, host)).find((s) => s.kind === "review" && s.book === book) ?? null;
+}
+
+/** حذف مشاركة عضو (أو كل مشاركاته عند حذف حسابه) */
+export async function deleteUserEntries(userId: string, host?: string | null, onlyId?: string) {
+  const kv = await getKV(host);
+  const mine = await listUserEntries(userId, host);
+  const gone = mine.filter((s) => !onlyId || s.id === onlyId);
+  for (const s of gone) {
+    await kv.del(`${s.status}/${s.id}`);
+    await kv.del(`img/${s.id}`);
+  }
+  if (onlyId) {
+    const ids = ((await kv.getJSON<string[]>(userKey(userId))) ?? []).filter((id) => id !== onlyId);
+    await kv.setJSON(userKey(userId), ids);
+  } else {
+    await kv.del(userKey(userId));
+  }
+  return gone.length;
 }
 
 export async function listSubmissions(status: SubmissionStatus, host?: string | null, kind?: EntryKind, book?: string) {

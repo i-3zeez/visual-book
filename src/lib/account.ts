@@ -1,0 +1,120 @@
+"use client";
+
+import { getSupabase, saveMe, SUPABASE_URL } from "./auth";
+import { getProgress, writeProgress } from "./preferences";
+
+/** بيانات العضو في Supabase: الملف الشخصي والمفضّلة وموضع القراءة. كل جدول محميّ بحيث لا يرى العضو إلا صفوفه. */
+
+export interface Profile { display_name: string; bio: string; avatar_url: string | null }
+export const PROFILE_LIMITS = { name: 60, bio: 300 } as const;
+
+async function uid() {
+  const sb = await getSupabase();
+  const id = (await sb.auth.getSession()).data.session?.user.id;
+  if (!id) throw new Error("not signed in");
+  return { sb, id };
+}
+
+export async function loadProfile(): Promise<Profile> {
+  const { sb, id } = await uid();
+  const { data } = await sb.from("profiles").select("display_name,bio,avatar_url").eq("id", id).maybeSingle();
+  const p: Profile = data ?? { display_name: "", bio: "", avatar_url: null };
+  saveMe({ name: p.display_name, avatar: p.avatar_url });
+  return p;
+}
+
+export async function saveProfile(p: Profile) {
+  const { sb, id } = await uid();
+  const row = {
+    id,
+    display_name: p.display_name.trim().slice(0, PROFILE_LIMITS.name),
+    bio: p.bio.trim().slice(0, PROFILE_LIMITS.bio),
+    avatar_url: p.avatar_url,
+    updated_at: new Date().toISOString(),
+  };
+  const { error } = await sb.from("profiles").upsert(row);
+  if (error) throw error;
+  saveMe({ name: row.display_name, avatar: row.avatar_url });
+  return row;
+}
+
+/** تصغير الصورة في المتصفّح إلى مربّع ٢٥٦ بكسل WebP قبل رفعها */
+async function squareWebp(file: File, size = 256): Promise<Blob> {
+  const bmp = await createImageBitmap(file);
+  const s = Math.min(bmp.width, bmp.height);
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = size;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error("canvas");
+  ctx.drawImage(bmp, (bmp.width - s) / 2, (bmp.height - s) / 2, s, s, 0, 0, size, size);
+  bmp.close();
+  return new Promise((res, rej) => canvas.toBlob((b) => (b ? res(b) : rej(new Error("encode"))), "image/webp", 0.85));
+}
+
+export async function uploadAvatar(file: File): Promise<string> {
+  const { sb, id } = await uid();
+  const blob = await squareWebp(file);
+  const path = `${id}/avatar.webp`;
+  const { error } = await sb.storage.from("avatars").upload(path, blob, { upsert: true, contentType: "image/webp", cacheControl: "3600" });
+  if (error) throw error;
+  // رقم الإصدار يتجاوز نسخة المتصفّح المحفوظة بعد التغيير
+  return `${SUPABASE_URL}/storage/v1/object/public/avatars/${path}?v=${Date.now()}`;
+}
+
+// ——— المفضّلة ———
+export async function listFavorites(kind = "book"): Promise<string[]> {
+  const { sb, id } = await uid();
+  const { data } = await sb.from("favorites").select("slug").eq("user_id", id).eq("kind", kind).order("created_at", { ascending: false });
+  return (data ?? []).map((r) => r.slug as string);
+}
+
+export async function setFavorite(slug: string, on: boolean, kind = "book") {
+  const { sb, id } = await uid();
+  const q = on
+    ? sb.from("favorites").upsert({ user_id: id, kind, slug })
+    : sb.from("favorites").delete().eq("user_id", id).eq("kind", kind).eq("slug", slug);
+  const { error } = await q;
+  if (error) throw error;
+}
+
+// ——— موضع القراءة: الأحدث يغلب، في الاتجاهين ———
+interface ReadingRow { book: string; page_id: string; seconds: number; updated_at: string }
+
+export async function pushProgress(slug: string) {
+  const p = getProgress(slug);
+  if (!p) return;
+  const { sb, id } = await uid();
+  await sb.from("reading").upsert({
+    user_id: id, book: slug, page_id: p.pageId, seconds: p.time, updated_at: new Date(p.updatedAt).toISOString(),
+  });
+}
+
+/** يجلب مواضع القراءة من الحساب ويدمجها مع الجهاز، ويرفع ما كان أحدث على الجهاز. يعيد قائمة الكتب المقروءة. */
+export async function syncReading(localSlugs: string[]): Promise<string[]> {
+  const { sb, id } = await uid();
+  const { data } = await sb.from("reading").select("book,page_id,seconds,updated_at").eq("user_id", id);
+  const remote = new Map((data as ReadingRow[] | null ?? []).map((r) => [r.book, r]));
+  const up: object[] = [];
+  for (const slug of new Set([...localSlugs, ...remote.keys()])) {
+    const local = getProgress(slug);
+    const r = remote.get(slug);
+    const rTime = r ? Date.parse(r.updated_at) : 0;
+    if (r && (!local || rTime > local.updatedAt)) writeProgress(slug, { pageId: r.page_id, time: r.seconds, updatedAt: rTime });
+    else if (local && (!r || local.updatedAt > rTime)) {
+      up.push({ user_id: id, book: slug, page_id: local.pageId, seconds: local.time, updated_at: new Date(local.updatedAt).toISOString() });
+    }
+  }
+  if (up.length) await sb.from("reading").upsert(up);
+  return [...new Set([...localSlugs, ...remote.keys()])];
+}
+
+/** حذف الحساب: الصورة، ثم مشاركاته في مَرقوم، ثم المستخدم نفسه (وتُحذف جداوله معه) */
+export async function deleteAccount(token: string) {
+  const { sb, id } = await uid();
+  await sb.storage.from("avatars").remove([`${id}/avatar.webp`]).catch(() => undefined);
+  const res = await fetch("/api/me", { method: "DELETE", headers: { Authorization: `Bearer ${token}` } });
+  if (!res.ok) throw new Error("contributions");
+  const { error } = await sb.rpc("delete_own_account");
+  if (error) throw error;
+  await sb.auth.signOut({ scope: "local" });
+}

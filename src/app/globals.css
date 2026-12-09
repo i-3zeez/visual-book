@@ -1493,11 +1493,10 @@ html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) 
 html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible)::after { transform: translate(-2px, -2px); }
 /* على السمات الفاتحة لا يُرى الأبيض، فيأخذ لون الحبر الأغمق */
 html:is([data-theme="light"], [data-theme="sepia"]) a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: var(--ink); }
-html .mood-listen a[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #fff; }
-/* بطاقة «اقتراح استماع» كحلية حتى في الوضع الفاتح: رابط المصدر فيها يبقى كما هو بلا تحديد عند المرور أو اللمس،
-   لأن قاعدة الحبر أعلاه كانت تقلبه كحلياً فلا يُقرأ */
-html[data-theme="light"] .mood-listen a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible, :focus) {
-  color: #a3afc4; border-bottom-color: transparent; outline: none;
+/* بطاقة «اقتراح استماع» كحلية في كل السمات: رابط المصدر فيها يبيضّ ويُسطَّر عند المرور أو اللمس
+   بالشكل نفسه تماماً في الداكن والفاتح والشبه داكن (طلب أبو سعود)، فلا تقلبه قاعدة الحبر أعلاه كحلياً */
+html:is([data-theme], :not([data-theme])) .mood-listen a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible, :focus) {
+  color: #fff; border-bottom-color: currentColor;
 }
 
 /* ==========================================================================

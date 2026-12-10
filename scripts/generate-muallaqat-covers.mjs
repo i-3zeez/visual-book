@@ -152,6 +152,11 @@ ${[0, 1, 2].map((k) => `<ellipse cx="${400 + k * 26}" cy="${560 - k * 8}" rx="12
 <path d="M0,700 Q300,660 600,700 L600,900 L0,900 Z" fill="#22303d"/>
 ${[[90,140],[180,90],[300,160],[420,110],[520,180],[250,240],[470,260]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#f0e0a8"/>`).join("")}
 <circle cx="300" cy="610" r="34" fill="none" stroke="url(#gold)" stroke-width="5"/><path d="M300,576 L300,560 M300,644 L300,660" stroke="url(#gold)" stroke-width="4"/>`, ground: "#101820" },
+  "the-prince-1": { bg: ["#1a0d0a", "#5a2a22", "#b0704a"], sun: "#f4e2c0", motif: `
+<path d="M0,620 L600,620 L600,900 L0,900 Z" fill="#2a1410"/>
+<path d="M170,620 L170,470 Q300,330 430,470 L430,620 Z" fill="#3a1c16"/><path d="M230,470 Q300,380 370,470" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<rect x="285" y="300" width="30" height="60" fill="#3a1c16"/><circle cx="300" cy="292" r="10" fill="url(#gold)"/>
+<path d="M240,560 L300,520 L360,560 L340,600 L260,600 Z" fill="none" stroke="url(#gold)" stroke-width="5"/>`, ground: "#140a08" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

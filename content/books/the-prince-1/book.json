@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-prince-1",
+  "title": "الأمير",
+  "subtitle": "الجزء الأول: الإهداء والفصول ١–١١ في أنواع الإمارات وكيف تُكتسب وتُحفظ",
+  "author": "نيكولو مكيافيللي",
+  "authorDates": "1469–1527م",
+  "language": "ar",
+  "era": "فلورنسا، 1513",
+  "year": 1513,
+  "category": "سياسة",
+  "description": "كتيّب صغير كتبه دبلوماسي فلورنسي معزول لأمير من آل مديتشي، فصار أشهر كتاب في السياسة. يصف مكيافيللي الدولة كما هي لا كما ينبغي أن تكون: كيف تُكتسب الإمارات وتُحفظ، ولماذا يسقط الأمراء. بترجمة عربية خاصة بمَرقوم عن الأصل الإيطالي.",
+  "longDescription": [
+    "كتب مكيافيللي «الأمير» سنة 1513 بعد أن فقد منصبه في جمهورية فلورنسا وسُجن ونُفي إلى ضيعته، وأهداه إلى لورنزو دي مديتشي، ولم يُطبع إلا بعد موته سنة 1532.",
+    "يضمّ هذا الجزء الإهداء والفصول الأحد عشر الأولى: الإمارات الوراثية والمختلطة والجديدة، وسيرة تشيزاري بورجا، ومن بلغوا الحكم بالجريمة، والإمارة المدنية، وقياس قوّة الدول. وتتبعه الفصول ١٢–٢٦ في جزء ثانٍ."
+  ],
+  "cover": {
+    "src": "/books/the-prince-1/cover.svg",
+    "alt": "غلاف الأمير",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2a22",
+  "tags": [
+    "سياسة",
+    "أدب إيطالي",
+    "مكيافيللي",
+    "ترجمة مَرقوم",
+    "عصر النهضة"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Il Principe — Niccolò Machiavelli، النص الإيطالي من ويكي مصدر الإيطالية (طبعة إيطاليا 1814) كما في مستودع pierre-warnier/shannon-entropy على GitHub",
+    "url": "https://github.com/pierre-warnier/shannon-entropy/blob/HEAD/public/corpora/it/machiavelli_il_principe.txt",
+    "retrieved": "2026-12-10",
+    "license": "الأصل ملك عام منذ قرون (مكيافيللي ت 1527)، والترجمة عمل المنصة.",
+    "fidelityNote": "الترجمة كاملة عن الإيطالية للإهداء والفصول ١–١١، ومعها أمثلة مكيافيللي وأسماء أعلامه كما هي، وقسوة بعض الوقائع التاريخية (أغاثوكليس، وأوليفيروتو، وراميرو دي أوركو) منقولة لأنها من صلب الكتاب. وخفّفنا مواضع قليلة تمسّ مقام الأنبياء أو تنسب العناية الإلهية إلى الدولة البابوية: ف6: «الأنبياء المسلّحون» صارت «الدعاة المسلّحون»، وحُذف اسم موسى عليه السلام من قائمة من «ما كانوا ليستطيعوا أن يجعلوا الناس يراعون شرائعهم لو كانوا عُزّلاً» (وبقي ذكره في أوّل الفصل بإجلال)، وحُذفت عبارة «ولن تبدو أفعالهم مختلفة عن أفعال موسى وإن كان له معلّم عظيم كهذا». ف11: صارت عبارة «لأنّها مرفوعة محفوظة من الله، فمن التطاول الخوض فيها» «لأنّ من التطاول الخوض فيما يقولون إنّ العناية الإلهية ترفعه وتحفظه»، و«في اعتقاد أهلها» قبل «تدبّرها أسباب عليا»، و«قداسة البابا ليو» «البابا ليو».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإيطالي، 2026. النص المترجم في content/books/the-prince-1/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 29,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029"
+  ],
+  "artDirection": {
+    "style": "لوحات عصر النهضة الإيطالية: قصور فلورنسا وقبابها، وفرسان مدرّعون، وخرائط قديمة لإيطاليا، ومكتب دبلوماسي على ضوء شمعة. أحمر قرمزي وذهبي وبنّي.",
+    "promptPrefix": "Italian Renaissance painting, Florentine palaces and domes, armoured knights, old maps of Italy, a diplomat's study by candlelight, crimson, gold and brown, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1527,
+    "authorDeathNote": "21 يونيو 1527، فلورنسا",
+    "firstPublicationYear": 1532,
+    "firstPublicationNote": "روما، عند أنطونيو بلادو، 1532 (بعد وفاته)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "ويكي مصدر الإيطالية (Il Principe، طبعة 1814) عبر مستودع pierre-warnier/shannon-entropy على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص مكيافيللي وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون (مكيافيللي ت 1527)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع pierre-warnier/shannon-entropy على GitHub: machiavelli_il_principe.txt (نص إيطالي من ويكي مصدر)",
+        "url": "https://github.com/pierre-warnier/shannon-entropy/blob/HEAD/public/corpora/it/machiavelli_il_principe.txt",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (مكيافيللي ت 1527)، والترجمة من عمل المنصة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

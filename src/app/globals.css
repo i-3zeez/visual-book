@@ -1619,7 +1619,7 @@ body:not(:has(.reader))::before {
    السهم جزء من السطر (inline-block يتّسع من صفر)، فلا يطفو فوق شيء ولا يغطّي ما بجانبه. */
 :is(
   .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-  .dp-event-text > a, a.otd-day-link, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+  .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
   .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title
 )::after {
   content: "←";
@@ -1641,7 +1641,7 @@ body:not(:has(.reader))::before {
 }
 @media (hover: hover) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-      .dp-event-text > a, a.otd-day-link, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
+      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
   .pp-card:hover .pp-card-name::after,
   .book-card:hover h3 a::after,
   .art-card:hover .art-card-text h3 a::after,
@@ -1655,7 +1655,7 @@ body:not(:has(.reader))::before {
   }
 }
 :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-    .dp-event-text > a, a.otd-day-link, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
+    .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
 .pp-card:focus-visible .pp-card-name::after,
 .search-hit[data-active] .search-hit-title::after,
 .upcoming-card:focus-visible .upcoming-name::after,
@@ -1665,7 +1665,7 @@ a:focus-visible > :is(.mag-toc-title, .mag-mini-title)::after {
 }
 @media (prefers-reduced-motion: reduce) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-      .dp-event-text > a, a.otd-day-link, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
       .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title)::after { transition: none; }
 }
 

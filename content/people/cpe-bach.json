@@ -1,0 +1,148 @@
+{
+  "slug": "cpe-bach",
+  "name": "كارل فيليب إيمانويل باخ",
+  "fullName": "كارل فيليب إيمانويل باخ",
+  "nameLatin": "Carl Philipp Emanuel Bach",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف لوحات"
+  ],
+  "country": "DE",
+  "era": "العصر الكلاسيكي",
+  "schools": [
+    "classical-music"
+  ],
+  "born": {
+    "year": 1714,
+    "date": "1714-03-08",
+    "place": {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33
+    }
+  },
+  "died": {
+    "year": 1788,
+    "date": "1788-12-14",
+    "place": {
+      "name": "هامبورغ",
+      "country": "DE",
+      "lat": 53.55,
+      "lon": 9.99
+    }
+  },
+  "summary": "مؤلّف ألماني، ثاني أبناء باخ، ورائد «الأسلوب الحسّاس» الذي مهّد للعصر الكلاسيكي.",
+  "bio": {
+    "early": [
+      "وُلد في فايمار، وتعلّم الموسيقى على أبيه، ودرس القانون في لايبزيغ وفرانكفورت على الأودر."
+    ],
+    "life": [
+      "عمل ثلاثين عاماً عازف هاربسيكورد لدى فريدريك الأكبر في برلين وبوتسدام.",
+      "نشر «بحث في الفن الحقيقي لعزف لوحات المفاتيح» (1753)، ثم خلف تيليمان مديراً للموسيقى في هامبورغ (1768)."
+    ],
+    "death": [
+      "توفي في هامبورغ في 14 ديسمبر 1788."
+    ],
+    "distinction": [
+      "الأسلوب الحسّاس: عاطفة وتقلّب.",
+      "التعليم: كتاب لوحات المفاتيح.",
+      "الجسر: بين باخ وهايدن."
+    ]
+  },
+  "works": [
+    {
+      "title": "بحث في الفن الحقيقي لعزف لوحات المفاتيح",
+      "year": 1753,
+      "kind": "كتاب"
+    },
+    {
+      "title": "سوناتات بروسية",
+      "year": 1742,
+      "kind": "سوناتات"
+    },
+    {
+      "title": "سيمفونيات هامبورغ",
+      "year": 1773,
+      "kind": "سيمفونيات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1714,
+      "note": "مولده"
+    },
+    {
+      "name": "لايبزيغ",
+      "country": "DE",
+      "lat": 51.34,
+      "lon": 12.37,
+      "from": 1723,
+      "to": 1734,
+      "note": "صباه"
+    },
+    {
+      "name": "بوتسدام",
+      "country": "DE",
+      "lat": 52.39,
+      "lon": 13.06,
+      "from": 1740,
+      "to": 1768,
+      "note": "بلاط فريدريك"
+    },
+    {
+      "name": "هامبورغ",
+      "country": "DE",
+      "lat": 53.55,
+      "lon": 9.99,
+      "from": 1768,
+      "to": 1788,
+      "note": "مدير الموسيقى ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "bach",
+      "type": "family",
+      "note": "الابن الثاني ليوهان سباستيان باخ وتلميذه.",
+      "source": {
+        "name": "Wikipedia — C. P. E. Bach",
+        "url": "https://en.wikipedia.org/wiki/C._P._E._Bach"
+      }
+    },
+    {
+      "to": "haydn",
+      "type": "influenced",
+      "note": "قال هايدن إن كل ما يعرفه مدين به لكارل فيليب إيمانويل باخ.",
+      "source": {
+        "name": "Wikipedia — C. P. E. Bach",
+        "url": "https://en.wikipedia.org/wiki/C._P._E._Bach"
+      }
+    },
+    {
+      "to": "telemann",
+      "type": "friend",
+      "note": "كان تيليمان عرّابه، ثم خلفه في هامبورغ (1768).",
+      "source": {
+        "name": "Wikipedia — C. P. E. Bach",
+        "url": "https://en.wikipedia.org/wiki/C._P._E._Bach"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Carl Philipp Emanuel Bach"
+    },
+    {
+      "name": "Wikipedia — C. P. E. Bach",
+      "url": "https://en.wikipedia.org/wiki/C._P._E._Bach"
+    }
+  ]
+}

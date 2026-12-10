@@ -1,0 +1,129 @@
+{
+  "slug": "a-scarlatti",
+  "name": "أليساندرو سكارلاتي",
+  "fullName": "بيترو أليساندرو غاسبارو سكارلاتي",
+  "nameLatin": "Alessandro Scarlatti",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف"
+  ],
+  "country": "IT",
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1660,
+    "date": "1660-05-02",
+    "place": {
+      "name": "باليرمو",
+      "country": "IT",
+      "lat": 38.12,
+      "lon": 13.36
+    }
+  },
+  "died": {
+    "year": 1725,
+    "date": "1725-10-24",
+    "place": {
+      "name": "نابولي",
+      "country": "IT",
+      "lat": 40.85,
+      "lon": 14.27
+    }
+  },
+  "summary": "مؤلّف إيطالي، رائد مدرسة الأوبرا النابولية، ووالد دومينيكو سكارلاتي.",
+  "bio": {
+    "early": [
+      "وُلد في باليرمو بصقلية، وأُرسل في الثانية عشرة إلى روما فتعلّم فيها."
+    ],
+    "life": [
+      "نجحت أوبراه الأولى في روما (1679) فدعته الملكة كريستينا إلى بلاطها، ثم صار قائد موسيقى البلاط في نابولي (1684).",
+      "ألّف أكثر من ستين أوبرا وستمئة كانتاتا، وثبّت شكل المقدمة الإيطالية والآريا ذات الأجزاء الثلاثة."
+    ],
+    "death": [
+      "توفي في نابولي في 24 أكتوبر 1725."
+    ],
+    "distinction": [
+      "الأوبرا: مدرسة نابولي.",
+      "الآريا: الشكل الثلاثي.",
+      "الغزارة: ستمئة كانتاتا."
+    ]
+  },
+  "works": [
+    {
+      "title": "الخطأ البريء",
+      "year": 1679,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "ميتريداتي إيوباتوري",
+      "year": 1707,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "غريسيلدا",
+      "year": 1721,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باليرمو",
+      "country": "IT",
+      "lat": 38.12,
+      "lon": 13.36,
+      "from": 1660,
+      "note": "مولده"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1672,
+      "to": 1684,
+      "note": "التعلّم والبلاط"
+    },
+    {
+      "name": "نابولي",
+      "country": "IT",
+      "lat": 40.85,
+      "lon": 14.27,
+      "from": 1684,
+      "to": 1725,
+      "note": "بلاط نابولي ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "scarlatti",
+      "type": "family",
+      "note": "والد دومينيكو سكارلاتي ومعلّمه.",
+      "source": {
+        "name": "Wikipedia — Alessandro Scarlatti",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Scarlatti"
+      }
+    },
+    {
+      "to": "handel",
+      "type": "met",
+      "note": "التقى هاندل الشاب أليساندرو سكارلاتي في روما ونابولي (1707–1708).",
+      "source": {
+        "name": "Wikipedia — Alessandro Scarlatti",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Scarlatti"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Alessandro Scarlatti"
+    },
+    {
+      "name": "Wikipedia — Alessandro Scarlatti",
+      "url": "https://en.wikipedia.org/wiki/Alessandro_Scarlatti"
+    }
+  ]
+}

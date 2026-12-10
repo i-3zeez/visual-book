@@ -1,0 +1,109 @@
+{
+  "slug": "tallis",
+  "name": "توماس تاليس",
+  "fullName": "توماس تاليس",
+  "nameLatin": "Thomas Tallis",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف أرغن"
+  ],
+  "country": "GB",
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1505,
+    "approx": true,
+    "label": "نحو 1505",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1585,
+    "date": "1585-11-23",
+    "place": {
+      "name": "غرينتش",
+      "country": "GB",
+      "lat": 51.48,
+      "lon": 0.0
+    }
+  },
+  "summary": "مؤلّف إنجليزي من عصر النهضة، من أعظم مؤلّفي الموسيقى الصوتية الإنجليزية.",
+  "bio": {
+    "early": [
+      "لا يُعرف عن نشأته إلا القليل، وعمل عازفاً للأرغن في مؤسسات عدة."
+    ],
+    "life": [
+      "خدم في الكنيسة الملكية لأربعة ملوك متعاقبين من هنري الثامن إلى إليزابيث الأولى.",
+      "ألّف «سبيم إن أليوم» لأربعين صوتاً، ونال مع تلميذه ويليام بيرد احتكار طباعة الموسيقى (1575)."
+    ],
+    "death": [
+      "توفي في غرينتش في 23 نوفمبر 1585."
+    ],
+    "distinction": [
+      "البوليفونية: أربعون صوتاً.",
+      "البقاء: خدم أربعة ملوك.",
+      "الأثر: ألهم فون ويليامز."
+    ]
+  },
+  "works": [
+    {
+      "title": "سبيم إن أليوم",
+      "titleOriginal": "Spem in alium",
+      "year": 1570,
+      "kind": "موسيقى صوتية"
+    },
+    {
+      "title": "لحن تاليس",
+      "year": 1567,
+      "kind": "لحن"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1543,
+      "to": 1585,
+      "note": "الكنيسة الملكية"
+    },
+    {
+      "name": "غرينتش",
+      "country": "GB",
+      "lat": 51.48,
+      "lon": 0.0,
+      "from": 1585,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "vaughan-williams",
+      "type": "inspired",
+      "note": "ألّف فون ويليامز «فانتازيا على لحن لتوماس تاليس» (1910).",
+      "source": {
+        "name": "Wikipedia — Fantasia on a Theme by Thomas Tallis",
+        "url": "https://en.wikipedia.org/wiki/Fantasia_on_a_Theme_by_Thomas_Tallis"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Thomas Tallis"
+    },
+    {
+      "name": "Wikipedia — Thomas Tallis",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Tallis"
+    }
+  ]
+}

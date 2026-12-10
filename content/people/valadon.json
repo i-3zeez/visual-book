@@ -1,0 +1,127 @@
+{
+  "slug": "valadon",
+  "name": "سوزان فالادون",
+  "gender": "female",
+  "fullName": "ماري-كليمنتين فالادون",
+  "nameLatin": "Suzanne Valadon",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّامة"
+  ],
+  "country": "FR",
+  "era": "ما بعد الانطباعية",
+  "born": {
+    "year": 1865,
+    "date": "1865-09-23",
+    "place": {
+      "name": "بيسين",
+      "country": "FR",
+      "lat": 46.1,
+      "lon": 1.37
+    }
+  },
+  "died": {
+    "year": 1938,
+    "date": "1938-04-07",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّامة فرنسية علّمت نفسها، كانت نموذجاً لرينوار وتولوز لوتريك ثم صارت رسّامة كبيرة.",
+  "bio": {
+    "early": [
+      "وُلدت في بيسين لأم خيّاطة فقيرة، ونشأت في مونمارتر، وعملت صغيرة في السيرك حتى أصيبت."
+    ],
+    "life": [
+      "جلست نموذجاً لرينوار وتولوز لوتريك، فتعلّمت الرسم وهي تراقبهم، وشجّعها ديغا فاشترى رسومها.",
+      "أول امرأة تُقبل في جمعية الفنون الجميلة الوطنية (1894)، ورسمت صوراً قوية الخطوط والألوان، وعلّمت ابنها موريس أوتريلو الرسم."
+    ],
+    "death": [
+      "توفيت في باريس في 7 أبريل 1938."
+    ],
+    "distinction": [
+      "العصامية: من نموذج إلى رسّامة.",
+      "الخط: قوة وصراحة.",
+      "الأمومة: أم أوتريلو ومعلّمته."
+    ]
+  },
+  "works": [
+    {
+      "title": "الغرفة الزرقاء",
+      "year": 1923,
+      "kind": "لوحة"
+    },
+    {
+      "title": "صورة أوتريلو",
+      "year": 1921,
+      "kind": "لوحة"
+    },
+    {
+      "title": "رمي الشبكة",
+      "year": 1914,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بيسين",
+      "country": "FR",
+      "lat": 46.1,
+      "lon": 1.37,
+      "from": 1865,
+      "note": "مولدها"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1870,
+      "to": 1938,
+      "note": "مونمارتر ووفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "degas",
+      "type": "friend",
+      "note": "شجّع ديغا فالادون على الرسم واشترى رسومها وعلّمها الحفر.",
+      "source": {
+        "name": "Wikipedia — Suzanne Valadon",
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Valadon"
+      }
+    },
+    {
+      "to": "renoir",
+      "type": "collaborated",
+      "note": "جلست فالادون نموذجاً لرينوار في «الرقص في بوجيفال» (1883).",
+      "source": {
+        "name": "Wikipedia — Suzanne Valadon",
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Valadon"
+      }
+    },
+    {
+      "to": "toulouse-lautrec",
+      "type": "friend",
+      "note": "رسمها تولوز لوتريك في «الشاربة» (1889) وشجّعها.",
+      "source": {
+        "name": "Wikipedia — Suzanne Valadon",
+        "url": "https://en.wikipedia.org/wiki/Suzanne_Valadon"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Suzanne Valadon"
+    },
+    {
+      "name": "Wikipedia — Suzanne Valadon",
+      "url": "https://en.wikipedia.org/wiki/Suzanne_Valadon"
+    }
+  ]
+}

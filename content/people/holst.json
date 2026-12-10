@@ -1,0 +1,118 @@
+{
+  "slug": "holst",
+  "name": "غوستاف هولست",
+  "fullName": "غوستاف ثيودور هولست",
+  "nameLatin": "Gustav Holst",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "مربٍّ"
+  ],
+  "country": "GB",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1874,
+    "date": "1874-09-21",
+    "place": {
+      "name": "شلتنهام",
+      "country": "GB",
+      "lat": 51.9,
+      "lon": -2.08
+    }
+  },
+  "died": {
+    "year": 1934,
+    "date": "1934-05-25",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "مؤلّف إنجليزي، صاحب متتالية «الكواكب» من أشهر أعمال الأوركسترا.",
+  "bio": {
+    "early": [
+      "وُلد في شلتنهام لأسرة موسيقيين، ودرس في الكلية الملكية للموسيقى حيث صادق فون ويليامز."
+    ],
+    "life": [
+      "عزف الترومبون في الفرق، ثم درّس الموسيقى في مدرسة بنات سانت بول حتى وفاته.",
+      "ألّف «الكواكب» (1914–1916) في سبع حركات لكل كوكب طابعه، فاشتهرت فوراً."
+    ],
+    "death": [
+      "توفي في لندن في 25 مايو 1934."
+    ],
+    "distinction": [
+      "الأوركسترا: «الكواكب».",
+      "التعليم: أستاذ مدرسة طوال عمره.",
+      "الصداقة: رفيق فون ويليامز."
+    ]
+  },
+  "works": [
+    {
+      "title": "متتالية سانت بول",
+      "year": 1913,
+      "kind": "وتريات"
+    },
+    {
+      "title": "الكواكب",
+      "titleOriginal": "The Planets",
+      "year": 1916,
+      "kind": "أوركسترا"
+    },
+    {
+      "title": "إغدون هيث",
+      "year": 1927,
+      "kind": "أوركسترا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "شلتنهام",
+      "country": "GB",
+      "lat": 51.9,
+      "lon": -2.08,
+      "from": 1874,
+      "note": "مولده"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1893,
+      "to": 1934,
+      "note": "الدراسة والتدريس ووفاته"
+    },
+    {
+      "name": "الجزائر",
+      "country": "DZ",
+      "lat": 36.75,
+      "lon": 3.06,
+      "from": 1908,
+      "note": "رحلة الجزائر"
+    }
+  ],
+  "relations": [
+    {
+      "to": "vaughan-williams",
+      "type": "friend",
+      "note": "تصادق هولست وفون ويليامز منذ الدراسة (1895) فكان كل منهما يعرض على الآخر أعماله.",
+      "source": {
+        "name": "Wikipedia — Gustav Holst",
+        "url": "https://en.wikipedia.org/wiki/Gustav_Holst"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Gustav Holst"
+    },
+    {
+      "name": "Wikipedia — Gustav Holst",
+      "url": "https://en.wikipedia.org/wiki/Gustav_Holst"
+    }
+  ]
+}

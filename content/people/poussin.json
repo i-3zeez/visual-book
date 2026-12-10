@@ -1,0 +1,126 @@
+{
+  "slug": "poussin",
+  "name": "نيكولا بوسان",
+  "fullName": "نيكولا بوسان",
+  "nameLatin": "Nicolas Poussin",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1594,
+    "date": "1594-06-15",
+    "place": {
+      "name": "ليزانديلي",
+      "country": "FR",
+      "lat": 49.25,
+      "lon": 1.41
+    }
+  },
+  "died": {
+    "year": 1665,
+    "date": "1665-11-19",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5
+    }
+  },
+  "summary": "رسّام فرنسي، رائد الكلاسيكية الفرنسية، عاش أكثر عمره في روما.",
+  "bio": {
+    "early": [
+      "وُلد قرب ليزانديلي بنورماندي، وتعلّم في باريس."
+    ],
+    "life": [
+      "استقرّ في روما (1624) فدرس الآثار ورافائيل، ورسم لوحات مأخوذة من الأساطير والتاريخ القديم بتأليف صارم متوازن، منها «رعاة أركاديا».",
+      "دعاه لويس الثالث عشر إلى باريس (1640–1642) رسّاماً أول للملك، ثم عاد إلى روما، وصادق فيها كلود لوران."
+    ],
+    "death": [
+      "توفي في روما في 19 نوفمبر 1665."
+    ],
+    "distinction": [
+      "العقل: الرسم فكرةً متّزنة.",
+      "القديم: روما مدرسته.",
+      "الأثر: أبو الكلاسيكية الفرنسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "رعاة أركاديا",
+      "year": 1638,
+      "kind": "لوحة"
+    },
+    {
+      "title": "الفصول الأربعة",
+      "year": 1664,
+      "kind": "لوحات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ليزانديلي",
+      "country": "FR",
+      "lat": 49.25,
+      "lon": 1.41,
+      "from": 1594,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1612,
+      "to": 1623
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1624,
+      "to": 1665,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "claude-lorrain",
+      "type": "friend",
+      "note": "عاش بوسان وكلود لوران في روما متجاورين، ورسما معاً في الريف الروماني.",
+      "source": {
+        "name": "Wikipedia — Nicolas Poussin",
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin"
+      }
+    },
+    {
+      "to": "raphael",
+      "type": "wrote-about",
+      "note": "عدّ بوسان رافائيل أستاذه الأعلى ودرس لوحاته في روما.",
+      "source": {
+        "name": "Wikipedia — Nicolas Poussin",
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nicolas Poussin"
+    },
+    {
+      "name": "Wikipedia — Nicolas Poussin",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin"
+    }
+  ]
+}

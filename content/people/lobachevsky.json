@@ -1,0 +1,117 @@
+{
+  "slug": "lobachevsky",
+  "name": "نيكولاي لوباتشيفسكي",
+  "fullName": "نيكولاي إيفانوفيتش لوباتشيفسكي",
+  "nameLatin": "Nikolai Lobachevsky",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم رياضيات"
+  ],
+  "country": "RU",
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1792,
+    "date": "1792-12-01",
+    "place": {
+      "name": "نيجني نوفغورود",
+      "country": "RU",
+      "lat": 56.33,
+      "lon": 44.0
+    }
+  },
+  "died": {
+    "year": 1856,
+    "date": "1856-02-24",
+    "place": {
+      "name": "قازان",
+      "country": "RU",
+      "lat": 55.79,
+      "lon": 49.12
+    }
+  },
+  "summary": "عالم رياضيات روسي، من مؤسّسي الهندسة اللاإقليدية، لُقّب «كوبرنيكوس الهندسة».",
+  "bio": {
+    "early": [
+      "وُلد في نيجني نوفغورود لأسرة فقيرة، ودرس في جامعة قازان."
+    ],
+    "life": [
+      "صار أستاذاً في جامعة قازان ثم رئيسها (1827–1846) فطوّرها وأنقذها من وباء الكوليرا.",
+      "عرض (1829) هندسة لا تصحّ فيها مسلّمة التوازي لإقليدس، فلم يفهمه معاصروه، إلا غاوس الذي أُعجب بعمله وزكّاه عضواً في جمعية غوتنغن العلمية (1842)."
+    ],
+    "death": [
+      "توفي في قازان في 24 فبراير 1856 فقيراً شبه أعمى."
+    ],
+    "distinction": [
+      "الهندسة: هندسة بلا مسلّمة التوازي.",
+      "الجرأة: خالف ألفي عام.",
+      "الجامعة: باني جامعة قازان."
+    ]
+  },
+  "works": [
+    {
+      "title": "في أصول الهندسة",
+      "year": 1829,
+      "kind": "بحث"
+    },
+    {
+      "title": "بحوث هندسية في نظرية المتوازيات",
+      "year": 1840,
+      "kind": "كتاب"
+    },
+    {
+      "title": "الهندسة الشاملة",
+      "year": 1855,
+      "kind": "كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نيجني نوفغورود",
+      "country": "RU",
+      "lat": 56.33,
+      "lon": 44.0,
+      "from": 1792,
+      "note": "مولده"
+    },
+    {
+      "name": "قازان",
+      "country": "RU",
+      "lat": 55.79,
+      "lon": 49.12,
+      "from": 1802,
+      "to": 1856,
+      "note": "الجامعة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "gauss",
+      "type": "met",
+      "note": "أُعجب غاوس بهندسة لوباتشيفسكي وزكّاه عضواً في جمعية غوتنغن العلمية (1842).",
+      "source": {
+        "name": "Wikipedia — Nikolai Lobachevsky",
+        "url": "https://en.wikipedia.org/wiki/Nikolai_Lobachevsky"
+      }
+    },
+    {
+      "to": "euclid",
+      "type": "wrote-about",
+      "note": "بنى لوباتشيفسكي هندسته على نقض مسلّمة التوازي الخامسة لإقليدس.",
+      "source": {
+        "name": "Wikipedia — Non-Euclidean geometry",
+        "url": "https://en.wikipedia.org/wiki/Non-Euclidean_geometry"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nikolai Lobachevsky"
+    },
+    {
+      "name": "Wikipedia — Nikolai Lobachevsky",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Lobachevsky"
+    }
+  ]
+}

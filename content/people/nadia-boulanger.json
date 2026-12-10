@@ -1,0 +1,136 @@
+{
+  "slug": "nadia-boulanger",
+  "name": "نادية بولانجيه",
+  "gender": "female",
+  "fullName": "جولييت نادية بولانجيه",
+  "nameLatin": "Nadia Boulanger",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "معلّمة موسيقى",
+    "قائدة أوركسترا"
+  ],
+  "country": "FR",
+  "countries": [
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1887,
+    "date": "1887-09-16",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1979,
+    "date": "1979-10-22",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "معلّمة موسيقى فرنسية، أشهر معلّمي التأليف في القرن العشرين، وأول امرأة تقود أوركسترات كبرى.",
+  "bio": {
+    "early": [
+      "وُلدت في باريس لأب موسيقي وأم روسية، ودرست في معهد باريس على فوريه."
+    ],
+    "life": [
+      "تركت التأليف بعد وفاة أختها ليلي (1918) وتفرّغت للتعليم، فتتلمذ عليها مئات المؤلّفين من أمريكا وأوروبا.",
+      "درّست في المعهد الأمريكي في فونتينبلو، وكانت أول امرأة تقود فيلهارمونية نيويورك وأوركسترا بوسطن (1938).",
+      "طلب غيرشوين أن يتعلّم منها فاعتذرت خشية أن تُفسد أسلوبه الأصيل."
+    ],
+    "death": [
+      "توفيت في باريس في 22 أكتوبر 1979 في الثانية والتسعين."
+    ],
+    "distinction": [
+      "التعليم: معلّمة جيل كامل.",
+      "القيادة: أول امرأة على منصّات كبرى.",
+      "الوفاء: حارسة إرث أختها."
+    ]
+  },
+  "works": [
+    {
+      "title": "الريح",
+      "year": 1907,
+      "kind": "كانتاتا"
+    },
+    {
+      "title": "المدينة الميتة",
+      "year": 1913,
+      "kind": "أوبرا (مع راؤول بونيو)"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1887,
+      "to": 1979,
+      "note": "مولدها ومعهدها ووفاتها"
+    },
+    {
+      "name": "فونتينبلو",
+      "country": "FR",
+      "lat": 48.4,
+      "lon": 2.7,
+      "from": 1921,
+      "to": 1979,
+      "note": "المعهد الأمريكي"
+    },
+    {
+      "name": "بوسطن",
+      "country": "US",
+      "lat": 42.36,
+      "lon": -71.06,
+      "from": 1938,
+      "note": "قيادة الأوركسترا"
+    }
+  ],
+  "relations": [
+    {
+      "to": "faure",
+      "type": "taught",
+      "note": "درست نادية التأليف في معهد باريس على فوريه.",
+      "source": {
+        "name": "Wikipedia — Nadia Boulanger",
+        "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+      }
+    },
+    {
+      "to": "gershwin",
+      "type": "met",
+      "note": "طلب غيرشوين أن يتعلّم منها فاعتذرت خشية أن تُفسد أسلوبه.",
+      "source": {
+        "name": "Wikipedia — Nadia Boulanger",
+        "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+      }
+    },
+    {
+      "to": "lili-boulanger",
+      "type": "family",
+      "note": "أختها الكبرى ومعلّمتها وحارسة إرثها.",
+      "source": {
+        "name": "Wikipedia — Nadia Boulanger",
+        "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nadia Boulanger"
+    },
+    {
+      "name": "Wikipedia — Nadia Boulanger",
+      "url": "https://en.wikipedia.org/wiki/Nadia_Boulanger"
+    }
+  ]
+}

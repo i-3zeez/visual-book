@@ -1,0 +1,130 @@
+{
+  "slug": "signac",
+  "name": "بول سينياك",
+  "fullName": "بول فيكتور جول سينياك",
+  "nameLatin": "Paul Signac",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "era": "ما بعد الانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1863,
+    "date": "1863-11-11",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1935,
+    "date": "1935-08-15",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام فرنسي، شريك سورا في ابتكار التنقيطية، ومنظّرها بعد وفاته.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأسرة تاجر ميسورة، وترك العمارة للرسم بعد أن رأى لوحات مونيه."
+    ],
+    "life": [
+      "التقى سورا (1884) فطوّرا معاً «التقسيمية»، وكتب «من دولاكروا إلى الانطباعية الجديدة» (1899).",
+      "كان بحّاراً يحبّ القوارب، فاستقر في سان تروبيه (1892) فرسم موانئها بألوان صافية، وأثّر في ماتيس."
+    ],
+    "death": [
+      "توفي في باريس في 15 أغسطس 1935."
+    ],
+    "distinction": [
+      "التنقيط: ضربات مربّعة أكبر.",
+      "البحر: موانئ المتوسط.",
+      "التنظير: كتاب الحركة."
+    ]
+  },
+  "works": [
+    {
+      "title": "صورة فيليكس فينيون",
+      "year": 1890,
+      "kind": "لوحة"
+    },
+    {
+      "title": "ميناء سان تروبيه",
+      "year": 1901,
+      "kind": "لوحة"
+    },
+    {
+      "title": "من دولاكروا إلى الانطباعية الجديدة",
+      "year": 1899,
+      "kind": "كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1863,
+      "to": 1935,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "سان تروبيه",
+      "country": "FR",
+      "lat": 43.27,
+      "lon": 6.64,
+      "from": 1892,
+      "to": 1913,
+      "note": "مرسمه"
+    }
+  ],
+  "relations": [
+    {
+      "to": "seurat",
+      "type": "collaborated",
+      "note": "طوّر سينياك مع سورا التنقيطية منذ 1884 ونظّر لها بعد وفاته.",
+      "source": {
+        "name": "Wikipedia — Paul Signac",
+        "url": "https://en.wikipedia.org/wiki/Paul_Signac"
+      }
+    },
+    {
+      "to": "matisse",
+      "type": "influenced",
+      "note": "قضى ماتيس صيف 1904 عند سينياك في سان تروبيه فرسم بالتنقيط.",
+      "source": {
+        "name": "Wikipedia — Paul Signac",
+        "url": "https://en.wikipedia.org/wiki/Paul_Signac"
+      }
+    },
+    {
+      "to": "delacroix",
+      "type": "wrote-about",
+      "note": "كتب سينياك «من دولاكروا إلى الانطباعية الجديدة» (1899).",
+      "source": {
+        "name": "Wikipedia — Paul Signac",
+        "url": "https://en.wikipedia.org/wiki/Paul_Signac"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Paul Signac"
+    },
+    {
+      "name": "Wikipedia — Paul Signac",
+      "url": "https://en.wikipedia.org/wiki/Paul_Signac"
+    }
+  ]
+}

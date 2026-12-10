@@ -1,0 +1,135 @@
+{
+  "slug": "w-humboldt",
+  "name": "فيلهلم فون همبولت",
+  "fullName": "فريدريش فيلهلم كريستيان كارل فرديناند فون همبولت",
+  "nameLatin": "Wilhelm von Humboldt",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "لغوي",
+    "فيلسوف",
+    "رجل دولة"
+  ],
+  "country": "DE",
+  "countries": [
+    "IT"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1767,
+    "date": "1767-06-22",
+    "place": {
+      "name": "بوتسدام",
+      "country": "DE",
+      "lat": 52.39,
+      "lon": 13.06
+    }
+  },
+  "died": {
+    "year": 1835,
+    "date": "1835-04-08",
+    "place": {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4
+    }
+  },
+  "summary": "لغوي وفيلسوف ألماني، مؤسّس جامعة برلين وصاحب النموذج الحديث للجامعة البحثية.",
+  "bio": {
+    "early": [
+      "وُلد في بوتسدام، وهو الأخ الأكبر للرحّالة ألكسندر فون همبولت، ودرس في فرانكفورت وغوتنغن."
+    ],
+    "life": [
+      "أقام في يينا فصادق شيلر وغوته، ثم صار سفيراً لبروسيا في روما (1802–1808).",
+      "تولّى التعليم في بروسيا (1809) فأسّس جامعة برلين (1810) على وحدة التعليم والبحث، ثم تفرّغ لدراسة اللغات ومنها لغة الكاوي في جاوة."
+    ],
+    "death": [
+      "توفي في تيغل قرب برلين في 8 أبريل 1835."
+    ],
+    "distinction": [
+      "الجامعة: وحدة التعليم والبحث.",
+      "اللغة: «اللغة رؤية للعالم».",
+      "الدولة: حدود عمل الدولة."
+    ]
+  },
+  "works": [
+    {
+      "title": "حدود عمل الدولة",
+      "year": 1792,
+      "kind": "سياسة"
+    },
+    {
+      "title": "عن تنوّع بنية اللغة الإنسانية",
+      "year": 1836,
+      "kind": "لغة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بوتسدام",
+      "country": "DE",
+      "lat": 52.39,
+      "lon": 13.06,
+      "from": 1767,
+      "note": "مولده"
+    },
+    {
+      "name": "ينا",
+      "country": "DE",
+      "lat": 50.93,
+      "lon": 11.59,
+      "from": 1794,
+      "to": 1797,
+      "note": "صداقة شيلر"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1802,
+      "to": 1808,
+      "note": "السفارة"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1809,
+      "to": 1835,
+      "note": "الجامعة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "humboldt",
+      "type": "family",
+      "note": "الأخ الأكبر للرحّالة ألكسندر فون همبولت.",
+      "source": {
+        "name": "Wikipedia — Wilhelm von Humboldt",
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt"
+      }
+    },
+    {
+      "to": "schiller",
+      "type": "friend",
+      "note": "أقام فيلهلم في يينا (1794–1797) قرب شيلر فجمعتهما صداقة ومراسلات.",
+      "source": {
+        "name": "Wikipedia — Wilhelm von Humboldt",
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Wilhelm von Humboldt"
+    },
+    {
+      "name": "Wikipedia — Wilhelm von Humboldt",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_von_Humboldt"
+    }
+  ]
+}

@@ -82,6 +82,9 @@
       "kind": "قصيدة"
     }
   ],
+  "relations": [
+    {"to": "jack-london", "type": "influenced", "note": "أعجب جاك لندن بكبلنغ وعدّه أستاذه في القصة.", "source": {"name": "Wikipedia — Jack London", "url": "https://en.wikipedia.org/wiki/Jack_London"}}
+  ],
   "journeys": [
     {
       "name": "بومباي",

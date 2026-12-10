@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { artImageUrl, type ArtworkSummary } from "@/lib/art";
 import "@/app/art.css";
@@ -36,10 +37,10 @@ export function ArtCard({ art }: { art: ArtworkSummary }) {
 }
 
 /** معرض اللوحات: أعمدة متدفقة تحفظ لكل لوحة نسبتها الأصلية */
-export function ArtGallery({ artworks, label, limit }: { artworks: ArtworkSummary[]; label: string; limit?: number }) {
+export function ArtGallery({ artworks, label, limit, more }: { artworks: ArtworkSummary[]; label: string; limit?: number; more?: ReactNode }) {
   if (!artworks.length) return <div className="shelf-soon">قريباً على هذا الرفّ</div>;
   return (
-    <section className="art-gallery" aria-label={label}>
+    <section className={more ? "art-gallery rail-track" : "art-gallery"} aria-label={label}>
       <SortedItems
         limit={limit}
         items={artworks.map((a) => ({
@@ -48,6 +49,7 @@ export function ArtGallery({ artworks, label, limit }: { artworks: ArtworkSummar
           node: <ArtCard art={a} />,
         }))}
       />
+      {more}
     </section>
   );
 }

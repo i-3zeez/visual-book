@@ -1,0 +1,59 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+
+/**
+ * شريط أفقي في الرئيسية: يعرض عناصر الرفّ صفّاً واحداً يُمرَّر، بسهم يسار للتالي ويمين للسابق،
+ * وفي آخره بطاقة «عرض الكل». العنصر المُمرَّر هو ما يحمل الصنف rail-track داخله.
+ */
+export function Rail({ children, label }: { children: ReactNode; label: string }) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+
+  const track = () => wrap.current?.querySelector<HTMLElement>(".rail-track") ?? null;
+
+  const update = useCallback(() => {
+    const t = track();
+    if (!t) return;
+    // في الاتجاه من اليمين لليسار تبدأ scrollLeft من الصفر وتنقص نحو السالب
+    const x = Math.abs(t.scrollLeft);
+    setAtStart(x < 4);
+    setAtEnd(x + t.clientWidth >= t.scrollWidth - 4);
+  }, []);
+
+  useEffect(() => {
+    const t = track();
+    if (!t) return;
+    update();
+    t.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => { t.removeEventListener("scroll", update); window.removeEventListener("resize", update); };
+  }, [update]);
+
+  const go = (dir: 1 | -1) => {
+    const t = track();
+    if (!t) return;
+    // التالي = يساراً في الصفحات العربية
+    t.scrollBy({ left: -dir * Math.max(t.clientWidth * 0.8, 200), behavior: "smooth" });
+  };
+
+  return (
+    <div ref={wrap} className="rail" role="region" aria-label={label}>
+      <button type="button" className="rail-btn rail-prev" onClick={() => go(-1)} disabled={atStart} aria-label="السابق">→</button>
+      {children}
+      <button type="button" className="rail-btn rail-next" onClick={() => go(1)} disabled={atEnd} aria-label="التالي">←</button>
+    </div>
+  );
+}
+
+/** بطاقة «عرض الكل» في آخر الشريط */
+export function RailMore({ href, label }: { href: string; label: string }) {
+  return (
+    <Link href={href} className="rail-more">
+      <span className="rail-more-icon" aria-hidden>←</span>
+      <span>{label}</span>
+    </Link>
+  );
+}

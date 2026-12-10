@@ -854,29 +854,29 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 html, body { overflow-x: clip; }
 .hero p { font-size: 1.1rem; }
 
-/* الكتاب المختار: لوح من الحبر الداكن بذهب المخطوطات في كل السمات */
-.featured {
+/* الكتاب المختار (ومعه بطاقة المجلّة في الرئيسية): لوح من الحبر الداكن بذهب المخطوطات في كل السمات */
+.featured, .mag-home {
   position: relative; isolation: isolate; overflow: hidden;
   background: radial-gradient(120% 140% at 85% 0%, var(--ink-deep-2), var(--ink-deep) 60%);
   border-color: color-mix(in srgb, var(--gold) 35%, transparent);
   color: #efe6d3;
   box-shadow: 0 30px 60px -30px rgba(17, 24, 39, 0.55);
 }
-.featured::before {
+.featured::before, .mag-home::before {
   content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
   background: var(--gold);
   -webkit-mask: var(--pattern) 0 0 / 56px 56px; mask: var(--pattern) 0 0 / 56px 56px;
   opacity: 0.07;
 }
-.featured .eyebrow { color: var(--gold); letter-spacing: 0.04em; }
-.featured h2, .featured h2 a { color: var(--gold-soft); }
+.featured .eyebrow, .mag-home .eyebrow { color: var(--gold); letter-spacing: 0.04em; }
+.featured h2, .featured h2 a, .mag-home h2, .mag-home h2 a { color: var(--gold-soft); }
 .featured .meta { color: #a3afc4; }
-.featured p { color: #d9dde6; }
-.featured .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--ink-deep); }
-.featured .btn:not(.btn-primary) { background: transparent; color: var(--gold-soft); border-color: color-mix(in srgb, var(--gold) 50%, transparent); }
+.featured p, .mag-home p { color: #d9dde6; }
+:is(.featured, .mag-home) .btn-primary { background: var(--gold); border-color: var(--gold); color: var(--ink-deep); }
+:is(.featured, .mag-home) .btn:not(.btn-primary) { background: transparent; color: var(--gold-soft); border-color: color-mix(in srgb, var(--gold) 50%, transparent); }
 @media (hover: hover) and (pointer: fine) {
-  .featured:hover { border-color: color-mix(in srgb, var(--gold) 60%, transparent); box-shadow: 0 34px 70px -30px rgba(17, 24, 39, 0.7); }
-  .featured h2 a:hover { color: #fff3d6; }
+  :is(.featured, .mag-home):hover { border-color: color-mix(in srgb, var(--gold) 60%, transparent); box-shadow: 0 34px 70px -30px rgba(17, 24, 39, 0.7); }
+  :is(.featured, .mag-home) h2 a:hover { color: #fff3d6; }
 }
 
 /* التذييل */
@@ -1353,18 +1353,18 @@ html, body { overflow-x: clip; }
    بلا لمعة على اللوح نفسه — اللمعة تبقى على الأزرار داخله — ويكبر قليلاً عند التمرير.
    ========================================================================== */
 .featured::after, .vs-invite::after { display: none; }
-.featured, .vs-invite {
+.featured, .vs-invite, .mag-home {
   transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.3s var(--ease);
   will-change: transform;
 }
 @media (hover: hover) and (pointer: fine) {
-  .featured:hover, .vs-invite:hover {
+  .featured:hover, .vs-invite:hover, .mag-home:hover {
     transform: scale(1.015);
     box-shadow: 0 40px 80px -30px rgba(17, 24, 39, 0.7);
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .featured:hover, .vs-invite:hover { transform: none; }
+  .featured:hover, .vs-invite:hover, .mag-home:hover { transform: none; }
 }
 @media (max-width: 720px) { .sort-bar-inline { margin-inline: auto; margin-top: 0.5rem; } }
 

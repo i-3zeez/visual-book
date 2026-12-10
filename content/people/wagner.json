@@ -150,6 +150,7 @@
     }
   ],
   "relations": [
+    {"to": "kandinsky", "type": "influenced", "note": "سمع كاندينسكي «لوهنغرين» لفاغنر فرأى الألوان في الموسيقى، وكان ذلك من أسباب تحوّله إلى الرسم.", "source": {"name": "Wikipedia — Wassily Kandinsky", "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"}},
     {
       "to": "liszt",
       "type": "family",

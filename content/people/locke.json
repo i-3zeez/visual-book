@@ -1,0 +1,150 @@
+{
+  "slug": "locke",
+  "name": "جون لوك",
+  "fullName": "جون لوك",
+  "nameLatin": "John Locke",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف",
+    "طبيب"
+  ],
+  "country": "GB",
+  "countries": [
+    "NL",
+    "FR"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1632,
+    "date": "1632-08-29",
+    "place": {
+      "name": "رينغتون",
+      "country": "GB",
+      "lat": 51.36,
+      "lon": -2.76
+    }
+  },
+  "died": {
+    "year": 1704,
+    "date": "1704-10-28",
+    "place": {
+      "name": "أوتس (إسكس)",
+      "country": "GB",
+      "lat": 51.73,
+      "lon": 0.21
+    }
+  },
+  "summary": "فيلسوف إنجليزي، رائد التجريبية وفكرة «الصفحة البيضاء»، ومنظّر الحكم المقيّد والتسامح.",
+  "bio": {
+    "early": [
+      "وُلد في رينغتون بسومرست، ودرس في مدرسة وستمنستر ثم كنيسة المسيح بأكسفورد، واشتغل بالطب."
+    ],
+    "life": [
+      "صار طبيباً ومستشاراً للورد شافتسبري، وعمل مع روبرت بويل في تجاربه بأكسفورد.",
+      "لجأ إلى هولندا (1683–1689) في الاضطرابات السياسية، ثم عاد فنشر في عام واحد «رسالة في التسامح» و«مقالة في الفهم الإنساني» و«رسالتان في الحكم» (1689).",
+      "قال إن العقل يولد صفحة بيضاء تملؤها التجربة، وإن للناس حقوقاً في الحياة والحرية والملكية، وكتب «أفكار في التربية» (1693)."
+    ],
+    "death": [
+      "توفي في أوتس بمقاطعة إسكس في 28 أكتوبر 1704."
+    ],
+    "distinction": [
+      "المعرفة: العقل صفحة بيضاء.",
+      "السياسة: الحكم بالرضا والحقوق.",
+      "التربية: من أوائل كتب التربية الحديثة."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسالة في التسامح",
+      "titleOriginal": "A Letter Concerning Toleration",
+      "year": 1689,
+      "kind": "رسالة"
+    },
+    {
+      "title": "مقالة في الفهم الإنساني",
+      "titleOriginal": "An Essay Concerning Human Understanding",
+      "year": 1689,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "رسالتان في الحكم",
+      "titleOriginal": "Two Treatises of Government",
+      "year": 1689,
+      "kind": "سياسة"
+    },
+    {
+      "title": "أفكار في التربية",
+      "titleOriginal": "Some Thoughts Concerning Education",
+      "year": 1693,
+      "kind": "تربية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "رينغتون",
+      "country": "GB",
+      "lat": 51.36,
+      "lon": -2.76,
+      "from": 1632,
+      "note": "مولده"
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1652,
+      "to": 1667,
+      "note": "الدراسة والطب"
+    },
+    {
+      "name": "أمستردام",
+      "country": "NL",
+      "lat": 52.37,
+      "lon": 4.9,
+      "from": 1683,
+      "to": 1689,
+      "note": "المنفى"
+    },
+    {
+      "name": "أوتس (إسكس)",
+      "country": "GB",
+      "lat": 51.73,
+      "lon": 0.21,
+      "from": 1691,
+      "to": 1704,
+      "note": "سنواته الأخيرة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "newton",
+      "type": "friend",
+      "note": "جمعت لوك ونيوتن صداقة ومراسلات طويلة.",
+      "source": {
+        "name": "Wikipedia — John Locke",
+        "url": "https://en.wikipedia.org/wiki/John_Locke"
+      }
+    },
+    {
+      "to": "boyle",
+      "type": "friend",
+      "note": "عمل لوك مع بويل في أكسفورد، ونشر بعد وفاته كتابه «التاريخ العام للهواء» (1692).",
+      "source": {
+        "name": "Wikipedia — John Locke",
+        "url": "https://en.wikipedia.org/wiki/John_Locke"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — John Locke"
+    },
+    {
+      "name": "Wikipedia — John Locke",
+      "url": "https://en.wikipedia.org/wiki/John_Locke"
+    }
+  ]
+}

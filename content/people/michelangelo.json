@@ -103,6 +103,7 @@
     }
   ],
   "relations": [
+    {"to": "rodin", "type": "influenced", "note": "زار رودان إيطاليا سنة 1875 فبهرته منحوتات ميكيلانجلو وغيّرت فنه.", "source": {"name": "Wikipedia — Auguste Rodin", "url": "https://en.wikipedia.org/wiki/Auguste_Rodin"}},
     {
       "to": "da-vinci",
       "type": "rival",

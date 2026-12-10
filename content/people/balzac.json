@@ -75,6 +75,9 @@
       "kind": "سلسلة روايات"
     }
   ],
+  "relations": [
+    {"to": "rodin", "type": "inspired", "note": "نحت رودان «نصب بلزاك» (1898) بعد سنين من دراسة صوره ورواياته.", "source": {"name": "Wikipedia — Monument to Balzac", "url": "https://en.wikipedia.org/wiki/Monument_to_Balzac"}}
+  ],
   "journeys": [
     {
       "name": "تور",

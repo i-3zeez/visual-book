@@ -134,6 +134,7 @@
     }
   ],
   "relations": [
+    {"to": "rodin", "type": "inspired", "note": "نحت رودان تمثالاً نصفياً لهوغو (1883) ثم نصباً له.", "source": {"name": "Wikipedia — Auguste Rodin", "url": "https://en.wikipedia.org/wiki/Auguste_Rodin"}},
     {
       "to": "verdi",
       "type": "inspired",

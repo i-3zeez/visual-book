@@ -120,6 +120,9 @@
     }
   ],
   "relations": [
+    {"to": "tolkien", "type": "inspired", "note": "استلهم تولكين «الإنتس» الأشجار السائرة من خيبته في غابة بيرنام في «ماكبث».", "source": {"name": "Wikipedia — J. R. R. Tolkien", "url": "https://en.wikipedia.org/wiki/J._R._R._Tolkien"}},
+    {"to": "melville", "type": "influenced", "note": "قرأ ملفيل شكسبير بشغف وهو يكتب «موبي ديك»، فظهر أثره في لغة الرواية ومشاهدها.", "source": {"name": "Wikipedia — Moby-Dick", "url": "https://en.wikipedia.org/wiki/Moby-Dick"}},
+    {"to": "purcell", "type": "inspired", "note": "ألّف بورسيل «الملكة الجنّيّة» (1692) على مسرحية «حلم ليلة صيف».", "source": {"name": "Wikipedia — The Fairy-Queen", "url": "https://en.wikipedia.org/wiki/The_Fairy-Queen"}},
     {"to": "berlioz", "type": "inspired", "note": "كتب برليوز سمفونية «روميو وجولييت» وتزوّج الممثّلة الشكسبيرية هارييت سميثسون.", "source": {"name": "Wikipedia — Roméo et Juliette (Berlioz)", "url": "https://en.wikipedia.org/wiki/Rom%C3%A9o_et_Juliette_(Berlioz)"}},
     {"to": "mendelssohn", "type": "inspired", "note": "كتب مندلسون افتتاحية «حلم ليلة صيف» في السابعة عشرة ثم موسيقاها المسرحية كاملة.", "source": {"name": "Wikipedia — A Midsummer Night's Dream (Mendelssohn)", "url": "https://en.wikipedia.org/wiki/A_Midsummer_Night's_Dream_(Mendelssohn)"}},
     {

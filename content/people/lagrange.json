@@ -66,6 +66,9 @@
       "kind": "رياضيات"
     }
   ],
+  "relations": [
+    {"to": "cauchy", "type": "influenced", "note": "لاحظ لاغرانج نبوغ كوشي صغيراً ونصح أباه بأن يعلّمه اللغات قبل الرياضيات.", "source": {"name": "Wikipedia — Augustin-Louis Cauchy", "url": "https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy"}}
+  ],
   "journeys": [
     {
       "name": "تورينو",

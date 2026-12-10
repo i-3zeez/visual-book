@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "slug": "human-all-too-human-1",
+  "title": "إنسانيّ، مفرط في إنسانيّته",
+  "subtitle": "كتاب للعقول الحرّة، المجلّد الأول، الجزء الأول: المقدّمة والفصل الأول «في الأشياء الأولى والأخيرة»",
+  "author": "فريدريش نيتشه",
+  "authorDates": "1844–1900م",
+  "language": "ar",
+  "era": "سورنتو وبازل، 1878",
+  "year": 1878,
+  "category": "فلسفة",
+  "description": "أوّل كتاب شذرات لنيتشه، أهداه إلى ذكرى فولتير. هنا يودّع الفيلسوف الميتافيزيقا ويقترح «كيمياء» للمفاهيم والمشاعر: كيف نشأ المعقول من غير المعقول، ولماذا نحسب أحلامنا عالماً ثانياً، وكيف يصير الخطأ ضرورياً للحياة. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني، كاملة بلا حذف.",
+  "longDescription": [
+    "كتب نيتشه هذا الكتاب في سورنتو سنة 1876–1877 وهو مريض، ونشره سنة 1878 في الذكرى المئوية لوفاة فولتير، فكان قطيعته مع شوبنهاور وفاغنر وبداية أسلوب الشذرة القصيرة الذي عُرف به.",
+    "يضمّ هذا الجزء الإهداء، والمقدّمة التي أضافها سنة 1886 عن «العقل الحرّ» وتحرّره الكبير، والفصل الأول بشذراته الأربع والثلاثين في نشأة المفاهيم والحلم واللغة والعدد والعلم والميتافيزيقا. وتتبعه الفصول الأخرى في أجزاء لاحقة."
+  ],
+  "cover": {
+    "src": "/books/human-all-too-human-1/cover.svg",
+    "alt": "غلاف إنسانيّ، مفرط في إنسانيّته",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3d4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "نيتشه",
+    "ترجمة مَرقوم",
+    "شذرات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "retrieved": "2026-12-10",
+    "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "fidelityNote": "الترجمة كاملة عن الألمانية بلا حذف ولا تخفيف، بطلب صريح من صاحب المنصّة: الإهداء، وعبارة ديكارت، ومقدّمة 1886 بفقراتها الثمانية، وشذرات الفصل الأول (1–34) بأرقامها وعناوينها. والكتاب يعبّر عن آراء نيتشه وحده في الدين والميتافيزيقا، ومنها ما يخالف عقيدة القارئ المسلم؛ نشرناه كما كتبه أمانةً للنص. الشواهد اللاتينية (aeterna veritas، monumentum aere perennius) تُرجمت إلى العربية.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-1/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 30,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030"
+  ],
+  "artDirection": {
+    "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+    "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1900,
+    "authorDeathNote": "25 أغسطس 1900، فايمار",
+    "firstPublicationYear": 1878,
+    "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches, Allzumenschliches I (نص ألماني)",
+        "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (نيتشه ت 1900)، والترجمة من عمل المنصة. نُشر كاملاً بلا حذف بطلب صاحب المنصّة («بدون حذف»، 2026-12-10). بانتظار اعتماده."
+      }
+    ]
+  }
+}

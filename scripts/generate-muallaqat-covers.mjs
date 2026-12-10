@@ -147,6 +147,11 @@ ${[0, 1, 2, 3, 4].map((k) => `<circle cx="${380 + k * 20}" cy="${408 + (k % 2) *
 <path d="M0,640 Q300,600 600,640 L600,900 L0,900 Z" fill="#3e5a3a"/>
 ${[0, 1, 2, 3].map((k) => `<ellipse cx="${150 + k * 90}" cy="${660 + (k % 2) * 14}" rx="22" ry="12" fill="#e8e0d0"/><circle cx="${170 + k * 90}" cy="${654 + (k % 2) * 14}" r="7" fill="#e8e0d0"/>`).join("")}
 ${[0, 1, 2].map((k) => `<ellipse cx="${400 + k * 26}" cy="${560 - k * 8}" rx="12" ry="7" fill="none" stroke="url(#gold)" stroke-width="5"/>`).join("")}`, ground: "#1a1424" },
+  "human-all-too-human-1": { bg: ["#0d141b", "#1c2733", "#5a6e80"], sun: "#f4ead0", motif: `
+<path d="M0,600 L120,470 L210,540 L330,400 L460,520 L600,440 L600,900 L0,900 Z" fill="#16202b"/>
+<path d="M0,700 Q300,660 600,700 L600,900 L0,900 Z" fill="#22303d"/>
+${[[90,140],[180,90],[300,160],[420,110],[520,180],[250,240],[470,260]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#f0e0a8"/>`).join("")}
+<circle cx="300" cy="610" r="34" fill="none" stroke="url(#gold)" stroke-width="5"/><path d="M300,576 L300,560 M300,644 L300,660" stroke="url(#gold)" stroke-width="4"/>`, ground: "#101820" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

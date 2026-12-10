@@ -162,6 +162,7 @@ ${[[90,140],[180,90],[300,160],[420,110],[520,180],[250,240],[470,260]].map(([x,
 ${[60,140,220,380,460,540].map((x,k) => `<path d="M${x},${560 + (k % 2) * 30} l-14,-120 l14,40 l14,-40 Z" fill="#2a120c"/>`).join("")}
 <path d="M220,640 L220,520 Q300,440 380,520 L380,640" fill="none" stroke="url(#gold)" stroke-width="6"/>
 ${[0,1,2].map((k) => `<path d="M${270 + k * 30},640 q-12,-40 0,-70 q12,30 0,70" fill="#e07030" opacity=".8"/>`).join("")}`, ground: "#0d0605" },
+  "critique-of-pure-reason-1": { bg: ["#0e1626", "#1f2f4a", "#3a5078"], sun: "#d9c79a", motif: `<g fill="none" stroke="#d9c79a" stroke-width="2" opacity=".85"><circle cx="300" cy="420" r="120"/><path d="M180 420h240M300 300v240"/><path d="M215 335l170 170M385 335L215 505" opacity=".5"/></g><g fill="#efe3c0">${[[120,180],[470,150],[90,320],[520,330],[160,640],[460,620],[300,230]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3"/>`).join("")}</g>`, ground: "#0a101c" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

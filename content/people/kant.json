@@ -59,7 +59,11 @@
     {
       "title": "نقد العقل الخالص",
       "year": 1781,
-      "kind": "فلسفة"
+      "kind": "فلسفة",
+      "ref": {
+        "type": "book",
+        "slug": "critique-of-pure-reason-1"
+      }
     },
     {
       "title": "نقد العقل العملي",

@@ -1,0 +1,147 @@
+{
+  "slug": "macke",
+  "name": "أوغست ماكه",
+  "fullName": "أوغست روبرت لودفيغ ماكه",
+  "nameLatin": "August Macke",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "DE",
+  "countries": [
+    "TN"
+  ],
+  "era": "القرن العشرون",
+  "schools": [
+    "expressionism"
+  ],
+  "born": {
+    "year": 1887,
+    "date": "1887-01-03",
+    "place": {
+      "name": "ميشيده",
+      "country": "DE",
+      "lat": 51.35,
+      "lon": 8.28
+    }
+  },
+  "died": {
+    "year": 1914,
+    "date": "1914-09-26",
+    "place": {
+      "name": "شامبانيا",
+      "country": "FR",
+      "lat": 49.1,
+      "lon": 4.6
+    }
+  },
+  "summary": "رسّام ألماني تعبيري من «الفارس الأزرق»، اشتهر بألوانه المشرقة ورحلته إلى تونس.",
+  "bio": {
+    "early": [
+      "وُلد في ميشيده، ونشأ في كولونيا وبون، ودرس في أكاديمية دوسلدورف."
+    ],
+    "life": [
+      "تعرّف إلى فرانز مارك (1910) فانضمّ إلى «الفارس الأزرق».",
+      "سافر مع بول كلي إلى تونس والقيروان (أبريل 1914) فرسم في أسبوعين عشرات المائيات المضيئة."
+    ],
+    "death": [
+      "قُتل في شامبانيا في الأسابيع الأولى من الحرب العالمية الأولى في 26 سبتمبر 1914 في السابعة والعشرين."
+    ],
+    "distinction": [
+      "اللون: فرح الألوان الصافية.",
+      "تونس: مائيات الضوء.",
+      "الحياة اليومية: نزهات ومتاجر."
+    ]
+  },
+  "works": [
+    {
+      "title": "سيدة بسترة خضراء",
+      "year": 1913,
+      "kind": "لوحة"
+    },
+    {
+      "title": "سوق في تونس",
+      "year": 1914,
+      "kind": "ألوان مائية"
+    },
+    {
+      "title": "منظر بالقيروان",
+      "year": 1914,
+      "kind": "ألوان مائية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ميشيده",
+      "country": "DE",
+      "lat": 51.35,
+      "lon": 8.28,
+      "from": 1887,
+      "note": "مولده"
+    },
+    {
+      "name": "بون",
+      "country": "DE",
+      "lat": 50.73,
+      "lon": 7.1,
+      "from": 1900,
+      "to": 1914,
+      "note": "بيته"
+    },
+    {
+      "name": "تونس",
+      "country": "TN",
+      "lat": 36.81,
+      "lon": 10.18,
+      "from": 1914,
+      "note": "رحلة تونس"
+    },
+    {
+      "name": "القيروان",
+      "country": "TN",
+      "lat": 35.68,
+      "lon": 10.1,
+      "from": 1914,
+      "note": "القيروان"
+    },
+    {
+      "name": "شامبانيا",
+      "country": "FR",
+      "lat": 49.1,
+      "lon": 4.6,
+      "from": 1914,
+      "note": "مقتله"
+    }
+  ],
+  "relations": [
+    {
+      "to": "marc",
+      "type": "friend",
+      "note": "صادق ماكه فرانز مارك منذ 1910 وانضمّ معه إلى «الفارس الأزرق».",
+      "source": {
+        "name": "Wikipedia — August Macke",
+        "url": "https://en.wikipedia.org/wiki/August_Macke"
+      }
+    },
+    {
+      "to": "klee",
+      "type": "friend",
+      "note": "سافر ماكه وكلي معاً إلى تونس والقيروان (1914).",
+      "source": {
+        "name": "Wikipedia — August Macke",
+        "url": "https://en.wikipedia.org/wiki/August_Macke"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — August Macke"
+    },
+    {
+      "name": "Wikipedia — August Macke",
+      "url": "https://en.wikipedia.org/wiki/August_Macke"
+    }
+  ]
+}

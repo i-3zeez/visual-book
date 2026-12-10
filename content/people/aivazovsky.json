@@ -1,0 +1,141 @@
+{
+  "slug": "aivazovsky",
+  "name": "إيفان أيفازوفسكي",
+  "fullName": "هوفهانيس أيفازيان",
+  "nameLatin": "Ivan Aivazovsky",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "RU",
+  "countries": [
+    "UA"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1817,
+    "date": "1817-07-29",
+    "place": {
+      "name": "فيودوسيا (القرم)",
+      "country": "UA",
+      "lat": 45.03,
+      "lon": 35.38
+    }
+  },
+  "died": {
+    "year": 1900,
+    "date": "1900-05-02",
+    "place": {
+      "name": "فيودوسيا (القرم)",
+      "country": "UA",
+      "lat": 45.03,
+      "lon": 35.38
+    }
+  },
+  "summary": "رسّام بحري روسي من أصل أرمني، أعظم رسّامي البحر، صاحب «الموجة التاسعة».",
+  "bio": {
+    "early": [
+      "وُلد في فيودوسيا على البحر الأسود لتاجر أرمني فقير، ونبغ صغيراً فدرس في أكاديمية سانت بطرسبرغ."
+    ],
+    "life": [
+      "صار رسّام البحرية الروسية الرسمي، وجاب أوروبا وإسطنبول ومصر.",
+      "رسم نحو ستة آلاف لوحة للبحر في هدوئه وعواصفه، أشهرها «الموجة التاسعة» (1850)، ورسم مع ريبين «وداع بوشكين للبحر» (1877)."
+    ],
+    "death": [
+      "توفي في فيودوسيا في 2 مايو 1900."
+    ],
+    "distinction": [
+      "البحر: شفافية الماء والضوء.",
+      "الغزارة: ستة آلاف لوحة.",
+      "الذاكرة: يرسم من الذاكرة لا من الطبيعة."
+    ]
+  },
+  "works": [
+    {
+      "title": "الموجة التاسعة",
+      "year": 1850,
+      "kind": "لوحة"
+    },
+    {
+      "title": "وداع بوشكين للبحر",
+      "year": 1877,
+      "kind": "لوحة"
+    },
+    {
+      "title": "قوس قزح",
+      "year": 1873,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فيودوسيا (القرم)",
+      "country": "UA",
+      "lat": 45.03,
+      "lon": 35.38,
+      "from": 1817,
+      "to": 1900,
+      "note": "مولده ومرسمه ووفاته"
+    },
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1833,
+      "to": 1838,
+      "note": "الأكاديمية"
+    },
+    {
+      "name": "القسطنطينية",
+      "country": "TR",
+      "lat": 41.01,
+      "lon": 28.98,
+      "from": 1845,
+      "to": 1890,
+      "note": "زياراته"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1869,
+      "note": "رحلة مصر"
+    }
+  ],
+  "relations": [
+    {
+      "to": "repin",
+      "type": "collaborated",
+      "note": "رسم أيفازوفسكي البحر ورسم ريبين بوشكين في لوحتهما المشتركة «وداع بوشكين للبحر» (1877).",
+      "source": {
+        "name": "Wikipedia — Ivan Aivazovsky",
+        "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky"
+      }
+    },
+    {
+      "to": "pushkin",
+      "type": "wrote-about",
+      "note": "رسم أيفازوفسكي بوشكين على شاطئ البحر في لوحات عدة.",
+      "source": {
+        "name": "Wikipedia — Ivan Aivazovsky",
+        "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Ivan Aivazovsky"
+    },
+    {
+      "name": "Wikipedia — Ivan Aivazovsky",
+      "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky"
+    }
+  ]
+}

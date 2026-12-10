@@ -1,0 +1,134 @@
+{
+  "slug": "merimee",
+  "name": "بروسبير ميريميه",
+  "fullName": "بروسبير ميريميه",
+  "nameLatin": "Prosper Mérimée",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "قاصّ",
+    "مؤرّخ",
+    "مفتّش آثار"
+  ],
+  "country": "FR",
+  "countries": [
+    "ES"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1803,
+    "date": "1803-09-28",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1870,
+    "date": "1870-09-23",
+    "place": {
+      "name": "كان",
+      "country": "FR",
+      "lat": 43.55,
+      "lon": 7.01
+    }
+  },
+  "summary": "كاتب فرنسي، صاحب قصة «كارمن» التي صارت أوبرا بيزيه الشهيرة، ومفتّش الآثار التاريخية في فرنسا.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأبوين رسّامين، ودرس القانون، وتعلّم لغات كثيرة منها الروسية."
+    ],
+    "life": [
+      "عُيّن مفتّشاً عاماً للآثار التاريخية (1834) فأنقذ مئات المباني القديمة في فرنسا.",
+      "كتب قصصاً قصيرة محكمة منها «ماتيو فالكوني» و«كولومبا» (1840) و«كارمن» (1845) التي استوحاها من رحلاته في إسبانيا، وترجم بوشكين وغوغول إلى الفرنسية."
+    ],
+    "death": [
+      "توفي في كان في 23 سبتمبر 1870."
+    ],
+    "distinction": [
+      "القصة: إيجاز ودقة.",
+      "إسبانيا: «كارمن».",
+      "الآثار: حامي تراث فرنسا."
+    ]
+  },
+  "works": [
+    {
+      "title": "ماتيو فالكوني",
+      "year": 1829,
+      "kind": "قصة"
+    },
+    {
+      "title": "كولومبا",
+      "year": 1840,
+      "kind": "رواية قصيرة"
+    },
+    {
+      "title": "كارمن",
+      "titleOriginal": "Carmen",
+      "year": 1845,
+      "kind": "رواية قصيرة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1803,
+      "to": 1870,
+      "note": "مولده وعمله"
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1830,
+      "note": "رحلات إسبانيا"
+    },
+    {
+      "name": "كان",
+      "country": "FR",
+      "lat": 43.55,
+      "lon": 7.01,
+      "from": 1870,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "bizet",
+      "type": "inspired",
+      "note": "ألّف بيزيه أوبرا «كارمن» (1875) عن قصة ميريميه.",
+      "source": {
+        "name": "Wikipedia — Carmen",
+        "url": "https://en.wikipedia.org/wiki/Carmen"
+      }
+    },
+    {
+      "to": "pushkin",
+      "type": "translated",
+      "note": "ترجم ميريميه قصص بوشكين إلى الفرنسية.",
+      "source": {
+        "name": "Wikipedia — Prosper Mérimée",
+        "url": "https://en.wikipedia.org/wiki/Prosper_M%C3%A9rim%C3%A9e"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Prosper Mérimée"
+    },
+    {
+      "name": "Wikipedia — Prosper Mérimée",
+      "url": "https://en.wikipedia.org/wiki/Prosper_M%C3%A9rim%C3%A9e"
+    }
+  ]
+}

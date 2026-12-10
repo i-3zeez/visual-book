@@ -100,6 +100,7 @@
     }
   ],
   "relations": [
+    {"to": "dickinson", "type": "influenced", "note": "أحبّت إميلي ديكنسون شعر إميلي برونتي، فقُرئت قصيدتها «لستُ ذات روح جبانة» في جنازتها.", "source": {"name": "Wikipedia — Emily Dickinson", "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"}},
     {
       "to": "charlotte-bronte",
       "type": "family",

@@ -1,0 +1,141 @@
+{
+  "slug": "joyce",
+  "name": "جيمس جويس",
+  "fullName": "جيمس أوغسطين ألويسيوس جويس",
+  "nameLatin": "James Joyce",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي"
+  ],
+  "country": "IE",
+  "countries": [
+    "IT",
+    "CH",
+    "FR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1882,
+    "date": "1882-02-02",
+    "place": {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26
+    }
+  },
+  "died": {
+    "year": 1941,
+    "date": "1941-01-13",
+    "place": {
+      "name": "زيورخ",
+      "country": "CH",
+      "lat": 47.38,
+      "lon": 8.54
+    }
+  },
+  "summary": "روائي أيرلندي، صاحب «يوليسيس» التي غيّرت الرواية الحديثة بتيار الوعي.",
+  "bio": {
+    "early": [
+      "وُلد في دبلن لأسرة تدهورت حالها، ودرس اللغات في الكلية الجامعية بدبلن."
+    ],
+    "life": [
+      "تعلّم النرويجية ليقرأ إبسن، وكتب عنه مقالاً نشره وهو في الثامنة عشرة (1900).",
+      "غادر أيرلندا (1904) فعاش في ترييستي وزيورخ وباريس يدرّس الإنجليزية، ونشر «أهالي دبلن» (1914) و«صورة الفنان شاباً» (1916) و«يوليسيس» (1922) التي تجري في يوم واحد في دبلن."
+    ],
+    "death": [
+      "توفي في زيورخ في 13 يناير 1941."
+    ],
+    "distinction": [
+      "تيار الوعي: الفكر كما يجري.",
+      "دبلن: المدينة بطلاً.",
+      "التجريب: لغة جديدة للرواية."
+    ]
+  },
+  "works": [
+    {
+      "title": "أهالي دبلن",
+      "titleOriginal": "Dubliners",
+      "year": 1914,
+      "kind": "قصص"
+    },
+    {
+      "title": "صورة الفنان شاباً",
+      "titleOriginal": "A Portrait of the Artist as a Young Man",
+      "year": 1916,
+      "kind": "رواية"
+    },
+    {
+      "title": "يوليسيس",
+      "titleOriginal": "Ulysses",
+      "year": 1922,
+      "kind": "رواية"
+    },
+    {
+      "title": "يقظة فينيغان",
+      "titleOriginal": "Finnegans Wake",
+      "year": 1939,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26,
+      "from": 1882,
+      "to": 1904,
+      "note": "مولده"
+    },
+    {
+      "name": "ترييستي",
+      "country": "IT",
+      "lat": 45.65,
+      "lon": 13.78,
+      "from": 1905,
+      "to": 1915,
+      "note": "التدريس"
+    },
+    {
+      "name": "زيورخ",
+      "country": "CH",
+      "lat": 47.38,
+      "lon": 8.54,
+      "from": 1915,
+      "to": 1920,
+      "note": "الحرب ووفاته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1920,
+      "to": 1940,
+      "note": "«يوليسيس»"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibsen",
+      "type": "wrote-about",
+      "note": "كتب جويس في الثامنة عشرة مقالاً عن مسرحية إبسن الأخيرة (1900) فشكره إبسن.",
+      "source": {
+        "name": "Wikipedia — James Joyce",
+        "url": "https://en.wikipedia.org/wiki/James_Joyce"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — James Joyce"
+    },
+    {
+      "name": "Wikipedia — James Joyce",
+      "url": "https://en.wikipedia.org/wiki/James_Joyce"
+    }
+  ]
+}

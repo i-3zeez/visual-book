@@ -1,0 +1,125 @@
+{
+  "slug": "dirac",
+  "name": "بول ديراك",
+  "fullName": "بول أدريان موريس ديراك",
+  "nameLatin": "Paul Dirac",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم فيزياء"
+  ],
+  "country": "GB",
+  "countries": [
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1902,
+    "date": "1902-08-08",
+    "place": {
+      "name": "بريستول",
+      "country": "GB",
+      "lat": 51.45,
+      "lon": -2.59
+    }
+  },
+  "died": {
+    "year": 1984,
+    "date": "1984-10-20",
+    "place": {
+      "name": "تالاهاسي",
+      "country": "US",
+      "lat": 30.44,
+      "lon": -84.28
+    }
+  },
+  "summary": "عالم فيزياء بريطاني، من مؤسّسي ميكانيكا الكمّ، تنبّأ بالمادة المضادة، ونال نوبل 1933.",
+  "bio": {
+    "early": [
+      "وُلد في بريستول لأب سويسري مدرّس، ودرس الهندسة الكهربائية ثم الرياضيات في كامبريدج."
+    ],
+    "life": [
+      "صاغ ميكانيكا الكمّ صياغة عامة، وكتب معادلته للإلكترون (1928) فتنبّأت بوجود البوزيترون الذي اكتُشف (1932).",
+      "نال نوبل مع شرودنغر (1933)، وشغل كرسي لوكاس للرياضيات في كامبريدج (1932–1969) كرسي نيوتن."
+    ],
+    "death": [
+      "توفي في تالاهاسي بفلوريدا في 20 أكتوبر 1984."
+    ],
+    "distinction": [
+      "المعادلة: معادلة ديراك.",
+      "التنبّؤ: المادة المضادة.",
+      "الصمت: عالم قليل الكلام."
+    ]
+  },
+  "works": [
+    {
+      "title": "مبادئ ميكانيكا الكمّ",
+      "titleOriginal": "The Principles of Quantum Mechanics",
+      "year": 1930,
+      "kind": "كتاب"
+    },
+    {
+      "title": "النظرية الكمّية للإلكترون",
+      "year": 1928,
+      "kind": "بحث"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بريستول",
+      "country": "GB",
+      "lat": 51.45,
+      "lon": -2.59,
+      "from": 1902,
+      "note": "مولده"
+    },
+    {
+      "name": "كامبريدج",
+      "country": "GB",
+      "lat": 52.2,
+      "lon": 0.12,
+      "from": 1923,
+      "to": 1969,
+      "note": "الدراسة وكرسي لوكاس"
+    },
+    {
+      "name": "تالاهاسي",
+      "country": "US",
+      "lat": 30.44,
+      "lon": -84.28,
+      "from": 1971,
+      "to": 1984,
+      "note": "سنواته الأخيرة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "schrodinger",
+      "type": "collaborated",
+      "note": "تقاسم ديراك وشرودنغر جائزة نوبل للفيزياء سنة 1933.",
+      "source": {
+        "name": "Wikipedia — Paul Dirac",
+        "url": "https://en.wikipedia.org/wiki/Paul_Dirac"
+      }
+    },
+    {
+      "to": "heisenberg",
+      "type": "friend",
+      "note": "سافر ديراك وهايزنبرغ معاً في جولة محاضرات حول العالم (1929).",
+      "source": {
+        "name": "Wikipedia — Paul Dirac",
+        "url": "https://en.wikipedia.org/wiki/Paul_Dirac"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Paul Dirac"
+    },
+    {
+      "name": "Wikipedia — Paul Dirac",
+      "url": "https://en.wikipedia.org/wiki/Paul_Dirac"
+    }
+  ]
+}

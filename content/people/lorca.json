@@ -1,0 +1,162 @@
+{
+  "slug": "lorca",
+  "name": "فيديريكو غارسيا لوركا",
+  "fullName": "فيديريكو غارسيا لوركا",
+  "nameLatin": "Federico García Lorca",
+  "fields": [
+    "poetry",
+    "literature"
+  ],
+  "roles": [
+    "شاعر",
+    "مسرحي"
+  ],
+  "country": "ES",
+  "countries": [
+    "US",
+    "CU"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1898,
+    "date": "1898-06-05",
+    "place": {
+      "name": "فوينتي فاكيروس",
+      "country": "ES",
+      "lat": 37.22,
+      "lon": -3.78
+    }
+  },
+  "died": {
+    "year": 1936,
+    "date": "1936-08-19",
+    "place": {
+      "name": "غرناطة",
+      "country": "ES",
+      "lat": 37.18,
+      "lon": -3.6
+    }
+  },
+  "summary": "شاعر ومسرحي إسباني من غرناطة، صاحب «الأغاني الغجرية» و«عرس الدم»، استلهم الأندلس وتراثها.",
+  "bio": {
+    "early": [
+      "وُلد في فوينتي فاكيروس قرب غرناطة، وتعلّم البيانو والموسيقى الشعبية، ودرس في غرناطة ثم في «إقامة الطلاب» بمدريد حيث صادق دالي."
+    ],
+    "life": [
+      "نظّم مع مانويل دي فايا مسابقة «الكانتي خوندو» في غرناطة (1922)، ونشر «الأغاني الغجرية» (1928) و«ديوان التماريت» بقصائد على طريقة الغزل والقصيدة الأندلسية.",
+      "زار نيويورك وكوبا (1929–1930)، ثم أسّس فرقة مسرحية جوّالة، وكتب «عرس الدم» و«يرما» و«بيت برناردا ألبا»."
+    ],
+    "death": [
+      "قُتل قرب غرناطة في 19 أغسطس 1936 في بداية الحرب الأهلية الإسبانية."
+    ],
+    "distinction": [
+      "الأندلس: الغجر والليمون والقمر.",
+      "المسرح: مآسي الريف الإسباني.",
+      "الموسيقى: شاعر عازف."
+    ]
+  },
+  "works": [
+    {
+      "title": "الأغاني الغجرية",
+      "titleOriginal": "Romancero gitano",
+      "year": 1928,
+      "kind": "ديوان"
+    },
+    {
+      "title": "شاعر في نيويورك",
+      "year": 1930,
+      "kind": "ديوان"
+    },
+    {
+      "title": "عرس الدم",
+      "titleOriginal": "Bodas de sangre",
+      "year": 1933,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "ديوان التماريت",
+      "titleOriginal": "Diván del Tamarit",
+      "year": 1940,
+      "kind": "ديوان"
+    },
+    {
+      "title": "بيت برناردا ألبا",
+      "year": 1936,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فوينتي فاكيروس",
+      "country": "ES",
+      "lat": 37.22,
+      "lon": -3.78,
+      "from": 1898,
+      "note": "مولده"
+    },
+    {
+      "name": "غرناطة",
+      "country": "ES",
+      "lat": 37.18,
+      "lon": -3.6,
+      "from": 1909,
+      "to": 1936,
+      "note": "نشأته ومقتله"
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1919,
+      "to": 1928,
+      "note": "إقامة الطلاب"
+    },
+    {
+      "name": "نيويورك",
+      "country": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "from": 1929,
+      "to": 1930,
+      "note": "«شاعر في نيويورك»"
+    },
+    {
+      "name": "هافانا",
+      "country": "CU",
+      "lat": 23.11,
+      "lon": -82.37,
+      "from": 1930,
+      "note": "كوبا"
+    }
+  ],
+  "relations": [
+    {
+      "to": "de-falla",
+      "type": "friend",
+      "note": "صادق لوركا مانويل دي فايا ونظّما معاً مسابقة الكانتي خوندو في غرناطة (1922).",
+      "source": {
+        "name": "Wikipedia — Federico García Lorca",
+        "url": "https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca"
+      }
+    },
+    {
+      "to": "dali",
+      "type": "friend",
+      "note": "جمعت لوركا ودالي صداقة عميقة في «إقامة الطلاب» بمدريد، ورسم دالي ديكور مسرحيته «ماريانا بينيدا».",
+      "source": {
+        "name": "Wikipedia — Federico García Lorca",
+        "url": "https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Federico García Lorca"
+    },
+    {
+      "name": "Wikipedia — Federico García Lorca",
+      "url": "https://en.wikipedia.org/wiki/Federico_Garc%C3%ADa_Lorca"
+    }
+  ]
+}

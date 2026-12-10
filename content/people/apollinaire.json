@@ -1,0 +1,132 @@
+{
+  "slug": "apollinaire",
+  "name": "غيوم أبولينير",
+  "fullName": "فيلهلم أبولينارس دي كوستروفيتسكي",
+  "nameLatin": "Guillaume Apollinaire",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "ناقد فني"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1880,
+    "date": "1880-08-26",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5
+    }
+  },
+  "died": {
+    "year": 1918,
+    "date": "1918-11-09",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "شاعر فرنسي، رائد الحداثة الشعرية، صاحب «الكحول» و«الكاليغرامات»، وصديق بيكاسو ومنظّر التكعيبية.",
+  "bio": {
+    "early": [
+      "وُلد في روما لأم بولندية، ونشأ في موناكو ونيس، ثم استقرّ في باريس."
+    ],
+    "life": [
+      "صادق بيكاسو وبراك ورسّامي مونمارتر، وكتب «الرسّامون التكعيبيون» (1913) فكان أول من نظّر للحركة.",
+      "نشر «الكحول» (1913) و«الكاليغرامات» (1918) التي تُرسم فيها الكلمات أشكالاً، وصاغ كلمة «السريالية» (1917)."
+    ],
+    "death": [
+      "جُرح في رأسه في الحرب العالمية الأولى، ثم توفي في باريس بالإنفلونزا في 9 نوفمبر 1918."
+    ],
+    "distinction": [
+      "الحداثة: شعر بلا ترقيم.",
+      "الرسم بالكلمات: الكاليغرامات.",
+      "النقد: منظّر التكعيبية."
+    ]
+  },
+  "works": [
+    {
+      "title": "الكحول",
+      "titleOriginal": "Alcools",
+      "year": 1913,
+      "kind": "ديوان"
+    },
+    {
+      "title": "الرسّامون التكعيبيون",
+      "year": 1913,
+      "kind": "نقد فني"
+    },
+    {
+      "title": "الكاليغرامات",
+      "titleOriginal": "Calligrammes",
+      "year": 1918,
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1880,
+      "note": "مولده"
+    },
+    {
+      "name": "نيس",
+      "country": "FR",
+      "lat": 43.7,
+      "lon": 7.27,
+      "from": 1887,
+      "to": 1897,
+      "note": "صباه"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1899,
+      "to": 1918,
+      "note": "حياته الأدبية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "picasso",
+      "type": "friend",
+      "note": "صادق أبولينير بيكاسو منذ 1904 ودافع عنه وعن التكعيبية.",
+      "source": {
+        "name": "Wikipedia — Guillaume Apollinaire",
+        "url": "https://en.wikipedia.org/wiki/Guillaume_Apollinaire"
+      }
+    },
+    {
+      "to": "braque",
+      "type": "wrote-about",
+      "note": "كتب أبولينير مقدمة معرض براك (1908) الذي وُلد فيه اسم التكعيبية.",
+      "source": {
+        "name": "Wikipedia — Guillaume Apollinaire",
+        "url": "https://en.wikipedia.org/wiki/Guillaume_Apollinaire"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Guillaume Apollinaire"
+    },
+    {
+      "name": "Wikipedia — Guillaume Apollinaire",
+      "url": "https://en.wikipedia.org/wiki/Guillaume_Apollinaire"
+    }
+  ]
+}

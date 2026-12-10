@@ -133,6 +133,7 @@
     }
   ],
   "relations": [
+    {"to": "tennyson", "type": "influenced", "note": "حين بلغ تينيسون الصغير خبر موت بايرون (1824) نقش على صخرة: «مات بايرون».", "source": {"name": "Wikipedia — Alfred, Lord Tennyson", "url": "https://en.wikipedia.org/wiki/Alfred,_Lord_Tennyson"}},
     {"to": "delacroix", "type": "inspired", "note": "رسم دولاكروا «موت ساردانابال» (1827) مستوحياً مسرحية بايرون.", "source": {"name": "Wikipedia — The Death of Sardanapalus", "url": "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus"}},
     {
       "to": "ada-lovelace",

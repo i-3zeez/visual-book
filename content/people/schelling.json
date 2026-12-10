@@ -1,0 +1,163 @@
+{
+  "slug": "schelling",
+  "name": "فريدريش شيلنغ",
+  "fullName": "فريدريش فيلهلم يوزف شيلنغ",
+  "nameLatin": "Friedrich Wilhelm Joseph Schelling",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "DE",
+  "era": "المثالية الألمانية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1775,
+    "date": "1775-01-27",
+    "place": {
+      "name": "ليونبرغ",
+      "country": "DE",
+      "lat": 48.8,
+      "lon": 9.01
+    }
+  },
+  "died": {
+    "year": 1854,
+    "date": "1854-08-20",
+    "place": {
+      "name": "باد راغاتس",
+      "country": "CH",
+      "lat": 47.0,
+      "lon": 9.5
+    }
+  },
+  "summary": "فيلسوف ألماني من المثالية الألمانية، فيلسوف الطبيعة والرومانسية.",
+  "bio": {
+    "early": [
+      "وُلد في ليونبرغ لقسّ، ودخل معهد توبنغن في الخامسة عشرة فسكن مع هيغل وهولدرلين."
+    ],
+    "life": [
+      "صار أستاذاً في يينا وهو في الثالثة والعشرين (1798) فكان محور الرومانسيين، وكتب «أفكار لفلسفة الطبيعة» و«نسق المثالية المتعالية» (1800).",
+      "دُعي إلى برلين (1841) ليردّ على فلسفة هيغل، فحضر محاضراته كيركغارد وغيره."
+    ],
+    "death": [
+      "توفي في باد راغاتس بسويسرا في 20 أغسطس 1854."
+    ],
+    "distinction": [
+      "الطبيعة: روح نائمة.",
+      "الفن: ذروة الفلسفة.",
+      "الأثر: فيلسوف الرومانسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "أفكار لفلسفة الطبيعة",
+      "year": 1797,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "نسق المثالية المتعالية",
+      "year": 1800,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "بحوث في جوهر الحرية الإنسانية",
+      "year": 1809,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ليونبرغ",
+      "country": "DE",
+      "lat": 48.8,
+      "lon": 9.01,
+      "from": 1775,
+      "note": "مولده"
+    },
+    {
+      "name": "توبنغن",
+      "country": "DE",
+      "lat": 48.52,
+      "lon": 9.06,
+      "from": 1790,
+      "to": 1795,
+      "note": "الدراسة"
+    },
+    {
+      "name": "ينا",
+      "country": "DE",
+      "lat": 50.93,
+      "lon": 11.59,
+      "from": 1798,
+      "to": 1803,
+      "note": "الأستاذية"
+    },
+    {
+      "name": "ميونخ",
+      "country": "DE",
+      "lat": 48.14,
+      "lon": 11.58,
+      "from": 1806,
+      "to": 1841
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1841,
+      "to": 1846,
+      "note": "المحاضرات"
+    },
+    {
+      "name": "باد راغاتس",
+      "country": "CH",
+      "lat": 47.0,
+      "lon": 9.5,
+      "from": 1854,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hegel",
+      "type": "friend",
+      "note": "سكن شيلنغ وهيغل في توبنغن، وأصدرا معاً «المجلة النقدية للفلسفة» (1802)، ثم افترقا.",
+      "source": {
+        "name": "Wikipedia — Friedrich Wilhelm Joseph Schelling",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling"
+      }
+    },
+    {
+      "to": "holderlin",
+      "type": "friend",
+      "note": "سكن شيلنغ مع هولدرلين وهيغل في معهد توبنغن.",
+      "source": {
+        "name": "Wikipedia — Friedrich Wilhelm Joseph Schelling",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling"
+      }
+    },
+    {
+      "to": "kierkegaard",
+      "type": "taught",
+      "note": "حضر كيركغارد محاضرات شيلنغ في برلين (1841).",
+      "source": {
+        "name": "Wikipedia — Søren Kierkegaard",
+        "url": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Friedrich Wilhelm Joseph Schelling"
+    },
+    {
+      "name": "Wikipedia — Friedrich Wilhelm Joseph Schelling",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling"
+    }
+  ]
+}

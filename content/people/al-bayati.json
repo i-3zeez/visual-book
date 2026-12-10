@@ -1,0 +1,152 @@
+{
+  "slug": "al-bayati",
+  "name": "عبد الوهاب البياتي",
+  "fullName": "عبد الوهاب أحمد البياتي",
+  "nameLatin": "Abd al-Wahhab al-Bayati",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "IQ",
+  "countries": [
+    "RU",
+    "ES",
+    "SY",
+    "JO"
+  ],
+  "era": "العصر الحديث",
+  "born": {
+    "year": 1926,
+    "date": "1926-12-19",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "died": {
+    "year": 1999,
+    "date": "1999-08-03",
+    "place": {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29
+    }
+  },
+  "summary": "شاعر عراقي، من روّاد الشعر الحرّ مع السيّاب ونازك الملائكة، صاحب «أباريق مهشّمة».",
+  "bio": {
+    "early": [
+      "وُلد في بغداد قرب جامع الشيخ عبد القادر، وتخرّج في دار المعلمين العالية (1950)، وعمل مدرّساً."
+    ],
+    "life": [
+      "نشر «ملائكة وشياطين» (1950) ثم «أباريق مهشّمة» (1954) فصار من أعلام الشعر الحرّ.",
+      "عاش أكثر عمره خارج العراق، في موسكو والقاهرة ومدريد (مستشاراً ثقافياً) وعمّان، واستلهم في شعره رموز التراث مثل الخيّام والمعرّي."
+    ],
+    "death": [
+      "توفي في دمشق في 3 أغسطس 1999، ودُفن فيها."
+    ],
+    "distinction": [
+      "الريادة: من مؤسّسي الشعر الحرّ.",
+      "القناع: شخصيات التراث أقنعةً للشاعر.",
+      "الغربة: شاعر المنافي."
+    ]
+  },
+  "works": [
+    {
+      "title": "ملائكة وشياطين",
+      "year": 1950,
+      "kind": "ديوان"
+    },
+    {
+      "title": "أباريق مهشّمة",
+      "year": 1954,
+      "kind": "ديوان"
+    },
+    {
+      "title": "الذي يأتي ولا يأتي",
+      "year": 1966,
+      "kind": "ديوان",
+      "note": "بقناع عمر الخيّام"
+    },
+    {
+      "title": "كتاب البحر",
+      "year": 1973,
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "from": 1926,
+      "to": 1955,
+      "note": "مولده ودراسته"
+    },
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1959,
+      "to": 1964,
+      "note": "الغربة"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "from": 1964,
+      "to": 1970
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1980,
+      "to": 1990,
+      "note": "مستشاراً ثقافياً"
+    },
+    {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "from": 1999,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-sayyab",
+      "type": "rival",
+      "note": "تزامل البياتي والسيّاب في دار المعلمين العالية ثم تنافسا على ريادة الشعر الحرّ.",
+      "source": {
+        "name": "Wikipedia — Abd al-Wahhab al-Bayati",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Wahhab_al-Bayati"
+      }
+    },
+    {
+      "to": "omar-khayyam",
+      "type": "wrote-about",
+      "note": "اتخذ البياتي الخيّام قناعاً في ديوانه «الذي يأتي ولا يأتي» (1966).",
+      "source": {
+        "name": "Wikipedia — Abd al-Wahhab al-Bayati",
+        "url": "https://en.wikipedia.org/wiki/Abd_al-Wahhab_al-Bayati"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wikipedia — Abd al-Wahhab al-Bayati",
+      "url": "https://en.wikipedia.org/wiki/Abd_al-Wahhab_al-Bayati"
+    }
+  ]
+}

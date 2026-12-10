@@ -1,0 +1,125 @@
+{
+  "slug": "donatello",
+  "name": "دوناتيلو",
+  "fullName": "دوناتو دي نيكولو دي بيتّو باردي",
+  "nameLatin": "Donatello",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "نحّات"
+  ],
+  "country": "IT",
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1386,
+    "approx": true,
+    "label": "نحو 1386",
+    "place": {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26
+    }
+  },
+  "died": {
+    "year": 1466,
+    "date": "1466-12-13",
+    "place": {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26
+    }
+  },
+  "summary": "نحّات فلورنسي، أعظم نحّاتي النهضة المبكرة، أحيا النحت الحرّ القائم بذاته كما عند القدماء.",
+  "bio": {
+    "early": [
+      "وُلد في فلورنسا لأسرة عامل صوف، وتعلّم في ورشة الصائغ غيبرتي."
+    ],
+    "life": [
+      "رحل إلى روما مع صديقه المعماري برونليسكي يدرسان الآثار القديمة.",
+      "نحت «داود» البرونزي (نحو 1440) أول تمثال حرّ عارٍ منذ العصر القديم، ثم تمثال الفارس «غاتاميلاتا» في بادوفا (1453) أول تمثال فارس برونزي كبير منذ الرومان."
+    ],
+    "death": [
+      "توفي في فلورنسا في 13 ديسمبر 1466، ودُفن قرب راعيه كوزيمو دي ميديتشي."
+    ],
+    "distinction": [
+      "الواقعية: الإنسان بتعبيره الحيّ.",
+      "البرونز: إحياء التقنيات القديمة.",
+      "المنظور: النحت البارز المسطّح."
+    ]
+  },
+  "works": [
+    {
+      "title": "داود البرونزي",
+      "year": 1440,
+      "kind": "منحوتة"
+    },
+    {
+      "title": "غاتاميلاتا",
+      "year": 1453,
+      "kind": "تمثال فارس"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1386,
+      "to": 1466,
+      "note": "حياته ووفاته"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1402,
+      "note": "دراسة الآثار"
+    },
+    {
+      "name": "بادوفا",
+      "country": "IT",
+      "lat": 45.41,
+      "lon": 11.88,
+      "from": 1443,
+      "to": 1453,
+      "note": "«غاتاميلاتا»"
+    }
+  ],
+  "relations": [
+    {
+      "to": "michelangelo",
+      "type": "influenced",
+      "note": "تأثّر ميكيلانجلو بدوناتيلو، وتعلّم على بيرتولدو تلميذ دوناتيلو.",
+      "source": {
+        "name": "Wikipedia — Donatello",
+        "url": "https://en.wikipedia.org/wiki/Donatello"
+      }
+    },
+    {
+      "to": "verrocchio",
+      "type": "influenced",
+      "note": "سار فيروكيو على نهج دوناتيلو، فنحت «داود» بعده.",
+      "source": {
+        "name": "Wikipedia — Donatello",
+        "url": "https://en.wikipedia.org/wiki/Donatello"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Donatello"
+    },
+    {
+      "name": "Wikipedia — Donatello",
+      "url": "https://en.wikipedia.org/wiki/Donatello"
+    }
+  ]
+}

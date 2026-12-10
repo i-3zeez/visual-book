@@ -86,6 +86,7 @@
     }
   ],
   "relations": [
+    {"to": "dore", "type": "inspired", "note": "رسم دوريه «حكايات لافونتين» (1867).", "source": {"name": "Wikipedia — Gustave Doré", "url": "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"}},
     {
       "to": "moliere",
       "type": "friend",

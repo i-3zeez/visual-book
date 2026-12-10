@@ -1,0 +1,124 @@
+{
+  "slug": "franck",
+  "name": "سيزار فرانك",
+  "fullName": "سيزار أوغست جان غيوم هوبير فرانك",
+  "nameLatin": "César Franck",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف أرغن"
+  ],
+  "country": "FR",
+  "countries": [
+    "BE"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1822,
+    "date": "1822-12-10",
+    "place": {
+      "name": "لييج",
+      "country": "BE",
+      "lat": 50.63,
+      "lon": 5.57
+    }
+  },
+  "died": {
+    "year": 1890,
+    "date": "1890-11-08",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "مؤلّف وعازف أرغن فرنسي بلجيكي المولد، صاحب السيمفونية في ري الصغير وسوناتا الكمان.",
+  "bio": {
+    "early": [
+      "وُلد في لييج، وقدّمه أبوه عازف بيانو صغيراً، ثم درس في معهد باريس."
+    ],
+    "life": [
+      "صار عازف أرغن في باريس سنين طويلة، واشتهر بارتجالاته، ثم أستاذاً للأرغن في المعهد (1872).",
+      "كتب روائعه بعد الستين: «سوناتا الكمان» (1886) هدية زواج لإيزاي، والسيمفونية في ري الصغير (1888)."
+    ],
+    "death": [
+      "توفي في باريس في 8 نوفمبر 1890 بعد حادث عربة."
+    ],
+    "distinction": [
+      "الأرغن: ارتجال مهيب.",
+      "الشكل الدائري: لحن يعود في كل الحركات.",
+      "التلاميذ: «زمرة فرانك»."
+    ]
+  },
+  "works": [
+    {
+      "title": "سوناتا الكمان والبيانو",
+      "year": 1886,
+      "kind": "موسيقى حجرة"
+    },
+    {
+      "title": "السيمفونية في ري الصغير",
+      "year": 1888,
+      "kind": "سيمفونية"
+    },
+    {
+      "title": "ثلاثة كورالات للأرغن",
+      "year": 1890,
+      "kind": "أرغن"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لييج",
+      "country": "BE",
+      "lat": 50.63,
+      "lon": 5.57,
+      "from": 1822,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1835,
+      "to": 1890,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ysaye",
+      "type": "inspired",
+      "note": "أهدى فرانك سوناتا الكمان إلى إيزاي هدية زواجه (1886) فعزفها في حفل الزفاف.",
+      "source": {
+        "name": "Wikipedia — Violin Sonata (Franck)",
+        "url": "https://en.wikipedia.org/wiki/Violin_Sonata_(Franck)"
+      }
+    },
+    {
+      "to": "liszt",
+      "type": "met",
+      "note": "استمع ليست إلى فرانك يرتجل على الأرغن (1866) فقارنه بباخ.",
+      "source": {
+        "name": "Wikipedia — César Franck",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Franck"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — César Franck"
+    },
+    {
+      "name": "Wikipedia — César Franck",
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Franck"
+    }
+  ]
+}

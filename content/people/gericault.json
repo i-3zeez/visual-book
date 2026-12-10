@@ -1,0 +1,142 @@
+{
+  "slug": "gericault",
+  "name": "تيودور جيريكو",
+  "fullName": "جان-لوي أندريه تيودور جيريكو",
+  "nameLatin": "Théodore Géricault",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT",
+    "GB"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1791,
+    "date": "1791-09-26",
+    "place": {
+      "name": "روان",
+      "country": "FR",
+      "lat": 49.44,
+      "lon": 1.1
+    }
+  },
+  "died": {
+    "year": 1824,
+    "date": "1824-01-26",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام فرنسي، رائد الرومانسية، صاحب «طوف ميدوسا».",
+  "bio": {
+    "early": [
+      "وُلد في روان لأسرة ثرية، وأحبّ الخيل منذ صغره، وتعلّم في باريس على غيران."
+    ],
+    "life": [
+      "رسم «ضابط الفرسان» (1812) فلفت الأنظار، ثم سافر إلى إيطاليا فبهره ميكيلانجلو.",
+      "رسم «طوف ميدوسا» (1819) عن ناجين من غرق سفينة حقيقي بعد دراسة طويلة، فصارت بيان الرومانسية، وعرضها في لندن."
+    ],
+    "death": [
+      "سقط عن فرسه مرات فمرض، وتوفي في باريس في 26 يناير 1824 في الثانية والثلاثين."
+    ],
+    "distinction": [
+      "الدراما: لحظة المأساة.",
+      "الخيل: أعظم رسّاميها.",
+      "الأثر: فتح الطريق لدولاكروا."
+    ]
+  },
+  "works": [
+    {
+      "title": "ضابط الفرسان",
+      "year": 1812,
+      "kind": "لوحة"
+    },
+    {
+      "title": "طوف ميدوسا",
+      "year": 1819,
+      "kind": "لوحة"
+    },
+    {
+      "title": "سباق إبسوم",
+      "year": 1821,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "روان",
+      "country": "FR",
+      "lat": 49.44,
+      "lon": 1.1,
+      "from": 1791,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1796,
+      "to": 1824,
+      "note": "حياته ووفاته"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1816,
+      "to": 1817,
+      "note": "رحلة إيطاليا"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1820,
+      "to": 1821,
+      "note": "عرض «الطوف»"
+    }
+  ],
+  "relations": [
+    {
+      "to": "delacroix",
+      "type": "friend",
+      "note": "وقف دولاكروا الشاب نموذجاً لأحد الغرقى في «طوف ميدوسا»، وتأثّر بصديقه جيريكو.",
+      "source": {
+        "name": "Wikipedia — Théodore Géricault",
+        "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+      }
+    },
+    {
+      "to": "michelangelo",
+      "type": "wrote-about",
+      "note": "درس جيريكو أعمال ميكيلانجلو في روما فظهرت قوّتها في أجساده.",
+      "source": {
+        "name": "Wikipedia — Théodore Géricault",
+        "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Théodore Géricault"
+    },
+    {
+      "name": "Wikipedia — Théodore Géricault",
+      "url": "https://en.wikipedia.org/wiki/Th%C3%A9odore_G%C3%A9ricault"
+    }
+  ]
+}

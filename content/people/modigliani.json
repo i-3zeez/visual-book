@@ -1,0 +1,130 @@
+{
+  "slug": "modigliani",
+  "name": "أميديو موديلياني",
+  "fullName": "أميديو كليمنتي موديلياني",
+  "nameLatin": "Amedeo Modigliani",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام",
+    "نحّات"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1884,
+    "date": "1884-07-12",
+    "place": {
+      "name": "ليفورنو",
+      "country": "IT",
+      "lat": 43.55,
+      "lon": 10.31
+    }
+  },
+  "died": {
+    "year": 1920,
+    "date": "1920-01-24",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام ونحّات إيطالي عاش في باريس، صاحب الوجوه الطويلة والأعناق الممدودة.",
+  "bio": {
+    "early": [
+      "وُلد في ليفورنو لأسرة يهودية متعلّمة، وأصيب صغيراً بأمراض صدرية، ودرس الرسم في فلورنسا والبندقية."
+    ],
+    "life": [
+      "انتقل إلى باريس (1906) فعاش في مونمارتر ثم مونبارناس بين بيكاسو وسوتين وبرانكوشي.",
+      "نحت رؤوساً حجرية طويلة متأثّراً بالفن الأفريقي، ثم عاد إلى الرسم فرسم صوراً شخصية لأصدقائه بخطوط أنيقة، ورسم آنا أخماتوفا (1911)."
+    ],
+    "death": [
+      "توفي في باريس في 24 يناير 1920 بالسل في الخامسة والثلاثين، فقيراً، ثم ارتفعت أسعار لوحاته."
+    ],
+    "distinction": [
+      "الأسلوب: وجوه ممدودة وعيون لوزية.",
+      "النحت: أثر الفن الأفريقي.",
+      "مونبارناس: رمز الفنان البوهيمي."
+    ]
+  },
+  "works": [
+    {
+      "title": "صورة جان إيبوتيرن",
+      "year": 1918,
+      "kind": "لوحة"
+    },
+    {
+      "title": "رأس امرأة",
+      "year": 1912,
+      "kind": "منحوتة"
+    },
+    {
+      "title": "صورة سوتين",
+      "year": 1916,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ليفورنو",
+      "country": "IT",
+      "lat": 43.55,
+      "lon": 10.31,
+      "from": 1884,
+      "note": "مولده"
+    },
+    {
+      "name": "البندقية",
+      "country": "IT",
+      "lat": 45.44,
+      "lon": 12.32,
+      "from": 1903,
+      "to": 1905,
+      "note": "الدراسة"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1906,
+      "to": 1920,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "akhmatova",
+      "type": "friend",
+      "note": "التقى موديلياني آنا أخماتوفا في باريس (1910–1911) فرسمها في رسوم عديدة.",
+      "source": {
+        "name": "Wikipedia — Amedeo Modigliani",
+        "url": "https://en.wikipedia.org/wiki/Amedeo_Modigliani"
+      }
+    },
+    {
+      "to": "picasso",
+      "type": "friend",
+      "note": "عاش موديلياني بين رسّامي مونمارتر ومونبارناس وعرف بيكاسو.",
+      "source": {
+        "name": "Wikipedia — Amedeo Modigliani",
+        "url": "https://en.wikipedia.org/wiki/Amedeo_Modigliani"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Amedeo Modigliani"
+    },
+    {
+      "name": "Wikipedia — Amedeo Modigliani",
+      "url": "https://en.wikipedia.org/wiki/Amedeo_Modigliani"
+    }
+  ]
+}

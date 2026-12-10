@@ -121,6 +121,7 @@
     }
   ],
   "relations": [
+    {"to": "dore", "type": "inspired", "note": "رسم غوستاف دوريه «دون كيخوته» في نحو 370 حفرية (1863).", "source": {"name": "Wikipedia — Gustave Doré", "url": "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"}},
     {
       "to": "dostoevsky",
       "type": "influenced",

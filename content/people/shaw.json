@@ -1,0 +1,147 @@
+{
+  "slug": "shaw",
+  "name": "جورج برنارد شو",
+  "fullName": "جورج برنارد شو",
+  "nameLatin": "George Bernard Shaw",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "مسرحي",
+    "ناقد"
+  ],
+  "country": "IE",
+  "countries": [
+    "GB"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1856,
+    "date": "1856-07-26",
+    "place": {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26
+    }
+  },
+  "died": {
+    "year": 1950,
+    "date": "1950-11-02",
+    "place": {
+      "name": "أيوت سانت لورنس",
+      "country": "GB",
+      "lat": 51.83,
+      "lon": -0.26
+    }
+  },
+  "summary": "مسرحي أيرلندي ساخر، صاحب «بيغماليون»، ونال نوبل للآداب 1925.",
+  "bio": {
+    "early": [
+      "وُلد في دبلن لأسرة متواضعة، وترك المدرسة في الخامسة عشرة، ثم لحق بأمه المغنّية إلى لندن (1876)."
+    ],
+    "life": [
+      "عمل ناقداً موسيقياً ومسرحياً ودافع عن فاغنر وإبسن، ثم كتب مسرحيات ساخرة ذكية منها «الإنسان والسوبرمان» و«الرائد باربرا» و«بيغماليون» (1913) التي صارت «سيدتي الجميلة».",
+      "نال نوبل (1925)، وجلس لرودان فنحت له تمثالاً نصفياً (1906)."
+    ],
+    "death": [
+      "توفي في بيته في أيوت سانت لورنس في 2 نوفمبر 1950 في الرابعة والتسعين."
+    ],
+    "distinction": [
+      "السخرية: نقد المجتمع بالضحك.",
+      "الحوار: مسرح الأفكار.",
+      "النقد: مدافع عن فاغنر وإبسن."
+    ]
+  },
+  "works": [
+    {
+      "title": "الإنسان والسوبرمان",
+      "titleOriginal": "Man and Superman",
+      "year": 1903,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "الرائد باربرا",
+      "titleOriginal": "Major Barbara",
+      "year": 1905,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "بيغماليون",
+      "titleOriginal": "Pygmalion",
+      "year": 1913,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "جوهر الإبسنية",
+      "year": 1891,
+      "kind": "نقد"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26,
+      "from": 1856,
+      "note": "مولده"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1876,
+      "to": 1943,
+      "note": "النقد والمسرح"
+    },
+    {
+      "name": "أيوت سانت لورنس",
+      "country": "GB",
+      "lat": 51.83,
+      "lon": -0.26,
+      "from": 1906,
+      "to": 1950,
+      "note": "بيته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibsen",
+      "type": "wrote-about",
+      "note": "كتب شو «جوهر الإبسنية» (1891) دفاعاً عن مسرح إبسن.",
+      "source": {
+        "name": "Wikipedia — The Quintessence of Ibsenism",
+        "url": "https://en.wikipedia.org/wiki/The_Quintessence_of_Ibsenism"
+      }
+    },
+    {
+      "to": "wagner",
+      "type": "wrote-about",
+      "note": "كتب شو «الفاغنري الكامل» (1898) في شرح «خاتم النيبلونغ».",
+      "source": {
+        "name": "Wikipedia — The Perfect Wagnerite",
+        "url": "https://en.wikipedia.org/wiki/The_Perfect_Wagnerite"
+      }
+    },
+    {
+      "to": "rodin",
+      "type": "met",
+      "note": "جلس شو لرودان في مودون سنة 1906 فنحت له تمثالاً نصفياً.",
+      "source": {
+        "name": "Wikipedia — George Bernard Shaw",
+        "url": "https://en.wikipedia.org/wiki/George_Bernard_Shaw"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — George Bernard Shaw"
+    },
+    {
+      "name": "Wikipedia — George Bernard Shaw",
+      "url": "https://en.wikipedia.org/wiki/George_Bernard_Shaw"
+    }
+  ]
+}

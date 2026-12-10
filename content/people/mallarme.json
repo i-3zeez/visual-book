@@ -1,0 +1,120 @@
+{
+  "slug": "mallarme",
+  "name": "ستيفان مالارميه",
+  "fullName": "ستيفان مالارميه",
+  "nameLatin": "Stéphane Mallarmé",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "FR",
+  "era": "الرمزية",
+  "born": {
+    "year": 1842,
+    "date": "1842-03-18",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1898,
+    "date": "1898-09-09",
+    "place": {
+      "name": "فالفان",
+      "country": "FR",
+      "lat": 48.42,
+      "lon": 2.73
+    }
+  },
+  "summary": "شاعر فرنسي، أستاذ الرمزية، صاحب «بعد ظهيرة إله الغابات» التي ألهمت دبوسي.",
+  "bio": {
+    "early": [
+      "وُلد في باريس، وفقد أمه وأخته صغيراً، وتعلّم الإنجليزية ليقرأ إدغار آلان بو."
+    ],
+    "life": [
+      "عمل مدرّساً للإنجليزية في الثانويات حياته كلها، وترجم قصائد بو إلى الفرنسية.",
+      "كتب «بعد ظهيرة إله الغابات» (1876)، وكانت أمسيات الثلاثاء في بيته ملتقى الشعراء والرسّامين، ونشر «رمية نرد لن تلغي المصادفة» (1897) بتوزيع جديد للكلمات على الصفحة."
+    ],
+    "death": [
+      "توفي في بيته الريفي في فالفان في 9 سبتمبر 1898."
+    ],
+    "distinction": [
+      "الرمزية: الإيحاء لا التسمية.",
+      "اللغة: شعر كالموسيقى.",
+      "الصالون: «ثلاثاءات» مالارميه."
+    ]
+  },
+  "works": [
+    {
+      "title": "بعد ظهيرة إله الغابات",
+      "titleOriginal": "L'Après-midi d'un faune",
+      "year": 1876,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "قصائد إدغار بو (ترجمة)",
+      "year": 1888,
+      "kind": "ترجمة"
+    },
+    {
+      "title": "رمية نرد",
+      "titleOriginal": "Un coup de dés",
+      "year": 1897,
+      "kind": "قصيدة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1842,
+      "to": 1898,
+      "note": "مولده وصالونه"
+    },
+    {
+      "name": "فالفان",
+      "country": "FR",
+      "lat": 48.42,
+      "lon": 2.73,
+      "from": 1874,
+      "to": 1898,
+      "note": "بيته الريفي ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "inspired",
+      "note": "ألّف دبوسي «مقدمة لبعد ظهيرة إله الغابات» (1894) عن قصيدة مالارميه.",
+      "source": {
+        "name": "Wikipedia — Prélude à l'après-midi d'un faune",
+        "url": "https://en.wikipedia.org/wiki/Pr%C3%A9lude_%C3%A0_l'apr%C3%A8s-midi_d'un_faune"
+      }
+    },
+    {
+      "to": "poe",
+      "type": "translated",
+      "note": "ترجم مالارميه قصائد إدغار آلان بو إلى الفرنسية.",
+      "source": {
+        "name": "Wikipedia — Stéphane Mallarmé",
+        "url": "https://en.wikipedia.org/wiki/St%C3%A9phane_Mallarm%C3%A9"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Stéphane Mallarmé"
+    },
+    {
+      "name": "Wikipedia — Stéphane Mallarmé",
+      "url": "https://en.wikipedia.org/wiki/St%C3%A9phane_Mallarm%C3%A9"
+    }
+  ]
+}

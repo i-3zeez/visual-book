@@ -1,0 +1,131 @@
+{
+  "slug": "vasari",
+  "name": "جورجو فازاري",
+  "fullName": "جورجو فازاري",
+  "nameLatin": "Giorgio Vasari",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام",
+    "معماري",
+    "مؤرّخ فن"
+  ],
+  "country": "IT",
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1511,
+    "date": "1511-07-30",
+    "place": {
+      "name": "أريتسو",
+      "country": "IT",
+      "lat": 43.46,
+      "lon": 11.88
+    }
+  },
+  "died": {
+    "year": 1574,
+    "date": "1574-06-27",
+    "place": {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26
+    }
+  },
+  "summary": "رسّام ومعماري إيطالي، صاحب «سِيَر أشهر الرسّامين والنحّاتين والمعماريين»، أبو تاريخ الفن.",
+  "bio": {
+    "early": [
+      "وُلد في أريتسو، وتعلّم في فلورنسا برعاية آل ميديتشي، وعرف ميكيلانجلو شاباً."
+    ],
+    "life": [
+      "بنى في فلورنسا قصر «الأوفيزي» (1560) للدواوين الحكومية فصار من أشهر متاحف العالم، والممرّ المعلّق فوق نهر آرنو.",
+      "نشر «السِّيَر» (1550، ثم 1568) فأرّخ لفناني النهضة من جوتو إلى ميكيلانجلو، وصاغ فكرة «النهضة» (rinascita)."
+    ],
+    "death": [
+      "توفي في فلورنسا في 27 يونيو 1574."
+    ],
+    "distinction": [
+      "التأريخ: أول تاريخ للفن.",
+      "العمارة: الأوفيزي.",
+      "الاصطلاح: «النهضة»."
+    ]
+  },
+  "works": [
+    {
+      "title": "سِيَر أشهر الرسّامين والنحّاتين والمعماريين",
+      "titleOriginal": "Le Vite",
+      "year": 1550,
+      "kind": "تاريخ فن"
+    },
+    {
+      "title": "قصر الأوفيزي",
+      "year": 1560,
+      "kind": "عمارة"
+    },
+    {
+      "title": "ممرّ فازاري",
+      "year": 1565,
+      "kind": "عمارة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أريتسو",
+      "country": "IT",
+      "lat": 43.46,
+      "lon": 11.88,
+      "from": 1511,
+      "note": "مولده"
+    },
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1524,
+      "to": 1574,
+      "note": "العمل ووفاته"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1531,
+      "to": 1553
+    }
+  ],
+  "relations": [
+    {
+      "to": "michelangelo",
+      "type": "wrote-about",
+      "note": "ختم فازاري «السِّيَر» بسيرة ميكيلانجلو صديقه، ورآه ذروة الفن.",
+      "source": {
+        "name": "Wikipedia — Giorgio Vasari",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+      }
+    },
+    {
+      "to": "da-vinci",
+      "type": "wrote-about",
+      "note": "كتب فازاري سيرة ليوناردو دا فينشي وهي من أقدم مصادرها.",
+      "source": {
+        "name": "Wikipedia — Lives of the Most Excellent Painters, Sculptors, and Architects",
+        "url": "https://en.wikipedia.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Giorgio Vasari"
+    },
+    {
+      "name": "Wikipedia — Giorgio Vasari",
+      "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari"
+    }
+  ]
+}

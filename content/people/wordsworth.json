@@ -112,6 +112,7 @@
     }
   ],
   "relations": [
+    {"to": "tennyson", "type": "influenced", "note": "خلف تينيسون وردزورث شاعراً للبلاط (1850).", "source": {"name": "Wikipedia — Alfred, Lord Tennyson", "url": "https://en.wikipedia.org/wiki/Alfred,_Lord_Tennyson"}},
     {
       "to": "keats",
       "type": "met",

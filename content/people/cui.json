@@ -1,0 +1,125 @@
+{
+  "slug": "cui",
+  "name": "سيزار كوي",
+  "fullName": "سيزار أنتونوفيتش كوي",
+  "nameLatin": "César Cui",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "ناقد",
+    "مهندس عسكري"
+  ],
+  "country": "RU",
+  "countries": [
+    "LT"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1835,
+    "date": "1835-01-18",
+    "place": {
+      "name": "فيلنيوس",
+      "country": "LT",
+      "lat": 54.69,
+      "lon": 25.28
+    }
+  },
+  "died": {
+    "year": 1918,
+    "date": "1918-03-26",
+    "place": {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31
+    }
+  },
+  "summary": "مؤلّف وناقد روسي من «الخمسة الأقوياء»، وأستاذ في هندسة التحصينات.",
+  "bio": {
+    "early": [
+      "وُلد في فيلنيوس لأب فرنسي من جنود نابليون، ودرس الهندسة العسكرية في سانت بطرسبرغ."
+    ],
+    "life": [
+      "صار أستاذاً للتحصينات وجنرالاً، ودرّس القيصر نيقولا الثاني.",
+      "انضمّ إلى بالاكيرف وموسورغسكي وبورودين وريمسكي-كورساكوف في «الخمسة الأقوياء»، وكان ناقدهم المدافع عنهم، وأكمل أوبرا موسورغسكي «معرض سوروتشينتسي»."
+    ],
+    "death": [
+      "توفي في بتروغراد في 26 مارس 1918."
+    ],
+    "distinction": [
+      "النقد: لسان «الخمسة».",
+      "المهندس: جنرال وموسيقي.",
+      "الأغنية: مئات الأغاني."
+    ]
+  },
+  "works": [
+    {
+      "title": "أسير القوقاز",
+      "year": 1883,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "أورينتال",
+      "year": 1893,
+      "kind": "كمان وبيانو"
+    },
+    {
+      "title": "معرض سوروتشينتسي (إكمال)",
+      "year": 1917,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فيلنيوس",
+      "country": "LT",
+      "lat": 54.69,
+      "lon": 25.28,
+      "from": 1835,
+      "note": "مولده"
+    },
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1850,
+      "to": 1918,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "balakirev",
+      "type": "collaborated",
+      "note": "كان كوي من «الخمسة الأقوياء» بقيادة بالاكيرف.",
+      "source": {
+        "name": "Wikipedia — The Five (composers)",
+        "url": "https://en.wikipedia.org/wiki/The_Five_(composers)"
+      }
+    },
+    {
+      "to": "mussorgsky",
+      "type": "collaborated",
+      "note": "أكمل كوي أوبرا موسورغسكي «معرض سوروتشينتسي» (1917).",
+      "source": {
+        "name": "Wikipedia — César Cui",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Cui"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — César Cui"
+    },
+    {
+      "name": "Wikipedia — César Cui",
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Cui"
+    }
+  ]
+}

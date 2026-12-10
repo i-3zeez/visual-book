@@ -1,0 +1,137 @@
+{
+  "slug": "courbet",
+  "name": "غوستاف كوربيه",
+  "fullName": "جان ديزيريه غوستاف كوربيه",
+  "nameLatin": "Gustave Courbet",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "CH"
+  ],
+  "era": "الواقعية",
+  "schools": [
+    "realism"
+  ],
+  "born": {
+    "year": 1819,
+    "date": "1819-06-10",
+    "place": {
+      "name": "أورنان",
+      "country": "FR",
+      "lat": 47.1,
+      "lon": 6.14
+    }
+  },
+  "died": {
+    "year": 1877,
+    "date": "1877-12-31",
+    "place": {
+      "name": "لا تور دو بيلز",
+      "country": "CH",
+      "lat": 46.45,
+      "lon": 6.86
+    }
+  },
+  "summary": "رسّام فرنسي، رائد الواقعية، رسم الناس العاديين بحجم اللوحات التاريخية.",
+  "bio": {
+    "early": [
+      "وُلد في أورنان لأسرة مزارعين ميسورة، وجاء إلى باريس ليدرس القانون فتعلّم الرسم من متحف اللوفر."
+    ],
+    "life": [
+      "رسم «دفن في أورنان» (1850) بحجم ضخم لأهل قريته فأثار ضجّة، ثم «كاسرو الحجارة» و«المرسم» (1855) وأقام معرضه الخاص «الواقعية».",
+      "رسم مع مونيه في نورماندي (1865)، وشارك في كومونة باريس (1871) فسُجن، ثم فرّ إلى سويسرا."
+    ],
+    "death": [
+      "توفي في لا تور دو بيلز بسويسرا في 31 ديسمبر 1877."
+    ],
+    "distinction": [
+      "الواقعية: «ارسم ما تراه».",
+      "الحجم: العاديون أبطالاً.",
+      "الأثر: مهّد للانطباعيين."
+    ]
+  },
+  "works": [
+    {
+      "title": "دفن في أورنان",
+      "year": 1850,
+      "kind": "لوحة"
+    },
+    {
+      "title": "كاسرو الحجارة",
+      "year": 1849,
+      "kind": "لوحة"
+    },
+    {
+      "title": "المرسم",
+      "year": 1855,
+      "kind": "لوحة"
+    },
+    {
+      "title": "الموجة",
+      "year": 1870,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أورنان",
+      "country": "FR",
+      "lat": 47.1,
+      "lon": 6.14,
+      "from": 1819,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1839,
+      "to": 1873,
+      "note": "حياته الفنية"
+    },
+    {
+      "name": "لا تور دو بيلز",
+      "country": "CH",
+      "lat": 46.45,
+      "lon": 6.86,
+      "from": 1873,
+      "to": 1877,
+      "note": "المنفى ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "monet",
+      "type": "friend",
+      "note": "رسم كوربيه ومونيه معاً في تروفيل (1865)، وكان من شهود زواج مونيه.",
+      "source": {
+        "name": "Wikipedia — Gustave Courbet",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    },
+    {
+      "to": "whistler",
+      "type": "friend",
+      "note": "رسم كوربيه وويسلر معاً في تروفيل (1865).",
+      "source": {
+        "name": "Wikipedia — Gustave Courbet",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Gustave Courbet"
+    },
+    {
+      "name": "Wikipedia — Gustave Courbet",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Courbet"
+    }
+  ]
+}

@@ -163,6 +163,7 @@ ${[60,140,220,380,460,540].map((x,k) => `<path d="M${x},${560 + (k % 2) * 30} l-
 <path d="M220,640 L220,520 Q300,440 380,520 L380,640" fill="none" stroke="url(#gold)" stroke-width="6"/>
 ${[0,1,2].map((k) => `<path d="M${270 + k * 30},640 q-12,-40 0,-70 q12,30 0,70" fill="#e07030" opacity=".8"/>`).join("")}`, ground: "#0d0605" },
   "critique-of-pure-reason-1": { bg: ["#0e1626", "#1f2f4a", "#3a5078"], sun: "#d9c79a", motif: `<g fill="none" stroke="#d9c79a" stroke-width="2" opacity=".85"><circle cx="300" cy="420" r="120"/><path d="M180 420h240M300 300v240"/><path d="M215 335l170 170M385 335L215 505" opacity=".5"/></g><g fill="#efe3c0">${[[120,180],[470,150],[90,320],[520,330],[160,640],[460,620],[300,230]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3"/>`).join("")}</g>`, ground: "#0a101c" },
+  "psychopathology-everyday-life-1": { bg: ["#1d140c", "#3a2a1a", "#6b4f2e"], sun: "#e3c58c", motif: `<g fill="none" stroke="#e3c58c" stroke-width="2.2" opacity=".85"><path d="M300 250c-80 0-130 60-130 130 0 50 30 85 30 130h200c0-45 30-80 30-130 0-70-50-130-130-130z"/><path d="M250 560h100M260 590h80"/><path d="M240 360c30-30 90-30 120 0M250 420c25 20 75 20 100 0" opacity=".55"/></g><g fill="#f1dfb5" opacity=".7"><circle cx="150" cy="200" r="3"/><circle cx="460" cy="220" r="3"/><circle cx="420" cy="140" r="2"/></g>`, ground: "#120c07" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

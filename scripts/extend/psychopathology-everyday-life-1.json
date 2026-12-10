@@ -1,0 +1,77 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الشعار",
+    "kind": "night",
+    "mood": "رهبة",
+    "description": "ضباب ليلي وأطياف خافتة فوق مدينة قديمة.",
+    "prompt": "Night mist and faint shapes above an old town",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الطريق إلى الهرسك",
+    "kind": "mountain",
+    "mood": "تأمّل",
+    "description": "عربة تجرّها الخيل على طريق جبلي صخري في البلقان.",
+    "prompt": "A horse-drawn carriage on a rocky mountain road in the Balkans",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "اللوحات المنسيّة",
+    "kind": "palace",
+    "mood": "حيرة",
+    "description": "جدران كاتدرائية إيطالية مغطّاة بلوحات جدارية باهتة.",
+    "prompt": "The walls of an Italian cathedral covered with faded frescoes",
+    "moods": [
+     "perplexity"
+    ]
+   },
+   {
+    "title": "الدافع الخفيّ",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب طبيب في فيينا وأوراق ملاحظات تحت مصباح.",
+    "prompt": "A doctor's study in Vienna with notes under a lamp",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكرى الطفولة",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "مرج أخضر وطفلان صغيران في ضوء صيفي باهت.",
+    "prompt": "A green meadow with two small children in faded summer light",
+    "moods": [
+     "nostalgia"
+    ]
+   },
+   {
+    "title": "الذاكرة الساترة",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "ستارة نصف مسدلة على نافذة تطلّ على حديقة.",
+    "prompt": "A half-drawn curtain over a window looking onto a garden",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

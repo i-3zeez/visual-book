@@ -55,6 +55,7 @@ function pagePick(book: Book, id: string, page: Page, slot: MoodSlot): MoodPick 
     title: scene ?? page.chapter ?? book.title,
     from: slot === "poem" ? [book.title, page.chapter].filter(Boolean).join(" · ") : book.title,
     excerpt, verse,
+    source: { title: book.title, author: book.author, cover: { src: book.cover.src, alt: book.cover.alt, overlayTitle: book.cover.overlayTitle } },
   };
 }
 

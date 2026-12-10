@@ -157,6 +157,11 @@ ${[[90,140],[180,90],[300,160],[420,110],[520,180],[250,240],[470,260]].map(([x,
 <path d="M170,620 L170,470 Q300,330 430,470 L430,620 Z" fill="#3a1c16"/><path d="M230,470 Q300,380 370,470" fill="none" stroke="url(#gold)" stroke-width="5"/>
 <rect x="285" y="300" width="30" height="60" fill="#3a1c16"/><circle cx="300" cy="292" r="10" fill="url(#gold)"/>
 <path d="M240,560 L300,520 L360,560 L340,600 L260,600 Z" fill="none" stroke="url(#gold)" stroke-width="5"/>`, ground: "#140a08" },
+  "inferno-1": { bg: ["#0a0505", "#4a1a12", "#c0502a"], sun: "#f6d8a0", motif: `
+<path d="M0,900 L0,520 Q150,440 300,520 Q450,440 600,520 L600,900 Z" fill="#1a0a08"/>
+${[60,140,220,380,460,540].map((x,k) => `<path d="M${x},${560 + (k % 2) * 30} l-14,-120 l14,40 l14,-40 Z" fill="#2a120c"/>`).join("")}
+<path d="M220,640 L220,520 Q300,440 380,520 L380,640" fill="none" stroke="url(#gold)" stroke-width="6"/>
+${[0,1,2].map((k) => `<path d="M${270 + k * 30},640 q-12,-40 0,-70 q12,30 0,70" fill="#e07030" opacity=".8"/>`).join("")}`, ground: "#0d0605" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

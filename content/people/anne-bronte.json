@@ -1,0 +1,130 @@
+{
+  "slug": "anne-bronte",
+  "name": "آن برونتي",
+  "gender": "female",
+  "fullName": "آن برونتي",
+  "nameLatin": "Anne Brontë",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "روائية",
+    "شاعرة"
+  ],
+  "country": "GB",
+  "era": "العصر الفيكتوري",
+  "born": {
+    "year": 1820,
+    "date": "1820-01-17",
+    "place": {
+      "name": "ثورنتون",
+      "country": "GB",
+      "lat": 53.79,
+      "lon": -1.85
+    }
+  },
+  "died": {
+    "year": 1849,
+    "date": "1849-05-28",
+    "place": {
+      "name": "سكاربرة",
+      "country": "GB",
+      "lat": 54.28,
+      "lon": -0.4
+    }
+  },
+  "summary": "روائية وشاعرة إنجليزية، صغرى الأخوات برونتي، صاحبة «أغنيس غراي» و«نزيلة قصر وايلدفيل».",
+  "bio": {
+    "early": [
+      "وُلدت في ثورنتون ونشأت في بيت القسيس في هاورث، وفقدت أمها رضيعة، فكبرت مع أخواتها يكتبن الحكايات."
+    ],
+    "life": [
+      "عملت مربّية في بيوت الأثرياء سنوات، فاستمدّت منها روايتها الأولى «أغنيس غراي» (1847).",
+      "نشرت مع أختيها ديوان شعر مشتركاً (1846) بأسماء مستعارة، ثم «نزيلة قصر وايلدفيل» (1848) عن امرأة تهرب من زوج قاسٍ، فكانت من أجرأ روايات عصرها."
+    ],
+    "death": [
+      "أصيبت بالسل، وتوفيت في سكاربرة على البحر في 28 مايو 1849 في التاسعة والعشرين."
+    ],
+    "distinction": [
+      "الواقعية: أصدق الأخوات تصويراً للحياة.",
+      "الجرأة: صوت مبكر لحقوق المرأة.",
+      "الشعر: قصائد تأمّلية صافية."
+    ]
+  },
+  "works": [
+    {
+      "title": "قصائد كورير وإليس وأكتون بيل",
+      "year": 1846,
+      "kind": "ديوان مشترك"
+    },
+    {
+      "title": "أغنيس غراي",
+      "titleOriginal": "Agnes Grey",
+      "year": 1847,
+      "kind": "رواية"
+    },
+    {
+      "title": "نزيلة قصر وايلدفيل",
+      "titleOriginal": "The Tenant of Wildfell Hall",
+      "year": 1848,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ثورنتون",
+      "country": "GB",
+      "lat": 53.79,
+      "lon": -1.85,
+      "from": 1820,
+      "note": "مولدها"
+    },
+    {
+      "name": "هاورث",
+      "country": "GB",
+      "lat": 53.83,
+      "lon": -1.96,
+      "from": 1820,
+      "to": 1849,
+      "note": "نشأتها"
+    },
+    {
+      "name": "سكاربرة",
+      "country": "GB",
+      "lat": 54.28,
+      "lon": -0.4,
+      "from": 1849,
+      "note": "وفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "charlotte-bronte",
+      "type": "family",
+      "note": "أختها الكبرى.",
+      "source": {
+        "name": "Wikipedia — Anne Brontë",
+        "url": "https://en.wikipedia.org/wiki/Anne_Bront%C3%AB"
+      }
+    },
+    {
+      "to": "emily-bronte",
+      "type": "family",
+      "note": "أختها وأقرب الأخوات إليها.",
+      "source": {
+        "name": "Wikipedia — Anne Brontë",
+        "url": "https://en.wikipedia.org/wiki/Anne_Bront%C3%AB"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Anne Brontë"
+    },
+    {
+      "name": "Wikipedia — Anne Brontë",
+      "url": "https://en.wikipedia.org/wiki/Anne_Bront%C3%AB"
+    }
+  ]
+}

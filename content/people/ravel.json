@@ -95,6 +95,7 @@
     }
   ],
   "relations": [
+    {"to": "vaughan-williams", "type": "taught", "note": "درس فون ويليامز التوزيع على رافيل في باريس ثلاثة أشهر (1908).", "source": {"name": "Wikipedia — Ralph Vaughan Williams", "url": "https://en.wikipedia.org/wiki/Ralph_Vaughan_Williams"}},
     {
       "to": "debussy",
       "type": "rival",

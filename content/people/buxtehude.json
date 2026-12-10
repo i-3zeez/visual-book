@@ -1,0 +1,124 @@
+{
+  "slug": "buxtehude",
+  "name": "ديتريش بوكستهوده",
+  "fullName": "ديتريش بوكستهوده",
+  "nameLatin": "Dieterich Buxtehude",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف أرغن"
+  ],
+  "country": "DK",
+  "countries": [
+    "DE"
+  ],
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1637,
+    "approx": true,
+    "label": "نحو 1637",
+    "place": {
+      "name": "هلسنغبورغ",
+      "country": "SE",
+      "lat": 56.05,
+      "lon": 12.69
+    }
+  },
+  "died": {
+    "year": 1707,
+    "date": "1707-05-09",
+    "place": {
+      "name": "لوبيك",
+      "country": "DE",
+      "lat": 53.87,
+      "lon": 10.69
+    }
+  },
+  "summary": "مؤلّف وعازف أرغن دنماركي-ألماني، أعظم عازفي الأرغن في شمال أوروبا قبل باخ.",
+  "bio": {
+    "early": [
+      "وُلد على الأرجح في هلسنغبورغ (وكانت دنماركية) لأب عازف أرغن، فتعلّم منه."
+    ],
+    "life": [
+      "عُيّن عازفاً للأرغن في كنيسة القديسة مريم بلوبيك (1668) وبقي فيها حتى وفاته.",
+      "أقام «الأمسيات الموسيقية» في لوبيك، فكانت من أوائل الحفلات العامة في ألمانيا.",
+      "قصده الشاب هاندل (1703)، ومشى إليه باخ نحو أربعمئة كيلومتر من أرنشتات (1705) ليسمعه ويتعلّم منه."
+    ],
+    "death": [
+      "توفي في لوبيك في 9 مايو 1707."
+    ],
+    "distinction": [
+      "الأرغن: أعمال جريئة مرتجلة الروح.",
+      "الحفلات: «الأمسيات الموسيقية».",
+      "الأثر: أستاذ باخ الروحي."
+    ]
+  },
+  "works": [
+    {
+      "title": "توكاتا وفوغ للأرغن",
+      "kind": "أرغن"
+    },
+    {
+      "title": "سوناتات الكمان والفيولا دا غامبا",
+      "year": 1694,
+      "kind": "موسيقى حجرة"
+    },
+    {
+      "title": "باساكاليا ري الصغير",
+      "kind": "أرغن"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "هلسنغبورغ",
+      "country": "SE",
+      "lat": 56.05,
+      "lon": 12.69,
+      "from": 1637,
+      "note": "مولده"
+    },
+    {
+      "name": "لوبيك",
+      "country": "DE",
+      "lat": 53.87,
+      "lon": 10.69,
+      "from": 1668,
+      "to": 1707,
+      "note": "عمله ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "bach",
+      "type": "influenced",
+      "note": "مشى باخ من أرنشتات إلى لوبيك سنة 1705 ليسمع بوكستهوده، وأقام عنده أشهراً.",
+      "source": {
+        "name": "Wikipedia — Dieterich Buxtehude",
+        "url": "https://en.wikipedia.org/wiki/Dieterich_Buxtehude"
+      }
+    },
+    {
+      "to": "handel",
+      "type": "met",
+      "note": "زار هاندل الشاب بوكستهوده في لوبيك سنة 1703.",
+      "source": {
+        "name": "Wikipedia — Dieterich Buxtehude",
+        "url": "https://en.wikipedia.org/wiki/Dieterich_Buxtehude"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Dieterich Buxtehude"
+    },
+    {
+      "name": "Wikipedia — Dieterich Buxtehude",
+      "url": "https://en.wikipedia.org/wiki/Dieterich_Buxtehude"
+    }
+  ]
+}

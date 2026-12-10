@@ -1,0 +1,136 @@
+{
+  "slug": "hume",
+  "name": "ديفيد هيوم",
+  "fullName": "ديفيد هيوم",
+  "nameLatin": "David Hume",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف",
+    "مؤرّخ",
+    "اقتصادي"
+  ],
+  "country": "GB",
+  "countries": [
+    "FR"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1711,
+    "date": "1711-05-07",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "died": {
+    "year": 1776,
+    "date": "1776-08-25",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "summary": "فيلسوف ومؤرّخ اسكتلندي، من أعلام التجريبية، صاحب «رسالة في الطبيعة البشرية».",
+  "bio": {
+    "early": [
+      "وُلد في إدنبرة، ودخل جامعتها في الحادية عشرة أو الثانية عشرة، وترك دراسة القانون للفلسفة."
+    ],
+    "life": [
+      "أقام في لا فليش بفرنسا (1734–1737) فكتب «رسالة في الطبيعة البشرية» (1739–1740) فلم تلقَ رواجاً، ثم أعاد صياغتها في «مبحث في الفهم البشري» (1748).",
+      "عمل أمين مكتبة المحامين في إدنبرة، فكتب «تاريخ إنجلترا» في ستة مجلدات فاشتهر به مؤرّخاً.",
+      "عمل سكرتيراً للسفارة البريطانية في باريس (1763–1765) فكان نجم صالوناتها."
+    ],
+    "death": [
+      "توفي في إدنبرة في 25 أغسطس 1776، وكتب صديقه آدم سميث رسالة في سيرته وخُلقه."
+    ],
+    "distinction": [
+      "المعرفة: التجربة والعادة أصل أفكارنا.",
+      "السببية: نقده هزّ الفلسفة.",
+      "التاريخ: «تاريخ إنجلترا»."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسالة في الطبيعة البشرية",
+      "titleOriginal": "A Treatise of Human Nature",
+      "year": 1739,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "مبحث في الفهم البشري",
+      "titleOriginal": "An Enquiry Concerning Human Understanding",
+      "year": 1748,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "تاريخ إنجلترا",
+      "titleOriginal": "The History of England",
+      "year": 1754,
+      "kind": "تاريخ"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19,
+      "from": 1711,
+      "to": 1776,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "لا فليش",
+      "country": "FR",
+      "lat": 47.7,
+      "lon": -0.08,
+      "from": 1735,
+      "to": 1737,
+      "note": "كتابة «الرسالة»"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1763,
+      "to": 1765,
+      "note": "السفارة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "adam-smith",
+      "type": "friend",
+      "note": "كان هيوم أقرب أصدقاء آدم سميث، وكتب سميث بعد وفاته رسالة في رثائه.",
+      "source": {
+        "name": "Wikipedia — David Hume",
+        "url": "https://en.wikipedia.org/wiki/David_Hume"
+      }
+    },
+    {
+      "to": "kant",
+      "type": "influenced",
+      "note": "قال كانط إن هيوم «أيقظه من سباته الدوغمائي».",
+      "source": {
+        "name": "Wikipedia — David Hume",
+        "url": "https://en.wikipedia.org/wiki/David_Hume"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — David Hume"
+    },
+    {
+      "name": "Wikipedia — David Hume",
+      "url": "https://en.wikipedia.org/wiki/David_Hume"
+    }
+  ]
+}

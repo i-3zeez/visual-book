@@ -1,0 +1,158 @@
+{
+  "slug": "hobbes",
+  "name": "توماس هوبز",
+  "fullName": "توماس هوبز",
+  "nameLatin": "Thomas Hobbes",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "GB",
+  "countries": [
+    "FR"
+  ],
+  "era": "الثورة العلمية",
+  "born": {
+    "year": 1588,
+    "date": "1588-04-05",
+    "place": {
+      "name": "مالمزبري",
+      "country": "GB",
+      "lat": 51.58,
+      "lon": -2.1
+    }
+  },
+  "died": {
+    "year": 1679,
+    "date": "1679-12-04",
+    "place": {
+      "name": "هاردويك",
+      "country": "GB",
+      "lat": 53.17,
+      "lon": -1.31
+    }
+  },
+  "summary": "فيلسوف إنجليزي، صاحب «اللفياثان» ونظرية العقد الاجتماعي، يُعدّ من مؤسّسي الفلسفة السياسية الحديثة.",
+  "bio": {
+    "early": [
+      "وُلد في مالمزبري، ويُروى أن أمه وضعته مبكراً خوفاً من خبر الأسطول الإسباني، فقال: «وَلدت أمي توأمين: أنا والخوف». درس في أكسفورد."
+    ],
+    "life": [
+      "عمل مربّياً لأسرة كافنديش طوال حياته، وكتب في شبابه بإملاء فرانسيس بيكون.",
+      "زار غاليليو في فلورنسا (1636)، وكتب اعتراضات على «تأمّلات» ديكارت (1641).",
+      "لجأ إلى باريس في الحرب الأهلية (1640–1651)، ونشر «اللفياثان» (1651): الناس في حالة الطبيعة في «حرب الكل على الكل»، فيعقدون عقداً يمنح السلطة لحاكم قوي يحفظ الأمن."
+    ],
+    "death": [
+      "توفي في هاردويك في 4 ديسمبر 1679 في الحادية والتسعين."
+    ],
+    "distinction": [
+      "العقد الاجتماعي: أصل الدولة في اتفاق الناس.",
+      "المنهج: السياسة بمنطق الهندسة.",
+      "الأثر: من آباء الفكر السياسي الحديث."
+    ]
+  },
+  "works": [
+    {
+      "title": "في المواطن",
+      "titleOriginal": "De Cive",
+      "year": 1642,
+      "kind": "سياسة"
+    },
+    {
+      "title": "اللفياثان",
+      "titleOriginal": "Leviathan",
+      "year": 1651,
+      "kind": "فلسفة سياسية"
+    },
+    {
+      "title": "في الجسم",
+      "titleOriginal": "De Corpore",
+      "year": 1655,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "مالمزبري",
+      "country": "GB",
+      "lat": 51.58,
+      "lon": -2.1,
+      "from": 1588,
+      "note": "مولده"
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1603,
+      "to": 1608,
+      "note": "الدراسة"
+    },
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1636,
+      "note": "زيارة غاليليو"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1640,
+      "to": 1651,
+      "note": "المنفى"
+    },
+    {
+      "name": "هاردويك",
+      "country": "GB",
+      "lat": 53.17,
+      "lon": -1.31,
+      "from": 1679,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "galileo",
+      "type": "met",
+      "note": "زار هوبز غاليليو في فلورنسا سنة 1636 فأثّر فيه منهجه.",
+      "source": {
+        "name": "Wikipedia — Thomas Hobbes",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+      }
+    },
+    {
+      "to": "descartes",
+      "type": "rival",
+      "note": "كتب هوبز اعتراضات على «تأمّلات» ديكارت (1641) فردّ عليها ديكارت.",
+      "source": {
+        "name": "Wikipedia — Thomas Hobbes",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+      }
+    },
+    {
+      "to": "francis-bacon",
+      "type": "collaborated",
+      "note": "عمل هوبز في شبابه كاتباً لدى فرانسيس بيكون يدوّن إملاءه.",
+      "source": {
+        "name": "Wikipedia — Thomas Hobbes",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Thomas Hobbes"
+    },
+    {
+      "name": "Wikipedia — Thomas Hobbes",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Hobbes"
+    }
+  ]
+}

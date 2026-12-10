@@ -76,6 +76,7 @@
     }
   ],
   "relations": [
+    {"to": "cooper", "type": "wrote-about", "note": "كتب بلزاك مقالاً في الإعجاب برواية كوبر «الدليل» (1840).", "source": {"name": "Wikipedia — James Fenimore Cooper", "url": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper"}},
     {"to": "rodin", "type": "inspired", "note": "نحت رودان «نصب بلزاك» (1898) بعد سنين من دراسة صوره ورواياته.", "source": {"name": "Wikipedia — Monument to Balzac", "url": "https://en.wikipedia.org/wiki/Monument_to_Balzac"}}
   ],
   "journeys": [

@@ -1,0 +1,153 @@
+{
+  "slug": "tsvetaeva",
+  "name": "مارينا تسفيتاييفا",
+  "gender": "female",
+  "fullName": "مارينا إيفانوفنا تسفيتاييفا",
+  "nameLatin": "Marina Tsvetaeva",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعرة"
+  ],
+  "country": "RU",
+  "countries": [
+    "DE",
+    "CZ",
+    "FR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1892,
+    "date": "1892-10-08",
+    "place": {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62
+    }
+  },
+  "died": {
+    "year": 1941,
+    "date": "1941-08-31",
+    "place": {
+      "name": "يلابوغا",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 52.05
+    }
+  },
+  "summary": "شاعرة روسية، من أعظم أصوات الشعر الروسي في القرن العشرين.",
+  "bio": {
+    "early": [
+      "وُلدت في موسكو لأب أسّس متحف بوشكين للفنون الجميلة وأمّ عازفة بيانو، ونشرت ديوانها الأول «ألبوم المساء» وهي في الثامنة عشرة."
+    ],
+    "life": [
+      "عاشت سنوات الجوع بعد الثورة في موسكو، ثم هاجرت (1922) إلى برلين فبراغ فباريس، وعاشت في فقر.",
+      "تراسلت سنة 1926 مع ريلكه وباسترناك في مراسلة شعرية شهيرة، وكتبت «قصيدة الجبل» و«قصيدة النهاية» وبحثاً عن «بوشكيني»."
+    ],
+    "death": [
+      "عادت إلى موسكو سنة 1939، ثم أُجليت في الحرب إلى يلابوغا وماتت فيها وحيدة في 31 أغسطس 1941."
+    ],
+    "distinction": [
+      "الإيقاع: شعر متوتّر متقطّع.",
+      "الشغف: صوت عاطفي جارف.",
+      "المنفى: شاعرة الغربة الروسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "ألبوم المساء",
+      "year": 1910,
+      "kind": "ديوان"
+    },
+    {
+      "title": "قصيدة الجبل",
+      "year": 1924,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "قصيدة النهاية",
+      "year": 1924,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "بوشكيني",
+      "year": 1937,
+      "kind": "نثر"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1892,
+      "to": 1922,
+      "note": "مولدها"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1922
+    },
+    {
+      "name": "براغ",
+      "country": "CZ",
+      "lat": 50.08,
+      "lon": 14.44,
+      "from": 1922,
+      "to": 1925,
+      "note": "المنفى"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1925,
+      "to": 1939,
+      "note": "المنفى"
+    },
+    {
+      "name": "يلابوغا",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 52.05,
+      "from": 1941,
+      "note": "وفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rilke",
+      "type": "friend",
+      "note": "تراسلت مع ريلكه سنة 1926 في مراسلة شعرية شهيرة، ورثته بقصيدة «رسالة جديدة» بعد موته.",
+      "source": {
+        "name": "Wikipedia — Marina Tsvetaeva",
+        "url": "https://en.wikipedia.org/wiki/Marina_Tsvetaeva"
+      }
+    },
+    {
+      "to": "pushkin",
+      "type": "wrote-about",
+      "note": "كتبت «بوشكيني» (1937) عن حبّها لبوشكين منذ الطفولة.",
+      "source": {
+        "name": "Wikipedia — Marina Tsvetaeva",
+        "url": "https://en.wikipedia.org/wiki/Marina_Tsvetaeva"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Marina Tsvetaeva"
+    },
+    {
+      "name": "Wikipedia — Marina Tsvetaeva",
+      "url": "https://en.wikipedia.org/wiki/Marina_Tsvetaeva"
+    }
+  ]
+}

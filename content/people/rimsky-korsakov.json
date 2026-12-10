@@ -80,6 +80,7 @@
     }
   ],
   "relations": [
+    {"to": "respighi", "type": "taught", "note": "درس ريسبيغي التوزيع على ريمسكي-كورساكوف في سانت بطرسبرغ (1900–1901).", "source": {"name": "Wikipedia — Ottorino Respighi", "url": "https://en.wikipedia.org/wiki/Ottorino_Respighi"}},
     {"to": "prokofiev", "type": "taught", "note": "حضر بروكوفييف صفّ ريمسكي-كورساكوف في التوزيع الأوركسترالي بمعهد سانت بطرسبرغ.", "source": {"name": "Wikipedia — Sergei Prokofiev", "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev"}},
     {"to": "stravinsky", "type": "taught", "note": "تتلمذ سترافينسكي على ريمسكي-كورساكوف دروساً خاصة بين 1902 و1908.", "source": {"name": "Wikipedia — Igor Stravinsky", "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"}}
   ],

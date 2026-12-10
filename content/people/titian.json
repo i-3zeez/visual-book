@@ -112,6 +112,7 @@
     }
   ],
   "relations": [
+    {"to": "van-dyck", "type": "influenced", "note": "درس فان دايك لوحات تيتيان في إيطاليا وملأ بها دفتر رسومه.", "source": {"name": "Wikipedia — Anthony van Dyck", "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"}},
     {
       "to": "rubens",
       "type": "influenced",

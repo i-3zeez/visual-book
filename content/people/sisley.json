@@ -1,0 +1,140 @@
+{
+  "slug": "sisley",
+  "name": "ألفريد سيسلي",
+  "fullName": "ألفريد سيسلي",
+  "nameLatin": "Alfred Sisley",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "GB",
+  "countries": [
+    "FR"
+  ],
+  "era": "الانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1839,
+    "date": "1839-10-30",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1899,
+    "date": "1899-01-29",
+    "place": {
+      "name": "موريه سور لوان",
+      "country": "FR",
+      "lat": 48.37,
+      "lon": 2.82
+    }
+  },
+  "summary": "رسّام مناظر انطباعي، إنجليزي الجنسية فرنسي المولد، أوفى الانطباعيين للمنظر الطبيعي.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأبوين إنجليزيين يعملان في التجارة، وأُرسل إلى لندن ليتعلّم التجارة فأحبّ لوحات تيرنر وكونستابل."
+    ],
+    "life": [
+      "درس في مرسم غلير في باريس (1862) فصادق مونيه ورينوار وبازيل، ورسموا معاً في الهواء الطلق.",
+      "أفلس أبوه بعد حرب 1870 فعاش فقيراً يرسم قرى ضفاف السين واللوان، ومنها «فيضان في بور مارلي» (1876)."
+    ],
+    "death": [
+      "توفي في موريه سور لوان في 29 يناير 1899، وارتفعت أسعار لوحاته بعد موته بشهور."
+    ],
+    "distinction": [
+      "المنظر: الأنهار والسماء والفصول.",
+      "الوفاء: لم يحد عن الانطباعية.",
+      "الضوء: سماوات رحبة."
+    ]
+  },
+  "works": [
+    {
+      "title": "جسر أرجنتوي",
+      "year": 1872,
+      "kind": "لوحة"
+    },
+    {
+      "title": "فيضان في بور مارلي",
+      "year": 1876,
+      "kind": "لوحة"
+    },
+    {
+      "title": "كنيسة موريه",
+      "year": 1893,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1839,
+      "to": 1870,
+      "note": "مولده ودراسته"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1857,
+      "to": 1861,
+      "note": "التجارة"
+    },
+    {
+      "name": "أرجنتوي",
+      "country": "FR",
+      "lat": 48.95,
+      "lon": 2.25,
+      "from": 1872
+    },
+    {
+      "name": "موريه سور لوان",
+      "country": "FR",
+      "lat": 48.37,
+      "lon": 2.82,
+      "from": 1880,
+      "to": 1899,
+      "note": "سنواته الأخيرة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "monet",
+      "type": "friend",
+      "note": "تعارف سيسلي ومونيه في مرسم غلير (1862) ورسما معاً في الهواء الطلق.",
+      "source": {
+        "name": "Wikipedia — Alfred Sisley",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Sisley"
+      }
+    },
+    {
+      "to": "renoir",
+      "type": "friend",
+      "note": "من رفاق مرسم غلير، ورسمه رينوار مع زوجته.",
+      "source": {
+        "name": "Wikipedia — Alfred Sisley",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Sisley"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Alfred Sisley"
+    },
+    {
+      "name": "Wikipedia — Alfred Sisley",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Sisley"
+    }
+  ]
+}

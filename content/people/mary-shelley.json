@@ -1,0 +1,136 @@
+{
+  "slug": "mary-shelley",
+  "name": "ماري شيلي",
+  "gender": "female",
+  "fullName": "ماري وولستونكرافت شيلي",
+  "nameLatin": "Mary Shelley",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائية"
+  ],
+  "country": "GB",
+  "countries": [
+    "CH",
+    "IT"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1797,
+    "date": "1797-08-30",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1851,
+    "date": "1851-02-01",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "روائية إنجليزية، صاحبة «فرانكنشتاين» التي تُعدّ أولى روايات الخيال العلمي الحديثة.",
+  "bio": {
+    "early": [
+      "وُلدت في لندن ابنةً للمفكّرين ويليام غودوين وماري وولستونكرافت التي ماتت بعد ولادتها بأيام، فنشأت بين كتب أبيها وضيوفه من الأدباء."
+    ],
+    "life": [
+      "ارتبطت بالشاعر بيرسي شيلي وتزوّجته، وقضيا صيف 1816 قرب جنيف جيراناً للورد بايرون، فاقترح بايرون أن يكتب كلٌّ منهم حكاية رعب، فكتبت ماري وهي في التاسعة عشرة «فرانكنشتاين».",
+      "نُشرت الرواية سنة 1818 عن عالم يصنع مخلوقاً حيّاً ثم يتخلّى عنه، فصارت من أشهر حكايات العالم.",
+      "غرق زوجها في إيطاليا سنة 1822، فعادت إلى لندن تكتب الروايات ومنها «الإنسان الأخير» (1826)، وحرّرت أعمال زوجها الشعرية."
+    ],
+    "death": [
+      "توفيت في لندن في 1 فبراير 1851."
+    ],
+    "distinction": [
+      "الخيال العلمي: «فرانكنشتاين» فاتحته.",
+      "السؤال: مسؤولية العالِم عمّا يصنع.",
+      "الأدب: روائية ومحرّرة أعمال شيلي."
+    ]
+  },
+  "works": [
+    {
+      "title": "فرانكنشتاين",
+      "titleOriginal": "Frankenstein; or, The Modern Prometheus",
+      "year": 1818,
+      "kind": "رواية"
+    },
+    {
+      "title": "الإنسان الأخير",
+      "titleOriginal": "The Last Man",
+      "year": 1826,
+      "kind": "رواية"
+    },
+    {
+      "title": "رحلات في ألمانيا وإيطاليا",
+      "year": 1844,
+      "kind": "رحلات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1797,
+      "to": 1851,
+      "note": "مولدها ووفاتها"
+    },
+    {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.14,
+      "from": 1816,
+      "note": "صيف «فرانكنشتاين»"
+    },
+    {
+      "name": "خليج لا سبيتسيا",
+      "country": "IT",
+      "lat": 44.08,
+      "lon": 9.91,
+      "from": 1822,
+      "note": "غرق زوجها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "shelley",
+      "type": "family",
+      "note": "زوجة الشاعر بيرسي شيلي ومحرّرة دواوينه بعد وفاته.",
+      "source": {
+        "name": "Wikipedia — Mary Shelley",
+        "url": "https://en.wikipedia.org/wiki/Mary_Shelley"
+      }
+    },
+    {
+      "to": "byron",
+      "type": "friend",
+      "note": "وُلدت «فرانكنشتاين» من تحدّي كتابة حكايات الرعب الذي اقترحه بايرون في فيلا ديوداتي (1816).",
+      "source": {
+        "name": "Wikipedia — Mary Shelley",
+        "url": "https://en.wikipedia.org/wiki/Mary_Shelley"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Mary Shelley"
+    },
+    {
+      "name": "Wikipedia — Mary Shelley",
+      "url": "https://en.wikipedia.org/wiki/Mary_Shelley"
+    }
+  ]
+}

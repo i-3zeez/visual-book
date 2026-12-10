@@ -987,6 +987,13 @@ html, body { overflow-x: clip; }
 .dp-event-kind { font-size: 0.82rem; color: var(--muted); }
 .dp-event-text { margin: 0; line-height: 1.85; color: var(--ink-soft); font-size: 0.98rem; }
 .dp-event-text a, .dp-event-text strong { color: var(--ink); font-weight: 700; }
+/* اسم العلَم رابط إلى سيرته: خطّ ذهبي ينمو تحته عند المرور، مثل اسم المؤلّف في بطاقة الاستماع */
+.dp-event-text > a {
+  text-decoration: none;
+  background: linear-gradient(var(--gold, #c9a45c), var(--gold, #c9a45c)) 100% calc(100% - 0.3em) / 0 1px no-repeat;
+  transition: background-size 0.35s var(--ease), color 0.25s var(--ease);
+}
+.dp-event-text > a:is(:hover, :focus-visible) { color: var(--accent); background-size: 100% 1px; }
 .dp-event-empty { margin: 0; color: var(--muted); }
 .dp-nav { display: flex; align-items: center; justify-content: space-between; margin: 0.2rem 0 0.7rem; }
 .dp-nav-btn {
@@ -1623,7 +1630,7 @@ body:not(:has(.reader))::before {
    السهم جزء من السطر (inline-block يتّسع من صفر)، فلا يطفو فوق شيء ولا يغطّي ما بجانبه. */
 :is(
   .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-  .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+  .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
   .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title
 )::after {
   content: "←";
@@ -1645,7 +1652,7 @@ body:not(:has(.reader))::before {
 }
 @media (hover: hover) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
+      .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
   .pp-card:hover .pp-card-name::after,
   .book-card:hover h3 a::after,
   .art-card:hover .art-card-text h3 a::after,
@@ -1659,7 +1666,7 @@ body:not(:has(.reader))::before {
   }
 }
 :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-    .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
+    .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
 .pp-card:focus-visible .pp-card-name::after,
 .search-hit[data-active] .search-hit-title::after,
 .upcoming-card:focus-visible .upcoming-name::after,
@@ -1667,12 +1674,9 @@ body:not(:has(.reader))::before {
 a:focus-visible > :is(.mag-toc-title, .mag-mini-title)::after {
   opacity: 1; transform: none;
 }
-/* في لوحة «في مثل هذا اليوم» يتبع الاسمَ نصٌّ في السطر نفسه، فالسهم يتّسع من صفر ويُزيح ما بعده بدل أن يقع تحته */
-.dp-event-text > a::after { width: 0; margin-inline-end: 0; transition: opacity 0.22s var(--ease, ease), transform 0.22s var(--ease, ease), width 0.22s var(--ease, ease); }
-.dp-event-text > a:is(:hover, :focus-visible)::after { width: 1.3em; }
 @media (prefers-reduced-motion: reduce) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-      .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+      .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
       .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title)::after { transition: none; }
 }
 

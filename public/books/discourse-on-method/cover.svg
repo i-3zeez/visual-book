@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e121a"/><stop offset=".6" stop-color="#2a3444"/><stop offset="1" stop-color="#7a6a50"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0a8"/><stop offset=".5" stop-color="#c0a060"/><stop offset="1" stop-color="#806430"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<circle cx="330" cy="190" r="120" fill="#f4e8c8" opacity=".15"/><circle cx="330" cy="190" r="42" fill="#f4e8c8" opacity=".7"/>
+<path d="M0,720 C150,690 450,700 600,725 L600,900 L0,900 Z" fill="#141820"/>
+<path d="M150,600 Q225,570 300,600 Q375,570 450,600 L450,660 Q375,630 300,660 Q225,630 150,660 Z" fill="#efe4d0"/>
+<line x1="300" y1="600" x2="300" y2="660" stroke="#9a8a6a" stroke-width="2"/>
+<line x1="170" y1="606" x2="280" y2="606" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="320" y1="606" x2="430" y2="606" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="170" y1="616" x2="280" y2="616" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="320" y1="616" x2="430" y2="616" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="170" y1="626" x2="280" y2="626" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="320" y1="626" x2="430" y2="626" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="170" y1="636" x2="280" y2="636" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="320" y1="636" x2="430" y2="636" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/>
+<rect x="440" y="470" width="30" height="110" fill="#efe4d0"/><path d="M455,470 c-14,-24 0,-46 0,-60 c0,14 14,36 0,60 Z" fill="#f8c860"/>
+<path d="M200,440 L240,560 M200,440 L170,560" stroke="url(#gold)" stroke-width="6"/><circle cx="200" cy="436" r="9" fill="url(#gold)"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width=".8"/>
+</svg>

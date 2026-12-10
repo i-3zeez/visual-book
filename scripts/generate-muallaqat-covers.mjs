@@ -119,6 +119,20 @@ ${[0, 1, 2, 3, 4, 5, 6].map((k) => `<line x1="${120 + k * 60}" y1="${620 - Math.
 <path d="M170,440 L300,540 L430,440" stroke="#9a7a6a" stroke-width="4" fill="none" transform="rotate(-6 300 525)"/>
 <path d="M300,520 c-20,-30 -60,-10 -40,20 l40,40 l40,-40 c20,-30 -20,-50 -40,-20 Z" fill="url(#gold)" transform="rotate(-6 300 525)"/>
 <path d="M440,380 L470,640" stroke="url(#gold)" stroke-width="6"/><path d="M466,610 L470,650 L478,612 Z" fill="#2a1a20"/>`, ground: "#1e121c" },
+  // الأسير القوقازي: جبال القوقاز وحفرة الأسر وعصا دينا
+  "caucasian-prisoner": { bg: ["#121a14", "#2e4a34", "#8a9a6a"], sun: "#f0ecd0", motif: `
+<path d="M0,620 L120,420 L200,520 L320,340 L430,500 L520,410 L600,520 L600,900 L0,900 Z" fill="#2a3a2a"/>
+<path d="M320,340 L360,400 L340,395 L320,420 L300,392 L285,400 Z" fill="#e8ecf0"/><path d="M120,420 L145,462 L120,455 L100,465 Z" fill="#e8ecf0"/>
+<ellipse cx="300" cy="700" rx="90" ry="26" fill="#0a0e0a"/>
+<path d="M360,560 L300,700" stroke="url(#gold)" stroke-width="7"/>
+<path d="M370,520 l0,40 M362,532 l16,0" stroke="#1a2418" stroke-width="10" stroke-linecap="round"/><circle cx="370" cy="512" r="9" fill="#1a2418"/>`, ground: "#1a2418" },
+  // مقال عن المنهج: شمعة وكتاب مفتوح وفرجار
+  "discourse-on-method": { bg: ["#0e121a", "#2a3444", "#7a6a50"], sun: "#f4e8c8", motif: `
+<path d="M150,600 Q225,570 300,600 Q375,570 450,600 L450,660 Q375,630 300,660 Q225,630 150,660 Z" fill="#efe4d0"/>
+<line x1="300" y1="600" x2="300" y2="660" stroke="#9a8a6a" stroke-width="2"/>
+${[0, 1, 2, 3].map((k) => `<line x1="${170}" y1="${606 + k * 10}" x2="${280}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="${320}" y1="${606 + k * 10}" x2="${430}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/>`).join("")}
+<rect x="440" y="470" width="30" height="110" fill="#efe4d0"/><path d="M455,470 c-14,-24 0,-46 0,-60 c0,14 14,36 0,60 Z" fill="#f8c860"/>
+<path d="M200,440 L240,560 M200,440 L170,560" stroke="url(#gold)" stroke-width="6"/><circle cx="200" cy="436" r="9" fill="url(#gold)"/>`, ground: "#141820" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

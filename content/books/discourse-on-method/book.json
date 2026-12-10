@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "discourse-on-method",
+  "title": "مقال عن المنهج",
+  "subtitle": "لإحسان قيادة العقل والبحث عن الحقيقة في العلوم",
+  "author": "رينيه ديكارت",
+  "authorDates": "1596–1650م",
+  "language": "ar",
+  "era": "هولندا، 1637",
+  "year": 1637,
+  "category": "فلسفة",
+  "description": "فيلسوف شابّ يقرّر أن يشكّ في كل ما تعلّمه ليبني معرفته من جديد على أسس يقينية، فيضع أربع قواعد للمنهج وقواعد أخلاق مؤقتة، ويصل إلى «أنا أفكّر، إذن أنا موجود». الكتاب الذي افتتح الفلسفة الحديثة، بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "نشر ديكارت «مقال عن المنهج» في ليدن سنة 1637 بالفرنسية لا باللاتينية، كي يقرأه «من لا يستعملون إلا عقلهم الفطري»، وجعله مقدمة لثلاث رسائل علمية في البصريات والآثار العلوية والهندسة.",
+    "في ستة أقسام قصيرة يروي سيرة عقله: خيبته من علوم المدارس، وقواعد المنهج الأربع، وأخلاقه المؤقتة، والكوجيتو وبراهين وجود الله والنفس، ثم آراءه في الطبيعة والقلب والدورة الدموية، ولماذا تأخّر في النشر."
+  ],
+  "cover": {
+    "src": "/books/discourse-on-method/cover.svg",
+    "alt": "غلاف مقال عن المنهج",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3b4a",
+  "tags": [
+    "فلسفة",
+    "أدب فرنسي",
+    "ديكارت",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Discours de la méthode — René Descartes، النص الفرنسي كما في مستودع oeuvres على GitHub (oeuvres/oeuvres.github.io)",
+    "url": "https://github.com/oeuvres/oeuvres.github.io/blob/master/markdown/descartes_discours.md",
+    "retrieved": "2026-12-10",
+    "license": "الأصل ملك عام منذ قرون (ديكارت ت 1650)، والترجمة عمل المنصة.",
+    "fidelityNote": "الترجمة كاملة عن الفرنسية: التمهيد والأقسام الستة. وخُفّفت مواضع قليلة لتناسب جمهور المنصّة دون مساس بالحجّة: «لاهوتنا» صارت «علوم الدين عندنا»، و«الدين الذي منّ الله عليّ بأن أُعلَّمه» صارت «الدين الذي نشأت عليه منذ طفولتي»، وتمثالا «ديانا أو منيرفا» صارا «تمثالاً بديعاً»، و«أن ينازعوا آلهتهم السعادة» صارت «أن يبلغوا غاية ما يُرام من السعادة»، و«يُغلي الخمور الجديدة» صارت «يجعل العصير الجديد يفور»، و«الكيميرا» صارت «كائناً خرافياً». وعنوانا رسالتي «La Dioptrique» و«Les Météores» تُرجما «انكسار الضوء» و«الآثار العلوية».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026. النص المترجم في content/books/discourse-on-method/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 46,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046"
+  ],
+  "artDirection": {
+    "style": "لوحات هولندية من القرن السابع عشر: غرفة دافئة بموقد، ومكتب عالم بكتب وكرة أرضية وأدوات هندسية، ونوافذ على قنوات هادئة. بني دافئ وأزرق رمادي وضوء شمعة.",
+    "promptPrefix": "17th-century Dutch golden age painting, a warm room with a stove, a scholar's desk with books, globe and geometric instruments, windows on calm canals, warm browns and candlelight, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1650,
+    "authorDeathNote": "11 فبراير 1650، ستوكهولم",
+    "firstPublicationYear": 1637,
+    "firstPublicationNote": "ليدن، عند يان ماير، 1637 (مقدمةً لرسائل البصريات والآثار العلوية والهندسة)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع oeuvres على GitHub (نص فرنسي مجرّد)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص ديكارت وحده للترجمة عنه، دون حواشي الطبعات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون (ديكارت ت 1650)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع oeuvres على GitHub: Discours de la méthode (نص فرنسي)",
+        "url": "https://github.com/oeuvres/oeuvres.github.io/blob/master/markdown/descartes_discours.md",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (ديكارت ت 1650)، والترجمة من عمل المنصة، ولم يُنقل شيء من حواشي الطبعات. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-10",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الاثنين») بعد عرض سجل الحقوق والتحفّظات وما خُفّف."
+      }
+    ]
+  }
+}

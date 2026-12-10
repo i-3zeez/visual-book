@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "study",
+    "mood": "تمهيد",
+    "description": "مخطوط مفتوح على مكتب خشبي بجوار ريشة ومحبرة.",
+    "prompt": "An open manuscript on a wooden desk beside a quill and inkwell",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "علوم المدارس والسفر",
+    "kind": "study",
+    "mood": "خيبة وتطلّع",
+    "description": "طالب في مكتبة مدرسة قديمة، ونافذة تطلّ على طريق السفر.",
+    "prompt": "A student in an old college library, a window opening on a travel road",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الغرفة الدافئة",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "رجل وحيد يتأمّل بجوار موقد في غرفة شتوية في ألمانيا.",
+    "prompt": "A lone man meditating beside a stove in a winter room in Germany",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الأخلاق المؤقتة",
+    "kind": "forest",
+    "mood": "عزم",
+    "description": "مسافر ضلّ في غابة يمشي في خطّ مستقيم نحو الضوء.",
+    "prompt": "A traveller lost in a forest walking in a straight line toward the light",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أنا أفكّر",
+    "kind": "study",
+    "mood": "يقين",
+    "description": "شمعة تضيء وجه رجل يتأمّل في عتمة غرفة.",
+    "prompt": "A candle lighting the face of a man in deep thought in a dark room",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "القلب والدم",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "مكتب عالم عليه رسوم تشريحية للقلب وأدوات قياس.",
+    "prompt": "A scholar's desk with anatomical drawings of the heart and measuring instruments",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "لماذا أكتب",
+    "kind": "city",
+    "mood": "حكمة",
+    "description": "مدينة هولندية بقنواتها وطواحينها تحت سماء غائمة.",
+    "prompt": "A Dutch town with canals and windmills under a cloudy sky",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

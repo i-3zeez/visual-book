@@ -10,6 +10,7 @@ import { SHELVES, subHref } from "@/lib/shelves";
 import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
+import { Rail, RailMore } from "@/components/Rail";
 import { arabicNumber } from "@/lib/text";
 import "@/app/on-this-day.css";
 import { getIssues, issueHref } from "@/lib/magazine";
@@ -18,6 +19,9 @@ import { ShelfSortBar } from "@/components/ShelfSort";
 import { MoodPicker } from "@/components/MoodPicker";
 import { DailyDua } from "@/components/DailyDua";
 import { getMoodPools } from "@/lib/mood-picks";
+
+/** عدد المواد في كل شريط من أشرطة الرئيسية (طلب أبو سعود: ٨ موحّدة) */
+const HOME_ITEMS = 8;
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
@@ -88,12 +92,15 @@ export default async function LibraryPage() {
               <ShelfSortBar className="sort-bar-inline" shelf={s.id} />
             </div>
             {s.id === "art" && artworks.length ? (
-              <>
-                <ArtGallery artworks={artworks} label={s.name} limit={8} />
-                <div className="art-more"><Link href={subHref("art", "world")} className="btn">كل اللوحات ({arabicNumber(artworks.length)})</Link></div>
-              </>
+              <Rail label={s.name}>
+                <ArtGallery artworks={artworks} label={s.name} limit={HOME_ITEMS}
+                  more={<RailMore href={subHref("art", "world")} label={`عرض الكل (${arabicNumber(artworks.length)})`} />} />
+              </Rail>
             ) : (
-              <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} />
+              <Rail label={s.name}>
+                <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} limit={HOME_ITEMS}
+                  more={<RailMore href={`/shelves/${s.id}`} label={`عرض الكل (${arabicNumber(books.filter((b) => b.shelf === s.id).length)})`} />} />
+              </Rail>
             )}
           </div>
         ))}

@@ -1,0 +1,377 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "island",
+ "skip": {
+  "3": "ترجمة المؤلف بقلم محمود خيرت: ليست من الرواية",
+  "32": "قصيدة ملحقة لم يُذكر ناظمها",
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "الإهداء",
+    "kind": "study",
+    "mood": "وقار",
+    "description": "كتاب مفتوح على مكتب عربي قديم، وبجانبه وردة بيضاء.",
+    "prompt": "An open book on an old Arabic desk beside a white rose",
+    "moods": [
+     "innocence"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "جزيرة موريس",
+    "kind": "island",
+    "mood": "دهشة",
+    "description": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
+    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "حياة الطفولة",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الوداع",
+    "kind": "shore",
+    "mood": "فراق",
+    "description": "فتاة تودّع فتى على الشاطئ وسفينة تنتظر في الأفق.",
+    "prompt": "A girl bidding farewell to a boy on the shore, a ship waiting on the horizon",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "أوروبا",
+    "kind": "city",
+    "mood": "غربة",
+    "description": "فتاة وحيدة في قصر باريسي بارد تنظر من النافذة.",
+    "prompt": "A lonely girl in a cold Parisian mansion gazing out the window",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "العاصفة",
+    "kind": "storm",
+    "mood": "رعب",
+    "description": "سفينة تصارع عاصفة هوجاء قرب الشاطئ.",
+    "prompt": "A ship fighting a violent storm near the coast",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "الكارثة",
+    "kind": "ship",
+    "mood": "فاجعة",
+    "description": "سفينة تتحطم والناس على الشاطئ يصرخون.",
+    "prompt": "A ship wrecking while people scream on the shore",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "الموت",
+    "kind": "cemetery",
+    "mood": "فقد",
+    "description": "قبران متجاوران تحت شجر الخيزران.",
+    "prompt": "Two graves side by side under bamboo trees",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "الإيمان",
+    "kind": "dawn",
+    "mood": "رجاء",
+    "description": "امرأتان مريضتان ترنوان إلى سماء الفجر.",
+    "prompt": "Two ailing women gazing at the dawn sky",
+    "moods": [
+     "hope",
+     "patience"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الشيخ",
+    "kind": "island",
+    "mood": "دهشة",
+    "description": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
+    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "مدام دي لاتور",
+    "kind": "island",
+    "mood": "دهشة",
+    "description": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
+    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "مرغريت",
+    "kind": "island",
+    "mood": "دهشة",
+    "description": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
+    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الحياة الطبيعية",
+    "kind": "island",
+    "mood": "دهشة",
+    "description": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
+    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "العزاء",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الاستعمار الأوروبي",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "السعادة",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "العمل",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "التاريخ",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "مخدع فرجيني",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "ليالي الشتاء",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "آدم وحواء",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "الخفقة الأولى",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الرسالة",
+    "kind": "forest",
+    "mood": "براءة",
+    "description": "طفلان يركضان بين أشجار الموز ويتقاسمان ثمرة.",
+    "prompt": "Two children running among banana trees sharing a fruit",
+    "moods": [
+     "innocence",
+     "joy"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "السفر",
+    "kind": "shore",
+    "mood": "فراق",
+    "description": "فتاة تودّع فتى على الشاطئ وسفينة تنتظر في الأفق.",
+    "prompt": "A girl bidding farewell to a boy on the shore, a ship waiting on the horizon",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "الطبيعة",
+    "kind": "city",
+    "mood": "غربة",
+    "description": "فتاة وحيدة في قصر باريسي بارد تنظر من النافذة.",
+    "prompt": "A lonely girl in a cold Parisian mansion gazing out the window",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "الحديث",
+    "kind": "city",
+    "mood": "غربة",
+    "description": "فتاة وحيدة في قصر باريسي بارد تنظر من النافذة.",
+    "prompt": "A lonely girl in a cold Parisian mansion gazing out the window",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "السفينة",
+    "kind": "city",
+    "mood": "غربة",
+    "description": "فتاة وحيدة في قصر باريسي بارد تنظر من النافذة.",
+    "prompt": "A lonely girl in a cold Parisian mansion gazing out the window",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "أحزان بول",
+    "kind": "ship",
+    "mood": "فاجعة",
+    "description": "سفينة تتحطم والناس على الشاطئ يصرخون.",
+    "prompt": "A ship wrecking while people scream on the shore",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "النهاية",
+    "kind": "dawn",
+    "mood": "رجاء",
+    "description": "امرأتان مريضتان ترنوان إلى سماء الفجر.",
+    "prompt": "Two ailing women gazing at the dawn sky",
+    "moods": [
+     "hope",
+     "patience"
+    ]
+   }
+  ]
+ }
+}

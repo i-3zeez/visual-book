@@ -61,6 +61,44 @@ ${Array.from({ length: 6 }, (_, k) => `<path d="M40,${600 + k * 28} q40,-22 80,0
 ${[240, 280, 320, 360].map((x) => `<line x1="${x}" y1="400" x2="${x}" y2="720" stroke="url(#gold)" stroke-width="4"/>`).join("")}
 <path d="M120,470 Q200,460 260,480" stroke="#3a2a1a" stroke-width="7" fill="none"/>
 <path d="M160,458 q20,-26 46,-10 q14,-6 22,2 l-12,6 q-8,18 -36,16 q-16,-2 -20,-14 Z" fill="#eef0f6"/>`, ground: "#0c1222" },
+  // البخلاء (الجاحظ): رغيف واحد على خوان واسع، ومفتاح معلّق
+  "al-bukhala": { bg: ["#1e140a", "#4e3418", "#a8783e"], sun: "#f4d8a0", motif: `
+<ellipse cx="300" cy="660" rx="200" ry="34" fill="#3a2612" stroke="url(#gold)" stroke-width="3"/>
+<circle cx="300" cy="648" r="26" fill="#d8a860" stroke="#7a5430" stroke-width="3"/>
+<line x1="300" y1="330" x2="300" y2="470" stroke="url(#gold)" stroke-width="3"/><circle cx="300" cy="486" r="16" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<path d="M300,502 L300,560 M300,530 l16,0 M300,546 l12,0" stroke="url(#gold)" stroke-width="5"/>`, ground: "#24180c" },
+  // الطب الروحاني (الرازي): قارورة دواء يتصاعد منها نور على هيئة قلب
+  "al-tibb-al-ruhani": { bg: ["#0a1620", "#1e4250", "#6a9a9a"], sun: "#e0f0f0", motif: `
+<path d="M270,470 L270,540 Q190,580 200,660 Q215,720 300,720 Q385,720 400,660 Q410,580 330,540 L330,470 Z" fill="#cfe8e8" fill-opacity=".25" stroke="url(#gold)" stroke-width="4"/>
+<rect x="262" y="450" width="76" height="22" rx="4" fill="url(#gold)"/>
+<path d="M300,420 C260,380 230,340 270,310 C290,296 300,320 300,330 C300,320 310,296 330,310 C370,340 340,380 300,420 Z" fill="#f4d890" opacity=".85"/>`, ground: "#0c1a22" },
+  // ماجدولين: شجرة زيزفون وقيثارة تحتها
+  "majdulin": { bg: ["#121a0e", "#3a4a26", "#a89a6a"], sun: "#f2ecd0", motif: `
+<line x1="300" y1="720" x2="300" y2="430" stroke="#2a2014" stroke-width="16"/>
+<circle cx="300" cy="380" r="120" fill="#4a5e2e"/><circle cx="220" cy="420" r="70" fill="#56693a"/><circle cx="380" cy="420" r="70" fill="#56693a"/>
+${[0,1,2,3,4,5].map((k) => `<circle cx="${230 + k * 28}" cy="${360 + (k % 2) * 40}" r="6" fill="#f0e4a0"/>`).join("")}
+<path d="M380,700 Q370,620 420,600 Q470,620 460,700 Z" fill="none" stroke="url(#gold)" stroke-width="4"/><line x1="420" y1="600" x2="420" y2="540" stroke="url(#gold)" stroke-width="4"/>`, ground: "#1c2412" },
+  // الفضيلة (بول وفرجيني): نخلتان على جزيرة وسفينة في الأفق
+  "al-fadila": { bg: ["#0a1a1e", "#1e4a50", "#8ab0a0"], sun: "#f0f4e0", motif: `
+<path d="M80,720 Q300,600 520,720 Z" fill="#2a4a34"/>
+<path d="M240,700 Q236,600 250,520" stroke="#1a2a1a" stroke-width="10" fill="none"/><path d="M250,520 q-60,-10 -90,30 M250,520 q60,-20 90,20 M250,520 q-20,-50 -60,-60 M250,520 q30,-50 70,-50" stroke="#1a3a24" stroke-width="9" fill="none"/>
+<path d="M340,700 Q346,610 336,540" stroke="#1a2a1a" stroke-width="9" fill="none"/><path d="M336,540 q-50,-10 -80,24 M336,540 q55,-16 80,18 M336,540 q30,-44 64,-44" stroke="#1a3a24" stroke-width="8" fill="none"/>
+<path d="M440,600 l50,0 l-8,14 l-34,0 Z M465,600 l0,-46 l22,40 Z" fill="url(#gold)"/>`, ground: "#0e2226" },
+  // الشاعر (سيرانو): ريشة وسيف متقاطعان تحت شرفة
+  "al-shair": { bg: ["#1a0a10", "#4a1a2a", "#a0604a"], sun: "#f4d0c0", motif: `
+<rect x="170" y="360" width="260" height="20" fill="url(#gold)"/>${[190, 230, 270, 310, 350, 390, 420].map((x) => `<rect x="${x}" y="380" width="8" height="60" fill="url(#gold)"/>`).join("")}
+<line x1="180" y1="720" x2="420" y2="480" stroke="#d8d8e0" stroke-width="6"/><rect x="200" y="680" width="40" height="8" transform="rotate(-45 220 684)" fill="url(#gold)"/>
+<path d="M420,720 Q400,600 300,500 Q380,560 430,700 Z" fill="#f6ecd8" stroke="url(#gold)" stroke-width="2"/>`, ground: "#220c14" },
+  // في سبيل التاج: تاج فوق سيف مغروس على جبل
+  "fi-sabil-al-taj": { bg: ["#160e06", "#4a3014", "#a07030"], sun: "#f6dca0", motif: `
+<path d="M100,720 L240,520 L320,600 L420,470 L540,720 Z" fill="#2c1c0c"/>
+<line x1="300" y1="700" x2="300" y2="420" stroke="#e0dcd0" stroke-width="8"/><rect x="262" y="440" width="76" height="10" fill="url(#gold)"/>
+<path d="M240,380 L250,320 L275,350 L300,300 L325,350 L350,320 L360,380 Z" fill="url(#gold)" stroke="#806430" stroke-width="2"/>`, ground: "#1e1408" },
+  // مكبث: خنجر دامٍ تحت قمر في ضباب
+  "macbeth-mutran": { bg: ["#0a0808", "#2a1414", "#6a3a3a"], sun: "#e8dcdc", motif: `
+${[0, 1, 2].map((k) => `<path d="M0,${560 + k * 40} Q300,${520 + k * 40} 600,${570 + k * 40}" stroke="#c8c0c0" stroke-opacity=".12" stroke-width="30" fill="none"/>`).join("")}
+<path d="M300,330 L318,560 L300,600 L282,560 Z" fill="#d8d8e0"/><path d="M300,520 L312,560 L300,600 L288,560 Z" fill="#8a1010"/>
+<rect x="250" y="310" width="100" height="16" fill="url(#gold)"/><rect x="290" y="250" width="20" height="62" fill="#3a2010"/><circle cx="300" cy="244" r="12" fill="url(#gold)"/>`, ground: "#140a0a" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

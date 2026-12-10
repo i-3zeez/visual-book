@@ -1,0 +1,196 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {
+  "3": "مقدمة بقلم حسن الشريف: ليست من الرواية ولم تُتحقّق حقوق كاتبها",
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "الإهداء",
+    "kind": "study",
+    "mood": "وطنية",
+    "description": "رسالة مختومة على مكتب، وعلم يرفرف من النافذة.",
+    "prompt": "A sealed letter on a desk, a flag waving outside the window",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "البلقان",
+    "kind": "mountain",
+    "mood": "حرب",
+    "description": "قلعة بلقانية على جبل، وجيوش تتقدّم في الوادي.",
+    "prompt": "A Balkan fortress on a mountain, armies advancing in the valley",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الجاسوس",
+    "kind": "night",
+    "mood": "ريبة",
+    "description": "رجل ملثّم يتسلّل إلى خيمة قائد تحت ضوء القمر.",
+    "prompt": "A masked man sneaking into a commander's tent under moonlight",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "قسطنطين",
+    "kind": "palace",
+    "mood": "عزّة",
+    "description": "فارس شاب في قاعة قلعة أمام أبيه القائد.",
+    "prompt": "A young knight in a fortress hall before his commander father",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الجريمة",
+    "kind": "night",
+    "mood": "فاجعة",
+    "description": "ممرّ جبلي مظلم، وابن يواجه أباه بالسيف.",
+    "prompt": "A dark mountain pass, a son confronting his father with a sword",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الضمير",
+    "kind": "room",
+    "mood": "عذاب",
+    "description": "شاب وحيد يحدّق في يديه تحت ضوء شمعة.",
+    "prompt": "A lonely young man staring at his hands by candlelight",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "التمثال",
+    "kind": "city",
+    "mood": "مفارقة",
+    "description": "تمثال برونزي لقائد في ساحة مدينة، والناس يحتفلون حوله.",
+    "prompt": "A bronze statue of a general in a city square, people celebrating",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "النهاية",
+    "kind": "ruins",
+    "mood": "تضحية",
+    "description": "فارس جريح عند قاعدة تمثال في ليل حزين.",
+    "prompt": "A wounded knight at the base of a statue on a sad night",
+    "moods": [
+     "loss",
+     "loyalty"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "التاج",
+    "kind": "palace",
+    "mood": "عزّة",
+    "description": "فارس شاب في قاعة قلعة أمام أبيه القائد.",
+    "prompt": "A young knight in a fortress hall before his commander father",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "المؤامرة",
+    "kind": "palace",
+    "mood": "عزّة",
+    "description": "فارس شاب في قاعة قلعة أمام أبيه القائد.",
+    "prompt": "A young knight in a fortress hall before his commander father",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الأمل",
+    "kind": "palace",
+    "mood": "عزّة",
+    "description": "فارس شاب في قاعة قلعة أمام أبيه القائد.",
+    "prompt": "A young knight in a fortress hall before his commander father",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "السر",
+    "kind": "palace",
+    "mood": "عزّة",
+    "description": "فارس شاب في قاعة قلعة أمام أبيه القائد.",
+    "prompt": "A young knight in a fortress hall before his commander father",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الأزهار",
+    "kind": "room",
+    "mood": "عذاب",
+    "description": "شاب وحيد يحدّق في يديه تحت ضوء شمعة.",
+    "prompt": "A lonely young man staring at his hands by candlelight",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "حديث",
+    "kind": "room",
+    "mood": "عذاب",
+    "description": "شاب وحيد يحدّق في يديه تحت ضوء شمعة.",
+    "prompt": "A lonely young man staring at his hands by candlelight",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الدسيسة",
+    "kind": "room",
+    "mood": "عذاب",
+    "description": "شاب وحيد يحدّق في يديه تحت ضوء شمعة.",
+    "prompt": "A lonely young man staring at his hands by candlelight",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ]
+ }
+}

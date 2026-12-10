@@ -1,0 +1,273 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {
+  "21": "الفصل العشرون: يمسّ العقيدة (فناء النفس)"
+ },
+ "chapterTitles": {
+  "3": "الفصل الثالث: جملة قدمت قبل ذكر عوارض النفس الرديئة على انفرادها",
+  "2": "الفصل الثاني: في قمع الهوى وردعه",
+  "8": "الفصل السابع: في دفع الحسد"
+ },
+ "mergeInto": {
+  "4": 3
+ },
+ "scenes": {
+  "0": [
+   {
+    "title": "طبّ النفوس",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "الرازي في بيمارستان الري يكتب، وعلى الرف قوارير الدواء.",
+    "prompt": "Al-Razi writing in the Rayy hospital, shelves of medicine flasks",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فضل العقل",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "description": "سراج يضيء في ظلمة واسعة، ونوره يمتدّ على كتاب مفتوح.",
+    "prompt": "A single lamp lighting a vast darkness over an open book",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "قمع الهوى",
+    "kind": "mountain",
+    "mood": "مجاهدة",
+    "description": "فارس يكبح جواداً جامحاً على حافة جبل.",
+    "prompt": "A rider reining in a wild horse at a mountain edge",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "العشق والإلف",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "دفع الغمّ",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الرتب والمنازل",
+    "kind": "palace",
+    "mood": "طموح",
+    "description": "سلّم طويل إلى قصر عالٍ، وعليه رجال يتدافعون.",
+    "prompt": "A long staircase up to a high palace, men jostling on it",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "السيرة الفاضلة",
+    "kind": "garden",
+    "mood": "سكينة",
+    "description": "حكيم يمشي متمهّلاً بين أشجار وارفة عند الغروب.",
+    "prompt": "A sage walking calmly under trees at sunset",
+    "moods": [
+     "serenity",
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الرديئة على انفرادها",
+    "kind": "mountain",
+    "mood": "مجاهدة",
+    "description": "فارس يكبح جواداً جامحاً على حافة جبل.",
+    "prompt": "A rider reining in a wild horse at a mountain edge",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل الرابع في تعرف الرجل عيوب نفسه",
+    "kind": "mountain",
+    "mood": "مجاهدة",
+    "description": "فارس يكبح جواداً جامحاً على حافة جبل.",
+    "prompt": "A rider reining in a wild horse at a mountain edge",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الفصل السادس في العجب",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "في دفع الحسد",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الفصل الثامن في دفع الغضب",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "الفصل التاسع في اطراح الكذب",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الفصل العاشر في البخل",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الفصل الحادي عشر في دفع الفضل الضار من الفكر والهم",
+    "kind": "garden",
+    "mood": "شجن",
+    "description": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
+    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "moods": [
+     "love",
+     "sorrow"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "الفصل الثالث عشر في الشره",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الفصل الرابع عشر في السكر",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "الفصل الخامس عشر في الجماع",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "الفصل السادس عشر في الولع والعبث والمذهب",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "الفصل السابع عشر في الاكتساب والاقتناء والإنفاق",
+    "kind": "dawn",
+    "mood": "عزاء",
+    "description": "رجل يخرج من بيت مظلم إلى فجر رحب.",
+    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "moods": [
+     "hope",
+     "anxiety"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,599 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "توطئة الجاحظ",
+    "kind": "study",
+    "mood": "دعابة، وقار",
+    "description": "الجاحظ في مكتبته بالبصرة يكتب، وحوله أوراق وكتب مكدّسة وسراج.",
+    "prompt": "Al-Jahiz writing in his Basra library among piles of books, oil lamp",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "رسالة سهل بن هارون",
+    "kind": "court",
+    "mood": "احتجاج، دهاء",
+    "description": "كاتب وقور يقرأ رسالة على قوم من بني عمّه يعاتبونه في بخله.",
+    "prompt": "A dignified Abbasid secretary reading a letter to his frowning cousins",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أهل خراسان",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "جبل وأبو مازن",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "قصة الكندي",
+    "kind": "room",
+    "mood": "طرافة",
+    "description": "صاحب دار يحاسب سكّانه على كل حبّة وكل دلو ماء.",
+    "prompt": "A stingy landlord lecturing his tenants over a water jar",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "محمد بن أبي المؤمل",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "41": [
+   {
+    "title": "رسالة أبي العاص الثقفي",
+    "kind": "study",
+    "mood": "جدل",
+    "description": "شيخ ثقفي يكتب رسالة طويلة في ذمّ الإسراف وحفظ المال.",
+    "prompt": "An old Thaqafi elder writing a long letter on thrift",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "42": [
+   {
+    "title": "ردّ ابن التوأم",
+    "kind": "study",
+    "mood": "حجاج، فصاحة",
+    "description": "أديب يردّ بحماسة على رسالة البخيل، ويعدّد مآثر الكرم.",
+    "prompt": "An eloquent man passionately replying to a letter, praising generosity",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "47": [
+   {
+    "title": "الأصمعي وجلساؤه",
+    "kind": "court",
+    "mood": "سمر",
+    "description": "الأصمعي في مجلس أدب يروي النوادر، وحوله جلساء يضحكون.",
+    "prompt": "Al-Asma'i telling anecdotes to laughing companions in a literary gathering",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "48": [
+   {
+    "title": "علم العرب في الطعام",
+    "kind": "desert",
+    "mood": "كرم",
+    "description": "نار قِرى في الصحراء ليلاً، وقدر كبيرة، وضيوف يقبلون على خيمة عربي كريم.",
+    "prompt": "A hospitality fire in the desert night, a big cauldron, guests approaching a Bedouin tent",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قصة العراقي مع المروزي",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "قصة مقلى الخراساني",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "كذب بكذب",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الزكاة والخلف",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "قصة أهل البصرة من المسجديين",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "درهم على درهم",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الحراق والقداحة والعرجون",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "زبيدة بن حميد",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ليلى الناعطية",
+    "kind": "city",
+    "mood": "طرافة",
+    "description": "تجّار من خراسان يتحلّقون حول قدر واحد ويتقاسمون ثمن الحطب والزيت.",
+    "prompt": "Khorasani merchants sharing one cooking pot, counting coins for firewood",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "أجهز على الجرحى",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "طرف شتى",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "قصة أبي جعفر الطرسوسي",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "حديث خالد عبد الله القسري",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "بلال بن أبي بردة",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "أبو نواس",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "حديث الرسول",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الطفيلي",
+    "kind": "night",
+    "mood": "مكر، ضحك",
+    "description": "رجل يتظاهر بالسكر والنعاس ليتخلّص من ضيف طرق بابه ليلاً.",
+    "prompt": "A man pretending to be drowsy at his door at night to avoid a guest",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "حديث إسماعيل بن غزوان",
+    "kind": "room",
+    "mood": "طرافة",
+    "description": "صاحب دار يحاسب سكّانه على كل حبّة وكل دلو ماء.",
+    "prompt": "A stingy landlord lecturing his tenants over a water jar",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "قصة أسد بن جاني",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "حديث الخليل",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "وصية بخيل",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "طرائف العنبري",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "طرائف فيلويه",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "علي الأعمى",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "ابن المقفع وابن جذام",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "أهل الجزيرة",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "محفوظ النقاش",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "بين رجلين ابليين",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "34": [
+   {
+    "title": "غلام صالح بن عفان",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "قصة ابن العقدي",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "36": [
+   {
+    "title": "حديث ابن جهانة",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "37": [
+   {
+    "title": "حديث المصري",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "38": [
+   {
+    "title": "أبو الهذيل",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "39": [
+   {
+    "title": "الأصمعي",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "40": [
+   {
+    "title": "طرائف شتى",
+    "kind": "room",
+    "mood": "ضيافة متكلّفة",
+    "description": "مضيف يراقب بقلق أيدي ضيوفه وهي تمتدّ إلى الطعام.",
+    "prompt": "A host anxiously watching his guests' hands reach for the food",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "43": [
+   {
+    "title": "عود إلى طرائف البخلاء",
+    "kind": "study",
+    "mood": "حجاج، فصاحة",
+    "description": "أديب يردّ بحماسة على رسالة البخيل، ويعدّد مآثر الكرم.",
+    "prompt": "An eloquent man passionately replying to a letter, praising generosity",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "44": [
+   {
+    "title": "حديث إبراهيم بن عبد العزيز",
+    "kind": "study",
+    "mood": "حجاج، فصاحة",
+    "description": "أديب يردّ بحماسة على رسالة البخيل، ويعدّد مآثر الكرم.",
+    "prompt": "An eloquent man passionately replying to a letter, praising generosity",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "45": [
+   {
+    "title": "حديث أبي المنجوف السدوسي",
+    "kind": "study",
+    "mood": "حجاج، فصاحة",
+    "description": "أديب يردّ بحماسة على رسالة البخيل، ويعدّد مآثر الكرم.",
+    "prompt": "An eloquent man passionately replying to a letter, praising generosity",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "46": [
+   {
+    "title": "عبد النور",
+    "kind": "study",
+    "mood": "حجاج، فصاحة",
+    "description": "أديب يردّ بحماسة على رسالة البخيل، ويعدّد مآثر الكرم.",
+    "prompt": "An eloquent man passionately replying to a letter, praising generosity",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ]
+ }
+}

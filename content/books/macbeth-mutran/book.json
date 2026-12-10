@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "slug": "macbeth-mutran",
+  "title": "مكبث",
+  "subtitle": "مأساة شكسبير بترجمة خليل مطران",
+  "author": "وليم شكسبير، بترجمة خليل مطران",
+  "authorDates": "شكسبير: 1564–1616م · مطران: 1872–1949م",
+  "language": "ar",
+  "era": "اسكتلندا في العصور الوسطى · ترجمة القاهرة",
+  "year": 1917,
+  "category": "مسرحية مترجمة",
+  "description": "قائد اسكتلندي تعده ساحرات بالمُلك، فتدفعه زوجته إلى قتل الملك، ثم يغرقان في الدم والخوف والجنون. مأساة الطموح والضمير بترجمة شاعر القطرين خليل مطران.",
+  "longDescription": [
+    "من أقصر مآسي شكسبير وأشدّها قتامة، ترجمها خليل مطران إلى نثر عربي جزل في خمسة فصول.",
+    "طموح بلا حدّ، وجريمة تجرّ أخرى، ويد لا يغسلها ماء البحار: درس خالد في عاقبة الظلم."
+  ],
+  "cover": {
+    "src": "/books/macbeth-mutran/cover.svg",
+    "alt": "غلاف مكبث",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a1a1a",
+  "tags": [
+    "مسرحية",
+    "أدب إنجليزي",
+    "شكسبير",
+    "خليل مطران"
+  ],
+  "moods": [
+    "ambition",
+    "anxiety",
+    "revolt"
+  ],
+  "source": {
+    "name": "«مكبث» بترجمة خليل مطران، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1368KhalilMutran/1368KhalilMutran.Macbeth/1368KhalilMutran.Macbeth.Hindawi052040814-ara1",
+    "retrieved": "2026-12-10",
+    "license": "الأصل والترجمة ملك عام: شكسبير توفي 1616، ومطران 1949.",
+    "fidelityNote": "النص كاملاً كما في المصدر (أشخاص الرواية والفصول الخمسة بتقسيم مطران للمشاهد) بعد إزالة أرقام صفحات الطبعة الورقية. اسم المتكلّم الذي يأتي في سطر وحده في المصدر وُصل بكلامه في فقرة واحدة («مكبث: …»)."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 31,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031"
+  ],
+  "artDirection": {
+    "style": "لوحات قوطية قاتمة: قلاع اسكتلندية في الضباب، ساحرات على أرض موحشة، دم وخناجر ومشاعل. رمادي فحمي وأحمر قانٍ.",
+    "promptPrefix": "Dark gothic painting, Scottish castles in mist, witches on a bleak heath, daggers and torches, charcoal grey and crimson, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1949,
+    "authorDeathNote": "المترجم خليل مطران: 1 يونيو 1949، القاهرة (والمؤلف شكسبير: 1616)",
+    "firstPublicationYear": 1917,
+    "firstPublicationNote": "ظهرت ترجمة مطران في القاهرة أوائل القرن العشرين؛ والمسرحية نحو 1606",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "author",
+        "name": "وليم شكسبير (مؤلف الأصل الإنجليزي)",
+        "rightsStatus": "public-domain",
+        "deathYear": 1616,
+        "note": "توفي 1616."
+      },
+      {
+        "role": "translator",
+        "name": "خليل مطران (المترجم)",
+        "rightsStatus": "public-domain",
+        "deathYear": 1949,
+        "note": "توفي 1949، فانقضت الحماية بمعيار 50 سنة (1999) و70 سنة (2019)."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من نسخة مؤسسة هنداوي في مدوّنة OpenITI. هنداوي تحفظ حقوق الغلاف والإخراج، والمدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل والترجمة ملك عام: شكسبير توفي 1616، ومطران 1949.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية المنقول عنها (OpenITI/هنداوي/الشاملة)، أو مطابقة النص بطبعة ورقية في الملكية العامة وتوثيقها.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1368KhalilMutran/1368KhalilMutran.Macbeth/1368KhalilMutran.Macbeth.Hindawi052040814-ara1",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل وكل المساهمين ملك عام بمعيار 50 سنة. التحفّظ على النسخة الرقمية كسائر نسخ المدوّنة. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-10",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد السبعة») بعد عرض الكتب السبعة والمحذوف منها والتحفّظ على النسخ الرقمية."
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-tibb-al-ruhani",
+  "title": "الطب الروحاني",
+  "subtitle": "في إصلاح أخلاق النفس",
+  "author": "أبو بكر محمد بن زكريا الرازي",
+  "authorDates": "ت. 313هـ / 925م",
+  "language": "ar",
+  "era": "العصر العباسي، الري وبغداد",
+  "year": 900,
+  "category": "فلسفة وأخلاق",
+  "description": "كتاب الطبيب الفيلسوف الرازي في علاج أمراض النفس كما يُعالج البدن: الهوى والعشق والعُجب والحسد والغضب والكذب والبخل والغمّ والشره، بالعقل والتدبّر.",
+  "longDescription": [
+    "كتبه الرازي، صاحب «الحاوي» وأعظم أطباء عصره، رسالةً موجزة في «طبّ النفوس»: يبدأ بمدح العقل، ثم يتتبّع عوارض النفس الرديئة واحداً واحداً ويصف لكلٍّ علاجه.",
+    "من أوائل كتب علم النفس الأخلاقي في العربية، ويظهر فيه منهج الطبيب: تشخيص، ثم علّة، ثم دواء."
+  ],
+  "cover": {
+    "src": "/books/al-tibb-al-ruhani/cover.svg",
+    "alt": "غلاف الطب الروحاني",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e5a6a",
+  "tags": [
+    "فلسفة",
+    "أخلاق",
+    "الرازي",
+    "علم النفس"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "anxiety"
+  ],
+  "source": {
+    "name": "«الطب الروحاني» ضمن «رسائل فلسفية» للرازي (بتحقيق باول كراوس، طبعة دار الآفاق الجديدة 1982) كما في مدوّنة OpenITI عن المكتبة الشاملة",
+    "url": "https://github.com/OpenITI/0325AH/blob/master/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.TibbRuhani/0313IbnZakariyyaRazi.TibbRuhani.Shamela0012834BK1-ara1",
+    "retrieved": "2026-12-10",
+    "license": "النص ملك عام: المؤلف توفي 313هـ، والمحقّق توفي 1944.",
+    "fidelityNote": "النص مطابق للمصدر في فصوله التسعة عشر الأولى. استُبعد الفصل العشرون «في الخوف من الموت» لأنه يبني حجّته على قول من يرى أن النفس تفنى بفناء الجسد، وهو مما يمسّ العقيدة. وصُحّح عنوان الفصل الثالث بضمّ شطريه («جملة قدمت قبل ذكر عوارض النفس الرديئة على انفرادها»)، ووُضع للفصلين الثاني والسابع عنواناهما من فهرس المؤلف."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 38,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المخطوطات الطبية الإسلامية: بيمارستان، وطبيب حكيم، ورموز للنفس والعقل. أزرق نيلي وذهب.",
+    "promptPrefix": "Islamic medical manuscript style, a wise physician in a bimaristan, indigo and gold, symbolic, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 925,
+    "authorDeathNote": "313هـ / 925م، الري",
+    "firstPublicationYear": 925,
+    "firstPublicationNote": "أُلّف أوائل القرن الرابع الهجري، ونشره محقّقاً باول كراوس في «رسائل فلسفية» (القاهرة 1939)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "باول كراوس (المحقّق)",
+        "rightsStatus": "public-domain",
+        "deathYear": 1944,
+        "note": "توفي 1944، فانقضت الحماية بمعيار 50 سنة (1994) و70 سنة (2014)."
+      },
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من نسخة «المكتبة الشاملة» في مدوّنة OpenITI، دون حواشي الطبعة وأرقامها. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "النص ملك عام: المؤلف توفي 313هـ، والمحقّق توفي 1944.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية المنقول عنها (OpenITI/هنداوي/الشاملة)، أو مطابقة النص بطبعة ورقية في الملكية العامة وتوثيقها.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0325AH/blob/master/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.TibbRuhani/0313IbnZakariyyaRazi.TibbRuhani.Shamela0012834BK1-ara1",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل وكل المساهمين ملك عام بمعيار 50 سنة. التحفّظ على النسخة الرقمية كسائر نسخ المدوّنة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

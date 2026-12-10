@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "slug": "fi-sabil-al-taj",
+  "title": "في سبيل التاج",
+  "subtitle": "عن مسرحية فرانسوا كوبيه",
+  "author": "فرانسوا كوبيه، بتعريب مصطفى لطفي المنفلوطي",
+  "authorDates": "كوبيه: 1842–1908م · المنفلوطي: 1876–1924م",
+  "language": "ar",
+  "era": "البلقان في القرن الرابع عشر · تعريب القاهرة 1920",
+  "year": 1920,
+  "category": "رواية مترجمة",
+  "description": "قسطنطين البلقاني يكتشف أن أباه يخون وطنه للعدو، فيقف بين حبّ الأب وحبّ الوطن. مأساة الواجب والتضحية، أهداها المنفلوطي إلى سعد زغلول.",
+  "longDescription": [
+    "عرّب المنفلوطي مسرحية الشاعر الفرنسي فرانسوا كوبيه «في سبيل التاج» (Pour la couronne، 1895) رواية نثرية، تدور أحداثها في البلقان زمن حروبه مع الدولة العثمانية.",
+    "بطل يختار الوطن على الأب، ويحمل سرّه وعاره صامتاً: قصة الضمير والوطنية والتضحية."
+  ],
+  "cover": {
+    "src": "/books/fi-sabil-al-taj/cover.svg",
+    "alt": "غلاف في سبيل التاج",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a4a1a",
+  "tags": [
+    "رواية",
+    "أدب فرنسي",
+    "المنفلوطي",
+    "الوطن"
+  ],
+  "moods": [
+    "loyalty",
+    "pride",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«في سبيل التاج» بتعريب المنفلوطي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1342MustafaLutfiManfaluti/1342MustafaLutfiManfaluti.FiSabilTaj/1342MustafaLutfiManfaluti.FiSabilTaj.Hindawi085247571-ara1",
+    "retrieved": "2026-12-10",
+    "license": "الأصل والتعريب ملك عام: كوبيه توفي 1908، والمنفلوطي 1924.",
+    "fidelityNote": "النص كاملاً كما في المصدر (إهداء المنفلوطي ومقدمة المؤلف والفصول) بعد إزالة أرقام صفحات الطبعة الورقية. استُبعدت مقدمة كتبها حسن الشريف (1920) لأنها ليست من الرواية ولم تُتحقّق حقوق كاتبها."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 52,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052"
+  ],
+  "artDirection": {
+    "style": "لوحات تاريخية بلقانية: قلاع جبلية، تيجان وسيوف، ساحات مدن حجرية، ليل ومشاعل. بنّي ذهبي وأحمر قاتم.",
+    "promptPrefix": "Historical Balkan painting, mountain fortresses, crowns and swords, stone city squares, torchlit nights, golden brown and dark red, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1924,
+    "authorDeathNote": "المعرِّب مصطفى لطفي المنفلوطي: 12 يوليو 1924، القاهرة (والمؤلف كوبيه: 1908)",
+    "firstPublicationYear": 1920,
+    "firstPublicationNote": "ظهر التعريب في القاهرة نحو 1920؛ والمسرحية الفرنسية 1895",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "author",
+        "name": "فرانسوا كوبيه (مؤلف الأصل الفرنسي)",
+        "rightsStatus": "public-domain",
+        "deathYear": 1908,
+        "note": "توفي 1908."
+      },
+      {
+        "role": "translator",
+        "name": "مصطفى لطفي المنفلوطي (المعرِّب)",
+        "rightsStatus": "public-domain",
+        "deathYear": 1924,
+        "note": "توفي 1924، فانقضت الحماية بالمعيارين."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من نسخة مؤسسة هنداوي في مدوّنة OpenITI. هنداوي تحفظ حقوق الغلاف والإخراج، والمدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل والتعريب ملك عام: كوبيه توفي 1908، والمنفلوطي 1924.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية المنقول عنها (OpenITI/هنداوي/الشاملة)، أو مطابقة النص بطبعة ورقية في الملكية العامة وتوثيقها.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1342MustafaLutfiManfaluti/1342MustafaLutfiManfaluti.FiSabilTaj/1342MustafaLutfiManfaluti.FiSabilTaj.Hindawi085247571-ara1",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل وكل المساهمين ملك عام بمعيار 50 سنة. التحفّظ على النسخة الرقمية كسائر نسخ المدوّنة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

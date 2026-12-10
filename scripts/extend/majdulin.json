@@ -1,0 +1,919 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {
+  "0": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "تحت ظلال الزيزفون",
+    "kind": "garden",
+    "mood": "شوق",
+    "description": "فتاة تكتب رسالة على مقعد تحت أشجار الزيزفون في الربيع.",
+    "prompt": "A young woman writing a letter on a bench under blooming linden trees",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خواطر استيفن",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "الوداع",
+    "kind": "river",
+    "mood": "فراق",
+    "description": "عاشقان يتوادعان عند البحيرة، والقارب ينتظر.",
+    "prompt": "Two lovers parting by a lake, a boat waiting",
+    "moods": [
+     "sorrow",
+     "love"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "حفلة رقص",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "41": [
+   {
+    "title": "الموت",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "51": [
+   {
+    "title": "الهذيان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "72": [
+   {
+    "title": "المقبرة",
+    "kind": "cemetery",
+    "mood": "حزن",
+    "description": "قبر تحت شجرة زيزفون عند الغروب، وعليه أزهار.",
+    "prompt": "A grave under a linden tree at sunset, with flowers",
+    "moods": [
+     "loss",
+     "sorrow"
+    ]
+   }
+  ],
+  "73": [
+   {
+    "title": "لحن الموت",
+    "kind": "palace",
+    "mood": "جلال",
+    "description": "مسرح موسيقي، وعازف ينحني على آلته والجمهور صامت.",
+    "prompt": "A concert hall, a musician bent over his instrument, a silent audience",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ماجدولين",
+    "kind": "garden",
+    "mood": "",
+    "description": "رواية حبّ حزينة بين الشاعر الفقير استيفن وماجدولين، تتقاطع فيها الرسائل والوعود، والمال والوفاء، تحت ظلال أشجار الزيزفون. من أشهر ما عرّبه المنفلوطي.",
+    "prompt": "",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "من إدوار إلى استيفن",
+    "kind": "garden",
+    "mood": "شوق",
+    "description": "فتاة تكتب رسالة على مقعد تحت أشجار الزيزفون في الربيع.",
+    "prompt": "A young woman writing a letter on a bench under blooming linden trees",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الحب",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الدعوة",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "المرأة",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الحيرة",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "من سوزان إلى ماجدولين",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "المكاشفة",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "النشوة",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "العهد",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "الخبر",
+    "kind": "room",
+    "mood": "شجن",
+    "description": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
+    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "السفر",
+    "kind": "river",
+    "mood": "فراق",
+    "description": "عاشقان يتوادعان عند البحيرة، والقارب ينتظر.",
+    "prompt": "Two lovers parting by a lake, a boat waiting",
+    "moods": [
+     "sorrow",
+     "love"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "river",
+    "mood": "فراق",
+    "description": "عاشقان يتوادعان عند البحيرة، والقارب ينتظر.",
+    "prompt": "Two lovers parting by a lake, a boat waiting",
+    "moods": [
+     "sorrow",
+     "love"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "river",
+    "mood": "فراق",
+    "description": "عاشقان يتوادعان عند البحيرة، والقارب ينتظر.",
+    "prompt": "Two lovers parting by a lake, a boat waiting",
+    "moods": [
+     "sorrow",
+     "love"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "river",
+    "mood": "فراق",
+    "description": "عاشقان يتوادعان عند البحيرة، والقارب ينتظر.",
+    "prompt": "Two lovers parting by a lake, a boat waiting",
+    "moods": [
+     "sorrow",
+     "love"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "النفس العالية",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "النفس الشعرية",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "من استيفن إلى إدوار",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "الطارق الجديد",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "التضحية",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "الصداقة",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "34": [
+   {
+    "title": "الفتنة",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "الملعب",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "36": [
+   {
+    "title": "الرجل والمرأة",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "37": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "38": [
+   {
+    "title": "الدسيسة",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "39": [
+   {
+    "title": "من أوجين إلى استيفن",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "40": [
+   {
+    "title": "المريض",
+    "kind": "palace",
+    "mood": "بريق",
+    "description": "قاعة رقص مضاءة بالثريات، وفتاة حائرة بين الراقصين.",
+    "prompt": "A chandelier-lit ballroom, a pensive girl among dancers",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "42": [
+   {
+    "title": "إدوار",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "43": [
+   {
+    "title": "سريرة المرأة",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "44": [
+   {
+    "title": "الجريدة العسكرية",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "45": [
+   {
+    "title": "بروتس",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "46": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "47": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "48": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "49": [
+   {
+    "title": "من استيفن إلى ماجدولين",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "50": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "room",
+    "mood": "فقد",
+    "description": "سرير مريض تضيئه شمعة، ويد تمسك يداً.",
+    "prompt": "A sickbed lit by a candle, a hand holding another hand",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "52": [
+   {
+    "title": "اليأس",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "53": [
+   {
+    "title": "السعادة",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "54": [
+   {
+    "title": "الهدوء",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "55": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "56": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "57": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "58": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "59": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "60": [
+   {
+    "title": "الوحدة النفسية",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "61": [
+   {
+    "title": "من سوزان إلى ماجدولين",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "62": [
+   {
+    "title": "قلب استيفن",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "63": [
+   {
+    "title": "قلب ماجدولين",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "64": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "65": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "66": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "67": [
+   {
+    "title": "من ماجدولين إلى سوزان",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "68": [
+   {
+    "title": "الدموع الأخيرة",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "69": [
+   {
+    "title": "قلب استيفن",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "70": [
+   {
+    "title": "الكارثة",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "71": [
+   {
+    "title": "من ماجدولين إلى استيفن",
+    "kind": "storm",
+    "mood": "اضطراب",
+    "description": "رجل يهيم في ليل عاصف.",
+    "prompt": "A man wandering in a stormy night",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "74": [
+   {
+    "title": "لحن الموت",
+    "kind": "palace",
+    "mood": "جلال",
+    "description": "مسرح موسيقي، وعازف ينحني على آلته والجمهور صامت.",
+    "prompt": "A concert hall, a musician bent over his instrument, a silent audience",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "75": [
+   {
+    "title": "النهاية",
+    "kind": "palace",
+    "mood": "جلال",
+    "description": "مسرح موسيقي، وعازف ينحني على آلته والجمهور صامت.",
+    "prompt": "A concert hall, a musician bent over his instrument, a silent audience",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

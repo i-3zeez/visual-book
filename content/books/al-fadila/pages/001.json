@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-fadila",
+  "number": 1,
+  "chapter": "إهداء الرواية",
+  "text": "يعجبني من الفتى الشجاعة والإقدام، ومن الفتاة الأدب والحياء؛ لأن شجاعة الفتى ملاك أخلاقه كلها، ولأن حياء الفتاة جمالها الذي لا جمال لها سواه، فأنا أهدي هذه الرواية إلى فتيان مصر وفتياتها؛ ليستفيد كل من فريقيهما الصفة التي أحب أن أراها فيه؛ وليضعا حياتهما المستقبلة على أساس الفضيلة كما وضعها بول وفرجيني.\n\nمصطفى لطفي المنفلوطي",
+  "scene": {
+    "title": "الإهداء",
+    "description": "كتاب مفتوح على مكتب عربي قديم، وبجانبه وردة بيضاء.",
+    "characters": [],
+    "setting": "study",
+    "mood": "وقار"
+  },
+  "image": {
+    "src": "/books/al-fadila/images/001.svg",
+    "alt": "كتاب مفتوح على مكتب عربي قديم، وبجانبه وردة بيضاء.",
+    "status": "placeholder",
+    "prompt": "An open book on an old Arabic desk beside a white rose",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "innocence"
+  ]
+}

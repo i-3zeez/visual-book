@@ -1,0 +1,113 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "إلى الشعراء",
+    "kind": "study",
+    "mood": "اعتزاز",
+    "description": "ريشة وقرطاس وشمعة على منضدة شاعر.",
+    "prompt": "A quill, parchment and candle on a poet's table",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أشخاص الرواية",
+    "kind": "city",
+    "mood": "تمهيد",
+    "description": "فارس نحيل بأنف طويل وقبعة بريشة يقف في شارع باريسي قديم.",
+    "prompt": "A lean cavalier with a long nose and plumed hat in an old Paris street",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "حانة بوروجونيا",
+    "kind": "court",
+    "mood": "صخب",
+    "description": "مسرح قديم في باريس يغصّ بالجمهور، وفارس يقفز إلى الخشبة.",
+    "prompt": "A crowded old Paris theater, a cavalier leaping onto the stage",
+    "moods": [
+     "pride",
+     "joy"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "المتشاعرون",
+    "kind": "room",
+    "mood": "دعابة",
+    "description": "دكّان حلواني يجتمع فيه الشعراء يتبادلون القصائد والفطائر.",
+    "prompt": "A pastry shop where poets gather trading poems and pastries",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "تحت الشرفة",
+    "kind": "night",
+    "mood": "حب",
+    "description": "رجل يهمس في الظلام تحت شرفة تتسلّقها أغصان الياسمين، وفتاة تصغي.",
+    "prompt": "A man whispering in darkness below a jasmine balcony, a woman listening",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الميدان",
+    "kind": "field",
+    "mood": "بسالة",
+    "description": "معسكر جنود محاصر في سهل، وفارس يعبر خطوط العدو برسالة.",
+    "prompt": "A besieged army camp on a plain, a cavalier crossing enemy lines with a letter",
+    "moods": [
+     "pride",
+     "loyalty"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "بعد خمسة عشر عاماً",
+    "kind": "garden",
+    "mood": "وداع",
+    "description": "حديقة دير في الخريف، وأوراق تتساقط على رجل جريح يقرأ رسالة.",
+    "prompt": "A convent garden in autumn, leaves falling on a wounded man reading a letter",
+    "moods": [
+     "loss",
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "اعتزاز",
+    "description": "ريشة وقرطاس وشمعة على منضدة شاعر.",
+    "prompt": "A quill, parchment and candle on a poet's table",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

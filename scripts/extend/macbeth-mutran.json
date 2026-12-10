@@ -1,0 +1,84 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {
+  "1": "صفحة العنوان",
+  "0": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "أشخاص الرواية",
+    "kind": "court",
+    "mood": "تمهيد",
+    "description": "قاعة قلعة اسكتلندية بها عرش خالٍ ودروع معلّقة.",
+    "prompt": "A Scottish castle hall with an empty throne and hanging shields",
+    "moods": []
+   }
+  ],
+  "3": [
+   {
+    "title": "الساحرات",
+    "kind": "storm",
+    "mood": "نذير",
+    "description": "ثلاث ساحرات على أرض موحشة تحت البرق.",
+    "prompt": "Three witches on a bleak heath under lightning",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الخنجر",
+    "kind": "night",
+    "mood": "رعب",
+    "description": "خنجر معلّق في الهواء في ممرّ مظلم.",
+    "prompt": "A dagger floating in the air in a dark corridor",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "المأدبة والطيف",
+    "kind": "court",
+    "mood": "هلع",
+    "description": "مأدبة ملكية، والملك يرتجف أمام كرسي خالٍ.",
+    "prompt": "A royal banquet, the king trembling before an empty chair",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الكهف والنبوءة",
+    "kind": "cave",
+    "mood": "غموض",
+    "description": "قدر يغلي في كهف، وأطياف تتصاعد من البخار.",
+    "prompt": "A cauldron boiling in a cave, apparitions rising from the steam",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الغابة تزحف",
+    "kind": "forest",
+    "mood": "حسم",
+    "description": "جنود يحملون أغصان الشجر ويتقدّمون نحو قلعة.",
+    "prompt": "Soldiers carrying tree branches advancing toward a castle",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ]
+ }
+}

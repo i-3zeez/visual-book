@@ -119,6 +119,7 @@
     }
   ],
   "relations": [
+    {"to": "ingres", "type": "inspired", "note": "رسم آنغر باغانيني بالقلم في روما (1819).", "source": {"name": "Wikipedia — Jean-Auguste-Dominique Ingres", "url": "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"}},
     {
       "to": "liszt",
       "type": "inspired",

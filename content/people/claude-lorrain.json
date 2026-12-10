@@ -1,0 +1,115 @@
+{
+  "slug": "claude-lorrain",
+  "name": "كلود لوران",
+  "fullName": "كلود جيليه",
+  "nameLatin": "Claude Lorrain",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1600,
+    "approx": true,
+    "label": "نحو 1600",
+    "place": {
+      "name": "شامان (اللورين)",
+      "country": "FR",
+      "lat": 48.42,
+      "lon": 6.27
+    }
+  },
+  "died": {
+    "year": 1682,
+    "date": "1682-11-23",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5
+    }
+  },
+  "summary": "رسّام مناظر فرنسي عاش في روما، سيّد ضوء الشمس الذهبي في المناظر المثالية.",
+  "bio": {
+    "early": [
+      "وُلد في شامان بإقليم اللورين الذي نُسب إليه، وتيتّم صغيراً، وذهب إلى روما فتى يعمل خادماً ومساعداً لرسّام."
+    ],
+    "life": [
+      "قضى حياته كلها تقريباً في روما، يرسم المناظر المثالية للريف الإيطالي والموانئ عند الشروق والغروب.",
+      "ابتكر لوحات يكون فيها الضوء نفسه موضوعاً، وجمع رسومه في «كتاب الحقيقة» لحماية أعماله من التقليد."
+    ],
+    "death": [
+      "توفي في روما في 23 نوفمبر 1682."
+    ],
+    "distinction": [
+      "الضوء: الشمس في قلب اللوحة.",
+      "المنظر: الريف المثالي.",
+      "الأثر: أستاذ تيرنر والرسّامين الإنجليز."
+    ]
+  },
+  "works": [
+    {
+      "title": "ميناء عند غروب الشمس",
+      "year": 1639,
+      "kind": "لوحة"
+    },
+    {
+      "title": "كتاب الحقيقة",
+      "year": 1635,
+      "kind": "رسوم"
+    },
+    {
+      "title": "منظر مع رقصة",
+      "year": 1648,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "شامان (اللورين)",
+      "country": "FR",
+      "lat": 48.42,
+      "lon": 6.27,
+      "from": 1600,
+      "note": "مولده"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1613,
+      "to": 1682,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "turner",
+      "type": "influenced",
+      "note": "أوصى تيرنر بأن تُعلّق لوحتان له إلى جانب لوحتين لكلود لوران في المتحف الوطني بلندن.",
+      "source": {
+        "name": "Wikipedia — Claude Lorrain",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Claude Lorrain"
+    },
+    {
+      "name": "Wikipedia — Claude Lorrain",
+      "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+    }
+  ]
+}

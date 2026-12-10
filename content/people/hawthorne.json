@@ -1,0 +1,163 @@
+{
+  "slug": "hawthorne",
+  "name": "ناثانيال هوثورن",
+  "fullName": "ناثانيال هوثورن",
+  "nameLatin": "Nathaniel Hawthorne",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي",
+    "قاصّ"
+  ],
+  "country": "US",
+  "countries": [
+    "GB",
+    "IT"
+  ],
+  "era": "القرن التاسع عشر",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1804,
+    "date": "1804-07-04",
+    "place": {
+      "name": "سالم (ماساتشوستس)",
+      "country": "US",
+      "lat": 42.52,
+      "lon": -70.9
+    }
+  },
+  "died": {
+    "year": 1864,
+    "date": "1864-05-19",
+    "place": {
+      "name": "بليموث (نيوهامبشير)",
+      "country": "US",
+      "lat": 43.76,
+      "lon": -71.69
+    }
+  },
+  "summary": "روائي أمريكي، صاحب «الحرف القرمزي»، من مؤسّسي الرواية الأمريكية.",
+  "bio": {
+    "early": [
+      "وُلد في سالم بماساتشوستس لأسرة قديمة، ومات أبوه البحّار وهو في الرابعة، ودرس في كلية بودوين مع لونغفلو."
+    ],
+    "life": [
+      "قضى اثني عشر عاماً يكتب في عزلة، ثم نشر «حكايات مكرّرة» (1837)، وعمل في الجمارك.",
+      "نشر «الحرف القرمزي» (1850) عن قسوة المجتمع وعزلة الإنسان، ثم «البيت ذو الجملونات السبعة» (1851)، وصادق ملفيل حين جاوره في بيركشاير.",
+      "عُيّن قنصلاً أمريكياً في ليفربول (1853–1857)، ثم أقام في إيطاليا."
+    ],
+    "death": [
+      "توفي في رحلة في بليموث بنيوهامبشير في 19 مايو 1864."
+    ],
+    "distinction": [
+      "الرمز: الحرف القرمزي رمز الذنب والكرامة.",
+      "التاريخ: نيو إنجلاند القديمة.",
+      "الأثر: أبو الرواية الأمريكية النفسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "حكايات مكرّرة",
+      "titleOriginal": "Twice-Told Tales",
+      "year": 1837,
+      "kind": "قصص"
+    },
+    {
+      "title": "الحرف القرمزي",
+      "titleOriginal": "The Scarlet Letter",
+      "year": 1850,
+      "kind": "رواية"
+    },
+    {
+      "title": "البيت ذو الجملونات السبعة",
+      "titleOriginal": "The House of the Seven Gables",
+      "year": 1851,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سالم (ماساتشوستس)",
+      "country": "US",
+      "lat": 42.52,
+      "lon": -70.9,
+      "from": 1804,
+      "note": "مولده"
+    },
+    {
+      "name": "برونزويك (مين)",
+      "country": "US",
+      "lat": 43.91,
+      "lon": -69.96,
+      "from": 1821,
+      "to": 1825,
+      "note": "كلية بودوين"
+    },
+    {
+      "name": "كونكورد (ماساتشوستس)",
+      "country": "US",
+      "lat": 42.46,
+      "lon": -71.35,
+      "from": 1842,
+      "to": 1864,
+      "note": "إقامته"
+    },
+    {
+      "name": "ليفربول",
+      "country": "GB",
+      "lat": 53.41,
+      "lon": -2.98,
+      "from": 1853,
+      "to": 1857,
+      "note": "قنصلاً"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1858,
+      "to": 1859
+    },
+    {
+      "name": "بليموث (نيوهامبشير)",
+      "country": "US",
+      "lat": 43.76,
+      "lon": -71.69,
+      "from": 1864,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "melville",
+      "type": "friend",
+      "note": "صادق هوثورن ملفيل في بيركشاير، فأهدى إليه ملفيل «موبي ديك» (1851).",
+      "source": {
+        "name": "Wikipedia — Nathaniel Hawthorne",
+        "url": "https://en.wikipedia.org/wiki/Nathaniel_Hawthorne"
+      }
+    },
+    {
+      "to": "longfellow",
+      "type": "friend",
+      "note": "زميله في كلية بودوين وصديقه، وراجع لونغفلو «حكايات مكرّرة» بإعجاب.",
+      "source": {
+        "name": "Wikipedia — Nathaniel Hawthorne",
+        "url": "https://en.wikipedia.org/wiki/Nathaniel_Hawthorne"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Nathaniel Hawthorne"
+    },
+    {
+      "name": "Wikipedia — Nathaniel Hawthorne",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Hawthorne"
+    }
+  ]
+}

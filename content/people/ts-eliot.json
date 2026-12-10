@@ -1,0 +1,157 @@
+{
+  "slug": "ts-eliot",
+  "name": "ت. س. إليوت",
+  "fullName": "توماس ستيرنز إليوت",
+  "nameLatin": "T. S. Eliot",
+  "fields": [
+    "poetry",
+    "literature"
+  ],
+  "roles": [
+    "شاعر",
+    "ناقد",
+    "مسرحي"
+  ],
+  "country": "US",
+  "countries": [
+    "GB"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1888,
+    "date": "1888-09-26",
+    "place": {
+      "name": "سانت لويس",
+      "country": "US",
+      "lat": 38.63,
+      "lon": -90.2
+    }
+  },
+  "died": {
+    "year": 1965,
+    "date": "1965-01-04",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "شاعر وناقد أمريكي-بريطاني، صاحب «الأرض اليباب»، أثّر تأثيراً كبيراً في الشعر الحرّ العربي.",
+  "bio": {
+    "early": [
+      "وُلد في سانت لويس، ودرس في هارفارد الفلسفة واللغات، ثم في السوربون وأكسفورد."
+    ],
+    "life": [
+      "استقر في إنجلترا (1914)، وعمل في مصرف لويدز، ونشر «أغنية حب ج. ألفرد بروفروك» (1915).",
+      "نشر «الأرض اليباب» (1922) فغيّرت الشعر الحديث، وكتب مقالات نقدية منها «التراث والموهبة الفردية» و«هاملت ومشكلاته».",
+      "عمل في دار نشر «فيبر»، وكتب «الرباعيات الأربع» ومسرحيات شعرية، ونال نوبل للآداب (1948)."
+    ],
+    "death": [
+      "توفي في لندن في 4 يناير 1965."
+    ],
+    "distinction": [
+      "الحداثة: «الأرض اليباب» قصيدة القرن.",
+      "النقد: التراث والموهبة.",
+      "الأثر: ألهم روّاد الشعر الحرّ العربي."
+    ]
+  },
+  "works": [
+    {
+      "title": "أغنية حب ج. ألفرد بروفروك",
+      "titleOriginal": "The Love Song of J. Alfred Prufrock",
+      "year": 1915,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "الأرض اليباب",
+      "titleOriginal": "The Waste Land",
+      "year": 1922,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "الرباعيات الأربع",
+      "titleOriginal": "Four Quartets",
+      "year": 1943,
+      "kind": "قصائد"
+    },
+    {
+      "title": "كتاب القطط العملية للعجوز بوسوم",
+      "titleOriginal": "Old Possum's Book of Practical Cats",
+      "year": 1939,
+      "kind": "شعر"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سانت لويس",
+      "country": "US",
+      "lat": 38.63,
+      "lon": -90.2,
+      "from": 1888,
+      "note": "مولده"
+    },
+    {
+      "name": "كامبريدج (ماساتشوستس)",
+      "country": "US",
+      "lat": 42.37,
+      "lon": -71.11,
+      "from": 1906,
+      "to": 1914,
+      "note": "هارفارد"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1910,
+      "note": "السوربون"
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1914
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1915,
+      "to": 1965,
+      "note": "إقامته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "al-sayyab",
+      "type": "influenced",
+      "note": "تأثّر السيّاب بإليوت، ولا سيما «الأرض اليباب»، في رموزه وأساطيره.",
+      "source": {
+        "name": "Wikipedia — Badr Shakir al-Sayyab",
+        "url": "https://en.wikipedia.org/wiki/Badr_Shakir_al-Sayyab"
+      }
+    },
+    {
+      "to": "shakespeare",
+      "type": "wrote-about",
+      "note": "كتب إليوت مقالته الشهيرة «هاملت ومشكلاته» (1919).",
+      "source": {
+        "name": "Wikipedia — Hamlet and His Problems",
+        "url": "https://en.wikipedia.org/wiki/Hamlet_and_His_Problems"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — T. S. Eliot"
+    },
+    {
+      "name": "Wikipedia — T. S. Eliot",
+      "url": "https://en.wikipedia.org/wiki/T._S._Eliot"
+    }
+  ]
+}

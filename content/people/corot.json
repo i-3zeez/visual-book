@@ -1,0 +1,142 @@
+{
+  "slug": "corot",
+  "name": "كامي كورو",
+  "fullName": "جان-باتيست كامي كورو",
+  "nameLatin": "Camille Corot",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "القرن التاسع عشر",
+  "schools": [
+    "realism"
+  ],
+  "born": {
+    "year": 1796,
+    "date": "1796-07-16",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1875,
+    "date": "1875-02-22",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام مناظر فرنسي، جسر بين الكلاسيكية والانطباعية، وأستاذ أجيال من رسّامي الطبيعة.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأسرة تاجرة، وعمل في تجارة الأقمشة حتى السادسة والعشرين، ثم تفرّغ للرسم."
+    ],
+    "life": [
+      "أقام في إيطاليا (1825–1828) يرسم المناظر في الهواء الطلق بضوء صافٍ.",
+      "رسم غابة فونتينبلو مع رسّامي باربيزون، ثم اشتهر بمناظره الفضية الحالمة مثل «ذكرى مورتيفونتين» (1864).",
+      "كان كريماً يعين الفنانين الفقراء، ونصح الشبّان ومنهم بيسارو وموريزو."
+    ],
+    "death": [
+      "توفي في باريس في 22 فبراير 1875."
+    ],
+    "distinction": [
+      "الطبيعة: الرسم في الهواء الطلق.",
+      "الضوء: رماديات فضية حالمة.",
+      "الأستاذ: معلّم الانطباعيين الأوائل."
+    ]
+  },
+  "works": [
+    {
+      "title": "جسر نارني",
+      "year": 1826,
+      "kind": "لوحة"
+    },
+    {
+      "title": "ذكرى مورتيفونتين",
+      "year": 1864,
+      "kind": "لوحة"
+    },
+    {
+      "title": "المرأة ذات اللؤلؤة",
+      "year": 1869,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1796,
+      "to": 1875,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1825,
+      "to": 1828,
+      "note": "سنوات إيطاليا"
+    },
+    {
+      "name": "باربيزون",
+      "country": "FR",
+      "lat": 48.44,
+      "lon": 2.6,
+      "from": 1830,
+      "note": "غابة فونتينبلو"
+    },
+    {
+      "name": "فيل دافريه",
+      "country": "FR",
+      "lat": 48.82,
+      "lon": 2.19,
+      "from": 1817,
+      "to": 1875,
+      "note": "بيت الأسرة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "pissarro",
+      "type": "taught",
+      "note": "قدّم بيسارو نفسه في معارضه الأولى «تلميذ كورو».",
+      "source": {
+        "name": "Wikipedia — Camille Pissarro",
+        "url": "https://en.wikipedia.org/wiki/Camille_Pissarro"
+      }
+    },
+    {
+      "to": "monet",
+      "type": "influenced",
+      "note": "أعجب مونيه بكورو وقال: «هناك معلّم واحد هنا، هو كورو».",
+      "source": {
+        "name": "Wikipedia — Camille Corot",
+        "url": "https://en.wikipedia.org/wiki/Camille_Corot"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Camille Corot"
+    },
+    {
+      "name": "Wikipedia — Camille Corot",
+      "url": "https://en.wikipedia.org/wiki/Camille_Corot"
+    }
+  ]
+}

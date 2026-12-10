@@ -1,0 +1,134 @@
+{
+  "slug": "kierkegaard",
+  "name": "سورين كيركغارد",
+  "fullName": "سورين آبي كيركغارد",
+  "nameLatin": "Søren Kierkegaard",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف",
+    "كاتب"
+  ],
+  "country": "DK",
+  "countries": [
+    "DE"
+  ],
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1813,
+    "date": "1813-05-05",
+    "place": {
+      "name": "كوبنهاغن",
+      "country": "DK",
+      "lat": 55.68,
+      "lon": 12.57
+    }
+  },
+  "died": {
+    "year": 1855,
+    "date": "1855-11-11",
+    "place": {
+      "name": "كوبنهاغن",
+      "country": "DK",
+      "lat": 55.68,
+      "lon": 12.57
+    }
+  },
+  "summary": "فيلسوف دنماركي، يُعدّ أبا الوجودية، كتب عن الفرد والقلق والاختيار.",
+  "bio": {
+    "early": [
+      "وُلد في كوبنهاغن لتاجر ثري متديّن، ودرس اللاهوت والفلسفة في جامعتها."
+    ],
+    "life": [
+      "نشر أول كتبه (1838) نقداً لرواية أندرسن «مجرد عازف كمان».",
+      "سافر إلى برلين (1841) فحضر محاضرات شيلنغ، ثم عاد فنشر بأسماء مستعارة «إمّا... أو» (1843) و«خوف ورعدة» و«مفهوم القلق»، ناقداً فلسفة هيغل الشاملة باسم الفرد الحيّ.",
+      "رأى أن الإنسان يمرّ بمراحل: جمالية وأخلاقية ودينية، وأن الحقيقة تُعاش بالاختيار."
+    ],
+    "death": [
+      "سقط في الشارع وتوفي في كوبنهاغن في 11 نوفمبر 1855 في الثانية والأربعين."
+    ],
+    "distinction": [
+      "الفرد: الإنسان الحيّ لا النسق.",
+      "القلق: «دوار الحرية».",
+      "الأثر: أبو الوجودية."
+    ]
+  },
+  "works": [
+    {
+      "title": "من أوراق رجل ما زال حيّاً",
+      "year": 1838,
+      "kind": "نقد"
+    },
+    {
+      "title": "إمّا... أو",
+      "titleOriginal": "Enten – Eller",
+      "year": 1843,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "خوف ورعدة",
+      "year": 1843,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "مفهوم القلق",
+      "year": 1844,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "المرض حتى الموت",
+      "year": 1849,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كوبنهاغن",
+      "country": "DK",
+      "lat": 55.68,
+      "lon": 12.57,
+      "from": 1813,
+      "to": 1855,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1841,
+      "to": 1842,
+      "note": "محاضرات شيلنغ"
+    }
+  ],
+  "relations": [
+    {
+      "to": "andersen",
+      "type": "wrote-about",
+      "note": "كان أول كتب كيركغارد «من أوراق رجل ما زال حيّاً» (1838) نقداً لرواية أندرسن «مجرد عازف كمان».",
+      "source": {
+        "name": "Wikipedia — Søren Kierkegaard",
+        "url": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+      }
+    },
+    {
+      "to": "hegel",
+      "type": "rival",
+      "note": "بنى كيركغارد فلسفته على نقد نسق هيغل الشامل باسم الفرد.",
+      "source": {
+        "name": "Wikipedia — Søren Kierkegaard",
+        "url": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Søren Kierkegaard"
+    },
+    {
+      "name": "Wikipedia — Søren Kierkegaard",
+      "url": "https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard"
+    }
+  ]
+}

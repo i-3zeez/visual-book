@@ -1,0 +1,159 @@
+{
+  "slug": "hegel",
+  "name": "غيورغ فيلهلم فريدريش هيغل",
+  "fullName": "غيورغ فيلهلم فريدريش هيغل",
+  "nameLatin": "Georg Wilhelm Friedrich Hegel",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "DE",
+  "era": "المثالية الألمانية",
+  "born": {
+    "year": 1770,
+    "date": "1770-08-27",
+    "place": {
+      "name": "شتوتغارت",
+      "country": "DE",
+      "lat": 48.78,
+      "lon": 9.18
+    }
+  },
+  "died": {
+    "year": 1831,
+    "date": "1831-11-14",
+    "place": {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4
+    }
+  },
+  "summary": "فيلسوف ألماني، صاحب «فينومينولوجيا الروح» والجدل الهيغلي، من أعظم فلاسفة المثالية الألمانية.",
+  "bio": {
+    "early": [
+      "وُلد في شتوتغارت لموظف حكومي، ودرس في معهد توبنغن حيث سكن غرفة واحدة مع الشاعر هولدرلين والفيلسوف شيلنغ."
+    ],
+    "life": [
+      "عمل مربّياً في برن وفرانكفورت، ثم درّس في جامعة يينا، وأتمّ «فينومينولوجيا الروح» (1807) والجيش الفرنسي يدخل المدينة.",
+      "أدار مدرسة ثانوية في نورنبرغ وكتب «علم المنطق» (1812–1816)، ثم صار أستاذاً في هايدلبرغ فبرلين (1818) فبلغت شهرته القمة.",
+      "رأى التاريخ مسيرة يتقدّم فيها العقل عبر تناقضات تُحلّ في مركّب أعلى."
+    ],
+    "death": [
+      "توفي في برلين في 14 نوفمبر 1831 في وباء الكوليرا."
+    ],
+    "distinction": [
+      "الجدل: الفكرة ونقيضها والمركّب.",
+      "التاريخ: مسيرة الحرية.",
+      "الأثر: شغلت فلسفته القرنين التاليين."
+    ]
+  },
+  "works": [
+    {
+      "title": "فينومينولوجيا الروح",
+      "titleOriginal": "Phänomenologie des Geistes",
+      "year": 1807,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "علم المنطق",
+      "titleOriginal": "Wissenschaft der Logik",
+      "year": 1812,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "موسوعة العلوم الفلسفية",
+      "year": 1817,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "مبادئ فلسفة الحق",
+      "year": 1820,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "شتوتغارت",
+      "country": "DE",
+      "lat": 48.78,
+      "lon": 9.18,
+      "from": 1770,
+      "note": "مولده"
+    },
+    {
+      "name": "توبنغن",
+      "country": "DE",
+      "lat": 48.52,
+      "lon": 9.06,
+      "from": 1788,
+      "to": 1793,
+      "note": "الدراسة"
+    },
+    {
+      "name": "ينا",
+      "country": "DE",
+      "lat": 50.93,
+      "lon": 11.59,
+      "from": 1801,
+      "to": 1807,
+      "note": "«الفينومينولوجيا»"
+    },
+    {
+      "name": "نورنبرغ",
+      "country": "DE",
+      "lat": 49.45,
+      "lon": 11.08,
+      "from": 1808,
+      "to": 1816
+    },
+    {
+      "name": "هايدلبرغ",
+      "country": "DE",
+      "lat": 49.41,
+      "lon": 8.69,
+      "from": 1816,
+      "to": 1818
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1818,
+      "to": 1831,
+      "note": "الأستاذية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "holderlin",
+      "type": "friend",
+      "note": "سكن هيغل وهولدرلين غرفة واحدة في معهد توبنغن، وجمعتهما صداقة الشباب.",
+      "source": {
+        "name": "Wikipedia — Georg Wilhelm Friedrich Hegel",
+        "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+      }
+    },
+    {
+      "to": "kant",
+      "type": "wrote-about",
+      "note": "انطلقت فلسفة هيغل من نقد فلسفة كانط ومحاولة تجاوزها.",
+      "source": {
+        "name": "Wikipedia — Georg Wilhelm Friedrich Hegel",
+        "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Georg Wilhelm Friedrich Hegel"
+    },
+    {
+      "name": "Wikipedia — Georg Wilhelm Friedrich Hegel",
+      "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel"
+    }
+  ]
+}

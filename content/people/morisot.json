@@ -1,0 +1,121 @@
+{
+  "slug": "morisot",
+  "name": "بيرث موريزو",
+  "gender": "female",
+  "fullName": "بيرث ماري بولين موريزو",
+  "nameLatin": "Berthe Morisot",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّامة"
+  ],
+  "country": "FR",
+  "era": "الانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1841,
+    "date": "1841-01-14",
+    "place": {
+      "name": "بورج",
+      "country": "FR",
+      "lat": 47.08,
+      "lon": 2.4
+    }
+  },
+  "died": {
+    "year": 1895,
+    "date": "1895-03-02",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّامة فرنسية، من مؤسّسي الانطباعية، عرضت في معرضهم الأول سنة 1874.",
+  "bio": {
+    "early": [
+      "وُلدت في بورج لأسرة موظّف كبير، وتعلّمت الرسم مع أختها، ونسخت لوحات اللوفر، وتلقّت نصائح كورو."
+    ],
+    "life": [
+      "عرفت مانيه سنة 1868 فرسمها مرات عديدة، ثم تزوّجت أخاه أوجين مانيه (1874).",
+      "شاركت في المعرض الانطباعي الأول (1874) وفي سبعة من معارضهم الثمانية، ورسمت الحياة اليومية للنساء والأطفال بضربات خفيفة سريعة، ومنها «المهد» (1872)."
+    ],
+    "death": [
+      "توفيت في باريس في 2 مارس 1895."
+    ],
+    "distinction": [
+      "الانطباعية: من مؤسّسيها.",
+      "الخفّة: ضربات سريعة وألوان فاتحة.",
+      "الحياة الحميمة: الأم والطفل والبيت."
+    ]
+  },
+  "works": [
+    {
+      "title": "المهد",
+      "year": 1872,
+      "kind": "لوحة"
+    },
+    {
+      "title": "امرأة في زينتها",
+      "year": 1876,
+      "kind": "لوحة"
+    },
+    {
+      "title": "يوم صيف",
+      "year": 1879,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بورج",
+      "country": "FR",
+      "lat": 47.08,
+      "lon": 2.4,
+      "from": 1841,
+      "note": "مولدها"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1852,
+      "to": 1895,
+      "note": "حياتها ووفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "manet",
+      "type": "family",
+      "note": "رسمها مانيه مرات عديدة، وتزوّجت أخاه أوجين مانيه سنة 1874.",
+      "source": {
+        "name": "Wikipedia — Berthe Morisot",
+        "url": "https://en.wikipedia.org/wiki/Berthe_Morisot"
+      }
+    },
+    {
+      "to": "renoir",
+      "type": "friend",
+      "note": "كانت صديقة رينوار، وجمعتهما معارض الانطباعيين.",
+      "source": {
+        "name": "Wikipedia — Berthe Morisot",
+        "url": "https://en.wikipedia.org/wiki/Berthe_Morisot"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Berthe Morisot"
+    },
+    {
+      "name": "Wikipedia — Berthe Morisot",
+      "url": "https://en.wikipedia.org/wiki/Berthe_Morisot"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "pasternak",
+  "name": "بوريس باسترناك",
+  "fullName": "بوريس ليونيدوفيتش باسترناك",
+  "nameLatin": "Boris Pasternak",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "روائي",
+    "مترجم"
+  ],
+  "country": "RU",
+  "countries": [
+    "DE"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1890,
+    "date": "1890-02-10",
+    "place": {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62
+    }
+  },
+  "died": {
+    "year": 1960,
+    "date": "1960-05-30",
+    "place": {
+      "name": "بيريديلكينو",
+      "country": "RU",
+      "lat": 55.65,
+      "lon": 37.33
+    }
+  },
+  "summary": "شاعر وروائي روسي، صاحب «دكتور جيفاغو»، ومُنح جائزة نوبل للآداب 1958.",
+  "bio": {
+    "early": [
+      "وُلد في موسكو لأب رسّام وأمّ عازفة بيانو، ودرس التأليف الموسيقي ست سنين متأثّراً بسكريابين، ثم الفلسفة في ماربورغ بألمانيا (1912)."
+    ],
+    "life": [
+      "نشر ديوان «أختي الحياة» (1922) فصار من كبار شعراء جيله.",
+      "اشتغل بالترجمة سنوات، فنقل إلى الروسية مسرحيات شكسبير و«فاوست» لغوته.",
+      "كتب «دكتور جيفاغو» عن مثقف في زمن الثورة، فنُشرت أولاً في إيطاليا (1957)، ومُنح نوبل (1958) فأُجبر على رفضها."
+    ],
+    "death": [
+      "توفي في بيريديلكينو قرب موسكو في 30 مايو 1960."
+    ],
+    "distinction": [
+      "الشعر: صور طازجة ولغة متدفّقة.",
+      "الرواية: «دكتور جيفاغو» ملحمة العصر.",
+      "الترجمة: شكسبير وغوته بالروسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "أختي الحياة",
+      "year": 1922,
+      "kind": "ديوان"
+    },
+    {
+      "title": "الطفولة المبكرة لليوفرز",
+      "year": 1922,
+      "kind": "قصة"
+    },
+    {
+      "title": "دكتور جيفاغو",
+      "titleOriginal": "Доктор Живаго",
+      "year": 1957,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1890,
+      "note": "مولده"
+    },
+    {
+      "name": "ماربورغ",
+      "country": "DE",
+      "lat": 50.81,
+      "lon": 8.77,
+      "from": 1912,
+      "note": "دراسة الفلسفة"
+    },
+    {
+      "name": "بيريديلكينو",
+      "country": "RU",
+      "lat": 55.65,
+      "lon": 37.33,
+      "from": 1936,
+      "to": 1960,
+      "note": "بيته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "shakespeare",
+      "type": "translated",
+      "note": "ترجم باسترناك مسرحيات شكسبير الكبرى إلى الروسية، منها «هاملت».",
+      "source": {
+        "name": "Wikipedia — Boris Pasternak",
+        "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
+      }
+    },
+    {
+      "to": "goethe",
+      "type": "translated",
+      "note": "ترجم «فاوست» لغوته إلى الروسية.",
+      "source": {
+        "name": "Wikipedia — Boris Pasternak",
+        "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
+      }
+    },
+    {
+      "to": "tsvetaeva",
+      "type": "friend",
+      "note": "جمعت باسترناك وتسفيتاييفا صداقة ومراسلات طويلة.",
+      "source": {
+        "name": "Wikipedia — Boris Pasternak",
+        "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Boris Pasternak"
+    },
+    {
+      "name": "Wikipedia — Boris Pasternak",
+      "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
+    }
+  ]
+}

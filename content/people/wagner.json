@@ -150,6 +150,7 @@
     }
   ],
   "relations": [
+    {"to": "bruckner", "type": "influenced", "note": "أهدى بروكنر سيمفونيته الثالثة إلى فاغنر بعد زيارته في بايرويت (1873).", "source": {"name": "Wikipedia — Anton Bruckner", "url": "https://en.wikipedia.org/wiki/Anton_Bruckner"}},
     {"to": "kandinsky", "type": "influenced", "note": "سمع كاندينسكي «لوهنغرين» لفاغنر فرأى الألوان في الموسيقى، وكان ذلك من أسباب تحوّله إلى الرسم.", "source": {"name": "Wikipedia — Wassily Kandinsky", "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"}},
     {
       "to": "liszt",

@@ -98,6 +98,7 @@
     }
   ],
   "relations": [
+    {"to": "cooper", "type": "influenced", "note": "لُقّب كوبر «سكوت أمريكا» لأنه نقل رواية سكوت التاريخية إلى البراري الأمريكية.", "source": {"name": "Wikipedia — James Fenimore Cooper", "url": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper"}},
     {"to": "donizetti", "type": "inspired", "note": "بنى دونيزيتي أوبرا «لوتشيا دي لاميرمور» (1835) على رواية سكوت «عروس لاميرمور».", "source": {"name": "Wikipedia — Lucia di Lammermoor", "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor"}},
     {
       "to": "jane-austen",

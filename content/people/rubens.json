@@ -120,6 +120,7 @@
     }
   ],
   "relations": [
+    {"to": "van-dyck", "type": "taught", "note": "عمل فان دايك في صباه أبرز مساعدي روبنز في مرسمه بأنتويرب.", "source": {"name": "Wikipedia — Anthony van Dyck", "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"}},
     {"to": "delacroix", "type": "influenced", "note": "تعلّم دولاكروا من ألوان روبنز وحركة لوحاته.", "source": {"name": "Wikipedia — Eugène Delacroix", "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"}},
     {
       "to": "velazquez",

@@ -95,6 +95,7 @@
     }
   ],
   "relations": [
+    {"to": "racine", "type": "influenced", "note": "بنى راسين «فيدرا» و«أندروماك» على مآسي يوريبيدس.", "source": {"name": "Wikipedia — Phèdre", "url": "https://en.wikipedia.org/wiki/Ph%C3%A8dre"}},
     {
       "to": "sophocles",
       "type": "rival",

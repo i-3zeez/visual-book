@@ -1,0 +1,160 @@
+{
+  "slug": "mickiewicz",
+  "name": "آدم ميتسكيفيتش",
+  "fullName": "آدم برنارد ميتسكيفيتش",
+  "nameLatin": "Adam Mickiewicz",
+  "fields": [
+    "poetry"
+  ],
+  "roles": [
+    "شاعر"
+  ],
+  "country": "PL",
+  "countries": [
+    "LT",
+    "RU",
+    "FR"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1798,
+    "date": "1798-12-24",
+    "place": {
+      "name": "نوفوغرودك",
+      "country": "BY",
+      "lat": 53.6,
+      "lon": 25.83
+    }
+  },
+  "died": {
+    "year": 1855,
+    "date": "1855-11-26",
+    "place": {
+      "name": "القسطنطينية",
+      "country": "TR",
+      "lat": 41.01,
+      "lon": 28.98
+    }
+  },
+  "summary": "شاعر بولندي، أكبر شعراء بولندا الرومانسيين، صاحب ملحمة «السيد تاديوش».",
+  "bio": {
+    "early": [
+      "وُلد قرب نوفوغرودك في بيلاروسيا اليوم، ودرس في جامعة فيلنيوس."
+    ],
+    "life": [
+      "نشر «القصائد والأغاني» (1822) فافتتح الرومانسية البولندية، ثم نُفي إلى روسيا (1824–1829) فعرف بوشكين وأدباء موسكو وبطرسبرغ.",
+      "زار غوته في فايمار (1829)، ثم استقر في باريس فكتب «السيد تاديوش» (1834) ملحمة الحياة في الريف الليتواني، ودرّس الآداب السلافية في الكوليج دو فرانس."
+    ],
+    "death": [
+      "توفي في إسطنبول في 26 نوفمبر 1855 وهو يحاول تشكيل فرقة بولندية في حرب القرم، ونُقل رفاته إلى كراكوف."
+    ],
+    "distinction": [
+      "الملحمة: «السيد تاديوش» ملحمة بولندا الوطنية.",
+      "الرومانسية: رائدها في بولندا.",
+      "المنفى: شاعر الغربة."
+    ]
+  },
+  "works": [
+    {
+      "title": "القصائد والأغاني",
+      "year": 1822,
+      "kind": "ديوان"
+    },
+    {
+      "title": "سونيتات القرم",
+      "year": 1826,
+      "kind": "سونيتات"
+    },
+    {
+      "title": "السيد تاديوش",
+      "titleOriginal": "Pan Tadeusz",
+      "year": 1834,
+      "kind": "ملحمة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نوفوغرودك",
+      "country": "BY",
+      "lat": 53.6,
+      "lon": 25.83,
+      "from": 1798,
+      "note": "مولده"
+    },
+    {
+      "name": "فيلنيوس",
+      "country": "LT",
+      "lat": 54.69,
+      "lon": 25.28,
+      "from": 1815,
+      "to": 1824,
+      "note": "الدراسة"
+    },
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1825,
+      "to": 1829,
+      "note": "المنفى"
+    },
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1829,
+      "note": "زيارة غوته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1832,
+      "to": 1855,
+      "note": "إقامته"
+    },
+    {
+      "name": "القسطنطينية",
+      "country": "TR",
+      "lat": 41.01,
+      "lon": 28.98,
+      "from": 1855,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "pushkin",
+      "type": "friend",
+      "note": "تعارف ميتسكيفيتش وبوشكين في موسكو وبطرسبرغ أثناء منفاه، وترجم بوشكين بعض قصائده.",
+      "source": {
+        "name": "Wikipedia — Adam Mickiewicz",
+        "url": "https://en.wikipedia.org/wiki/Adam_Mickiewicz"
+      }
+    },
+    {
+      "to": "goethe",
+      "type": "met",
+      "note": "زار ميتسكيفيتش غوته في فايمار سنة 1829.",
+      "source": {
+        "name": "Wikipedia — Adam Mickiewicz",
+        "url": "https://en.wikipedia.org/wiki/Adam_Mickiewicz"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Adam Mickiewicz"
+    },
+    {
+      "name": "Wikipedia — Adam Mickiewicz",
+      "url": "https://en.wikipedia.org/wiki/Adam_Mickiewicz"
+    }
+  ]
+}

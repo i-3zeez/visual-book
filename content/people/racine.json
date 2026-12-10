@@ -1,0 +1,129 @@
+{
+  "slug": "racine",
+  "name": "جان راسين",
+  "fullName": "جان راسين",
+  "nameLatin": "Jean Racine",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "مسرحي",
+    "شاعر"
+  ],
+  "country": "FR",
+  "era": "القرن السابع عشر",
+  "born": {
+    "year": 1639,
+    "date": "1639-12-22",
+    "place": {
+      "name": "لا فيرتيه ميلون",
+      "country": "FR",
+      "lat": 49.18,
+      "lon": 3.13
+    }
+  },
+  "died": {
+    "year": 1699,
+    "date": "1699-04-21",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "مسرحي فرنسي، أعظم كتّاب التراجيديا الكلاسيكية الفرنسية، صاحب «أندروماك» و«فيدرا».",
+  "bio": {
+    "early": [
+      "وُلد في لا فيرتيه ميلون وتيتّم صغيراً، فربّته جدّته، وتعلّم في مدرسة بور رويال اليونانية واللاتينية."
+    ],
+    "life": [
+      "قدّم موليير أولى مسرحياته «الطيبية» (1664) و«الإسكندر» (1665)، ثم نقل راسين «الإسكندر» إلى فرقة منافسة فانقطع ما بينهما.",
+      "توالت روائعه: «أندروماك» (1667) و«بريتانيكوس» و«بيرينيس» و«فيدرا» (1677)، بشعر صافٍ وعواطف محتدمة.",
+      "عيّنه لويس الرابع عشر مؤرّخاً للملك (1677) مع صديقه بوالو، فترك المسرح سنين."
+    ],
+    "death": [
+      "توفي في باريس في 21 أبريل 1699."
+    ],
+    "distinction": [
+      "التراجيديا: عاطفة في قالب صارم.",
+      "الشعر: أنقى الشعر الفرنسي.",
+      "الإيجاز: قلة الشخصيات وشدة الصراع."
+    ]
+  },
+  "works": [
+    {
+      "title": "أندروماك",
+      "titleOriginal": "Andromaque",
+      "year": 1667,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "بريتانيكوس",
+      "titleOriginal": "Britannicus",
+      "year": 1669,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "بيرينيس",
+      "titleOriginal": "Bérénice",
+      "year": 1670,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "فيدرا",
+      "titleOriginal": "Phèdre",
+      "year": 1677,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لا فيرتيه ميلون",
+      "country": "FR",
+      "lat": 49.18,
+      "lon": 3.13,
+      "from": 1639,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1663,
+      "to": 1699,
+      "note": "المسرح ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "moliere",
+      "type": "rival",
+      "note": "قدّم موليير أولى مسرحيات راسين، ثم انقطع ما بينهما حين نقل راسين «الإسكندر» إلى فرقة منافسة (1665).",
+      "source": {
+        "name": "Wikipedia — Jean Racine",
+        "url": "https://en.wikipedia.org/wiki/Jean_Racine"
+      }
+    },
+    {
+      "to": "la-fontaine",
+      "type": "friend",
+      "note": "كان راسين ولافونتين من حلقة أدبية واحدة مع موليير وبوالو.",
+      "source": {
+        "name": "Wikipedia — Jean Racine",
+        "url": "https://en.wikipedia.org/wiki/Jean_Racine"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jean Racine"
+    },
+    {
+      "name": "Wikipedia — Jean Racine",
+      "url": "https://en.wikipedia.org/wiki/Jean_Racine"
+    }
+  ]
+}

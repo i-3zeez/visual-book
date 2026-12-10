@@ -1,0 +1,138 @@
+{
+  "slug": "ingres",
+  "name": "جان أوغست دومينيك آنغر",
+  "fullName": "جان أوغست دومينيك آنغر",
+  "nameLatin": "Jean-Auguste-Dominique Ingres",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "الكلاسيكية الجديدة",
+  "born": {
+    "year": 1780,
+    "date": "1780-08-29",
+    "place": {
+      "name": "مونتوبان",
+      "country": "FR",
+      "lat": 44.02,
+      "lon": 1.35
+    }
+  },
+  "died": {
+    "year": 1867,
+    "date": "1867-01-14",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام فرنسي من أعلام الكلاسيكية الجديدة، سيّد الخط والرسم الدقيق والبورتريه.",
+  "bio": {
+    "early": [
+      "وُلد في مونتوبان لأب فنان علّمه الرسم والكمان، ودرس في مرسم دافيد، ونال جائزة روما (1801)."
+    ],
+    "life": [
+      "أقام في روما وفلورنسا ثماني عشرة سنة يرسم البورتريهات بالقلم، ومنها رسمه الشهير لعازف الكمان باغانيني (1819).",
+      "عاد إلى باريس فصار زعيم الكلاسيكيين في مقابل دولاكروا زعيم الرومانسيين، ثم أدار الأكاديمية الفرنسية في روما (1835–1841).",
+      "رسم صوراً شخصية شهيرة مثل «السيد برتان» (1832) و«مدام موتيسييه»."
+    ],
+    "death": [
+      "توفي في باريس في 14 يناير 1867."
+    ],
+    "distinction": [
+      "الخط: «الرسم هو أمانة الفن».",
+      "البورتريه: دقة ونقاء.",
+      "الهواية: «كمان آنغر» صار تعبيراً فرنسياً عن الهواية الثانية."
+    ]
+  },
+  "works": [
+    {
+      "title": "السيد برتان",
+      "year": 1832,
+      "kind": "لوحة"
+    },
+    {
+      "title": "مدام موتيسييه",
+      "year": 1856,
+      "kind": "لوحة"
+    },
+    {
+      "title": "باغانيني",
+      "year": 1819,
+      "kind": "رسم بالقلم"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "مونتوبان",
+      "country": "FR",
+      "lat": 44.02,
+      "lon": 1.35,
+      "from": 1780,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1797,
+      "to": 1867,
+      "note": "التعلّم ثم المجد ووفاته"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1806,
+      "to": 1820,
+      "note": "الإقامة الطويلة"
+    },
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1820,
+      "to": 1824
+    }
+  ],
+  "relations": [
+    {
+      "to": "degas",
+      "type": "influenced",
+      "note": "زار ديغا الشاب آنغر فنصحه: «ارسم خطوطاً يا شاب، كثيراً من الخطوط».",
+      "source": {
+        "name": "Wikipedia — Edgar Degas",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+      }
+    },
+    {
+      "to": "delacroix",
+      "type": "rival",
+      "note": "تنافس آنغر الكلاسيكي ودولاكروا الرومانسي على زعامة الفن الفرنسي.",
+      "source": {
+        "name": "Wikipedia — Jean-Auguste-Dominique Ingres",
+        "url": "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jean-Auguste-Dominique Ingres"
+    },
+    {
+      "name": "Wikipedia — Jean-Auguste-Dominique Ingres",
+      "url": "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"
+    }
+  ]
+}

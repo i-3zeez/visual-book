@@ -133,6 +133,14 @@ ${[0, 1, 2, 3, 4, 5, 6].map((k) => `<line x1="${120 + k * 60}" y1="${620 - Math.
 ${[0, 1, 2, 3].map((k) => `<line x1="${170}" y1="${606 + k * 10}" x2="${280}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="${320}" y1="${606 + k * 10}" x2="${430}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/>`).join("")}
 <rect x="440" y="470" width="30" height="110" fill="#efe4d0"/><path d="M455,470 c-14,-24 0,-46 0,-60 c0,14 14,36 0,60 Z" fill="#f8c860"/>
 <path d="M200,440 L240,560 M200,440 L170,560" stroke="url(#gold)" stroke-width="6"/><circle cx="200" cy="436" r="9" fill="url(#gold)"/>`, ground: "#141820" },
+  // الحرب والسلم: نسر نابليوني وراية وثريّا صالون
+  "war-and-peace-1": { bg: ["#1a0e0e", "#4a2424", "#9a6a4a"], sun: "#f4dcb0", motif: `
+<path d="M0,640 L600,640 L600,900 L0,900 Z" fill="#2a1414"/>
+<line x1="180" y1="640" x2="180" y2="380" stroke="url(#gold)" stroke-width="6"/>
+<path d="M183,385 Q260,360 330,395 Q260,420 183,440 Z" fill="#7a2020"/>
+<path d="M420,360 l0,40 M380,400 Q420,430 460,400" stroke="url(#gold)" stroke-width="4" fill="none"/>
+${[0, 1, 2, 3, 4].map((k) => `<circle cx="${380 + k * 20}" cy="${408 + (k % 2) * 8}" r="6" fill="#f8d880"/>`).join("")}
+<path d="M300,560 l-30,30 l30,-8 l30,8 Z M300,560 l0,60" stroke="#e8d8b0" stroke-width="3" fill="#e8d8b0"/>`, ground: "#1a0c0c" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

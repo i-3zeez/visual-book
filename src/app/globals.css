@@ -1339,6 +1339,10 @@ html, body { overflow-x: clip; }
 .mood-art { border-radius: var(--radius-sm); overflow: hidden; margin: 0.6rem 0 0.2rem; aspect-ratio: 4 / 3; background: var(--surface-2); }
 .mood-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .mood-book-cover { width: 56%; max-width: 165px; margin: 0.6rem 0 0.2rem; }
+/* كتيّب المصدر بجانب عنوان القصيدة أو الخاطرة */
+.mood-src { display: flex; align-items: flex-start; gap: 0.9rem; }
+.mood-src-text { flex: 1; min-width: 0; }
+.mood-card .mood-src-cover { flex: 0 0 auto; width: 74px; max-width: none; margin: 0.15rem 0 0.4rem; }
 .mood-actions { margin-top: 1.4rem; }
 .mood-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
 .mood-chip {
@@ -1663,6 +1667,9 @@ body:not(:has(.reader))::before {
 a:focus-visible > :is(.mag-toc-title, .mag-mini-title)::after {
   opacity: 1; transform: none;
 }
+/* في لوحة «في مثل هذا اليوم» يتبع الاسمَ نصٌّ في السطر نفسه، فالسهم يتّسع من صفر ويُزيح ما بعده بدل أن يقع تحته */
+.dp-event-text > a::after { width: 0; margin-inline-end: 0; transition: opacity 0.22s var(--ease, ease), transform 0.22s var(--ease, ease), width 0.22s var(--ease, ease); }
+.dp-event-text > a:is(:hover, :focus-visible)::after { width: 1.3em; }
 @media (prefers-reduced-motion: reduce) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
       .dp-event-text > a, .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,

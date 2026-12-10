@@ -87,9 +87,25 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
             <BookCover book={{ title: pick.title, author: pick.by, cover: pick.image }} />
           </div>
         )}
-        <h3 className="mood-card-title">{pick.title}</h3>
-        <div className="mood-card-by">{pick.by}</div>
-        {pick.from && <div className="mood-card-from">{pick.from}</div>}
+        {pick.source && pick.slot !== "book" ? (
+          // كتيّب صغير بجانب القصيدة أو الخاطرة: الكتاب الذي أُخذت منه، ويُفتح عند المرور كبقية الكتب
+          <div className="mood-src">
+            <div className="mood-src-text">
+              <h3 className="mood-card-title">{pick.title}</h3>
+              <div className="mood-card-by">{pick.by}</div>
+              {pick.from && <div className="mood-card-from">{pick.from}</div>}
+            </div>
+            <div className="mood-book-cover mood-src-cover" title={`من «${pick.source.title}»`}>
+              <BookCover book={pick.source} />
+            </div>
+          </div>
+        ) : (
+          <>
+            <h3 className="mood-card-title">{pick.title}</h3>
+            <div className="mood-card-by">{pick.by}</div>
+            {pick.from && <div className="mood-card-from">{pick.from}</div>}
+          </>
+        )}
         {pick.excerpt && (pick.verse
           ? <Poem text={pick.excerpt} className="mood-poem" />
           : <p className="mood-excerpt">{pick.excerpt}</p>)}
@@ -202,7 +218,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
                 const p = picks[id];
                 return p
                   ? <PickCard key={`${id}-${p.key}`} pick={p} label={label} />
-                  : <div key={id} className="mood-card mood-card-empty"><div className="mood-card-kind">{label}</div><p>لم نجد بعدُ {label} لهذا الشعور. قريباً.</p></div>;
+                  : <div key={id} className="mood-card mood-card-empty"><div className="mood-card-kind">{label}</div><p>لم نجد لهذا الشعور ما يناسبه في هذا الرفّ بعد، وسيُضاف قريباً.</p></div>;
               })}
             </div>
             {canShuffle && (

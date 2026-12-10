@@ -185,8 +185,12 @@ export function DayPanel() {
             <p className="dp-event-text">
               {it.type === "birth" || it.type === "death" ? (
                 <>
-                  {it.person?.href ? <Link href={it.person.href}>{it.person.name}</Link> : <strong>{it.person?.name}</strong>}
-                  <Flag code={it.person?.country} />
+                  {it.person?.href ? (
+                    // العلم داخل الرابط حتى يأتي سهم «انتقل» بعده ولا يغطّيه العلم
+                    <Link href={it.person.href}>{it.person.name}<Flag code={it.person.country} /></Link>
+                  ) : (
+                    <><strong>{it.person?.name}</strong><Flag code={it.person?.country} /></>
+                  )}
                   {it.text ? <> — {digits(it.text)}</> : null}
                 </>
               ) : digits(it.text)}

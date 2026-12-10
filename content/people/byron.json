@@ -133,6 +133,7 @@
     }
   ],
   "relations": [
+    {"to": "delacroix", "type": "inspired", "note": "رسم دولاكروا «موت ساردانابال» (1827) مستوحياً مسرحية بايرون.", "source": {"name": "Wikipedia — The Death of Sardanapalus", "url": "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus"}},
     {
       "to": "ada-lovelace",
       "type": "family",

@@ -89,6 +89,7 @@
     }
   ],
   "relations": [
+    {"to": "kandinsky", "type": "influenced", "note": "ترك كاندينسكي القانون إلى الرسم بعد أن رأى في موسكو إحدى لوحات «أكوام القش» لمونيه (1896).", "source": {"name": "Wikipedia — Wassily Kandinsky", "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"}},
     {"to": "van-gogh", "type": "influenced", "note": "تعرّف فان غوخ في باريس سنة 1886 على لوحات الانطباعيين ومنهم مونيه ففتّح ألوانه.", "source": {"name": "Wikipedia — Vincent van Gogh", "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh"}}
   ],
   "sources": [

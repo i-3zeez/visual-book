@@ -41,6 +41,7 @@
     { "name": "مراكش", "country": "MA", "lat": 31.63, "lon": -8.0, "to": 1185, "note": "في بلاط الموحّدين، ووفاته" }
   ],
   "relations": [
+    {"to": "defoe", "type": "influenced", "note": "يرى باحثون أن الترجمة الإنجليزية لـ«حي بن يقظان» (1708) ربما ألهمت ديفو «روبنسون كروزو».", "source": {"name": "Wikipedia — Hayy ibn Yaqdhan", "url": "https://en.wikipedia.org/wiki/Hayy_ibn_Yaqdhan"}},
     {"to": "al-bitruji", "type": "taught", "note": "تتلمذ البطروجي على ابن طفيل في الفلك والفلسفة، وصرّح بذلك في كتابه.", "source": {"name": "Wikipedia — Nur ad-Din al-Bitruji", "url": "https://en.wikipedia.org/wiki/Nur_ad-Din_al-Bitruji"}},
     {
       "to": "ibn-rushd",

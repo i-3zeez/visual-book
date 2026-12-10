@@ -133,6 +133,8 @@
     }
   ],
   "relations": [
+    {"to": "iqbal", "type": "inspired", "note": "نظم إقبال ديوانه الفارسي «رسالة المشرق» (1923) جواباً على «الديوان الشرقي للمؤلف الغربي» لغوته.", "source": {"name": "Wikipedia — Payam-i-Mashriq", "url": "https://en.wikipedia.org/wiki/Payam-i-Mashriq"}},
+    {"to": "edward-said", "type": "inspired", "note": "سمّى إدوارد سعيد وبارنبويم أوركسترتهما «الديوان الغربي الشرقي» باسم ديوان غوته.", "source": {"name": "Wikipedia — West–Eastern Divan Orchestra", "url": "https://en.wikipedia.org/wiki/West%E2%80%93Eastern_Divan_Orchestra"}},
     {"to": "friedrich", "type": "met", "note": "زار غوته مرسم فريدريش في دريسدن وأعجب بلوحاته، وطلب منه دراسات للسحب.", "source": {"name": "Wikipedia — Caspar David Friedrich", "url": "https://en.wikipedia.org/wiki/Caspar_David_Friedrich"}},
     {
       "to": "beethoven",

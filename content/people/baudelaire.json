@@ -101,6 +101,7 @@
     }
   ],
   "relations": [
+    {"to": "delacroix", "type": "wrote-about", "note": "كتب بودلير عن دولاكروا في نقده الفني ورآه أعظم رسّامي عصره.", "source": {"name": "Wikipedia — Eugène Delacroix", "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"}},
     {
       "to": "poe",
       "type": "translated",

@@ -1,0 +1,113 @@
+{
+  "slug": "purcell",
+  "name": "هنري بورسيل",
+  "fullName": "هنري بورسيل",
+  "nameLatin": "Henry Purcell",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف أرغن"
+  ],
+  "country": "GB",
+  "era": "الباروك",
+  "schools": [
+    "baroque"
+  ],
+  "born": {
+    "year": 1659,
+    "date": "1659-09-10",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1695,
+    "date": "1695-11-21",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "مؤلّف إنجليزي، أعظم موسيقيي إنجلترا في الباروك، صاحب أوبرا «ديدو وإينياس».",
+  "bio": {
+    "early": [
+      "وُلد في لندن لأسرة موسيقيين، وغنّى صغيراً في جوقة البلاط الملكي."
+    ],
+    "life": [
+      "عُيّن عازف الأرغن في وستمنستر سنة 1679 وهو في العشرين، ثم مؤلّفاً لموسيقى البلاط.",
+      "ألّف «ديدو وإينياس» (نحو 1689) عن قصة من «الإنيادة» لفرجيل، ومنها لحن «رثاء ديدو» الشهير.",
+      "كتب موسيقى المسرح «الملك آرثر» (1691) و«الملكة الجنّيّة» (1692) المأخوذة من شكسبير، وموسيقى جنازة الملكة ماري (1695)."
+    ],
+    "death": [
+      "توفي في لندن في 21 نوفمبر 1695 في السادسة والثلاثين."
+    ],
+    "distinction": [
+      "اللحن: ألحان إنجليزية خالدة.",
+      "المسرح: أول أوبرا إنجليزية عظيمة.",
+      "الأثر: ظلّ أعظم إنجليزي حتى إلغار."
+    ]
+  },
+  "works": [
+    {
+      "title": "ديدو وإينياس",
+      "titleOriginal": "Dido and Aeneas",
+      "year": 1689,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "الملك آرثر",
+      "titleOriginal": "King Arthur",
+      "year": 1691,
+      "kind": "موسيقى مسرح"
+    },
+    {
+      "title": "الملكة الجنّيّة",
+      "titleOriginal": "The Fairy-Queen",
+      "year": 1692,
+      "kind": "موسيقى مسرح"
+    },
+    {
+      "title": "موسيقى جنازة الملكة ماري",
+      "year": 1695,
+      "kind": "موسيقى"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1659,
+      "to": 1695,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "handel",
+      "type": "influenced",
+      "note": "تأثّر هاندل حين استقر في لندن بأسلوب بورسيل في الكتابة للكلمات الإنجليزية.",
+      "source": {
+        "name": "Wikipedia — Henry Purcell",
+        "url": "https://en.wikipedia.org/wiki/Henry_Purcell"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Henry Purcell"
+    },
+    {
+      "name": "Wikipedia — Henry Purcell",
+      "url": "https://en.wikipedia.org/wiki/Henry_Purcell"
+    }
+  ]
+}

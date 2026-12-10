@@ -1,0 +1,113 @@
+{
+  "slug": "seurat",
+  "name": "جورج سورا",
+  "fullName": "جورج بيير سورا",
+  "nameLatin": "Georges Seurat",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "FR",
+  "era": "ما بعد الانطباعية",
+  "schools": [
+    "impressionism"
+  ],
+  "born": {
+    "year": 1859,
+    "date": "1859-12-02",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1891,
+    "date": "1891-03-29",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "رسّام فرنسي، مبتكر التنقيطية التي تبني اللوحة من نقاط ألوان صغيرة تمتزج في عين الناظر.",
+  "bio": {
+    "early": [
+      "وُلد في باريس لأسرة ميسورة، ودرس في مدرسة الفنون الجميلة، وقرأ نظريات اللون العلمية لشفرول وغيره."
+    ],
+    "life": [
+      "رُفضت لوحته «المستحمّون في أسنيير» (1884) فعرضها مع المستقلين، وصادق بول سينياك.",
+      "قضى عامين في «يوم أحد على جزيرة لا غراند جات» (1884–1886) فكانت بياناً للأسلوب الجديد في آخر معارض الانطباعيين.",
+      "رسم «العرض» و«الراقصات» و«السيرك» يدرس أثر الخطوط في المشاعر."
+    ],
+    "death": [
+      "مات فجأة في باريس في 29 مارس 1891 في الحادية والثلاثين."
+    ],
+    "distinction": [
+      "التنقيط: نقاط ألوان صافية متجاورة.",
+      "العلم: الرسم بنظريات البصريات.",
+      "الأثر: ما بعد الانطباعية."
+    ]
+  },
+  "works": [
+    {
+      "title": "المستحمّون في أسنيير",
+      "year": 1884,
+      "kind": "لوحة"
+    },
+    {
+      "title": "يوم أحد على جزيرة لا غراند جات",
+      "year": 1886,
+      "kind": "لوحة"
+    },
+    {
+      "title": "السيرك",
+      "year": 1891,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1859,
+      "to": 1891,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "pissarro",
+      "type": "influenced",
+      "note": "تبنّى بيسارو التنقيطية سنوات بعد لقائه سورا سنة 1885.",
+      "source": {
+        "name": "Wikipedia — Georges Seurat",
+        "url": "https://en.wikipedia.org/wiki/Georges_Seurat"
+      }
+    },
+    {
+      "to": "van-gogh",
+      "type": "influenced",
+      "note": "جرّب فان غوخ في باريس ضربات النقاط تأثّراً بسورا، وزار مرسمه قبل رحيله إلى آرل.",
+      "source": {
+        "name": "Wikipedia — Georges Seurat",
+        "url": "https://en.wikipedia.org/wiki/Georges_Seurat"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Georges Seurat"
+    },
+    {
+      "name": "Wikipedia — Georges Seurat",
+      "url": "https://en.wikipedia.org/wiki/Georges_Seurat"
+    }
+  ]
+}

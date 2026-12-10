@@ -1,0 +1,125 @@
+{
+  "slug": "offenbach",
+  "name": "جاك أوفنباخ",
+  "fullName": "جاك أوفنباخ",
+  "nameLatin": "Jacques Offenbach",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "عازف تشيلو"
+  ],
+  "country": "FR",
+  "countries": [
+    "DE"
+  ],
+  "era": "القرن التاسع عشر",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1819,
+    "date": "1819-06-20",
+    "place": {
+      "name": "كولونيا",
+      "country": "DE",
+      "lat": 50.94,
+      "lon": 6.96
+    }
+  },
+  "died": {
+    "year": 1880,
+    "date": "1880-10-05",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "مؤلّف فرنسي ألماني المولد، أبو الأوبريت، صاحب «أورفيوس في العالم السفلي» و«حكايات هوفمان».",
+  "bio": {
+    "early": [
+      "وُلد في كولونيا لأب موسيقي، وأُرسل في الرابعة عشرة إلى باريس فدرس التشيلو في معهدها الموسيقي."
+    ],
+    "life": [
+      "عزف التشيلو في أوركسترا الأوبرا الكوميدية وصار من أمهر عازفيه، ثم افتتح مسرحه «البوف باريزيان» (1855).",
+      "ألّف «أورفيوس في العالم السفلي» (1858) ومنها رقصة «الكانكان» الشهيرة، ثم «هيلين الجميلة» و«الحياة الباريسية» فصار نجم باريس في عهد الإمبراطورية الثانية.",
+      "قضى سنواته الأخيرة في أوبرا جادّة هي «حكايات هوفمان»."
+    ],
+    "death": [
+      "توفي في باريس في 5 أكتوبر 1880 قبل عرض «حكايات هوفمان» (1881)."
+    ],
+    "distinction": [
+      "المرح: أوبريت ساخرة خفيفة.",
+      "اللحن: «الكانكان» و«باركارول».",
+      "الإنتاج: نحو مئة عمل مسرحي."
+    ]
+  },
+  "works": [
+    {
+      "title": "أورفيوس في العالم السفلي",
+      "titleOriginal": "Orphée aux enfers",
+      "year": 1858,
+      "kind": "أوبريت"
+    },
+    {
+      "title": "هيلين الجميلة",
+      "titleOriginal": "La belle Hélène",
+      "year": 1864,
+      "kind": "أوبريت"
+    },
+    {
+      "title": "الحياة الباريسية",
+      "titleOriginal": "La vie parisienne",
+      "year": 1866,
+      "kind": "أوبريت"
+    },
+    {
+      "title": "حكايات هوفمان",
+      "titleOriginal": "Les contes d'Hoffmann",
+      "year": 1881,
+      "kind": "أوبرا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كولونيا",
+      "country": "DE",
+      "lat": 50.94,
+      "lon": 6.96,
+      "from": 1819,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1833,
+      "to": 1880,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rossini",
+      "type": "met",
+      "note": "كان روسيني يلقّب أوفنباخ بـ«موتسارت الشانزليزيه».",
+      "source": {
+        "name": "Wikipedia — Jacques Offenbach",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Offenbach"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jacques Offenbach"
+    },
+    {
+      "name": "Wikipedia — Jacques Offenbach",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Offenbach"
+    }
+  ]
+}

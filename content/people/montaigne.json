@@ -1,0 +1,132 @@
+{
+  "slug": "montaigne",
+  "name": "ميشيل دي مونتين",
+  "fullName": "ميشيل إيكيم دي مونتين",
+  "nameLatin": "Michel de Montaigne",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "كاتب",
+    "فيلسوف"
+  ],
+  "country": "FR",
+  "countries": [
+    "IT"
+  ],
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1533,
+    "date": "1533-02-28",
+    "place": {
+      "name": "قصر مونتين",
+      "country": "FR",
+      "lat": 44.88,
+      "lon": 0.03
+    }
+  },
+  "died": {
+    "year": 1592,
+    "date": "1592-09-13",
+    "place": {
+      "name": "قصر مونتين",
+      "country": "FR",
+      "lat": 44.88,
+      "lon": 0.03
+    }
+  },
+  "summary": "كاتب فرنسي، مبتكر فنّ المقالة، صاحب «المقالات» التي جعل فيها نفسه موضوعاً لفهم الإنسان.",
+  "bio": {
+    "early": [
+      "وُلد في قصر أسرته قرب بوردو، وربّاه أبوه على اللاتينية لغةً أولى قبل الفرنسية."
+    ],
+    "life": [
+      "عمل قاضياً في برلمان بوردو، وصادق الكاتب إتيان دو لا بويسي، فلما مات حزن عليه طويلاً.",
+      "اعتزل في برج قصره سنة 1571 بين كتبه، وأخذ يكتب «المقالات» (1580، ثم 1588) في الصداقة والتربية والموت والعادات، وشعاره: «ماذا أعرف؟».",
+      "رحل إلى ألمانيا وإيطاليا (1580–1581)، ثم انتُخب عمدةً لبوردو مرتين."
+    ],
+    "death": [
+      "توفي في قصره في 13 سبتمبر 1592."
+    ],
+    "distinction": [
+      "المقالة: ابتكر الجنس الأدبي واسمه.",
+      "الذات: معرفة النفس طريقاً إلى معرفة الإنسان.",
+      "الاعتدال: حكمة متسامحة متشككة."
+    ]
+  },
+  "works": [
+    {
+      "title": "المقالات",
+      "titleOriginal": "Essais",
+      "year": 1580,
+      "kind": "مقالات"
+    },
+    {
+      "title": "يوميات الرحلة إلى إيطاليا",
+      "year": 1581,
+      "kind": "رحلة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "قصر مونتين",
+      "country": "FR",
+      "lat": 44.88,
+      "lon": 0.03,
+      "from": 1533,
+      "to": 1592,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "بوردو",
+      "country": "FR",
+      "lat": 44.84,
+      "lon": -0.58,
+      "from": 1557,
+      "to": 1585,
+      "note": "القضاء والعمودية"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "from": 1580,
+      "to": 1581,
+      "note": "الرحلة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "shakespeare",
+      "type": "influenced",
+      "note": "نقل شكسبير في «العاصفة» من مقالة مونتين «عن أكلة لحوم البشر» بترجمة فلوريو الإنجليزية.",
+      "source": {
+        "name": "Wikipedia — Michel de Montaigne",
+        "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
+      }
+    },
+    {
+      "to": "pascal",
+      "type": "influenced",
+      "note": "قرأ باسكال مونتين بعمق وحاوره في «الخواطر» و«حديث مع السيد دو ساسي».",
+      "source": {
+        "name": "Wikipedia — Michel de Montaigne",
+        "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Michel de Montaigne"
+    },
+    {
+      "name": "Wikipedia — Michel de Montaigne",
+      "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
+    }
+  ]
+}

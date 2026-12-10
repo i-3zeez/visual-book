@@ -128,6 +128,7 @@
     }
   ],
   "relations": [
+    {"to": "conan-doyle", "type": "influenced", "note": "أقرّ كونان دويل بأن محقق بو «دوبان» سبق شيرلوك هولمز وكان قدوته الأولى.", "source": {"name": "Wikipedia — Arthur Conan Doyle", "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"}},
     {
       "to": "dickens",
       "type": "met",

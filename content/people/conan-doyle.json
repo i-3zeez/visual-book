@@ -1,0 +1,153 @@
+{
+  "slug": "conan-doyle",
+  "name": "آرثر كونان دويل",
+  "fullName": "السير آرثر إغناطيوس كونان دويل",
+  "nameLatin": "Arthur Conan Doyle",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي",
+    "طبيب"
+  ],
+  "country": "GB",
+  "era": "العصر الفيكتوري",
+  "born": {
+    "year": 1859,
+    "date": "1859-05-22",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "died": {
+    "year": 1930,
+    "date": "1930-07-07",
+    "place": {
+      "name": "كروبرة",
+      "country": "GB",
+      "lat": 51.06,
+      "lon": 0.16
+    }
+  },
+  "summary": "كاتب وطبيب اسكتلندي، مبتكر المحقق «شيرلوك هولمز» وصديقه الدكتور واطسون.",
+  "bio": {
+    "early": [
+      "وُلد في إدنبرة، ودرس الطب في جامعتها على الجرّاح جوزيف بِل الذي أدهشه بقدرته على الاستنتاج من أدقّ الملاحظات."
+    ],
+    "life": [
+      "عمل طبيباً على سفن صيد الحيتان ثم فتح عيادة في ساوثسي بمدينة بورتسموث، وفي أوقات فراغه كتب «دراسة في اللون القرمزي» (1887) أولى مغامرات هولمز.",
+      "اشتهرت قصص هولمز في مجلة «ستراند»، فملّها دويل وأماته في «المشكلة الأخيرة» (1893)، ثم أعاده تحت ضغط القرّاء في «كلب آل باسكرفيل» (1902).",
+      "كتب روايات تاريخية ومغامرات منها «العالم المفقود» (1912)، ونال لقب «سير» سنة 1902."
+    ],
+    "death": [
+      "توفي في بيته في كروبرة بجنوب إنجلترا في 7 يوليو 1930."
+    ],
+    "distinction": [
+      "التحقيق: هولمز أشهر محقق في الأدب.",
+      "المنهج: الاستنتاج من التفاصيل الصغيرة.",
+      "المغامرة: «العالم المفقود» من كلاسيكيات الخيال."
+    ]
+  },
+  "works": [
+    {
+      "title": "دراسة في اللون القرمزي",
+      "titleOriginal": "A Study in Scarlet",
+      "year": 1887,
+      "kind": "رواية"
+    },
+    {
+      "title": "مغامرات شيرلوك هولمز",
+      "titleOriginal": "The Adventures of Sherlock Holmes",
+      "year": 1892,
+      "kind": "قصص"
+    },
+    {
+      "title": "كلب آل باسكرفيل",
+      "titleOriginal": "The Hound of the Baskervilles",
+      "year": 1902,
+      "kind": "رواية"
+    },
+    {
+      "title": "العالم المفقود",
+      "titleOriginal": "The Lost World",
+      "year": 1912,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19,
+      "from": 1859,
+      "to": 1881,
+      "note": "مولده ودراسة الطب"
+    },
+    {
+      "name": "بورتسموث",
+      "country": "GB",
+      "lat": 50.8,
+      "lon": -1.09,
+      "from": 1882,
+      "to": 1890,
+      "note": "عيادته وولادة هولمز"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1891
+    },
+    {
+      "name": "براتلبورو (فيرمونت)",
+      "country": "US",
+      "lat": 42.85,
+      "lon": -72.56,
+      "from": 1894,
+      "note": "زيارة كبلنغ"
+    },
+    {
+      "name": "كروبرة",
+      "country": "GB",
+      "lat": 51.06,
+      "lon": 0.16,
+      "from": 1907,
+      "to": 1930,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "agatha-christie",
+      "type": "influenced",
+      "note": "سارت أغاثا كريستي على خطى هولمز وواطسون، فجعلت لبوارو رفيقاً يروي مغامراته هو الكابتن هيستنغز.",
+      "source": {
+        "name": "Wikipedia — Agatha Christie",
+        "url": "https://en.wikipedia.org/wiki/Agatha_Christie"
+      }
+    },
+    {
+      "to": "kipling",
+      "type": "met",
+      "note": "زار كونان دويل كبلنغ في فيرمونت سنة 1894 وعلّمه لعب الغولف.",
+      "source": {
+        "name": "Wikipedia — Rudyard Kipling",
+        "url": "https://en.wikipedia.org/wiki/Rudyard_Kipling"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Arthur Conan Doyle"
+    },
+    {
+      "name": "Wikipedia — Arthur Conan Doyle",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
+    }
+  ]
+}

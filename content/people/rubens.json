@@ -120,6 +120,7 @@
     }
   ],
   "relations": [
+    {"to": "delacroix", "type": "influenced", "note": "تعلّم دولاكروا من ألوان روبنز وحركة لوحاته.", "source": {"name": "Wikipedia — Eugène Delacroix", "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"}},
     {
       "to": "velazquez",
       "type": "met",

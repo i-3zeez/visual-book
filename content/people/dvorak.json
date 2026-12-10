@@ -129,6 +129,7 @@
     }
   ],
   "relations": [
+    {"to": "elgar", "type": "influenced", "note": "عزف إلغار في الأوركسترا حين قاد دفوجاك أعماله في ورسستر سنة 1884 فتأثّر به كثيراً.", "source": {"name": "Wikipedia — Edward Elgar", "url": "https://en.wikipedia.org/wiki/Edward_Elgar"}},
     {
       "to": "brahms",
       "type": "friend",

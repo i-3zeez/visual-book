@@ -1,0 +1,135 @@
+{
+  "slug": "stevenson",
+  "name": "روبرت لويس ستيفنسون",
+  "fullName": "روبرت لويس بلفور ستيفنسون",
+  "nameLatin": "Robert Louis Stevenson",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "روائي",
+    "شاعر",
+    "رحّالة"
+  ],
+  "country": "GB",
+  "countries": [
+    "FR",
+    "US",
+    "WS"
+  ],
+  "era": "العصر الفيكتوري",
+  "born": {
+    "year": 1850,
+    "date": "1850-11-13",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "died": {
+    "year": 1894,
+    "date": "1894-12-03",
+    "place": {
+      "name": "فايليما (ساموا)",
+      "country": "WS",
+      "lat": -13.86,
+      "lon": -171.77
+    }
+  },
+  "summary": "روائي اسكتلندي، صاحب «جزيرة الكنز» و«دكتور جيكل ومستر هايد».",
+  "bio": {
+    "early": [
+      "وُلد في إدنبرة لأسرة من مهندسي المنارات، وكان عليلاً منذ صغره، فدرس الهندسة ثم القانون وترك كليهما للأدب."
+    ],
+    "life": [
+      "تنقّل في فرنسا وكتب كتب رحلات، ثم سافر إلى كاليفورنيا ليتزوّج.",
+      "نشر «جزيرة الكنز» (1883) فصارت أشهر روايات القراصنة، ثم «دكتور جيكل ومستر هايد» و«المخطوف» (1886).",
+      "أبحر في المحيط الهادئ، واستقر في جزيرة ساموا (1890) فأحبه أهلها ولقّبوه «راوي الحكايات»."
+    ],
+    "death": [
+      "توفي في فايليما بساموا في 3 ديسمبر 1894، ودُفن على قمة جبل فيها."
+    ],
+    "distinction": [
+      "المغامرة: كنوز وقراصنة.",
+      "النفس: ازدواج الخير والشر في «جيكل وهايد».",
+      "الرحلة: كاتب جاب نصف العالم."
+    ]
+  },
+  "works": [
+    {
+      "title": "جزيرة الكنز",
+      "titleOriginal": "Treasure Island",
+      "year": 1883,
+      "kind": "رواية"
+    },
+    {
+      "title": "دكتور جيكل ومستر هايد",
+      "titleOriginal": "Strange Case of Dr Jekyll and Mr Hyde",
+      "year": 1886,
+      "kind": "رواية"
+    },
+    {
+      "title": "المخطوف",
+      "titleOriginal": "Kidnapped",
+      "year": 1886,
+      "kind": "رواية"
+    },
+    {
+      "title": "حديقة أشعار طفل",
+      "titleOriginal": "A Child's Garden of Verses",
+      "year": 1885,
+      "kind": "شعر"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19,
+      "from": 1850,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1875,
+      "to": 1879,
+      "note": "سنوات فرنسا"
+    },
+    {
+      "name": "فايليما (ساموا)",
+      "country": "WS",
+      "lat": -13.86,
+      "lon": -171.77,
+      "from": 1890,
+      "to": 1894,
+      "note": "إقامته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "dumas",
+      "type": "wrote-about",
+      "note": "كتب ستيفنسون مقالته «حديث عن رواية لدوما» في إعجابه بـ«فيكونت دو براجلون».",
+      "source": {
+        "name": "Wikipedia — Robert Louis Stevenson",
+        "url": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Robert Louis Stevenson"
+    },
+    {
+      "name": "Wikipedia — Robert Louis Stevenson",
+      "url": "https://en.wikipedia.org/wiki/Robert_Louis_Stevenson"
+    }
+  ]
+}

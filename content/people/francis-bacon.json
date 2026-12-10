@@ -1,0 +1,142 @@
+{
+  "slug": "francis-bacon",
+  "name": "فرانسيس بيكون",
+  "fullName": "فرانسيس بيكون، فيكونت سانت ألبانز",
+  "nameLatin": "Francis Bacon",
+  "fields": [
+    "philosophy",
+    "science"
+  ],
+  "roles": [
+    "فيلسوف",
+    "رجل دولة"
+  ],
+  "country": "GB",
+  "era": "الثورة العلمية",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1561,
+    "date": "1561-01-22",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1626,
+    "date": "1626-04-09",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "فيلسوف ورجل دولة إنجليزي، رائد المنهج التجريبي القائم على الملاحظة والاستقراء.",
+  "bio": {
+    "early": [
+      "وُلد في لندن لأب من كبار رجال الدولة، ودخل كلية ترينيتي في كامبريدج في الثانية عشرة، ودرس القانون."
+    ],
+    "life": [
+      "عمل محامياً ونائباً، وارتقى حتى صار المدّعي العام (1613) ثم اللورد المستشار (1618)، ثم سقط سنة 1621 بتهمة قبول الهدايا.",
+      "نشر «المقالات» (1597) و«تقدّم العلم» (1605)، ثم «الأورغانون الجديد» (1620) يدعو فيه إلى بناء العلم على التجربة لا على الجدل، ويحذّر من «أوهام» العقل الأربعة.",
+      "تخيّل في «أطلانطس الجديدة» مجتمعاً يقوده مجمع علمي، فألهم مؤسسي الجمعية الملكية."
+    ],
+    "death": [
+      "توفي في لندن في 9 أبريل 1626 بالتهاب رئوي، ويُروى أنه أصيب به وهو يجرّب حفظ دجاجة بالثلج."
+    ],
+    "distinction": [
+      "المنهج: الاستقراء والتجربة.",
+      "العبارة: «المعرفة قوة».",
+      "الأثر: أبو الجمعية الملكية روحياً."
+    ]
+  },
+  "works": [
+    {
+      "title": "المقالات",
+      "titleOriginal": "Essays",
+      "year": 1597,
+      "kind": "مقالات"
+    },
+    {
+      "title": "تقدّم العلم",
+      "titleOriginal": "The Advancement of Learning",
+      "year": 1605,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "الأورغانون الجديد",
+      "titleOriginal": "Novum Organum",
+      "year": 1620,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "أطلانطس الجديدة",
+      "titleOriginal": "New Atlantis",
+      "year": 1627,
+      "kind": "يوتوبيا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1561,
+      "to": 1626,
+      "note": "مولده وعمله ووفاته"
+    },
+    {
+      "name": "كامبريدج",
+      "country": "GB",
+      "lat": 52.2,
+      "lon": 0.12,
+      "from": 1573,
+      "to": 1575,
+      "note": "الدراسة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "aristotle",
+      "type": "wrote-about",
+      "note": "سمّى بيكون كتابه «الأورغانون الجديد» في مقابل «الأورغانون» منطق أرسطو.",
+      "source": {
+        "name": "Wikipedia — Novum Organum",
+        "url": "https://en.wikipedia.org/wiki/Novum_Organum"
+      }
+    },
+    {
+      "to": "boyle",
+      "type": "influenced",
+      "note": "سار بويل ورفاقه في الجمعية الملكية على منهج بيكون التجريبي.",
+      "source": {
+        "name": "Wikipedia — Francis Bacon",
+        "url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+      }
+    },
+    {
+      "to": "locke",
+      "type": "influenced",
+      "note": "بنى لوك فلسفته التجريبية على طريق بيكون.",
+      "source": {
+        "name": "Wikipedia — Francis Bacon",
+        "url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Francis Bacon"
+    },
+    {
+      "name": "Wikipedia — Francis Bacon",
+      "url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+    }
+  ]
+}

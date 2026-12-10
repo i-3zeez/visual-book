@@ -68,6 +68,9 @@
       "kind": "ملحمة"
     }
   ],
+  "relations": [
+    {"to": "purcell", "type": "inspired", "note": "ألّف بورسيل «ديدو وإينياس» عن قصة من «الإنيادة».", "source": {"name": "Wikipedia — Dido and Aeneas", "url": "https://en.wikipedia.org/wiki/Dido_and_Aeneas"}}
+  ],
   "journeys": [
     {
       "name": "مانتوفا",

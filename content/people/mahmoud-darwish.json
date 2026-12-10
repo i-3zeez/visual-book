@@ -290,6 +290,7 @@
     }
   ],
   "relations": [
+    {"to": "edward-said", "type": "wrote-about", "note": "رثى درويش صديقه إدوارد سعيد بقصيدة «طباق».", "source": {"name": "Wikipedia — Mahmoud Darwish", "url": "https://en.wikipedia.org/wiki/Mahmoud_Darwish"}},
     {
       "to": "samih-al-qasim",
       "type": "friend",

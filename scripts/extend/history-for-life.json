@@ -1,0 +1,155 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {
+  "0": "التمهيد",
+  "1": "الفصل الأول",
+  "2": "الفصل الثاني",
+  "3": "الفصل الثالث",
+  "4": "الفصل الرابع",
+  "5": "الفصل الخامس",
+  "6": "الفصل السادس",
+  "7": "الفصل السابع",
+  "8": "الفصل الثامن",
+  "9": "الفصل التاسع",
+  "10": "الفصل العاشر"
+ },
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب أستاذ في بازل تحت ضوء شمعة، وعليه كتب يونانية قديمة.",
+    "prompt": "A professor's desk in Basel by candlelight with old Greek books",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القطيع والنسيان",
+    "kind": "field",
+    "mood": "سكينة",
+    "description": "قطيع يرعى في مرج جبلي أخضر تحت سماء صافية.",
+    "prompt": "A herd grazing on a green alpine meadow under a clear sky",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "التاريخ التذكاري",
+    "kind": "ruins",
+    "mood": "عظمة",
+    "description": "أهرامات وأطلال عظيمة عند الغروب، ومسافر صغير يتأمّلها.",
+    "prompt": "Great pyramids and ruins at sunset, a small traveller contemplating them",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الشجرة وجذورها",
+    "kind": "forest",
+    "mood": "وفاء",
+    "description": "شجرة سنديان عتيقة بجذور ضخمة قرب سور مدينة قديمة.",
+    "prompt": "An ancient oak with huge roots beside the wall of an old town",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الباطن والظاهر",
+    "kind": "city",
+    "mood": "قلق",
+    "description": "شارع ألماني رمادي مزدحم بالمارّة في القرن التاسع عشر.",
+    "prompt": "A grey crowded German street in the 19th century",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الأقنعة",
+    "kind": "room",
+    "mood": "سخرية",
+    "description": "قاعة فيها أقنعة وأزياء معلّقة على الجدران.",
+    "prompt": "A hall with masks and costumes hanging on the walls",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ميزان العدالة",
+    "kind": "court",
+    "mood": "عدالة",
+    "description": "ميزان نحاسي قديم على منضدة قاضٍ في قاعة مهيبة.",
+    "prompt": "An old brass balance on a judge's bench in a solemn hall",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "السنديانة والبلّوطة",
+    "kind": "forest",
+    "mood": "حياة",
+    "description": "بلّوطة صغيرة على أرض الغابة، وسنديانة عظيمة خلفها.",
+    "prompt": "A small acorn on the forest floor with a mighty oak behind it",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الشيب المبكّر",
+    "kind": "dusk",
+    "mood": "كآبة",
+    "description": "شيخ وحيد ينظر من نافذة إلى غروب حزين.",
+    "prompt": "A lonely old man looking from a window at a melancholy sunset",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "هرم العالم",
+    "kind": "mountain",
+    "mood": "كبرياء",
+    "description": "رجل يقف على قمّة شاهقة فوق بحر من الضباب.",
+    "prompt": "A man standing on a lofty peak above a sea of fog",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "يابسة!",
+    "kind": "shore",
+    "mood": "رجاء",
+    "description": "سفينة تقترب من ساحل أخضر بعد بحر مظلم.",
+    "prompt": "A ship approaching a green shore after a dark sea",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

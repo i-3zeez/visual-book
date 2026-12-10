@@ -1,0 +1,91 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {
+  "0": "الإهداء",
+  "1": "المقدّمة",
+  "2": "الفصل الأول: في الأشياء الأولى والأخيرة"
+ },
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إلى ذكرى فولتير",
+    "kind": "study",
+    "mood": "وفاء",
+    "description": "مكتب قديم عليه شمعدان وكتاب مفتوح وريشة.",
+    "prompt": "An old desk with a candlestick, an open book and a quill",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "العقل الحرّ",
+    "kind": "mountain",
+    "mood": "حرّية",
+    "description": "مسافر على قمّة جبلية يتطلّع إلى أفق واسع بعد شتاء طويل.",
+    "prompt": "A wanderer on a mountain peak gazing at a wide horizon after a long winter",
+    "moods": [
+     "freedom"
+    ]
+   },
+   {
+    "title": "النقاهة",
+    "kind": "shore",
+    "mood": "رجاء",
+    "description": "شرفة تطلّ على خليج مشمس في الربيع.",
+    "prompt": "A terrace overlooking a sunny bay in spring",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كيمياء المفاهيم",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مختبر قديم فيه قوارير ملوّنة ومخطوطات.",
+    "prompt": "An old laboratory with coloured flasks and manuscripts",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "منطق الحلم",
+    "kind": "night",
+    "mood": "حيرة",
+    "description": "غرفة نوم يغمرها ضوء القمر وظلال غامضة.",
+    "prompt": "A bedroom bathed in moonlight with mysterious shadows",
+    "moods": [
+     "perplexity"
+    ]
+   },
+   {
+    "title": "سفينة البشرية",
+    "kind": "sea",
+    "mood": "تأمّل",
+    "description": "سفينة شراعية مثقلة تمخر بحراً واسعاً.",
+    "prompt": "A heavily laden sailing ship crossing a wide sea",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "التحليق الحرّ",
+    "kind": "cosmos",
+    "mood": "سكينة",
+    "description": "سماء ليلية مرصّعة بالنجوم فوق جبال هادئة.",
+    "prompt": "A starry night sky above calm mountains",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

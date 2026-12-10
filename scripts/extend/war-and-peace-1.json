@@ -1,0 +1,337 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {
+  "0": "الفصل الأول",
+  "1": "الفصل الثاني",
+  "2": "الفصل الثالث",
+  "3": "الفصل الرابع",
+  "4": "الفصل الخامس",
+  "5": "الفصل السادس",
+  "6": "الفصل السابع",
+  "7": "الفصل الثامن",
+  "8": "الفصل التاسع",
+  "9": "الفصل العاشر",
+  "10": "الفصل الحادي عشر",
+  "11": "الفصل الثاني عشر",
+  "12": "الفصل الثالث عشر",
+  "13": "الفصل الرابع عشر",
+  "14": "الفصل الخامس عشر",
+  "15": "الفصل السادس عشر",
+  "16": "الفصل السابع عشر",
+  "17": "الفصل الثامن عشر",
+  "18": "الفصل التاسع عشر",
+  "19": "الفصل العشرون",
+  "20": "الفصل الحادي والعشرون",
+  "21": "الفصل الثاني والعشرون",
+  "22": "الفصل الثالث والعشرون",
+  "23": "الفصل الرابع والعشرون",
+  "24": "الفصل الخامس والعشرون"
+ },
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "صالون آنّا شيرير",
+    "kind": "room",
+    "mood": "سياسة",
+    "description": "صالون أرستقراطي في بطرسبورغ بثريّاته، وضيوف بأزياء 1805 يتحادثون.",
+    "prompt": "An aristocratic salon in St Petersburg 1805 with chandeliers, guests in period dress conversing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ليلة بيير",
+    "kind": "city",
+    "mood": "طيش",
+    "description": "نافذة مفتوحة في بيت بطرسبورغي ليلاً تطلّ على قناة.",
+    "prompt": "An open window of a St Petersburg house at night overlooking a canal",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "عيد الاسم في موسكو",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "بيت الكونت المحتضر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "الجبال الجرداء",
+    "kind": "field",
+    "mood": "نظام",
+    "description": "ضيعة ريفية روسية في الخريف، وبيت كبير وأشجار عارية.",
+    "prompt": "A Russian country estate in autumn, a large manor house and bare trees",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "الوداع",
+    "kind": "night",
+    "mood": "فراق",
+    "description": "عربة بستّة جياد تقف ليلاً أمام بيت مضاء في ليلة خريفية مظلمة.",
+    "prompt": "A six-horse carriage waiting at night before a lit manor house on a dark autumn night",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "room",
+    "mood": "سياسة",
+    "description": "صالون أرستقراطي في بطرسبورغ بثريّاته، وضيوف بأزياء 1805 يتحادثون.",
+    "prompt": "An aristocratic salon in St Petersburg 1805 with chandeliers, guests in period dress conversing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "room",
+    "mood": "سياسة",
+    "description": "صالون أرستقراطي في بطرسبورغ بثريّاته، وضيوف بأزياء 1805 يتحادثون.",
+    "prompt": "An aristocratic salon in St Petersburg 1805 with chandeliers, guests in period dress conversing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الرابع",
+    "kind": "room",
+    "mood": "سياسة",
+    "description": "صالون أرستقراطي في بطرسبورغ بثريّاته، وضيوف بأزياء 1805 يتحادثون.",
+    "prompt": "An aristocratic salon in St Petersburg 1805 with chandeliers, guests in period dress conversing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الخامس",
+    "kind": "room",
+    "mood": "سياسة",
+    "description": "صالون أرستقراطي في بطرسبورغ بثريّاته، وضيوف بأزياء 1805 يتحادثون.",
+    "prompt": "An aristocratic salon in St Petersburg 1805 with chandeliers, guests in period dress conversing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الفصل الثامن",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الفصل التاسع",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الفصل العاشر",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "الفصل الحادي عشر",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الفصل الثاني عشر",
+    "kind": "room",
+    "mood": "بهجة",
+    "description": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
+    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الفصل الرابع عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "الفصل الخامس عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الفصل السادس عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "الفصل السابع عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "الفصل الثامن عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "الفصل التاسع عشر",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الفصل العشرون",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الفصل الحادي والعشرون",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
+    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "الفصل الثالث والعشرون",
+    "kind": "field",
+    "mood": "نظام",
+    "description": "ضيعة ريفية روسية في الخريف، وبيت كبير وأشجار عارية.",
+    "prompt": "A Russian country estate in autumn, a large manor house and bare trees",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "الفصل الرابع والعشرون",
+    "kind": "field",
+    "mood": "نظام",
+    "description": "ضيعة ريفية روسية في الخريف، وبيت كبير وأشجار عارية.",
+    "prompt": "A Russian country estate in autumn, a large manor house and bare trees",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "هدية إلى لورنزو",
+    "kind": "palace",
+    "mood": "وفاء",
+    "description": "قاعة في قصر مديتشي، ورجل ينحني ليقدّم مخطوطة صغيرة.",
+    "prompt": "A hall in the Medici palace, a man bowing to present a small manuscript",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الجمهوريات والإمارات",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "منظر فلورنسا من التلال في عصر النهضة.",
+    "prompt": "View of Renaissance Florence from the hills",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الإقليم الجديد",
+    "kind": "field",
+    "mood": "طموح",
+    "description": "جيش يعبر جبال الألب نحو سهول لومبارديا.",
+    "prompt": "An army crossing the Alps toward the plains of Lombardy",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الإسكندر ودارا",
+    "kind": "desert",
+    "mood": "عظمة",
+    "description": "جيش مقدوني في سهول فارس عند الغروب.",
+    "prompt": "A Macedonian army on the plains of Persia at sunset",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الرامي الحصيف",
+    "kind": "field",
+    "mood": "حكمة",
+    "description": "رامٍ يرفع قوسه نحو السماء ليصيب هدفاً بعيداً.",
+    "prompt": "An archer raising his bow high to strike a distant target",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الدوق فالنتينو",
+    "kind": "palace",
+    "mood": "قلق",
+    "description": "فارس بثياب سوداء على حصان في ساحة مدينة إيطالية.",
+    "prompt": "A knight in black on horseback in an Italian town square",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "المأدبة",
+    "kind": "palace",
+    "mood": "قلق",
+    "description": "قاعة مأدبة مضاءة بالشموع، وأبواب مواربة في الظلّ.",
+    "prompt": "A candle-lit banquet hall with half-open doors in shadow",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الشعب والعظماء",
+    "kind": "city",
+    "mood": "حكمة",
+    "description": "ساحة مدينة يجتمع فيها الناس أمام قصر الحكم.",
+    "prompt": "A town square where people gather before the palace of government",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "المدينة الحصينة",
+    "kind": "city",
+    "mood": "صبر",
+    "description": "مدينة ألمانية بأسوار وخنادق وأبراج.",
+    "prompt": "A German town with walls, moats and towers",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "روما",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "منظر روما القديمة عند الفجر.",
+    "prompt": "View of old Rome at dawn",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في الإمارات الوراثية",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "منظر فلورنسا من التلال في عصر النهضة.",
+    "prompt": "View of Renaissance Florence from the hills",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "كيف ينبغي أن تُحكم المدن أو الإمارات التي كانت، قبل أن تُحتلّ، تعيش بقوانينها",
+    "kind": "desert",
+    "mood": "عظمة",
+    "description": "جيش مقدوني في سهول فارس عند الغروب.",
+    "prompt": "A Macedonian army on the plains of Persia at sunset",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

@@ -133,6 +133,30 @@ ${[0, 1, 2, 3, 4, 5, 6].map((k) => `<line x1="${120 + k * 60}" y1="${620 - Math.
 ${[0, 1, 2, 3].map((k) => `<line x1="${170}" y1="${606 + k * 10}" x2="${280}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/><line x1="${320}" y1="${606 + k * 10}" x2="${430}" y2="${606 + k * 10}" stroke="#9a8a6a" stroke-opacity=".6" stroke-width="2"/>`).join("")}
 <rect x="440" y="470" width="30" height="110" fill="#efe4d0"/><path d="M455,470 c-14,-24 0,-46 0,-60 c0,14 14,36 0,60 Z" fill="#f8c860"/>
 <path d="M200,440 L240,560 M200,440 L170,560" stroke="url(#gold)" stroke-width="6"/><circle cx="200" cy="436" r="9" fill="url(#gold)"/>`, ground: "#141820" },
+  // الحرب والسلم: نسر نابليوني وراية وثريّا صالون
+  "war-and-peace-1": { bg: ["#1a0e0e", "#4a2424", "#9a6a4a"], sun: "#f4dcb0", motif: `
+<path d="M0,640 L600,640 L600,900 L0,900 Z" fill="#2a1414"/>
+<line x1="180" y1="640" x2="180" y2="380" stroke="url(#gold)" stroke-width="6"/>
+<path d="M183,385 Q260,360 330,395 Q260,420 183,440 Z" fill="#7a2020"/>
+<path d="M420,360 l0,40 M380,400 Q420,430 460,400" stroke="url(#gold)" stroke-width="4" fill="none"/>
+${[0, 1, 2, 3, 4].map((k) => `<circle cx="${380 + k * 20}" cy="${408 + (k % 2) * 8}" r="6" fill="#f8d880"/>`).join("")}
+<path d="M300,560 l-30,30 l30,-8 l30,8 Z M300,560 l0,60" stroke="#e8d8b0" stroke-width="3" fill="#e8d8b0"/>`, ground: "#1a0c0c" },
+  // منفعة التاريخ: قطيع على مرج وجبل وسلسلة مكسورة
+  "history-for-life": { bg: ["#14101e", "#3a2f4a", "#9a8aa8"], sun: "#f0e4c8", motif: `
+<path d="M0,560 L140,420 L240,500 L380,360 L520,480 L600,430 L600,900 L0,900 Z" fill="#2a2238"/>
+<path d="M0,640 Q300,600 600,640 L600,900 L0,900 Z" fill="#3e5a3a"/>
+${[0, 1, 2, 3].map((k) => `<ellipse cx="${150 + k * 90}" cy="${660 + (k % 2) * 14}" rx="22" ry="12" fill="#e8e0d0"/><circle cx="${170 + k * 90}" cy="${654 + (k % 2) * 14}" r="7" fill="#e8e0d0"/>`).join("")}
+${[0, 1, 2].map((k) => `<ellipse cx="${400 + k * 26}" cy="${560 - k * 8}" rx="12" ry="7" fill="none" stroke="url(#gold)" stroke-width="5"/>`).join("")}`, ground: "#1a1424" },
+  "human-all-too-human-1": { bg: ["#0d141b", "#1c2733", "#5a6e80"], sun: "#f4ead0", motif: `
+<path d="M0,600 L120,470 L210,540 L330,400 L460,520 L600,440 L600,900 L0,900 Z" fill="#16202b"/>
+<path d="M0,700 Q300,660 600,700 L600,900 L0,900 Z" fill="#22303d"/>
+${[[90,140],[180,90],[300,160],[420,110],[520,180],[250,240],[470,260]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="3" fill="#f0e0a8"/>`).join("")}
+<circle cx="300" cy="610" r="34" fill="none" stroke="url(#gold)" stroke-width="5"/><path d="M300,576 L300,560 M300,644 L300,660" stroke="url(#gold)" stroke-width="4"/>`, ground: "#101820" },
+  "the-prince-1": { bg: ["#1a0d0a", "#5a2a22", "#b0704a"], sun: "#f4e2c0", motif: `
+<path d="M0,620 L600,620 L600,900 L0,900 Z" fill="#2a1410"/>
+<path d="M170,620 L170,470 Q300,330 430,470 L430,620 Z" fill="#3a1c16"/><path d="M230,470 Q300,380 370,470" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<rect x="285" y="300" width="30" height="60" fill="#3a1c16"/><circle cx="300" cy="292" r="10" fill="url(#gold)"/>
+<path d="M240,560 L300,520 L360,560 L340,600 L260,600 Z" fill="none" stroke="url(#gold)" stroke-width="5"/>`, ground: "#140a08" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

@@ -59,3 +59,9 @@ a.otd-name:hover { color: var(--accent); }
 @media (max-width: 560px) {
   .otd-nav .otd-picker { order: 3; flex-basis: 100%; justify-content: center; }
 }
+
+/* الصفحة المختصرة لعلَم لا سيرة له بعد */
+.otd-person .hero h1 { display: inline-flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; justify-content: center; }
+.otd-person-role { color: var(--accent) !important; font-size: 1.15rem; margin-top: 0.4rem !important; }
+.otd-person-note { text-align: center; color: var(--muted); margin: 2rem 0 3rem; }
+.otd-person-note a, .otd-day-link { color: var(--accent); border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }

@@ -119,7 +119,8 @@ function build(): Map<DayKey, DayItem[]> {
       name: bio?.name || p?.name || slug,
       role: p ? (female ? ROLE_LABELS_F : ROLE_LABELS)[p.role] : undefined,
       female,
-      href: bio ? `/people/${slug}` : undefined,
+      // مَن لا سيرة له في الموسوعة يُنقل إلى صفحته المختصرة في «في مثل هذا اليوم»
+      href: bio ? `/people/${slug}` : p ? otdPersonHref(slug) : undefined,
       country: bio?.country ?? p?.country,
     };
   };
@@ -169,4 +170,22 @@ export function getDay(day: DayKey): DayItem[] {
 export function getDayCounts(): Record<DayKey, number> {
   cache ??= build();
   return Object.fromEntries([...cache].map(([d, l]) => [d, l.length])) as Record<DayKey, number>;
+}
+
+/** رابط الصفحة المختصرة لعلَم «في مثل هذا اليوم» الذي لا سيرة له في الموسوعة */
+export const otdPersonHref = (slug: string) => `/on-this-day/person/${slug}`;
+
+/** أعلام «في مثل هذا اليوم» الذين لا سيرة لهم في الموسوعة (لهم صفحة مختصرة) */
+export function getOtdOnlyPeople(): Record<string, OtdPerson> {
+  const people = readJson<Record<string, OtdPerson>>(path.join(OTD_DIR, "people.json"));
+  const bios = readBios();
+  return Object.fromEntries(Object.entries(people).filter(([slug]) => !bios.has(slug)));
+}
+
+/** ما وقع من أحداث في سيرة علَم (ميلاده ووفاته وغيرهما) مرتّبة بالتاريخ */
+export function getPersonEvents(slug: string): DayItem[] {
+  const out: DayItem[] = [];
+  cache ??= build();
+  for (const items of cache.values()) for (const it of items) if (it.person?.slug === slug) out.push(it);
+  return out.sort((a, b) => a.date.localeCompare(b.date));
 }

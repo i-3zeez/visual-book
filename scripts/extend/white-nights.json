@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الحالم على ضفة القناة",
+    "kind": "city",
+    "mood": "وحدة، حلم",
+    "description": "شابّ يمشي وحده على رصيف قناة في بطرسبرغ، وفتاة تتكئ على الحاجز في ضوء الليل الأبيض.",
+    "prompt": "A lonely young man walking along a Petersburg canal embankment at white night, a young woman leaning on the railing",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الليلة الثانية",
+    "kind": "city",
+    "mood": "بوح",
+    "description": "مقعد خشبي على الرصيف، وشابّ وفتاة يتحدثان في ضوء شاحب.",
+    "prompt": "A wooden bench on a granite embankment, two young people talking in pale night light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "قصة ناستينكا",
+    "kind": "room",
+    "mood": "ذكرى",
+    "description": "جدة عجوز عمياء في غرفة متواضعة، وفتاة مربوطة بدبوس إلى ثوبها.",
+    "prompt": "A blind old grandmother in a modest room, a girl pinned to her dress, books on a table",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الليلة الثالثة",
+    "kind": "storm",
+    "mood": "حزن",
+    "description": "مطر على بطرسبرغ، ومقعد فارغ على الرصيف.",
+    "prompt": "Rain over Saint Petersburg, an empty bench on the embankment",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الليلة الرابعة",
+    "kind": "night",
+    "mood": "أمل وفقد",
+    "description": "شابّ وفتاة تحت سماء صافية وغيمة صفراء تمرّ بالقمر، ورجل يقترب من بعيد.",
+    "prompt": "Two young people under a clear night sky, a yellow cloud passing the moon, a man approaching from afar",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الصباح",
+    "kind": "room",
+    "mood": "رضا حزين",
+    "description": "غرفة صغيرة في صباح ماطر، ورسالة مفتوحة على الطاولة.",
+    "prompt": "A small room on a rainy morning, an open letter on the table",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

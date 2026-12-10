@@ -1,0 +1,255 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر",
+  "2": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "3": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "أديب يكتب رسالة طويلة على ضوء مصباح، وأوراق متناثرة.",
+    "prompt": "A man writing a long letter by lamplight, scattered pages",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الذكرى",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "مقعد حجري في حديقة خالية عند الغروب.",
+    "prompt": "A stone bench in an empty garden at sunset",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "حيلة مرآتها",
+    "kind": "room",
+    "mood": "جمال",
+    "description": "مرآة مذهّبة في غرفة هادئة تعكس ضوء النافذة.",
+    "prompt": "A gilded mirror in a quiet room reflecting window light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "شجرة التين",
+    "kind": "garden",
+    "mood": "ذكرى",
+    "description": "شجرة تين خضراء في قرية لبنانية وفراشة ملوّنة.",
+    "prompt": "A green fig tree in a Lebanese village, a colourful butterfly",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "أيام لبنان",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "خاتمة الكتاب",
+    "kind": "study",
+    "mood": "سكينة",
+    "description": "رسائل مربوطة بشريط على مكتب، ومصباح يخبو.",
+    "prompt": "Letters tied with a ribbon on a desk, a fading lamp",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "بعد ما كنت وكنا؟",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "مقعد حجري في حديقة خالية عند الغروب.",
+    "prompt": "A stone bench in an empty garden at sunset",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الرسالة الأولى",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "مقعد حجري في حديقة خالية عند الغروب.",
+    "prompt": "A stone bench in an empty garden at sunset",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الرسالة الثانية",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "مقعد حجري في حديقة خالية عند الغروب.",
+    "prompt": "A stone bench in an empty garden at sunset",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الرسالة السادسة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الرسالة السابعة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الرسالة الثامنة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "الرسالة التاسعة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الرسالة العاشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "الرسالة الحادية عشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "الرسالة الثانية عشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "الرسالة الثالثة عشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الرسالة الرابعة عشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الرسالة الخامسة عشرة",
+    "kind": "mountain",
+    "mood": "حنين",
+    "description": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
+    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "تنبيه",
+    "kind": "study",
+    "mood": "سكينة",
+    "description": "رسائل مربوطة بشريط على مكتب، ومصباح يخبو.",
+    "prompt": "Letters tied with a ribbon on a desk, a fading lamp",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

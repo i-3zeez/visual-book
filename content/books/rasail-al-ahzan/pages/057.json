@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rasail-al-ahzan",
+  "number": 57,
+  "chapter": "تنبيه",
+  "text": "هذا الذي أصدرناه من «رسائل الأحزان» إنما هو نصف كتاب الحب، وبقي نصفه الآخر الذي يحتوي رسائله إليها ورسائلها إليه، وسنخرجه إن شاء الله كتابا على حدة إن أذنت هي في نشر رسائلها، فإن لم تأذن طويناه وبقي النهار مشرقا على نصف الأرض والليل مظلما على نصفها الثاني...",
+  "scene": {
+    "title": "تنبيه",
+    "description": "رسائل مربوطة بشريط على مكتب، ومصباح يخبو.",
+    "characters": [],
+    "setting": "study",
+    "mood": "سكينة"
+  },
+  "image": {
+    "src": "/books/rasail-al-ahzan/images/057.svg",
+    "alt": "رسائل مربوطة بشريط على مكتب، ومصباح يخبو.",
+    "status": "placeholder",
+    "prompt": "Letters tied with a ribbon on a desk, a fading lamp",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

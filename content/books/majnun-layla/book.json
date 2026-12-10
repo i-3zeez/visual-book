@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "slug": "majnun-layla",
+  "title": "مجنون ليلى",
+  "subtitle": "مسرحية شعرية",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932م",
+  "language": "ar",
+  "era": "بادية نجد في صدر الدولة الأموية · القاهرة 1931",
+  "year": 1931,
+  "category": "شعر",
+  "description": "قيس بن الملوّح يهيم بابنة عمّه ليلى في بادية نجد، فيُحرم منها لأنه شبّب بها، فيضرب في البيد بين الوحش والجن وأطلال الديار. مسرحية أمير الشعراء الخالدة في خمسة فصول.",
+  "longDescription": [
+    "كتب أحمد شوقي «مجنون ليلى» في أواخر عمره (1931)، فنقل أشهر قصة حبّ عذري في التراث العربي إلى المسرح الشعري، بأبيات صارت تُحفظ وتُغنّى.",
+    "من مجالس السمر في حيّ بني عامر، إلى طريق القوافل، فوادي الجن، فقبر ليلى عند جبل التوباد: رحلة شاعر يحرقه حبّ لا يُنال."
+  ],
+  "cover": {
+    "src": "/books/majnun-layla/cover.svg",
+    "alt": "غلاف مجنون ليلى",
+    "overlayTitle": true
+  },
+  "accentColor": "#7a4a2a",
+  "tags": [
+    "شعر",
+    "مسرح شعري",
+    "أحمد شوقي",
+    "الحب العذري"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«مجنون ليلى» لأحمد شوقي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.MajnunLayla/1359AhmadShawqi.MajnunLayla.Hindawi079283830-ara1",
+    "retrieved": "2026-12-10",
+    "license": "النص ملك عام: أحمد شوقي توفي 1932.",
+    "fidelityNote": "النص كاملاً كما في المصدر (التمهيد والفصول الخمسة) بعد حذف أرقام صفحات الطبعة الورقية؛ كل متكلّم في فقرة، وأشطاره سطراً سطراً كما في المصدر، والإرشاد المسرحي الطويل في فقرة مستقلة. وصُوّبت همزات في المصدر («ابن ذريح»، «ولو أن»). وحُذف لمراعاة الذوق العام: بيت يشكو فيه الجنّ الأنبياء في الفصل الرابع، وبيت ورد «أجل لقد قبّلتها من رأسها إلى القدم»، وأربعة أبيات حسّية في نداء قيس لليلى («منى النفس ليلى قرّبي فاكِ من فمي…» إلى «مع القلب قلب في الجوانح ثانِ»)."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 28,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028"
+  ],
+  "artDirection": {
+    "style": "لوحات استشراقية حالمة لبادية نجد: خيام بني عامر، ونار السمر، وكثبان تحت القمر، وجبل التوباد. رمل ذهبي وليل نيلي.",
+    "promptPrefix": "Romantic orientalist painting of the Najd desert, Bedouin tents, campfire gatherings, dunes under the moon, golden sand and indigo night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "14 أكتوبر 1932، القاهرة",
+    "firstPublicationYear": 1931,
+    "firstPublicationNote": "ظهرت المسرحية سنة 1931 ومُثّلت في القاهرة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "author",
+        "name": "أحمد شوقي",
+        "rightsStatus": "public-domain",
+        "deathYear": 1932,
+        "note": "توفي 1932، فانقضت الحماية بمعيار 50 سنة (1982) و70 سنة (2002)."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من نسخة مؤسسة هنداوي في مدوّنة OpenITI. هنداوي تحفظ حقوق الغلاف والإخراج، والمدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "النص ملك عام: أحمد شوقي توفي 1932.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية المنقول عنها (OpenITI/هنداوي/الشاملة)، أو مطابقة النص بطبعة ورقية في الملكية العامة وتوثيقها.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.MajnunLayla/1359AhmadShawqi.MajnunLayla.Hindawi079283830-ara1",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل وكل المساهمين ملك عام بمعيار 50 سنة. التحفّظ على النسخة الرقمية كسائر نسخ المدوّنة. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-10",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمد الأربعة») بعد عرض سجل الحقوق والتحفّظات وما حُذف."
+      }
+    ]
+  }
+}

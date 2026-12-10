@@ -116,6 +116,7 @@
     }
   ],
   "relations": [
+    {"to": "conrad", "type": "influenced", "note": "قرأ كونراد «مدام بوفاري» مرات وعدّ فلوبير أستاذه في الأسلوب.", "source": {"name": "Wikipedia — Joseph Conrad", "url": "https://en.wikipedia.org/wiki/Joseph_Conrad"}},
     {
       "to": "maupassant",
       "type": "taught",

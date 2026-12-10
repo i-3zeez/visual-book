@@ -1,0 +1,137 @@
+{
+  "slug": "bjornson",
+  "name": "بيورنستيرنه بيورنسون",
+  "fullName": "بيورنستيرنه مارتينيوس بيورنسون",
+  "nameLatin": "Bjørnstjerne Bjørnson",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "شاعر",
+    "روائي",
+    "مسرحي"
+  ],
+  "country": "NO",
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1832,
+    "date": "1832-12-08",
+    "place": {
+      "name": "كفيكنه",
+      "country": "NO",
+      "lat": 62.56,
+      "lon": 10.32
+    }
+  },
+  "died": {
+    "year": 1910,
+    "date": "1910-04-26",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "شاعر وروائي نرويجي، كاتب النشيد الوطني النرويجي، ونال نوبل للآداب 1903.",
+  "bio": {
+    "early": [
+      "وُلد في كفيكنه ابناً لقسّ، ونشأ في الريف، ودرس في أوسلو."
+    ],
+    "life": [
+      "كتب قصص الفلاحين مثل «سينوفه سولباكن» (1857)، ثم أدار مسرح برغن بعد إبسن.",
+      "كتب قصيدة «نعم، نحن نحبّ هذه الأرض» فصارت النشيد الوطني النرويجي، وكتب مسرحيات اجتماعية مثل «إفلاس» (1875)، ونال نوبل (1903)."
+    ],
+    "death": [
+      "توفي في باريس في 26 أبريل 1910، ونُقل جثمانه إلى أوسلو على سفينة حربية."
+    ],
+    "distinction": [
+      "الوطن: نشيد النرويج.",
+      "الريف: قصص الفلاحين.",
+      "المسرح: من أعمدة المسرح النرويجي."
+    ]
+  },
+  "works": [
+    {
+      "title": "سينوفه سولباكن",
+      "year": 1857,
+      "kind": "قصة"
+    },
+    {
+      "title": "نعم، نحن نحبّ هذه الأرض",
+      "year": 1859,
+      "kind": "نشيد"
+    },
+    {
+      "title": "إفلاس",
+      "year": 1875,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كفيكنه",
+      "country": "NO",
+      "lat": 62.56,
+      "lon": 10.32,
+      "from": 1832,
+      "note": "مولده"
+    },
+    {
+      "name": "كريستيانيا (أوسلو)",
+      "country": "NO",
+      "lat": 59.91,
+      "lon": 10.75,
+      "from": 1850,
+      "to": 1903,
+      "note": "الدراسة والمسرح"
+    },
+    {
+      "name": "برغن",
+      "country": "NO",
+      "lat": 60.39,
+      "lon": 5.32,
+      "from": 1857,
+      "to": 1859,
+      "note": "إدارة المسرح"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1910,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibsen",
+      "type": "family",
+      "note": "تنافس بيورنسون وإبسن على زعامة المسرح النرويجي، ثم صارا نسيبين حين تزوّج ابن إبسن سيغورد ابنة بيورنسون (1892).",
+      "source": {
+        "name": "Wikipedia — Bjørnstjerne Bjørnson",
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rnstjerne_Bj%C3%B8rnson"
+      }
+    },
+    {
+      "to": "grieg",
+      "type": "collaborated",
+      "note": "لحّن غريغ قصائد بيورنسون، وتعاونا في أوبرا «أولاف تريغفاسون».",
+      "source": {
+        "name": "Wikipedia — Bjørnstjerne Bjørnson",
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rnstjerne_Bj%C3%B8rnson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Bjørnstjerne Bjørnson"
+    },
+    {
+      "name": "Wikipedia — Bjørnstjerne Bjørnson",
+      "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rnstjerne_Bj%C3%B8rnson"
+    }
+  ]
+}

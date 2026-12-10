@@ -1,0 +1,111 @@
+{
+  "slug": "beaumarchais",
+  "name": "بومارشيه",
+  "fullName": "بيير-أوغستان كارون دو بومارشيه",
+  "nameLatin": "Pierre Beaumarchais",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "مسرحي"
+  ],
+  "country": "FR",
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1732,
+    "date": "1732-01-24",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "died": {
+    "year": 1799,
+    "date": "1799-05-18",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "مسرحي فرنسي، صاحب «حلّاق إشبيلية» و«زواج فيغارو» اللتين صارتا أشهر أوبرتين لروسيني وموتسارت.",
+  "bio": {
+    "early": [
+      "وُلد في باريس ابناً لصانع ساعات، فعمل في المهنة واخترع آلية جديدة للساعات وهو في العشرين."
+    ],
+    "life": [
+      "صار معلّم القيثارة لبنات الملك لويس الخامس عشر، ثم رجل أعمال ودبلوماسياً سرياً.",
+      "كتب «حلّاق إشبيلية» (1775) و«زواج فيغارو» (1784) بطلهما الحلّاق الذكي فيغارو، فمُنعت الثانية سنوات ثم عُرضت بنجاح هائل."
+    ],
+    "death": [
+      "توفي في باريس في 18 مايو 1799."
+    ],
+    "distinction": [
+      "الكوميديا: فيغارو أذكى خدم المسرح.",
+      "الأوبرا: مصدر روائع موتسارت وروسيني.",
+      "المغامرة: ساعاتي ودبلوماسي وكاتب."
+    ]
+  },
+  "works": [
+    {
+      "title": "حلّاق إشبيلية",
+      "titleOriginal": "Le Barbier de Séville",
+      "year": 1775,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "زواج فيغارو",
+      "titleOriginal": "Le Mariage de Figaro",
+      "year": 1784,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "الأم المذنبة",
+      "year": 1792,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1732,
+      "to": 1799,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "mozart",
+      "type": "inspired",
+      "note": "ألّف موتسارت «زواج فيغارو» (1786) عن مسرحية بومارشيه.",
+      "source": {
+        "name": "Wikipedia — The Marriage of Figaro",
+        "url": "https://en.wikipedia.org/wiki/The_Marriage_of_Figaro"
+      }
+    },
+    {
+      "to": "rossini",
+      "type": "inspired",
+      "note": "ألّف روسيني «حلّاق إشبيلية» (1816) عن مسرحية بومارشيه.",
+      "source": {
+        "name": "Wikipedia — The Barber of Seville",
+        "url": "https://en.wikipedia.org/wiki/The_Barber_of_Seville"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Pierre Beaumarchais"
+    },
+    {
+      "name": "Wikipedia — Pierre Beaumarchais",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Beaumarchais"
+    }
+  ]
+}

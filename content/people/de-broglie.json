@@ -1,0 +1,120 @@
+{
+  "slug": "de-broglie",
+  "name": "لوي دي بروي",
+  "fullName": "لوي فيكتور بيير ريمون، دوق دي بروي",
+  "nameLatin": "Louis de Broglie",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم فيزياء"
+  ],
+  "country": "FR",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1892,
+    "date": "1892-08-15",
+    "place": {
+      "name": "بوي قرب دييب",
+      "country": "FR",
+      "lat": 49.92,
+      "lon": 1.08
+    }
+  },
+  "died": {
+    "year": 1987,
+    "date": "1987-03-19",
+    "place": {
+      "name": "لوفسيين",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.11
+    }
+  },
+  "summary": "عالم فيزياء فرنسي، صاحب فكرة الطبيعة الموجية للمادة، ونال نوبل 1929.",
+  "bio": {
+    "early": [
+      "وُلد في دييب لأسرة دوقات عريقة، ودرس التاريخ ثم تحوّل إلى الفيزياء."
+    ],
+    "life": [
+      "خدم في الحرب العالمية الأولى في محطة اللاسلكي فوق برج إيفل.",
+      "اقترح في رسالة الدكتوراه (1924) أن لكل جسيم موجة، فأرسلها أستاذه إلى أينشتاين فأشاد بها، فبنى عليها شرودنغر معادلته، وتأكّدت تجريبياً (1927)، ونال نوبل (1929)."
+    ],
+    "death": [
+      "توفي في لوفسيين في 19 مارس 1987 في الرابعة والتسعين."
+    ],
+    "distinction": [
+      "الموجة والجسيم: ازدواج المادة.",
+      "الأثر: أصل معادلة شرودنغر.",
+      "الطول الموجي: «طول دي بروي»."
+    ]
+  },
+  "works": [
+    {
+      "title": "بحوث في نظرية الكمّات",
+      "year": 1924,
+      "kind": "رسالة دكتوراه"
+    },
+    {
+      "title": "المادة والضوء",
+      "year": 1937,
+      "kind": "كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بوي قرب دييب",
+      "country": "FR",
+      "lat": 49.92,
+      "lon": 1.08,
+      "from": 1892,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1910,
+      "to": 1962,
+      "note": "الدراسة والتدريس"
+    },
+    {
+      "name": "لوفسيين",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.11,
+      "from": 1987,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "einstein",
+      "type": "met",
+      "note": "أُرسلت رسالة دي بروي إلى أينشتاين فأشاد بها وقال إنه «رفع طرفاً من الستار الكبير».",
+      "source": {
+        "name": "Wikipedia — Louis de Broglie",
+        "url": "https://en.wikipedia.org/wiki/Louis_de_Broglie"
+      }
+    },
+    {
+      "to": "schrodinger",
+      "type": "influenced",
+      "note": "بنى شرودنغر معادلته الموجية (1926) على فكرة دي بروي.",
+      "source": {
+        "name": "Wikipedia — Louis de Broglie",
+        "url": "https://en.wikipedia.org/wiki/Louis_de_Broglie"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Louis de Broglie"
+    },
+    {
+      "name": "Wikipedia — Louis de Broglie",
+      "url": "https://en.wikipedia.org/wiki/Louis_de_Broglie"
+    }
+  ]
+}

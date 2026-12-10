@@ -1,0 +1,136 @@
+{
+  "slug": "manzoni",
+  "name": "أليساندرو مانزوني",
+  "fullName": "أليساندرو فرانشيسكو مانزوني",
+  "nameLatin": "Alessandro Manzoni",
+  "fields": [
+    "literature",
+    "poetry"
+  ],
+  "roles": [
+    "روائي",
+    "شاعر"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1785,
+    "date": "1785-03-07",
+    "place": {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19
+    }
+  },
+  "died": {
+    "year": 1873,
+    "date": "1873-05-22",
+    "place": {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19
+    }
+  },
+  "summary": "روائي وشاعر إيطالي، صاحب «المخطوبان» أعظم الروايات الإيطالية، ورسّخ اللغة الإيطالية الحديثة.",
+  "bio": {
+    "early": [
+      "وُلد في ميلانو، وهو حفيد المفكّر بيكاريا، وعاش شبابه في باريس مع أمه."
+    ],
+    "life": [
+      "نظم قصيدة «الخامس من مايو» (1821) في وفاة نابليون فترجمها غوته إلى الألمانية.",
+      "نشر «المخطوبان» (1827) عن خطيبين في لومبارديا القرن السابع عشر، ثم أعاد كتابتها بلهجة فلورنسا (1840–1842) فصارت أساس اللغة الإيطالية الموحّدة."
+    ],
+    "death": [
+      "توفي في ميلانو في 22 مايو 1873، فألّف فيردي «القدّاس الجنائزي» في ذكراه."
+    ],
+    "distinction": [
+      "الرواية: «المخطوبان» رواية إيطاليا.",
+      "اللغة: الإيطالية الحديثة.",
+      "التاريخ: الرواية التاريخية."
+    ]
+  },
+  "works": [
+    {
+      "title": "الخامس من مايو",
+      "titleOriginal": "Il cinque maggio",
+      "year": 1821,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "أديلكي",
+      "year": 1822,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "المخطوبان",
+      "titleOriginal": "I promessi sposi",
+      "year": 1827,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "ميلانو",
+      "country": "IT",
+      "lat": 45.46,
+      "lon": 9.19,
+      "from": 1785,
+      "to": 1873,
+      "note": "مولده ووفاته"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1805,
+      "to": 1810,
+      "note": "شبابه"
+    },
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1827,
+      "note": "مراجعة اللغة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "verdi",
+      "type": "inspired",
+      "note": "ألّف فيردي قدّاسه الجنائزي (1874) تكريماً لمانزوني في الذكرى الأولى لوفاته.",
+      "source": {
+        "name": "Wikipedia — Requiem (Verdi)",
+        "url": "https://en.wikipedia.org/wiki/Requiem_(Verdi)"
+      }
+    },
+    {
+      "to": "goethe",
+      "type": "met",
+      "note": "أعجب غوته بمانزوني وترجم قصيدته «الخامس من مايو» إلى الألمانية.",
+      "source": {
+        "name": "Wikipedia — Alessandro Manzoni",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Manzoni"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Alessandro Manzoni"
+    },
+    {
+      "name": "Wikipedia — Alessandro Manzoni",
+      "url": "https://en.wikipedia.org/wiki/Alessandro_Manzoni"
+    }
+  ]
+}

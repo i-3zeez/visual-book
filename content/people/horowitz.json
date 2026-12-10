@@ -1,0 +1,133 @@
+{
+  "slug": "horowitz",
+  "name": "فلاديمير هوروفيتز",
+  "fullName": "فلاديمير صامويلوفيتش هوروفيتز",
+  "nameLatin": "Vladimir Horowitz",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "عازف بيانو"
+  ],
+  "country": "RU",
+  "countries": [
+    "UA",
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1903,
+    "date": "1903-10-01",
+    "place": {
+      "name": "كييف",
+      "country": "UA",
+      "lat": 50.45,
+      "lon": 30.52
+    }
+  },
+  "died": {
+    "year": 1989,
+    "date": "1989-11-05",
+    "place": {
+      "name": "نيويورك",
+      "country": "US",
+      "lat": 40.71,
+      "lon": -74.01
+    }
+  },
+  "summary": "عازف بيانو روسي-أمريكي، من أعظم عازفي البيانو في التاريخ.",
+  "bio": {
+    "early": [
+      "وُلد في كييف لأسرة مهندس، ودرس في معهدها الموسيقي."
+    ],
+    "life": [
+      "غادر الاتحاد السوفيتي (1925) فاشتهر في أوروبا، ثم في نيويورك (1928) مع أوركسترا قادها بيتشام.",
+      "تزوّج ابنة توسكانيني، وصادق رخمانينوف فصار أعظم عازفي كونشرتو البيانو الثالث له، وانقطع عن المسرح سنوات ثم عاد.",
+      "عاد إلى موسكو بعد واحد وستين عاماً في حفل تاريخي (1986)."
+    ],
+    "death": [
+      "توفي في نيويورك في 5 نوفمبر 1989."
+    ],
+    "distinction": [
+      "البراعة: تقنية مذهلة.",
+      "الصوت: ألوان البيانو.",
+      "رخمانينوف: أعظم مفسّريه."
+    ]
+  },
+  "works": [
+    {
+      "title": "حفل العودة إلى كارنيغي هول",
+      "year": 1965,
+      "kind": "تسجيل"
+    },
+    {
+      "title": "هوروفيتز في موسكو",
+      "year": 1986,
+      "kind": "تسجيل"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كييف",
+      "country": "UA",
+      "lat": 50.45,
+      "lon": 30.52,
+      "from": 1903,
+      "to": 1925,
+      "note": "مولده ودراسته"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1926
+    },
+    {
+      "name": "نيويورك",
+      "country": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "from": 1928,
+      "to": 1989,
+      "note": "حياته ووفاته"
+    },
+    {
+      "name": "موسكو",
+      "country": "RU",
+      "lat": 55.76,
+      "lon": 37.62,
+      "from": 1986,
+      "note": "حفل العودة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "rachmaninoff",
+      "type": "friend",
+      "note": "صادق هوروفيتز رخمانينوف الذي عدّه أعظم من عزف كونشرتو البيانو الثالث.",
+      "source": {
+        "name": "Wikipedia — Vladimir Horowitz",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Horowitz"
+      }
+    },
+    {
+      "to": "toscanini",
+      "type": "family",
+      "note": "تزوّج هوروفيتز واندا ابنة توسكانيني (1933) وعزف معه.",
+      "source": {
+        "name": "Wikipedia — Vladimir Horowitz",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Horowitz"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Vladimir Horowitz"
+    },
+    {
+      "name": "Wikipedia — Vladimir Horowitz",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Horowitz"
+    }
+  ]
+}

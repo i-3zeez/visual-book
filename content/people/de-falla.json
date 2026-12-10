@@ -1,0 +1,149 @@
+{
+  "slug": "de-falla",
+  "name": "مانويل دي فايا",
+  "fullName": "مانويل دي فايا إي ماثيو",
+  "nameLatin": "Manuel de Falla",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف"
+  ],
+  "country": "ES",
+  "countries": [
+    "FR",
+    "AR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1876,
+    "date": "1876-11-23",
+    "place": {
+      "name": "قادس",
+      "country": "ES",
+      "lat": 36.53,
+      "lon": -6.29
+    }
+  },
+  "died": {
+    "year": 1946,
+    "date": "1946-11-14",
+    "place": {
+      "name": "ألتا غراسيا",
+      "country": "AR",
+      "lat": -31.66,
+      "lon": -64.43
+    }
+  },
+  "summary": "مؤلّف إسباني، صاحب «ليالٍ في حدائق إسبانيا» و«الحب الساحر»، استلهم موسيقى الأندلس.",
+  "bio": {
+    "early": [
+      "وُلد في قادس، وتعلّم البيانو من أمه، ودرس في مدريد."
+    ],
+    "life": [
+      "عاش في باريس (1907–1914) فصادق دبوسي ورافيل ودوكا.",
+      "عاد إلى إسبانيا فألّف «الحب الساحر» (1915) و«ليالٍ في حدائق إسبانيا» و«القبّعة ذات الزوايا الثلاث» لدياغيليف (1919)، واستقر في غرناطة."
+    ],
+    "death": [
+      "هاجر إلى الأرجنتين (1939) وتوفي في ألتا غراسيا في 14 نوفمبر 1946."
+    ],
+    "distinction": [
+      "الأندلس: الكانتي خوندو.",
+      "الحداثة: أسلوب مكثّف.",
+      "الباليه: «القبّعة ذات الزوايا الثلاث»."
+    ]
+  },
+  "works": [
+    {
+      "title": "الحب الساحر",
+      "titleOriginal": "El amor brujo",
+      "year": 1915,
+      "kind": "باليه"
+    },
+    {
+      "title": "ليالٍ في حدائق إسبانيا",
+      "year": 1915,
+      "kind": "بيانو وأوركسترا"
+    },
+    {
+      "title": "القبّعة ذات الزوايا الثلاث",
+      "year": 1919,
+      "kind": "باليه"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "قادس",
+      "country": "ES",
+      "lat": 36.53,
+      "lon": -6.29,
+      "from": 1876,
+      "note": "مولده"
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1896,
+      "to": 1907,
+      "note": "الدراسة"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1907,
+      "to": 1914,
+      "note": "سنوات باريس"
+    },
+    {
+      "name": "غرناطة",
+      "country": "ES",
+      "lat": 37.18,
+      "lon": -3.6,
+      "from": 1920,
+      "to": 1939,
+      "note": "إقامته"
+    },
+    {
+      "name": "ألتا غراسيا",
+      "country": "AR",
+      "lat": -31.66,
+      "lon": -64.43,
+      "from": 1939,
+      "to": 1946,
+      "note": "المهجر ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "friend",
+      "note": "صادق دي فايا دبوسي في باريس، ورثاه بقطعة «تحية» للغيتار (1920).",
+      "source": {
+        "name": "Wikipedia — Manuel de Falla",
+        "url": "https://en.wikipedia.org/wiki/Manuel_de_Falla"
+      }
+    },
+    {
+      "to": "diaghilev",
+      "type": "collaborated",
+      "note": "ألّف دي فايا باليه «القبّعة ذات الزوايا الثلاث» لفرقة دياغيليف (1919) بديكور بيكاسو.",
+      "source": {
+        "name": "Wikipedia — The Three-Cornered Hat",
+        "url": "https://en.wikipedia.org/wiki/The_Three-Cornered_Hat"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Manuel de Falla"
+    },
+    {
+      "name": "Wikipedia — Manuel de Falla",
+      "url": "https://en.wikipedia.org/wiki/Manuel_de_Falla"
+    }
+  ]
+}

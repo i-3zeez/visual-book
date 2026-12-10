@@ -1,0 +1,138 @@
+{
+  "slug": "yeats",
+  "name": "ويليام بتلر ييتس",
+  "fullName": "ويليام بتلر ييتس",
+  "nameLatin": "W. B. Yeats",
+  "fields": [
+    "poetry",
+    "literature"
+  ],
+  "roles": [
+    "شاعر",
+    "مسرحي"
+  ],
+  "country": "IE",
+  "countries": [
+    "GB",
+    "FR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1865,
+    "date": "1865-06-13",
+    "place": {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26
+    }
+  },
+  "died": {
+    "year": 1939,
+    "date": "1939-01-28",
+    "place": {
+      "name": "روكبرون",
+      "country": "FR",
+      "lat": 43.76,
+      "lon": 7.46
+    }
+  },
+  "summary": "شاعر أيرلندي، أعظم شعراء أيرلندا، ونال نوبل للآداب 1923.",
+  "bio": {
+    "early": [
+      "وُلد في دبلن لأب رسّام، وقضى صباه بين لندن ومقاطعة سلايغو التي أحبّ طبيعتها وأساطيرها."
+    ],
+    "life": [
+      "قاد النهضة الأدبية الأيرلندية، وشارك في تأسيس مسرح «آبي» في دبلن (1904).",
+      "كتب مقدمة «جيتانجالي» لطاغور (1912) فعرّف به الغرب، ونشر «البرج» (1928)، وصار عضواً في مجلس الشيوخ الأيرلندي، ونال نوبل (1923)."
+    ],
+    "death": [
+      "توفي في روكبرون بفرنسا في 28 يناير 1939، ونُقل رفاته إلى سلايغو."
+    ],
+    "distinction": [
+      "الأسطورة: أساطير أيرلندا في الشعر.",
+      "النضج: شعره الأخير أعظمه.",
+      "المسرح: مسرح «آبي»."
+    ]
+  },
+  "works": [
+    {
+      "title": "جزيرة بحيرة إنيسفري",
+      "titleOriginal": "The Lake Isle of Innisfree",
+      "year": 1890,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "المجيء الثاني",
+      "titleOriginal": "The Second Coming",
+      "year": 1919,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "الإبحار إلى بيزنطة",
+      "titleOriginal": "Sailing to Byzantium",
+      "year": 1928,
+      "kind": "قصيدة"
+    },
+    {
+      "title": "البرج",
+      "titleOriginal": "The Tower",
+      "year": 1928,
+      "kind": "ديوان"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26,
+      "from": 1865,
+      "to": 1922,
+      "note": "مولده ومسرح آبي"
+    },
+    {
+      "name": "سلايغو",
+      "country": "IE",
+      "lat": 54.27,
+      "lon": -8.47,
+      "note": "صباه ومدفنه"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1887,
+      "to": 1917
+    },
+    {
+      "name": "روكبرون",
+      "country": "FR",
+      "lat": 43.76,
+      "lon": 7.46,
+      "from": 1939,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "tagore",
+      "type": "wrote-about",
+      "note": "كتب ييتس مقدمة الترجمة الإنجليزية لـ«جيتانجالي» (1912) فعرّف الغرب بطاغور.",
+      "source": {
+        "name": "Wikipedia — Gitanjali",
+        "url": "https://en.wikipedia.org/wiki/Gitanjali"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — W. B. Yeats"
+    },
+    {
+      "name": "Wikipedia — W. B. Yeats",
+      "url": "https://en.wikipedia.org/wiki/W._B._Yeats"
+    }
+  ]
+}

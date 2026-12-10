@@ -1,0 +1,132 @@
+{
+  "slug": "fitzgerald",
+  "name": "ف. سكوت فيتزجيرالد",
+  "fullName": "فرانسيس سكوت كي فيتزجيرالد",
+  "nameLatin": "F. Scott Fitzgerald",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي"
+  ],
+  "country": "US",
+  "countries": [
+    "FR"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1896,
+    "date": "1896-09-24",
+    "place": {
+      "name": "سانت بول (مينيسوتا)",
+      "country": "US",
+      "lat": 44.95,
+      "lon": -93.09
+    }
+  },
+  "died": {
+    "year": 1940,
+    "date": "1940-12-21",
+    "place": {
+      "name": "لوس أنجلوس",
+      "country": "US",
+      "lat": 34.05,
+      "lon": -118.24
+    }
+  },
+  "summary": "روائي أمريكي، صاحب «غاتسبي العظيم»، مؤرّخ «عصر الجاز» في العشرينيات.",
+  "bio": {
+    "early": [
+      "وُلد في سانت بول بمينيسوتا، ودرس في برنستون وتركها للجيش في الحرب العالمية الأولى."
+    ],
+    "life": [
+      "نشر «هذا الجانب من الجنة» (1920) فاشتهر فوراً، وصار وزوجته زيلدا رمزي عصر الجاز.",
+      "عاش في فرنسا وكتب «غاتسبي العظيم» (1925) عن حلم أمريكي يتحطّم، وصادق همنغواي في باريس، ثم «رقيق هو الليل» (1934)، وعمل كاتب سيناريو في هوليوود."
+    ],
+    "death": [
+      "توفي في لوس أنجلوس في 21 ديسمبر 1940 في الرابعة والأربعين."
+    ],
+    "distinction": [
+      "العصر: عصر الجاز.",
+      "الحلم الأمريكي: بريقه وانكساره.",
+      "الأسلوب: نثر شعري أنيق."
+    ]
+  },
+  "works": [
+    {
+      "title": "هذا الجانب من الجنة",
+      "titleOriginal": "This Side of Paradise",
+      "year": 1920,
+      "kind": "رواية"
+    },
+    {
+      "title": "غاتسبي العظيم",
+      "titleOriginal": "The Great Gatsby",
+      "year": 1925,
+      "kind": "رواية"
+    },
+    {
+      "title": "رقيق هو الليل",
+      "titleOriginal": "Tender Is the Night",
+      "year": 1934,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سانت بول (مينيسوتا)",
+      "country": "US",
+      "lat": 44.95,
+      "lon": -93.09,
+      "from": 1896,
+      "note": "مولده"
+    },
+    {
+      "name": "برنستون",
+      "country": "US",
+      "lat": 40.35,
+      "lon": -74.66,
+      "from": 1913,
+      "to": 1917,
+      "note": "الدراسة"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1924,
+      "to": 1931,
+      "note": "الريفييرا وباريس"
+    },
+    {
+      "name": "لوس أنجلوس",
+      "country": "US",
+      "lat": 34.05,
+      "lon": -118.24,
+      "from": 1937,
+      "to": 1940,
+      "note": "هوليوود ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hemingway",
+      "type": "friend",
+      "note": "التقى فيتزجيرالد همنغواي في باريس (1925) فساعده على نشر روايته الأولى، ثم فتر ما بينهما.",
+      "source": {
+        "name": "Wikipedia — F. Scott Fitzgerald",
+        "url": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — F. Scott Fitzgerald"
+    },
+    {
+      "name": "Wikipedia — F. Scott Fitzgerald",
+      "url": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+    }
+  ]
+}

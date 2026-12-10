@@ -1,0 +1,132 @@
+{
+  "slug": "grimm-jacob",
+  "name": "ياكوب غريم",
+  "fullName": "ياكوب لودفيغ كارل غريم",
+  "nameLatin": "Jacob Grimm",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "لغوي",
+    "جامع حكايات"
+  ],
+  "country": "DE",
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1785,
+    "date": "1785-01-04",
+    "place": {
+      "name": "هاناو",
+      "country": "DE",
+      "lat": 50.13,
+      "lon": 8.92
+    }
+  },
+  "died": {
+    "year": 1863,
+    "date": "1863-09-20",
+    "place": {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4
+    }
+  },
+  "summary": "لغوي ألماني، جمع مع أخيه فيلهلم «حكايات الأطفال والبيوت» المعروفة بـ«حكايات الأخوين غريم».",
+  "bio": {
+    "early": [
+      "وُلد في هاناو لأسرة محامٍ مات مبكراً، ودرس القانون في ماربورغ مع أخيه فيلهلم."
+    ],
+    "life": [
+      "جمع الأخوان الحكايات الشعبية من الرواة، فنشرا «حكايات الأطفال والبيوت» (1812) وفيها «سندريلا» و«ليلى والذئب» و«بياض الثلج» و«هانسل وغريتل».",
+      "أسّس ياكوب علم اللغة الجرمانية بـ«قواعد اللغة الألمانية» وقانون التحوّلات الصوتية الذي يحمل اسمه، وبدأ مع أخيه «المعجم الألماني» الكبير (1838)."
+    ],
+    "death": [
+      "توفي في برلين في 20 سبتمبر 1863."
+    ],
+    "distinction": [
+      "الحكاية: أشهر مجموعة حكايات في العالم.",
+      "اللغة: «قانون غريم».",
+      "المعجم: أضخم معجم ألماني."
+    ]
+  },
+  "works": [
+    {
+      "title": "حكايات الأطفال والبيوت",
+      "titleOriginal": "Kinder- und Hausmärchen",
+      "year": 1812,
+      "kind": "حكايات"
+    },
+    {
+      "title": "قواعد اللغة الألمانية",
+      "year": 1819,
+      "kind": "لغة"
+    },
+    {
+      "title": "المعجم الألماني",
+      "titleOriginal": "Deutsches Wörterbuch",
+      "year": 1854,
+      "kind": "معجم"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "هاناو",
+      "country": "DE",
+      "lat": 50.13,
+      "lon": 8.92,
+      "from": 1785,
+      "note": "مولده"
+    },
+    {
+      "name": "كاسل",
+      "country": "DE",
+      "lat": 51.31,
+      "lon": 9.48,
+      "from": 1798,
+      "to": 1829,
+      "note": "جمع الحكايات"
+    },
+    {
+      "name": "غوتنغن",
+      "country": "DE",
+      "lat": 51.54,
+      "lon": 9.93,
+      "from": 1830,
+      "to": 1837,
+      "note": "الأستاذية"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1841,
+      "to": 1863,
+      "note": "المعجم ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "andersen",
+      "type": "met",
+      "note": "زار أندرسن ياكوب غريم في كاسل سنة 1844، فلم يعرفه غريم أولاً، ثم توثّقت معرفتهما.",
+      "source": {
+        "name": "Wikipedia — Hans Christian Andersen",
+        "url": "https://en.wikipedia.org/wiki/Hans_Christian_Andersen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jacob Grimm"
+    },
+    {
+      "name": "Wikipedia — Brothers Grimm",
+      "url": "https://en.wikipedia.org/wiki/Brothers_Grimm"
+    }
+  ]
+}

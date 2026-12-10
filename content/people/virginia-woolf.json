@@ -1,0 +1,129 @@
+{
+  "slug": "virginia-woolf",
+  "name": "فيرجينيا وولف",
+  "gender": "female",
+  "fullName": "أدلين فيرجينيا وولف",
+  "nameLatin": "Virginia Woolf",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائية",
+    "ناقدة"
+  ],
+  "country": "GB",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1882,
+    "date": "1882-01-25",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1941,
+    "date": "1941-03-28",
+    "place": {
+      "name": "رودميل",
+      "country": "GB",
+      "lat": 50.84,
+      "lon": 0.02
+    }
+  },
+  "summary": "روائية وناقدة إنجليزية، صاحبة «السيدة دالواي» و«إلى المنارة» و«غرفة تخصّ المرء وحده».",
+  "bio": {
+    "early": [
+      "وُلدت في لندن ابنةً للناقد ليزلي ستيفن، فتعلّمت في مكتبة أبيها."
+    ],
+    "life": [
+      "كانت محور «جماعة بلومزبري» الأدبية، وأسّست مع زوجها ليونارد «مطبعة هوغارث» (1917).",
+      "كتبت بتيار الوعي «السيدة دالواي» (1925) و«إلى المنارة» (1927)، وفي النقد «غرفة تخصّ المرء وحده» (1929)، ومقالات عن جين أوستن والأخوات برونتي."
+    ],
+    "death": [
+      "توفيت غرقاً في نهر أوز قرب بيتها في رودميل في 28 مارس 1941."
+    ],
+    "distinction": [
+      "الرواية: تيار الوعي.",
+      "النقد: «غرفة تخصّ المرء وحده».",
+      "المقالة: من أعلام المقالة الإنجليزية."
+    ]
+  },
+  "works": [
+    {
+      "title": "السيدة دالواي",
+      "titleOriginal": "Mrs Dalloway",
+      "year": 1925,
+      "kind": "رواية"
+    },
+    {
+      "title": "إلى المنارة",
+      "titleOriginal": "To the Lighthouse",
+      "year": 1927,
+      "kind": "رواية"
+    },
+    {
+      "title": "أورلاندو",
+      "titleOriginal": "Orlando",
+      "year": 1928,
+      "kind": "رواية"
+    },
+    {
+      "title": "غرفة تخصّ المرء وحده",
+      "titleOriginal": "A Room of One's Own",
+      "year": 1929,
+      "kind": "مقالة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1882,
+      "to": 1940,
+      "note": "مولدها وبلومزبري"
+    },
+    {
+      "name": "رودميل",
+      "country": "GB",
+      "lat": 50.84,
+      "lon": 0.02,
+      "from": 1919,
+      "to": 1941,
+      "note": "بيتها الريفي ووفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "charlotte-bronte",
+      "type": "wrote-about",
+      "note": "كتبت وولف مقالتها «جين إير ومرتفعات ويذرنغ» عن شارلوت وإميلي برونتي.",
+      "source": {
+        "name": "Wikipedia — Virginia Woolf",
+        "url": "https://en.wikipedia.org/wiki/Virginia_Woolf"
+      }
+    },
+    {
+      "to": "jane-austen",
+      "type": "wrote-about",
+      "note": "كتبت وولف عن جين أوستن في «القارئ العادي» (1925).",
+      "source": {
+        "name": "Wikipedia — The Common Reader",
+        "url": "https://en.wikipedia.org/wiki/The_Common_Reader"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Virginia Woolf"
+    },
+    {
+      "name": "Wikipedia — Virginia Woolf",
+      "url": "https://en.wikipedia.org/wiki/Virginia_Woolf"
+    }
+  ]
+}

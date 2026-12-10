@@ -1,0 +1,125 @@
+{
+  "slug": "faulkner",
+  "name": "ويليام فوكنر",
+  "fullName": "ويليام كاثبرت فوكنر",
+  "nameLatin": "William Faulkner",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي"
+  ],
+  "country": "US",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1897,
+    "date": "1897-09-25",
+    "place": {
+      "name": "نيو ألباني (ميسيسيبي)",
+      "country": "US",
+      "lat": 34.49,
+      "lon": -89.01
+    }
+  },
+  "died": {
+    "year": 1962,
+    "date": "1962-07-06",
+    "place": {
+      "name": "بايهاليا",
+      "country": "US",
+      "lat": 34.87,
+      "lon": -89.69
+    }
+  },
+  "summary": "روائي أمريكي، صاحب «الصخب والعنف»، ونال نوبل للآداب 1949.",
+  "bio": {
+    "early": [
+      "وُلد في نيو ألباني بميسيسيبي، ونشأ في أكسفورد بالولاية نفسها، ولم يكمل دراسته."
+    ],
+    "life": [
+      "ابتدع مقاطعة خيالية سمّاها «يوكناباتوفا» فجعلها مسرح أغلب رواياته عن الجنوب الأمريكي.",
+      "كتب «الصخب والعنف» (1929) و«بينما أرقد محتضرة» (1930) و«أبشالوم، أبشالوم!» (1936) بأساليب سرد متداخلة، ونال نوبل (1949)."
+    ],
+    "death": [
+      "توفي في بايهاليا بميسيسيبي في 6 يوليو 1962."
+    ],
+    "distinction": [
+      "الجنوب: «يوكناباتوفا».",
+      "السرد: أصوات متعددة وزمن متداخل.",
+      "نوبل: من أعظم روائيي أمريكا."
+    ]
+  },
+  "works": [
+    {
+      "title": "الصخب والعنف",
+      "titleOriginal": "The Sound and the Fury",
+      "year": 1929,
+      "kind": "رواية"
+    },
+    {
+      "title": "بينما أرقد محتضرة",
+      "titleOriginal": "As I Lay Dying",
+      "year": 1930,
+      "kind": "رواية"
+    },
+    {
+      "title": "نور في آب",
+      "titleOriginal": "Light in August",
+      "year": 1932,
+      "kind": "رواية"
+    },
+    {
+      "title": "أبشالوم، أبشالوم!",
+      "titleOriginal": "Absalom, Absalom!",
+      "year": 1936,
+      "kind": "رواية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "نيو ألباني (ميسيسيبي)",
+      "country": "US",
+      "lat": 34.49,
+      "lon": -89.01,
+      "from": 1897,
+      "note": "مولده"
+    },
+    {
+      "name": "أكسفورد (ميسيسيبي)",
+      "country": "US",
+      "lat": 34.37,
+      "lon": -89.52,
+      "from": 1902,
+      "to": 1962,
+      "note": "حياته"
+    },
+    {
+      "name": "بايهاليا",
+      "country": "US",
+      "lat": 34.87,
+      "lon": -89.69,
+      "from": 1962,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hemingway",
+      "type": "rival",
+      "note": "تنافس فوكنر وهمنغواي طويلاً على مكانة أعظم روائيي أمريكا، وتبادلا الانتقاد.",
+      "source": {
+        "name": "Wikipedia — William Faulkner",
+        "url": "https://en.wikipedia.org/wiki/William_Faulkner"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — William Faulkner"
+    },
+    {
+      "name": "Wikipedia — William Faulkner",
+      "url": "https://en.wikipedia.org/wiki/William_Faulkner"
+    }
+  ]
+}

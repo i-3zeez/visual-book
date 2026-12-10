@@ -1,0 +1,141 @@
+{
+  "slug": "sarasate",
+  "name": "بابلو دي ساراساتي",
+  "fullName": "بابلو مارتين ميليتون دي ساراساتي",
+  "nameLatin": "Pablo de Sarasate",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "عازف كمان",
+    "مؤلّف"
+  ],
+  "country": "ES",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرومانسية",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1844,
+    "date": "1844-03-10",
+    "place": {
+      "name": "بامبلونا",
+      "country": "ES",
+      "lat": 42.82,
+      "lon": -1.64
+    }
+  },
+  "died": {
+    "year": 1908,
+    "date": "1908-09-20",
+    "place": {
+      "name": "بياريتز",
+      "country": "FR",
+      "lat": 43.48,
+      "lon": -1.56
+    }
+  },
+  "summary": "عازف كمان ومؤلّف إسباني، من أعظم عازفي عصره، صاحب «ألحان غجرية».",
+  "bio": {
+    "early": [
+      "وُلد في بامبلونا لقائد فرقة عسكرية، وعزف في حفل وهو في الثامنة، ودرس في معهد باريس."
+    ],
+    "life": [
+      "جال في أوروبا والأمريكتين، فكتب له كبار المؤلّفين أعمالاً، منهم سان صانس ولالو وبروخ.",
+      "ألّف «ألحان غجرية» (1878) و«الرقصات الإسبانية» و«فانتازيا كارمن» على ألحان بيزيه."
+    ],
+    "death": [
+      "توفي في بياريتز في 20 سبتمبر 1908، وأوصى بكمانه لمعهد باريس."
+    ],
+    "distinction": [
+      "العزف: صفاء النغمة.",
+      "إسبانيا: ألحانها في الكمان.",
+      "الإلهام: كُتبت له روائع."
+    ]
+  },
+  "works": [
+    {
+      "title": "ألحان غجرية",
+      "titleOriginal": "Zigeunerweisen",
+      "year": 1878,
+      "kind": "كمان وأوركسترا"
+    },
+    {
+      "title": "الرقصات الإسبانية",
+      "year": 1878,
+      "kind": "كمان وبيانو"
+    },
+    {
+      "title": "فانتازيا كارمن",
+      "year": 1883,
+      "kind": "كمان وأوركسترا"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بامبلونا",
+      "country": "ES",
+      "lat": 42.82,
+      "lon": -1.64,
+      "from": 1844,
+      "note": "مولده"
+    },
+    {
+      "name": "مدريد",
+      "country": "ES",
+      "lat": 40.42,
+      "lon": -3.7,
+      "from": 1852,
+      "note": "صباه"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1856,
+      "to": 1908,
+      "note": "الدراسة والإقامة"
+    },
+    {
+      "name": "بياريتز",
+      "country": "FR",
+      "lat": 43.48,
+      "lon": -1.56,
+      "from": 1908,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "saint-saens",
+      "type": "inspired",
+      "note": "كتب سان صانس لساراساتي «المقدمة والروندو كابريتشوزو» (1863) وكونشرتو الكمان الثالث.",
+      "source": {
+        "name": "Wikipedia — Pablo de Sarasate",
+        "url": "https://en.wikipedia.org/wiki/Pablo_de_Sarasate"
+      }
+    },
+    {
+      "to": "bizet",
+      "type": "wrote-about",
+      "note": "ألّف ساراساتي «فانتازيا كارمن» (1883) على ألحان أوبرا بيزيه.",
+      "source": {
+        "name": "Wikipedia — Carmen Fantasy (Sarasate)",
+        "url": "https://en.wikipedia.org/wiki/Carmen_Fantasy_(Sarasate)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Pablo de Sarasate"
+    },
+    {
+      "name": "Wikipedia — Pablo de Sarasate",
+      "url": "https://en.wikipedia.org/wiki/Pablo_de_Sarasate"
+    }
+  ]
+}

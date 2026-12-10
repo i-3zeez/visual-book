@@ -1,0 +1,126 @@
+{
+  "slug": "cherubini",
+  "name": "لويجي كيروبيني",
+  "fullName": "ماريا لويجي كارلو زينوبيو سالفاتوري كيروبيني",
+  "nameLatin": "Luigi Cherubini",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "مدير معهد"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR"
+  ],
+  "era": "العصر الكلاسيكي",
+  "schools": [
+    "classical-music"
+  ],
+  "born": {
+    "year": 1760,
+    "date": "1760-09-14",
+    "place": {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26
+    }
+  },
+  "died": {
+    "year": 1842,
+    "date": "1842-03-15",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "summary": "مؤلّف إيطالي عاش في باريس، صاحب أوبرا «ميديا»، وأدار معهد باريس الموسيقي عشرين عاماً.",
+  "bio": {
+    "early": [
+      "وُلد في فلورنسا لأب موسيقي، وألّف صغيراً، ودرس على سارتي في بولونيا."
+    ],
+    "life": [
+      "استقرّ في باريس (1786)، فألّف «ميديا» (1797) و«حامل المياه» (1800) فأُعجب بهما بيتهوفن.",
+      "أدار معهد باريس الموسيقي (1822–1842) بصرامة، فرفض قبول الفتى ليست (1823) لأنه أجنبي."
+    ],
+    "death": [
+      "توفي في باريس في 15 مارس 1842."
+    ],
+    "distinction": [
+      "الأوبرا: «ميديا».",
+      "التعليم: مدير الكونسرفتوار.",
+      "الأثر: احترمه بيتهوفن."
+    ]
+  },
+  "works": [
+    {
+      "title": "ميديا",
+      "titleOriginal": "Médée",
+      "year": 1797,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "حامل المياه",
+      "titleOriginal": "Les deux journées",
+      "year": 1800,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "قدّاس جنائزي في دو الصغير",
+      "year": 1816,
+      "kind": "قدّاس"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1760,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1786,
+      "to": 1842,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "influenced",
+      "note": "عدّ بيتهوفن كيروبيني أعظم مؤلّفي عصره الأحياء، ودرس أوبراته.",
+      "source": {
+        "name": "Wikipedia — Luigi Cherubini",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Cherubini"
+      }
+    },
+    {
+      "to": "liszt",
+      "type": "rival",
+      "note": "رفض كيروبيني قبول ليست الصغير في معهد باريس (1823) لأنه أجنبي.",
+      "source": {
+        "name": "Wikipedia — Franz Liszt",
+        "url": "https://en.wikipedia.org/wiki/Franz_Liszt"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Luigi Cherubini"
+    },
+    {
+      "name": "Wikipedia — Luigi Cherubini",
+      "url": "https://en.wikipedia.org/wiki/Luigi_Cherubini"
+    }
+  ]
+}

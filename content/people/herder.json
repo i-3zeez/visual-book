@@ -1,0 +1,153 @@
+{
+  "slug": "herder",
+  "name": "يوهان غوتفريد هردر",
+  "fullName": "يوهان غوتفريد هردر",
+  "nameLatin": "Johann Gottfried Herder",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "فيلسوف",
+    "ناقد",
+    "شاعر"
+  ],
+  "country": "DE",
+  "countries": [
+    "LV",
+    "FR"
+  ],
+  "era": "عصر التنوير",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1744,
+    "date": "1744-08-25",
+    "place": {
+      "name": "موروينغن",
+      "country": "PL",
+      "lat": 53.92,
+      "lon": 19.94
+    }
+  },
+  "died": {
+    "year": 1803,
+    "date": "1803-12-18",
+    "place": {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33
+    }
+  },
+  "summary": "فيلسوف وناقد ألماني، ملهم حركة «العاصفة والاندفاع»، ومن روّاد فلسفة اللغة والتاريخ.",
+  "bio": {
+    "early": [
+      "وُلد في موروينغن لمعلّم فقير، ودرس في كونيغسبرغ على كانط."
+    ],
+    "life": [
+      "علّم في ريغا، ثم سافر إلى فرنسا، فالتقى غوته الشاب في ستراسبورغ (1770) فعرّفه بشكسبير والأغاني الشعبية.",
+      "كتب «بحث في أصل اللغة» (1772)، وجمع «أصوات الشعوب في الأغاني»، وانتقل إلى فايمار (1776) بسعي غوته، فكتب «أفكار في فلسفة تاريخ الإنسانية»."
+    ],
+    "death": [
+      "توفي في فايمار في 18 ديسمبر 1803."
+    ],
+    "distinction": [
+      "اللغة: أصلها في الإنسان.",
+      "الشعوب: الأغنية الشعبية روح الأمّة.",
+      "التاريخ: تنوّع الثقافات."
+    ]
+  },
+  "works": [
+    {
+      "title": "بحث في أصل اللغة",
+      "year": 1772,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "أصوات الشعوب في الأغاني",
+      "year": 1778,
+      "kind": "مختارات"
+    },
+    {
+      "title": "أفكار في فلسفة تاريخ الإنسانية",
+      "year": 1784,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "موروينغن",
+      "country": "PL",
+      "lat": 53.92,
+      "lon": 19.94,
+      "from": 1744,
+      "note": "مولده"
+    },
+    {
+      "name": "كونيغسبرغ (كالينينغراد)",
+      "country": "RU",
+      "lat": 54.71,
+      "lon": 20.51,
+      "from": 1762,
+      "to": 1764,
+      "note": "الدراسة على كانط"
+    },
+    {
+      "name": "ريغا",
+      "country": "LV",
+      "lat": 56.95,
+      "lon": 24.11,
+      "from": 1764,
+      "to": 1769,
+      "note": "التعليم"
+    },
+    {
+      "name": "ستراسبورغ",
+      "country": "FR",
+      "lat": 48.57,
+      "lon": 7.75,
+      "from": 1770,
+      "note": "لقاء غوته"
+    },
+    {
+      "name": "فايمار",
+      "country": "DE",
+      "lat": 50.98,
+      "lon": 11.33,
+      "from": 1776,
+      "to": 1803,
+      "note": "حياته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "goethe",
+      "type": "influenced",
+      "note": "التقى هردر غوته في ستراسبورغ (1770) فعرّفه بشكسبير والشعر الشعبي، فكان ذلك فاتحة «العاصفة والاندفاع».",
+      "source": {
+        "name": "Wikipedia — Johann Gottfried Herder",
+        "url": "https://en.wikipedia.org/wiki/Johann_Gottfried_Herder"
+      }
+    },
+    {
+      "to": "kant",
+      "type": "wrote-about",
+      "note": "تتلمذ هردر على كانط في كونيغسبرغ ثم نقد فلسفته في «النقد التالي».",
+      "source": {
+        "name": "Wikipedia — Johann Gottfried Herder",
+        "url": "https://en.wikipedia.org/wiki/Johann_Gottfried_Herder"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Johann Gottfried Herder"
+    },
+    {
+      "name": "Wikipedia — Johann Gottfried Herder",
+      "url": "https://en.wikipedia.org/wiki/Johann_Gottfried_Herder"
+    }
+  ]
+}

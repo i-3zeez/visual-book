@@ -1,0 +1,155 @@
+{
+  "slug": "romain-rolland",
+  "name": "رومان رولان",
+  "fullName": "رومان رولان",
+  "nameLatin": "Romain Rolland",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "روائي",
+    "كاتب سير",
+    "موسيقولوجي"
+  ],
+  "country": "FR",
+  "countries": [
+    "CH"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1866,
+    "date": "1866-01-29",
+    "place": {
+      "name": "كلامسي",
+      "country": "FR",
+      "lat": 47.46,
+      "lon": 3.52
+    }
+  },
+  "died": {
+    "year": 1944,
+    "date": "1944-12-30",
+    "place": {
+      "name": "فيزيليه",
+      "country": "FR",
+      "lat": 47.47,
+      "lon": 3.74
+    }
+  },
+  "summary": "روائي فرنسي، صاحب «جان كريستوف» وسيرة بيتهوفن، ونال نوبل للآداب 1915.",
+  "bio": {
+    "early": [
+      "وُلد في كلامسي، ودرس في دار المعلمين العليا، ونال الدكتوراه في تاريخ الأوبرا."
+    ],
+    "life": [
+      "درّس تاريخ الموسيقى في السوربون، وكتب «حياة بيتهوفن» (1903) ثم «حياة ميكيلانجلو» و«حياة تولستوي».",
+      "نشر «جان كريستوف» (1904–1912) في عشرة مجلدات عن موسيقي ألماني عبقري يشبه بيتهوفن، ونال نوبل (1915)، ودعا إلى السلام في الحرب العالمية الأولى من سويسرا، وصادق طاغور."
+    ],
+    "death": [
+      "توفي في فيزيليه في 30 ديسمبر 1944."
+    ],
+    "distinction": [
+      "الرواية النهرية: «جان كريستوف».",
+      "السيرة: حياة العظماء.",
+      "السلام: ضمير أوروبا في الحرب."
+    ]
+  },
+  "works": [
+    {
+      "title": "حياة بيتهوفن",
+      "year": 1903,
+      "kind": "سيرة"
+    },
+    {
+      "title": "جان كريستوف",
+      "titleOriginal": "Jean-Christophe",
+      "year": 1904,
+      "kind": "رواية"
+    },
+    {
+      "title": "حياة ميكيلانجلو",
+      "year": 1906,
+      "kind": "سيرة"
+    },
+    {
+      "title": "فوق المعركة",
+      "year": 1915,
+      "kind": "مقالات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "كلامسي",
+      "country": "FR",
+      "lat": 47.46,
+      "lon": 3.52,
+      "from": 1866,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1880,
+      "to": 1912,
+      "note": "الدراسة والتدريس"
+    },
+    {
+      "name": "فيلنوف",
+      "country": "CH",
+      "lat": 46.4,
+      "lon": 6.93,
+      "from": 1922,
+      "to": 1937,
+      "note": "سويسرا"
+    },
+    {
+      "name": "فيزيليه",
+      "country": "FR",
+      "lat": 47.47,
+      "lon": 3.74,
+      "from": 1938,
+      "to": 1944,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "wrote-about",
+      "note": "كتب رولان «حياة بيتهوفن» (1903)، وجعل بطل «جان كريستوف» على مثاله.",
+      "source": {
+        "name": "Wikipedia — Romain Rolland",
+        "url": "https://en.wikipedia.org/wiki/Romain_Rolland"
+      }
+    },
+    {
+      "to": "tagore",
+      "type": "friend",
+      "note": "صادق رولان طاغور وراسله، والتقيا في سويسرا.",
+      "source": {
+        "name": "Wikipedia — Romain Rolland",
+        "url": "https://en.wikipedia.org/wiki/Romain_Rolland"
+      }
+    },
+    {
+      "to": "tolstoy",
+      "type": "wrote-about",
+      "note": "كتب رولان «حياة تولستوي» (1911) بعد أن راسله شاباً.",
+      "source": {
+        "name": "Wikipedia — Romain Rolland",
+        "url": "https://en.wikipedia.org/wiki/Romain_Rolland"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Romain Rolland"
+    },
+    {
+      "name": "Wikipedia — Romain Rolland",
+      "url": "https://en.wikipedia.org/wiki/Romain_Rolland"
+    }
+  ]
+}

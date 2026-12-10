@@ -1,0 +1,142 @@
+{
+  "slug": "glazunov",
+  "name": "ألكسندر غلازونوف",
+  "fullName": "ألكسندر كونستانتينوفيتش غلازونوف",
+  "nameLatin": "Alexander Glazunov",
+  "fields": [
+    "music"
+  ],
+  "roles": [
+    "مؤلّف",
+    "مدير معهد"
+  ],
+  "country": "RU",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرومانسية المتأخرة",
+  "schools": [
+    "romanticism"
+  ],
+  "born": {
+    "year": 1865,
+    "date": "1865-08-10",
+    "place": {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31
+    }
+  },
+  "died": {
+    "year": 1936,
+    "date": "1936-03-21",
+    "place": {
+      "name": "نويي سور سين",
+      "country": "FR",
+      "lat": 48.88,
+      "lon": 2.27
+    }
+  },
+  "summary": "مؤلّف روسي، صاحب باليه «ريموندا» وكونشرتو الكمان، وأدار معهد سانت بطرسبرغ الموسيقي.",
+  "bio": {
+    "early": [
+      "وُلد في سانت بطرسبرغ لناشر كتب، ودرس على ريمسكي-كورساكوف، فألّف سيمفونيته الأولى في السادسة عشرة."
+    ],
+    "life": [
+      "أكمل مع ريمسكي-كورساكوف أوبرا بورودين «الأمير إيغور» بعد وفاته، فكتب مقدمتها من ذاكرته.",
+      "ألّف باليه «ريموندا» (1898) و«الفصول» وكونشرتو الكمان (1904)، وأدار المعهد الموسيقي (1905–1928) فرعى الطلاب ومنهم شوستاكوفيتش."
+    ],
+    "death": [
+      "هاجر إلى باريس (1928)، وتوفي في نويي في 21 مارس 1936."
+    ],
+    "distinction": [
+      "الباليه: «ريموندا» و«الفصول».",
+      "الذاكرة: أكمل «الأمير إيغور».",
+      "التعليم: راعي شوستاكوفيتش."
+    ]
+  },
+  "works": [
+    {
+      "title": "ريموندا",
+      "year": 1898,
+      "kind": "باليه"
+    },
+    {
+      "title": "الفصول",
+      "year": 1900,
+      "kind": "باليه"
+    },
+    {
+      "title": "كونشرتو الكمان",
+      "year": 1904,
+      "kind": "كونشرتو"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "سانت بطرسبرغ",
+      "country": "RU",
+      "lat": 59.94,
+      "lon": 30.31,
+      "from": 1865,
+      "to": 1928,
+      "note": "مولده والمعهد"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1928,
+      "to": 1936,
+      "note": "المهجر"
+    },
+    {
+      "name": "نويي سور سين",
+      "country": "FR",
+      "lat": 48.88,
+      "lon": 2.27,
+      "from": 1936,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "shostakovich",
+      "type": "taught",
+      "note": "رعى غلازونوف شوستاكوفيتش في معهد بطرسبرغ ودعمه في سنوات الجوع.",
+      "source": {
+        "name": "Wikipedia — Alexander Glazunov",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Glazunov"
+      }
+    },
+    {
+      "to": "borodin",
+      "type": "collaborated",
+      "note": "أكمل غلازونوف أوبرا بورودين «الأمير إيغور» بعد وفاته مع ريمسكي-كورساكوف.",
+      "source": {
+        "name": "Wikipedia — Prince Igor",
+        "url": "https://en.wikipedia.org/wiki/Prince_Igor"
+      }
+    },
+    {
+      "to": "rimsky-korsakov",
+      "type": "collaborated",
+      "note": "تتلمذ غلازونوف على ريمسكي-كورساكوف ثم صار زميله.",
+      "source": {
+        "name": "Wikipedia — Alexander Glazunov",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Glazunov"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Alexander Glazunov"
+    },
+    {
+      "name": "Wikipedia — Alexander Glazunov",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Glazunov"
+    }
+  ]
+}

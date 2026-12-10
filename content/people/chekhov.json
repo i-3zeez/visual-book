@@ -136,6 +136,7 @@
     }
   ],
   "relations": [
+    {"to": "yusuf-idris", "type": "influenced", "note": "لُقّب يوسف إدريس «تشيخوف العرب» لقربه من فنّه في القصة القصيرة.", "source": {"name": "Wikipedia — Yusuf Idris", "url": "https://en.wikipedia.org/wiki/Yusuf_Idris"}},
     {
       "to": "tolstoy",
       "type": "friend",

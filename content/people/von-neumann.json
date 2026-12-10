@@ -1,0 +1,148 @@
+{
+  "slug": "von-neumann",
+  "name": "جون فون نيومان",
+  "fullName": "جون فون نيومان",
+  "nameLatin": "John von Neumann",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم رياضيات",
+    "عالم حاسوب"
+  ],
+  "country": "HU",
+  "countries": [
+    "DE",
+    "US"
+  ],
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1903,
+    "date": "1903-12-28",
+    "place": {
+      "name": "بودابست",
+      "country": "HU",
+      "lat": 47.5,
+      "lon": 19.04
+    }
+  },
+  "died": {
+    "year": 1957,
+    "date": "1957-02-08",
+    "place": {
+      "name": "واشنطن",
+      "country": "US",
+      "lat": 38.9,
+      "lon": -77.04
+    }
+  },
+  "summary": "عالم رياضيات مجري-أمريكي، وضع تصميم الحاسوب الحديث ونظرية الألعاب.",
+  "bio": {
+    "early": [
+      "وُلد في بودابست لمصرفي، ونبغ صغيراً فكان يقسم أعداداً من ثماني خانات ذهنياً في السادسة."
+    ],
+    "life": [
+      "درس في برلين وزيورخ، وعمل في غوتنغن مع هيلبرت على أسس ميكانيكا الكمّ.",
+      "هاجر إلى برنستون (1930) فصار من أوائل أساتذة معهد الدراسات المتقدمة مع أينشتاين وغودل، ونشر «نظرية الألعاب والسلوك الاقتصادي» (1944)، ووصف بنية الحاسوب ذي البرنامج المخزّن (1945)."
+    ],
+    "death": [
+      "توفي في واشنطن في 8 فبراير 1957 بالسرطان."
+    ],
+    "distinction": [
+      "الحاسوب: «معمارية فون نيومان».",
+      "الألعاب: نظرية القرار.",
+      "الكمّ: أسسه الرياضية."
+    ]
+  },
+  "works": [
+    {
+      "title": "الأسس الرياضية لميكانيكا الكمّ",
+      "year": 1932,
+      "kind": "كتاب"
+    },
+    {
+      "title": "نظرية الألعاب والسلوك الاقتصادي",
+      "year": 1944,
+      "kind": "كتاب"
+    },
+    {
+      "title": "مسودة أولى لتقرير عن إدفاك",
+      "year": 1945,
+      "kind": "تقرير"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "بودابست",
+      "country": "HU",
+      "lat": 47.5,
+      "lon": 19.04,
+      "from": 1903,
+      "note": "مولده"
+    },
+    {
+      "name": "غوتنغن",
+      "country": "DE",
+      "lat": 51.54,
+      "lon": 9.93,
+      "from": 1926,
+      "to": 1927,
+      "note": "مع هيلبرت"
+    },
+    {
+      "name": "برنستون",
+      "country": "US",
+      "lat": 40.35,
+      "lon": -74.66,
+      "from": 1930,
+      "to": 1955,
+      "note": "معهد الدراسات المتقدمة"
+    },
+    {
+      "name": "واشنطن",
+      "country": "US",
+      "lat": 38.9,
+      "lon": -77.04,
+      "from": 1957,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "turing",
+      "type": "met",
+      "note": "التقى فون نيومان تورنغ في برنستون (1936–1938) وعرض عليه العمل مساعداً له.",
+      "source": {
+        "name": "Wikipedia — John von Neumann",
+        "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+      }
+    },
+    {
+      "to": "hilbert",
+      "type": "collaborated",
+      "note": "عمل فون نيومان في غوتنغن مع هيلبرت على أسس الرياضيات وميكانيكا الكمّ.",
+      "source": {
+        "name": "Wikipedia — John von Neumann",
+        "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+      }
+    },
+    {
+      "to": "godel",
+      "type": "friend",
+      "note": "كان فون نيومان من أوائل من أدركوا أهمية مبرهنتي غودل (1930)، ثم زامله في برنستون.",
+      "source": {
+        "name": "Wikipedia — John von Neumann",
+        "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — John von Neumann"
+    },
+    {
+      "name": "Wikipedia — John von Neumann",
+      "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    }
+  ]
+}

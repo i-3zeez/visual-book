@@ -1,0 +1,124 @@
+{
+  "slug": "maeterlinck",
+  "name": "موريس ميترلينك",
+  "fullName": "موريس ميترلينك",
+  "nameLatin": "Maurice Maeterlinck",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "مسرحي",
+    "شاعر",
+    "كاتب"
+  ],
+  "country": "BE",
+  "countries": [
+    "FR"
+  ],
+  "era": "الرمزية",
+  "born": {
+    "year": 1862,
+    "date": "1862-08-29",
+    "place": {
+      "name": "غنت",
+      "country": "BE",
+      "lat": 51.05,
+      "lon": 3.72
+    }
+  },
+  "died": {
+    "year": 1949,
+    "date": "1949-05-06",
+    "place": {
+      "name": "نيس",
+      "country": "FR",
+      "lat": 43.7,
+      "lon": 7.27
+    }
+  },
+  "summary": "مسرحي وشاعر بلجيكي، صاحب «بيلياس وميليزاند» و«العصفور الأزرق»، ونال نوبل للآداب 1911.",
+  "bio": {
+    "early": [
+      "وُلد في غنت لأسرة ميسورة، ودرس القانون، ثم انتقل إلى باريس فعرف الرمزيين."
+    ],
+    "life": [
+      "كتب مسرحيات رمزية غامضة منها «بيلياس وميليزاند» (1892) التي صارت أوبرا دبوسي، و«العصفور الأزرق» (1908) عن طفلين يبحثان عن السعادة.",
+      "كتب في الطبيعة «حياة النحل» (1901)، ونال نوبل (1911)."
+    ],
+    "death": [
+      "توفي في نيس في 6 مايو 1949."
+    ],
+    "distinction": [
+      "الرمز: مسرح الصمت والغموض.",
+      "الطفولة: «العصفور الأزرق».",
+      "الطبيعة: «حياة النحل»."
+    ]
+  },
+  "works": [
+    {
+      "title": "بيلياس وميليزاند",
+      "titleOriginal": "Pelléas et Mélisande",
+      "year": 1892,
+      "kind": "مسرحية"
+    },
+    {
+      "title": "حياة النحل",
+      "titleOriginal": "La Vie des abeilles",
+      "year": 1901,
+      "kind": "كتاب"
+    },
+    {
+      "title": "العصفور الأزرق",
+      "titleOriginal": "L'Oiseau bleu",
+      "year": 1908,
+      "kind": "مسرحية"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "غنت",
+      "country": "BE",
+      "lat": 51.05,
+      "lon": 3.72,
+      "from": 1862,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1886,
+      "to": 1930
+    },
+    {
+      "name": "نيس",
+      "country": "FR",
+      "lat": 43.7,
+      "lon": 7.27,
+      "from": 1930,
+      "to": 1949,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "inspired",
+      "note": "ألّف دبوسي أوبراه الوحيدة «بيلياس وميليزاند» (1902) عن مسرحية ميترلينك.",
+      "source": {
+        "name": "Wikipedia — Pelléas et Mélisande (opera)",
+        "url": "https://en.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(opera)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Maurice Maeterlinck"
+    },
+    {
+      "name": "Wikipedia — Maurice Maeterlinck",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Maeterlinck"
+    }
+  ]
+}

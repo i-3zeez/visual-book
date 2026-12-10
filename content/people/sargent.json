@@ -1,0 +1,131 @@
+{
+  "slug": "sargent",
+  "name": "جون سنغر سارجنت",
+  "fullName": "جون سنغر سارجنت",
+  "nameLatin": "John Singer Sargent",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "US",
+  "countries": [
+    "IT",
+    "FR",
+    "GB"
+  ],
+  "era": "القرن التاسع عشر",
+  "born": {
+    "year": 1856,
+    "date": "1856-01-12",
+    "place": {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26
+    }
+  },
+  "died": {
+    "year": 1925,
+    "date": "1925-04-14",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "رسّام أمريكي وُلد في فلورنسا، أشهر رسّامي البورتريه في عصره.",
+  "bio": {
+    "early": [
+      "وُلد في فلورنسا لأبوين أمريكيين جوّالين، فنشأ في أوروبا، ودرس في باريس."
+    ],
+    "life": [
+      "أثارت لوحة «مدام إكس» (1884) ضجّة في باريس فانتقل إلى لندن، فصار رسّام الطبقة الراقية.",
+      "صادق مونيه ورسمه وهو يرسم على حافة غابة (1885)، ثم ملّ البورتريه فرسم المائيات في رحلاته، وجداريات مكتبة بوسطن العامة."
+    ],
+    "death": [
+      "توفي في لندن في 14 أبريل 1925."
+    ],
+    "distinction": [
+      "البورتريه: براعة الفرشاة.",
+      "المائيات: ضوء الرحلات.",
+      "الجسر: أمريكا وأوروبا."
+    ]
+  },
+  "works": [
+    {
+      "title": "مدام إكس",
+      "year": 1884,
+      "kind": "لوحة"
+    },
+    {
+      "title": "قرنفل، زنبق، زنبق، وردة",
+      "year": 1886,
+      "kind": "لوحة"
+    },
+    {
+      "title": "مونيه يرسم على حافة غابة",
+      "year": 1885,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "فلورنسا",
+      "country": "IT",
+      "lat": 43.77,
+      "lon": 11.26,
+      "from": 1856,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1874,
+      "to": 1886,
+      "note": "الدراسة"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1886,
+      "to": 1925,
+      "note": "حياته ووفاته"
+    },
+    {
+      "name": "بوسطن",
+      "country": "US",
+      "lat": 42.36,
+      "lon": -71.06,
+      "from": 1890,
+      "to": 1919,
+      "note": "جداريات المكتبة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "monet",
+      "type": "friend",
+      "note": "صادق سارجنت مونيه ورسمه وهو يرسم في الهواء الطلق في جيفرني (1885).",
+      "source": {
+        "name": "Wikipedia — John Singer Sargent",
+        "url": "https://en.wikipedia.org/wiki/John_Singer_Sargent"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — John Singer Sargent"
+    },
+    {
+      "name": "Wikipedia — John Singer Sargent",
+      "url": "https://en.wikipedia.org/wiki/John_Singer_Sargent"
+    }
+  ]
+}

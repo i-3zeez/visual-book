@@ -1,0 +1,99 @@
+{
+  "slug": "bellini-giovanni",
+  "name": "جوفاني بلّيني",
+  "fullName": "جوفاني بلّيني",
+  "nameLatin": "Giovanni Bellini",
+  "fields": [
+    "painting"
+  ],
+  "roles": [
+    "رسّام"
+  ],
+  "country": "IT",
+  "era": "عصر النهضة",
+  "schools": [
+    "renaissance"
+  ],
+  "born": {
+    "year": 1430,
+    "approx": true,
+    "label": "نحو 1430–1435",
+    "place": {
+      "name": "البندقية",
+      "country": "IT",
+      "lat": 45.44,
+      "lon": 12.32
+    }
+  },
+  "died": {
+    "year": 1516,
+    "date": "1516-11-29",
+    "place": {
+      "name": "البندقية",
+      "country": "IT",
+      "lat": 45.44,
+      "lon": 12.32
+    }
+  },
+  "summary": "رسّام من البندقية، صنع منها مدرسة كبرى في الرسم بالألوان الزيتية والضوء الدافئ.",
+  "bio": {
+    "early": [
+      "وُلد في البندقية لأسرة رسّامين، وتعلّم على أبيه ياكوبو، وتزوّجت أخته الرسّام مانتينيا."
+    ],
+    "life": [
+      "صار الرسّام الرسمي لجمهورية البندقية (1483)، فرسم «صورة الدوج ليوناردو لوريدان» (1501) من أشهر البورتريهات.",
+      "طوّر الرسم بالزيت ومزج المنظر الطبيعي بالضوء، وتعلّم في مرسمه جورجوني وتيتيان."
+    ],
+    "death": [
+      "توفي في البندقية في 29 نوفمبر 1516 وقد جاوز الثمانين."
+    ],
+    "distinction": [
+      "الضوء: دفء البندقية.",
+      "الزيت: من روّاد الألوان الزيتية في إيطاليا.",
+      "المدرسة: أستاذ جورجوني وتيتيان."
+    ]
+  },
+  "works": [
+    {
+      "title": "الدوج ليوناردو لوريدان",
+      "year": 1501,
+      "kind": "لوحة"
+    },
+    {
+      "title": "وليمة الآلهة",
+      "year": 1514,
+      "kind": "لوحة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "البندقية",
+      "country": "IT",
+      "lat": 45.44,
+      "lon": 12.32,
+      "from": 1430,
+      "to": 1516,
+      "note": "حياته كلها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "titian",
+      "type": "taught",
+      "note": "تعلّم تيتيان صغيراً في مرسم جوفاني بلّيني.",
+      "source": {
+        "name": "Wikipedia — Giovanni Bellini",
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Giovanni Bellini"
+    },
+    {
+      "name": "Wikipedia — Giovanni Bellini",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini"
+    }
+  ]
+}

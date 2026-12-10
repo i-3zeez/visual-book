@@ -1,0 +1,100 @@
+{
+  "slug": "napier",
+  "name": "جون نابيير",
+  "fullName": "جون نابيير، سيّد ميرشستون",
+  "nameLatin": "John Napier",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم رياضيات"
+  ],
+  "country": "GB",
+  "era": "الثورة العلمية",
+  "schools": [
+    "scientific-revolution"
+  ],
+  "born": {
+    "year": 1550,
+    "label": "1550",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "died": {
+    "year": 1617,
+    "date": "1617-04-04",
+    "place": {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19
+    }
+  },
+  "summary": "عالم رياضيات اسكتلندي، مبتكر اللوغاريتمات التي اختصرت الحسابات الفلكية.",
+  "bio": {
+    "early": [
+      "وُلد في قصر ميرشستون قرب إدنبرة لأسرة نبيلة، ودرس في جامعة سانت أندروز ثم في أوروبا."
+    ],
+    "life": [
+      "أدار أملاكه وجرّب الأسمدة، واخترع آلات حربية على الورق.",
+      "نشر بعد عشرين عاماً من الحساب «وصف قانون اللوغاريتمات العجيب» (1614)، ثم ابتكر «عظام نابيير» للضرب، وشاع على يده استعمال الفاصلة العشرية."
+    ],
+    "death": [
+      "توفي في ميرشستون في 4 أبريل 1617."
+    ],
+    "distinction": [
+      "اللوغاريتم: الضرب جمعاً.",
+      "الأداة: «عظام نابيير».",
+      "الأثر: ضاعف عمر الفلكيين."
+    ]
+  },
+  "works": [
+    {
+      "title": "وصف قانون اللوغاريتمات العجيب",
+      "titleOriginal": "Mirifici Logarithmorum Canonis Descriptio",
+      "year": 1614,
+      "kind": "كتاب"
+    },
+    {
+      "title": "علم العصيّ",
+      "titleOriginal": "Rabdologiae",
+      "year": 1617,
+      "kind": "كتاب"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "إدنبرة",
+      "country": "GB",
+      "lat": 55.95,
+      "lon": -3.19,
+      "from": 1550,
+      "to": 1617,
+      "note": "مولده ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "kepler",
+      "type": "influenced",
+      "note": "استعمل كبلر لوغاريتمات نابيير في جداوله الرودولفية (1627) وأهدى إليه تقويماً.",
+      "source": {
+        "name": "Wikipedia — John Napier",
+        "url": "https://en.wikipedia.org/wiki/John_Napier"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — John Napier"
+    },
+    {
+      "name": "Wikipedia — John Napier",
+      "url": "https://en.wikipedia.org/wiki/John_Napier"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "hawking",
+  "name": "ستيفن هوكينغ",
+  "fullName": "ستيفن ويليام هوكينغ",
+  "nameLatin": "Stephen Hawking",
+  "fields": [
+    "science"
+  ],
+  "roles": [
+    "عالم فيزياء نظرية"
+  ],
+  "country": "GB",
+  "era": "القرن العشرون",
+  "born": {
+    "year": 1942,
+    "date": "1942-01-08",
+    "place": {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26
+    }
+  },
+  "died": {
+    "year": 2018,
+    "date": "2018-03-14",
+    "place": {
+      "name": "كامبريدج",
+      "country": "GB",
+      "lat": 52.2,
+      "lon": 0.12
+    }
+  },
+  "summary": "عالم فيزياء نظرية بريطاني، صاحب «تاريخ موجز للزمن»، درس الثقوب السوداء رغم الشلل.",
+  "bio": {
+    "early": [
+      "وُلد في أكسفورد في الذكرى الثلاثمئة لوفاة غاليليو، ودرس الفيزياء في أكسفورد ثم الكونيات في كامبريدج."
+    ],
+    "life": [
+      "أصيب في الحادية والعشرين بمرض العصبون الحركي وقيل له إنه لن يعيش إلا عامين، فعاش أكثر من خمسين عاماً بعدها.",
+      "أثبت أن الثقوب السوداء تُصدر إشعاعاً («إشعاع هوكينغ» 1974)، وشغل كرسي لوكاس في كامبريدج (1979–2009) كرسي نيوتن، ونشر «تاريخ موجز للزمن» (1988) فبيع منه أكثر من عشرة ملايين نسخة."
+    ],
+    "death": [
+      "توفي في كامبريدج في 14 مارس 2018، ودُفن في دير وستمنستر قرب نيوتن."
+    ],
+    "distinction": [
+      "الثقوب السوداء: إشعاع هوكينغ.",
+      "التبسيط: العلم لعامة الناس.",
+      "الإرادة: علم رغم الشلل."
+    ]
+  },
+  "works": [
+    {
+      "title": "تاريخ موجز للزمن",
+      "titleOriginal": "A Brief History of Time",
+      "year": 1988,
+      "kind": "كتاب"
+    },
+    {
+      "title": "الكون في قشرة جوز",
+      "year": 2001,
+      "kind": "كتاب"
+    },
+    {
+      "title": "على أكتاف العمالقة",
+      "year": 2002,
+      "kind": "مختارات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1942,
+      "to": 1962,
+      "note": "مولده ودراسته"
+    },
+    {
+      "name": "كامبريدج",
+      "country": "GB",
+      "lat": 52.2,
+      "lon": 0.12,
+      "from": 1962,
+      "to": 2018,
+      "note": "الأستاذية ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "einstein",
+      "type": "wrote-about",
+      "note": "جمع هوكينغ وشرح أعمال أينشتاين وغاليليو ونيوتن وكوبرنيكوس وكبلر في «على أكتاف العمالقة» (2002).",
+      "source": {
+        "name": "Wikipedia — On the Shoulders of Giants (book)",
+        "url": "https://en.wikipedia.org/wiki/On_the_Shoulders_of_Giants_(book)"
+      }
+    },
+    {
+      "to": "newton",
+      "type": "wrote-about",
+      "note": "شغل هوكينغ كرسي لوكاس الذي شغله نيوتن، وكتب عنه في «على أكتاف العمالقة».",
+      "source": {
+        "name": "Wikipedia — Stephen Hawking",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Hawking"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Stephen Hawking"
+    },
+    {
+      "name": "Wikipedia — Stephen Hawking",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Hawking"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "wollstonecraft",
+  "name": "ماري وولستونكرافت",
+  "gender": "female",
+  "fullName": "ماري وولستونكرافت",
+  "nameLatin": "Mary Wollstonecraft",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "كاتبة",
+    "مفكّرة"
+  ],
+  "country": "GB",
+  "countries": [
+    "FR"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1759,
+    "date": "1759-04-27",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "died": {
+    "year": 1797,
+    "date": "1797-09-10",
+    "place": {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13
+    }
+  },
+  "summary": "كاتبة ومفكّرة إنجليزية، صاحبة «دفاع عن حقوق المرأة»، ووالدة ماري شيلي.",
+  "bio": {
+    "early": [
+      "وُلدت في لندن لأسرة تدهورت أحوالها، فعملت مرافقة ومربّية، وأسّست مدرسة مع أختيها."
+    ],
+    "life": [
+      "عملت مترجمة ومراجعة عند الناشر جوزيف جونسون، فكتبت «أفكار في تربية البنات» (1787).",
+      "نشرت «دفاع عن حقوق المرأة» (1792) تدعو فيه إلى تعليم المرأة تعليماً عقلياً كالرجل، وعاشت في باريس أثناء الثورة، ثم تزوّجت الكاتب ويليام غودوين."
+    ],
+    "death": [
+      "توفيت في لندن في 10 سبتمبر 1797 بعد ولادة ابنتها ماري بأيام."
+    ],
+    "distinction": [
+      "التعليم: حق المرأة في العقل والعلم.",
+      "الكتابة: من أوائل الكاتبات المحترفات.",
+      "الأمومة: أم صاحبة «فرانكنشتاين»."
+    ]
+  },
+  "works": [
+    {
+      "title": "أفكار في تربية البنات",
+      "year": 1787,
+      "kind": "تربية"
+    },
+    {
+      "title": "دفاع عن حقوق الإنسان",
+      "year": 1790,
+      "kind": "سياسة"
+    },
+    {
+      "title": "دفاع عن حقوق المرأة",
+      "titleOriginal": "A Vindication of the Rights of Woman",
+      "year": 1792,
+      "kind": "فكر"
+    },
+    {
+      "title": "رسائل من السويد والنرويج والدنمارك",
+      "year": 1796,
+      "kind": "رحلة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1759,
+      "to": 1797,
+      "note": "مولدها ووفاتها"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1792,
+      "to": 1795,
+      "note": "الثورة"
+    }
+  ],
+  "relations": [
+    {
+      "to": "mary-shelley",
+      "type": "family",
+      "note": "أمّ ماري شيلي، توفيت بعد ولادتها بأيام.",
+      "source": {
+        "name": "Wikipedia — Mary Wollstonecraft",
+        "url": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Mary Wollstonecraft"
+    },
+    {
+      "name": "Wikipedia — Mary Wollstonecraft",
+      "url": "https://en.wikipedia.org/wiki/Mary_Wollstonecraft"
+    }
+  ]
+}

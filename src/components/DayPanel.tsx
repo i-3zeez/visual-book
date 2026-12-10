@@ -88,9 +88,33 @@ function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
   }, [ref]);
 }
 
+/**
+ * اللوحة ثابتة أثناء التمرير؛ فإن كانت أطول من الشاشة رُفعت حتى يظهر أسفلها كاملاً
+ * (زرّ «كل ما حدث» وأسهم التنقّل) بدل أن يبقى مقصوصاً تحت حافة الشاشة.
+ */
+function useStickyFit(ref: React.RefObject<HTMLElement | null>) {
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const fit = () => {
+      el.style.top = "";
+      if (getComputedStyle(el).position !== "sticky") return;
+      const top = parseFloat(getComputedStyle(el).top) || 0;
+      const room = window.innerHeight - el.offsetHeight - 16;
+      if (room < top) el.style.top = `${Math.round(room)}px`;
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    window.addEventListener("resize", fit);
+    return () => { ro.disconnect(); window.removeEventListener("resize", fit); };
+  }, [ref]);
+}
+
 export function DayPanel() {
   const panelRef = useRef<HTMLElement>(null);
   useAlignWithLogo(panelRef);
+  useStickyFit(panelRef);
   const sec = useSyncExternalStore(subscribe, nowSecond, serverSecond);
   const arabic = useArabicDigits();
   const nu = arabic ? "arab" : "latn";

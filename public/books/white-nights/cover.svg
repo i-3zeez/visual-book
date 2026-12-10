@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2440"/><stop offset=".6" stop-color="#4a5a80"/><stop offset="1" stop-color="#c8c0a8"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e0a8"/><stop offset=".5" stop-color="#c0a060"/><stop offset="1" stop-color="#806430"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<circle cx="330" cy="190" r="120" fill="#f4ecd0" opacity=".15"/><circle cx="330" cy="190" r="42" fill="#f4ecd0" opacity=".7"/>
+<path d="M0,720 C150,690 450,700 600,725 L600,900 L0,900 Z" fill="#1a2238"/>
+<path d="M0,620 Q300,600 600,620 L600,900 L0,900 Z" fill="#2a3450" fill-opacity=".7"/>
+<path d="M60,620 Q300,470 540,620" stroke="url(#gold)" stroke-width="8" fill="none"/>
+<line x1="120" y1="574.0779881161892" x2="120" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="180" y1="535.1471862576143" x2="180" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="240" y1="509.1344560986456" x2="240" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="300" y1="500" x2="300" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="360" y1="509.1344560986456" x2="360" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="420" y1="535.1471862576143" x2="420" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/><line x1="480" y1="574.0779881161892" x2="480" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/>
+<rect x="60" y="616" width="480" height="8" fill="url(#gold)"/>
+<path d="M210,600 l0,-34 a8,8 0 1 1 1,0 M226,600 l0,-30 a7,7 0 1 1 1,0" stroke="#1a2030" stroke-width="7" fill="#1a2030"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#gold)" stroke-width=".8"/>
+</svg>

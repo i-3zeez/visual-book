@@ -1,0 +1,84 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "تمهيد",
+    "kind": "desert",
+    "mood": "تمهيد",
+    "description": "مضارب بني عامر في بادية نجد عند الغروب.",
+    "prompt": "Bedouin encampment of Banu Amir in the Najd desert at sunset",
+    "moods": []
+   }
+  ],
+  "3": [
+   {
+    "title": "مجلس السمر",
+    "kind": "desert",
+    "mood": "حبّ، سمر",
+    "description": "فتية وفتيات حول نار في ساحة الخيام، وفتاة تخرج من خيمة أبيها.",
+    "prompt": "Young people around a fire between tents at dusk, a girl stepping out of her father's tent",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "طريق القوافل",
+    "kind": "desert",
+    "mood": "شوق",
+    "description": "قافلة تمرّ بين نجد ويثرب، وشابّ نحيل يحدّق في الأفق.",
+    "prompt": "A caravan crossing between Najd and Yathrib, a thin young man gazing at the horizon",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "خطبة ليلى",
+    "kind": "desert",
+    "mood": "حيرة",
+    "description": "خيمة الشيخ، وفتاة تتردّد بين أبيها والحيّ.",
+    "prompt": "A sheikh's tent, a young woman hesitating before her father and the tribe",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "وادي الجن",
+    "kind": "night",
+    "mood": "غرابة",
+    "description": "وادٍ صخري تحت القمر، وأشباح خفيفة تتراقص بين الصخور.",
+    "prompt": "A rocky valley under the moon, faint ghostly shapes dancing among the rocks",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "جبل التوباد",
+    "kind": "desert",
+    "mood": "رثاء",
+    "description": "مقابر على سفح جبل في الصحراء، وقبر جديد، ورجل منحنٍ عليه.",
+    "prompt": "Graves on a desert mountainside, a fresh grave, a man bowed over it",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

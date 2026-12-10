@@ -99,6 +99,26 @@ ${[0,1,2,3,4,5].map((k) => `<circle cx="${230 + k * 28}" cy="${360 + (k % 2) * 4
 ${[0, 1, 2].map((k) => `<path d="M0,${560 + k * 40} Q300,${520 + k * 40} 600,${570 + k * 40}" stroke="#c8c0c0" stroke-opacity=".12" stroke-width="30" fill="none"/>`).join("")}
 <path d="M300,330 L318,560 L300,600 L282,560 Z" fill="#d8d8e0"/><path d="M300,520 L312,560 L300,600 L288,560 Z" fill="#8a1010"/>
 <rect x="250" y="310" width="100" height="16" fill="url(#gold)"/><rect x="290" y="250" width="20" height="62" fill="#3a2010"/><circle cx="300" cy="244" r="12" fill="url(#gold)"/>`, ground: "#140a0a" },
+  "white-nights": { bg: ["#1a2440", "#4a5a80", "#c8c0a8"], sun: "#f4ecd0", motif: `
+<path d="M0,620 Q300,600 600,620 L600,900 L0,900 Z" fill="#2a3450" fill-opacity=".7"/>
+<path d="M60,620 Q300,470 540,620" stroke="url(#gold)" stroke-width="8" fill="none"/>
+${[0, 1, 2, 3, 4, 5, 6].map((k) => `<line x1="${120 + k * 60}" y1="${620 - Math.sin(((k + 1) / 8) * Math.PI) * 120}" x2="${120 + k * 60}" y2="620" stroke="#c0a060" stroke-opacity=".7" stroke-width="2"/>`).join("")}
+<rect x="60" y="616" width="480" height="8" fill="url(#gold)"/>
+<path d="M210,600 l0,-34 a8,8 0 1 1 1,0 M226,600 l0,-30 a7,7 0 1 1 1,0" stroke="#1a2030" stroke-width="7" fill="#1a2030"/>`, ground: "#1a2238" },
+  "al-sid-mutran": { bg: ["#1a0a08", "#4a1a10", "#8a4a20"], sun: "#f0d8a0", motif: `
+<path d="M300,250 L316,560 L300,600 L284,560 Z" fill="#d8d8e0"/>
+<rect x="240" y="520" width="120" height="18" fill="url(#gold)"/><rect x="290" y="538" width="20" height="70" fill="#3a1a0a"/><circle cx="300" cy="616" r="14" fill="url(#gold)"/>
+<path d="M300,330 m-90,0 a90,90 0 1 0 180,0 a90,90 0 1 0 -180,0" stroke="url(#gold)" stroke-width="6" fill="none" stroke-opacity=".8"/>`, ground: "#1a0806" },
+  "majnun-layla": { bg: ["#0e1430", "#3a3050", "#c89a5a"], sun: "#f8ecc0", motif: `
+<path d="M0,640 Q150,560 300,620 T600,600 L600,900 L0,900 Z" fill="#7a5a30"/>
+<path d="M0,700 Q200,640 400,690 T600,680 L600,900 L0,900 Z" fill="#5a4020"/>
+<path d="M200,640 L260,560 L320,640 Z" fill="#3a2a1a"/><path d="M340,650 L390,585 L440,650 Z" fill="#3a2a1a"/>
+<circle cx="250" cy="625" r="10" fill="#f0a040"/><circle cx="250" cy="615" r="6" fill="#f8d080"/>`, ground: "#3a2810" },
+  "rasail-al-ahzan": { bg: ["#20141e", "#4a3048", "#9a7a8a"], sun: "#f0e0e8", motif: `
+<rect x="170" y="440" width="260" height="170" rx="6" fill="#efe4d0" transform="rotate(-6 300 525)"/>
+<path d="M170,440 L300,540 L430,440" stroke="#9a7a6a" stroke-width="4" fill="none" transform="rotate(-6 300 525)"/>
+<path d="M300,520 c-20,-30 -60,-10 -40,20 l40,40 l40,-40 c20,-30 -20,-50 -40,-20 Z" fill="url(#gold)" transform="rotate(-6 300 525)"/>
+<path d="M440,380 L470,640" stroke="url(#gold)" stroke-width="6"/><path d="M466,610 L470,650 L478,612 Z" fill="#2a1a20"/>`, ground: "#1e121c" },
 };
 
 for (const [slug, c] of Object.entries(COVERS)) {

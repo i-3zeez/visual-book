@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "slug": "rasail-al-ahzan",
+  "title": "رسائل الأحزان",
+  "subtitle": "في فلسفة الجمال والحب",
+  "author": "مصطفى صادق الرافعي",
+  "authorDates": "1880–1937م",
+  "language": "ar",
+  "era": "النهضة العربية، طنطا 1924",
+  "year": 1924,
+  "category": "خواطر",
+  "description": "رسائل كتبها الرافعي إلى صديق عن حبّ عظيم انتهى بالقطيعة: تأمّلات في الجمال والحب والشعر والكبرياء والألم، بنثر شعري من أبلغ ما كتب، تتخلّلها قصائده.",
+  "longDescription": [
+    "أصدر الرافعي «رسائل الأحزان» سنة 1924، وهي رسائل يبثّها صديقاً له أسرار حبّ أدبيّ لأديبة لم يسمّها، فيتأمّل فيه الجمال والقدر وطبيعة الحب، ويجعل من الحزن فلسفة.",
+    "خمس عشرة رسالة ومقدمة وخاتمة، وفيها قصائد «حيلة مرآتها» و«أيام لبنان» و«وادي هواك»: نصّ مؤسّس في أدب الرسائل العاطفية بالعربية."
+  ],
+  "cover": {
+    "src": "/books/rasail-al-ahzan/cover.svg",
+    "alt": "غلاف رسائل الأحزان",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a3a4a",
+  "tags": [
+    "خواطر",
+    "الرافعي",
+    "أدب الرسائل",
+    "النهضة العربية"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«رسائل الأحزان» للرافعي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.RasailAhzan/1356MustafaSadiqRafici.RasailAhzan.Hindawi042928303-ara1",
+    "retrieved": "2026-12-10",
+    "license": "النص ملك عام: الرافعي توفي 1937.",
+    "fidelityNote": "النص كاملاً بعد إزالة أرقام صفحات الطبعة الورقية؛ والقصائد التي جاءت في المصدر شطراً في كل فقرة جُمعت قصائد سطراً لكل شطر، وأُعيد ترتيب أشطار مقطوعة «بعد ما كنت وكنا» لاضطرابها في المصدر. وصُوّبت همزة («أتكلّم»). وحُذف لمراعاة العقيدة والذوق العام: في الرسالة الرابعة حكاية «تينة الإنجيل» وتأويلها (أربع فقرات) وعبارة «فهل أنت مسيح جديد؟»، وفي الرسالة الأولى عبارة «إن إله المصارعة ينبض قلبه الآن»، وفي الرسالة الخامسة بيت «حسناء صوّرها الهوى في صورة / كادت تعيد عبادة الأصنام»."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 57,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057"
+  ],
+  "artDirection": {
+    "style": "لوحات رومانسية هادئة: مكتب أديب بقلم وأوراق تحت مصباح، وحدائق لبنان وأشجار التين، وأفق غائم. بنفسجي باهت وذهب.",
+    "promptPrefix": "Quiet romantic painting, a writer's desk with pen and letters under a lamp, Lebanese gardens with fig trees, cloudy horizon, faded violet and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1937,
+    "authorDeathNote": "10 مايو 1937، طنطا",
+    "firstPublicationYear": 1924,
+    "firstPublicationNote": "صدر في القاهرة سنة 1924",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "author",
+        "name": "مصطفى صادق الرافعي",
+        "rightsStatus": "public-domain",
+        "deathYear": 1937,
+        "note": "توفي 1937، فانقضت الحماية بمعيار 50 سنة (1987) و70 سنة (2007)."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من نسخة مؤسسة هنداوي في مدوّنة OpenITI. هنداوي تحفظ حقوق الغلاف والإخراج، والمدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "النص ملك عام: الرافعي توفي 1937.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية المنقول عنها (OpenITI/هنداوي/الشاملة)، أو مطابقة النص بطبعة ورقية في الملكية العامة وتوثيقها.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.RasailAhzan/1356MustafaSadiqRafici.RasailAhzan.Hindawi042928303-ara1",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل وكل المساهمين ملك عام بمعيار 50 سنة. التحفّظ على النسخة الرقمية كسائر نسخ المدوّنة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

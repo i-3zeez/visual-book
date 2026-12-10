@@ -1,0 +1,84 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {
+  "0": "صفحة العنوان في المصدر",
+  "1": "صفحة العنوان في المصدر"
+ },
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "2": [
+   {
+    "title": "أشخاص الرواية",
+    "kind": "court",
+    "mood": "تمهيد",
+    "description": "قاعة عرش قشتالية بها راية وسيوف معلّقة.",
+    "prompt": "A Castilian throne hall with banners and hanging swords",
+    "moods": []
+   }
+  ],
+  "3": [
+   {
+    "title": "الإهانة",
+    "kind": "palace",
+    "mood": "غضب، شرف",
+    "description": "شيخ نبيل يمسك خدّه وقد أُهين، وسيفه ملقى أمامه.",
+    "prompt": "An old nobleman humiliated, his sword fallen before him, palace courtyard",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المبارزة",
+    "kind": "palace",
+    "mood": "صراع",
+    "description": "فارس شابّ يشهر سيفه في وجه قائد مهيب.",
+    "prompt": "A young knight drawing his sword against a formidable commander",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "لقاء الحبيبين",
+    "kind": "night",
+    "mood": "حزن، حبّ",
+    "description": "فتاة في ثوب الحداد وفارس يقدّم لها سيفه في غرفة مظلمة.",
+    "prompt": "A young woman in mourning and a knight offering her his sword in a dark chamber",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ليلة الميناء",
+    "kind": "storm",
+    "mood": "بطولة",
+    "description": "سفن تقترب من شاطئ في ضوء القمر، وفرسان يكمنون على الصخور.",
+    "prompt": "Ships approaching a moonlit shore, knights waiting among the rocks",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "حكم الملك",
+    "kind": "court",
+    "mood": "حسم",
+    "description": "ملك على عرشه يقضي بين فارس وفتاة.",
+    "prompt": "A king on his throne judging between a knight and a young woman",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ]
+ }
+}

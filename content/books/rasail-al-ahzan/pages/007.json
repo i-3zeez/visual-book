@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rasail-al-ahzan",
+  "number": 7,
+  "chapter": "بعد ما كنت وكنا؟",
+  "text": "يا رياض الغزال في سرجك الفيـ\nـنان يهفو بنا النحول غصونا\nما الذي يجعل المحب سعيدا\nغير من غادر المحب حزينا\nليتني في ثراك نبع ويأتي\nيتراءى الغزال في النبع حينا\nليتني في رباك ظل ظليل\nليلوذ الغزال بي ويلينا\nبعد ما كنت يا غزال وكنا\nما الذي تحسب الهوى أن يكونا؟",
+  "scene": {
+    "title": "بعد ما كنت وكنا؟",
+    "description": "مقعد حجري في حديقة خالية عند الغروب.",
+    "characters": [],
+    "setting": "garden",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/rasail-al-ahzan/images/007.svg",
+    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
+    "status": "placeholder",
+    "prompt": "A stone bench in an empty garden at sunset",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

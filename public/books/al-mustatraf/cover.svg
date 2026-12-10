@@ -1,35 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<!-- غلاف «al-mustatraf»: مولَّد بـ scripts/generate-title-covers.mjs -->
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a57"/><stop offset="1" stop-color="#0b1f26"/></linearGradient>
-  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6d98e" stop-opacity=".6"/><stop offset="1" stop-color="#f6d98e" stop-opacity="0"/></radialGradient>
-  <pattern id="star" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 6 L36 24 L54 30 L36 36 L30 54 L24 36 L6 30 L24 24 Z" fill="none" stroke="#c9a45c" stroke-width=".6" opacity=".3"/></pattern>
-  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a7232"/><stop offset=".5" stop-color="#e0b866"/><stop offset="1" stop-color="#8a6428"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f26"/><stop offset=".55" stop-color="#1d4a57"/><stop offset="1" stop-color="#6a9a90"/></linearGradient>
+  <radialGradient id="glow" cx="300" cy="290" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4e6c0" stop-opacity=".28"/><stop offset=".6" stop-color="#f4e6c0" stop-opacity=".06"/><stop offset="1" stop-color="#f4e6c0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fg" x1="60" y1="60" x2="540" y2="840" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e6b0"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#7a5e2c"/></linearGradient>
+  <linearGradient id="eg" x1="-180" y1="-200" x2="180" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbedb8"/><stop offset=".45" stop-color="#d8b46a"/><stop offset="1" stop-color="#8a6a32"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".07" stroke-width="1"/></pattern>
 </defs>
 <rect width="600" height="900" fill="url(#bg)"/>
-<rect width="600" height="900" fill="url(#star)"/>
-<rect x="28" y="28" width="544" height="844" fill="none" stroke="#c9a45c" stroke-width="2"/>
-<rect x="40" y="40" width="520" height="820" fill="none" stroke="#c9a45c" stroke-width=".8"/>
-<g transform="translate(300 0)">
-  <line x1="0" y1="40" x2="0" y2="110" stroke="#c9a45c" stroke-width="2"/>
-  <circle cx="0" cy="230" r="170" fill="url(#glow)"/>
-  <!-- القنديل -->
-  <g transform="translate(0 -120) scale(.85) translate(0 30)">
-  <path d="M-20,250 L20,250 L30,280 L-30,280 Z" fill="url(#brass)"/>
-  <path d="M-70,280 L70,280 C90,330 90,400 50,460 L-50,460 C-90,400 -90,330 -70,280 Z" fill="url(#brass)" stroke="#5c421a" stroke-width="1.5"/>
-  <g fill="#fff2c4" opacity=".85">
-    <path d="M-40,300 L-25,300 L-25,430 L-40,430 Z"/><path d="M-8,300 L8,300 L8,440 L-8,440 Z"/><path d="M25,300 L40,300 L40,430 L25,430 Z"/>
-  </g>
-  <path d="M-50,460 L50,460 L30,500 L-30,500 Z" fill="url(#brass)"/>
-  <circle cx="0" cy="512" r="8" fill="#e0b866"/>
-  </g>
-  <!-- الكتاب المفتوح -->
-  <g transform="translate(0 770) scale(.8)">
-    <path d="M0,-20 C-60,-50 -140,-50 -190,-30 L-190,60 C-140,40 -60,40 0,70 Z" fill="#efe3c6" stroke="#c9a45c" stroke-width="1.5"/>
-    <path d="M0,-20 C60,-50 140,-50 190,-30 L190,60 C140,40 60,40 0,70 Z" fill="#e6d7b4" stroke="#c9a45c" stroke-width="1.5"/>
-    <g stroke="#8a6a2f" stroke-width="1.2" opacity=".5">
-      <path d="M-170,-12 C-120,-28 -60,-26 -20,-8"/><path d="M-170,8 C-120,-8 -60,-6 -20,12"/><path d="M-170,28 C-120,12 -60,14 -20,32"/>
-      <path d="M170,-12 C120,-28 60,-26 20,-8"/><path d="M170,8 C120,-8 60,-6 20,12"/><path d="M170,28 C120,12 60,14 20,32"/>
-    </g>
-  </g>
+<rect width="600" height="900" fill="url(#geo)"/>
+<rect width="600" height="900" fill="url(#glow)"/>
+
+<g transform="translate(300,290)" fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="-125" y="-125" width="250" height="250" fill="#0b0c14" fill-opacity=".6"/><rect x="-125" y="-125" width="250" height="250" transform="rotate(45)" fill="#0b0c14" fill-opacity=".6"/>
+<circle r="80" stroke-width="2"/>
+<circle cx="0.0" cy="-150.0" r="9" fill="url(#eg)" stroke="none"/><circle cx="106.1" cy="-106.1" r="9" fill="url(#eg)" stroke="none"/><circle cx="150.0" cy="0.0" r="9" fill="url(#eg)" stroke="none"/><circle cx="106.1" cy="106.1" r="9" fill="url(#eg)" stroke="none"/><circle cx="0.0" cy="150.0" r="9" fill="url(#eg)" stroke="none"/><circle cx="-106.1" cy="106.1" r="9" fill="url(#eg)" stroke="none"/><circle cx="-150.0" cy="0.0" r="9" fill="url(#eg)" stroke="none"/><circle cx="-106.1" cy="-106.1" r="9" fill="url(#eg)" stroke="none"/>
+<path d="M-30,55 L-38,10 C-38,0 38,0 38,10 L30,55 Z" fill="url(#eg)" stroke="none"/><rect x="-22" y="-2" width="44" height="10" fill="url(#eg)" stroke="none"/>
+<line x1="10" y1="0" x2="55" y2="-75" stroke-width="5"/><path d="M55,-75 L62,-88" stroke-width="2"/>
 </g>
+<path d="M0,760 C150,730 450,740 600,765 L600,900 L0,900 Z" fill="#0b0c14" opacity=".5"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#fg)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#fg)" stroke-width=".8"/>
+<path d="M40,31 L49,40 L40,49 L31,40 Z" fill="url(#fg)"/><path d="M560,31 L569,40 L560,49 L551,40 Z" fill="url(#fg)"/><path d="M40,851 L49,860 L40,869 L31,860 Z" fill="url(#fg)"/><path d="M560,851 L569,860 L560,869 L551,860 Z" fill="url(#fg)"/>
 </svg>

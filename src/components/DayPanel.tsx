@@ -103,6 +103,12 @@ export function DayPanel() {
 
   const [items, setItems] = useState<DayItem[] | null>(null);
   const [idx, setIdx] = useState(0);
+  const [nudge, setNudge] = useState(0); // يُعيد مؤقّت التبديل التلقائي بعد كل ضغطة سهم
+  const step = (d: number) => {
+    if (!items || items.length < 2) return;
+    setIdx((i) => (i + d + items.length) % items.length);
+    setNudge((n) => n + 1);
+  };
 
   useEffect(() => {
     if (!day) return;
@@ -123,7 +129,7 @@ export function DayPanel() {
     if (!items || items.length < 2) return;
     const id = setInterval(() => setIdx((i) => (i + 1) % items.length), ROTATE_MS);
     return () => clearInterval(id);
-  }, [items]);
+  }, [items, nudge]);
 
   if (!now || !day) {
     return <aside ref={panelRef} className="day-panel day-panel-loading" aria-label="الساعة والتاريخ" />;
@@ -189,6 +195,13 @@ export function DayPanel() {
           </div>
         ) : (
           <p className="dp-event-empty">{items ? "لا ذكرى مسجّلة لهذا اليوم بعد." : "…"}</p>
+        )}
+        {items && items.length > 1 && (
+          <div className="dp-nav">
+            <button type="button" className="dp-nav-btn" onClick={() => step(-1)} aria-label="الحدث السابق" title="الحدث السابق">→</button>
+            <span className="dp-nav-count" aria-live="polite">{digits(String((idx % items.length) + 1))} / {digits(String(items.length))}</span>
+            <button type="button" className="dp-nav-btn" onClick={() => step(1)} aria-label="الحدث التالي" title="الحدث التالي">←</button>
+          </div>
         )}
         {items && items.length > 1 && (
           <div className="dp-dots" aria-hidden>

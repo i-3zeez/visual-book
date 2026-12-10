@@ -1,0 +1,90 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {
+  "0": "الفصل الأول",
+  "1": "الفصل الثاني",
+  "2": "الفصل الثالث",
+  "3": "الفصل الرابع",
+  "4": "الفصل الخامس",
+  "5": "الفصل السادس"
+ },
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الطريق والأسر",
+    "kind": "mountain",
+    "mood": "خطر",
+    "description": "قافلة تعبر وادياً جبلياً، وفارس روسي يطارده فرسان من أهل الجبل.",
+    "prompt": "A convoy crossing a mountain valley in the Caucasus, a Russian officer on horseback pursued by mountain riders",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في القرية الجبلية",
+    "kind": "mountain",
+    "mood": "أسر",
+    "description": "قرية حجرية على سفح جبل، وأسير مقيّد يجلس في حظيرة.",
+    "prompt": "A stone mountain village on a slope, a shackled prisoner sitting in a barn",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الدمى الطينية",
+    "kind": "mountain",
+    "mood": "صداقة",
+    "description": "طفلة صغيرة تتأمّل دمية من الطين صنعها أسير.",
+    "prompt": "A little mountain girl admiring a clay doll made by a prisoner",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الجبل والطريق",
+    "kind": "mountain",
+    "mood": "أمل",
+    "description": "رجل يقف على قمة جبل وينظر إلى السهل البعيد والنهر.",
+    "prompt": "A man standing on a mountain top looking at the distant plain and river",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الهرب الأول",
+    "kind": "forest",
+    "mood": "تعب",
+    "description": "رجلان يشقّان غابة كثيفة ليلاً، أحدهما يحمل الآخر.",
+    "prompt": "Two men making their way through a dense forest at night, one carrying the other",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "دينا والعصا",
+    "kind": "night",
+    "mood": "حرية",
+    "description": "طفلة تدلّي عصا طويلة إلى حفرة تحت ضوء القمر.",
+    "prompt": "A young girl lowering a long pole into a pit under moonlight",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ]
+ }
+}

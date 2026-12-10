@@ -36,7 +36,11 @@ export function Rail({ children, label }: { children: ReactNode; label: string }
     const t = track();
     if (!t) return;
     // التالي = يساراً في الصفحات العربية
-    t.scrollBy({ left: -dir * Math.max(t.clientWidth * 0.8, 200), behavior: "smooth" });
+    // نقلة بعرض الشريط كاملاً + فجوة واحدة = مجموعة كاملة من البطاقات بالضبط
+    const cs = getComputedStyle(t);
+    const gap = parseFloat(cs.columnGap) || 0;
+    const pad = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+    t.scrollBy({ left: -dir * (t.clientWidth - pad + gap), behavior: "smooth" });
   };
 
   return (

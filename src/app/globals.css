@@ -1686,16 +1686,18 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
 /* ——— أشرطة الرئيسية: ٨ مواد في صفّ أفقي يُمرَّر بسهمين، وفي آخره «عرض الكل» ——— */
 .rail { position: relative; margin-bottom: 3.5rem; padding-inline: 3.2rem; } /* السهمان في الحاشية فلا يغطّيان أي بطاقة */
 .rail .rail-track {
-  display: flex; gap: 1.6rem; align-items: start;
+  display: flex; gap: var(--rail-gap); align-items: start;
   grid-template-columns: none;
   overflow-x: auto; overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none;
-  padding: 1rem 0.2rem 1.4rem;
+  padding: 1rem var(--rail-pad) 1.4rem; scroll-padding-inline: var(--rail-pad); /* حاشية صغيرة كي لا يُقصّ ظل البطاقة الطرفية */
 }
 .rail .rail-track::-webkit-scrollbar { display: none; }
-.rail .rail-track > * { flex: 0 0 clamp(150px, 19vw, 200px); scroll-snap-align: start; min-width: 0; }
-.rail .art-gallery.rail-track > * { flex-basis: clamp(170px, 21vw, 230px); }
+/* عدد البطاقات الظاهرة ثابت (--rail-n) وعرضها يُحسب ليملأ الشريط تماماً، فكل نقلة تعرض مجموعة كاملة بلا أطراف */
+.rail { --rail-n: 4; --rail-gap: 1.6rem; --rail-pad: 10px; }
+.rail .rail-track > * { flex: 0 0 calc((100% - (var(--rail-n) - 1) * var(--rail-gap)) / var(--rail-n)); scroll-snap-align: start; min-width: 0; }
+@media (max-width: 1100px) { .rail { --rail-n: 3; } }
 .rail-more {
   align-self: stretch; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7rem;
   min-height: 14rem; border: 1px dashed color-mix(in srgb, var(--gold) 55%, var(--line)); border-radius: 10px;
@@ -1722,7 +1724,6 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
 @media (max-width: 760px) {
   .rail { padding-inline: 0; }
   .rail-btn { display: none; } /* على الجوال يكفي السحب بالإصبع */
-  .rail .rail-track { gap: 1rem; }
-  .rail .rail-track > * { flex-basis: 42vw; }
+  .rail { --rail-n: 2; --rail-gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .rail .rail-track { scroll-behavior: auto; } }

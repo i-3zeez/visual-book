@@ -1,0 +1,371 @@
+#!/usr/bin/env node
+/**
+ * أغلفة الكتب المرسومة (SVG): لكل كتاب رمز كبير يدلّ على عنوانه، مرسوم بخطّ ذهبي على حبر داكن،
+ * داخل ميدالية أو قوس، في النصف العلوي من الغلاف (النصف السفلي يغطّيه لوح العنوان في BookCover).
+ * الاستخدام: node scripts/generate-title-covers.mjs [slug ...]
+ */
+import { writeFile } from "node:fs/promises";
+import path from "node:path";
+import { PUBLIC_DIR } from "./lib.mjs";
+
+const INK = "#0b0c14";
+// إحداثيات الرمز محلية: المركز (0,0) يقع عند (300,290) من الغلاف، والمساحة الآمنة تقريباً x∈[-170,170] y∈[-200,175].
+const CX = 300, CY = 290;
+
+const star = (x, y, r, o = 1) =>
+  `<path d="M${x},${y - r} L${x + r * 0.28},${y - r * 0.28} L${x + r},${y} L${x + r * 0.28},${y + r * 0.28} L${x},${y + r} L${x - r * 0.28},${y + r * 0.28} L${x - r},${y} L${x - r * 0.28},${y - r * 0.28} Z" fill="url(#eg)" stroke="none" opacity="${o}"/>`;
+const flake = (x, y, r) =>
+  `<g transform="translate(${x},${y})" stroke-width="2">${[0, 60, 120].map((a) => `<g transform="rotate(${a})"><line x1="0" y1="${-r}" x2="0" y2="${r}"/><path d="M-${r * 0.3},${-r * 0.75} L0,${-r * 0.5} L${r * 0.3},${-r * 0.75} M-${r * 0.3},${r * 0.75} L0,${r * 0.5} L${r * 0.3},${r * 0.75}"/></g>`).join("")}</g>`;
+const crescent = (x, y, r, rot = 0) =>
+  `<path transform="translate(${x},${y}) rotate(${rot})" d="M0,${-r} A${r},${r} 0 1 0 0,${r} A${r * 1.25},${r * 1.25} 0 0 1 0,${-r} Z" fill="url(#eg)" stroke="none"/>`;
+const drop = (x, y, s, fill = "url(#eg)") =>
+  `<path transform="translate(${x},${y}) scale(${s})" d="M0,-30 C8,-14 18,-2 18,10 A18,18 0 0 1 -18,10 C-18,-2 -8,-14 0,-30 Z" fill="${fill}" stroke="none"/>`;
+const waves = (y, n, x0 = -160, x1 = 160, amp = 8, step = 40, sw = 2.5) =>
+  Array.from({ length: n }, (_, k) => {
+    let d = `M${x0},${y + k * 18}`;
+    for (let x = x0; x < x1; x += step) d += ` q${step / 4},${-amp} ${step / 2},0 t${step / 2},0`;
+    return `<path d="${d}" stroke-width="${sw}" opacity="${0.9 - k * 0.2}"/>`;
+  }).join("");
+const sky = (pts) => pts.map(([x, y, r]) => star(x, y, r, 0.8)).join("");
+// حمامة متّجهة إلى اليسار، عرضها نحو 140 قبل التحجيم
+const dove = `<path d="M-75,-5 C-75,-25 -60,-38 -45,-38 C-30,-38 -22,-28 -20,-18 C0,-22 30,-20 55,-5 L100,-14 L106,4 L100,22 L50,18 C20,36 -20,36 -45,22 C-62,14 -75,8 -75,-5 Z" fill="${INK}"/>
+<path d="M-74,-12 L-92,-5 L-73,-1 Z" fill="url(#eg)" stroke="none"/><circle cx="-52" cy="-24" r="3.5" fill="url(#eg)" stroke="none"/>
+<path d="M-18,-8 C10,-48 52,-56 86,-46 C60,-32 34,-6 2,12 Z" fill="url(#eg)" stroke="none" opacity=".95"/>
+<path d="M-8,0 C20,-26 45,-34 70,-38" stroke="${INK}" stroke-width="1.5"/>`;
+const heart = (x, y, s, fill = "url(#eg)") =>
+  `<path transform="translate(${x},${y}) scale(${s})" d="M0,30 C-40,0 -50,-22 -34,-34 C-20,-44 -4,-36 0,-22 C4,-36 20,-44 34,-34 C50,-22 40,0 0,30 Z" fill="${fill}" stroke="none"/>`;
+
+const BOOKS = {
+  // كتاب مفتوح وريشة قلم: أدب الكُتّاب والحكمة
+  "al-adab-al-kabir": { bg: ["#1c140c", "#4a3420", "#a07a46"], frame: "ring", art: `
+<path d="M0,70 C-40,48 -100,46 -150,62 L-150,160 C-100,144 -40,146 0,168 Z" fill="${INK}"/>
+<path d="M0,70 C40,48 100,46 150,62 L150,160 C100,144 40,146 0,168 Z" fill="${INK}"/>
+<line x1="0" y1="70" x2="0" y2="168"/>
+${[0, 1, 2, 3].map((k) => `<path d="M-130,${84 + k * 18} C-90,${74 + k * 18} -50,${76 + k * 18} -20,${88 + k * 18}" stroke-width="1.8" opacity=".7"/><path d="M20,${88 + k * 18} C50,${76 + k * 18} 90,${74 + k * 18} 130,${84 + k * 18}" stroke-width="1.8" opacity=".7"/>`).join("")}
+<path d="M30,60 C40,-30 80,-120 130,-185 C120,-110 90,-40 30,60 Z" fill="url(#eg)" stroke="none" opacity=".95"/>
+<path d="M30,60 C55,-20 90,-100 128,-180" stroke="${INK}" stroke-width="2"/>
+${star(-90, -110, 14)}${star(-50, -160, 8)}` },
+
+  // سحابة عاصفة وبرق ومطر
+  "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], frame: "ring", art: `
+<path d="M-140,-10 C-165,-60 -110,-105 -65,-85 C-45,-150 50,-155 75,-95 C115,-125 170,-85 148,-35 C178,-15 160,30 115,30 L-105,30 C-155,30 -170,0 -140,-10 Z" fill="${INK}"/>
+<path d="M15,30 L-30,105 L5,105 L-30,180 L55,80 L18,80 L45,30 Z" fill="url(#eg)" stroke="none"/>
+${[-120, -90, -60, 80, 110, 140].map((x, k) => `<line x1="${x}" y1="${45 + (k % 2) * 10}" x2="${x - 22}" y2="${110 + (k % 3) * 18}" stroke-width="2.5" opacity=".75"/>`).join("")}` },
+
+  // صرّة دراهم مشدودة بإحكام وقطع نقد
+  "al-bukhala": { bg: ["#1e140a", "#4e3418", "#a8783e"], frame: "ring", art: `
+<path d="M-90,160 C-140,160 -150,90 -115,40 C-92,8 -62,-8 -42,-28 L42,-28 C62,-8 92,8 115,40 C150,90 140,160 90,160 Z" fill="${INK}"/>
+<path d="M-42,-28 L-70,-95 L-28,-62 L0,-112 L28,-62 L70,-95 L42,-28" fill="${INK}"/>
+<path d="M-55,-30 C-20,-12 20,-12 55,-30" stroke-width="7"/><path d="M40,-24 C70,-10 80,20 70,50" stroke-width="3"/>
+<circle cx="0" cy="75" r="34" stroke-width="3"/><circle cx="0" cy="75" r="24" stroke-width="1.5" opacity=".7"/>
+${[[-150, 150], [-128, 136], [140, 155], [118, 168]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="22" ry="9" fill="url(#eg)" stroke="${INK}" stroke-width="1.5"/>`).join("")}
+${[[-150, 140], [140, 145]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="22" ry="9" fill="url(#eg)" stroke="${INK}" stroke-width="1.5"/>`).join("")}` },
+
+  // جزيرة ونخلة وبحر وسفينة بعيدة (بول وفرجيني)
+  "al-fadila": { bg: ["#0a1a1e", "#1e4a50", "#8ab0a0"], frame: "ring", art: `
+<path d="M-150,110 Q-60,70 40,110" fill="${INK}"/>
+<path d="M-60,100 C-55,30 -40,-30 -10,-90" stroke-width="9"/>
+${[[-90, -60], [-60, -140], [30, -130], [60, -60], [-120, -105], [70, -100]].map(([x, y]) => `<path d="M-10,-90 Q${(x - 10) / 2 - 5},${y - 20} ${x},${y}" stroke-width="5"/>`).join("")}
+<path d="M70,55 L150,55 L135,78 L85,78 Z" fill="url(#eg)" stroke="none"/><line x1="110" y1="55" x2="110" y2="-10" stroke-width="3"/><path d="M114,-6 L114,50 L150,50 Z" fill="url(#eg)" stroke="none" opacity=".85"/>
+${waves(125, 3)}` },
+
+  // قصعة وخبز يتصاعد منها البخار: طعام الفقراء
+  "al-masakin": { bg: ["#16120e", "#3e3226", "#8a7458"], frame: "ring", art: `
+<path d="M-75,40 C-70,-25 70,-25 75,40 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
+<path d="M-40,8 q20,-14 40,0 M5,2 q20,-14 40,0" stroke="${INK}" stroke-width="3"/>
+<path d="M-130,40 L130,40 C120,125 70,155 0,155 C-70,155 -120,125 -130,40 Z" fill="${INK}"/>
+<line x1="-140" y1="40" x2="140" y2="40" stroke-width="6"/>
+${[-40, 0, 40].map((x) => `<path d="M${x},-40 c-18,-25 18,-45 0,-70 c-18,-25 18,-45 0,-70" stroke-width="3" opacity=".6"/>`).join("")}` },
+
+  // نجمة ثمانية في رؤوسها فنون شتّى، وفي قلبها دواة وقلم
+  "al-mustatraf": { bg: ["#0b1f26", "#1d4a57", "#6a9a90"], frame: "none", art: `
+<rect x="-125" y="-125" width="250" height="250" fill="${INK}" fill-opacity=".6"/><rect x="-125" y="-125" width="250" height="250" transform="rotate(45)" fill="${INK}" fill-opacity=".6"/>
+<circle r="80" stroke-width="2"/>
+${Array.from({ length: 8 }, (_, k) => { const a = (k * Math.PI) / 4 - Math.PI / 2; return `<circle cx="${(Math.cos(a) * 150).toFixed(1)}" cy="${(Math.sin(a) * 150).toFixed(1)}" r="9" fill="url(#eg)" stroke="none"/>`; }).join("")}
+<path d="M-30,55 L-38,10 C-38,0 38,0 38,10 L30,55 Z" fill="url(#eg)" stroke="none"/><rect x="-22" y="-2" width="44" height="10" fill="url(#eg)" stroke="none"/>
+<line x1="10" y1="0" x2="55" y2="-75" stroke-width="5"/><path d="M55,-75 L62,-88" stroke-width="2"/>` },
+
+  // ريشة القبّعة الشهيرة وسيف المبارزة وقمر صغير (سيرانو)
+  "al-shair": { bg: ["#1a0a10", "#4a1a2a", "#a0604a"], frame: "ring", art: `
+<line x1="-120" y1="-150" x2="110" y2="150" stroke-width="4"/>
+<path d="M105,140 C120,120 145,125 150,150 C145,170 120,175 105,160" stroke-width="4"/><line x1="80" y1="150" x2="140" y2="110" stroke-width="5"/>
+<path d="M-110,160 C-80,40 0,-80 110,-175 C80,-90 10,10 -110,160 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-110,160 C-60,60 20,-60 108,-170" stroke="${INK}" stroke-width="2.5"/>
+${Array.from({ length: 9 }, (_, k) => { const t = 0.15 + k * 0.09; const x = -110 + 218 * t, y = 160 - 335 * t; return `<path d="M${x.toFixed(0)},${y.toFixed(0)} l-18,-6" stroke="${INK}" stroke-width="1.5"/>`; }).join("")}
+${crescent(-110, -130, 26, 200)}` },
+
+  // ترس فارس قشتالي وخلفه سيف
+  "al-sid-mutran": { bg: ["#1a0a08", "#4a1a10", "#8a4a20"], frame: "ring", art: `
+<line x1="-130" y1="-170" x2="130" y2="170" stroke-width="8"/><line x1="-145" y1="-105" x2="-65" y2="-165" stroke-width="9"/>
+<circle cx="-142" cy="-186" r="11" fill="url(#eg)" stroke="none"/>
+<path d="M-100,-95 L100,-95 L100,0 C100,80 40,130 0,160 C-40,130 -100,80 -100,0 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-100,-95 L100,100" stroke-width="2.5"/>
+<path d="M-75,-70 L-25,-70 L-25,-10 L-75,-10 Z M-75,-70 l0,-10 l12,0 l0,10 M-56,-70 l0,-10 l12,0 l0,10 M-37,-70 l0,-10 l12,0 l0,10" stroke-width="2.5"/>
+${star(45, -50, 22)}${crescent(-40, 60, 24, 0)}` },
+
+  // ميزان في كفّتيه القلب والعقل: طبّ النفوس
+  "al-tibb-al-ruhani": { bg: ["#0a1620", "#1e4250", "#6a9a9a"], frame: "ring", art: `
+<line x1="0" y1="-120" x2="0" y2="150" stroke-width="6"/><path d="M-60,160 L60,160 L35,145 L-35,145 Z" fill="url(#eg)" stroke="none"/>
+<line x1="-140" y1="-100" x2="140" y2="-100" stroke-width="6"/><circle cx="0" cy="-100" r="9" fill="url(#eg)" stroke="none"/>
+<path d="M-140,-100 L-180,10 M-140,-100 L-100,10 M140,-100 L100,10 M140,-100 L180,10" stroke-width="1.8"/>
+<path d="M-185,10 Q-140,50 -95,10 Z M95,10 Q140,50 185,10 Z" fill="${INK}" stroke-width="3"/>
+${heart(-140, -10, 0.7)}${star(140, -12, 16)}
+${heart(0, -158, 0.9)}` },
+
+  // عين يحيط بها شعاع: نظرات الكاتب في الحياة
+  "an-nazarat": { bg: ["#0e1630", "#22305a", "#5a6a8a"], frame: "ring", art: `
+${Array.from({ length: 24 }, (_, k) => { const a = (k * Math.PI) / 12; const r1 = 120, r2 = k % 2 ? 150 : 170; return `<line x1="${(Math.cos(a) * r1).toFixed(1)}" y1="${(Math.sin(a) * r1).toFixed(1)}" x2="${(Math.cos(a) * r2).toFixed(1)}" y2="${(Math.sin(a) * r2).toFixed(1)}" stroke-width="2" opacity=".7"/>`; }).join("")}
+<path d="M-150,0 Q0,-115 150,0 Q0,115 -150,0 Z" fill="${INK}" stroke-width="5"/>
+<circle r="52" stroke-width="4"/><circle r="22" fill="url(#eg)" stroke="none"/><circle cx="-8" cy="-8" r="6" fill="#fff" stroke="none" opacity=".8"/>` },
+
+  // حظيرة وطاحونة الهواء
+  "animal-farm": { bg: ["#1a0806", "#3a1410", "#9a4a32"], frame: "ring", art: `
+<path d="M-160,160 L-160,20 L-115,-35 L-25,-35 L20,20 L20,160 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-160,20 L20,20" stroke-width="3"/><rect x="-100" y="70" width="60" height="90" stroke-width="3"/><path d="M-100,70 L-40,160 M-40,70 L-100,160" stroke-width="2"/>
+<circle cx="-70" cy="-5" r="12" stroke-width="2.5"/>
+<path d="M60,160 L90,-40 L130,-40 L160,160 Z" fill="${INK}" stroke-width="4"/><path d="M85,-40 L110,-70 L135,-40 Z" fill="url(#eg)" stroke="none"/>
+<g transform="translate(110,-55)">${[20, 110, 200, 290].map((a) => `<g transform="rotate(${a})"><path d="M0,0 L0,-95" stroke-width="3"/><rect x="2" y="-95" width="22" height="70" stroke-width="2" fill="${INK}" fill-opacity=".5"/></g>`).join("")}<circle r="7" fill="url(#eg)" stroke="none"/></g>` },
+
+  // حصن خشبي في سهوب الثلج وراية
+  "captains-daughter": { bg: ["#0e1422", "#2a3a5a", "#8a9ab0"], frame: "ring", art: `
+${Array.from({ length: 17 }, (_, k) => { const x = -160 + k * 20; return `<path d="M${x - 9},160 L${x - 9},${70 + (k % 3) * 6} L${x},${55 + (k % 3) * 6} L${x + 9},${70 + (k % 3) * 6} L${x + 9},160 Z" fill="${INK}" stroke-width="2"/>`; }).join("")}
+<rect x="-42" y="-60" width="84" height="150" fill="${INK}" stroke-width="4"/><path d="M-58,-60 L0,-125 L58,-60 Z" fill="${INK}" stroke-width="4"/>
+<rect x="-14" y="-30" width="28" height="36" stroke-width="2.5"/>
+<line x1="0" y1="-125" x2="0" y2="-185" stroke-width="3"/><path d="M0,-185 L50,-172 L0,-158 Z" fill="#b8403a" stroke="none"/>
+${flake(-120, -110, 16)}${flake(110, -130, 12)}${flake(130, -40, 9)}${flake(-140, -20, 10)}${flake(-80, -170, 8)}` },
+
+  // جبال القوقاز وسلسلة الأسر
+  "caucasian-prisoner": { bg: ["#121a14", "#2e4a34", "#8a9a6a"], frame: "ring", art: `
+<path d="M-175,90 L-95,-55 L-50,5 L25,-135 L105,0 L130,-35 L175,90 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-95,-55 L-112,-24 L-95,-32 L-80,-26 Z M25,-135 L0,-90 L20,-100 L35,-88 L50,-95 Z" fill="url(#eg)" stroke="none"/>
+${[-110, -55, 0, 55, 110].map((x, k) => (k % 2 ? `<ellipse cx="${x}" cy="135" rx="14" ry="26" stroke-width="7"/>` : `<ellipse cx="${x}" cy="135" rx="32" ry="16" stroke-width="7"/>`)).join("")}` },
+
+  // دمعة وابتسامة: هلال باسم ودمعة نازلة
+  "damaa-wa-ibtisama": { bg: ["#2a2238", "#5a4050", "#2a1d1a"], frame: "ring", art: `
+${crescent(0, 20, 110, -90)}
+${drop(-55, -110, 1.8)}${drop(-40, -30, 0.9)}
+${star(80, -110, 20)}${star(115, -60, 9)}` },
+
+  // محوران وخطّ منحنٍ وفرجار: المنهج والهندسة
+  "discourse-on-method": { bg: ["#0e121a", "#2a3444", "#7a6a50"], frame: "ring", art: `
+${[-80, -40, 0, 40, 80, 120].map((x) => `<line x1="${x}" y1="-150" x2="${x}" y2="130" stroke-width="1" opacity=".35"/>`).join("")}
+${[-110, -70, -30, 10, 50, 90].map((y) => `<line x1="-120" y1="${y}" x2="150" y2="${y}" stroke-width="1" opacity=".35"/>`).join("")}
+<path d="M-140,130 L160,130 M150,122 L160,130 L150,138 M-120,150 L-120,-170 M-128,-160 L-120,-170 L-112,-160" stroke-width="4"/>
+<path d="M-120,110 C-40,100 20,40 60,-40 C80,-80 100,-120 140,-150" stroke-width="4"/>
+<circle cx="40" cy="-180" r="9" fill="url(#eg)" stroke="none"/><path d="M40,-180 L-20,40 M40,-180 L105,40" stroke-width="6"/><path d="M-6,-20 Q40,0 88,-20" stroke-width="2"/>` },
+
+  // السيف والقلم متقاطعان تحت هلال (السيفُ والرمحُ والقرطاسُ والقلمُ)
+  "diwan-al-mutanabbi": { bg: ["#140a0a", "#4a1a1a", "#a0603a"], frame: "ring", art: `
+<path d="M-130,150 C-60,60 30,-40 120,-150 C110,-110 60,-40 -110,165 Z" fill="url(#eg)" stroke="none"/>
+<line x1="-150" y1="110" x2="-95" y2="170" stroke-width="7"/><line x1="-140" y1="160" x2="-165" y2="185" stroke-width="7"/>
+<path d="M135,150 L-100,-110" stroke-width="9"/><path d="M-100,-110 L-125,-140 L-95,-120 Z" fill="url(#eg)" stroke="none"/>
+<path d="M120,135 L135,150" stroke="${INK}" stroke-width="3"/>
+${crescent(0, -150, 30, 0)}${star(60, -170, 10)}${star(-60, 20, 8)}` },
+
+  // تاج فوق سيف وغصنا غار
+  "fi-sabil-al-taj": { bg: ["#160e06", "#4a3014", "#a07030"], frame: "ring", art: `
+<path d="M-100,-40 L-115,-135 L-55,-85 L0,-160 L55,-85 L115,-135 L100,-40 Z" fill="url(#eg)" stroke="none"/>
+<rect x="-100" y="-45" width="200" height="22" fill="url(#eg)" stroke="${INK}" stroke-width="2"/>
+${[-60, 0, 60].map((x) => `<circle cx="${x}" cy="-34" r="6" fill="#a02a22" stroke="none"/>`).join("")}${[-115, 0, 115].map((x, k) => `<circle cx="${x}" cy="${k === 1 ? -165 : -140}" r="8" fill="url(#eg)" stroke="none"/>`).join("")}
+${[-1, 1].map((s) => `<line x1="${s * -70}" y1="0" x2="${s * 70}" y2="170" stroke-width="6"/><line x1="${s * -95}" y1="30" x2="${s * -40}" y2="-5" stroke-width="7"/><circle cx="${s * -80}" cy="-12" r="7" fill="url(#eg)" stroke="none"/>`).join("")}
+${[-1, 1].map((s) => `<path d="M${s * 30},170 C${s * 110},140 ${s * 130},60 ${s * 120},0" stroke-width="3"/>${[0, 1, 2, 3].map((k) => `<ellipse cx="${s * (70 + k * 14)}" cy="${150 - k * 40}" rx="7" ry="16" transform="rotate(${s * (40 + k * 10)} ${s * (70 + k * 14)} ${150 - k * 40})" fill="url(#eg)" stroke="none"/>`).join("")}`).join("")}` },
+
+  // جزيرة منفردة وشجرة وشمس تشرق: التأمّل والفطرة
+  "hayy-ibn-yaqzan": { bg: ["#0a1814", "#16302b", "#6f9a7f"], frame: "ring", art: `
+${Array.from({ length: 12 }, (_, k) => { const a = Math.PI + (k * Math.PI) / 11; return `<line x1="${(Math.cos(a) * 75).toFixed(1)}" y1="${(30 + Math.sin(a) * 75).toFixed(1)}" x2="${(Math.cos(a) * 165).toFixed(1)}" y2="${(30 + Math.sin(a) * 165).toFixed(1)}" stroke-width="2.5" opacity=".7"/>`; }).join("")}
+<path d="M-60,30 A60,60 0 0 1 60,30 Z" fill="url(#eg)" stroke="none" opacity=".85"/>
+<path d="M-150,95 Q0,10 150,95 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-40,70 C-38,20 -45,-10 -50,-40" stroke-width="7"/><circle cx="-52" cy="-75" r="42" fill="${INK}" stroke-width="4"/><circle cx="-20" cy="-50" r="26" fill="${INK}" stroke-width="3"/>
+${waves(118, 3)}` },
+
+  // قمر ينعكس في العين (قصة الأرنب والفيلة) وشجرة وأرنب
+  "kalila-wa-dimna": { bg: ["#0a1022", "#14213d", "#5a6a8a"], frame: "ring", art: `
+${crescent(20, -120, 44, 20)}
+<ellipse cx="20" cy="110" rx="130" ry="34" fill="${INK}" stroke-width="4"/>
+<path transform="translate(20,110) scale(1,-0.35)" d="M0,-44 A44,44 0 1 0 0,44 A55,55 0 0 1 0,-44 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-150,100 C-145,40 -140,0 -135,-50" stroke-width="7"/><circle cx="-130" cy="-80" r="40" fill="${INK}" stroke-width="3"/><circle cx="-100" cy="-40" r="26" fill="${INK}" stroke-width="3"/>
+<g transform="translate(130,40)" fill="${INK}" stroke-width="3"><ellipse cx="0" cy="20" rx="30" ry="22"/><circle cx="-26" cy="-6" r="14"/><ellipse cx="-30" cy="-36" rx="5" ry="22" transform="rotate(-12 -30 -36)"/><ellipse cx="-20" cy="-38" rx="5" ry="22" transform="rotate(10 -20 -38)"/></g>
+${star(-30, -170, 8)}${star(110, -60, 10)}` },
+
+  // خنجر يقطر وفوقه تاج
+  "macbeth-mutran": { bg: ["#0a0808", "#2a1414", "#6a3a3a"], frame: "ring", art: `
+<path d="M-70,-120 L-80,-185 L-38,-150 L0,-195 L38,-150 L80,-185 L70,-120 Z" fill="url(#eg)" stroke="none"/>
+<g transform="rotate(28 0 30)"><circle cx="0" cy="-95" r="10" fill="url(#eg)" stroke="none"/><rect x="-9" y="-88" width="18" height="50" fill="${INK}" stroke-width="3"/>
+<path d="M-60,-38 L60,-38" stroke-width="10"/><path d="M-14,-30 L14,-30 L4,130 L0,150 L-4,130 Z" fill="url(#eg)" stroke="none"/>
+<path d="M0,-25 L0,120" stroke="${INK}" stroke-width="2"/></g>
+${drop(-62, 160, 0.55, "#b02424")}${drop(-80, 120, 0.4, "#b02424")}${drop(-45, 125, 0.35, "#b02424")}` },
+
+  // شجرة زيزفون أوراقها قلوب (تحت ظلال الزيزفون)
+  "majdulin": { bg: ["#121a0e", "#3a4a26", "#a89a6a"], frame: "ring", art: `
+<path d="M-12,170 C-10,100 -14,40 0,-10 M10,170 C8,100 14,40 0,-10 M0,20 C-30,0 -60,-20 -80,-50 M0,0 C30,-20 60,-40 80,-70" stroke-width="6"/>
+${[[-120, -60], [-90, -110], [-50, -150], [0, -170], [50, -150], [95, -115], [125, -60], [-60, -80], [0, -110], [60, -90], [-110, -10], [110, -15], [-25, -50], [30, -40]].map(([x, y], k) => heart(x, y, 0.55 + (k % 3) * 0.1, k % 4 === 0 ? "#c88a6a" : "url(#eg)")).join("")}
+<path d="M-140,170 L140,170" stroke-width="3"/>` },
+
+  // خيمة في البادية تحت هلال، والنجم قلب
+  "majnun-layla": { bg: ["#0e1430", "#3a3050", "#c89a5a"], frame: "ring", art: `
+${crescent(-70, -120, 42, 30)}${heart(80, -140, 0.6)}${star(20, -170, 9)}${star(130, -80, 7)}${star(-140, -40, 7)}
+<path d="M-150,110 L-95,10 L0,-15 L95,10 L150,110 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-95,10 L-95,110 M95,10 L95,110 M0,-15 L0,110" stroke-width="3"/><path d="M-25,110 L0,40 L25,110" fill="url(#eg)" stroke="none" opacity=".8"/>
+<path d="M-175,150 Q-80,120 0,145 T175,140" stroke-width="3"/>` },
+
+  // عُقاب ناشر جناحيه فوق صخرة
+  "muallaqat-abid": { bg: ["#141610", "#3a3c2a", "#9a8a5a"], frame: "ring", art: `
+${[-1, 1].map((s) => `<path d="M${s * 12},-25 C${s * 50},-60 ${s * 110},-120 ${s * 175},-150 L${s * 160},-110 L${s * 172},-100 L${s * 150},-70 L${s * 162},-58 L${s * 135},-35 L${s * 145},-22 L${s * 110},-5 L${s * 116},8 L${s * 75},18 L${s * 78},30 L${s * 20},35 Z" fill="${INK}" stroke-width="3"/>${[0, 1, 2, 3].map((k) => `<path d="M${s * 30},${-10 + k * 8} L${s * (150 - k * 20)},${-110 + k * 30}" stroke-width="1.5" opacity=".7"/>`).join("")}`).join("")}
+<path d="M-22,-10 C-25,30 -20,70 0,90 C20,70 25,30 22,-10 Z" fill="${INK}" stroke-width="3"/>
+<circle cx="0" cy="-40" r="20" fill="url(#eg)" stroke="none"/><path d="M-14,-36 L-34,-28 L-16,-24 Z" fill="url(#eg)" stroke="none"/><circle cx="-4" cy="-44" r="3" fill="${INK}" stroke="none"/>
+<path d="M-30,90 L0,120 L30,90 L18,130 L-18,130 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
+<path d="M-120,175 L-80,135 L-20,140 L30,128 L90,140 L130,175 Z" fill="${INK}" stroke-width="3"/>` },
+
+  // رمحان متقاطعان خلف ترس مستدير
+  "muallaqat-amr-ibn-kulthum": { bg: ["#1e0f0c", "#5a1e16", "#b0603a"], frame: "ring", art: `
+${[-1, 1].map((s) => `<line x1="${s * -150}" y1="170" x2="${s * 130}" y2="-150" stroke-width="5"/><path d="M${s * 130},-150 L${s * 112},-110 L${s * 150},-128 Z" fill="url(#eg)" stroke="none" transform="rotate(${s * -5} ${s * 130} -150)"/>`).join("")}
+<circle r="92" fill="${INK}" stroke-width="6"/><circle r="70" stroke-width="2"/><circle r="22" fill="url(#eg)" stroke="none"/>
+${Array.from({ length: 12 }, (_, k) => { const a = (k * Math.PI) / 6; return `<circle cx="${(Math.cos(a) * 81).toFixed(1)}" cy="${(Math.sin(a) * 81).toFixed(1)}" r="4" fill="url(#eg)" stroke="none"/>`; }).join("")}
+<path d="M-60,0 L60,0 M0,-60 L0,60" stroke-width="2" opacity=".6"/>` },
+
+  // رأس الفرس الأدهم وسيف
+  "muallaqat-antara": { bg: ["#0e1a16", "#2c4a3e", "#c08a40"], frame: "ring", art: `
+<path d="M-150,170 L140,-160" stroke-width="5"/><path d="M-120,120 L-160,150" stroke-width="8"/>
+<path d="M50,-150 C15,-150 -30,-120 -62,-78 C-92,-38 -122,0 -128,25 C-131,46 -112,57 -96,52 C-72,42 -52,32 -30,32 C-18,64 -8,112 0,165 L112,165 C102,92 92,22 82,-40 C77,-90 74,-132 50,-150 Z" fill="${INK}" stroke-width="5"/>
+<path d="M38,-148 L48,-195 L64,-140" fill="${INK}" stroke-width="4"/>
+${[0, 1, 2, 3, 4, 5].map((k) => `<path d="M${60 + k * 4},${-140 + k * 45} q30,10 26,40" stroke-width="3"/>`).join("")}
+<circle cx="-22" cy="-82" r="6" fill="url(#eg)" stroke="none"/><circle cx="-112" cy="28" r="4" fill="url(#eg)" stroke="none"/>
+<path d="M-40,-60 C-10,-50 20,-20 40,10" stroke-width="2.5"/>` },
+
+  // عود: صنّاجة العرب
+  "muallaqat-asha": { bg: ["#1e1612", "#5a3a2a", "#c07a40"], frame: "ring", art: `
+<g transform="rotate(-25)">
+<path d="M0,165 C-95,165 -115,70 -95,15 C-75,-35 -32,-55 0,-55 C32,-55 75,-35 95,15 C115,70 95,165 0,165 Z" fill="${INK}" stroke-width="5"/>
+<circle cx="0" cy="40" r="26" stroke-width="2.5"/><circle cx="0" cy="40" r="16" stroke-width="1.5"/>
+<rect x="-15" y="-170" width="30" height="118" fill="${INK}" stroke-width="4"/><path d="M-15,-170 L-50,-205 L-30,-210 L15,-170" fill="url(#eg)" stroke="none"/>
+${[-9, -3, 3, 9].map((x) => `<line x1="${x}" y1="-170" x2="${x}" y2="130" stroke-width="1.2"/>`).join("")}
+<rect x="-30" y="122" width="60" height="10" fill="url(#eg)" stroke="none"/>
+</g>` },
+
+  // نار موقدة على رابية تُرى من بعيد
+  "muallaqat-harith": { bg: ["#0c1024", "#2a2450", "#8a5a3a"], frame: "ring", art: `
+<circle cx="0" cy="20" r="130" fill="#f0a040" stroke="none" opacity=".14"/>
+<path d="M0,125 C-65,125 -88,60 -55,8 C-44,-12 -48,-45 -32,-65 C-22,-22 0,-22 0,-65 C0,-108 22,-140 10,-180 C65,-138 88,-62 66,0 C88,-10 92,-34 87,-55 C120,0 110,125 0,125 Z" fill="url(#eg)" stroke="none"/>
+<path d="M0,120 C-35,120 -45,80 -25,50 C-15,60 -5,40 -5,20 C15,40 40,70 30,95 C28,110 18,120 0,120 Z" fill="${INK}" stroke="none" opacity=".75"/>
+<path d="M-175,175 Q-60,115 0,128 Q60,115 175,175" fill="${INK}" stroke-width="4"/>
+${[[-80, -110], [90, -130], [-40, -170], [60, -190]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="url(#eg)" stroke="none"/>`).join("")}` },
+
+  // الثريّا في ليل كموج البحر، والأطلال
+  "muallaqat-imri-al-qays": { bg: ["#0a0d1e", "#2a1e30", "#5a3420"], frame: "ring", art: `
+${[[-40, -140, 16], [0, -160, 12], [35, -135, 14], [-15, -110, 11], [20, -95, 10], [60, -110, 9], [-60, -95, 8]].map(([x, y, r]) => star(x, y, r)).join("")}
+${crescent(-120, -60, 26, 210)}
+${waves(-20, 4, -165, 165, 10, 50, 2.5)}
+<path d="M-140,150 L-140,80 L-110,80 L-110,150 M-80,150 L-80,100 L-55,100 L-55,150 M60,150 L60,90 L95,90 L95,150 M120,150 L120,110 L140,110 L140,150" fill="${INK}" stroke-width="3"/>
+<path d="M-170,150 L170,150" stroke-width="3"/>` },
+
+  // سحاب ماطر على الديار العافية
+  "muallaqat-labid": { bg: ["#16222a", "#3c5a66", "#8a9a80"], frame: "ring", art: `
+<path d="M-130,-60 C-150,-100 -100,-135 -65,-118 C-45,-170 40,-170 60,-122 C95,-145 150,-110 132,-70 C160,-55 145,-20 105,-20 L-100,-20 C-140,-20 -155,-45 -130,-60 Z" fill="${INK}" stroke-width="4"/>
+${Array.from({ length: 11 }, (_, k) => `<line x1="${-110 + k * 22}" y1="${-5 + (k % 3) * 8}" x2="${-124 + k * 22}" y2="${70 + (k % 2) * 25}" stroke-width="2.2" opacity=".75"/>`).join("")}
+<path d="M-150,160 C-100,120 -40,140 0,120 C40,100 100,130 150,110 L150,170 L-150,170 Z" fill="${INK}" stroke-width="3"/>
+${[[-90, 135], [-60, 128], [30, 112], [80, 120]].map(([x, y]) => `<rect x="${x}" y="${y}" width="18" height="12" fill="url(#eg)" stroke="none" opacity=".8"/>`).join("")}` },
+
+  // قوس قصر النعمان وقنديل معلّق
+  "muallaqat-nabigha": { bg: ["#0c1224", "#263a66", "#8a7a5a"], frame: "none", art: `
+<path d="M-140,175 L-140,-30 C-140,-120 -50,-165 0,-200 C50,-165 140,-120 140,-30 L140,175 Z" fill="${INK}" stroke-width="6"/>
+<path d="M-112,175 L-112,-25 C-112,-100 -40,-140 0,-168 C40,-140 112,-100 112,-25 L112,175" stroke-width="2"/>
+<line x1="0" y1="-168" x2="0" y2="-60" stroke-width="2"/>
+<path d="M-26,-60 L26,-60 L36,-10 L20,30 L-20,30 L-36,-10 Z" fill="url(#eg)" stroke="none"/><path d="M-20,30 L20,30 L0,55 Z" fill="url(#eg)" stroke="none"/>
+<circle cx="0" cy="-10" r="60" fill="#f6d690" stroke="none" opacity=".15"/>
+${[-90, 90].map((x) => `<rect x="${x - 8}" y="30" width="16" height="145" stroke-width="2.5"/>`).join("")}
+<path d="M-112,175 L112,175" stroke-width="4"/>` },
+
+  // ناقة ماضية، وحولها نقوش كباقي الوشم
+  "muallaqat-tarafa": { bg: ["#1c1426", "#4a3060", "#a0704a"], frame: "ring", art: `
+${Array.from({ length: 18 }, (_, k) => { const a = (k * Math.PI) / 9; return `<circle cx="${(Math.cos(a) * 165).toFixed(1)}" cy="${(Math.sin(a) * 165).toFixed(1)}" r="${k % 2 ? 3 : 5}" fill="url(#eg)" stroke="none" opacity=".8"/>`; }).join("")}
+<path d="M-130,30 C-120,-30 -70,-75 -20,-55 C10,-45 30,-25 50,-35 L80,-100 C88,-118 110,-122 125,-110 L150,-104 L146,-92 L122,-88 L100,0 C95,22 85,32 72,38 L80,150 L64,150 L52,58 L-60,58 L-74,150 L-90,150 L-92,60 C-112,55 -136,45 -130,30 Z" fill="${INK}" stroke-width="5"/>
+<path d="M40,58 L30,150 L44,150 L56,62 M-48,58 L-40,150 L-26,150 L-34,60" fill="${INK}" stroke-width="3"/>
+<path d="M-128,30 C-145,40 -150,60 -145,80" stroke-width="3"/><circle cx="118" cy="-104" r="3" fill="url(#eg)" stroke="none"/>
+<path d="M-170,150 L170,150" stroke-width="3"/>` },
+
+  // ساعة رملية: سئمتُ تكاليف الحياة… ثمانين حولاً
+  "muallaqat-zuhayr": { bg: ["#1e2420", "#4a4a34", "#8a6a3a"], frame: "ring", art: `
+<rect x="-100" y="-175" width="200" height="20" rx="4" fill="url(#eg)" stroke="none"/><rect x="-100" y="145" width="200" height="20" rx="4" fill="url(#eg)" stroke="none"/>
+<line x1="-90" y1="-155" x2="-90" y2="145" stroke-width="5"/><line x1="90" y1="-155" x2="90" y2="145" stroke-width="5"/>
+<path d="M-65,-155 C-65,-70 -10,-30 -10,0 C-10,30 -65,70 -65,145 L65,145 C65,70 10,30 10,0 C10,-30 65,-70 65,-155 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-45,-100 C-35,-65 -10,-40 0,-20 C10,-40 35,-65 45,-100 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
+<line x1="0" y1="-20" x2="0" y2="100" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M-60,145 C-50,95 -20,85 0,80 C20,85 50,95 60,145 Z" fill="url(#eg)" stroke="none"/>` },
+
+  // مدينة مسوّرة يعلوها منحنى قيام الدول وسقوطها
+  "muqaddima-ibn-khaldun": { bg: ["#16100a", "#4a3418", "#a07a3a"], frame: "ring", art: `
+<path d="M-160,30 C-100,-190 100,-190 160,30" stroke-width="3" stroke-dasharray="2 10"/>
+${[-160, -110, -55, 0, 55, 110, 160].map((x) => { const t = (x + 160) / 320; const y = 30 - 4 * t * (1 - t) * 165; return `<circle cx="${x}" cy="${y.toFixed(0)}" r="${(4 + 8 * 4 * t * (1 - t)).toFixed(1)}" fill="url(#eg)" stroke="none"/>`; }).join("")}
+<path d="M-150,170 L-150,60 L-130,60 L-130,50 L-115,50 L-115,60 L-100,60 L-100,50 L-85,50 L-85,60 L-70,60 L-70,90 L70,90 L70,60 L85,60 L85,50 L100,50 L100,60 L115,60 L115,50 L130,50 L130,60 L150,60 L150,170 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-30,170 L-30,130 C-30,105 30,105 30,130 L30,170" stroke-width="3"/>
+<rect x="-25" y="30" width="50" height="60" fill="${INK}" stroke-width="3"/><path d="M-25,30 L-25,20 L-12,20 L-12,30 M-6,30 L-6,20 L6,20 L6,30 M12,30 L12,20 L25,20 L25,30" stroke-width="3"/>` },
+
+  // رسالة مختومة تسقط عليها دمعة
+  "rasail-al-ahzan": { bg: ["#20141e", "#4a3048", "#9a7a8a"], frame: "ring", art: `
+<g transform="rotate(-8)">
+<rect x="-145" y="-60" width="290" height="180" fill="${INK}" stroke-width="5"/>
+<path d="M-145,-60 L0,50 L145,-60 M-145,120 L-40,30 M145,120 L40,30" stroke-width="2.5"/>
+<circle cx="0" cy="50" r="26" fill="#8a2a3a" stroke="url(#eg)" stroke-width="3"/>${heart(0, 50, 0.32)}
+</g>
+${drop(60, -130, 1.6)}${drop(20, -170, 0.8)}` },
+
+  // نافذة سجن بقضبان وحمامة نائحة (أقول وقد ناحت بقربي حمامة)
+  "rumiyyat-abi-firas": { bg: ["#0a0e1c", "#22305a", "#6a6a8a"], frame: "none", art: `
+<path d="M-110,165 L-110,-50 C-110,-145 110,-145 110,-50 L110,165 Z" fill="${INK}" stroke-width="6"/>
+${crescent(30, -50, 30, 30)}
+${[-66, -22, 22, 66].map((x) => `<line x1="${x}" y1="${-50 - Math.sqrt(Math.max(0, 110 * 110 - x * x)) * 0.86 + 0}" x2="${x}" y2="165" stroke-width="7"/>`).join("")}
+<line x1="-110" y1="40" x2="110" y2="40" stroke-width="6"/>
+<path d="M-150,170 L150,170" stroke-width="8"/>
+<g transform="translate(-95,130) scale(0.85)">${dove}</g>` },
+
+  // حمامة يحيط بعنقها طوق، داخل دائرة
+  "tawq-al-hamama": { bg: ["#0a1624", "#14304a", "#7a8aa0"], frame: "none", art: `
+<circle r="165" stroke-width="5"/><circle r="150" stroke-width="1.5" stroke-dasharray="2 8"/>
+<g transform="scale(1.9)">${dove}</g>
+<ellipse cx="-44" cy="-36" rx="12" ry="34" transform="rotate(-18 -44 -36)" stroke-width="7"/>
+${heart(-95, -95, 0.45)}${heart(110, 90, 0.35)}` },
+
+  // جسر على قناة وفانوس وشمس شاحبة لا تغيب (ليالي بطرسبرغ البيضاء)
+  "white-nights": { bg: ["#1a2440", "#4a5a80", "#c8c0a8"], frame: "ring", art: `
+<circle cx="70" cy="-110" r="46" fill="#f4ecd0" stroke="none" opacity=".85"/><circle cx="70" cy="-110" r="80" fill="#f4ecd0" stroke="none" opacity=".12"/>
+<path d="M-175,60 L-150,60 C-110,-30 110,-30 150,60 L175,60 L175,90 L-175,90 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-120,60 C-80,0 80,0 120,60 Z" fill="#2a3450" stroke-width="2"/>
+${Array.from({ length: 9 }, (_, k) => `<line x1="${-120 + k * 30}" y1="${k === 0 || k === 8 ? 40 : 20}" x2="${-120 + k * 30}" y2="60" stroke-width="2"/>`).join("")}
+<line x1="-140" y1="60" x2="-140" y2="-60" stroke-width="5"/><path d="M-154,-60 L-126,-60 L-130,-90 L-150,-90 Z" fill="url(#eg)" stroke="none"/><circle cx="-140" cy="-75" r="26" fill="#f4ecd0" stroke="none" opacity=".2"/>
+${waves(115, 3, -170, 170, 6, 40, 2)}
+<path d="M-40,150 C-30,120 -15,115 -10,90 M-20,150 C-15,125 0,115 5,90" stroke-width="0"/>` },
+};
+
+function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {
+  const ring = `<circle cx="${CX}" cy="${CY}" r="215" stroke="url(#fg)" stroke-width="2" fill="none"/>
+<circle cx="${CX}" cy="${CY}" r="203" stroke="url(#fg)" stroke-width=".8" fill="none"/>
+${Array.from({ length: 36 }, (_, k) => { const a = (k * Math.PI) / 18; return `<circle cx="${(CX + Math.cos(a) * 209).toFixed(1)}" cy="${(CY + Math.sin(a) * 209).toFixed(1)}" r="${k % 3 ? 1.4 : 2.6}" fill="url(#fg)"/>`; }).join("")}`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<!-- غلاف «${slug}»: مولَّد بـ scripts/generate-title-covers.mjs -->
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${bg[0]}"/><stop offset=".55" stop-color="${bg[1]}"/><stop offset="1" stop-color="${bg[2]}"/></linearGradient>
+  <radialGradient id="glow" cx="${CX}" cy="${CY}" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${glow}" stop-opacity=".28"/><stop offset=".6" stop-color="${glow}" stop-opacity=".06"/><stop offset="1" stop-color="${glow}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fg" x1="60" y1="60" x2="540" y2="840" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e6b0"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#7a5e2c"/></linearGradient>
+  <linearGradient id="eg" x1="-180" y1="-200" x2="180" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbedb8"/><stop offset=".45" stop-color="#d8b46a"/><stop offset="1" stop-color="#8a6a32"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<rect width="600" height="900" fill="url(#glow)"/>
+${frame === "ring" ? ring : ""}
+<g transform="translate(${CX},${CY})" fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">${art}
+</g>
+<path d="M0,760 C150,730 450,740 600,765 L600,900 L0,900 Z" fill="${INK}" opacity=".5"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#fg)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#fg)" stroke-width=".8"/>
+${[[40, 40], [560, 40], [40, 860], [560, 860]].map(([x, y]) => `<path d="M${x},${y - 9} L${x + 9},${y} L${x},${y + 9} L${x - 9},${y} Z" fill="url(#fg)"/>`).join("")}
+</svg>
+`;
+}
+
+const only = process.argv.slice(2);
+for (const [slug, spec] of Object.entries(BOOKS)) {
+  if (only.length && !only.includes(slug)) continue;
+  await writeFile(path.join(PUBLIC_DIR, "books", slug, "cover.svg"), cover(slug, spec), "utf8");
+}
+console.log(`أغلفة مكتوبة: ${only.length || Object.keys(BOOKS).length}`);

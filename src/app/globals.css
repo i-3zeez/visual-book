@@ -863,10 +863,10 @@ html, body { overflow-x: clip; }
   box-shadow: 0 30px 60px -30px rgba(17, 24, 39, 0.55);
 }
 .featured::before, .mag-home::before {
-  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; border-radius: inherit;
   background: var(--gold);
-  -webkit-mask: var(--pattern) 0 0 / 56px 56px; mask: var(--pattern) 0 0 / 56px 56px;
-  opacity: 0.07;
+  -webkit-mask: var(--mashrabiya) center top / 56px 56px; mask: var(--mashrabiya) center top / 56px 56px;
+  opacity: 0.1;
 }
 .featured .eyebrow, .mag-home .eyebrow { color: var(--gold); letter-spacing: 0.04em; }
 .featured h2, .featured h2 a, .mag-home h2, .mag-home h2 a { color: var(--gold-soft); }
@@ -912,6 +912,8 @@ html, body { overflow-x: clip; }
   transition: height 0.45s var(--ease) 0.08s;
 }
 :root {
+  /* بلاطة المشربيّة (من نجمة الشعار): خلفية جوانب الصفحات ولوحَي «مختارات المكتبة» والمجلّة */
+  --mashrabiya: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='-28 -28 56 56'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Crect x='-16' y='-16' width='32' height='32'/%3E%3Crect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/%3E%3Ccircle r='9'/%3E%3Cpath d='M-28 0 H-22 M22 0 H28 M0 -28 V-22 M0 22 V28'/%3E%3C/g%3E%3Cpath d='M0 -5 L3.5 0 L0 5 L-3.5 0Z'/%3E%3C/svg%3E");
   --pattern-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cg fill='%231c1712'%3E%3Crect x='-5.5' y='-5.5' width='11' height='11'/%3E%3Crect x='-5.5' y='-5.5' width='11' height='11' transform='rotate(45)'/%3E%3C/g%3E%3C/svg%3E");
 }
 @media (hover: hover) and (pointer: fine) {
@@ -1602,7 +1604,6 @@ html:is([data-theme], :not([data-theme])) .mood-listen a[target="_blank"][href^=
 body:not(:has(.reader))::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: var(--accent);
-  --mashrabiya: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='-28 -28 56 56'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Crect x='-16' y='-16' width='32' height='32'/%3E%3Crect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/%3E%3Ccircle r='9'/%3E%3Cpath d='M-28 0 H-22 M22 0 H28 M0 -28 V-22 M0 22 V28'/%3E%3C/g%3E%3Cpath d='M0 -5 L3.5 0 L0 5 L-3.5 0Z'/%3E%3C/svg%3E");
   --mash-sides: linear-gradient(to right, #000 0, #000 max(40px, calc(50% - 760px)), transparent max(110px, calc(50% - 600px)), transparent min(calc(100% - 110px), calc(50% + 600px)), #000 min(calc(100% - 40px), calc(50% + 760px)), #000 100%);
   -webkit-mask: var(--mashrabiya) center top / 56px 56px, var(--mash-sides);
   -webkit-mask-composite: source-in;

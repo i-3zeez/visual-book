@@ -4,7 +4,7 @@ import path from "node:path";
 import { cache } from "react";
 
 /**
- * أقسام العلوم في مَرقوم: الفلك والطب والكيمياء والفيزياء والأحياء وعلم الأرض وعلم النفس.
+ * أقسام العلوم في مَرقوم: الفَلَك والطب والكيمياء والفيزياء والأحياء وعلم الأرض وعلم النفس.
  * كل مادة ملف JSON في content/sciences/<branch>/<slug>.json، ومربوطة بصفحات العلماء
  * عبر حقل people (slugs من content/people). صفحة العالِم تعرض المواد التي تذكره.
  */
@@ -37,9 +37,9 @@ export interface BranchInfo {
 export const BRANCHES: readonly Branch[] = [
   {
     id: "astronomy",
-    name: "الفلك",
+    name: "الفَلَك",
     tagline: "النظام الشمسي والنجوم والمجرّات والكون",
-    intro: "رحلة في السماء: كواكب النظام الشمسي وأجرامه، والنجوم وآلات رصدها من بغداد ودمشق إلى مراصد العصر الحديث، والمجرّات والثقوب السوداء، وعلم الكون الذي يدرس نشأة الكون واتساعه.",
+    intro: "رحلة في السماء: كواكب النظام الشمسي وأجرامه، والنجوم وآلات رصدها من بغداد ودمشق إلى مراصد العصر الحديث، والمجرّات والثقوب السوداء، وعلم الكون الذي يدرس نشأته واتساعه.",
     kinds: [
       { id: "solar-system", name: "النظام الشمسي", desc: "الشمس والكواكب والقمر والمذنّبات وحركتها" },
       { id: "stars", name: "النجوم", desc: "النجوم وفهارسها وآلات رصدها" },
@@ -228,3 +228,21 @@ export function yearText(e: Pick<ScienceEntry, "year" | "yearLabel">, digits: (n
   if (e.year === undefined) return "";
   return e.year < 0 ? `${digits(-e.year)} ق.م` : `${digits(e.year)}م`;
 }
+
+/** أسماء العلماء لتمييزها في نصوص المواد: سير العلماء المربوطة بالعلوم + قائمة إضافية */
+export const getScienceNames = cache(async () => {
+  const { getPeopleMap } = await import("./people");
+  const { EXTRA_SCIENCE_NAMES, namesPattern } = await import("./science-names");
+  const people = await getPeopleMap();
+  const slugs = new Set((await getAllScienceEntries()).flatMap((e) => e.people ?? []));
+  for (const b of BRANCHES) (await getBranchInfo(b.id)).scientists.forEach((s) => slugs.add(s));
+  // «الكندي» تلتبس بالنسبة إلى كندا، فلا تُميَّز إلا باسمها الكامل
+  const AMBIGUOUS = new Set(["الكندي"]);
+  const names: string[] = [...EXTRA_SCIENCE_NAMES];
+  for (const s of slugs) {
+    const p = people.get(s);
+    if (!p) continue;
+    for (const n of [p.name, p.fullName]) if (n && !AMBIGUOUS.has(n) && n.split(" ").length <= 5 && !n.includes("،")) names.push(n);
+  }
+  return namesPattern(names);
+});

@@ -29,11 +29,20 @@
 .sc-card-sum { color: var(--ink-soft); line-height: 1.8; font-size: 0.98rem; }
 .sc-card-year { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
 .sc-card-kind { font-size: 0.78rem; color: var(--gold, var(--muted)); letter-spacing: 0; }
-.sc-kinds { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; }
-.sc-kinds a { padding: 0.35rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; background: var(--surface); }
-.sc-kinds a:hover { border-color: var(--gold, var(--accent)); color: var(--accent); }
+.sc-kinds {
+  position: sticky; top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem) - 1px); z-index: 19;
+  display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; padding: 0.5rem 0 0.6rem;
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+}
+.sc-kinds a { padding: 0.35rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; background: var(--surface); white-space: nowrap; }
+.sc-kinds a:hover, .sc-kinds a[data-active] { border-color: var(--accent); color: var(--accent); }
+.sc-kinds a[data-active] { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+@media (max-width: 860px) {
+  .sc-kinds { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(to left, #000 92%, transparent); }
+  .sc-kinds::-webkit-scrollbar { display: none; }
+}
 .sc-kinds small { color: var(--muted); margin-inline-start: 0.2rem; }
-.sc-kind { scroll-margin-top: 5rem; }
+.sc-kind { scroll-margin-top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem) + 3.6rem); }
 .sc-kind-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.8rem); color: var(--accent); margin: 1.6rem 0 0.2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .sc-kind-desc { color: var(--muted); margin: 0 0 1rem; font-size: 0.95rem; }
 .sc-order-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1.25rem; }
@@ -92,3 +101,21 @@
 .sc-era { padding: 1rem 0 0.4rem; border-top: 1px solid var(--line); }
 .sc-era h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.4rem; color: var(--accent); margin: 0.4rem 0 0.6rem; }
 .sc-scientists { padding-bottom: 1rem; }
+
+/* اسم الفرع في الشريط اللاصق بعد تجاوز عنوان الصفحة، بلمعان العنوان نفسه (طلب المالك 11 ديسمبر) */
+.pp-toc .toc-title {
+  position: absolute; inset-inline-start: 0; top: 50%; translate: 0 -50%; pointer-events: none;
+  font-family: var(--font-display); font-weight: 700; font-size: 2.1rem; line-height: 1.4; padding-inline: 0.2em;
+  background: linear-gradient(100deg, var(--accent) 20%, color-mix(in srgb, var(--accent) 55%, #fff3cf) 50%, var(--accent) 80%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: pp-gold 6s ease-in-out infinite;
+  opacity: 0; transition: opacity 0.35s var(--ease);
+}
+.pp-toc[data-stuck] .toc-title { opacity: 1; }
+@media (max-width: 860px) { .pp-toc .toc-title { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pp-toc .toc-title { animation: none; } }
+
+/* أسماء العلماء في الشروحات: بين علامتي تنصيص وبخط أكبر قليلاً (طلب المالك) */
+.sc-name { font-size: 1.12em; }
+.sc-name::before { content: "\""; }
+.sc-name::after { content: "\""; }

@@ -22,7 +22,7 @@ export const INTRO_SECTIONS: readonly { href: string; name: string; match?: stri
 
 /** قائمة «العلوم» المنسدلة في الترويسة (src/lib/sciences.ts) */
 export const SCIENCE_LINKS: readonly ExploreLink[] = [
-  { href: "/sciences/astronomy", name: "الفلك", description: "النظام الشمسي والنجوم والمجرّات والكون" },
+  { href: "/sciences/astronomy", name: "الفَلَك", description: "النظام الشمسي والنجوم والمجرّات والكون" },
   { href: "/sciences/medicine", name: "الطب", description: "التشريح والأمراض والعلاج والجراحة والوقاية" },
   { href: "/sciences/chemistry", name: "الكيمياء", description: "العناصر والتفاعلات بأمثلة محلولة" },
   { href: "/sciences/physics", name: "الفيزياء", description: "قوانين الطبيعة بأمثلة محلولة" },

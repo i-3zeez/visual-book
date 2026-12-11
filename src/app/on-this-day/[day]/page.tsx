@@ -9,9 +9,7 @@ import { getDay } from "@/lib/on-this-day";
 import {
   type DayItem,
   ALL_DAY_KEYS,
-  FIELD_LABELS,
   TYPE_SECTIONS,
-  arNum,
   dayLabel,
   isDayKey,
   pickHighlights,
@@ -81,7 +79,6 @@ export default async function OnThisDayPage({ params }: Props) {
   const featured = pickHighlights(items.filter((x) => x.type !== "birth" && x.type !== "death"), 1)[0];
   const prev = shiftDay(day, -1);
   const next = shiftDay(day, 1);
-  const fields = [...new Set(items.map((x) => x.field).filter(Boolean))] as (keyof typeof FIELD_LABELS)[];
 
   return (
     <>
@@ -90,10 +87,6 @@ export default async function OnThisDayPage({ params }: Props) {
         <section className="hero">
           <div className="otd-eyebrow">في مثل هذا اليوم <TodayBadge day={day} /></div>
           <h1>{dayLabel(day)}</h1>
-          <p>
-            {arNum(items.length)} ذكرى من تاريخ الأدب والفن والموسيقى والعالم
-            {fields.length ? `: ${fields.map((f) => FIELD_LABELS[f]).join("، ")}` : ""}.
-          </p>
           <nav className="otd-nav" aria-label="تصفّح الأيام">
             <Link href={`/on-this-day/${prev}`} rel="prev" className="btn">→ {dayLabel(prev)}</Link>
             <DayPicker day={day} />

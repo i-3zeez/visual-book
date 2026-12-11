@@ -6,14 +6,28 @@ import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { getAllScienceEntries, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
+import { getAllScienceEntries, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
 import "../../sciences.css";
 import "../../../people.css";
 
-/** نص عربي فيه معادلات بين [[ و]]: تُعرض المعادلة من اليسار داخل bdi حتى لا يختلط اتجاهها */
-function M({ text }: { text: string }) {
+/** نص عربي فيه معادلات بين [[ و]]: تُعرض المعادلة من اليسار داخل bdi حتى لا يختلط اتجاهها،
+ *  وأسماء العلماء بين علامتي تنصيص وبخط أكبر (sc-name) */
+function M({ text, names }: { text: string; names?: RegExp | null }) {
   const parts = text.split(/\[\[(.+?)\]\]/g);
-  return <>{parts.map((t, i) => (i % 2 ? <bdi key={i} dir="ltr" className="sc-math">{t}</bdi> : t))}</>;
+  return <>{parts.map((t, i) => (i % 2 ? <bdi key={i} dir="ltr" className="sc-math">{t}</bdi> : <Named key={i} text={t} names={names} />))}</>;
+}
+
+function Named({ text, names }: { text: string; names?: RegExp | null }) {
+  if (!names) return <>{text}</>;
+  const out: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(names)) {
+    const at = m.index! + m[1].length;
+    out.push(text.slice(last, at), <span key={at} className="sc-name">{m[2]}</span>);
+    last = at + m[2].length;
+  }
+  out.push(text.slice(last));
+  return <>{out}</>;
 }
 
 type Props = { params: Promise<{ branch: string; slug: string }> };
@@ -36,6 +50,7 @@ export default async function ScienceEntryPage({ params }: Props) {
   const b = getBranch(branch)!;
   const kind = kindOf(b, e.kind);
   const peopleMap = await getPeopleMap();
+  const names = await getScienceNames();
   const people = (e.people ?? []).map((s) => peopleMap.get(s)).filter((p) => !!p);
   const siblings = (await getBranchEntries(b.id)).filter((x) => x.kind === e.kind);
   const at = siblings.findIndex((x) => x.slug === e.slug);
@@ -74,7 +89,7 @@ export default async function ScienceEntryPage({ params }: Props) {
 
           <section className="section" id="about">
             <h2>{e.formula ? "نصّ القانون وشرحه" : "عن المادة"}</h2>
-            <div className="prose">{e.body.map((t, i) => <p key={i}><M text={t} /></p>)}</div>
+            <div className="prose">{e.body.map((t, i) => <p key={i}><M names={names} text={t} /></p>)}</div>
           </section>
 
           {e.formula && (
@@ -84,7 +99,7 @@ export default async function ScienceEntryPage({ params }: Props) {
               {!!e.symbols?.length && (
                 <dl className="sc-symbols">
                   {e.symbols.map((s) => (
-                    <div key={s.s}><dt dir="ltr">{s.s}</dt><dd><M text={s.meaning} /></dd></div>
+                    <div key={s.s}><dt dir="ltr">{s.s}</dt><dd><M names={names} text={s.meaning} /></dd></div>
                   ))}
                 </dl>
               )}
@@ -95,9 +110,9 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="example">
               <h2>مثال محلول</h2>
               <div className="sc-example">
-                <p className="sc-problem"><strong>المسألة:</strong> <M text={e.example.problem} /></p>
-                <ol className="sc-steps">{e.example.steps.map((s, i) => <li key={i}><M text={s} /></li>)}</ol>
-                <p className="sc-answer"><strong>الجواب:</strong> <M text={e.example.answer} /></p>
+                <p className="sc-problem"><strong>المسألة:</strong> <M names={names} text={e.example.problem} /></p>
+                <ol className="sc-steps">{e.example.steps.map((s, i) => <li key={i}><M names={names} text={s} /></li>)}</ol>
+                <p className="sc-answer"><strong>الجواب:</strong> <M names={names} text={e.example.answer} /></p>
               </div>
             </section>
           )}
@@ -106,7 +121,7 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="facts">
               <h2>حقائق سريعة</h2>
               <dl className="sc-facts">
-                {e.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><M text={f.value} /></dd></div>)}
+                {e.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><M names={names} text={f.value} /></dd></div>)}
               </dl>
             </section>
           )}

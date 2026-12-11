@@ -49,6 +49,7 @@ export default async function BranchPage({ params }: Props) {
           {BRANCHES.map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === b.id ? "page" : undefined}>{x.name}</Link>)}
         </nav>
         <nav className="pp-toc pp-toc-center" aria-label="أقسام الصفحة">
+          <span className="toc-title" aria-hidden>{b.name}</span>
           {!!info.history.length && <a href="#history">تاريخ التخصّص</a>}
           {!!scientists.length && <a href="#scientists">أبرز العلماء</a>}
           <a href="#topics">القوانين والشروحات</a>

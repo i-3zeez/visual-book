@@ -1,0 +1,91 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الخنادق العشرة",
+    "kind": "cave",
+    "mood": "دهشة",
+    "description": "أودية حجرية دائرية متتالية بلون الحديد تعبرها جسور صخرية.",
+    "prompt": "Concentric iron-gray stone ditches crossed by rocky bridges",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "ياسون",
+    "kind": "cave",
+    "mood": "فخر",
+    "description": "رجل مهيب بملامح ملكية يمشي في وادٍ صخريّ مظلم.",
+    "prompt": "A majestic man with royal bearing walking through a dark rocky valley",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "فنظرنا من فوق الجسر القديم"
+   }
+  ],
+  "1": [
+   {
+    "title": "الثقوب المشتعلة",
+    "kind": "cave",
+    "mood": "حزن",
+    "description": "صخر رماديّ مثقوب بفتحات مستديرة يتصاعد منها لهب خفيف.",
+    "prompt": "Gray rock pierced with round holes from which faint flames rise",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "دانتي وفرجيل",
+    "kind": "cave",
+    "mood": "حكمة",
+    "description": "شاعران بثياب القرون الوسطى يقفان على جسر صخريّ فوق وادٍ عميق.",
+    "prompt": "Two medieval poets standing on a rocky bridge above a deep valley",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "ولا أدري أكنت هنا جريئاً"
+   }
+  ],
+  "2": [
+   {
+    "title": "المواكب الصامتة",
+    "kind": "cave",
+    "mood": "حزن",
+    "description": "موكب طويل من ظلال يمشي ببطء في وادٍ مستدير معتم.",
+    "prompt": "A long procession of shadows walking slowly in a dim round valley",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "بحيرة غاردا",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "بحيرة جبلية صافية عند سفح جبال الألب ومراعٍ خضراء.",
+    "prompt": "A clear mountain lake at the foot of the Alps with green pastures",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "في إيطاليا الجميلة"
+   },
+   {
+    "title": "القمر فوق البحر",
+    "kind": "night",
+    "mood": "تأمّل",
+    "description": "بدر يغيب فوق موج البحر قرب ساحل بعيد.",
+    "prompt": "A full moon setting over sea waves near a distant coast",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "ولكن تعالَ الآن"
+   }
+  ]
+ }
+}

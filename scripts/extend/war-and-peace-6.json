@@ -1,0 +1,115 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "رسالة من الجبهة",
+    "kind": "study",
+    "mood": "فرح",
+    "description": "مكتب في بيت موسكوفيّ نبيل، ورسالة مطويّة على المكتب قرب شمعة.",
+    "prompt": "Study in a Moscow noble house, a folded letter on the desk beside a candle, winter light, 1805",
+    "moods": [
+     "joy"
+    ]
+   },
+   {
+    "title": "علبة الصورة",
+    "kind": "room",
+    "mood": "حنين",
+    "description": "علبة نشوق صغيرة عليها صورة مصغّرة، ورسالة مفتوحة على مقعد مخمليّ.",
+    "prompt": "Small snuffbox with a painted miniature portrait and an open letter on a velvet armchair, candlelight",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وكانت الكونتيسة قد مُهِّد لها"
+   }
+  ],
+  "1": [
+   {
+    "title": "معسكر الحرس",
+    "kind": "field",
+    "mood": "حماسة",
+    "description": "خيام عسكرية مرتّبة في سهل مورافيا، وخيل مربوطة، ودخان نيران الطبخ.",
+    "prompt": "Orderly military camp of the Russian guard on a Moravian plain, 1805, tethered horses, smoke from cooking fires",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "رقعة الشطرنج",
+    "kind": "room",
+    "mood": "مواجهة",
+    "description": "رقعة شطرنج على مائدة مستديرة في غرفة ضبّاط نظيفة، وغليون إلى جانبها.",
+    "prompt": "Chessboard on a round table in a tidy officers' billet, a pipe beside it, 1805",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وفي هذه اللحظة فُتح الباب"
+   }
+  ],
+  "2": [
+   {
+    "title": "استعراض أولموتس",
+    "kind": "field",
+    "mood": "مهابة",
+    "description": "صفوف جيش هائلة في ساحة واسعة أمام قلعة، ورايات ترفرف.",
+    "prompt": "Vast lines of Russian and Austrian troops on a wide field before a fortress, banners flying, 1805 review",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قصر أولموتس",
+    "kind": "palace",
+    "mood": "طموح",
+    "description": "ممرّ قصر مضاء بالشموع، وأبواب عالية مذهّبة.",
+    "prompt": "Candlelit corridor of a palace in Olmütz with tall gilded doors, 1805",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "مقرّ القيادة",
+    "kind": "palace",
+    "mood": "حماسة",
+    "description": "قاعة فيها خرائط منشورة على مائدة طويلة.",
+    "prompt": "Hall with military maps spread over a long table, candles, 1805 headquarters",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وكان المساء قد تأخّر"
+   }
+  ],
+  "4": [
+   {
+    "title": "فجر فيشاو",
+    "kind": "dawn",
+    "mood": "ترقّب",
+    "description": "طريق ريفيّ عند الفجر بعد صقيع، وفرسان في الأفق.",
+    "prompt": "Country road at dawn after a hard frost, cavalry on the horizon, Moravia 1805",
+    "moods": [
+     "solitude"
+    ]
+   },
+   {
+    "title": "نيران المعسكر",
+    "kind": "night",
+    "mood": "ولاء",
+    "description": "نيران معسكر في الليل وجنود الفرسان حولها.",
+    "prompt": "Bivouac fires at night with hussars gathered around, 1805",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "ونزلت جيوش الطليعة أمام فيشاو"
+   }
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "وادي الأفاعي",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "وادٍ صخريّ مظلم تتلوّى فيه أفاعٍ بين الحجارة.",
+    "prompt": "A dark rocky ravine with serpents coiling among the stones, gloomy, no people",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الدخان والتحوّل",
+    "kind": "cave",
+    "mood": "ذهول",
+    "description": "دخان كثيف يلتفّ في خندق صخريّ مظلم.",
+    "prompt": "Thick swirling smoke in a dark rocky trench, eerie light",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "فليسكت لوكانوس"
+   }
+  ],
+  "1": [
+   {
+    "title": "يراعات الوادي",
+    "kind": "night",
+    "mood": "تأمّل",
+    "description": "وادٍ في ليلة صيفية تتلألأ فيه ألسنة لهب صغيرة كاليراعات.",
+    "prompt": "A valley on a summer night glittering with countless small flames like fireflies, seen from a hill",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "أعمدة هرقل",
+    "kind": "sea",
+    "mood": "شوق",
+    "description": "مضيق بحريّ عند الغروب وسفينة شراعية واحدة تعبر نحو المحيط.",
+    "prompt": "A single sailing ship passing through a narrow strait at sunset toward the open ocean",
+    "moods": [
+     "patience"
+    ],
+    "anchor": "وكنت أنا ورفاقي شيوخاً"
+   }
+  ],
+  "2": [
+   {
+    "title": "الشعلة المتكلّمة",
+    "kind": "cave",
+    "mood": "حزن",
+    "description": "لسان لهب طويل يتمايل في خندق مظلم.",
+    "prompt": "A tall tongue of flame swaying in a dark ditch, gloomy",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "المشورة الماكرة",
+    "kind": "ruins",
+    "mood": "ندم",
+    "description": "أسوار حصن على تلّ في الغسق.",
+    "prompt": "Walls of a medieval Italian hill fortress at dusk, no people",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فلمّا رأيتني بلغت"
+   }
+  ],
+  "3": [
+   {
+    "title": "الخندق التاسع",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "خندق صخريّ مظلم يمتدّ تحت جسر حجريّ.",
+    "prompt": "A dark rocky trench stretching beneath a stone bridge, gloomy, no people",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "المصباح",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "ضوء خافت يتأرجح تحت قوس جسر حجريّ في الظلام.",
+    "prompt": "A faint swinging light beneath a stone bridge arch in darkness",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "لقد رأيت حقّاً"
+   }
+  ]
+ }
+}

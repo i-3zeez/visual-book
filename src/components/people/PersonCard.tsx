@@ -15,6 +15,7 @@ export interface PersonCardData {
   country: string;
   portrait?: string;
   imagined?: boolean;
+  focus?: string;
   born?: number;
 }
 
@@ -24,13 +25,13 @@ export function monogram(name: string) {
   return w.charAt(0);
 }
 
-export function PersonPortrait({ name, src, size = "md", imagined }: { name: string; src?: string; size?: "md" | "lg"; imagined?: boolean }) {
+export function PersonPortrait({ name, src, size = "md", imagined, focus }: { name: string; src?: string; size?: "md" | "lg"; imagined?: boolean; focus?: string }) {
   const label = imagined ? `صورة تخيّلية لـ${name}` : `صورة ${name}`;
   return (
     <span className={`pp-portrait pp-portrait-${size}`} aria-hidden={!src} title={src && imagined ? "صورة تخيّلية" : undefined}>
       {src ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt={label} loading="lazy" decoding="async" />
+        <img src={src} alt={label} loading="lazy" decoding="async" style={focus ? { objectPosition: focus } : undefined} />
       ) : (
         <span className="pp-mono">{monogram(name)}</span>
       )}
@@ -41,7 +42,7 @@ export function PersonPortrait({ name, src, size = "md", imagined }: { name: str
 export function PersonCard({ p }: { p: PersonCardData }) {
   return (
     <Link href={personHref(p.slug)} className="pp-card" data-field={p.fields[0]}>
-      <PersonPortrait name={p.name} src={p.portrait} imagined={p.imagined} />
+      <PersonPortrait name={p.name} src={p.portrait} imagined={p.imagined} focus={p.focus} />
       <span className="pp-card-text">
         <span className="pp-card-name">{p.name}<Flag code={p.country} /></span>
         {p.epithet && <span className="pp-card-epithet">{p.epithet}</span>}

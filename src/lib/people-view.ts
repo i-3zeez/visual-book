@@ -22,6 +22,7 @@ export function toCard(p: Person): PersonCardData {
     country: p.country,
     portrait: portraitUrl(p, 320),
     imagined: p.portrait?.imagined,
+    focus: p.portrait?.focus,
     born: p.born?.year ?? p.died?.year,
   };
 }

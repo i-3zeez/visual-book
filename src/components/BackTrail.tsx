@@ -75,13 +75,14 @@ export function BackTrail() {
     return () => { document.removeEventListener("click", save, true); window.removeEventListener("pagehide", save); };
   }, []);
 
-  // ضع المستطيل في أعلى المحتوى الرئيسي للصفحة
+  // ضع المستطيل أعلى المحتوى الرئيسي للصفحة
   useEffect(() => {
     const main = document.querySelector("main");
     if (!main) { setSlot(null); return; }
+    // خارج <main> وقبله مباشرة: بعض الصفحات تجعل main شبكة أعمدة (مثل «عن مَرقوم»)، فلا يُضاف إليها عنصر
     const el = document.createElement("div");
-    el.className = "back-trail-slot";
-    main.prepend(el);
+    el.className = "back-trail-slot container";
+    main.before(el);
     setSlot(el);
     return () => { el.remove(); };
   }, [pathname]);

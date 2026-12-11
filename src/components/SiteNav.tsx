@@ -8,7 +8,7 @@ import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, SCIENCE_LINKS, type ExploreLink
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
-/** رفوف تُعرض داخل قوائم مجمّعة: «النثر» (الشعر والخواطر) و«الفن» (الموسيقى واللوحات) */
+/** رفوف تُعرض داخل قوائم مجمّعة: «الأدب» (الشعر والخواطر) و«الفن» (الموسيقى واللوحات) */
 const GROUPED = new Set(["poetry", "reflections", "art"]);
 
 /** يغلق القائمة عند الضغط خارجها أو بزرّ Esc */
@@ -52,7 +52,7 @@ export function SiteNav() {
     ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: "أعلام الموسيقى ومقطوعاتهم" })),
     { href: "/shelves/art", name: "اللوحات الفنية", description: "لوحات فنية عالمية · من لوحات أعضاء مَرقوم" },
   ];
-  /** «النثر»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
+  /** «الأدب»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
   const proseLinks: ExploreLink[] = [
     { href: "/shelves/poetry", name: "الشعر", description: "الشعر العربي · شعر الحَداثة · من أشعار أعضاء مَرقوم" },
     { href: "/shelves/reflections", name: "الخواطر", description: "خواطر الأدباء · من أقلام أعضاء مَرقوم" },
@@ -143,7 +143,7 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
-        {menu("prose", "النثر", proseLinks, active("poetry") || active("reflections"))}
+        {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
         {menu("arts", "الفن", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
@@ -191,7 +191,7 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
-            {sheetMenu("prose", "النثر", proseLinks)}
+            {sheetMenu("prose", "الأدب", proseLinks)}
             {sheetMenu("arts", "الفن", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}

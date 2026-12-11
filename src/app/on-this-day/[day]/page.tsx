@@ -6,6 +6,8 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { DayPicker, TodayBadge, YearsAgo } from "@/components/OnThisDay";
 import { getDay } from "@/lib/on-this-day";
+import { getPersonLinker, type PersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import {
   type DayItem,
   ALL_DAY_KEYS,
@@ -43,7 +45,9 @@ function Name({ it }: { it: DayItem }) {
   return <>{it.person.href ? <Link href={it.person.href} className="otd-name">{it.person.name}</Link> : <span className="otd-name">{it.person.name}</span>}<Flag code={it.person.country} /></>;
 }
 
-function Item({ it }: { it: DayItem }) {
+function Item({ it, linker }: { it: DayItem; linker: PersonLinker | null }) {
+  const self = it.person?.href?.match(/^\/people\/([^/#?]+)/)?.[1];
+  const T = (t: string) => linkPeople(t, { linker, self });
   const life = it.type === "birth" || it.type === "death";
   return (
     <li className="otd-item" data-field={it.field}>
@@ -58,12 +62,12 @@ function Item({ it }: { it: DayItem }) {
               <Name it={it} />
               {it.person?.role && <span className="otd-role">{it.person.role}</span>}
             </div>
-            {it.text && <p>{it.text}</p>}
+            {it.text && <p>{T(it.text)}</p>}
             <DayWorks works={it.works} />
           </>
         ) : (
           <>
-            <p className="otd-event-text">{it.text} <DayWorks works={it.works} /></p>
+            <p className="otd-event-text">{it.text && T(it.text)} <DayWorks works={it.works} /></p>
             {it.person?.href && <Link href={it.person.href} className="otd-more-link">سيرة {it.person.name}</Link>}
           </>
         )}
@@ -78,6 +82,7 @@ export default async function OnThisDayPage({ params }: Props) {
   const items = getDay(day);
   const featured = pickHighlights(items.filter((x) => x.type !== "birth" && x.type !== "death"), 1)[0];
   const prev = shiftDay(day, -1);
+  const linker = await getPersonLinker();
   const next = shiftDay(day, 1);
 
   return (
@@ -110,7 +115,7 @@ export default async function OnThisDayPage({ params }: Props) {
           return (
             <section key={type} className="otd-section" aria-label={title}>
               <h2 className="shelf-title"><span aria-hidden>{icon}</span> {title}</h2>
-              <ul className="otd-list">{list.map((it, i) => <Item key={i} it={it} />)}</ul>
+              <ul className="otd-list">{list.map((it, i) => <Item key={i} it={it} linker={linker} />)}</ul>
             </section>
           );
         })}

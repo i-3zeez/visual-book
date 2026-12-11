@@ -5,6 +5,8 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import "../people.css";
 
 export const metadata: Metadata = {
@@ -29,7 +31,7 @@ export default async function SciencePage() {
         <section className="pp-intro">
           <div className="eyebrow">المتحف الثقافي · مجلس العلوم</div>
           <h1>العلماء والمخترعون</h1>
-          <p>من الخوارزمي وابن الهيثم إلى نيوتن وكوري وأينشتاين: سير من غيّروا فهمنا للعالم وأدواتنا فيه. لكلٍّ منهم رحلاته على الخريطة، وصلاته بمن سبقه ومن جاء بعده.</p>
+          <p>{linkPeople("من الخوارزمي وابن الهيثم إلى نيوتن وكوري وأينشتاين: سير من غيّروا فهمنا للعالم وأدواتنا فيه. لكلٍّ منهم رحلاته على الخريطة، وصلاته بمن سبقه ومن جاء بعده.", { linker: await getPersonLinker() })}</p>
           <div className="pp-intro-links">
             <Link href="/network" className="btn btn-primary">شبكة التأثير</Link>
             <Link href="/map" className="btn">الخريطة الثقافية</Link>

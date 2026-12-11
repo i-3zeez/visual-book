@@ -6,6 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagFigure, MagazineBody } from "@/components/MagazineBody";
 import { articleHref, getArticle, getIssue, getIssueArticles, getIssues, issueHref, linkedPeople, magImageUrl, readingMinutes } from "@/lib/magazine";
 import { arabicNumber, formatDuration } from "@/lib/text";
+import { getPersonLinker } from "@/lib/person-links";
 import "@/app/art.css";
 import "@/app/magazine.css";
 
@@ -65,7 +66,7 @@ export default async function ArticlePage({ params }: Props) {
 
         <div className="mag-layout">
           <article>
-            <MagazineBody body={a.body} />
+            <MagazineBody body={a.body} linker={await getPersonLinker()} />
           </article>
           {(!!a.facts?.length || !!a.related?.length || !!people.length) && (
             <aside className="mag-aside">

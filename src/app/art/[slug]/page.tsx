@@ -5,6 +5,8 @@ import { artImageUrl, commonsPage, getAllArtworks, getArtSlugs, getArtwork } fro
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ArtImage } from "@/components/Art";
 import { ArtZoom } from "@/components/ArtZoom";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -29,6 +31,9 @@ export default async function ArtworkPage({ params }: Props) {
   const { slug } = await params;
   const art = await getArtwork(slug);
   if (!art) notFound();
+  const linker = await getPersonLinker();
+  const L = () => ({ linker, seen: new Set<string>() });
+  const lAbout = L(), lStory = L(), lDetails = L();
   const all = await getAllArtworks();
   const i = all.findIndex((a) => a.slug === slug);
   const prev = all[i - 1];
@@ -52,8 +57,8 @@ export default async function ArtworkPage({ params }: Props) {
         <header className="art-title">
           <h1>{art.title}</h1>
           {art.originalTitle && <div className="original">{art.originalTitle}</div>}
-          <div className="by">{art.artist.name} · {art.date}</div>
-          <p className="lead">{art.summary}</p>
+          <div className="by">{art.artist.person ? <Link href={`/people/${art.artist.person}`} className="person-link">{art.artist.name}</Link> : art.artist.name} · {art.date}</div>
+          <p className="lead">{linkPeople(art.summary, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </header>
 
@@ -71,12 +76,12 @@ export default async function ArtworkPage({ params }: Props) {
           <div>
             <section className="section" id="about">
               <h2>اللوحة</h2>
-              <div className="prose">{art.description.map((p, k) => <p key={k}>{p}</p>)}</div>
+              <div className="prose">{art.description.map((p, k) => <p key={k}>{linkPeople(p, lAbout)}</p>)}</div>
             </section>
             {!!art.context?.length && (
               <section className="section" id="story">
                 <h2>قصتها وتاريخها</h2>
-                <div className="prose">{art.context.map((p, k) => <p key={k}>{p}</p>)}</div>
+                <div className="prose">{art.context.map((p, k) => <p key={k}>{linkPeople(p, lStory)}</p>)}</div>
               </section>
             )}
             {!!art.details?.length && (
@@ -84,7 +89,7 @@ export default async function ArtworkPage({ params }: Props) {
                 <h2>تأمّل في التفاصيل</h2>
                 <div className="art-details">
                   {art.details.map((d) => (
-                    <div key={d.title} className="cast-item"><strong>{d.title}</strong><p>{d.text}</p></div>
+                    <div key={d.title} className="cast-item"><strong>{d.title}</strong><p>{linkPeople(d.text, lDetails)}</p></div>
                   ))}
                 </div>
               </section>
@@ -92,7 +97,7 @@ export default async function ArtworkPage({ params }: Props) {
             {art.artistNote && (
               <section className="section" id="artist">
                 <h2>عن الرسّام</h2>
-                <div className="prose"><p>{art.artistNote}</p></div>
+                <div className="prose"><p>{linkPeople(art.artistNote, { linker, self: art.artist.person })}</p></div>
                 {art.artist.person && <p><Link href={`/people/${art.artist.person}`} className="btn">{art.artist.gender === "female" ? "سيرتها" : "سيرته"} في موسوعة الأعلام ←</Link></p>}
               </section>
             )}

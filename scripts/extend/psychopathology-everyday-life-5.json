@@ -1,0 +1,102 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "صندوق البريد",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "صندوق بريد قديم على رصيف شارع فيينيّ.",
+    "prompt": "An old mailbox on a Viennese street sidewalk",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الموعد الفائت",
+    "kind": "city",
+    "mood": "حزن",
+    "description": "ساعة شارع قديمة في ميدان خالٍ عند المساء.",
+    "prompt": "An old street clock in an empty square at evening",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وفي حالين من أحوال الحياة"
+   },
+   {
+    "title": "الأزرار اللامعة",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "معطف عسكريّ قديم بأزرار نحاسية معلّق على مشجب.",
+    "prompt": "An old military coat with brass buttons hanging on a rack",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وكذلك يُهمل في الخدمة العسكرية"
+   }
+  ],
+  "1": [
+   {
+    "title": "برقية التهنئة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "استمارة برقية قديمة وقلم على مكتب خشبيّ.",
+    "prompt": "An old telegram form and a pen on a wooden desk",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "ورقة المريض",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "ورقة صغيرة مطوية مكتوبة بخطّ اليد على مكتب طبيب.",
+    "prompt": "A small folded handwritten note on a doctor's desk",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وفي حالات أخرى تكون"
+   },
+   {
+    "title": "الكتب المستعارة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "كومة كتب قديمة مربوطة بخيط على رفّ.",
+    "prompt": "A stack of old books tied with string on a shelf",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وأمسّ فوق ذلك"
+   }
+  ],
+  "2": [
+   {
+    "title": "ورق النشّاف",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "أوراق نشّاف وريشة ومحبرة على مكتب.",
+    "prompt": "Blotting paper, a quill and an inkwell on a desk",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "تجربة الطباعة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "أوراق تجربة طباعة مربوطة بشريط على مكتب ليلاً.",
+    "prompt": "Printer's proof sheets tied with a paper band on a desk at night",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وتجتمع الإرادة المضادّة"
+   }
+  ]
+ }
+}

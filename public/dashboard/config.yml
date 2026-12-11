@@ -85,9 +85,9 @@ collections:
         required: false
         options:
           - { label: "كتب التاريخ والسِيَر", value: history }
-          - { label: "كتب الفلسفة والفِكر", value: philosophy }
-          - { label: "كتب الروايات والمسرح", value: novels }
-          - { label: "كتب الأدب والحكمة", value: adab }
+          - { label: "كتب الفَلسفة والفِكِر", value: philosophy }
+          - { label: "كتب الروايات والمَسرَح", value: novels }
+          - { label: "كتب الأدب والحِكمَة", value: adab }
       - name: shelf
         label: الرف
         widget: select

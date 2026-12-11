@@ -10,6 +10,9 @@ import { useSyncExternalStore } from "react";
  *   نقرة أو لمسة أو ضغطة مفتاح أو تمرير.
  * - تخفت الموسيقى وتتوقف حين يبدأ أي إلقاء صوتي في القارئ، وتعود حين يتوقف.
  * - اختيار الكتم يُحفظ على الجهاز.
+ * - إن حمّل المتصفح الصفحة التالية تحميلاً كاملاً عند التنقّل داخل الموقع (يحدث أحياناً على
+ *   الاستضافة)، تُكمل الموسيقى من حيث وقفت بدل أن تبدأ من أولها. أما تحديث الصفحة أو فتحها
+ *   من جديد فيبدأ المقطوعة من أولها.
  */
 
 import settings from "../../content/site/settings.json";
@@ -26,6 +29,56 @@ const FADE_MS = 700;
  * الموسيقى شبه صامتة في ثانيتها الأولى فتبدو متأخرة.
  */
 const FADE_IN_MS = 1200;
+/** موضع المقطوعة عند مغادرة الصفحة، لتكمل منه الصفحة التالية داخل الموقع (لا يبقى بعد إغلاق التبويب) */
+const POS_KEY = "vb:music-pos";
+/** أقصى مدة بين مغادرة صفحة وفتح التالية ليُعدّ ذلك تنقّلاً متواصلاً */
+const RESUME_WINDOW_MS = 20000;
+/** ظهور قصير عند الإكمال من موضع سابق، فلا يُحسّ بانقطاع */
+const RESUME_FADE_MS = 350;
+let resumeFrom: number | null = null;
+
+/** هل فُتحت هذه الصفحة بالتنقّل من صفحة أخرى في الموقع نفسه (لا بالتحديث ولا من رابط خارجي)؟ */
+function cameFromInsideSite() {
+  try {
+    const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    if (nav && nav.type === "reload") return false;
+    return !!document.referrer && new URL(document.referrer).origin === location.origin;
+  } catch { return false; }
+}
+
+function readResumePosition(): number | null {
+  try {
+    const raw = sessionStorage.getItem(POS_KEY);
+    sessionStorage.removeItem(POS_KEY);
+    if (!raw || !cameFromInsideSite()) return null;
+    const { t, at } = JSON.parse(raw) as { t: number; at: number };
+    const gap = Date.now() - at;
+    if (!(t >= 0) || !(gap >= 0) || gap > RESUME_WINDOW_MS) return null;
+    return t;
+  } catch { return null; }
+}
+
+function saveResumePosition() {
+  try {
+    if (audio && !audio.paused && shouldPlay()) {
+      sessionStorage.setItem(POS_KEY, JSON.stringify({ t: audio.currentTime, at: Date.now() }));
+    } else {
+      sessionStorage.removeItem(POS_KEY);
+    }
+  } catch { /* وضع خاص */ }
+}
+
+/** يضع المقطوعة على الموضع المحفوظ (مع مراعاة التكرار) حين تُعرف مدّتها */
+function seekToResume(a: HTMLAudioElement) {
+  if (resumeFrom === null) return;
+  const apply = () => {
+    if (resumeFrom === null) return;
+    const d = a.duration;
+    try { a.currentTime = Number.isFinite(d) && d > 0 ? resumeFrom % d : resumeFrom; } catch { /* */ }
+  };
+  if (a.readyState >= 1) apply();
+  else a.addEventListener("loadedmetadata", apply, { once: true });
+}
 
 interface MusicState {
   muted: boolean;
@@ -75,9 +128,11 @@ async function tryPlay(): Promise<boolean> {
   if (!audio || !shouldPlay()) return true;
   if (!audio.paused) { fadeTo(MUSIC_VOLUME); return true; }
   audio.volume = 0;
+  const resuming = resumeFrom !== null;
   try {
     await audio.play();
-    fadeTo(MUSIC_VOLUME, undefined, FADE_IN_MS, Math.sqrt);
+    resumeFrom = null;
+    fadeTo(MUSIC_VOLUME, undefined, resuming ? RESUME_FADE_MS : FADE_IN_MS, Math.sqrt);
     return true;
   } catch {
     return false;
@@ -131,10 +186,15 @@ export function startMusic() {
   audio.dataset.role = "background-music";
   audio.addEventListener("play", () => set({ playing: true }));
   audio.addEventListener("pause", () => set({ playing: false }));
+  resumeFrom = readResumePosition();
+  seekToResume(audio);
 
   // خفوت عند مغادرة الموقع أو إغلاق الصفحة، بقدر ما يسمح به المتصفح
   // (أغلب المتصفحات تقطع الصوت فوراً عند الإغلاق، فلا يُسمع إلا جزء منه)
-  const fadeOutOnLeave = () => { if (audio && !audio.paused) fadeTo(0, undefined, 400); };
+  const fadeOutOnLeave = () => {
+    saveResumePosition();
+    if (audio && !audio.paused) fadeTo(0, undefined, 400);
+  };
   window.addEventListener("beforeunload", fadeOutOnLeave);
   window.addEventListener("pagehide", fadeOutOnLeave);
   // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي

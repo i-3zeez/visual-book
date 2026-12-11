@@ -29,6 +29,11 @@
     }
   },
   "summary": "وزير ركن الدولة البويهي وإمام الكتّاب، قيل فيه: بُدئت الكتابة بعبد الحميد وخُتمت بابن العميد.",
+  "portrait": {
+    "src": "/portraits/ibn-al-amid.svg",
+    "alt": "رسم تخيّلي لـابن العميد",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "نشأ في بيت كتابة، فقد كان أبوه كاتباً في الدواوين، وتثقّف بالأدب والفلسفة والهندسة."
@@ -81,7 +86,15 @@
     }
   ],
   "relations": [
-    {"to": "sahib-ibn-abbad", "type": "taught", "note": "صحب الصاحب بن عبّاد ابنَ العميد شاباً وتعلّم منه الكتابة، فلُقّب «الصاحب».", "source": {"name": "Wikipedia — Al-Sahib ibn 'Abbad", "url": "https://en.wikipedia.org/wiki/Al-Sahib_ibn_'Abbad"}},
+    {
+      "to": "sahib-ibn-abbad",
+      "type": "taught",
+      "note": "صحب الصاحب بن عبّاد ابنَ العميد شاباً وتعلّم منه الكتابة، فلُقّب «الصاحب».",
+      "source": {
+        "name": "Wikipedia — Al-Sahib ibn 'Abbad",
+        "url": "https://en.wikipedia.org/wiki/Al-Sahib_ibn_'Abbad"
+      }
+    },
     {
       "to": "al-mutanabbi",
       "type": "patron",

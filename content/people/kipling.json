@@ -38,6 +38,10 @@
     }
   },
   "summary": "كاتب وشاعر إنجليزي وُلد في الهند، صاحب «كتاب الأدغال» وقصيدة «إذا»، ونال نوبل للآداب 1907.",
+  "portrait": {
+    "commons": "Rudyard Kipling (portrait).jpg",
+    "alt": "صورة روديارد كبلنغ"
+  },
   "bio": {
     "early": [
       "وُلد في بومباي لأب فنان، وأُرسل في السادسة إلى إنجلترا فقضى طفولة قاسية."
@@ -83,7 +87,15 @@
     }
   ],
   "relations": [
-    {"to": "jack-london", "type": "influenced", "note": "أعجب جاك لندن بكبلنغ وعدّه أستاذه في القصة.", "source": {"name": "Wikipedia — Jack London", "url": "https://en.wikipedia.org/wiki/Jack_London"}}
+    {
+      "to": "jack-london",
+      "type": "influenced",
+      "note": "أعجب جاك لندن بكبلنغ وعدّه أستاذه في القصة.",
+      "source": {
+        "name": "Wikipedia — Jack London",
+        "url": "https://en.wikipedia.org/wiki/Jack_London"
+      }
+    }
   ],
   "journeys": [
     {

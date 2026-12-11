@@ -38,6 +38,10 @@
     }
   },
   "summary": "شاعر القطرين ورائد التجديد في الشعر العربي الحديث، ومترجم شكسبير.",
+  "portrait": {
+    "commons": "Motran.jpg",
+    "alt": "صورة خليل مطران"
+  },
   "bio": {
     "early": [
       "وُلد في بعلبك، ودرس في المدرسة البطريركية ببيروت على الشيخ إبراهيم اليازجي."
@@ -66,8 +70,22 @@
       "title": "عطيل",
       "kind": "ترجمة مسرحية"
     },
-    { "title": "مكبث", "kind": "ترجمة مسرحية", "ref": { "type": "book", "slug": "macbeth-mutran" } },
-    { "title": "السيد", "kind": "ترجمة مسرحية", "ref": { "type": "book", "slug": "al-sid-mutran" } }
+    {
+      "title": "مكبث",
+      "kind": "ترجمة مسرحية",
+      "ref": {
+        "type": "book",
+        "slug": "macbeth-mutran"
+      }
+    },
+    {
+      "title": "السيد",
+      "kind": "ترجمة مسرحية",
+      "ref": {
+        "type": "book",
+        "slug": "al-sid-mutran"
+      }
+    }
   ],
   "journeys": [
     {

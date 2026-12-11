@@ -37,6 +37,11 @@
     }
   },
   "summary": "مؤسّس مجلة «الرسالة» أعرق المجلات الأدبية العربية، ومترجم «آلام فرتر» لغوته.",
+  "portrait": {
+    "src": "/portraits/al-zayyat.svg",
+    "alt": "رسم تخيّلي لـأحمد حسن الزيات",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في كفر دميرة بالدقهلية، ودرس في الأزهر ثم في الجامعة المصرية."
@@ -99,7 +104,15 @@
     }
   ],
   "relations": [
-    {"to": "lamartine", "type": "translated", "note": "ترجم الزيات رواية لامارتين «رفائيل» إلى العربية.", "source": {"name": "Wikipedia — Ahmad Hasan al-Zayyat", "url": "https://en.wikipedia.org/wiki/Ahmad_Hasan_al-Zayyat"}},
+    {
+      "to": "lamartine",
+      "type": "translated",
+      "note": "ترجم الزيات رواية لامارتين «رفائيل» إلى العربية.",
+      "source": {
+        "name": "Wikipedia — Ahmad Hasan al-Zayyat",
+        "url": "https://en.wikipedia.org/wiki/Ahmad_Hasan_al-Zayyat"
+      }
+    },
     {
       "to": "goethe",
       "type": "translated",

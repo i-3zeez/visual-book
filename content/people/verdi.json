@@ -39,7 +39,10 @@
     }
   },
   "summary": "أعظم مؤلّفي الأوبرا الإيطالية، وكتب «عايدة» لافتتاح عصر الأوبرا في القاهرة.",
-  "portrait": {"commons": "Giuseppe Verdi by Giovanni Boldini.jpg", "alt": "فيردي بريشة جيوفاني بولديني"},
+  "portrait": {
+    "commons": "Giuseppe Verdi by Giovanni Boldini.jpg",
+    "alt": "فيردي بريشة جيوفاني بولديني"
+  },
   "bio": {
     "early": [
       "وُلد في قرية رونكولي لأب صاحب حانة صغيرة، وتعلّم الأرغن في كنيسة القرية، ورفضه معهد ميلانو فدرس فيها على معلّم خاص."
@@ -61,32 +64,67 @@
     {
       "title": "نابوكو",
       "year": 1842,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "ICBSA Verdi - Nabucco, Va pensiero.ogg",
+        "performer": "المعهد المركزي للتراث الصوتي، إيطاليا",
+        "license": "ملكية عامة",
+        "part": "جوقة «اذهبي يا أفكاري»"
+      }
     },
     {
       "title": "ريغوليتو",
       "year": 1851,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "La Donna E Mobile Rigoletto.ogg",
+        "performer": "إنريكو كاروزو",
+        "license": "ملكية عامة",
+        "part": "«المرأة متقلّبة»"
+      }
     },
     {
       "title": "لا ترافياتا",
       "year": 1853,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "ICBSA Verdi - La traviata, Preludio parte 1.ogg",
+        "performer": "المعهد المركزي للتراث الصوتي، إيطاليا",
+        "license": "ملكية عامة",
+        "part": "المقدّمة"
+      }
     },
     {
       "title": "عايدة",
       "year": 1871,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Triumphal March from Aida.ogg",
+        "license": "ترخيص حرّ",
+        "part": "المارش الظافر"
+      }
     },
     {
       "title": "عطيل",
       "year": 1887,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Enrico Caruso, Titta Ruffo, Giuseppe Verdi, Sì, pel ciel marmoreo giuro! (Otello).ogg",
+        "performer": "إنريكو كاروزو وتيتّا روفو",
+        "license": "ملكية عامة",
+        "part": "ثنائي الفصل الثاني"
+      }
     },
     {
       "title": "فالستاف",
       "year": 1893,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "ICBSA Verdi - Falstaff, Sul fil d'un soffio etesio.ogg",
+        "performer": "المعهد المركزي للتراث الصوتي، إيطاليا",
+        "license": "ملكية عامة",
+        "part": "«على خيط نسمة» من الفصل الثالث"
+      }
     }
   ],
   "journeys": [

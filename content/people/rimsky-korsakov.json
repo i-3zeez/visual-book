@@ -37,7 +37,10 @@
     }
   },
   "summary": "سيّد الأوركسترا الروسية، كتب «شهرزاد» مستوحاة من «ألف ليلة وليلة» وسمفونية «عنتر».",
-  "portrait": {"commons": "Nikolai A. Rimsky-Korsakov.jpg", "alt": "ريمسكي كورساكوف"},
+  "portrait": {
+    "commons": "Nikolai A. Rimsky-Korsakov.jpg",
+    "alt": "ريمسكي كورساكوف"
+  },
   "bio": {
     "early": [
       "وُلد في تيخفين لأسرة نبيلة ذات تقاليد بحرية، فدخل مدرسة البحرية في سانت بطرسبرغ، وكان يتعلّم الموسيقى هاوياً."
@@ -70,19 +73,53 @@
       "title": "شهرزاد",
       "year": 1888,
       "kind": "متتالية سمفونية",
-      "note": "مستوحاة من «ألف ليلة وليلة»"
+      "note": "مستوحاة من «ألف ليلة وليلة»",
+      "audio": {
+        "commons": "Rimsky-Korsakov. Scheherazade, Symphonic Suite, Op. 35 - 04 Festival At Baghdad The Sea.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الرابعة (عيد بغداد)"
+      }
     },
     {
       "title": "حكاية القيصر سلطان",
       "year": 1900,
       "kind": "أوبرا",
-      "note": "منها «طيران النحلة»"
+      "note": "منها «طيران النحلة»",
+      "audio": {
+        "commons": "Rimsky-Korsakov - flight of the bumblebee.oga",
+        "license": "ترخيص حرّ",
+        "part": "«طيران النحلة»"
+      }
     }
   ],
   "relations": [
-    {"to": "respighi", "type": "taught", "note": "درس ريسبيغي التوزيع على ريمسكي-كورساكوف في سانت بطرسبرغ (1900–1901).", "source": {"name": "Wikipedia — Ottorino Respighi", "url": "https://en.wikipedia.org/wiki/Ottorino_Respighi"}},
-    {"to": "prokofiev", "type": "taught", "note": "حضر بروكوفييف صفّ ريمسكي-كورساكوف في التوزيع الأوركسترالي بمعهد سانت بطرسبرغ.", "source": {"name": "Wikipedia — Sergei Prokofiev", "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev"}},
-    {"to": "stravinsky", "type": "taught", "note": "تتلمذ سترافينسكي على ريمسكي-كورساكوف دروساً خاصة بين 1902 و1908.", "source": {"name": "Wikipedia — Igor Stravinsky", "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"}}
+    {
+      "to": "respighi",
+      "type": "taught",
+      "note": "درس ريسبيغي التوزيع على ريمسكي-كورساكوف في سانت بطرسبرغ (1900–1901).",
+      "source": {
+        "name": "Wikipedia — Ottorino Respighi",
+        "url": "https://en.wikipedia.org/wiki/Ottorino_Respighi"
+      }
+    },
+    {
+      "to": "prokofiev",
+      "type": "taught",
+      "note": "حضر بروكوفييف صفّ ريمسكي-كورساكوف في التوزيع الأوركسترالي بمعهد سانت بطرسبرغ.",
+      "source": {
+        "name": "Wikipedia — Sergei Prokofiev",
+        "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev"
+      }
+    },
+    {
+      "to": "stravinsky",
+      "type": "taught",
+      "note": "تتلمذ سترافينسكي على ريمسكي-كورساكوف دروساً خاصة بين 1902 و1908.",
+      "source": {
+        "name": "Wikipedia — Igor Stravinsky",
+        "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky"
+      }
+    }
   ],
   "journeys": [
     {

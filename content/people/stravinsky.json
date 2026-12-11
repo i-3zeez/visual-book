@@ -38,7 +38,10 @@
     }
   },
   "summary": "مؤلّف «طقوس الربيع» الذي أحدث عرضها الأول شغباً في باريس، وغيّر الإيقاع في موسيقى القرن العشرين.",
-  "portrait": {"commons": "Igor Stravinsky LOC 32392u.jpg", "alt": "سترافينسكي"},
+  "portrait": {
+    "commons": "Igor Stravinsky LOC 32392u.jpg",
+    "alt": "سترافينسكي"
+  },
   "bio": {
     "early": [
       "وُلد قرب سانت بطرسبرغ لأب مغنٍّ في الأوبرا الإمبراطورية، ودرس القانون، ثم تتلمذ على ريمسكي-كورساكوف."
@@ -60,7 +63,12 @@
     {
       "title": "طائر النار",
       "year": 1910,
-      "kind": "باليه"
+      "kind": "باليه",
+      "audio": {
+        "commons": "Infernal Dance from The Firebird by Stravinsky.ogg",
+        "license": "ترخيص حرّ",
+        "part": "«الرقصة الجهنّمية»"
+      }
     },
     {
       "title": "بتروشكا",

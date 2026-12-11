@@ -43,7 +43,10 @@
     }
   },
   "summary": "صاحب «السمفونية الخيالية» ورائد فنّ التوزيع الأوركسترالي الحديث.",
-  "portrait": {"commons": "Berlioz Petit BNF Gallica-crop.jpg", "alt": "برليوز"},
+  "portrait": {
+    "commons": "Berlioz Petit BNF Gallica-crop.jpg",
+    "alt": "برليوز"
+  },
   "bio": {
     "early": [
       "وُلد في لا كوت سانت أندريه لأب طبيب أراده طبيباً، فدرس الطب في باريس ثم تركه للموسيقى رغم أسرته."
@@ -65,7 +68,13 @@
     {
       "title": "السمفونية الخيالية",
       "year": 1830,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Hector Berlioz - Symphonie fantastique, op. 14 - 3. Scène aux champs (Igor Markevitch, Orchestre Lamoureux, 1962).flac",
+        "performer": "إيغور ماركيفيتش وأوركسترا لامورو (1962)",
+        "license": "ملكية عامة",
+        "part": "الحركة الثالثة «مشهد في الحقول»"
+      }
     },
     {
       "title": "هارولد في إيطاليا",

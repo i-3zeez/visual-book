@@ -40,7 +40,10 @@
     }
   },
   "summary": "أعظم قائد أوركسترا في عصره، كتب سمفونيات ضخمة قال إن «السمفونية يجب أن تكون كالعالم، تحتوي كل شيء».",
-  "portrait": {"commons": "Gustav-Mahler-Kohut.jpg", "alt": "غوستاف ماهلر"},
+  "portrait": {
+    "commons": "Gustav-Mahler-Kohut.jpg",
+    "alt": "غوستاف ماهلر"
+  },
   "bio": {
     "early": [
       "وُلد في قرية كاليشتي في بوهيميا لأسرة صاحب خمّارة، ونشأ في يهلافا، ودخل معهد فيينا في الخامسة عشرة."
@@ -62,18 +65,34 @@
     {
       "title": "السمفونية الأولى «العملاق»",
       "year": 1888,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Mahler Symphony1 Movement2 VPO.ogg",
+        "performer": "أوركسترا فيينا الفيلهارمونية",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الثانية"
+      }
     },
     {
       "title": "السمفونية الثانية «القيامة»",
       "year": 1894,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Mahler Symphony no. 2, II. Andante moderato.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الثانية"
+      }
     },
     {
       "title": "السمفونية الخامسة",
       "year": 1902,
       "kind": "سمفونية",
-      "note": "منها الأداجيتو الشهير"
+      "note": "منها الأداجيتو الشهير",
+      "audio": {
+        "commons": "Mahler Symphony No. 5, IV. Adagietto.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الرابعة (أداجيتّو)"
+      }
     },
     {
       "title": "أغنية الأرض",

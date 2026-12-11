@@ -36,7 +36,10 @@
     }
   },
   "summary": "سيّد الكمان في روما، ثبّت شكل الكونشرتو غروسو والسوناتا، وصارت أعماله نموذجاً لأوروبا كلها.",
-  "portrait": {"commons": "Arcangelo Corelli, portrait by Hugh Howard (1697) - 2.jpg", "alt": "أركانجلو كوريلي بريشة هيو هوارد (1697)"},
+  "portrait": {
+    "commons": "Arcangelo Corelli, portrait by Hugh Howard (1697) - 2.jpg",
+    "alt": "أركانجلو كوريلي بريشة هيو هوارد (1697)"
+  },
   "bio": {
     "early": [
       "وُلد في فوزينيانو لأسرة ميسورة، ودرس الكمان في بولونيا في صباه."
@@ -64,7 +67,13 @@
       "title": "الكونشرتو غروسو، المصنّف 6",
       "year": 1714,
       "kind": "كونشرتو",
-      "note": "نُشر بعد وفاته"
+      "note": "نُشر بعد وفاته",
+      "audio": {
+        "commons": "Corelli - Concerto Grosso Op. 6 No. 4 - 1. Adagio - Allegro.ogg",
+        "performer": "أوركسترا أدفنت للحجرة",
+        "license": "ترخيص حرّ",
+        "part": "الكونشرتو الرابع، الحركة الأولى"
+      }
     }
   ],
   "journeys": [

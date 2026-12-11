@@ -38,7 +38,10 @@
     }
   },
   "summary": "ابن القصّاب البوهيمي الذي أسمع العالم ألحان بلاده، وكتب «سمفونية العالم الجديد» في أمريكا.",
-  "portrait": {"commons": "Dvorak.jpg", "alt": "دفوراك"},
+  "portrait": {
+    "commons": "Dvorak.jpg",
+    "alt": "دفوراك"
+  },
   "bio": {
     "early": [
       "وُلد في نيلاهوزيفس قرب براغ لأب قصّاب وصاحب نُزُل، وتعلّم الكمان صغيراً، ثم درس الأرغن في براغ."
@@ -60,12 +63,23 @@
     {
       "title": "الرقصات السلافية",
       "year": 1878,
-      "kind": "أوركسترا"
+      "kind": "أوركسترا",
+      "audio": {
+        "commons": "Dvorak Slavonic Dance Op 72, No. 2.wav",
+        "license": "ترخيص حرّ",
+        "part": "الرقصة الثانية من المصنّف 72"
+      }
     },
     {
       "title": "السمفونية التاسعة «من العالم الجديد»",
       "year": 1893,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg",
+        "performer": "Musopen",
+        "license": "ملكية عامة",
+        "part": "الحركة الثانية (لارغو)"
+      }
     },
     {
       "title": "رباعي الوتريات «الأمريكي»",
@@ -75,12 +89,23 @@
     {
       "title": "كونشرتو التشيلو",
       "year": 1895,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Dvorak - Cello Concerto - 1. Allegro.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "روسالكا",
       "year": 1901,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "\"Song to the Moon\" from Dvořák's Rusalka - United States Navy Band.ogg",
+        "performer": "فرقة البحرية الأمريكية",
+        "license": "ملكية عامة",
+        "part": "«أغنية إلى القمر»"
+      }
     }
   ],
   "journeys": [
@@ -129,7 +154,15 @@
     }
   ],
   "relations": [
-    {"to": "elgar", "type": "influenced", "note": "عزف إلغار في الأوركسترا حين قاد دفوجاك أعماله في ورسستر سنة 1884 فتأثّر به كثيراً.", "source": {"name": "Wikipedia — Edward Elgar", "url": "https://en.wikipedia.org/wiki/Edward_Elgar"}},
+    {
+      "to": "elgar",
+      "type": "influenced",
+      "note": "عزف إلغار في الأوركسترا حين قاد دفوجاك أعماله في ورسستر سنة 1884 فتأثّر به كثيراً.",
+      "source": {
+        "name": "Wikipedia — Edward Elgar",
+        "url": "https://en.wikipedia.org/wiki/Edward_Elgar"
+      }
+    },
     {
       "to": "brahms",
       "type": "friend",

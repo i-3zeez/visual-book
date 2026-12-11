@@ -35,7 +35,10 @@
     }
   },
   "summary": "الصانع الدقيق للأوركسترا، صاحب «بوليرو» الذي صار أشهر مقطوعة فرنسية.",
-  "portrait": {"commons": "Maurice Ravel 1925.jpg", "alt": "رافيل سنة 1925"},
+  "portrait": {
+    "commons": "Maurice Ravel 1925.jpg",
+    "alt": "رافيل سنة 1925"
+  },
   "bio": {
     "early": [
       "وُلد في سيبور في إقليم الباسك لأمّ باسكية وأب مهندس سويسري، ونشأ في باريس ودرس في معهدها على غابرييل فوريه."
@@ -57,7 +60,12 @@
     {
       "title": "بافان لأميرة ميتة",
       "year": 1899,
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Maurice Ravel - Thérèse Dussaut - Pavane pour une infante défunte.ogg",
+        "performer": "تيريز دوسو (بيانو)",
+        "license": "ترخيص حرّ"
+      }
     },
     {
       "title": "دافنيس وكلوي",
@@ -67,7 +75,12 @@
     {
       "title": "بوليرو",
       "year": 1928,
-      "kind": "أوركسترا"
+      "kind": "أوركسترا",
+      "audio": {
+        "commons": "Bolero-Maurice Ravel-1930.ogg",
+        "performer": "تسجيل 1930",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "كونشرتو البيانو في صول",
@@ -95,7 +108,15 @@
     }
   ],
   "relations": [
-    {"to": "vaughan-williams", "type": "taught", "note": "درس فون ويليامز التوزيع على رافيل في باريس ثلاثة أشهر (1908).", "source": {"name": "Wikipedia — Ralph Vaughan Williams", "url": "https://en.wikipedia.org/wiki/Ralph_Vaughan_Williams"}},
+    {
+      "to": "vaughan-williams",
+      "type": "taught",
+      "note": "درس فون ويليامز التوزيع على رافيل في باريس ثلاثة أشهر (1908).",
+      "source": {
+        "name": "Wikipedia — Ralph Vaughan Williams",
+        "url": "https://en.wikipedia.org/wiki/Ralph_Vaughan_Williams"
+      }
+    },
     {
       "to": "debussy",
       "type": "rival",

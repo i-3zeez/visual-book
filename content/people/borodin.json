@@ -40,7 +40,10 @@
     }
   },
   "summary": "كيميائي بارع ألّف الموسيقى في أوقات فراغه، فكتب «الأمير إيغور» و«في سهوب آسيا الوسطى».",
-  "portrait": {"commons": "Borodin.jpg", "alt": "ألكسندر بورودين"},
+  "portrait": {
+    "commons": "Borodin.jpg",
+    "alt": "ألكسندر بورودين"
+  },
   "bio": {
     "early": [
       "وُلد في سانت بطرسبرغ، وتعلّم الموسيقى والكيمياء معاً منذ صغره، ودرس في الأكاديمية الطبية الجراحية."
@@ -68,12 +71,23 @@
     {
       "title": "في سهوب آسيا الوسطى",
       "year": 1880,
-      "kind": "لوحة سيمفونية"
+      "kind": "لوحة سيمفونية",
+      "audio": {
+        "commons": "Borodin - In the Steppes of Central Asia (Musopen Symphony).flac",
+        "performer": "Musopen",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "الرباعية الوترية الثانية",
       "year": 1881,
-      "kind": "موسيقى حجرة"
+      "kind": "موسيقى حجرة",
+      "audio": {
+        "commons": "Borodin - String Quartet No. 1 in A major - I. Moderato - Allegro (Musopen String Quartet).flac",
+        "performer": "رباعي Musopen",
+        "license": "ملكية عامة",
+        "part": "من الرباعية الأولى (الحركة الأولى)"
+      }
     }
   ],
   "journeys": [

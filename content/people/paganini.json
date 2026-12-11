@@ -41,7 +41,10 @@
     }
   },
   "summary": "أعظم عازفي الكمان في التاريخ، أذهلت براعته أوروبا حتى نُسجت حوله الأساطير.",
-  "portrait": {"commons": "NiccoloPaganini.jpeg", "alt": "باغانيني بريشة آنغر"},
+  "portrait": {
+    "commons": "NiccoloPaganini.jpeg",
+    "alt": "باغانيني بريشة آنغر"
+  },
   "bio": {
     "early": [
       "وُلد في جنوة لأب عامل في الميناء علّمه الماندولين والكمان بصرامة، فعزف علناً صغيراً."
@@ -63,7 +66,12 @@
     {
       "title": "الكابريسات الأربع والعشرون",
       "year": 1817,
-      "kind": "كمان منفرد"
+      "kind": "كمان منفرد",
+      "audio": {
+        "commons": "Paganini Caprice-24.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الكابريس الرابع والعشرون"
+      }
     },
     {
       "title": "كونشرتو الكمان الأول",
@@ -119,7 +127,15 @@
     }
   ],
   "relations": [
-    {"to": "ingres", "type": "inspired", "note": "رسم آنغر باغانيني بالقلم في روما (1819).", "source": {"name": "Wikipedia — Jean-Auguste-Dominique Ingres", "url": "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"}},
+    {
+      "to": "ingres",
+      "type": "inspired",
+      "note": "رسم آنغر باغانيني بالقلم في روما (1819).",
+      "source": {
+        "name": "Wikipedia — Jean-Auguste-Dominique Ingres",
+        "url": "https://en.wikipedia.org/wiki/Jean-Auguste-Dominique_Ingres"
+      }
+    },
     {
       "to": "liszt",
       "type": "inspired",

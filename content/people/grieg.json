@@ -39,7 +39,10 @@
     }
   },
   "summary": "صوت النرويج الموسيقي، صاحب «بير غينت» وكونشرتو البيانو.",
-  "portrait": {"commons": "(Edvard Grieg portrait) (3470673354).jpg", "alt": "إدوارد غريغ نحو 1903"},
+  "portrait": {
+    "commons": "(Edvard Grieg portrait) (3470673354).jpg",
+    "alt": "إدوارد غريغ نحو 1903"
+  },
   "bio": {
     "early": [
       "وُلد في برغن، وعلّمته أمه البيانو، ونصح عازف الكمان أولي بول أهله بإرساله إلى معهد لايبزيغ وهو في الخامسة عشرة."
@@ -61,22 +64,44 @@
     {
       "title": "كونشرتو البيانو",
       "year": 1868,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Edvard Grieg - piano concerto in a minor, op. 16 - i. allegro molto moderato.ogg",
+        "performer": "Musopen",
+        "license": "ملكية عامة",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "بير غينت",
       "year": 1876,
-      "kind": "موسيقى مسرحية"
+      "kind": "موسيقى مسرحية",
+      "audio": {
+        "commons": "Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac",
+        "performer": "Musopen",
+        "license": "ملكية عامة",
+        "part": "«مزاج الصباح»"
+      }
     },
     {
       "title": "المقطوعات الغنائية",
       "date": "1867–1901",
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Grieg, Edvard — Lyric Pieces Book IV, Opus 47- Part No. 2 - Album Leaf.ogg",
+        "license": "ترخيص حرّ",
+        "part": "ورقة ألبوم، المصنّف 47"
+      }
     },
     {
       "title": "متتالية هولبرغ",
       "year": 1884,
-      "kind": "وتريات"
+      "kind": "وتريات",
+      "audio": {
+        "commons": "Grieg Holberg Suite 5 Rigaudon.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الخامسة (ريغودون)"
+      }
     }
   ],
   "journeys": [

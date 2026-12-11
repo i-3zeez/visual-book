@@ -65,12 +65,21 @@
   "works": [
     {
       "title": "كانون وجيغ ري الكبير",
-      "kind": "موسيقى حجرة"
+      "kind": "موسيقى حجرة",
+      "audio": {
+        "commons": "Canon and Gigue in D.ogg",
+        "license": "ترخيص حرّ"
+      }
     },
     {
       "title": "هكساكوردوم أبولينيس",
       "year": 1699,
-      "kind": "آريات وتنويعات"
+      "kind": "آريات وتنويعات",
+      "audio": {
+        "commons": "Pachelbel aria quinta.Ogg",
+        "license": "ترخيص حرّ",
+        "part": "الآريا الخامسة"
+      }
     },
     {
       "title": "فوغات الماغنيفيكات",

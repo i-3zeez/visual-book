@@ -40,7 +40,10 @@
     }
   },
   "summary": "الموسيقي الفرنسي الذي أحبّ الشرق، كتب «كرنفال الحيوانات» و«الكونشرتو المصري» في الأقصر، ومات في الجزائر.",
-  "portrait": {"commons": "Camille Saint-Saens b Meurisse 1921.jpg", "alt": "سان صانص"},
+  "portrait": {
+    "commons": "Camille Saint-Saens b Meurisse 1921.jpg",
+    "alt": "سان صانص"
+  },
   "bio": {
     "early": [
       "وُلد في باريس ومات أبوه بعد ولادته، فكان طفلاً معجزة عزف حفلة عامة في العاشرة، ثم درس في معهد باريس."
@@ -62,7 +65,12 @@
     {
       "title": "رقصة الموت",
       "year": 1874,
-      "kind": "قصيدة سمفونية"
+      "kind": "قصيدة سمفونية",
+      "audio": {
+        "commons": "Kevin MacLeod - Camille Saint-Sans Danse Macabre.ogg",
+        "performer": "كيفن ماكلاود",
+        "license": "CC BY 4.0"
+      }
     },
     {
       "title": "شمشون ودليلة",
@@ -77,7 +85,12 @@
     {
       "title": "كرنفال الحيوانات",
       "year": 1886,
-      "kind": "متتالية"
+      "kind": "متتالية",
+      "audio": {
+        "commons": "Saint-Saens - The Carnival of the Animals - 13 Le cygne.ogg",
+        "license": "ترخيص حرّ",
+        "part": "«البجعة»"
+      }
     },
     {
       "title": "كونشرتو البيانو الخامس «المصري»",
@@ -121,7 +134,15 @@
     }
   ],
   "relations": [
-    {"to": "faure", "type": "taught", "note": "درّس سان صانص فوريه في مدرسة نيدرماير وصارا صديقين طوال العمر.", "source": {"name": "Wikipedia — Gabriel Fauré", "url": "https://en.wikipedia.org/wiki/Gabriel_Faur%C3%A9"}},
+    {
+      "to": "faure",
+      "type": "taught",
+      "note": "درّس سان صانص فوريه في مدرسة نيدرماير وصارا صديقين طوال العمر.",
+      "source": {
+        "name": "Wikipedia — Gabriel Fauré",
+        "url": "https://en.wikipedia.org/wiki/Gabriel_Faur%C3%A9"
+      }
+    },
     {
       "to": "liszt",
       "type": "friend",

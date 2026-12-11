@@ -37,7 +37,10 @@
     }
   },
   "summary": "المؤلّف الشاعر الذي كتب أجمل أغاني الرومانسية الألمانية، وكان ناقداً اكتشف شوبان وبرامز.",
-  "portrait": {"commons": "Robert-schumann.jpg", "alt": "شومان"},
+  "portrait": {
+    "commons": "Robert-schumann.jpg",
+    "alt": "شومان"
+  },
   "bio": {
     "early": [
       "وُلد في تسفيكاو لأب ناشر وبائع كتب، فنشأ بين الأدب والموسيقى، ودرس القانون في لايبزيغ إرضاءً لأمه ثم تركه للبيانو."
@@ -59,13 +62,23 @@
     {
       "title": "الكرنفال",
       "year": 1835,
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Schumann; Carnaval.ogg",
+        "license": "ترخيص حرّ"
+      }
     },
     {
       "title": "مشاهد من الطفولة",
       "year": 1838,
       "kind": "بيانو",
-      "note": "منها «أحلام» Träumerei"
+      "note": "منها «أحلام» Träumerei",
+      "audio": {
+        "commons": "Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg",
+        "performer": "Musopen",
+        "license": "ملكية عامة",
+        "part": "«الحلم» (ترويمراي)"
+      }
     },
     {
       "title": "حب الشاعر",
@@ -75,7 +88,12 @@
     {
       "title": "كونشرتو البيانو",
       "year": 1845,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Schumann - Piano Concerto in A minor Op.54 - I. Allegro.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الأولى"
+      }
     },
     {
       "title": "السمفونية الرينانية",

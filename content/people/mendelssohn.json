@@ -40,7 +40,10 @@
     }
   },
   "summary": "المعجزة الذي كتب في السابعة عشرة افتتاحية «حلم ليلة صيف»، وأعاد باخ إلى الحياة.",
-  "portrait": {"commons": "Felix Mendelssohn Bartholdy by Eduard Magnus (1833).jpg", "alt": "مندلسون بريشة إدوارد ماغنوس"},
+  "portrait": {
+    "commons": "Felix Mendelssohn Bartholdy by Eduard Magnus (1833).jpg",
+    "alt": "مندلسون بريشة إدوارد ماغنوس"
+  },
   "bio": {
     "early": [
       "وُلد في هامبورغ لأسرة مصرفية مثقّفة، ونشأ في برلين، وكان طفلاً معجزة في الموسيقى والرسم واللغات."
@@ -62,27 +65,55 @@
     {
       "title": "افتتاحية «حلم ليلة صيف»",
       "year": 1826,
-      "kind": "افتتاحية"
+      "kind": "افتتاحية",
+      "audio": {
+        "commons": "A Midsummer Night's Dream Op. 61 Overture (Mendelssohn) European Archive.ogg",
+        "performer": "European Archive",
+        "license": "ملكية عامة",
+        "part": "الافتتاحية"
+      }
     },
     {
       "title": "افتتاحية «جزر هبريدس»",
       "year": 1830,
-      "kind": "افتتاحية"
+      "kind": "افتتاحية",
+      "audio": {
+        "commons": "Mendelssohn - Hebrides Overture Fingal's Cave.ogg",
+        "license": "ترخيص حرّ"
+      }
     },
     {
       "title": "أغانٍ بلا كلمات",
       "date": "1829–1845",
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Bernd Krueger - Mendelssohn's Songs Without Words, Book 5, Op 62, No. 5, Andante con moto (Venetian Boat Song No. 3), MWV U 151.ogg",
+        "performer": "برند كروغر",
+        "license": "ترخيص حرّ",
+        "part": "«أغنية قارب البندقية» الثالثة"
+      }
     },
     {
       "title": "السمفونية الإيطالية",
       "year": 1833,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Felix Mendelssohn - symphony no. 4 in a major 'italian', op. 90 - iii. con moto moderato.ogg",
+        "performer": "Musopen",
+        "license": "ملكية عامة",
+        "part": "الحركة الثالثة"
+      }
     },
     {
       "title": "كونشرتو الكمان",
       "year": 1844,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Hankyung Arte Philharmonic - Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14 - III. Allegretto non troppo-Allegro molto vivace.ogg",
+        "performer": "أوركسترا هانكيونغ آرتي الفيلهارمونية",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الثالثة"
+      }
     }
   ],
   "journeys": [

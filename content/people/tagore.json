@@ -38,7 +38,10 @@
     }
   },
   "summary": "أول أديب من خارج أوروبا ينال جائزة نوبل، شاعر وموسيقي ومربٍّ كتب نشيدي الهند وبنغلاديش.",
-  "portrait": {"commons": "Rabindranath Tagore in 1909.jpg", "alt": "طاغور سنة 1909"},
+  "portrait": {
+    "commons": "Rabindranath Tagore in 1909.jpg",
+    "alt": "طاغور سنة 1909"
+  },
   "bio": {
     "early": [
       "وُلد في كلكتا في أسرة ثرية مثقّفة، وكره المدارس النظامية فتعلّم في البيت، وكتب الشعر صغيراً."
@@ -75,7 +78,13 @@
     {
       "title": "جانا غانا مانا",
       "kind": "أغنية",
-      "note": "النشيد الوطني الهندي"
+      "note": "النشيد الوطني الهندي",
+      "audio": {
+        "commons": "Jana Gana Mana (instrumental) - Indian Armed Forces Orchestra.ogg",
+        "performer": "أوركسترا القوات المسلحة الهندية",
+        "license": "ترخيص حرّ",
+        "part": "نسخة آلية"
+      }
     }
   ],
   "journeys": [

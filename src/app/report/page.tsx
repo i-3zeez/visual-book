@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
+import { brand } from "@/components/BrandText";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -49,17 +50,17 @@ export default function ReportPage() {
             <div className="ornament" aria-hidden>✦</div>
           </header>
           <div className="owner-body">
-            <p>تحرص مَرقوم على توفير بيئةٍ ثقافيّة تحترم الإنسان والإبداع والحقوق الفِكريّة، وتُرحّب بمساهمة زوّارها في المحافظة على جودةِ المحتوى وسلامته.</p>
+            <p>تحرص <b className="brand-word">مَرقوم</b> على توفير بيئةٍ ثقافيّة تحترم الإنسان والإبداع والحقوق الفِكريّة، وتُرحّب بمساهمة زوّارها في المحافظة على جودةِ المحتوى وسلامته.</p>
             <p>يمكنكم الإبلاغ عن أيّ محتوى يَتَضَمَّن:</p>
             <ul className="contact-topics">
-              {CASES.map((c) => <li key={c}>{c}</li>)}
+              {CASES.map((c) => <li key={c}>{brand(c)}</li>)}
             </ul>
             <h2 className="vision-h">تقديم البلاغ</h2>
             <p>يُرجى إرفاق المعلومات الآتية:</p>
             <ul className="contact-topics">
-              {FIELDS.map((f) => <li key={f}>{f}</li>)}
+              {FIELDS.map((f) => <li key={f}>{brand(f)}</li>)}
             </ul>
-            <p>تُراجع إدارة مَرقوم البلاغات بعناية، وتتّخذ الإجراء المناسب وفق طبيعة كلّ حالة، مع مراعاة خصوصيّة الأطراف المعنيّة وحقوقهم.</p>
+            <p>تُراجع إدارة <b className="brand-word">مَرقوم</b> البلاغات بعناية، وتتّخذ الإجراء المناسب وفق طبيعة كلّ حالة، مع مراعاة خصوصيّة الأطراف المعنيّة وحقوقهم.</p>
             <p className="owner-welcome">نشكر لكم مساهمتكم في صَون الأمانة الثقافيّة والمَعرفيّة.</p>
             <p className="report-cta"><a className="btn btn-primary" href={MAILTO}>تقديم بلاغ</a></p>
           </div>

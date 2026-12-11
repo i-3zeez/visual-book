@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
 import { PageToc } from "@/components/PageToc";
+import { brand } from "@/components/BrandText";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -43,25 +44,25 @@ export default function PrivacyPage() {
             <div className="ornament" aria-hidden>✦</div>
           </header>
           <div className="owner-body">
-            <p>تولي منصّة مَرقوم خصوصيّة مُستخدميها أَهَميّة بالغة، وتحرص على احترام بياناتهم الشخصيّة وحمايتها، وفقًا لنظام حماية البيانات الشخصيّة والأنظمة ذات الصلة في المملكة العربيّة السعوديّة.</p>
+            <p>تولي منصّة <b className="brand-word">مَرقوم</b> خصوصيّة مُستخدميها أَهَميّة بالغة، وتحرص على احترام بياناتهم الشخصيّة وحمايتها، وفقًا لنظام حماية البيانات الشخصيّة والأنظمة ذات الصلة في المملكة العربيّة السعوديّة.</p>
 
             <h2 className="vision-h">البيانات الشخصيّة</h2>
             <p>قد تجمع المنصّة بعض البيانات اللازمة لتقديم خدماتها، بحسب طبيعة استخدام الزائر، ومنها:</p>
             <ul className="contact-topics">
-              {DATA.map((d) => <li key={d}>{d}</li>)}
+              {DATA.map((d) => <li key={d}>{brand(d)}</li>)}
             </ul>
 
             {SECTIONS.map((s) => (
               <section key={s.title}>
                 <h2 className="vision-h">{s.title}</h2>
-                {s.paras.map((p) => <p key={p}>{p}</p>)}
+                {s.paras.map((p) => <p key={p}>{brand(p)}</p>)}
               </section>
             ))}
 
             <h2 className="vision-h">تحديث السياسة</h2>
             <p>قد تُحدَّث هذه السياسة بما يتناسب مع تَطَوّر خدمات المنصّة والمُتَطَلَّبات النظاميّة، وتُنشَر النسخة المُحَدَّثة عبر الموقع.</p>
             <p className="policy-end">
-              للاستفسارات المُتعلّقة بالخصوصيّة والبيانات الشخصيّة، يُرجى التواصل مع إدارة مَرقوم{" "}
+              للاستفسارات المُتعلّقة بالخصوصيّة والبيانات الشخصيّة، يُرجى التواصل مع إدارة <b className="brand-word">مَرقوم</b>{" "}
               <Link href="/contact" className="policy-link">«تواصل معنا»</Link>.
             </p>
           </div>

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "psychopathology-everyday-life-3",
+  "number": 1,
+  "chapter": "الفصل الخامس: أخطاء القراءة والكتابة",
+  "text": "لا عجب أن تصدق على أخطاء القراءة والكتابة وجهاتُ النظر والملاحظات نفسها التي صدقت على زلّات اللسان، لما بين هذه الوظائف من قرابة داخلية. وسأكتفي هنا بعرض بعض الأمثلة التي حلّلتها بعناية، ولن أحاول الإحاطة بالظاهرة كلّها.",
+  "scene": {
+    "title": "مجلّة في المقهى",
+    "description": "طاولة في مقهى فيينيّ قديم عليها مجلّة مصوّرة مفتوحة وفنجان قهوة.",
+    "characters": [],
+    "setting": "city",
+    "mood": "دهشة"
+  },
+  "image": {
+    "src": "/books/psychopathology-everyday-life-3/images/001.svg",
+    "alt": "طاولة في مقهى فيينيّ قديم عليها مجلّة مصوّرة مفتوحة وفنجان قهوة.",
+    "status": "placeholder",
+    "prompt": "An open illustrated magazine and a coffee cup on a table in an old Viennese café",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

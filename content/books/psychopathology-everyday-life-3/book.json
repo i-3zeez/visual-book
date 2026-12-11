@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "psychopathology-everyday-life-3",
+  "title": "علم النفس المرضي للحياة اليومية",
+  "subtitle": "الجزء الثالث: أخطاء القراءة والكتابة",
+  "author": "سيغموند فرويد",
+  "authorDates": "1856–1939م",
+  "language": "ar",
+  "era": "فيينا، 1901–1904",
+  "year": 1901,
+  "category": "علم النفس",
+  "description": "الجزء الثالث من كتاب فرويد: الفصل الخامس «أخطاء القراءة والكتابة». لماذا قرأ فرويد «في برميل عبر أوروبا» بدلاً من «سيراً على الأقدام»؟ ولماذا طلب من صندوق التوفير مبلغاً غير الذي أراد؟ أمثلة قصيرة يحلّلها بنفسه، فتنكشف وراء كلّ خطأ فكرة خفيّة. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "يعرض فرويد ثلاثة أخطاء في القراءة وثلاثة في الكتابة، أكثرها من حياته هو: مجلّة في مقهى، وخبر عن رحلة في برميل، ورسالة تحمل خبراً محزناً، وصكّ بمبلغ غريب.",
+    "ثمّ يناقش فونت في سبب كثرة أخطاء الكتابة، ويخلص إلى أنّ الخطأ لا يأتي من نقص الانتباه، بل من فكرة غريبة تزاحمه. وحيث يقوم الخطأ على تشابه لفظين ألمانيين ذكرنا ذلك بين قوسين."
+  ],
+  "cover": {
+    "src": "/books/psychopathology-everyday-life-3/cover.svg",
+    "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الثالث",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a1a",
+  "tags": [
+    "علم النفس",
+    "أدب ألماني",
+    "فرويد",
+    "ترجمة مَرقوم",
+    "الذاكرة"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
+    "url": "https://www.gutenberg.org/ebooks/24429",
+    "retrieved": "2026-12-11",
+    "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الفصل الخامس كاملاً من طبعة 1904 («أخطاء القراءة والكتابة»)، مع الحاشيتين أُدمجت فكرتهما في المتن. وخُفّف موضع واحد: إشارة فرويد إلى «حلم العُري» في مشهد أوديسيوس وناوسيكا صارت «حلم الحرج الشائع». وحُذف استشهاد الحاشية 11 من «يوليوس قيصر» (مشهد قتل الشاعر سينّا) والإحالة في الحاشية 12 إلى مقالته «عن الحلم»، لأنّهما إحالتان لا تضيفان إلى المتن.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-3/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: عربة على طريق جبلي في البلقان، ولوحات جدارية في كاتدرائية إيطالية، ومكتب طبيب في فيينا، وصور طفولة باهتة. بنّي داكن وكريمي وذهبي.",
+    "promptPrefix": "early 20th-century sepia illustration, a carriage on a mountain road in the Balkans, frescoes in an Italian cathedral, a doctor's study in Vienna, faded childhood scenes, dark brown, cream and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1939,
+    "authorDeathNote": "23 سبتمبر 1939، لندن",
+    "firstPublicationYear": 1901,
+    "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل الخامس",
+        "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
+        "date": "2026-12-11"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-11",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع تخفيف موضع واحد (مذكور في fidelityNote). بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-11",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمده» ثم تأكيد «سجّل وانشر الخمسة») بعد عرض سجل الحقوق والتخفيفات."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

@@ -1,0 +1,192 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مسوّدة في بغداد",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "كاتب عباسيّ في غرفة متواضعة ببغداد يبيّض مسوّدة قديمة على ضوء سراج.",
+    "prompt": "An Abbasid scribe in a modest Baghdad room copying an old draft by oil lamp",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "أبو سليمان والقاضي",
+    "kind": "court",
+    "mood": "وفاء",
+    "description": "شيخان وقوران يتحادثان في مجلس علم ببغداد بين الكتب.",
+    "prompt": "Two dignified elders conversing in a Baghdad scholarly gathering among books",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "فقلت: هل تجد عليه في شيء"
+   },
+   {
+    "title": "طبقات الناس",
+    "kind": "city",
+    "mood": "حكمة",
+    "description": "سوق بغداديّ عباسيّ فيه تجّار وكتّاب وعامّة.",
+    "prompt": "An Abbasid Baghdad market with merchants, scribes and common folk",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "وأما التجار فكسب الدوانيق"
+   }
+  ],
+  "1": [
+   {
+    "title": "لا صديق",
+    "kind": "night",
+    "mood": "حزن",
+    "description": "رجل وحيد على سطح بيت بغداديّ ليلاً ينظر إلى المدينة.",
+    "prompt": "A lone man on a Baghdad rooftop at night looking over the city",
+    "moods": [
+     "solitude"
+    ]
+   },
+   {
+    "title": "إخوان الزمان",
+    "kind": "city",
+    "mood": "حنين",
+    "description": "مجلس أدب عباسيّ فيه شعراء يتناشدون الأبيات.",
+    "prompt": "An Abbasid literary gathering where poets recite verses",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "وأنشدني أبو إسحاق إبراهيم بن هلال"
+   },
+   {
+    "title": "الصديق كالرقعة",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "رسالة مطويّة بخطّ نسخ قديم ومحبرة وقلم قصب.",
+    "prompt": "A folded letter in old naskh script with an inkwell and reed pen",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "كتب علي بن عبيدة الريحاني"
+   }
+  ],
+  "2": [
+   {
+    "title": "حافظ على الصديق",
+    "kind": "garden",
+    "mood": "وفاء",
+    "description": "صديقان يسيران في بستان نخيل عند العصر.",
+    "prompt": "Two friends walking in a palm grove in late afternoon",
+    "moods": [
+     "loyalty"
+    ]
+   },
+   {
+    "title": "أبيات للمأمون",
+    "kind": "palace",
+    "mood": "فخر",
+    "description": "قاعة قصر عباسيّ مزخرفة وخليفة يستمع إلى شاعر.",
+    "prompt": "An ornate Abbasid palace hall where a caliph listens to a poet",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "فقال المأمون:"
+   },
+   {
+    "title": "طارق الليل",
+    "kind": "night",
+    "mood": "وفاء",
+    "description": "باب خشبيّ قديم في زقاق ليليّ وسراج معلّق.",
+    "prompt": "An old wooden door in a night alley with a hanging lamp",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "قرع رجل باب بعض السلف"
+   },
+   {
+    "title": "الخليل والنعل",
+    "kind": "alley",
+    "mood": "فرح",
+    "description": "رجلان يسيران حافيين في زقاق ترابيّ في البصرة.",
+    "prompt": "Two men walking barefoot down a dusty alley in Basra",
+    "moods": [
+     "joy"
+    ],
+    "anchor": "قال ابن مناذر: كنت أمشي مع الخليل"
+   }
+  ],
+  "3": [
+   {
+    "title": "الإخوان كالسلاح",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "رمح وسيف وترس معلّقة على جدار حجريّ.",
+    "prompt": "A spear, sword and shield hung on a stone wall",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "هات هذا الصاحب",
+    "kind": "palace",
+    "mood": "حنين",
+    "description": "مغنٍّ يعزف على العود في بلاط عباسيّ عند المساء.",
+    "prompt": "A musician playing the oud in an Abbasid court at evening",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "ولما غنى علويه المأمون"
+   },
+   {
+    "title": "الإسكندر وديوجانس",
+    "kind": "palace",
+    "mood": "حكمة",
+    "description": "فيلسوف إغريقيّ أمام ملك شابّ في ساحة أعمدة.",
+    "prompt": "A Greek philosopher before a young king in a colonnaded square",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "قال الإسكندر لديوجانس"
+   }
+  ],
+  "4": [
+   {
+    "title": "مجلس الوزير",
+    "kind": "palace",
+    "mood": "تأمّل",
+    "description": "مجلس وزير عباسيّ فيه علماء وكتّاب على وسائد حول بركة ماء.",
+    "prompt": "An Abbasid vizier's salon with scholars and scribes on cushions around a pool",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "مسكويه وأبو الوفاء",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "أدوات هندسة وأسطرلاب وكتب على طاولة عالِم.",
+    "prompt": "Geometry tools, an astrolabe and books on a scholar's table",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "وأما أبو الوفاء فهو والله"
+   },
+   {
+    "title": "الصاحب كالرقعة في الثوب",
+    "kind": "room",
+    "mood": "حكمة",
+    "description": "ثوب قديم مرقوع برقعة متقنة على مشجب خشبيّ.",
+    "prompt": "An old garment neatly patched hanging on a wooden peg",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "وقال بعض السلف: الصاحب كالرقعة"
+   }
+  ]
+ }
+}

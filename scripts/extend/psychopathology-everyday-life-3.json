@@ -1,0 +1,82 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مجلّة في المقهى",
+    "kind": "city",
+    "mood": "دهشة",
+    "description": "طاولة في مقهى فيينيّ قديم عليها مجلّة مصوّرة مفتوحة وفنجان قهوة.",
+    "prompt": "An open illustrated magazine and a coffee cup on a table in an old Viennese café",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "برميل إلى باريس",
+    "kind": "city",
+    "mood": "فرح",
+    "description": "برميل خشبيّ على طريق ريفيّ يؤدّي إلى مدينة بعيدة.",
+    "prompt": "A wooden barrel on a country road leading toward a distant city",
+    "moods": [
+     "joy"
+    ],
+    "anchor": "(ب) كيف حدث أن قرأت يوماً"
+   },
+   {
+    "title": "رسالة مفجعة",
+    "kind": "room",
+    "mood": "حزن",
+    "description": "رسالة مفتوحة على مكتب خشبيّ قرب نافذة في يوم غائم.",
+    "prompt": "An open letter on a wooden desk by a window on a cloudy day",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "(ج) جاءتني ذات يوم رسالة"
+   }
+  ],
+  "2": [
+   {
+    "title": "تقويم الملاحظات",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "دفتر ملاحظات يومية وقلم حبر على مكتب طبيب.",
+    "prompt": "A daily notebook and a fountain pen on a doctor's desk",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "(أ) على ورقة أدوّن فيها"
+   },
+   {
+    "title": "صكّ صندوق التوفير",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "صكّ بريديّ قديم وقطع نقود نمساوية على مكتب.",
+    "prompt": "An old postal savings cheque and Austrian coins on a desk",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "(ج) وهذه حالة من خطأ الكتابة"
+   },
+   {
+    "title": "القراءة بصوت عالٍ",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "كتاب مفتوح على حامل قرب مصباح في غرفة مطالعة.",
+    "prompt": "An open book on a reading stand beside a lamp in a reading room",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وملاحظة الظروف التي يقع فيها"
+   }
+  ]
+ }
+}

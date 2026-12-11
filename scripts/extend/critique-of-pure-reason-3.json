@@ -1,0 +1,170 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مصدرا المعرفة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب فيلسوف في كونيغسبرغ عند الفجر، عليه مخطوطة وريشة وشمعة.",
+    "prompt": "A philosopher's desk in Königsberg at dawn with a manuscript, quill and candle",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "قانون الفهم",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "رفّ كتب منطق قديمة بجلود بنّية في مكتبة جامعية.",
+    "prompt": "A shelf of old brown leather logic books in a university library",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "والمنطق العامّ إمّا محض وإمّا تطبيقيّ"
+   },
+   {
+    "title": "المنطق المتعالي",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "أفق واسع عند الغسق تنفتح فيه السماء فوق سهل هادئ.",
+    "prompt": "A wide horizon at dusk with the sky opening over a quiet plain",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**ثانياً: في المنطق المتعالي**"
+   }
+  ],
+  "1": [
+   {
+    "title": "ما الحقيقة؟",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "ميزان نحاسيّ قديم على طاولة خشبية في ضوء نافذة.",
+    "prompt": "An old brass balance on a wooden table in window light",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "منطق الظاهر الخادع",
+    "kind": "city",
+    "mood": "دهشة",
+    "description": "ساحة مدينة قديمة فيها رواق أعمدة يتجادل تحته الناس.",
+    "prompt": "An old city square with a colonnade where people debate",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "ومهما اختلف المعنى الذي استعمل فيه القدماء"
+   },
+   {
+    "title": "التحليلات المتعالية",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "مخطوطة مفتوحة عليها جداول مرتّبة بخطّ يدويّ.",
+    "prompt": "An open manuscript with neatly ruled handwritten tables",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**القسم الأوّل من المنطق المتعالي"
+   }
+  ],
+  "2": [
+   {
+    "title": "ملكة الحكم",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب فيه أوراق مرتّبة في رزم صغيرة وقلم ريشة.",
+    "prompt": "A desk with papers sorted into small stacks and a quill pen",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "جدول الأحكام",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "لوح كتابة عليه أربعة أعمدة مرتّبة.",
+    "prompt": "A writing slate with four neatly ordered columns",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**المقطع الثاني، § 9"
+   },
+   {
+    "title": "الطرق المتفرّعة",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "مفترق طرق ريفيّ عند الصباح تتشعّب منه ثلاث دروب.",
+    "prompt": "A rural crossroads in the morning branching into three paths",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "٣. كلّ علاقات التفكير في الأحكام"
+   }
+  ],
+  "3": [
+   {
+    "title": "التأليف",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "يد ترتّب أحجاراً ملوّنة في نمط منتظم على طاولة.",
+    "prompt": "A hand arranging colored stones into an ordered pattern on a table",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "جدول المقولات",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "صفحة كتاب قديم فيها جدول من أربعة أقسام.",
+    "prompt": "An old book page with a four-part table",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**جدول المقولات**"
+   },
+   {
+    "title": "أرسطو والمقولات",
+    "kind": "palace",
+    "mood": "حكمة",
+    "description": "تمثال رخاميّ لفيلسوف يونانيّ في رواق متحف.",
+    "prompt": "A marble bust of a Greek philosopher in a museum hall",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "لقد كان التماسُ هذه المفاهيم الأساسية"
+   },
+   {
+    "title": "الأجسام المتجاذبة",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "كواكب تدور حول بعضها في سماء ليلية صافية.",
+    "prompt": "Planets orbiting one another in a clear night sky",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "الملاحظة الثالثة"
+   }
+  ],
+  "4": [
+   {
+    "title": "الواحد والحقّ والكامل",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "رواق مكتبة ديرية حجرية فيها كتب مدرسية قديمة.",
+    "prompt": "A stone library corridor with old scholastic volumes",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

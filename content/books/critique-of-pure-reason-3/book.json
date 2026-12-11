@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "slug": "critique-of-pure-reason-3",
+  "title": "نقد العقل المحض",
+  "subtitle": "الجزء الثالث: المنطق المتعالي والمقولات",
+  "author": "إيمانويل كانط",
+  "authorDates": "1724–1804م",
+  "language": "ar",
+  "era": "بروسيا، 1781–1787",
+  "year": 1781,
+  "category": "فلسفة",
+  "description": "الجزء الثالث من «نقد العقل المحض»: مدخل المنطق المتعالي وفصل المقولات. «الأفكار بلا مضمون فارغة، والحدوس بلا مفاهيم عمياء». هنا يبيّن كانط أنّ للفهم اثني عشر مفهوماً أصلياً يرتّب بها كلّ ما نعرف، ويستخرجها من جدول الأحكام. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "يبدأ كانط بالتمييز بين المنطق العامّ الذي لا ينظر إلا في صورة التفكير، والمنطق المتعالي الذي يسأل كيف تتعلّق مفاهيمنا بالموضوعات قبل كلّ تجربة، ثمّ يسأل: ما الحقيقة؟ ولماذا لا يكفي المنطق وحده لبلوغها؟",
+    "ثمّ يعرض جدول الأحكام الأربعة، ويستخرج منه جدول المقولات: الكمّ والكيف والإضافة والجهة، ويناقش أرسطو في مقولاته العشر، ويختم بالقاعدة المدرسية القديمة «كلّ موجود فهو واحد، حقّ، خير»."
+  ],
+  "cover": {
+    "src": "/books/critique-of-pure-reason-3/cover.svg",
+    "alt": "غلاف نقد العقل المحض، الجزء الثالث",
+    "overlayTitle": true
+  },
+  "accentColor": "#1f2f4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "كانط",
+    "ترجمة مَرقوم",
+    "نظرية المعرفة"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Kritik der reinen Vernunft — Immanuel Kant، النص الألماني للطبعة الثانية (1787) كما في مستودع mbykov/diglossa.data على GitHub",
+    "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+    "retrieved": "2026-12-11",
+    "license": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة لمدخل المنطق المتعالي (أوّلاً إلى رابعاً)، وتمهيد التحليلات المتعالية والكتاب الأوّل، والفصل الأوّل من تحليلات المفاهيم («الخيط الهادي»، §§ 9–12) من الطبعة الثانية، دون اختصار ولا حذف، بالمصطلح نفسه المستعمل في الجزأين السابقين (المحض، القبليّ والبعديّ، التأليفيّ، المتعالي، الحدس، الفهم). ولم نحتج إلى تخفيف شيء: فمثال كانط «العالم موجود إمّا بمصادفة عمياء...» مثال منطقيّ على الحكم المنفصل، ويصرّح كانط بأنّ شقّ المصادفة فيه طريق خاطئ؛ وتشبيهه «كالخالق مع العالم» تنزيه للخالق عن أن يكون جزءاً من كلّ واحد مع خلقه. وأُدخلت حاشيتا كانط في المتن بين قوسين.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/critique-of-pure-reason-3/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 19,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019"
+  ],
+  "artDirection": {
+    "style": "نقوش القرن الثامن عشر: مكتبة أستاذ في كونيغسبرغ، وشمعة على أوراق، وسماء نجوم فوق المدينة، وبوصلة وكرة أرضية. أزرق ليلي وفضّي وذهبي باهت.",
+    "promptPrefix": "18th-century copperplate engraving style, a scholar's study in Koenigsberg, a candle over manuscripts, a starry sky above the old city, a compass and a globe, night blue, silver and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1804,
+    "authorDeathNote": "12 فبراير 1804، كونيغسبرغ",
+    "firstPublicationYear": 1781,
+    "firstPublicationNote": "ريغا، عند يوهان فريدريش هارتكنوخ، 1781 (الطبعة الأولى)، والطبعة الثانية المنقّحة 1787",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع mbykov/diglossa.data على GitHub (نص الطبعة الثانية)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص كانط وحده للترجمة عنه، دون حواشٍ أو تعليقات محرّرين."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع mbykov/diglossa.data على GitHub: Kritik der reinen Vernunft، المنطق المتعالي (نص ألماني)",
+        "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+        "date": "2026-12-11"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-11",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (كانط ت 1804)، والترجمة من عمل المنصة، كاملة بلا حذف ولا تخفيف (التفاصيل في fidelityNote). بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-11",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمده» ثم تأكيد «سجّل وانشر الخمسة») بعد عرض سجل الحقوق والتخفيفات."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

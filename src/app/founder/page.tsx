@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { brand } from "@/components/BrandText";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import "../owner.css";
 
@@ -46,19 +47,19 @@ export default function OwnerWordPage() {
                   i === 0 && k === 0
                     ? /* أول حرف بلون بنّي */
                       <span key={k}><LeadLetter text={line} /></span>
-                    : <span key={k}>{k > 0 && <br />}{line}</span>)}
+                    : <span key={k}>{k > 0 && <br />}{brand(line)}</span>)}
               </p>
             ))}
-            <p className="owner-welcome">{WELCOME}</p>
+            <p className="owner-welcome">{brand(WELCOME)}</p>
             <aside className="owner-dedication" aria-label="إهداء">
               <h2 className="owner-dedication-title">إهداء من القلب</h2>
-              {DEDICATION.map((p, i) => <p key={i}>{p}</p>)}
+              {DEDICATION.map((p, i) => <p key={i}>{brand(p)}</p>)}
             </aside>
           </div>
           <footer className="owner-sign">
             <p className="owner-wish">أطيَب الأماني ..</p>
             <p className="owner-name">عبدالعزيز الدوسري (أبو سعود)</p>
-            <p className="owner-role">مؤسّس منصّة مَرقوم</p>
+            <p className="owner-role">مؤسّس منصّة <b className="brand-word">مَرقوم</b></p>
             {/* علامة الاتجاه (RLM) حول الشرطات: يُقرأ اليوم ثم الشهر ثم السنة من اليمين */}
             <p className="owner-date">{"٠١\u200F-\u200F٠١\u200F-\u200F٢٠٢٧م"}</p>
           </footer>

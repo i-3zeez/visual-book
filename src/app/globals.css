@@ -1370,7 +1370,7 @@ html, body { overflow-x: clip; }
 .adm-moods { margin: 0.9rem 0 0.4rem; }
 
 /* ==========================================================================
-   الألواح الداكنة الكبيرة (المختارات، دعوات المُبدعين «انشر رسمتك» وأخواتها):
+   الألواح الداكنة الكبيرة (المختارات، دعوات الأعضاء «انشر رسمتك» وأخواتها):
    بلا لمعة على اللوح نفسه — اللمعة تبقى على الأزرار داخله — ويكبر قليلاً عند التمرير.
    ========================================================================== */
 .featured::after, .vs-invite::after { display: none; }
@@ -1787,3 +1787,6 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .social-title a:is(:hover, :focus-visible) { opacity: 0.75; }
 .footer-support span { unicode-bidi: isolate; }
 .contact-social { display: flex; justify-content: center; margin: 1.6rem 0 0.4rem; }
+
+/* كلمة «مَرقوم» داخل نصوص صفحات التعريف (عن مَرقوم، كلمة المؤسّس، الرؤية) */
+.brand-word { font-weight: 700; color: inherit; }

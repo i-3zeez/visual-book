@@ -1539,6 +1539,20 @@ html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn, .btn) {
   padding-bottom: 0.05em;
 }
 html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn, .btn):is(:hover, :focus-visible) { border-bottom-color: currentColor; }
+/* الروابط الداخلية بين الكلمات (أسماء الأعلام المربوطة وأي رابط داخل فقرة): الخطّ المتقطّع نفسه
+   في كل الموقع (طلب أبو سعود 11 ديسمبر)؛ الأزرار والصور والأيقونات مستثناة */
+html :is(.person-link, :is(p, blockquote, figcaption, dd, .prose li, .mag-body li, .pp-distinct li) a:not(.btn, .icon-btn, .person-link, [target="_blank"], :has(img, svg))) {
+  text-decoration: none;
+  border-bottom: 1px dashed color-mix(in srgb, currentColor 60%, transparent);
+  padding-bottom: 0.05em;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+html :is(.person-link, :is(p, blockquote, figcaption, dd, .prose li, .mag-body li, .pp-distinct li) a:not(.btn, .icon-btn, .person-link, [target="_blank"], :has(img, svg))):is(:hover, :focus-visible) {
+  color: #fff; border-bottom-color: currentColor;
+}
+html:is([data-theme="light"], [data-theme="sepia"]) :is(.person-link, :is(p, blockquote, figcaption, dd, .prose li, .mag-body li, .pp-distinct li) a:not(.btn, .icon-btn, .person-link, [target="_blank"], :has(img, svg))):is(:hover, :focus-visible) {
+  color: var(--ink);
+}
 /* على السمات الفاتحة لا يُرى الأبيض، فيأخذ لون الحبر الأغمق */
 html:is([data-theme="light"], [data-theme="sepia"]) a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: var(--ink); }
 /* بطاقة «اقتراح استماع» كحلية في كل السمات: رابط المصدر فيها يبيضّ ويُسطَّر عند المرور أو اللمس

@@ -7,6 +7,8 @@ import { ArtGallery } from "@/components/Art";
 import { getAllArtworks } from "@/lib/art";
 import { FIELD_LABELS, getSchool, getSchoolMembers, getSchoolSlugs } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -25,6 +27,9 @@ export default async function SchoolPage({ params }: Props) {
   const { slug } = await params;
   const s = await getSchool(slug);
   if (!s) notFound();
+  const linker = await getPersonLinker();
+  const seen = new Set<string>();
+  const T = (t: string) => linkPeople(t, { linker, seen });
   const members = await getSchoolMembers(slug);
   const artSlugs = new Set(members.flatMap((m) => m.works.filter((w) => w.ref?.type === "art").map((w) => w.ref!.slug)));
   const art = (await getAllArtworks()).filter((a) => artSlugs.has(a.slug));
@@ -46,16 +51,16 @@ export default async function SchoolPage({ params }: Props) {
           <div className="eyebrow">{s.fields.map((f) => (f === "painting" ? "الرسم" : FIELD_LABELS[f])).join(" · ")} · {s.period.label ?? s.period.from}</div>
           <h1>{s.name}</h1>
           {s.nameLatin && <div className="pp-fullname latin">{s.nameLatin}</div>}
-          <p>{s.summary}</p>
+          <p>{linkPeople(s.summary, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <nav className="pp-toc pp-toc-center" aria-label="أقسام المدرسة">
           {toc.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
         </nav>
         <div className="pp-body">
-          <section className="section" id="about"><h2>عن المدرسة</h2><div className="prose">{s.description.map((t, i) => <p key={i}>{t}</p>)}</div></section>
+          <section className="section" id="about"><h2>عن المدرسة</h2><div className="prose">{s.description.map((t, i) => <p key={i}>{T(t)}</p>)}</div></section>
           {!!s.traits?.length && (
-            <section className="section" id="traits"><h2>سماتها</h2><ul className="pp-distinct">{s.traits.map((t) => <li key={t}>{t}</li>)}</ul></section>
+            <section className="section" id="traits"><h2>سماتها</h2><ul className="pp-distinct">{s.traits.map((t) => <li key={t}>{linkPeople(t, { linker })}</li>)}</ul></section>
           )}
           {!!members.length && (
             <section className="section" id="people"><h2>من أعلامها</h2><div className="pp-grid">{members.map((m) => <PersonCard key={m.slug} p={toCard(m)} />)}</div></section>

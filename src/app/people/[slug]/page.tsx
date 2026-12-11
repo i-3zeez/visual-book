@@ -22,6 +22,8 @@ import { g, type Work } from "@/lib/people-types";
 import { getShelf, getSubShelf } from "@/lib/shelves";
 import { workType } from "@/lib/work-type";
 import { getBranch, getScienceForPerson, scienceHref } from "@/lib/sciences";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople, type LinkCtx } from "@/components/PeopleText";
 import "../../people.css";
 import "../../sciences/sciences.css";
 
@@ -53,7 +55,11 @@ const sameTitle = (a: string, b: string) => {
   return x === y || (Math.min(x.length, y.length) >= 4 && (x.includes(y) || y.includes(x)));
 };
 
-const Paras = ({ items }: { items?: string[] }) => <div className="prose">{items?.map((t, i) => <p key={i}>{t}</p>)}</div>;
+/** فقرات السيرة: أسماء الأعلام فيها روابط إلى صفحاتهم، أول ذكر فقط في كل قسم */
+const Paras = ({ items, L }: { items?: string[]; L: Omit<LinkCtx, "seen"> }) => {
+  const seen = new Set<string>();
+  return <div className="prose">{items?.map((t, i) => <p key={i}>{linkPeople(t, { ...L, seen })}</p>)}</div>;
+};
 
 function Place({ d, D }: { d?: Person["born"]; D: (v: string | number) => string }) {
   if (!d) return <>؟</>;
@@ -125,6 +131,8 @@ export default async function PersonPage({ params }: Props) {
   const isMusician = p.fields.includes("music");
 
   const G = g(p);
+  const L = { linker: await getPersonLinker(), self: p.slug };
+  const T = (t: string) => linkPeople(t, L);
   const science = await getScienceForPerson(slug);
   const toc = [
     ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
@@ -165,7 +173,7 @@ export default async function PersonPage({ params }: Props) {
             </div>
             {p.epithet && <div className="pp-epithet">{p.epithet}</div>}
             {p.fullName && <div className="pp-fullname">{p.fullName}{p.nameLatin && <>{" "}<span className="latin">{p.nameLatin}</span></>}</div>}
-            <p className="lead">{p.summary}</p>
+            <p className="lead">{T(p.summary)}</p>
             <dl className="pp-facts">
               <div><dt>المولد</dt><dd><Place d={p.born} D={D} /></dd></div>
               <div><dt>الوفاة</dt><dd><Place d={p.died} D={D} /></dd></div>
@@ -181,8 +189,8 @@ export default async function PersonPage({ params }: Props) {
         </nav>
 
         <div className="pp-body">
-          <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} /></section>
-          <section id="life" className="section"><h2>{G("قصة حياته", "قصة حياتها")}</h2><Paras items={p.bio.life} /></section>
+          <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} L={L} /></section>
+          <section id="life" className="section"><h2>{G("قصة حياته", "قصة حياتها")}</h2><Paras items={p.bio.life} L={L} /></section>
 
           <section id="works" className="section">
             <h2>{G("قائمة أعماله", "قائمة أعمالها")}</h2>
@@ -218,7 +226,7 @@ export default async function PersonPage({ params }: Props) {
                       {(() => { const t = workType(w.kind, p.fields); return <span className="pp-work-type" data-type={t}>{t}</span>; })()}
                       {w.kind && w.kind !== workType(w.kind, p.fields) && <span className="pp-work-kind">{w.kind}</span>}
                       {at && <Link href={at.href} className="pp-work-onsite">{at.verb} في {at.section} ←</Link>}
-                      {w.note && <span className="pp-work-note">{w.note}</span>}
+                      {w.note && <span className="pp-work-note">{T(w.note)}</span>}
                       {[w.audio, ...(w.moreAudio ?? [])].filter((x) => !!x).map((au, k) => (
                         <WorkPlayer
                           key={k}
@@ -252,7 +260,7 @@ export default async function PersonPage({ params }: Props) {
                       {c.text.split("\n").map((h, k) => <span key={k}>{h}</span>)}
                     </blockquote>
                     {c.work && <div className="pp-comment-work">من قصيدة «{c.work}»</div>}
-                    <p>{c.explanation}</p>
+                    <p>{T(c.explanation)}</p>
                   </article>
                 ))}
               </div>
@@ -276,20 +284,20 @@ export default async function PersonPage({ params }: Props) {
                       {w.bySlug && peopleMap.has(w.bySlug) ? <Link href={personHref(w.bySlug)}>{w.by}</Link> : w.by}
                       {w.year && <> · {D(w.year)}</>}
                     </div>
-                    {w.note && <p>{w.note}</p>}
+                    {w.note && <p>{T(w.note)}</p>}
                   </div>
                 ))}
               </div>
             </section>
           )}
 
-          {!!p.bio.death?.length && <section id="death" className="section"><h2>{G("وفاته", "وفاتها")}</h2><Paras items={p.bio.death} /></section>}
+          {!!p.bio.death?.length && <section id="death" className="section"><h2>{G("وفاته", "وفاتها")}</h2><Paras items={p.bio.death} L={L} /></section>}
 
           <section id="distinction" className="section">
             <h2>{G("ما تميّز به", "ما تميّزت به")}</h2>
             <ul className="pp-distinct">{p.bio.distinction.map((t, i) => {
               const [head, ...rest] = t.split(/:\s*/);
-              return <li key={i}>{rest.length ? <><strong>{head}</strong> {rest.join(": ")}</> : t}</li>;
+              return <li key={i}>{rest.length ? <><strong>{head}</strong> {T(rest.join(": "))}</> : T(t)}</li>;
             })}</ul>
           </section>
 

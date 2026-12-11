@@ -39,6 +39,8 @@
 .sc-kinds a[data-active] { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
 @media (max-width: 860px) {
   .sc-kinds { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(to left, #000 92%, transparent); }
+  .sc-kinds > a:first-of-type { margin-inline-start: auto; }
+  .sc-kinds > a:last-of-type { margin-inline-end: auto; }
   .sc-kinds::-webkit-scrollbar { display: none; }
 }
 .sc-kinds small { color: var(--muted); margin-inline-start: 0.2rem; }

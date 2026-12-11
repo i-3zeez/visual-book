@@ -10,6 +10,8 @@ import { CurrentMarker, ReadActions } from "@/components/BookProgress";
 import { arabicNumber } from "@/lib/text";
 import { BookReviews } from "@/components/BookReviews";
 import { FavoriteButton } from "@/components/FavoriteButton";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import "../../account.css";
 import { workNoun } from "@/lib/work-noun";
 
@@ -28,6 +30,8 @@ export default async function BookPage({ params }: Props) {
   const { slug } = await params;
   const book = await getBook(slug);
   if (!book) notFound();
+  const linker = await getPersonLinker();
+  const seen = new Set<string>();
   const toc = await getTableOfContents(slug);
   const noun = workNoun(book.category, book.shelf);
   const hasCast = !!book.characters?.length;
@@ -61,7 +65,7 @@ export default async function BookPage({ params }: Props) {
               {book.authorDates ? ` (${book.authorDates})` : ""}
               {book.era ? ` · ${book.era}` : ""}
             </div>
-            <p className="lead">{book.description}</p>
+            <p className="lead">{linkPeople(book.description, { linker })}</p>
             <div className="stats">
               <span><strong>{arabicNumber(book.pageCount)}</strong> {book.pageCount > 10 ? "صفحة" : "صفحات"}</span>
               {book.status === "sample" && <span className="badge">نسخة تجريبية</span>}
@@ -83,7 +87,7 @@ export default async function BookPage({ params }: Props) {
         {book.longDescription && (
           <section className="section">
             <h2>عن هذه النسخة</h2>
-            <div className="prose">{book.longDescription.map((p, i) => <p key={i}>{p}</p>)}</div>
+            <div className="prose">{book.longDescription.map((p, i) => <p key={i}>{linkPeople(p, { linker, seen })}</p>)}</div>
           </section>
         )}
 

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { magImageCredit, magImageUrl, type MagImage } from "@/lib/magazine";
+import type { PersonLinker } from "@/lib/person-links";
+import { linkPeople } from "./PeopleText";
 
 /**
  * نص المقال: Markdown مبسّط يُحوَّل إلى عناصر React (بلا HTML خام، فلا مجال لحقن شيفرة).
@@ -11,11 +13,14 @@ import { magImageCredit, magImageUrl, type MagImage } from "@/lib/magazine";
 
 const INLINE = /\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\(([^)\s]+)\)/g;
 
-function inline(text: string): ReactNode[] {
+/** linker: أسماء الأعلام في النص العادي تصير روابط إلى صفحاتهم (أول ذكر في الكتلة) */
+function inline(text: string, linker?: PersonLinker | null): ReactNode[] {
+  const seen = new Set<string>();
+  const plain = (t: string) => (linker ? linkPeople(t, { linker, seen }) : [t]);
   const out: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(INLINE)) {
-    if (m.index! > last) out.push(text.slice(last, m.index));
+    if (m.index! > last) out.push(...plain(text.slice(last, m.index)));
     const k = out.length;
     if (m[1]) out.push(<strong key={k}>{m[1]}</strong>);
     else if (m[2]) out.push(<em key={k}>{m[2]}</em>);
@@ -27,7 +32,7 @@ function inline(text: string): ReactNode[] {
     }
     last = m.index! + m[0].length;
   }
-  if (last < text.length) out.push(text.slice(last));
+  if (last < text.length) out.push(...plain(text.slice(last)));
   return out;
 }
 
@@ -63,7 +68,7 @@ export function MagFigure({ image, width = 1200, eager, className }: { image: Ma
   );
 }
 
-export function MagazineBody({ body }: { body: string }) {
+export function MagazineBody({ body, linker }: { body: string; linker?: PersonLinker | null }) {
   const blocks = body.replace(/\r\n/g, "\n").split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean);
   let firstPara = true;
   return (
@@ -73,7 +78,7 @@ export function MagazineBody({ body }: { body: string }) {
         if (b.startsWith("## ")) return <h2 key={i}>{inline(b.slice(3))}</h2>;
         if (b.startsWith(">")) {
           const text = b.split("\n").map((l) => l.replace(/^>\s?/, "")).join(" ");
-          return <blockquote key={i} className="mag-pull"><p>{inline(text)}</p></blockquote>;
+          return <blockquote key={i} className="mag-pull"><p>{inline(text, linker)}</p></blockquote>;
         }
         const fig = b.match(FIGURE);
         if (fig) {
@@ -83,11 +88,11 @@ export function MagazineBody({ body }: { body: string }) {
         }
         const lines = b.split("\n");
         if (lines.every((l) => /^[-*•]\s/.test(l))) {
-          return <ul key={i}>{lines.map((l, k) => <li key={k}>{inline(l.replace(/^[-*•]\s+/, ""))}</li>)}</ul>;
+          return <ul key={i}>{lines.map((l, k) => <li key={k}>{inline(l.replace(/^[-*•]\s+/, ""), linker)}</li>)}</ul>;
         }
         const drop = firstPara;
         firstPara = false;
-        return <p key={i} className={drop ? "mag-lead-para" : undefined}>{inline(lines.join(" "))}</p>;
+        return <p key={i} className={drop ? "mag-lead-para" : undefined}>{inline(lines.join(" "), linker)}</p>;
       })}
     </div>
   );

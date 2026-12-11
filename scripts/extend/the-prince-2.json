@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "جنود مأجورون",
+    "kind": "field",
+    "mood": "حرب",
+    "description": "معسكر جند مرتزقة في ريف إيطاليا، خيام وفرسان مدرّعون بلا راية.",
+    "prompt": "A Renaissance mercenary camp in the Italian countryside, tents and armoured horsemen",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سلاح الغير",
+    "kind": "field",
+    "mood": "حكمة",
+    "description": "فارس يخلع درعاً ثقيلاً لا يناسبه، وإلى جانبه مقلاع بسيط.",
+    "prompt": "A young warrior setting aside heavy borrowed armour beside a simple sling, Renaissance style",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصيد ومعرفة الأرض",
+    "kind": "forest",
+    "mood": "تأمّل",
+    "description": "أمير على جواده في رحلة صيد يتأمّل التلال والأودية.",
+    "prompt": "A Renaissance prince on horseback during a hunt surveying hills and valleys",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ما هو كائن",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب دبلوماسي على ضوء شمعة، وكتب وخرائط مفتوحة.",
+    "prompt": "A diplomat's study by candlelight with open books and maps",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خزانة الأمير",
+    "kind": "palace",
+    "mood": "حكمة",
+    "description": "خزانة قصر بصناديق مغلقة وميزان ذهبي.",
+    "prompt": "A palace treasury with closed chests and a golden balance",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "المحبّة والمهابة",
+    "kind": "palace",
+    "mood": "هيبة",
+    "description": "أمير على عرش في قاعة واسعة، وحرس صامتون على الجانبين.",
+    "prompt": "A prince on a throne in a vast hall, silent guards on both sides",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الثعلب والأسد",
+    "kind": "forest",
+    "mood": "مكر",
+    "description": "ثعلب وأسد في غابة عند الغسق، بأسلوب لوحات عصر النهضة.",
+    "prompt": "A fox and a lion in a forest at dusk, Renaissance painting style",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الأباطرة الرومان",
+    "kind": "ruins",
+    "mood": "عبرة",
+    "description": "أطلال روما القديمة والكولوسيوم عند الغروب.",
+    "prompt": "Ruins of ancient Rome and the Colosseum at sunset",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "القلاع",
+    "kind": "palace",
+    "mood": "حذر",
+    "description": "قلعة حجرية على تلّ في توسكانا، وأسوار عالية.",
+    "prompt": "A stone fortress on a Tuscan hill with high walls",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "السمعة",
+    "kind": "city",
+    "mood": "مجد",
+    "description": "موكب أمير يدخل مدينة إيطالية بين الأعلام والجموع.",
+    "prompt": "A prince's procession entering an Italian city among banners and crowds",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "الوزير",
+    "kind": "study",
+    "mood": "ثقة",
+    "description": "أمير ووزيره يتشاوران فوق أوراق على طاولة.",
+    "prompt": "A prince and his minister consulting over papers on a table",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "المتملّقون",
+    "kind": "palace",
+    "mood": "حكمة",
+    "description": "بلاط مزدحم برجال ينحنون حول أمير صامت.",
+    "prompt": "A crowded court with men bowing around a silent prince",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ضياع الدول",
+    "kind": "city",
+    "mood": "حزن",
+    "description": "مدينة إيطالية تحت سماء عاصفة، وجنود أجانب على أسوارها.",
+    "prompt": "An Italian city under a stormy sky, foreign soldiers on its walls",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "النهر الجارف",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "نهر هائج يفيض على السهول، وسدود ترابية يبنيها الناس.",
+    "prompt": "A raging river flooding the plains while people build earthen dykes",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "نداء إيطاليا",
+    "kind": "mountain",
+    "mood": "أمل",
+    "description": "خريطة قديمة لإيطاليا وفجر يطلع على جبال الأبنين.",
+    "prompt": "An old map of Italy and dawn rising over the Apennine mountains",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

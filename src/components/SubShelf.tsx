@@ -6,6 +6,7 @@ import { SHELVES, booksInSub, subHref, type ShelfDef, type SubShelf } from "@/li
 import { DayPanel } from "./DayPanel";
 import { arabicNumber } from "@/lib/text";
 import { ShelfGrid } from "./Shelf";
+import { groupParts } from "@/lib/book-parts";
 import { ArtGallery } from "./Art";
 import { VisitorWall } from "./VisitorWall";
 import { PersonCard } from "./people/PersonCard";
@@ -62,7 +63,7 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
     (shelf.subs ?? []).map(async (sub) =>
       sub.source === "artworks" ? (await getAllArtworks()).length
         : sub.source === "poets" ? (await modernPoets()).length
-        : sub.source === "books" ? booksInSub(await getAllBooks(), shelf.id, sub.id).length
+        : sub.source === "books" ? groupParts(booksInSub(await getAllBooks(), shelf.id, sub.id)).length
         : null),
   );
   return (

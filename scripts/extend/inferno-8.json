@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الخندق الأخير",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "خندق صخريّ مظلم يتصاعد منه بخار كثيف.",
+    "prompt": "A dark rocky ditch with heavy vapour rising, gloomy, no people",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "جداول كازنتينو",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "جداول صغيرة باردة تنحدر من تلال خضراء نحو نهر.",
+    "prompt": "Small cold streams running down green Tuscan hills toward a river, peaceful",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فقال لنا"
+   }
+  ],
+  "2": [
+   {
+    "title": "الأبراج في الضباب",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "أشكال كالأبراج العالية تلوح في ظلمة رمادية.",
+    "prompt": "Shapes like tall towers looming through grey murk, colossal silhouettes, no faces",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "برج كاريزندا",
+    "kind": "city",
+    "mood": "دوار",
+    "description": "برج مائل في بولونيا تمرّ فوقه سحابة.",
+    "prompt": "The leaning Garisenda tower in Bologna with a cloud passing over it",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وكما يبدو برج كاريزندا"
+   }
+  ],
+  "3": [
+   {
+    "title": "بحيرة الجليد",
+    "kind": "snow",
+    "mood": "برد",
+    "description": "بحيرة متجمّدة كالزجاج في ظلمة باردة.",
+    "prompt": "A frozen lake like glass in cold darkness, icy, desolate, no people",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ]
+ }
+}

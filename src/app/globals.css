@@ -173,6 +173,14 @@ button { font: inherit; color: inherit; }
 .book-card:hover .book-cover { transform: translateY(-6px) rotate(-0.6deg); }
 .book-card h2, .book-card h3 { font-size: 1.3rem; margin: 0; line-height: 1.4; }
 .book-card .meta { color: var(--muted); font-size: 0.95rem; }
+/* أجزاء العمل الواحد في بطاقته، وفي صفحة الكتاب */
+.book-parts { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-top: 0.45rem; font-size: 0.9rem; color: var(--muted); }
+.book-parts a {
+  display: inline-grid; place-items: center; min-width: 2rem; height: 2rem; padding: 0 0.4rem;
+  border: 1px solid var(--line, rgba(127,127,127,0.35)); border-radius: 999px; overflow: hidden;
+  color: var(--ink, inherit); text-decoration: none; font-weight: 700;
+}
+.book-parts a:is(:hover, :focus-visible), .book-parts a[aria-current="page"] { border-color: var(--accent); color: var(--accent); }
 .progress-track { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .progress-track > span { display: block; height: 100%; background: var(--accent); }
 
@@ -1192,7 +1200,7 @@ html, body { overflow-x: clip; }
 }
 /* على الأسطح الفاتحة يختفي الأبيض، فيصير الشعاع كحلياً ليلياً */
 :is([data-theme="light"], [data-theme="sepia"]) :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
@@ -1201,7 +1209,7 @@ html, body { overflow-x: clip; }
   --shine-lo: var(--shine-ui-lo);
 }
 [data-theme="dark"] :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .segmented button, .subshelf-head a.more
@@ -1217,13 +1225,13 @@ html, body { overflow-x: clip; }
 
 /* المضيفون: ::after للأزرار والبطاقات والألواح، و ::before للأغلفة (::after فيها كعب الكتاب) */
 :where(
-  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+  .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
   .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .subshelf-head a.more, .featured, .vs-invite
 ) { position: relative; isolation: isolate; }
 
-.btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
+.btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after, .book-parts a::after,
 .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
 .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
 .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
@@ -1241,7 +1249,7 @@ html, body { overflow-x: clip; }
 .subshelf-panel::after, .featured::after, .vs-invite::after { --shine-dur: 1.8s; opacity: 0.7; }
 
 /* التشغيل: التمرير بالفأرة أو التركيز بلوحة المفاتيح */
-:is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+:is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
     .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
     .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button,  .subshelf-head a.more):focus-visible::after,
 .art-nav a:focus-visible .art-nav-name::after,
@@ -1250,7 +1258,7 @@ html, body { overflow-x: clip; }
   background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease);
 }
 @media (hover: hover) and (pointer: fine) {
-  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
       .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
       .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
       .segmented button, .subshelf-head a.more, .featured, .vs-invite):hover::after,
@@ -1262,7 +1270,7 @@ html, body { overflow-x: clip; }
 }
 /* الجوال: لمعة قصيرة لحظة اللمس */
 @media (hover: none) {
-  :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a,
+  :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
       .nav-sheet-item, .nav-sheet-subs a, .toc a, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
       .segmented button,  .subshelf-head a.more):active::after,
   .art-card:active .art-frame::after, .book-card:active .book-cover::before {
@@ -1270,7 +1278,7 @@ html, body { overflow-x: clip; }
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after,
+  .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after, .book-parts a::after,
   .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
   .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
   .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
@@ -1583,7 +1591,7 @@ html:is([data-theme], :not([data-theme])) .mood-listen a[target="_blank"][href^=
 
 /* توهّج كحلي حول الأزرار والأقسام والرقائق عند التمرير، مع شعاع اللمعة */
 @media (hover: hover) and (pointer: fine) {
-  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .site-nav > a, .nav-trigger,
+  :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a, .site-nav > a, .nav-trigger,
       .toc a, .player .rate, .segmented button, .subshelf-head a.more, .mood-option,
       .cmap-index button, .atlas-chips button, .search-scope, .pp-chip, .pp-school-chip, .cmap-zoom button):hover {
     box-shadow: var(--glow-ui);

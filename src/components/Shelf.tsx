@@ -4,10 +4,11 @@ import { BookCover } from "./BookCover";
 import { BookProgress } from "./BookProgress";
 import { arabicNumber } from "@/lib/text";
 import type { BookSummary } from "@/lib/types";
+import { groupParts, type ShelfBook } from "@/lib/book-parts";
 import { SortedItems } from "./ShelfSort";
 
 
-export function BookCard({ book }: { book: BookSummary }) {
+export function BookCard({ book }: { book: ShelfBook }) {
   return (
     <article className="book-card" data-shelf={book.shelf}>
       <Link href={`/books/${book.slug}`} aria-label={`${book.title} — ${book.author}`}>
@@ -19,6 +20,12 @@ export function BookCard({ book }: { book: BookSummary }) {
         <div className="meta" style={{ fontSize: "0.85rem" }}>
           {book.category ? `${book.category} · ` : ""}{arabicNumber(book.pageCount)} {book.pageCount > 10 ? "صفحة" : "صفحات"}{book.status === "sample" ? " · نسخة تجريبية" : ""}
         </div>
+        {book.parts && (
+          <nav className="book-parts" aria-label={`أجزاء ${book.title}`}>
+            <span>{arabicNumber(book.parts.length)} أجزاء:</span>
+            {book.parts.map((p) => <Link key={p.slug} href={`/books/${p.slug}`} aria-label={`الجزء ${arabicNumber(p.n)}`}>{arabicNumber(p.n)}</Link>)}
+          </nav>
+        )}
       </div>
       <BookProgress slug={book.slug} pageIds={book.pageIds} />
     </article>
@@ -32,7 +39,7 @@ export function ShelfGrid({ books, label, limit, more }: { books: BookSummary[];
     <section className={more ? "shelf rail-track" : "shelf"} aria-label={label}>
       <SortedItems
         limit={limit}
-        items={books.map((b) => ({
+        items={groupParts(books).map((b) => ({
           id: b.slug,
           keys: { year: b.year, category: b.category, author: b.author, title: b.title },
           node: <BookCard book={b} />,

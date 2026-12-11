@@ -6,39 +6,47 @@ import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
 import { SiteSearch } from "./SiteSearch";
 import { AccountButton } from "./AccountButton";
-import { TelegramIcon, WhatsAppIcon, XLogoIcon } from "./Icons";
+import { MailIcon, TelegramIcon, WhatsAppIcon, XLogoIcon } from "./Icons";
 import { SOCIAL, type SocialKey } from "@/lib/social";
 
 const SOCIAL_ICON: Record<SocialKey, (p: { className?: string }) => ReactElement> = {
+  email: MailIcon,
   x: XLogoIcon,
   telegram: TelegramIcon,
   whatsapp: WhatsAppIcon,
 };
+
+/** أيقونات التواصل الدائرية بترتيبها الموحّد (تُستعمل فوق التذييل وفي صفحة «تواصل معنا») */
+export function SocialList() {
+  return (
+    <ul className="social-list">
+      {SOCIAL.map(({ key, label, href }) => {
+        const Icon = SOCIAL_ICON[key];
+        return (
+          <li key={key}>
+            {href ? (
+              <a className="icon-btn social-btn" href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} aria-label={label} title={label}>
+                <Icon />
+              </a>
+            ) : (
+              <Link className="icon-btn social-btn" href="/contact" aria-label={label} title={label}>
+                <Icon />
+              </Link>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
 
 /** «تواصل معنا»: أيقونات دائرية أسفل الصفحة على اليسار، فوق التذييل مباشرة */
 function SocialStrip() {
   return (
     <section className="social-strip" aria-label="تواصل معنا">
       <div className="container social-strip-inner">
-        <h2 className="social-title">تواصل معنا</h2>
-        <ul className="social-list">
-          {SOCIAL.map(({ key, label, href }) => {
-            const Icon = SOCIAL_ICON[key];
-            return (
-              <li key={key}>
-                {href ? (
-                  <a className="icon-btn social-btn" href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
-                    <Icon />
-                  </a>
-                ) : (
-                  <Link className="icon-btn social-btn" href="/contact" aria-label={label} title={label}>
-                    <Icon />
-                  </Link>
-                )}
-              </li>
-            );
-          })}
-        </ul>
+        <h2 className="social-title"><Link href="/contact">تواصل معنا</Link></h2>
+        <SocialList />
       </div>
     </section>
   );
@@ -86,7 +94,7 @@ export function SiteFooter() {
           <Link href="/publishing-policy">سياسة النشر</Link>
           <Link href="/terms">شروط الاستخدام</Link>
           <Link href="/privacy">سياسة الخصوصيّة</Link>
-          <Link href="/contact">تواصل معنا</Link>
+          <a href="mailto:support@marqom.net" className="footer-support">الدعم: <span dir="ltr">support@marqom.net</span></a>
           <Link href="/report">الإبلاغ عن محتوى</Link>
         </nav>
       </div>

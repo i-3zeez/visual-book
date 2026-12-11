@@ -1781,6 +1781,12 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
   .social-strip-inner { justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .icon-btn.social-btn:is(:hover, :focus-visible) { transform: none; } }
+/* أيقونات التواصل روابط خارجية: لا تأخذ لون الروابط الخارجية عند المرور ولا حدّها السفلي */
+html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: var(--accent-ink); border-color: var(--accent); }
+.social-title a { color: inherit; transition: opacity 0.25s; }
+.social-title a:is(:hover, :focus-visible) { opacity: 0.75; }
+.footer-support span { unicode-bidi: isolate; }
+.contact-social { display: flex; justify-content: center; margin: 1.6rem 0 0.4rem; }
 
 /* كلمة «مَرقوم» داخل نصوص صفحات التعريف (عن مَرقوم، كلمة المؤسّس، الرؤية) */
 .brand-word { font-weight: 700; color: inherit; }

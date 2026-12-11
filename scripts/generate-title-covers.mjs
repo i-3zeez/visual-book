@@ -334,6 +334,17 @@ ${[-66, -22, 22, 66].map((x) => `<line x1="${x}" y1="${-50 - Math.sqrt(Math.max(
 ${heart(-95, -95, 0.45)}${heart(110, 90, 0.35)}` },
 
   // جسر على قناة وفانوس وشمس شاحبة لا تغيب (ليالي بطرسبرغ البيضاء)
+  // ساعتان وشعاع ضوء يتردّد بينهما: تعريف التزامن
+  "electrodynamics-moving-bodies-1": { bg: ["#0a1020", "#1e3058", "#7a8ab0"], frame: "ring", art: `
+<circle cx="-95" cy="-20" r="62" fill="${INK}" stroke-width="4"/><circle cx="95" cy="-20" r="62" fill="${INK}" stroke-width="4"/>
+${[-95, 95].map((x) => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((k) => { const a = (k * Math.PI) / 6; return `<line x1="${x + 50 * Math.sin(a)}" y1="${-20 - 50 * Math.cos(a)}" x2="${x + 56 * Math.sin(a)}" y2="${-20 - 56 * Math.cos(a)}" stroke-width="2"/>`; }).join("")).join("")}
+<path d="M-95,-20 L-95,-62 M-95,-20 L-68,-8" stroke-width="4"/><path d="M95,-20 L95,-58 M95,-20 L118,-34" stroke-width="4"/>
+<path d="M-30,-32 L30,-32" stroke-width="3"/><path d="M18,-40 L30,-32 L18,-24" stroke-width="3"/>
+<path d="M30,-8 L-30,-8" stroke-width="3" opacity=".8"/><path d="M-18,-16 L-30,-8 L-18,0" stroke-width="3" opacity=".8"/>
+<rect x="-150" y="70" width="300" height="16" rx="3" fill="url(#eg)" stroke="none"/>
+<path d="M-60,118 L60,118" stroke-width="3"/><path d="M42,106 L60,118 L42,130" stroke-width="3"/>
+${star(0, -150, 16)}${star(-60, -150, 7)}${star(60, -150, 7)}` },
+
   "white-nights": { bg: ["#1a2440", "#4a5a80", "#c8c0a8"], frame: "ring", art: `
 <circle cx="70" cy="-110" r="46" fill="#f4ecd0" stroke="none" opacity=".85"/><circle cx="70" cy="-110" r="80" fill="#f4ecd0" stroke="none" opacity=".12"/>
 <path d="M-175,60 L-150,60 C-110,-30 110,-30 150,60 L175,60 L175,90 L-175,90 Z" fill="${INK}" stroke-width="5"/>

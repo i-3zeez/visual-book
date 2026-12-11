@@ -126,6 +126,13 @@ export default async function ScienceEntryPage({ params }: Props) {
             </section>
           )}
 
+          {e.sections?.map((sec, n) => (
+            <section key={sec.title} className="section" id={`part-${n + 1}`}>
+              <h2>{sec.title}</h2>
+              <div className="prose">{sec.paras.map((t, i) => <p key={i}><M names={names} text={t} /></p>)}</div>
+            </section>
+          ))}
+
           {!!people.length && (
             <section className="section" id="people">
               <h2>{people.length > 1 ? "العلماء المرتبطون" : "العالِم المرتبط"}</h2>

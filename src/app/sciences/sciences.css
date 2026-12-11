@@ -74,3 +74,11 @@
 @media (prefers-reduced-motion: reduce) { .sc-card, .sc-branch { transition: none; } .sc-card:hover, .sc-branch:hover { transform: none; } }
 .sc-math { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; white-space: nowrap; unicode-bidi: isolate; }
 @media (max-width: 520px) { .sc-math { white-space: normal; } }
+
+/* صفحة القسم: تاريخ التخصّص ← أبرز العلماء ← القوانين والشروحات */
+.sc-part { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.4rem); color: var(--accent); text-align: center; margin: 2.5rem 0 1.4rem; }
+.sc-part::after { content: "✦"; display: block; font-size: 0.9rem; color: var(--gold, var(--accent)); margin-top: 0.3rem; }
+.sc-history { max-width: 52rem; margin-inline: auto; }
+.sc-era { padding: 1rem 0 0.4rem; border-top: 1px solid var(--line); }
+.sc-era h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.4rem; color: var(--accent); margin: 0.4rem 0 0.6rem; }
+.sc-scientists { padding-bottom: 1rem; }

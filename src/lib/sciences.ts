@@ -26,6 +26,12 @@ export interface Branch {
   kinds: ScienceKind[];
 }
 
+/** تاريخ التخصّص وأبرز علمائه: content/sciences/branches.json */
+export interface BranchInfo {
+  history: { title: string; paras: string[] }[];
+  scientists: string[];
+}
+
 export const BRANCHES: readonly Branch[] = [
   {
     id: "chemistry",
@@ -132,6 +138,11 @@ export interface ScienceEntry {
 }
 
 const DIR = path.join(process.cwd(), "content", "sciences");
+
+export const getBranchInfo = cache(async (id: BranchId): Promise<BranchInfo> => {
+  const all = JSON.parse(await readFile(path.join(DIR, "branches.json"), "utf8")) as Record<string, BranchInfo>;
+  return all[id] ?? { history: [], scientists: [] };
+});
 
 export const getBranch = (id: string) => BRANCHES.find((b) => b.id === id);
 export const kindOf = (b: Branch, kind: string) => b.kinds.find((k) => k.id === kind);

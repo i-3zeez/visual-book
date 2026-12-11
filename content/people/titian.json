@@ -39,6 +39,10 @@
     }
   },
   "summary": "رسّام إيطالي، سيّد اللون في مدرسة البندقية، ورسّام الملوك والأباطرة في عصره.",
+  "portrait": {
+    "commons": "Titian - Self-portrait (Museo del Prado).jpg",
+    "alt": "صورة تيتيان"
+  },
   "bio": {
     "early": [
       "وُلد في بييفي دي كادوري في جبال الألب، وأُرسل صغيراً إلى البندقية فتتلمذ على جوفاني بلّيني، وعمل مع جورجوني."
@@ -112,7 +116,15 @@
     }
   ],
   "relations": [
-    {"to": "van-dyck", "type": "influenced", "note": "درس فان دايك لوحات تيتيان في إيطاليا وملأ بها دفتر رسومه.", "source": {"name": "Wikipedia — Anthony van Dyck", "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"}},
+    {
+      "to": "van-dyck",
+      "type": "influenced",
+      "note": "درس فان دايك لوحات تيتيان في إيطاليا وملأ بها دفتر رسومه.",
+      "source": {
+        "name": "Wikipedia — Anthony van Dyck",
+        "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"
+      }
+    },
     {
       "to": "rubens",
       "type": "influenced",

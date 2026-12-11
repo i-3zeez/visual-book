@@ -41,6 +41,10 @@
     }
   },
   "summary": "صاحبة «مرتفعات وذرينغ»، روايتها الوحيدة التي صارت من أعظم روايات الإنجليزية.",
+  "portrait": {
+    "commons": "Emily Brontë by Patrick Branwell Brontë restored.jpg",
+    "alt": "صورة إميلي برونتي"
+  },
   "bio": {
     "early": [
       "وُلدت في ثورنتون ونشأت في هاورث بين المستنقعات التي أحبّتها، وكتبت مع أختها آن قصص عالم «غوندال» الخيالي."
@@ -100,7 +104,15 @@
     }
   ],
   "relations": [
-    {"to": "dickinson", "type": "influenced", "note": "أحبّت إميلي ديكنسون شعر إميلي برونتي، فقُرئت قصيدتها «لستُ ذات روح جبانة» في جنازتها.", "source": {"name": "Wikipedia — Emily Dickinson", "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"}},
+    {
+      "to": "dickinson",
+      "type": "influenced",
+      "note": "أحبّت إميلي ديكنسون شعر إميلي برونتي، فقُرئت قصيدتها «لستُ ذات روح جبانة» في جنازتها.",
+      "source": {
+        "name": "Wikipedia — Emily Dickinson",
+        "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+      }
+    },
     {
       "to": "charlotte-bronte",
       "type": "family",

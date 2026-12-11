@@ -37,6 +37,11 @@
     }
   },
   "summary": "من أعظم رياضيي القرن الثامن عشر، صاحب «الميكانيكا التحليلية» التي أعادت صياغة نيوتن بالرياضيات وحدها.",
+  "portrait": {
+    "commons": "Lagrange crop.jpg",
+    "alt": "صورة لاغرانج",
+    "license": "CC0"
+  },
   "bio": {
     "early": [
       "وُلد في تورينو لأسرة فرنسية إيطالية، وانجذب إلى الرياضيات في السابعة عشرة، فصار أستاذاً في التاسعة عشرة."
@@ -67,7 +72,15 @@
     }
   ],
   "relations": [
-    {"to": "cauchy", "type": "influenced", "note": "لاحظ لاغرانج نبوغ كوشي صغيراً ونصح أباه بأن يعلّمه اللغات قبل الرياضيات.", "source": {"name": "Wikipedia — Augustin-Louis Cauchy", "url": "https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy"}}
+    {
+      "to": "cauchy",
+      "type": "influenced",
+      "note": "لاحظ لاغرانج نبوغ كوشي صغيراً ونصح أباه بأن يعلّمه اللغات قبل الرياضيات.",
+      "source": {
+        "name": "Wikipedia — Augustin-Louis Cauchy",
+        "url": "https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy"
+      }
+    }
   ],
   "journeys": [
     {

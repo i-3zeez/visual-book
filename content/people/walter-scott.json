@@ -37,6 +37,10 @@
     }
   },
   "summary": "مبتكر الرواية التاريخية، صاحب «آيفنهو» و«الطلسم» التي صوّر فيها صلاح الدين نبيلاً كريماً.",
+  "portrait": {
+    "commons": "Sir Thomas Lawrence (1769-1830) - Sir Walter Scott (1771-1832) - RCIN 400644 - Royal Collection.jpg",
+    "alt": "صورة والتر سكوت"
+  },
   "bio": {
     "early": [
       "وُلد في إدنبرة، وأصابه شلل الأطفال صغيراً فقضى طفولته في الريف يسمع حكايات الحدود الأسكتلندية."
@@ -98,8 +102,24 @@
     }
   ],
   "relations": [
-    {"to": "cooper", "type": "influenced", "note": "لُقّب كوبر «سكوت أمريكا» لأنه نقل رواية سكوت التاريخية إلى البراري الأمريكية.", "source": {"name": "Wikipedia — James Fenimore Cooper", "url": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper"}},
-    {"to": "donizetti", "type": "inspired", "note": "بنى دونيزيتي أوبرا «لوتشيا دي لاميرمور» (1835) على رواية سكوت «عروس لاميرمور».", "source": {"name": "Wikipedia — Lucia di Lammermoor", "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor"}},
+    {
+      "to": "cooper",
+      "type": "influenced",
+      "note": "لُقّب كوبر «سكوت أمريكا» لأنه نقل رواية سكوت التاريخية إلى البراري الأمريكية.",
+      "source": {
+        "name": "Wikipedia — James Fenimore Cooper",
+        "url": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper"
+      }
+    },
+    {
+      "to": "donizetti",
+      "type": "inspired",
+      "note": "بنى دونيزيتي أوبرا «لوتشيا دي لاميرمور» (1835) على رواية سكوت «عروس لاميرمور».",
+      "source": {
+        "name": "Wikipedia — Lucia di Lammermoor",
+        "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor"
+      }
+    },
     {
       "to": "jane-austen",
       "type": "wrote-about",

@@ -32,6 +32,10 @@
     }
   },
   "summary": "أبو الرسم الحديث، حوّل الطبيعة إلى أشكال هندسية ورسم جبل سانت فيكتوار عشرات المرات.",
+  "portrait": {
+    "commons": "Paul-Cezanne.jpg",
+    "alt": "صورة سيزان"
+  },
   "bio": {
     "early": [
       "وُلد في إكس أون بروفانس لأب مصرفي ثري، وصادق إميل زولا في المدرسة."
@@ -81,8 +85,24 @@
     }
   ],
   "relations": [
-    {"to": "matisse", "type": "influenced", "note": "اشترى ماتيس لوحة «المستحمّات الثلاث» لسيزان سنة 1899 وسمّاه «أبانا جميعاً».", "source": {"name": "Wikipedia — Henri Matisse", "url": "https://en.wikipedia.org/wiki/Henri_Matisse"}},
-    {"to": "picasso", "type": "influenced", "note": "استلهم بيكاسو وبراك بناء الأشكال عند سيزان في ابتكار التكعيبية.", "source": {"name": "Wikipedia — Cubism", "url": "https://en.wikipedia.org/wiki/Cubism"}},
+    {
+      "to": "matisse",
+      "type": "influenced",
+      "note": "اشترى ماتيس لوحة «المستحمّات الثلاث» لسيزان سنة 1899 وسمّاه «أبانا جميعاً».",
+      "source": {
+        "name": "Wikipedia — Henri Matisse",
+        "url": "https://en.wikipedia.org/wiki/Henri_Matisse"
+      }
+    },
+    {
+      "to": "picasso",
+      "type": "influenced",
+      "note": "استلهم بيكاسو وبراك بناء الأشكال عند سيزان في ابتكار التكعيبية.",
+      "source": {
+        "name": "Wikipedia — Cubism",
+        "url": "https://en.wikipedia.org/wiki/Cubism"
+      }
+    },
     {
       "to": "zola",
       "type": "friend",

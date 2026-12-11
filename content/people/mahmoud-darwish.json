@@ -41,6 +41,11 @@
     }
   },
   "summary": "أشهر شعراء فلسطين في القرن العشرين، نقل قصيدة الأرض والهوية من الخطابة إلى الغناء والتأمّل، وصاحب «جدارية» و«ورد أقلّ».",
+  "portrait": {
+    "commons": "MahmoudDarwish.jpg",
+    "alt": "صورة محمود درويش",
+    "license": "CC BY-SA 3.0 — Amer Shomali"
+  },
   "bio": {
     "early": [
       "وُلد في قرية البروة شرق عكّا سنة 1941، وخرج مع أهله طفلاً في نكبة 1948 إلى لبنان، ثم عادوا متسلّلين بعد عام فوجدوا قريتهم قد مُحيت، فنشأ في قرى الجليل «حاضراً غائباً» في أرضه.",
@@ -290,7 +295,15 @@
     }
   ],
   "relations": [
-    {"to": "edward-said", "type": "wrote-about", "note": "رثى درويش صديقه إدوارد سعيد بقصيدة «طباق».", "source": {"name": "Wikipedia — Mahmoud Darwish", "url": "https://en.wikipedia.org/wiki/Mahmoud_Darwish"}},
+    {
+      "to": "edward-said",
+      "type": "wrote-about",
+      "note": "رثى درويش صديقه إدوارد سعيد بقصيدة «طباق».",
+      "source": {
+        "name": "Wikipedia — Mahmoud Darwish",
+        "url": "https://en.wikipedia.org/wiki/Mahmoud_Darwish"
+      }
+    },
     {
       "to": "samih-al-qasim",
       "type": "friend",

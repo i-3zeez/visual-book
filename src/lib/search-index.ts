@@ -38,7 +38,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     }
   }
   out.push({ t: "المجلّة الشهرية", h: "/magazine", k: "section", s: ["pages", "magazine"], w: 2 });
-  out.push({ t: "العلوم", d: "الكيمياء والفيزياء والفلك والطب والنبات", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
+  out.push({ t: "العلوم", d: "الفلك والطب والكيمياء والفيزياء والأحياء وعلم الأرض وعلم النفس", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
   for (const e of SCIENCE_LINKS) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages", "science"], w: 2 });
   for (const e of EXPLORE) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages"], w: 2 });
 
@@ -93,7 +93,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
 
   // أقسام العلوم: قوانين الفيزياء ومواد الفلك والطب
   for (const e of await getAllScienceEntries()) {
-    out.push({ t: e.title, d: getBranch(e.branch)?.name, h: scienceHref(e), k: "topic", s: ["science"], x: [e.titleLatin, e.summary].filter(Boolean).join(" "), w: 3 });
+    out.push({ t: e.title, d: [getBranch(e.branch)?.name, getBranch(e.branch)?.kinds.find((k) => k.id === e.kind)?.name].filter(Boolean).join(" · "), h: scienceHref(e), k: "topic", s: ["science"], x: [e.titleLatin, e.summary].filter(Boolean).join(" "), w: 3 });
   }
 
   // المجلة

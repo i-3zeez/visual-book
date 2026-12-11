@@ -1,4 +1,4 @@
-/* ——— أقسام العلوم: الفيزياء والفلك والطب ——— */
+/* ——— أقسام العلوم: سبعة فروع وأقسامها الفرعية ——— */
 .sc-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.2rem; padding: 1rem 0 4rem; }
 .sc-branch {
   display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;
@@ -10,6 +10,7 @@
 .sc-branch-icon { font-size: 2.6rem; line-height: 1; color: var(--gold, var(--accent)); }
 .sc-branch strong { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); }
 .sc-branch-tag { color: var(--ink-soft); }
+.sc-branch-subs { font-size: 0.85rem; color: var(--muted); line-height: 1.9; }
 .sc-branch-count { font-size: 0.9rem; color: var(--muted); }
 
 .sc-switch { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 1.2rem; }
@@ -28,6 +29,13 @@
 .sc-card-sum { color: var(--ink-soft); line-height: 1.8; font-size: 0.98rem; }
 .sc-card-year { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
 .sc-card-kind { font-size: 0.78rem; color: var(--gold, var(--muted)); letter-spacing: 0; }
+.sc-kinds { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; }
+.sc-kinds a { padding: 0.35rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; background: var(--surface); }
+.sc-kinds a:hover { border-color: var(--gold, var(--accent)); color: var(--accent); }
+.sc-kinds small { color: var(--muted); margin-inline-start: 0.2rem; }
+.sc-kind { scroll-margin-top: 5rem; }
+.sc-kind-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.8rem); color: var(--accent); margin: 1.6rem 0 0.2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.sc-kind-desc { color: var(--muted); margin: 0 0 1rem; font-size: 0.95rem; }
 .sc-order-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1.25rem; }
 
 .sc-figure { margin: 0 auto 1.5rem; max-width: 760px; text-align: center; }

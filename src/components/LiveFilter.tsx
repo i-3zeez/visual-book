@@ -14,12 +14,12 @@ import { CloseIcon, SearchIcon } from "./Icons";
 /** البطاقات التي تُصفّى في أي قسم: كتب، لوحات، أعلام، مدارس، مشاركات الزوّار، مقالات المجلة */
 const ITEMS = [
   ".book-card", ".art-card", ".pp-card", ".pp-school", ".vs-note-card", ".upcoming-card",
-  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item",
+  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item", ".sc-card",
 ].join(", ");
 /** الحاويات التي تختفي إن لم يبقَ فيها شيء مطابق */
-const GROUPS = [".shelf-block", ".pp-hall", ".subshelf-panel", ".section", ".mag-latest", ".mood"].join(", ");
+const GROUPS = [".shelf-block", ".pp-hall", ".subshelf-panel", ".section", ".mag-latest", ".mood", ".sc-kind"].join(", ");
 /** عنوان البطاقة لإكمال الكلمة داخل الحقل */
-const TITLE = "h3, .pp-card-name, .pp-school strong, .mag-toc-title, .mag-mini-title, .upcoming-name, .vs-note-card h3";
+const TITLE = "h3, .pp-card-name, .pp-school strong, .mag-toc-title, .mag-mini-title, .upcoming-name, .vs-note-card h3, .sc-card-title";
 
 function titleOf(el: Element) {
   return (el.querySelector(TITLE)?.textContent ?? el.getAttribute("aria-label") ?? "").trim();

@@ -47,16 +47,16 @@ export function SiteNav() {
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
   const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
 
-  /** «الفن»: الموسيقى واللوحات الفنية بفرعيها (العالمية ولوحات المُبدعين) في قائمة واحدة */
-  const artShelf = shelves.find((s) => s.id === "art");
+  /** «الفن»: ينسدل منه الموسيقى واللوحات الفنية فقط، وفرعا اللوحات داخل صفحتها */
   const artLinks: ExploreLink[] = [
     ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: "أعلام الموسيقى ومقطوعاتهم" })),
-    ...(artShelf?.subs ?? []).map((sub) => ({ href: subHref("art", sub.id), name: sub.name, description: sub.source === "visitors" ? "من مشاركات الزوّار" : "لوحات من الملكية العامة" })),
+    { href: "/shelves/art", name: "اللوحات الفنية", description: "لوحات فنية عالمية · من لوحات أعضاء مَرقوم" },
   ];
-  /** «النثر»: فروع الشعر والخواطر */
-  const proseLinks: ExploreLink[] = shelves
-    .filter((s) => s.id === "poetry" || s.id === "reflections")
-    .flatMap((s) => (s.subs ?? []).map((sub) => ({ href: subHref(s.id, sub.id), name: sub.name, description: `${s.short} · ${sub.source === "visitors" ? "من مشاركات الزوّار" : sub.source === "poets" ? "سيرهم ومقتطفات" : "نصوص من الملكية العامة"}` })));
+  /** «النثر»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
+  const proseLinks: ExploreLink[] = [
+    { href: "/shelves/poetry", name: "الشعر", description: "الشعر العربي · شعر الحَداثة · من أشعار أعضاء مَرقوم" },
+    { href: "/shelves/reflections", name: "الخواطر", description: "خواطر الأدباء · من أقلام أعضاء مَرقوم" },
+  ];
   const artActive = MAIN_SECTIONS.some((m) => mainActive(m.match)) || active("art") || pathname.startsWith("/art/");
 
   /** قائمة منسدلة بروابط بسيطة (العلوم، استكشف) */

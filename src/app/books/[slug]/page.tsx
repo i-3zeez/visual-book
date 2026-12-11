@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { StickyBar } from "@/components/StickyBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getBook, getBookSlugs, getTableOfContents } from "@/lib/books";
+import { getAllBooks, getBook, getBookSlugs, getTableOfContents } from "@/lib/books";
+import { partOf } from "@/lib/book-parts";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
@@ -30,6 +31,13 @@ export default async function BookPage({ params }: Props) {
   const toc = await getTableOfContents(slug);
   const noun = workNoun(book.category, book.shelf);
   const hasCast = !!book.characters?.length;
+  const me = partOf(slug);
+  const parts = me
+    ? (await getAllBooks())
+        .filter((b) => b.title === book.title && partOf(b.slug)?.base === me.base)
+        .map((b) => ({ slug: b.slug, n: partOf(b.slug)!.n }))
+        .sort((a, b) => a.n - b.n)
+    : [];
 
   return (
     <>
@@ -40,6 +48,14 @@ export default async function BookPage({ params }: Props) {
           <div>
             <h1>{book.title}</h1>
             {book.subtitle && <div className="subtitle">{book.subtitle}</div>}
+            {parts.length > 1 && (
+              <nav className="book-parts" aria-label={`أجزاء ${book.title}`}>
+                <span>أجزاء {noun.noun}:</span>
+                {parts.map((p) => (
+                  <Link key={p.slug} href={`/books/${p.slug}`} aria-current={p.slug === slug ? "page" : undefined} aria-label={`الجزء ${arabicNumber(p.n)}`}>{arabicNumber(p.n)}</Link>
+                ))}
+              </nav>
+            )}
             <div className="author">
               {book.author}
               {book.authorDates ? ` (${book.authorDates})` : ""}

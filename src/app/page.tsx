@@ -5,6 +5,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid } from "@/components/Shelf";
+import { groupParts } from "@/lib/book-parts";
 import { ShelfBrowser } from "@/components/SubShelf";
 import { SHELVES, subHref } from "@/lib/shelves";
 import { LogoMark } from "@/components/Logo";
@@ -99,7 +100,7 @@ export default async function LibraryPage() {
             ) : (
               <Rail label={s.name}>
                 <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} limit={HOME_ITEMS}
-                  more={<RailMore href={`/shelves/${s.id}`} label={`عرض الكل (${arabicNumber(books.filter((b) => b.shelf === s.id).length)})`} />} />
+                  more={<RailMore href={`/shelves/${s.id}`} label={`عرض الكل (${arabicNumber(groupParts(books.filter((b) => b.shelf === s.id)).length)})`} />} />
               </Rail>
             )}
           </div>

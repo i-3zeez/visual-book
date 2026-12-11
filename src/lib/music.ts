@@ -195,10 +195,15 @@ export function startMusic() {
     saveResumePosition();
     if (audio && !audio.paused) fadeTo(0, undefined, 400);
   };
-  window.addEventListener("beforeunload", fadeOutOnLeave);
+  // pagehide وحده (لا beforeunload): روابط البريد والهاتف تطلق beforeunload دون أن تُغادَر الصفحة،
+  // فكانت الموسيقى تخفت إلى الصمت وتبقى صامتة
   window.addEventListener("pagehide", fadeOutOnLeave);
   // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي
   window.addEventListener("pageshow", (e) => { if (e.persisted) void tryPlay(); });
+  // عودة التبويب إلى الواجهة: إن خفت الصوت لسبب عابر نعيده إلى مستواه
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && audio && !audio.paused && shouldPlay() && audio.volume < MUSIC_VOLUME - 0.01) fadeTo(MUSIC_VOLUME);
+  });
 
   // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)
   const isNarration = (t: EventTarget | null) =>

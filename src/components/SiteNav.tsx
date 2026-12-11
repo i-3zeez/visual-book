@@ -142,10 +142,10 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
-        {/* «الكتب» قبل «العلوم» (طلب المالك 11 ديسمبر) */}
-        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
         {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
-        {menu("arts", "الفن", artLinks, artActive)}
+        {/* الترتيب (طلب المالك 11 ديسمبر مساءً): الكتب، الأدب، العلوم، الفنون */}
+        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
+        {menu("arts", "الفنون", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
       </nav>
@@ -191,9 +191,9 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
-            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
             {sheetMenu("prose", "الأدب", proseLinks)}
-            {sheetMenu("arts", "الفن", artLinks)}
+            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
+            {sheetMenu("arts", "الفنون", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}
           </nav>

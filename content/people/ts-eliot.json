@@ -38,6 +38,10 @@
     }
   },
   "summary": "شاعر وناقد أمريكي-بريطاني، صاحب «الأرض اليباب»، أثّر تأثيراً كبيراً في الشعر الحرّ العربي.",
+  "portrait": {
+    "commons": "Thomas Stearns Eliot by Lady Ottoline Morrell (1934).jpg",
+    "alt": "صورة ت. س. إليوت"
+  },
   "bio": {
     "early": [
       "وُلد في سانت لويس، ودرس في هارفارد الفلسفة واللغات، ثم في السوربون وأكسفورد."
@@ -126,7 +130,15 @@
     }
   ],
   "relations": [
-    {"to": "salah-abdel-sabour", "type": "influenced", "note": "تأثّر صلاح عبد الصبور بإليوت في شعره ومسرحه الشعري.", "source": {"name": "Wikipedia — Salah Abdel Sabour", "url": "https://en.wikipedia.org/wiki/Salah_Abdel_Sabour"}},
+    {
+      "to": "salah-abdel-sabour",
+      "type": "influenced",
+      "note": "تأثّر صلاح عبد الصبور بإليوت في شعره ومسرحه الشعري.",
+      "source": {
+        "name": "Wikipedia — Salah Abdel Sabour",
+        "url": "https://en.wikipedia.org/wiki/Salah_Abdel_Sabour"
+      }
+    },
     {
       "to": "al-sayyab",
       "type": "influenced",

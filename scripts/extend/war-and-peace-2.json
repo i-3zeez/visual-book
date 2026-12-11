@@ -1,0 +1,162 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "فوج تحت براوناو",
+    "kind": "field",
+    "mood": "انتظار",
+    "description": "فوج مشاة مصطفّ في حقل خريفيّ قرب قلعة نمساوية.",
+    "prompt": "An infantry regiment lined up in an autumn field near an Austrian fortress, 1805 uniforms",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "وصول القائد",
+    "kind": "field",
+    "mood": "هيبة",
+    "description": "عربة زرقاء تجرّها ستّة خيول على طريق واسع أمام صفوف الجنود.",
+    "prompt": "A blue carriage drawn by six horses on a wide road before ranks of soldiers",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الخريطة المبسوطة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "خريطة كبيرة مبسوطة على طاولة في مكتب عسكريّ بشموع.",
+    "prompt": "A large map spread on a table in a candle-lit military study, 1805",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "صباح في زالتسينيك",
+    "kind": "alley",
+    "mood": "مرح",
+    "description": "قرية ألمانية صغيرة في الصباح وحصان عند درجة بيت ريفيّ.",
+    "prompt": "A small German village in the morning, a horse at the steps of a farmhouse",
+    "moods": [
+     "joy"
+    ]
+   },
+   {
+    "title": "الكيس المفقود",
+    "kind": "room",
+    "mood": "قلق",
+    "description": "غرفة بسيطة فيها سرير ووسادتان مرميّتان على الأرض.",
+    "prompt": "A simple room with a bed and two pillows thrown on the floor",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فرمى دينيسوف الوسادتين"
+   },
+   {
+    "title": "النُزل",
+    "kind": "room",
+    "mood": "مواجهة",
+    "description": "غرفة نُزل ريفيّ نمساويّ بطاولات خشبية ونافذة.",
+    "prompt": "A rural Austrian inn room with wooden tables and a window, early 19th century",
+    "moods": [
+     "revolt"
+    ],
+    "anchor": "وفي الغرفة الثانية من النُزل"
+   }
+  ],
+  "4": [
+   {
+    "title": "شرف الفوج",
+    "kind": "room",
+    "mood": "كرامة",
+    "description": "ضبّاط هوسار مجتمعون في غرفة على ضوء المساء.",
+    "prompt": "Hussar officers gathered in a room in evening light, 1805 uniforms",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فوق الإنس",
+    "kind": "mountain",
+    "mood": "صفاء",
+    "description": "مدينة صغيرة بسقوف حمراء وجسر، ونهر الدانوب وغابات صنوبر تحت المطر والشمس.",
+    "prompt": "A small town with red roofs and a bridge, the Danube and pine forests under rain and sun",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الزحام على الجسر",
+    "kind": "river",
+    "mood": "زحام",
+    "description": "جسر خشبيّ مزدحم بالجنود والعربات فوق نهر سريع.",
+    "prompt": "A wooden bridge crowded with soldiers and carts over a fast river",
+    "moods": [
+     "patience"
+    ]
+   },
+   {
+    "title": "بدويّ",
+    "kind": "river",
+    "mood": "حدّة",
+    "description": "حصان أسود جميل ينفث الزبد على جسر خشبيّ.",
+    "prompt": "A handsome black horse foaming at the bit on a wooden bridge",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "وهو يهمز حصانه الأسود الجميل"
+   }
+  ],
+  "7": [
+   {
+    "title": "الخطّ الفاصل",
+    "kind": "field",
+    "mood": "ترقّب",
+    "description": "سرب خيّالة ينتظر عند نهر ومرتفع بعيد عليه جنود زرق.",
+    "prompt": "A cavalry squadron waiting by a river, distant blue-coated troops on a far ridge",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الجسر المشتعل",
+    "kind": "river",
+    "mood": "خطر",
+    "description": "جسر خشبيّ يتصاعد منه دخان كثيف عند الغروب.",
+    "prompt": "A wooden bridge sending up thick smoke at sunset",
+    "moods": [
+     "loss"
+    ],
+    "anchor": "فقد ارتفع منه دخان كثيف"
+   },
+   {
+    "title": "سماء الدانوب",
+    "kind": "dusk",
+    "mood": "حنين",
+    "description": "الدانوب عند الغروب وجبال زرقاء بعيدة وغابات صنوبر في الضباب.",
+    "prompt": "The Danube at sunset, distant blue mountains and pine forests in mist",
+    "moods": [
+     "hope"
+    ],
+    "anchor": "فأشاح نيكولاي روستوف بوجهه"
+   }
+  ]
+ }
+}

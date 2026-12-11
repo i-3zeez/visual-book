@@ -33,6 +33,10 @@
     }
   },
   "summary": "مؤلّف «قصيدة النشوة» و«بروميثيوس»، حلم بموسيقى تجمع الصوت واللون.",
+  "portrait": {
+    "commons": "Scriabin 1909 Cropped.jpg",
+    "alt": "صورة سكريابين"
+  },
   "bio": {
     "early": [
       "وُلد في موسكو، وتعلّم البيانو عند زفيريف مع رحمانينوف، ثم تخرّج في معهد موسكو سنة 1892."
@@ -74,7 +78,15 @@
     }
   ],
   "relations": [
-    {"to": "pasternak", "type": "influenced", "note": "كان سكريابين صديق أسرة باسترناك، فدرس الفتى التأليف ست سنين بتشجيعه قبل أن يتركه للشعر.", "source": {"name": "Wikipedia — Boris Pasternak", "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"}},
+    {
+      "to": "pasternak",
+      "type": "influenced",
+      "note": "كان سكريابين صديق أسرة باسترناك، فدرس الفتى التأليف ست سنين بتشجيعه قبل أن يتركه للشعر.",
+      "source": {
+        "name": "Wikipedia — Boris Pasternak",
+        "url": "https://en.wikipedia.org/wiki/Boris_Pasternak"
+      }
+    },
     {
       "to": "rachmaninoff",
       "type": "friend",

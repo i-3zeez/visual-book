@@ -135,6 +135,8 @@ export interface ScienceEntry {
   sources: { title: string; url?: string }[];
   /** ترتيب داخل النوع */
   order?: number;
+  /** سنة تقريبية للترتيب الزمني حين لا تكون year رقماً دقيقاً (أقدم توثيق أو اكتشاف) */
+  sortYear?: number;
 }
 
 const DIR = path.join(process.cwd(), "content", "sciences");
@@ -148,6 +150,9 @@ export const getBranch = (id: string) => BRANCHES.find((b) => b.id === id);
 export const kindOf = (b: Branch, kind: string) => b.kinds.find((k) => k.id === kind);
 export const scienceHref = (e: Pick<ScienceEntry, "branch" | "slug">) => `/sciences/${e.branch}/${e.slug}`;
 
+/** سنة الاكتشاف المعتمدة للترتيب */
+export const discoveryYear = (e: Pick<ScienceEntry, "year" | "sortYear">) => e.sortYear ?? e.year ?? 9999;
+
 const loadBranch = cache(async (branch: BranchId): Promise<ScienceEntry[]> => {
   let files: string[] = [];
   try {
@@ -158,9 +163,8 @@ const loadBranch = cache(async (branch: BranchId): Promise<ScienceEntry[]> => {
   const all = await Promise.all(
     files.map(async (f) => ({ ...(JSON.parse(await readFile(path.join(DIR, branch, f), "utf8")) as ScienceEntry), slug: f.replace(/\.json$/, ""), branch })),
   );
-  const b = getBranch(branch)!;
-  const kindIndex = (k: string) => b.kinds.findIndex((x) => x.id === k);
-  return all.sort((a, z) => kindIndex(a.kind) - kindIndex(z.kind) || (a.order ?? 999) - (z.order ?? 999) || (a.year ?? 0) - (z.year ?? 0));
+  // الترتيب حسب أقدمية الاكتشاف (طلب المالك 11 ديسمبر)
+  return all.sort((a, z) => discoveryYear(a) - discoveryYear(z) || (a.order ?? 999) - (z.order ?? 999));
 });
 
 export const getBranchEntries = (branch: BranchId) => loadBranch(branch);
@@ -179,7 +183,7 @@ const yearNf = new Intl.NumberFormat("ar-u-nu-arab", { useGrouping: false });
 
 /** سنة مقروءة بأرقام عربية بلا فواصل: «١٦٨٧م» أو «٢٥٠ ق.م» */
 export function yearText(e: Pick<ScienceEntry, "year" | "yearLabel">, digits: (n: number) => string = (n) => yearNf.format(n)) {
-  if (e.yearLabel) return e.yearLabel;
+  if (e.yearLabel) return e.yearLabel.replace(/\d+/g, (d) => digits(Number(d)));
   if (e.year === undefined) return "";
   return e.year < 0 ? `${digits(-e.year)} ق.م` : `${digits(e.year)}م`;
 }

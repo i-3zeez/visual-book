@@ -45,6 +45,8 @@ export interface Book {
   year?: number;
   /** المصنّف (نوع العمل) للترتيب والعرض، مثل: رواية رمزية، معلّقات، مقالات */
   category?: string;
+  /** القسم داخل رفّ الكتب (معرّف من subs في src/lib/shelves.ts)، مثل novels أو history */
+  section?: string;
   description: string;
   longDescription?: string[];
   /** overlayTitle: كتابة العنوان والمؤلف فوق صورة الغلاف بخطوط الموقع */
@@ -136,5 +138,5 @@ export interface Page {
 /** نسخة مختصرة من الكتاب لصفحة المكتبة */
 export type BookSummary = Pick<
   Book,
-  "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags" | "year" | "category"
+  "slug" | "title" | "subtitle" | "author" | "description" | "cover" | "accentColor" | "pageCount" | "status" | "tags" | "year" | "category" | "section"
 > & { pageIds: string[]; shelf: ShelfId };

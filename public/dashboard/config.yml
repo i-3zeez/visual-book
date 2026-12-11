@@ -78,6 +78,20 @@ collections:
         hint: "نوع العمل كما يظهر على البطاقة ويُرتَّب به، مثل: رواية رمزية، رواية فلسفية، حكايات رمزية، معلّقات، مقالات، خواطر. اكتب الاسم نفسه للأعمال من النوع ذاته."
         widget: string
         required: false
+      - name: section
+        label: القسم داخل رفّ الكتب
+        hint: "لأعمال رفّ الكتب فقط: القسم الذي يظهر فيه الكتاب في القائمة المنسدلة."
+        widget: select
+        required: false
+        options:
+          - { label: "كتب التاريخ", value: history }
+          - { label: "كتب الفلسفة والفِكر", value: philosophy }
+          - { label: "كتب الروايات", value: novels }
+          - { label: "كتب السِيَر والتراجم", value: biography }
+          - { label: "كتب الجغرافيا والرحلات", value: travel }
+          - { label: "كتب الأطفال والناشئة", value: youth }
+          - { label: "كتب الأدب والحكمة", value: adab }
+          - { label: "كتب المسرح والملاحم", value: theatre }
       - name: shelf
         label: الرف
         widget: select

@@ -34,6 +34,11 @@ for (const slug of await listBooks()) {
   for (const f of ["title", "author", "description", "cover"]) if (!book[f]) errors.push(where(`الحقل ${f} مفقود`));
   const SHELF_IDS = ["books", "poetry", "reflections", "art"]; // يطابق src/lib/shelves.ts
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
+  {
+    // أقسام رفّ الكتب (src/lib/shelves.ts): كل كتاب في رفّ الكتب له قسم معروف
+    const BOOK_SECTIONS = ["history", "philosophy", "novels", "biography", "travel", "youth", "adab", "theatre"];
+    if ((book.shelf ?? "books") === "books" && !BOOK_SECTIONS.includes(book.section)) errors.push(where(`قسم رفّ الكتب مفقود أو غير معروف (section): ${book.section ?? "—"}`));
+  }
   checkMoods(book.moods, where);
   // ——— حقوق الملكية الفكرية: العمل غير المعتمد لا يُبنى في الموقع (src/lib/books.ts → getBook) ———
   const rights = evaluateRights(book);

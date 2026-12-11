@@ -35,7 +35,10 @@
     }
   },
   "summary": "أكثر «الخمسة» الروس أصالة، صاحب «بوريس غودونوف» و«لوحات من معرض».",
-  "portrait": {"commons": "Modest Musorgskiy 1876 (cropped).jpg", "alt": "موسورغسكي سنة 1876"},
+  "portrait": {
+    "commons": "Modest Musorgskiy 1876 (cropped).jpg",
+    "alt": "موسورغسكي سنة 1876"
+  },
   "bio": {
     "early": [
       "وُلد في ضيعة كاريفو لأسرة من النبلاء الملّاك، وعلّمته أمه البيانو، ثم دخل مدرسة ضبّاط الحرس."
@@ -57,7 +60,12 @@
     {
       "title": "ليلة على الجبل الأجرد",
       "year": 1867,
-      "kind": "قصيدة سمفونية"
+      "kind": "قصيدة سمفونية",
+      "audio": {
+        "commons": "Modest Mussorgsky - night on bald mountain.ogg",
+        "performer": "Musopen",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "بوريس غودونوف",
@@ -67,7 +75,12 @@
     {
       "title": "لوحات من معرض",
       "year": 1874,
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Modest Mussorgsky - Pictures at an Exhibition, movement 1.ogg",
+        "license": "ترخيص حرّ",
+        "part": "«النزهة» الافتتاحية"
+      }
     }
   ],
   "journeys": [

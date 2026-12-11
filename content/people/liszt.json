@@ -43,7 +43,10 @@
     }
   },
   "summary": "أعظم عازف بيانو في عصره، اخترع الحفلة المنفردة والقصيدة السمفونية.",
-  "portrait": {"commons": "FLisztFXD.jpg", "alt": "فرانز ليست"},
+  "portrait": {
+    "commons": "FLisztFXD.jpg",
+    "alt": "فرانز ليست"
+  },
   "bio": {
     "early": [
       "وُلد في رايدنغ بالمجر (النمسا اليوم) لأب موظف عند أمراء إسترهازي، فعزف علناً في التاسعة، ودرس في فيينا على تشيرني وسالييري، ثم في باريس."
@@ -65,12 +68,21 @@
     {
       "title": "الرابسوديات المجرية",
       "date": "1846–1885",
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Franz Liszt - Second Hungarian Rhapsody.ogg",
+        "license": "ترخيص حرّ",
+        "part": "الرابسودي الثانية"
+      }
     },
     {
       "title": "سوناتا البيانو في سي الصغير",
       "year": 1853,
-      "kind": "سوناتا"
+      "kind": "سوناتا",
+      "audio": {
+        "commons": "Liszt- sonata In B Minor.ogg",
+        "license": "ترخيص حرّ"
+      }
     },
     {
       "title": "سمفونية فاوست",
@@ -80,7 +92,12 @@
     {
       "title": "أحلام الحب",
       "year": 1850,
-      "kind": "بيانو"
+      "kind": "بيانو",
+      "audio": {
+        "commons": "Franz Liszt - Liebestraum, Ab Major.ogg",
+        "license": "ترخيص حرّ",
+        "part": "«حلم الحب» الثالث"
+      }
     }
   ],
   "journeys": [

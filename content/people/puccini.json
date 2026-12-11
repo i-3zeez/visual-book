@@ -35,7 +35,10 @@
     }
   },
   "summary": "مؤلّف «لا بوهيم» و«توسكا» و«مدام بترفلاي»، أكثر الأوبرات عرضاً في العالم.",
-  "portrait": {"commons": "GiacomoPuccini.jpg", "alt": "بوتشيني"},
+  "portrait": {
+    "commons": "GiacomoPuccini.jpg",
+    "alt": "بوتشيني"
+  },
   "bio": {
     "early": [
       "وُلد في لوكّا لأسرة عازفي أرغن توارثوا موسيقى كاتدرائيتها خمسة أجيال، ودرس في معهد ميلانو."
@@ -57,28 +60,57 @@
     {
       "title": "مانون ليسكو",
       "year": 1893,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Enrico Caruso, Donna non vidi mai (Manon Lescaut (Puccini)).ogg",
+        "performer": "إنريكو كاروزو",
+        "license": "ملكية عامة",
+        "part": "«ما رأيتُ امرأةً قط»"
+      }
     },
     {
       "title": "لا بوهيم",
       "year": 1896,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Enrico Caruso - Nellie Melba - La Boheme - O soave fanciulla.ogg",
+        "performer": "إنريكو كاروزو ونيلي ملبا",
+        "license": "ملكية عامة",
+        "part": "ثنائي الفصل الأول"
+      }
     },
     {
       "title": "توسكا",
       "year": 1900,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Leo Slezak, Tosca, E lucevan le stelle.ogg",
+        "performer": "ليو سليزاك",
+        "license": "ملكية عامة",
+        "part": "«وكانت النجوم تتلألأ»"
+      }
     },
     {
       "title": "مدام بترفلاي",
       "year": 1904,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Frances Alda, Ancora un passo (Madama Butterfly).ogg",
+        "performer": "فرانسيس ألدا",
+        "license": "ملكية عامة",
+        "part": "«خطوة أخرى»"
+      }
     },
     {
       "title": "توراندوت",
       "year": 1926,
       "kind": "أوبرا",
-      "note": "عُرضت بعد وفاته"
+      "note": "عُرضت بعد وفاته",
+      "audio": {
+        "commons": "Giacomo Puccini - Nessun dorma - versione strumentale.ogg",
+        "license": "ترخيص حرّ",
+        "part": "«لا أحد ينام» (نسخة آلية)"
+      }
     }
   ],
   "journeys": [

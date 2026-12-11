@@ -40,7 +40,10 @@
     }
   },
   "summary": "صاحب 555 سوناتا للهاربسيكورد، فتح بها آفاقاً جديدة لآلات المفاتيح.",
-  "portrait": {"commons": "Retrato de Domenico Scarlatti.jpg", "alt": "دومينيكو سكارلاتي"},
+  "portrait": {
+    "commons": "Retrato de Domenico Scarlatti.jpg",
+    "alt": "دومينيكو سكارلاتي"
+  },
   "bio": {
     "early": [
       "وُلد في نابولي في السنة التي وُلد فيها باخ وهندل، ابناً للمؤلّف الكبير أليساندرو سكارلاتي."
@@ -62,12 +65,22 @@
     {
       "title": "السوناتات للهاربسيكورد",
       "date": "نحو 1738–1757",
-      "kind": "555 سوناتا"
+      "kind": "555 سوناتا",
+      "audio": {
+        "commons": "Scarlatti K 415.ogg",
+        "license": "ترخيص حرّ",
+        "part": "السوناتا K. 415"
+      }
     },
     {
       "title": "تمارين للهاربسيكورد",
       "year": 1738,
-      "kind": "30 سوناتا"
+      "kind": "30 سوناتا",
+      "audio": {
+        "commons": "Scarlatti K 008.ogg",
+        "license": "ترخيص حرّ",
+        "part": "السوناتا K. 8"
+      }
     }
   ],
   "journeys": [

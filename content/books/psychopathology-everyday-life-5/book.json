@@ -1,106 +1,112 @@
 {
-  "schemaVersion": 1,
-  "slug": "psychopathology-everyday-life-5",
-  "title": "علم النفس المرضي للحياة اليومية",
-  "subtitle": "الجزء الخامس: نسيان المقاصد",
-  "author": "سيغموند فرويد",
-  "authorDates": "1856–1939م",
-  "language": "ar",
-  "era": "فيينا، 1901–1904",
-  "year": 1901,
-  "category": "علم النفس",
-  "description": "الجزء الخامس من كتاب فرويد: القسم الثاني من الفصل السادس «نسيان المقاصد». لماذا ننسى ما وعدنا به؟ ولماذا ينسى فرويد التهنئة ولا ينسى التعزية؟ ولماذا ظلّ يؤجّل إرسال تجربة طباعة صحّحها في ليلة واحدة؟ أمثلة من حياته تكشف «الإرادة المضادّة» وراء كلّ نسيان. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
-  "longDescription": [
-    "يبدأ فرويد بالرسالة التي نضعها في الجيب فيذكّرنا بها أوّل صندوق بريد، ثمّ يبيّن أنّ الصديق والجنديّ لا يُقبل منهما عذر النسيان، لأنّ النسيان يكشف ما لا يُقال.",
-    "ثمّ يروي نسيانه للتهاني، وزيارات المرضى بلا أجر، والكتب المستعارة، وورق النشّاف الذي يحمل اسم صديقه، وتجربة الطباعة التي لم يُرد إرسالها، ويختم بالمثل: «ما نسيت أن تفعله مرّة، نسيته بعد ذلك مرّات»."
+ "schemaVersion": 1,
+ "slug": "psychopathology-everyday-life-5",
+ "title": "علم النفس المرضي للحياة اليومية",
+ "subtitle": "الجزء الخامس: نسيان المقاصد",
+ "author": "سيغموند فرويد",
+ "authorDates": "1856–1939م",
+ "language": "ar",
+ "era": "فيينا، 1901–1904",
+ "year": 1901,
+ "category": "علم النفس",
+ "description": "الجزء الخامس من كتاب فرويد: القسم الثاني من الفصل السادس «نسيان المقاصد». لماذا ننسى ما وعدنا به؟ ولماذا ينسى فرويد التهنئة ولا ينسى التعزية؟ ولماذا ظلّ يؤجّل إرسال تجربة طباعة صحّحها في ليلة واحدة؟ أمثلة من حياته تكشف «الإرادة المضادّة» وراء كلّ نسيان. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+ "longDescription": [
+  "يبدأ فرويد بالرسالة التي نضعها في الجيب فيذكّرنا بها أوّل صندوق بريد، ثمّ يبيّن أنّ الصديق والجنديّ لا يُقبل منهما عذر النسيان، لأنّ النسيان يكشف ما لا يُقال.",
+  "ثمّ يروي نسيانه للتهاني، وزيارات المرضى بلا أجر، والكتب المستعارة، وورق النشّاف الذي يحمل اسم صديقه، وتجربة الطباعة التي لم يُرد إرسالها، ويختم بالمثل: «ما نسيت أن تفعله مرّة، نسيته بعد ذلك مرّات»."
+ ],
+ "cover": {
+  "src": "/books/psychopathology-everyday-life-5/cover.svg",
+  "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الخامس",
+  "overlayTitle": true
+ },
+ "accentColor": "#3a2a1a",
+ "tags": [
+  "علم النفس",
+  "أدب ألماني",
+  "فرويد",
+  "ترجمة مَرقوم",
+  "الذاكرة"
+ ],
+ "moods": [
+  "contemplation",
+  "wonder"
+ ],
+ "source": {
+  "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
+  "url": "https://www.gutenberg.org/ebooks/24429",
+  "retrieved": "2026-12-11",
+  "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+  "fidelityNote": "ترجمة القسم الثاني من الفصل السادس («نسيان المقاصد») من طبعة 1904، وأُدمجت الحواشي 17–19 في المتن. وخُفّف: مثال «العاشق الذي فاته موعد حبيبته» صار «صديقاً فاته موعد صديقه»، و«خدمة السيّدات» صارت «حقّ الصداقة»؛ و«قبل عيد الميلاد» صارت «قبل نهاية السنة»؛ و«دكّان التبغ وشراء السيجار» صار «الدكّان الذي أشتري منه حاجتي اليومية»؛ وفي الحاشية 18 صار «النساء» «كثير من الناس». وحُذف من الحاشية 19 كلامه عن الغشّ في لعب الورق، وعن النساء اللواتي «يدفعن أجر الطبيب بجمال عيونهن». وأُضيفت عناوين فرعية للتقسيم.",
+  "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-5/translation/."
+ },
+ "status": "published",
+ "shelf": "books",
+ "pageCount": 6,
+ "artDirection": {
+  "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: مائدة نُزُل صيفيّ، وواجهات محلّات في فيينا القديمة، ومكتب مزدحم بالكتب، وشوارع باريس ليلاً. بنّي داكن وكريمي وذهبي.",
+  "promptPrefix": "early 20th-century sepia illustration, a Vienna street with a red mailbox, a doctor's desk with letters and proof sheets, a small shop, dark brown, cream and gold, no text",
+  "negativePrompt": "cartoon, nudity, gore, text, watermark",
+  "aspectRatio": "3:2",
+  "seedPolicy": "بذرة ثابتة لكل صفحة."
+ },
+ "characters": [],
+ "narration": {
+  "note": "لا إلقاء صوتي لهذا الكتاب."
+ },
+ "rights": {
+  "authorDeathYear": 1939,
+  "authorDeathNote": "23 سبتمبر 1939، لندن",
+  "firstPublicationYear": 1901,
+  "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
+  "termBasis": "death",
+  "applicableTerm": 50,
+  "contributors": [
+   {
+    "role": "translator",
+    "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+    "rightsStatus": "own-work",
+    "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+   },
+   {
+    "role": "digital-edition",
+    "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
+    "rightsStatus": "base-text-only",
+    "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
+   }
   ],
-  "cover": {
-    "src": "/books/psychopathology-everyday-life-5/cover.svg",
-    "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الخامس",
-    "overlayTitle": true
-  },
-  "accentColor": "#3a2a1a",
-  "tags": [
-    "علم النفس",
-    "أدب ألماني",
-    "فرويد",
-    "ترجمة مَرقوم",
-    "الذاكرة"
+  "licenseType": "public-domain",
+  "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+  "commercialUse": "allowed",
+  "classification": "yellow",
+  "documents": [
+   {
+    "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل السادس (القسم ب)",
+    "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
+    "date": "2026-12-11"
+   }
   ],
-  "moods": [
-    "contemplation",
-    "wonder"
-  ],
-  "source": {
-    "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
-    "url": "https://www.gutenberg.org/ebooks/24429",
-    "retrieved": "2026-12-11",
-    "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
-    "fidelityNote": "ترجمة القسم الثاني من الفصل السادس («نسيان المقاصد») من طبعة 1904، وأُدمجت الحواشي 17–19 في المتن. وخُفّف: مثال «العاشق الذي فاته موعد حبيبته» صار «صديقاً فاته موعد صديقه»، و«خدمة السيّدات» صارت «حقّ الصداقة»؛ و«قبل عيد الميلاد» صارت «قبل نهاية السنة»؛ و«دكّان التبغ وشراء السيجار» صار «الدكّان الذي أشتري منه حاجتي اليومية»؛ وفي الحاشية 18 صار «النساء» «كثير من الناس». وحُذف من الحاشية 19 كلامه عن الغشّ في لعب الورق، وعن النساء اللواتي «يدفعن أجر الطبيب بجمال عيونهن». وأُضيفت عناوين فرعية للتقسيم.",
-    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-5/translation/."
-  },
-  "status": "published",
-  "shelf": "books",
-  "pageCount": 6,
-  "artDirection": {
-    "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: مائدة نُزُل صيفيّ، وواجهات محلّات في فيينا القديمة، ومكتب مزدحم بالكتب، وشوارع باريس ليلاً. بنّي داكن وكريمي وذهبي.",
-    "promptPrefix": "early 20th-century sepia illustration, a Vienna street with a red mailbox, a doctor's desk with letters and proof sheets, a small shop, dark brown, cream and gold, no text",
-    "negativePrompt": "cartoon, nudity, gore, text, watermark",
-    "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة لكل صفحة."
-  },
-  "characters": [],
-  "narration": {
-    "note": "لا إلقاء صوتي لهذا الكتاب."
-  },
-  "rights": {
-    "authorDeathYear": 1939,
-    "authorDeathNote": "23 سبتمبر 1939، لندن",
-    "firstPublicationYear": 1901,
-    "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
-    "termBasis": "death",
-    "applicableTerm": 50,
-    "contributors": [
-      {
-        "role": "translator",
-        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
-        "rightsStatus": "own-work",
-        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
-      },
-      {
-        "role": "digital-edition",
-        "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
-        "rightsStatus": "base-text-only",
-        "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
-      }
-    ],
-    "licenseType": "public-domain",
-    "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
-    "commercialUse": "allowed",
-    "classification": "yellow",
-    "documents": [
-      {
-        "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل السادس (القسم ب)",
-        "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
-        "date": "2026-12-11"
-      }
-    ],
-    "reviews": [
-      {
-        "date": "2026-12-11",
-        "reviewer": "Claude (إعداد أولي)",
-        "decision": "note",
-        "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماده."
-      }
-    ]
-  },
-  "section": "philosophy",
-  "pages": [
-    "001",
-    "002",
-    "003",
-    "004",
-    "005",
-    "006"
+  "reviews": [
+   {
+    "date": "2026-12-11",
+    "reviewer": "Claude (إعداد أولي)",
+    "decision": "note",
+    "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماده."
+   },
+   {
+    "date": "2026-12-11",
+    "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+    "decision": "approved",
+    "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمده» لنشر علم النفس المرضي للحياة اليومية ٥ (الفصل السادس، القسم ب)."
+   }
   ]
+ },
+ "section": "philosophy",
+ "pages": [
+  "001",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006"
+ ]
 }

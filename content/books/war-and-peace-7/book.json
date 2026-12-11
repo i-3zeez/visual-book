@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "slug": "war-and-peace-7",
+  "title": "الحرب والسلم",
+  "subtitle": "المجلد الأول، القسم الثالث: فجر أوسترليتس",
+  "author": "ليف تولستوي",
+  "authorDates": "1828–1910م",
+  "language": "ar",
+  "era": "مورافيا، ليلة 20 نوفمبر 1805 وفجرها",
+  "year": 1865,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "description": "مجلس الحرب الذي ينام فيه كوتوزوف وتُقرأ خطّة فايروتر، وليلة الأمير أندريه وأحلامه بالمجد، وجولة نيكولاي في الضباب نحو نيران العدوّ، ثمّ فجر أوسترليتس ونابليون يرقب الضباب. الجزء السابع من ملحمة تولستوي، بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "هذا الجزء السابع هو الفصول 11–14 من القسم الثالث من المجلد الأول.",
+    "فيه رسالة نابليون إلى الصلح، ومجلس الحرب عشيّة المعركة، وتأمّل تولستوي في آلة الحرب كأنّها ساعة برج، وبداية معركة الأباطرة الثلاثة."
+  ],
+  "cover": {
+    "src": "/books/war-and-peace-7/cover.svg",
+    "alt": "غلاف الحرب والسلم، الجزء السابع",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2e2a",
+  "tags": [
+    "رواية",
+    "أدب روسي",
+    "تولستوي",
+    "ترجمة مَرقوم",
+    "نابليون"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "patience"
+  ],
+  "source": {
+    "name": "Война и мир — Л. Н. Толстой، النص الروسي كما في مستودع DanKertLit على GitHub (DanKertLit/dankertlit.github.io)",
+    "url": "https://github.com/DanKertLit/dankertlit.github.io/tree/19bd4083a2c2a12c5ac2b8a0292663a53738974d/lit/%D0%9B%D0%B5%D0%B2%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0%20%D0%B8%20%D0%BC%D0%B8%D1%80",
+    "retrieved": "2026-12-11",
+    "license": "الأصل ملك عام منذ عقود بكل المعايير (تولستوي ت 1910)، والترجمة عمل المنصة.",
+    "fidelityNote": "الترجمة كاملة عن الأصل فصلاً بفصل (الفصول 11–14 من القسم الثالث من المجلد الأول، الملفّات 57–60 في المستودع)، والحوار الفرنسي والألماني تُرجم إلى العربية، وأُبقيت لعبة الألفاظ في نعاس نيكولاي («تاش» الفرنسية، وناتاشا) منقولة بحروفها. والتخفيفات قليلة: ف12: «تبّاً لك» بدل «إلى الشيطان»؛ ف13: «والله» في كلام ميلورادوفيتش كما في الأصل، و«الحمد لله» في كلام نيكولاي؛ ف14: «رسموا الصليب» صارت «دعوا في سرّهم»، و«الله أعلم» بدل «الله يعلم»، و«يا لهم من شياطين حمقى» صارت «يا لهم من حمقى»، و«على وجه صبيّ عاشق سعيد» صارت «على وجه صبيّ سعيد».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الروسي (والحوار الفرنسي فيه)، 2026. النص المترجم في content/books/war-and-peace-7/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 17,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية روسية من أوائل القرن التاسع عشر: صالونات بطرسبورغ بثريّاتها، وبيوت موسكو النبيلة، وضيعة ريفية في الخريف، وضبّاط بأزياء 1805. أحمر نبيذي وذهبي وأخضر داكن.",
+    "promptPrefix": "Early 19th-century Russian realist painting, St Petersburg salons with chandeliers, Moscow noble houses, a country estate in autumn, officers in 1805 uniforms, wine red, gold and dark green, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1910,
+    "authorDeathNote": "20 نوفمبر 1910، أستابوفو",
+    "firstPublicationYear": 1865,
+    "firstPublicationNote": "مجلة «الرسول الروسي» (Русский вестник)، 1865–1866 باسم «سنة 1805»؛ ثم كتاباً كاملاً 1869",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع DanKertLit على GitHub (نص روسي مجرّد)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص تولستوي وحده للترجمة عنه، دون حواشي الطبعات وترجماتها."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود بكل المعايير (تولستوي ت 1910)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع DanKertLit على GitHub: «الحرب والسلم»، الملفّات 57–60 (المجلد الأول، القسم الثالث، الفصول 11–14)",
+        "url": "https://github.com/DanKertLit/dankertlit.github.io/tree/19bd4083a2c2a12c5ac2b8a0292663a53738974d/lit/%D0%9B%D0%B5%D0%B2%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9/%D0%92%D0%BE%D0%B9%D0%BD%D0%B0%20%D0%B8%20%D0%BC%D0%B8%D1%80",
+        "date": "2026-12-11"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-11",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (تولستوي ت 1910)، والترجمة من عمل المنصة، مع تخفيفات قليلة مذكورة في fidelityNote. بانتظار اعتماده."
+      }
+    ]
+  }
+}

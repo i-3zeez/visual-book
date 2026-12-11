@@ -1,0 +1,92 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ساعة البرج",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "تروس ساعة برج قديمة كبيرة تدور في الظلّ.",
+    "prompt": "Interior of an old tower clock, large brass gears and wheels turning in shadow",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الخريطة على المائدة",
+    "kind": "room",
+    "mood": "ترقّب",
+    "description": "خريطة منشورة على مائدة بجانب أكواب الشاي والشموع.",
+    "prompt": "A campaign map spread on a table beside tea glasses and candles, 1805",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وكان الأمير أندريه في نوبته"
+   }
+  ],
+  "1": [
+   {
+    "title": "مجلس الحرب",
+    "kind": "palace",
+    "mood": "ثقل",
+    "description": "قاعة قصر صغير ومائدة عليها خريطة ضخمة ومقعد ذو ظهر عالٍ.",
+    "prompt": "Small manor drawing room at night, a huge map on a table, a high-backed armchair, candles, 1805",
+    "moods": [
+     "patience"
+    ]
+   },
+   {
+    "title": "ليلة الضباب",
+    "kind": "night",
+    "mood": "حلم",
+    "description": "ضباب ليليّ ينفذ منه نور القمر فوق بيت ريفيّ.",
+    "prompt": "Foggy night with moonlight filtering through over a country house, Moravia",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وترك مجلس الحرب"
+   }
+  ],
+  "2": [
+   {
+    "title": "نيران العدوّ",
+    "kind": "night",
+    "mood": "ترقّب",
+    "description": "خطّ من النيران على تلال بعيدة في ليل ضبابيّ.",
+    "prompt": "A line of distant campfires on hills in a foggy night, seen from a cavalry outpost",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "بحر الضباب",
+    "kind": "dawn",
+    "mood": "مهابة",
+    "description": "شمس قرمزية تطلع فوق بحر من الضباب تبرز منه التلال.",
+    "prompt": "Crimson sun rising over a sea of fog with hills emerging, Austerlitz dawn 1805",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الأرتال في الضباب",
+    "kind": "field",
+    "mood": "حيرة",
+    "description": "أرتال جنود تسير في ضباب كثيف بين الشجيرات.",
+    "prompt": "Columns of soldiers marching in thick fog among bushes, 1805",
+    "moods": [
+     "patience"
+    ],
+    "anchor": "واشتدّ الضباب"
+   }
+  ]
+ }
+}

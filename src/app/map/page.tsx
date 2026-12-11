@@ -21,7 +21,7 @@ export default async function MapPage() {
         <header className="atlas-hero">
           <p className="atlas-kicker">استكشف</p>
           <h1>الخريطة الثقافية</h1>
-          <p className="lead">لكل بلد أعلامه. اختر بلداً من الخريطة لترى أبرز من أنجب من الأدباء والمفكّرين والرسّامين والموسيقيين، ثم انتقل إلى سيرة كل منهم.</p>
+          <p className="lead">اختر بلداً من الخريطة لترى أبرز من أنجب من الأُدباء والمُفَكِّرين والرسّامين والموسيقيِّين، ثم انتقل إلى سيرة كلٍّ منهم حَيثَما شِئت.</p>
           <div className="atlas-links">
             <Link href="/network" className="btn">شبكة العلاقات: من أثّر في من؟</Link>
             <Link href="/atlas" className="btn">الأطلس الزمني للثقافة: مَن عاصر مَن؟</Link>

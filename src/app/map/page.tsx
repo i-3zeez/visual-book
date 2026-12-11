@@ -23,7 +23,7 @@ export default async function MapPage() {
           <h1>الخريطة الثقافية</h1>
           <p className="lead">لكل بلد أعلامه. اختر بلداً من الخريطة لترى أبرز من أنجب من الأدباء والمفكّرين والرسّامين والموسيقيين، ثم انتقل إلى سيرة كل منهم.</p>
           <div className="atlas-links">
-            <Link href="/atlas" className="btn">الأطلس الزمني: مَن عاصر مَن؟</Link>
+            <Link href="/atlas" className="btn">الأطلس الزمني للثقافة: مَن عاصر مَن؟</Link>
             <Link href="/network" className="btn">شبكة العلاقات: من أثّر في من؟</Link>
           </div>
         </header>

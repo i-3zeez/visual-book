@@ -150,7 +150,7 @@ export default async function PersonPage({ params }: Props) {
 
         <header className="pp-hero">
           <div className="pp-hero-portrait">
-            <PersonPortrait name={p.name} src={portraitUrl(p, 600)} size="lg" imagined={p.portrait?.imagined} />
+            <PersonPortrait name={p.name} src={portraitUrl(p, 600)} size="lg" imagined={p.portrait?.imagined} focus={p.portrait?.focus} />
             {p.portrait?.imagined && <span className="pp-imagined">صورة تخيّلية</span>}
           </div>
           <div className="pp-hero-text">

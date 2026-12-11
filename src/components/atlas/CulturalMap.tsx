@@ -282,7 +282,7 @@ function CountryPeople({ code, name, people, filter }: { code: string; name: str
           </ul>
         </section>
       ))}
-      <Link className="atlas-xlink" href={`/atlas?c=${code}`}>مَن عاصرهم من بلدان أخرى؟ ← الأطلس الزمني</Link>
+      <Link className="atlas-xlink" href={`/atlas?c=${code}`}>مَن عاصرهم من بلدان أخرى؟ ← الأطلس الزمني للثقافة</Link>
       {filter !== "all" && <span className="sr-only">مصفّى حسب المجال</span>}
     </div>
   );

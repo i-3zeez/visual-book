@@ -34,6 +34,6 @@ export const SCIENCE_LINKS: readonly ExploreLink[] = [
 export const EXPLORE: readonly ExploreLink[] = [
   { href: "/network", name: "شبكة العلاقات الثقافية", description: "من أثّر في من، عبر العصور والفنون" },
   { href: "/map", name: "الخريطة الثقافية", description: "اختر بلداً وتعرّف على أعلامه" },
-  { href: "/atlas", name: "الأطلس الزمني", description: "مَن عاصر مَن في الأدب والفن" },
+  { href: "/atlas", name: "الأطلس الزمني للثقافة", description: "مَن عاصر مَن في الأدب والفن" },
   { href: "/on-this-day", name: "في مثل هذا اليوم", description: "مواليد ورحيل وأحداث ثقافية في تاريخ اليوم" },
 ];

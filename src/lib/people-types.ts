@@ -23,6 +23,8 @@ export interface Portrait {
   src?: string;
   alt: string;
   imagined?: boolean;
+  /** موضع الوجه داخل الإطار الدائري (object-position)، مثل «50% 40%» — حين يقصّ الافتراضي الرأس */
+  focus?: string;
   /** الترخيص إن لم يكن ملكية عامة، مثل «CC BY-SA 4.0 — المؤلف» */
   license?: string;
 }

@@ -31,8 +31,8 @@ export default async function MusicPage() {
         <section className="pp-intro pp-intro-music">
           <div className="eyebrow">المتحف الثقافي · مجلس الموسيقى</div>
           <h1>الموسيقى</h1>
-          <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله، وروابط إلى مدوّناته الموسيقية الحرّة في مكتبة IMSLP.</p>
-          <div className="ornament" aria-hidden>♪</div>
+          <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله.</p>
+          <div className="ornament" aria-hidden>✦</div>
         </section>
         <LiveFilter placeholder="ابحث باسم موسيقار أو عصر…" label="بحث في الموسيقى" />
         <nav className="pp-toc pp-toc-center" aria-label="العصور">

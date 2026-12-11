@@ -1791,3 +1791,13 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 /* كلمة «مَرقوم» داخل نصوص صفحات التعريف (عن مَرقوم، كلمة المؤسّس، الرؤية) */
 .brand-word { font-weight: 700; color: inherit; }
 
+
+/* عناوين الرفوف وبقية الصفحات بنفس كحلي أقسام العلوم المتوهّج (طلب المالك 11 ديسمبر) */
+.hero:not(.home-hero) h1, .book-hero h1 {
+  background: linear-gradient(100deg, var(--accent) 20%, color-mix(in srgb, var(--accent) 55%, #fff3cf) 50%, var(--accent) 80%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: title-gold 6s ease-in-out infinite;
+  padding: 0.45em 0.4em 0.4em; margin-inline: -0.4em; margin-block: -0.45em -0.4em;
+  line-height: 1.4; overflow: visible; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+@media (prefers-reduced-motion: reduce) { .hero:not(.home-hero) h1, .book-hero h1 { animation: none; } }

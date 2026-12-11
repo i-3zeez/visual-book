@@ -40,7 +40,6 @@ export default async function BranchPage({ params }: Props) {
           <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span><span>{b.name}</span>
         </nav>
         <section className="pp-intro">
-          <div className="eyebrow">أقسام العلوم · {arabicNumber(entries.length)} مادة</div>
           <h1>{b.name}</h1>
           <p>{b.intro}</p>
           <div className="ornament" aria-hidden>✦</div>

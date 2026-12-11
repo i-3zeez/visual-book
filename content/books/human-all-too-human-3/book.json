@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "human-all-too-human-3",
+  "title": "إنسانيّ، مفرط في إنسانيّته",
+  "subtitle": "كتاب للعقول الحرّة، المجلّد الأول، الجزء الثالث: من نفوس الفنّانين والكتّاب (145–171)",
+  "author": "فريدريش نيتشه",
+  "authorDates": "1844–1900م",
+  "language": "ar",
+  "era": "سورنتو وبازل، 1878",
+  "year": 1878,
+  "category": "فلسفة",
+  "description": "الجزء الثالث من «إنسانيّ، مفرط في إنسانيّته»: النصف الأوّل من الفصل الرابع «من نفوس الفنّانين والكتّاب». هل يهبط الإلهام من السماء أم يتراكم بالعمل؟ ولماذا نعبد العبقرية؟ يجيب نيتشه بأنّ العظماء كانوا صنّاعاً لا يكلّون. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "يفحص نيتشه في هذه الشذرات وهم الإلهام، ودفاتر بيتهوفن، وآلام العبقرية، وخطر عبادتها كما في سيرة نابليون، ويقدّم وصفة عملية لمن يريد أن يصير قاصّاً جيّداً: مئة مسوّدة، وعشر سنين من التمرين.",
+    "يضمّ هذا الجزء الشذرات من 145 إلى 171 بأرقامها وعناوينها، وتتبعه بقية الفصل الرابع في جزء لاحق."
+  ],
+  "cover": {
+    "src": "/books/human-all-too-human-3/cover.svg",
+    "alt": "غلاف إنسانيّ، مفرط في إنسانيّته، الجزء الثالث",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3d4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "نيتشه",
+    "ترجمة مَرقوم",
+    "شذرات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "retrieved": "2026-12-11",
+    "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الشذرات 145–171 من الفصل الرابع كاملة عن الألمانية بأرقامها وعناوينها. وتخطّينا الفصل الثالث «الحياة الدينية» (الشذرات 108–144) كلّه، تطبيقاً لقاعدة المنصّة في قصّ ما يسيء إلى الدين، لأنّ الفصل قائم في جملته على الطعن في الدين. وفي هذا الجزء تخفيف واحد: في الشذرة 150 صارت «ظلال الكنائس» «ظلال المعابد». والكتاب يعبّر عن آراء نيتشه وحده، ومنها ما يخالف عقيدة القارئ المسلم (كالشذرتين 150 و161)؛ نشرناه أمانةً للنص، ونبرأ من ذلك. والعبارة اللاتينية في الشذرة 171 تُرجمت إلى العربية.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-3/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+    "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1900,
+    "authorDeathNote": "25 أغسطس 1900، فايمار",
+    "firstPublicationYear": 1878,
+    "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches Allzumenschliches I (نص ألماني، الفصل الرابع)",
+        "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+        "date": "2026-12-11"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-11",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (نيتشه ت 1900)، والترجمة من عمل المنصة، مع تخطّي الفصل الثالث وتخفيف موضع واحد (التفاصيل في fidelityNote). بانتظار اعتماده."
+      }
+    ]
+  }
+}

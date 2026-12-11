@@ -1,0 +1,135 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "معبد پايستوم",
+    "kind": "palace",
+    "mood": "دهشة",
+    "description": "أعمدة معبد إغريقيّ قديم من الحجر الذهبيّ في سهل عند الغروب.",
+    "prompt": "Ancient Greek temple columns of golden stone on a plain at sunset",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "سهم الجمال البطيء",
+    "kind": "garden",
+    "mood": "حنين",
+    "description": "حديقة هادئة عند الفجر وضوء خافت يتسلّل بين الأشجار.",
+    "prompt": "A quiet garden at dawn with soft light filtering through trees",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "**149. سهم الجمال البطيء.**"
+   },
+   {
+    "title": "قبّة النجوم",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "سماء ليلية مرصّعة بالنجوم فوق أرض بعيدة مظلمة.",
+    "prompt": "A star-filled night sky above a distant dark land",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**153. الفنّ يُثقل قلب المفكّر.**"
+   }
+  ],
+  "1": [
+   {
+    "title": "دفاتر بيتهوفن",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "أوراق نوتة موسيقية مكتوبة بخطّ اليد ومشطوب بعضها، بجوار شمعة.",
+    "prompt": "Handwritten music sheets with crossed-out passages beside a candle",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "المزمار الوحيد",
+    "kind": "garden",
+    "mood": "حزن",
+    "description": "مزمار خشبيّ على مقعد في ساحة قرية خالية.",
+    "prompt": "A wooden pipe on a bench in an empty village square",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "**157. آلام العبقرية وقيمتها.**"
+   },
+   {
+    "title": "مسرح بلا ممثّلين",
+    "kind": "palace",
+    "mood": "تأمّل",
+    "description": "خشبة مسرح قديم فارغة تحت ضوء واحد.",
+    "prompt": "An empty old theater stage under a single light",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**160. بشر مخلوقون.**"
+   },
+   {
+    "title": "ورشة الرسّام",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "مرسم فيه لوحات غير مكتملة وفرش وألوان.",
+    "prompt": "A painter's studio with unfinished canvases, brushes and paints",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**162. عبادة العبقرية من الغرور.**"
+   }
+  ],
+  "2": [
+   {
+    "title": "ورشة الصانع",
+    "kind": "study",
+    "mood": "صبر",
+    "description": "طاولة نجّار عليها أدوات وقطع خشب صغيرة متقنة.",
+    "prompt": "A carpenter's bench with tools and small finely made wooden pieces",
+    "moods": [
+     "patience"
+    ]
+   },
+   {
+    "title": "نجم نابليون",
+    "kind": "palace",
+    "mood": "طموح",
+    "description": "خيمة قائد عسكريّ ليلاً عليها خرائط ومصباح.",
+    "prompt": "A commander's tent at night with maps and a lamp",
+    "moods": [
+     "ambition"
+    ],
+    "anchor": "**164. خطر عبادة العبقرية وكسبها.**"
+   },
+   {
+    "title": "النسر والسلحفاة",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "نسر يحلّق عالياً فوق جبال صخرية بين السحب.",
+    "prompt": "An eagle soaring high over rocky mountains among clouds",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**168. على الفنّان وأتباعه"
+   },
+   {
+    "title": "مسرح المسابقة",
+    "kind": "palace",
+    "mood": "فخر",
+    "description": "مدرّج إغريقيّ حجريّ على سفح تلّ مطلّ على البحر.",
+    "prompt": "A stone Greek amphitheater on a hillside overlooking the sea",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "**170. طموح الفنّانين.**"
+   }
+  ]
+ }
+}

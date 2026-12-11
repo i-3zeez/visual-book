@@ -77,7 +77,8 @@ export function SiteNav() {
         {links.map((e) => (
           <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
             <span className="nav-menu-name">{e.name}</span>
-            <span className="nav-menu-desc">{e.description}</span>
+            {/* «أزل الأوصاف» (طلب المالك 11 ديسمبر): لا وصف تحت الأدب والفنون */}
+            {id !== "prose" && id !== "arts" && <span className="nav-menu-desc">{e.description}</span>}
           </Link>
         ))}
       </div>

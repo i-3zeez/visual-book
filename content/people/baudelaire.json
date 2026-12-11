@@ -39,6 +39,10 @@
     }
   },
   "summary": "شاعر الحداثة الأول، صاحب «أزهار الشر» وقصائد النثر، ومترجم إدغار آلن بو إلى الفرنسية.",
+  "portrait": {
+    "commons": "Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg",
+    "alt": "صورة بودلير"
+  },
   "bio": {
     "early": [
       "وُلد في باريس، وتوفي أبوه وهو في السادسة، وأرسلته أسرته في رحلة بحرية إلى موريشيوس سنة 1841 لتبعده عن حياة باريس."
@@ -101,7 +105,15 @@
     }
   ],
   "relations": [
-    {"to": "delacroix", "type": "wrote-about", "note": "كتب بودلير عن دولاكروا في نقده الفني ورآه أعظم رسّامي عصره.", "source": {"name": "Wikipedia — Eugène Delacroix", "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"}},
+    {
+      "to": "delacroix",
+      "type": "wrote-about",
+      "note": "كتب بودلير عن دولاكروا في نقده الفني ورآه أعظم رسّامي عصره.",
+      "source": {
+        "name": "Wikipedia — Eugène Delacroix",
+        "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
+      }
+    },
     {
       "to": "poe",
       "type": "translated",

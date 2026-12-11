@@ -34,6 +34,11 @@
     }
   },
   "summary": "وزير البويهيين وراعي الأدب، صاحب «المحيط في اللغة»، ولُقّب الصاحب لصحبته ابن العميد.",
+  "portrait": {
+    "src": "/portraits/sahib-ibn-abbad.svg",
+    "alt": "رسم تخيّلي لـالصاحب بن عبّاد",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في الطالقان، وصحب الوزير ابن العميد في شبابه فتعلّم منه الكتابة، فلُقّب «الصاحب»."
@@ -88,7 +93,15 @@
     }
   ],
   "relations": [
-    {"to": "al-qadi-al-jurjani", "type": "patron", "note": "ولّى الصاحب بن عبّاد القاضي الجرجاني قضاء جرجان ثم قضاء القضاة في الريّ.", "source": {"name": "Wikipedia — Al-Qadi al-Jurjani", "url": "https://en.wikipedia.org/wiki/Al-Qadi_al-Jurjani"}},
+    {
+      "to": "al-qadi-al-jurjani",
+      "type": "patron",
+      "note": "ولّى الصاحب بن عبّاد القاضي الجرجاني قضاء جرجان ثم قضاء القضاة في الريّ.",
+      "source": {
+        "name": "Wikipedia — Al-Qadi al-Jurjani",
+        "url": "https://en.wikipedia.org/wiki/Al-Qadi_al-Jurjani"
+      }
+    },
     {
       "to": "abu-hayyan-al-tawhidi",
       "type": "patron",

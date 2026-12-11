@@ -38,6 +38,10 @@
     }
   },
   "summary": "من أعظم شعراء الألمانية، صاحب «مراثي دوينو» و«رسائل إلى شاعر شاب».",
+  "portrait": {
+    "commons": "Rainer Maria Rilke 1900.jpg",
+    "alt": "صورة ريلكه"
+  },
   "bio": {
     "early": [
       "وُلد في براغ لأسرة ناطقة بالألمانية، وأُرسل إلى مدرسة عسكرية كرهها، ثم درس الأدب في براغ وميونخ."
@@ -132,7 +136,15 @@
     }
   ],
   "relations": [
-    {"to": "rodin", "type": "wrote-about", "note": "عمل ريلكه سكرتيراً لرودان (1905–1906) وكتب عنه كتاباً.", "source": {"name": "Wikipedia — Rainer Maria Rilke", "url": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"}},
+    {
+      "to": "rodin",
+      "type": "wrote-about",
+      "note": "عمل ريلكه سكرتيراً لرودان (1905–1906) وكتب عنه كتاباً.",
+      "source": {
+        "name": "Wikipedia — Rainer Maria Rilke",
+        "url": "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
+      }
+    },
     {
       "to": "tolstoy",
       "type": "met",

@@ -89,6 +89,15 @@
         "name": "Wikipedia — Japonisme",
         "url": "https://en.wikipedia.org/wiki/Japonisme"
       }
+    },
+    {
+      "to": "debussy",
+      "type": "inspired",
+      "note": "اختار ديبوسي «الموجة العظيمة» لهوكوساي غلافاً للطبعة الأولى من مدوّنة «البحر» سنة 1905، وكانت معلّقة في مكتبه.",
+      "source": {
+        "name": "Wikipedia — La mer (Debussy)",
+        "url": "https://en.wikipedia.org/wiki/La_mer_(Debussy)"
+      }
     }
   ],
   "sources": [
@@ -99,6 +108,16 @@
     {
       "name": "Wikipedia — Hokusai",
       "url": "https://en.wikipedia.org/wiki/Hokusai"
+    }
+  ],
+  "inspiredWorks": [
+    {
+      "title": "البحر",
+      "by": "ديبوسي",
+      "bySlug": "debussy",
+      "year": 1905,
+      "kind": "عمل أوركسترالي",
+      "note": "على غلاف طبعته الأولى «الموجة العظيمة»."
     }
   ]
 }

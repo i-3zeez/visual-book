@@ -62,7 +62,11 @@
     {
       "title": "النسبية الخاصة",
       "year": 1905,
-      "kind": "بحث"
+      "kind": "بحث",
+      "ref": {
+        "type": "book",
+        "slug": "electrodynamics-moving-bodies-1"
+      }
     },
     {
       "title": "الطاقة والكتلة E = mc²",

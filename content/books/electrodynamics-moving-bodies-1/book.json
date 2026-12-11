@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slug": "electrodynamics-moving-bodies-1",
+  "title": "في الديناميكا الكهربائية للأجسام المتحرّكة",
+  "subtitle": "بحث النسبية الخاصّة، الجزء الأول: المقدّمة وتعريف التزامن ونسبية الأطوال والأزمنة",
+  "author": "ألبرت أينشتاين",
+  "authorDates": "1879–1955م",
+  "language": "ar",
+  "era": "برن، سويسرا، 1905",
+  "year": 1905,
+  "category": "فيزياء",
+  "description": "البحث الذي غيّر معنى الزمن: كتبه موظّف شابّ في مكتب براءات الاختراع في برن سنة 1905، فأثبت أنّ «الآن» ليس واحداً للجميع. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "نشر أينشتاين هذا البحث في مجلّة «حوليات الفيزياء» الألمانية في سبتمبر 1905، في «السنة العجيبة» التي نشر فيها أيضاً بحثه في الضوء والكمّ وبحثه في الحركة البراونية، وكان عمره ستّاً وعشرين سنة. ومنه خرجت النظرية التي عُرفت بعد ذلك بالنسبية الخاصّة.",
+    "يضمّ هذا الجزء مقدّمة البحث التي يعرض فيها أينشتاين مسلّمتيه: مبدأ النسبية وثبات سرعة الضوء، ثم الفقرة الأولى في تعريف التزامن بالساعات وإشارات الضوء، والفقرة الثانية التي ينتهي فيها إلى أنّ التزامن ليس له معنى مطلق. وهذه الفقرات تكاد تخلو من الرياضيات، فيقرؤها غير المتخصّص."
+  ],
+  "cover": {
+    "src": "/books/electrodynamics-moving-bodies-1/cover.svg",
+    "alt": "غلاف في الديناميكا الكهربائية للأجسام المتحرّكة",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e3058",
+  "tags": [
+    "فيزياء",
+    "علوم",
+    "أينشتاين",
+    "ترجمة مَرقوم",
+    "النسبية"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Zur Elektrodynamik bewegter Körper — A. Einstein، Annalen der Physik 17 (1905)، ص 891–921، نص ألماني منسوخ عن صفحات المجلّة (مستودع Dicklesworthstone/annus-mirabilis.com على GitHub)",
+    "url": "https://github.com/Dicklesworthstone/annus-mirabilis.com/blob/HEAD/public/papers/transcripts/ap-17-891-machine-draft.txt",
+    "retrieved": "2026-12-10",
+    "license": "الأصل ملك عام: نُشر سنة 1905، وتوفّي أينشتاين سنة 1955 فانقضت السبعون سنة في 1 يناير 2026. والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة لمقدّمة البحث وللفقرتين الأولى والثانية من «الجزء الحركي»، دون اختصار، مع حاشيتي أينشتاين في موضعيهما بين قوسين. وكتبنا المعادلات القليلة بحروفها اللاتينية كما هي في الأصل (V سرعة الضوء، وv سرعة القضيب)، ووضعنا الكسر بعلامة القسمة. والنص الذي ترجمنا عنه نسخة آلية من صفحات المجلّة، فقابلناه بما نعرفه من النص المنشور. ولم نحتج إلى حذف شيء. وبقية البحث (من الفقرة الثالثة) رياضية في معظمها، وستأتي في جزء لاحق.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/electrodynamics-moving-bodies-1/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "رسوم علمية من مطلع القرن العشرين: ساعات محطّة قطار، وقطار بخاري على سكّة، وشعاع ضوء بين مرآتين، ومكتب براءات اختراع في برن. أزرق ليلي وفضّي وذهبي.",
+    "promptPrefix": "early 20th-century scientific illustration style, railway station clocks, a steam train on a track, a light beam between two mirrors, a patent office desk in Bern, night blue, silver and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1955,
+    "authorDeathNote": "18 أبريل 1955، برينستون، الولايات المتحدة",
+    "firstPublicationYear": 1905,
+    "firstPublicationNote": "Annalen der Physik، المجلّد 17، لايبزيغ، 26 سبتمبر 1905، ص 891–921",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع Dicklesworthstone/annus-mirabilis.com على GitHub (نسخ آلي لصفحات المجلّة)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص أينشتاين وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام: نُشر سنة 1905، وتوفّي أينشتاين سنة 1955 فانقضت السبعون سنة في 1 يناير 2026. والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Annalen der Physik 17 (1905) 891: Zur Elektrodynamik bewegter Körper (نص ألماني منسوخ)",
+        "url": "https://github.com/Dicklesworthstone/annus-mirabilis.com/blob/HEAD/public/papers/transcripts/ap-17-891-machine-draft.txt",
+        "date": "2026-12-10"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-10",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (أينشتاين ت 1955، انقضت مدة السبعين سنة في 2026-01-01)، والترجمة من عمل المنصة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بأيّ حقّ؟",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "قاعة محكمة قديمة خالية بمنصّة قاضٍ خشبية وكتب قانون.",
+    "prompt": "An empty eighteenth-century courtroom with a wooden judge's bench and law books",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "شهادة الميلاد",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مخطوطة قديمة مختومة بالشمع الأحمر على مكتب.",
+    "prompt": "An old manuscript sealed with red wax on a desk",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "ومع ذلك يمكن للمرء أن يبحث"
+   },
+   {
+    "title": "الهندسة",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "فرجار ومسطرة وأشكال هندسية مرسومة على ورق قديم.",
+    "prompt": "A compass, ruler and geometric figures drawn on old paper",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "ولكن وإن سُلِّم"
+   },
+   {
+    "title": "العلّة والمعلول",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "كرتان من العاج على طاولة تتصادمان.",
+    "prompt": "Two ivory balls colliding on a wooden table, candlelight",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "أمّا مقولات الفهم فلا تمثّل"
+   }
+  ],
+  "1": [
+   {
+    "title": "بين الصخرتين",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "سفينة شراعية تعبر مضيقاً بين صخرتين عاليتين في ضوء القمر.",
+    "prompt": "A sailing ship passing through a strait between two tall rocks under moonlight",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "فأوّل هذين الرجلين"
+   }
+  ],
+  "2": [
+   {
+    "title": "الربط",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "خيوط متعدّدة الألوان تلتقي في عقدة واحدة على نول خشبيّ.",
+    "prompt": "Many colored threads meeting in a single knot on a wooden loom",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أنا أفكّر",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "شمعة واحدة مضيئة في غرفة مظلمة تنعكس على مرآة.",
+    "prompt": "A single lit candle in a dark room reflected in a mirror",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "النقطة العليا",
+    "kind": "nature",
+    "mood": "حكمة",
+    "description": "سماء نجوم فوق أسطح كونيغسبرغ القديمة.",
+    "prompt": "A starry sky above the rooftops of old Königsberg",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "فالفكرة القائلة"
+   }
+  ]
+ }
+}

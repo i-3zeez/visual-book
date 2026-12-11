@@ -1,0 +1,138 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "كنز الذاكرة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب طبيب في فيينا عليه كتب مفتوحة ودفتر مواعيد قديم.",
+    "prompt": "A doctor's study in old Vienna with open books and an old appointment ledger",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "تخمين السنين",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "ساعة جيب ودفتر سجلّات مرضى مفتوح على مكتب خشبيّ.",
+    "prompt": "A pocket watch beside an open patient register on a wooden desk",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "ثمّ أخذ تصرّفي في كنز الذاكرة"
+   }
+  ],
+  "1": [
+   {
+    "title": "مائدة النُّزُل",
+    "kind": "city",
+    "mood": "ضيق",
+    "description": "مائدة طعام طويلة في نُزُل صيفيّ جبليّ عليها أطباق وأكواب.",
+    "prompt": "A long dining table in a mountain summer hotel with plates and glasses, empty chairs",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "واجهة الصناديق",
+    "kind": "city",
+    "mood": "حيرة",
+    "description": "واجهة محلّ قديم في فيينا تعرض صناديق حديدية صغيرة.",
+    "prompt": "An old Vienna shop window displaying small iron strongboxes",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "(ب) كنت قد تكفّلت"
+   },
+   {
+    "title": "لافتة الشركة",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "مدخل عمارة فيينية قديمة بلافتة نحاسية ودرج حجريّ.",
+    "prompt": "Entrance of an old Viennese apartment building with a brass sign and stone staircase",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "(ج) يستدعيني مكتب"
+   },
+   {
+    "title": "الفهرس الضائع",
+    "kind": "study",
+    "mood": "حيرة",
+    "description": "مكتب مزدحم بالكتب والأوراق المكدّسة في ضوء مصباح.",
+    "prompt": "A desk crowded with stacked books and papers under lamplight",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "(د) ليس إضاعة الشيء"
+   },
+   {
+    "title": "النزهة المسائية",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "طريق ريفيّ عند الغروب تحفّه الأشجار.",
+    "prompt": "A tree-lined country path at dusk",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "(هـ) في صيف هذا العام"
+   }
+  ],
+  "2": [
+   {
+    "title": "دفتر الأتعاب",
+    "kind": "study",
+    "mood": "حزن",
+    "description": "دفتر حسابات طبّيّ قديم مفتوح بجانب قلم حبر في يوم شتويّ.",
+    "prompt": "An old medical account ledger open beside an ink pen on a winter day",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وفي الأيّام التي كنت مشغولاً"
+   }
+  ],
+  "3": [
+   {
+    "title": "قاعة المحكمة",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "قاعة محكمة خشبية قديمة خالية.",
+    "prompt": "An empty old wooden courtroom",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "شوارع باريس",
+    "kind": "city",
+    "mood": "حنين",
+    "description": "شارع باريسيّ في القرن التاسع عشر عند المساء بعربة يجرّها حصان.",
+    "prompt": "A nineteenth-century Paris street at dusk with a horse-drawn carriage",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "اسم الفرح",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "رواية فرنسية قديمة مفتوحة على مكتب بجانب مخطوطة.",
+    "prompt": "An old French novel open on a desk beside a manuscript",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وكنت أعزّي نفسي"
+   }
+  ]
+ }
+}

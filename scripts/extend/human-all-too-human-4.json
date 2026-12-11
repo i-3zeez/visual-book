@@ -1,0 +1,101 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "عازف البيانو",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "بيانو كبير مفتوح في قاعة موسيقى خالية في القرن التاسع عشر.",
+    "prompt": "An open grand piano in an empty nineteenth-century concert hall",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "النقش البارز",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "نقش حجريّ بارز لفارس يكاد يخرج من الجدار.",
+    "prompt": "A stone relief of a horseman almost emerging from the wall",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**178."
+   },
+   {
+    "title": "مهرّج البلاط",
+    "kind": "palace",
+    "mood": "تأمّل",
+    "description": "قبّعة مهرّج بأجراس صغيرة على كرسيّ في قاعة قصر قديمة.",
+    "prompt": "A jester's cap with small bells resting on a chair in an old palace hall",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**191."
+   }
+  ],
+  "1": [
+   {
+    "title": "على خُطى الإغريق",
+    "kind": "nature",
+    "mood": "حكمة",
+    "description": "مدرّج إغريقيّ قديم على تلّة فوق البحر.",
+    "prompt": "An ancient Greek theater on a hill above the sea",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "بحر وضباب",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "بحر واسع يحجب الضباب شاطئه المقابل.",
+    "prompt": "A wide sea whose far shore is hidden by fog",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**199."
+   },
+   {
+    "title": "ضوء المشاعل",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "مشاعل تضيء درباً متشابكاً في غابة ليلاً.",
+    "prompt": "Torches lighting a tangled forest path at night",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**203."
+   },
+   {
+    "title": "كهرمان",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "حشرة محفوظة في قطعة كهرمان ذهبية تحت الضوء.",
+    "prompt": "An insect preserved in a piece of golden amber under light",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**208."
+   },
+   {
+    "title": "المأساة",
+    "kind": "study",
+    "mood": "حزن",
+    "description": "أقنعة المسرح الإغريقيّ الحجرية على عمود قديم.",
+    "prompt": "Ancient Greek stone theater masks on an old column",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "**212."
+   }
+  ]
+ }
+}

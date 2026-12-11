@@ -38,7 +38,7 @@ export default async function LibraryPage() {
           <LogoMark size={56} />
           <h1>مَرقوم</h1>
           <div className="hero-tag">إرثُ الثقافة وفَضاءُ المَعرفة.</div>
-          <p className="home-lead">منصّة ثقافيّة تجمع كنوز الأدب والفنون والموسيقى،<br />وتفتح آفاقًا لاكتشاف الحضارات والإبداع الإنساني عبرَ العصور في تجربةٍ رقميّة مُتَفَرِّدة.</p>
+          <p className="home-lead">موسوعة ثقافية تجمع كنوز العلوم والأدب والفنون<br />لتفتح آفاقاً لاكتشاف الحضارات والإبداع الإنساني عبر العصور في تجربةٍ رَقَميّة مُتَفَرِّدة</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 

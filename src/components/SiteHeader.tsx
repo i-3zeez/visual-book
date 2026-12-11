@@ -1,11 +1,48 @@
 import { IntentLink as Link } from "./IntentLink";
-import { ViewTransition } from "react";
+import { ViewTransition, type ReactElement } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { LogoMark } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
 import { SiteSearch } from "./SiteSearch";
 import { AccountButton } from "./AccountButton";
+import { TelegramIcon, WhatsAppIcon, XLogoIcon } from "./Icons";
+import { SOCIAL, type SocialKey } from "@/lib/social";
+
+const SOCIAL_ICON: Record<SocialKey, (p: { className?: string }) => ReactElement> = {
+  x: XLogoIcon,
+  telegram: TelegramIcon,
+  whatsapp: WhatsAppIcon,
+};
+
+/** «تواصل معنا»: أيقونات دائرية أسفل الصفحة على اليسار، فوق التذييل مباشرة */
+function SocialStrip() {
+  return (
+    <section className="social-strip" aria-label="تواصل معنا">
+      <div className="container social-strip-inner">
+        <h2 className="social-title">تواصل معنا</h2>
+        <ul className="social-list">
+          {SOCIAL.map(({ key, label, href }) => {
+            const Icon = SOCIAL_ICON[key];
+            return (
+              <li key={key}>
+                {href ? (
+                  <a className="icon-btn social-btn" href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
+                    <Icon />
+                  </a>
+                ) : (
+                  <Link className="icon-btn social-btn" href="/contact" aria-label={label} title={label}>
+                    <Icon />
+                  </Link>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
 
 export function SiteHeader() {
   return (
@@ -33,6 +70,8 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
+    <>
+    <SocialStrip />
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
@@ -55,5 +94,6 @@ export function SiteFooter() {
         © ٢٠٢٧م منصّة ثقافية، جميع الحقوق الخاصّة بالمنصّة محفوظة، وتَظَلّ حقوق الأعمال الأدبيّة والفَنّيّة لأصحابها وِفقَ الأنظمة والتراخيص المعمولِ بها.
       </div>
     </footer>
+    </>
   );
 }

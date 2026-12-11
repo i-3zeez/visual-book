@@ -1,108 +1,114 @@
 {
-  "schemaVersion": 1,
-  "slug": "psychopathology-everyday-life-2",
-  "title": "علم النفس المرضي للحياة اليومية",
-  "subtitle": "الجزء الثاني: زلّات اللسان",
-  "author": "سيغموند فرويد",
-  "authorDates": "1856–1939م",
-  "language": "ar",
-  "era": "فيينا، 1901–1904",
-  "year": 1901,
-  "category": "علم النفس",
-  "description": "الجزء الثاني من كتاب فرويد: الفصل الرابع «زلّات اللسان». لماذا يقول رئيس البرلمان «أعلن اختتام الجلسة» وهو يفتتحها؟ يتتبّع فرويد الأفكار الخفيّة التي تتسلّل إلى كلامنا فتقلب الكلمة أو تستبدل بها نقيضها. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
-  "longDescription": [
-    "يبدأ فرويد بدراسة عالم اللغة مِرينغر عن قواعد الزلل، ثمّ يجادله: ليست الأصوات وحدها ما يقلب الكلام، بل فكرة من خارج الجملة تفرض نفسها.",
-    "ولأنّ أمثلة الزلل الألمانية قائمة على تشابه الألفاظ، ذكرنا الكلمة الألمانية بجانب الترجمة حيث يلزم، ليتّضح موضع الزلّة."
+ "schemaVersion": 1,
+ "slug": "psychopathology-everyday-life-2",
+ "title": "علم النفس المرضي للحياة اليومية",
+ "subtitle": "الجزء الثاني: زلّات اللسان",
+ "author": "سيغموند فرويد",
+ "authorDates": "1856–1939م",
+ "language": "ar",
+ "era": "فيينا، 1901–1904",
+ "year": 1901,
+ "category": "علم النفس",
+ "description": "الجزء الثاني من كتاب فرويد: الفصل الرابع «زلّات اللسان». لماذا يقول رئيس البرلمان «أعلن اختتام الجلسة» وهو يفتتحها؟ يتتبّع فرويد الأفكار الخفيّة التي تتسلّل إلى كلامنا فتقلب الكلمة أو تستبدل بها نقيضها. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+ "longDescription": [
+  "يبدأ فرويد بدراسة عالم اللغة مِرينغر عن قواعد الزلل، ثمّ يجادله: ليست الأصوات وحدها ما يقلب الكلام، بل فكرة من خارج الجملة تفرض نفسها.",
+  "ولأنّ أمثلة الزلل الألمانية قائمة على تشابه الألفاظ، ذكرنا الكلمة الألمانية بجانب الترجمة حيث يلزم، ليتّضح موضع الزلّة."
+ ],
+ "cover": {
+  "src": "/books/psychopathology-everyday-life-2/cover.svg",
+  "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الثاني",
+  "overlayTitle": true
+ },
+ "accentColor": "#3a2a1a",
+ "tags": [
+  "علم النفس",
+  "أدب ألماني",
+  "فرويد",
+  "ترجمة مَرقوم",
+  "الذاكرة"
+ ],
+ "moods": [
+  "contemplation",
+  "wonder"
+ ],
+ "source": {
+  "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
+  "url": "https://www.gutenberg.org/ebooks/24429",
+  "retrieved": "2026-12-11",
+  "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+  "fidelityNote": "ترجمة الفصل الرابع من طبعة 1904 («زلّات اللسان»). أبقينا الكلمات الألمانية بين قوسين حيث تقوم الزلّة على تشابه الألفاظ. وحذفنا ما لا يصلح للنشر عندنا: مثال الذكرى الطفولية عن لمسة مريبة (هـ في الأصل)، ومثال «متلبّسة» (و في الأصل) لقيامه على ذكرى من هذا النوع، ومثال حلم «كليوباترا» لقيامه على الانتحار وإشارات عرقية، والفقرة التي تردّ بعض الزلّات إلى ألفاظ فاحشة (ومنها إشارة إلى قدّيسة)، والحاشيتين 8 و9 (عن منع الحمل وعن لفظ قذر). وأُعيد ترقيم الأمثلة الباقية بالحروف العربية. وخُفّف مثال النخب: «كؤوس العصير» في وصف المشهد.",
+  "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-2/translation/."
+ },
+ "status": "published",
+ "shelf": "books",
+ "pageCount": 9,
+ "pages": [
+  "001",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006",
+  "007",
+  "008",
+  "009"
+ ],
+ "artDirection": {
+  "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: عربة على طريق جبلي في البلقان، ولوحات جدارية في كاتدرائية إيطالية، ومكتب طبيب في فيينا، وصور طفولة باهتة. بنّي داكن وكريمي وذهبي.",
+  "promptPrefix": "early 20th-century sepia illustration, a carriage on a mountain road in the Balkans, frescoes in an Italian cathedral, a doctor's study in Vienna, faded childhood scenes, dark brown, cream and gold, no text",
+  "negativePrompt": "cartoon, nudity, gore, text, watermark",
+  "aspectRatio": "3:2",
+  "seedPolicy": "بذرة ثابتة لكل صفحة."
+ },
+ "characters": [],
+ "narration": {
+  "note": "لا إلقاء صوتي لهذا الكتاب."
+ },
+ "rights": {
+  "authorDeathYear": 1939,
+  "authorDeathNote": "23 سبتمبر 1939، لندن",
+  "firstPublicationYear": 1901,
+  "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
+  "termBasis": "death",
+  "applicableTerm": 50,
+  "contributors": [
+   {
+    "role": "translator",
+    "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+    "rightsStatus": "own-work",
+    "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+   },
+   {
+    "role": "digital-edition",
+    "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
+    "rightsStatus": "base-text-only",
+    "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
+   }
   ],
-  "cover": {
-    "src": "/books/psychopathology-everyday-life-2/cover.svg",
-    "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الثاني",
-    "overlayTitle": true
-  },
-  "accentColor": "#3a2a1a",
-  "tags": [
-    "علم النفس",
-    "أدب ألماني",
-    "فرويد",
-    "ترجمة مَرقوم",
-    "الذاكرة"
+  "licenseType": "public-domain",
+  "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+  "commercialUse": "allowed",
+  "classification": "yellow",
+  "documents": [
+   {
+    "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل الرابع",
+    "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
+    "date": "2026-12-11"
+   }
   ],
-  "moods": [
-    "contemplation",
-    "wonder"
-  ],
-  "source": {
-    "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
-    "url": "https://www.gutenberg.org/ebooks/24429",
-    "retrieved": "2026-12-11",
-    "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
-    "fidelityNote": "ترجمة الفصل الرابع من طبعة 1904 («زلّات اللسان»). أبقينا الكلمات الألمانية بين قوسين حيث تقوم الزلّة على تشابه الألفاظ. وحذفنا ما لا يصلح للنشر عندنا: مثال الذكرى الطفولية عن لمسة مريبة (هـ في الأصل)، ومثال «متلبّسة» (و في الأصل) لقيامه على ذكرى من هذا النوع، ومثال حلم «كليوباترا» لقيامه على الانتحار وإشارات عرقية، والفقرة التي تردّ بعض الزلّات إلى ألفاظ فاحشة (ومنها إشارة إلى قدّيسة)، والحاشيتين 8 و9 (عن منع الحمل وعن لفظ قذر). وأُعيد ترقيم الأمثلة الباقية بالحروف العربية. وخُفّف مثال النخب: «كؤوس العصير» في وصف المشهد.",
-    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-2/translation/."
-  },
-  "status": "published",
-  "shelf": "books",
-  "pageCount": 9,
-  "pages": [
-    "001",
-    "002",
-    "003",
-    "004",
-    "005",
-    "006",
-    "007",
-    "008",
-    "009"
-  ],
-  "artDirection": {
-    "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: عربة على طريق جبلي في البلقان، ولوحات جدارية في كاتدرائية إيطالية، ومكتب طبيب في فيينا، وصور طفولة باهتة. بنّي داكن وكريمي وذهبي.",
-    "promptPrefix": "early 20th-century sepia illustration, a carriage on a mountain road in the Balkans, frescoes in an Italian cathedral, a doctor's study in Vienna, faded childhood scenes, dark brown, cream and gold, no text",
-    "negativePrompt": "cartoon, nudity, gore, text, watermark",
-    "aspectRatio": "3:2",
-    "seedPolicy": "بذرة ثابتة لكل صفحة."
-  },
-  "characters": [],
-  "narration": {
-    "note": "لا إلقاء صوتي لهذا الكتاب."
-  },
-  "rights": {
-    "authorDeathYear": 1939,
-    "authorDeathNote": "23 سبتمبر 1939، لندن",
-    "firstPublicationYear": 1901,
-    "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
-    "termBasis": "death",
-    "applicableTerm": 50,
-    "contributors": [
-      {
-        "role": "translator",
-        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
-        "rightsStatus": "own-work",
-        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
-      },
-      {
-        "role": "digital-edition",
-        "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
-        "rightsStatus": "base-text-only",
-        "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
-      }
-    ],
-    "licenseType": "public-domain",
-    "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
-    "commercialUse": "allowed",
-    "classification": "yellow",
-    "documents": [
-      {
-        "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل الرابع",
-        "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
-        "date": "2026-12-11"
-      }
-    ],
-    "reviews": [
-      {
-        "date": "2026-12-11",
-        "reviewer": "Claude (إعداد أولي)",
-        "decision": "note",
-        "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع حذف الأمثلة غير اللائقة (مذكورة في fidelityNote). بانتظار اعتماده."
-      }
-    ]
-  }
+  "reviews": [
+   {
+    "date": "2026-12-11",
+    "reviewer": "Claude (إعداد أولي)",
+    "decision": "note",
+    "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع حذف الأمثلة غير اللائقة (مذكورة في fidelityNote). بانتظار اعتماده."
+   },
+   {
+    "date": "2026-12-11",
+    "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+    "decision": "approved",
+    "note": "اعتماد صاحب المنصة من سلسلة المشروع (بطاقة قرار «اعتمده») بعد عرض سجل الحقوق وما حُذف من أمثلة."
+   }
+  ]
+ }
 }

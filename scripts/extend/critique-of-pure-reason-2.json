@@ -1,0 +1,125 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الحدس والحساسية",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب فيلسوف في كونيغسبرغ عند الفجر، عليه مخطوطة وريشة وشمعة.",
+    "prompt": "A philosopher's desk in Königsberg at dawn with a manuscript, quill and candle",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المكان",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "فضاء ليليّ رحب تتوزّع فيه النجوم في عمق لا ينتهي.",
+    "prompt": "A vast night space with stars scattered in endless depth",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الهندسة",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "فرجار ومسطرة ومثلّثات مرسومة على ورق قديم.",
+    "prompt": "A compass, ruler and triangles drawn on old paper",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**§ 3. العرض المتعالي لمفهوم المكان**"
+   },
+   {
+    "title": "الوردة واللون",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "وردة واحدة في حديقة يتغيّر لونها مع الضوء.",
+    "prompt": "A single rose in a garden whose colour shifts with the light",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "والغرض من هذه الملاحظة"
+   }
+  ],
+  "2": [
+   {
+    "title": "الزمان",
+    "kind": "dusk",
+    "mood": "تأمّل",
+    "description": "ساعة رملية على حافّة نافذة عند الغروب.",
+    "prompt": "An hourglass on a window ledge at sunset",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "خطّ الزمان",
+    "kind": "field",
+    "mood": "صبر",
+    "description": "طريق مستقيم يمتدّ في سهل حتى الأفق.",
+    "prompt": "A straight road stretching across a plain to the horizon",
+    "moods": [
+     "patience"
+    ],
+    "anchor": "(ب) ليس الزمان شيئاً آخر"
+   },
+   {
+    "title": "الاعتراض والجواب",
+    "kind": "room",
+    "mood": "حكمة",
+    "description": "غرفة نقاش قديمة فيها مقعدان متقابلان وكتب.",
+    "prompt": "An old discussion room with two facing chairs and books",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**§ 7. إيضاح**"
+   }
+  ],
+  "3": [
+   {
+    "title": "الظاهرة والشيء في ذاته",
+    "kind": "storm",
+    "mood": "دهشة",
+    "description": "قوس قزح فوق مطر مشمس في سهل واسع.",
+    "prompt": "A rainbow over sunlit rain on a wide plain",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الحسّ الداخليّ",
+    "kind": "night",
+    "mood": "سكينة",
+    "description": "نافذة مضاءة في ليل هادئ وظلّ قارئ.",
+    "prompt": "A lit window on a quiet night with a reader's silhouette",
+    "moods": [
+     "serenity"
+    ],
+    "anchor": "**ثانياً.**"
+   },
+   {
+    "title": "الكائن الأوّل",
+    "kind": "dawn",
+    "mood": "سكينة",
+    "description": "شعاع فجر يعبر غيوماً فوق جبال بعيدة.",
+    "prompt": "A dawn ray crossing clouds above distant mountains",
+    "moods": [
+     "serenity"
+    ],
+    "anchor": "**رابعاً.**"
+   }
+  ]
+ }
+}

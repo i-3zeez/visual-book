@@ -1,0 +1,80 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الحافّتان الحجريتان",
+    "kind": "desert",
+    "mood": "حنين",
+    "description": "سدّان حجريان يمتدّان عبر رمل ملتهب تحت دخان جدول.",
+    "prompt": "Two stone embankments stretching across burning sand under the steam of a stream",
+    "moods": [
+     "nostalgia"
+    ]
+   },
+   {
+    "title": "الكنز",
+    "kind": "study",
+    "mood": "وفاء",
+    "description": "كتاب قديم مفتوح على طاولة بضوء خافت.",
+    "prompt": "An old open book on a table in dim light",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "أوصيك بكتابي"
+   }
+  ],
+  "1": [
+   {
+    "title": "الشلّال",
+    "kind": "river",
+    "mood": "رهبة",
+    "description": "شلّال يهدر نازلاً من جرف شديد الانحدار في الظلام.",
+    "prompt": "A roaring waterfall plunging down a steep cliff in darkness",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الحبل",
+    "kind": "cave",
+    "mood": "ترقّب",
+    "description": "حبل معقود يُلقى في هاوية مظلمة.",
+    "prompt": "A knotted rope thrown into a dark chasm",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وكان حولي حبل أتمنطق به"
+   }
+  ],
+  "2": [
+   {
+    "title": "وحش الخداع",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "وحش بوجه رجل وديع وجسد أفعى مزيّن بالعقد والدوائر وذيل عقرب، على حافّة هاوية.",
+    "prompt": "A monster with a gentle man's face, a serpent body decorated with knots and circles and a scorpion tail, at the edge of an abyss",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الهبوط في الهواء",
+    "kind": "cosmos",
+    "mood": "خوف",
+    "description": "دوائر واسعة في هواء مظلم فوق نيران بعيدة في القاع.",
+    "prompt": "Wide spirals in dark air above distant fires at the bottom",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وهو يمضي سابحاً ببطء"
+   }
+  ]
+ }
+}

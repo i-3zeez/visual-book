@@ -1,0 +1,172 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "معسكر غرونت",
+    "kind": "field",
+    "mood": "انتظار",
+    "description": "معسكر جنود بخيام وأكواخ أغصان ونيران طبخ في يوم خريفيّ.",
+    "prompt": "A soldiers' camp with tents, branch huts and cooking fires on an autumn day, 1805",
+    "moods": [
+     "patience"
+    ]
+   },
+   {
+    "title": "الخطّان المتقابلان",
+    "kind": "field",
+    "mood": "ترقّب",
+    "description": "خطّا جنود متقابلان في حقل على مسافة قريبة.",
+    "prompt": "Two lines of soldiers facing each other across a field at close range, 1805",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وخرج الأمير أندريه إلى الخطّ الأماميّ"
+   }
+  ],
+  "1": [
+   {
+    "title": "البطارية على المرتفع",
+    "kind": "mountain",
+    "mood": "تأمّل",
+    "description": "أربعة مدافع على مرتفع تطلّ على قرية بعيدة في سهل.",
+    "prompt": "Four cannons on a hill overlooking a distant village on a plain",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفارس على الحصان الأبيض",
+    "kind": "field",
+    "mood": "عزم",
+    "description": "قائد في عباءة على حصان أبيض في ضوء مساء غائم.",
+    "prompt": "A commander in a felt cloak on a white horse in cloudy evening light",
+    "moods": [
+     "pride"
+    ]
+   },
+   {
+    "title": "القرية المحترقة",
+    "kind": "city",
+    "mood": "خطر",
+    "description": "قرية تحترق ودخانها يتصاعد خلف تلّ.",
+    "prompt": "A village burning with smoke rising behind a hill",
+    "moods": [
+     "loss"
+    ],
+    "anchor": "لم يكن أحد قد أمر توشين"
+   }
+  ],
+  "3": [
+   {
+    "title": "الدخان في الوادي",
+    "kind": "field",
+    "mood": "رهبة",
+    "description": "وادٍ مغطّى بدخان البارود وصفوف جنود رمادية.",
+    "prompt": "A valley covered in gunpowder smoke with grey ranks of soldiers",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الهجوم",
+    "kind": "field",
+    "mood": "شجاعة",
+    "description": "مشاة يندفعون نازلين تلّاً عند الغسق.",
+    "prompt": "Infantry charging down a hill at dusk, 1805",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "فقال باغراتيون بصوت ثابت"
+   }
+  ],
+  "4": [
+   {
+    "title": "الشجرة المنفردة",
+    "kind": "field",
+    "mood": "اندفاع",
+    "description": "شجرة منفردة في حقل حصيد وخيّالة يعدون نحو الأفق.",
+    "prompt": "A lone tree in a stubble field and cavalry galloping toward the horizon",
+    "moods": [
+     "freedom"
+    ]
+   },
+   {
+    "title": "الهرب إلى الشجيرات",
+    "kind": "field",
+    "mood": "فزع",
+    "description": "حقل حصيد عند المساء وشجيرات كثيفة في طرفه.",
+    "prompt": "A stubble field at evening with thick bushes at its edge",
+    "moods": [
+     "loss"
+    ],
+    "anchor": "فأمسك روستوف مسدّسه"
+   }
+  ],
+  "5": [
+   {
+    "title": "ماتفيفنا",
+    "kind": "mountain",
+    "mood": "بطولة",
+    "description": "مدافع قديمة على مرتفع وسط الدخان والنار.",
+    "prompt": "Old cannons on a hill amid smoke and fire",
+    "moods": [
+     "pride"
+    ]
+   },
+   {
+    "title": "الوداع",
+    "kind": "dusk",
+    "mood": "حنان",
+    "description": "مدفعان يُسحبان نزولاً من تلّ عند الغروب.",
+    "prompt": "Two cannons being hauled down a hill at sunset",
+    "moods": [
+     "tenderness"
+    ],
+    "anchor": "وقال الأمير أندريه مادّاً يده"
+   }
+  ],
+  "6": [
+   {
+    "title": "نار الطريق",
+    "kind": "night",
+    "mood": "وحدة",
+    "description": "نار صغيرة على طريق موحلة في الليل وثلج خفيف يتساقط.",
+    "prompt": "A small fire on a muddy road at night with light snow falling",
+    "moods": [
+     "solitude"
+    ]
+   },
+   {
+    "title": "الكوخ",
+    "kind": "room",
+    "mood": "عدل",
+    "description": "كوخ ريفيّ بشمعة وطاولة وراية مسندة في الزاوية.",
+    "prompt": "A peasant hut with a candle, a table and a captured flag leaning in the corner",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "وغير بعيد من نار رجال المدفعية"
+   },
+   {
+    "title": "ثلج على الجمر",
+    "kind": "snow",
+    "mood": "حنين",
+    "description": "ندف ثلج ترفرف فوق جمر نار في الظلام.",
+    "prompt": "Snowflakes fluttering above glowing embers in the dark",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "ففتح عينيه ونظر إلى أعلى"
+   }
+  ]
+ }
+}

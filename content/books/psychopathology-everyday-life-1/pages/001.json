@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "psychopathology-everyday-life-1",
+  "number": 1,
+  "chapter": "الشعار",
+  "text": "«والآن قد امتلأ الهواء بهذا الطيف حتى لا يدري أحد كيف يتّقيه.»\n\nغوته، «فاوست»، الجزء الثاني، الفصل الخامس.",
+  "scene": {
+    "title": "الشعار",
+    "description": "ضباب ليلي وأطياف خافتة فوق مدينة قديمة.",
+    "characters": [],
+    "setting": "night",
+    "mood": "رهبة"
+  },
+  "image": {
+    "src": "/books/psychopathology-everyday-life-1/images/001.svg",
+    "alt": "ضباب ليلي وأطياف خافتة فوق مدينة قديمة.",
+    "status": "placeholder",
+    "prompt": "Night mist and faint shapes above an old town",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

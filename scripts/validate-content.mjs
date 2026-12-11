@@ -234,6 +234,38 @@ try {
   if (m.volume != null && !(m.volume >= 0 && m.volume <= 100)) errors.push("الإعدادات: مستوى الموسيقى يجب أن يكون بين 0 و100");
 } catch (e) { errors.push(`الإعدادات: content/site/settings.json غير صالح (${e.message})`); }
 
+// ——— أقسام العلوم: content/sciences/<branch>/<slug>.json ———
+{
+  const SCI = path.join(path.dirname(BOOKS_DIR), "sciences");
+  const PEOPLE = path.join(path.dirname(BOOKS_DIR), "people");
+  const KINDS = {
+    chemistry: ["laws", "elements", "lab"], physics: ["mechanics", "fluids-heat", "electricity", "waves-light", "modern"],
+    astronomy: ["planets", "discoveries", "instruments"], medicine: ["human", "veterinary"], botany: ["medicinal", "arabia", "botanists"],
+  };
+  const person = async (s) => exists(path.join(PEOPLE, `${s}.json`));
+  try {
+    const info = await readJson(path.join(SCI, "branches.json"));
+    for (const [b, v] of Object.entries(info)) for (const s of v.scientists ?? []) if (!(await person(s))) errors.push(`العلوم/${b}: العالِم غير موجود: ${s}`);
+  } catch (e) { errors.push(`العلوم: branches.json غير صالح (${e.message})`); }
+  for (const [branch, kinds] of Object.entries(KINDS)) {
+    let files = [];
+    try { files = (await readdir(path.join(SCI, branch))).filter((f) => f.endsWith(".json")); } catch { continue; }
+    for (const f of files) {
+      const where = (m) => `العلوم/${branch}/${f}: ${m}`;
+      let e;
+      try { e = await readJson(path.join(SCI, branch, f)); } catch (err) { errors.push(where(`JSON غير صالح (${err.message})`)); continue; }
+      if (!kinds.includes(e.kind)) errors.push(where(`نوع غير معروف: ${e.kind}`));
+      for (const k of ["title", "summary"]) if (!e[k]) errors.push(where(`الحقل ${k} مفقود`));
+      if (!Array.isArray(e.body) || !e.body.length) errors.push(where("الحقل body مفقود"));
+      if (!e.sources?.length) errors.push(where("لا مصادر"));
+      for (const s of e.people ?? []) if (!(await person(s))) errors.push(where(`العالِم غير موجود: ${s}`));
+      const text = JSON.stringify(e);
+      if ((text.match(/\[\[/g) ?? []).length !== (text.match(/\]\]/g) ?? []).length) errors.push(where("أقواس [[ ]] غير متوازنة"));
+      if (/…|\.\.\./.test(text.replace(/\+ …/g, ""))) warnings.push(where("فيه «…»"));
+    }
+  }
+}
+
 // ——— تقرير الحقوق ———
 console.log("\n⚖️  مراجعة الحقوق (لا يُنشر إلا المعتمد):");
 for (const { slug, title, rights: r } of rightsReport) {

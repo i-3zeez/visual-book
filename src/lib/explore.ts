@@ -20,6 +20,15 @@ export const INTRO_SECTIONS: readonly { href: string; name: string; match?: stri
   { href: "/museum", name: "المتحف الثقافي", match: ["/museum", "/people", "/science", "/schools"] },
 ];
 
+/** قائمة «العلوم» المنسدلة في الترويسة (src/lib/sciences.ts) */
+export const SCIENCE_LINKS: readonly ExploreLink[] = [
+  { href: "/sciences/chemistry", name: "الكيمياء", description: "العناصر والتفاعلات بأمثلة محلولة" },
+  { href: "/sciences/physics", name: "الفيزياء", description: "قوانين الطبيعة بأمثلة محلولة" },
+  { href: "/sciences/astronomy", name: "الفلك", description: "الكواكب والاكتشافات وآلات الرصد" },
+  { href: "/sciences/medicine", name: "الطب", description: "الطب البشري والطب البيطري" },
+  { href: "/sciences/botany", name: "النبات", description: "النباتات الطبية ونباتات جزيرة العرب" },
+];
+
 export const EXPLORE: readonly ExploreLink[] = [
   { href: "/network", name: "شبكة العلاقات الثقافية", description: "من أثّر في من، عبر العصور والفنون" },
   { href: "/map", name: "الخريطة الثقافية", description: "اختر بلداً وتعرّف على أعلامه" },

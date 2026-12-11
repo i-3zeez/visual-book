@@ -5,7 +5,8 @@ import { getAllPeople, getAllSchools, personHref, schoolHref, FIELD_LABELS, type
 import { getIssues, getIssueArticles, issueHref, articleHref } from "./magazine";
 import { countryNames, getAtlasPeople } from "./atlas";
 import { SHELVES, subHref, type ShelfDef } from "./shelves";
-import { EXPLORE } from "./explore";
+import { EXPLORE, SCIENCE_LINKS } from "./explore";
+import { getAllScienceEntries, getBranch, scienceHref } from "./sciences";
 import { arabicNumber } from "./text";
 import type { SearchEntry, SearchScope } from "./search";
 
@@ -37,6 +38,8 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     }
   }
   out.push({ t: "المجلّة الشهرية", h: "/magazine", k: "section", s: ["pages", "magazine"], w: 2 });
+  out.push({ t: "العلوم", d: "الكيمياء والفيزياء والفلك والطب والنبات", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
+  for (const e of SCIENCE_LINKS) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages", "science"], w: 2 });
   for (const e of EXPLORE) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages"], w: 2 });
 
   // الكتب وأبوابها
@@ -86,6 +89,11 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
       t: sc.name, d: sc.period.label ?? String(sc.period.from), h: schoolHref(sc.slug), k: "school",
       s: ["schools", ...(sc.fields.includes("music") ? (["music"] as Scope[]) : [])], x: sc.nameLatin, w: 3,
     });
+  }
+
+  // أقسام العلوم: قوانين الفيزياء ومواد الفلك والطب
+  for (const e of await getAllScienceEntries()) {
+    out.push({ t: e.title, d: getBranch(e.branch)?.name, h: scienceHref(e), k: "topic", s: ["science"], x: [e.titleLatin, e.summary].filter(Boolean).join(" "), w: 3 });
   }
 
   // المجلة

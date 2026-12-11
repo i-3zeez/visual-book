@@ -28,7 +28,7 @@ export type SearchScope = (typeof SEARCH_SCOPES)[number]["id"];
 /** نوع النتيجة: يحدّد الوسم الصغير بجوارها */
 export type SearchKind =
   | "book" | "chapter" | "artwork" | "person" | "work" | "school"
-  | "issue" | "article" | "country" | "section";
+  | "issue" | "article" | "country" | "section" | "topic";
 
 export const KIND_LABELS: Record<SearchKind, string> = {
   book: "كتاب",
@@ -41,6 +41,7 @@ export const KIND_LABELS: Record<SearchKind, string> = {
   article: "مقال",
   country: "بلد",
   section: "قسم",
+  topic: "مادة علمية",
 };
 
 /** مدخل واحد في الفهرس (مفاتيح قصيرة لتصغير الملف) */

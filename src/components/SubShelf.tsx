@@ -2,7 +2,7 @@ import Link from "next/link";
 import "@/app/people.css";
 import { getAllBooks } from "@/lib/books";
 import { getAllArtworks } from "@/lib/art";
-import { SHELVES, subHref, type ShelfDef, type SubShelf } from "@/lib/shelves";
+import { SHELVES, booksInSub, subHref, type ShelfDef, type SubShelf } from "@/lib/shelves";
 import { DayPanel } from "./DayPanel";
 import { arabicNumber } from "@/lib/text";
 import { ShelfGrid } from "./Shelf";
@@ -51,7 +51,8 @@ export async function SubShelfContent({ shelf, sub, preview }: { shelf: ShelfDef
     const artworks = await getAllArtworks();
     return <ArtGallery artworks={artworks} label={sub.name} limit={preview ? 6 : undefined} />;
   }
-  const books = (await getAllBooks()).filter((b) => b.shelf === shelf.id);
+  const books = booksInSub(await getAllBooks(), shelf.id, sub.id);
+  if (!books.length) return <p className="subshelf-desc subshelf-soon">تُضاف كتب هذا القسم قريباً.</p>;
   return <ShelfGrid books={books} label={sub.name} limit={preview ? 4 : undefined} />;
 }
 
@@ -61,7 +62,7 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
     (shelf.subs ?? []).map(async (sub) =>
       sub.source === "artworks" ? (await getAllArtworks()).length
         : sub.source === "poets" ? (await modernPoets()).length
-        : sub.source === "books" ? (await getAllBooks()).filter((b) => b.shelf === shelf.id).length
+        : sub.source === "books" ? booksInSub(await getAllBooks(), shelf.id, sub.id).length
         : null),
   );
   return (

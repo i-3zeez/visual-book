@@ -29,7 +29,21 @@ export interface ShelfDef {
 }
 
 export const SHELVES = [
-  { id: "books", name: "رفّ الكتب", short: "الكتب", description: "كتب النثر العربي الخالدة: حكايات وروايات وحكمة، بنصّها الكامل كما كُتبت." },
+  {
+    id: "books", name: "رفّ الكتب", short: "الكتب",
+    description: "كتب خالدة من التراث العربي والعالمي: تاريخ وفلسفة وروايات وأدب، بنصّها الكامل كما كُتبت.",
+    // أقسام رفّ الكتب (طلب المالك 11 ديسمبر): كل كتاب يحدّد قسمه بالحقل section في book.json
+    subs: [
+      { id: "history", name: "كتب التاريخ", source: "books", description: "كتب في التاريخ وأحوال الأمم والعمران." },
+      { id: "philosophy", name: "كتب الفلسفة والفِكر", source: "books", description: "أمّهات كتب الفلسفة والفِكر والسياسة وعلم النفس، مترجمةً بنصّها الكامل." },
+      { id: "novels", name: "كتب الروايات", source: "books", description: "روايات عربية ومترجمة من عيون الأدب العالمي." },
+      { id: "biography", name: "كتب السِيَر والتراجم", source: "books", description: "سِيَر الأعلام وتراجمهم كما كتبها المؤرّخون والأدباء." },
+      { id: "travel", name: "كتب الجغرافيا والرحلات", source: "books", description: "رحلات الرحّالة ووصف البلدان والأقاليم." },
+      { id: "youth", name: "كتب الأطفال والناشئة", source: "books", description: "حكايات وكتب تناسب الصغار والناشئة." },
+      { id: "adab", name: "كتب الأدب والحكمة", source: "books", description: "عيون النثر العربي: الحكمة والحكايات الرمزية والأدب الساخر والموسوعات الأدبية." },
+      { id: "theatre", name: "كتب المسرح والملاحم", source: "books", description: "مسرحيات وملاحم شعرية عالمية بترجمات عربية." },
+    ],
+  },
   {
     id: "poetry", name: "رفّ الشعر", short: "الشعر",
     description: "روائع الشعر العربي بنصّها الكامل، وقصائد يكتبها أعضاء مَرقوم.",
@@ -59,6 +73,11 @@ export const SHELVES = [
 
 export type ShelfId = (typeof SHELVES)[number]["id"];
 export const DEFAULT_SHELF: ShelfId = "books";
+
+/** أعمال الرفّ الفرعي من content/books: في رفّ الكتب بحسب الحقل section، وفي غيره كل أعمال الرفّ */
+export function booksInSub<T extends { shelf: string; section?: string }>(books: readonly T[], shelfId: string, subId: string): T[] {
+  return books.filter((b) => b.shelf === shelfId && (shelfId !== "books" || b.section === subId));
+}
 
 export function getShelf(id: string): ShelfDef | null {
   return SHELVES.find((s) => s.id === id) ?? null;

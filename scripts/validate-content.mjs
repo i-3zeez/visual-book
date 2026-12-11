@@ -36,7 +36,7 @@ for (const slug of await listBooks()) {
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
   {
     // أقسام رفّ الكتب (src/lib/shelves.ts): كل كتاب في رفّ الكتب له قسم معروف
-    const BOOK_SECTIONS = ["history", "philosophy", "novels", "biography", "travel", "youth", "adab", "theatre"];
+    const BOOK_SECTIONS = ["history", "philosophy", "novels", "adab"];
     if ((book.shelf ?? "books") === "books" && !BOOK_SECTIONS.includes(book.section)) errors.push(where(`قسم رفّ الكتب مفقود أو غير معروف (section): ${book.section ?? "—"}`));
   }
   checkMoods(book.moods, where);

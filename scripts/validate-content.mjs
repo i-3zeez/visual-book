@@ -238,15 +238,22 @@ try {
 {
   const SCI = path.join(path.dirname(BOOKS_DIR), "sciences");
   const PEOPLE = path.join(path.dirname(BOOKS_DIR), "people");
+  // الأقسام الفرعية لكل فرع: يجب أن تطابق kinds في src/lib/sciences.ts
   const KINDS = {
-    chemistry: ["laws", "elements", "lab"], physics: ["mechanics", "fluids-heat", "electricity", "waves-light", "modern"],
-    astronomy: ["planets", "discoveries", "instruments"], medicine: ["human", "veterinary"], botany: ["medicinal", "arabia", "botanists"],
+    astronomy: ["solar-system", "stars", "galaxies", "black-holes", "cosmology"],
+    medicine: ["anatomy", "diseases", "treatments", "surgery", "preventive"],
+    chemistry: ["organic", "inorganic", "physical", "analytical", "biochemistry"],
+    physics: ["mechanics", "electricity", "thermodynamics", "optics", "modern"],
+    biology: ["zoology", "botany", "microbiology", "mycology", "human-biology", "genetics", "cell-biology", "ecology", "marine-biology"],
+    earth: ["geology", "rocks-minerals", "earthquakes-volcanoes", "oceans", "atmosphere"],
+    psychology: ["cognitive", "behavioral", "social", "developmental", "clinical"],
   };
   const person = async (s) => exists(path.join(PEOPLE, `${s}.json`));
   try {
     const info = await readJson(path.join(SCI, "branches.json"));
     for (const [b, v] of Object.entries(info)) for (const s of v.scientists ?? []) if (!(await person(s))) errors.push(`العلوم/${b}: العالِم غير موجود: ${s}`);
   } catch (e) { errors.push(`العلوم: branches.json غير صالح (${e.message})`); }
+  for (const d of await readdir(SCI)) if (!d.endsWith(".json") && !KINDS[d]) errors.push(`العلوم: مجلد فرع غير معروف: ${d}`);
   for (const [branch, kinds] of Object.entries(KINDS)) {
     let files = [];
     try { files = (await readdir(path.join(SCI, branch))).filter((f) => f.endsWith(".json")); } catch { continue; }
@@ -258,6 +265,7 @@ try {
       for (const k of ["title", "summary"]) if (!e[k]) errors.push(where(`الحقل ${k} مفقود`));
       if (!Array.isArray(e.body) || !e.body.length) errors.push(where("الحقل body مفقود"));
       if (!e.sources?.length) errors.push(where("لا مصادر"));
+      if (e.year === undefined && e.sortYear === undefined) errors.push(where("لا سنة للترتيب (year أو sortYear)"));
       for (const s of e.people ?? []) if (!(await person(s))) errors.push(where(`العالِم غير موجود: ${s}`));
       const text = JSON.stringify(e);
       if ((text.match(/\[\[/g) ?? []).length !== (text.match(/\]\]/g) ?? []).length) errors.push(where("أقواس [[ ]] غير متوازنة"));

@@ -102,6 +102,12 @@ const nextConfig: NextConfig = {
             { source: "/people", destination: "/museum", permanent: true },
             // كلمة المؤسّس انتقلت إلى المسار الذي اختاره المؤسّس
             { source: "/owner-word", destination: "/founder", permanent: true },
+            // قسم النبات دُمج في «الأحياء» (11 ديسمبر 2026)، ومعه ثلاث مواد من الطب
+            { source: "/sciences/botany", destination: "/sciences/biology#botany", permanent: true },
+            { source: "/sciences/botany/:slug", destination: "/sciences/biology/:slug", permanent: true },
+            ...["leeuwenhoek-microbes", "jahiz-animals", "asmai-horses-camels"].map((slug) => ({
+              source: `/sciences/medicine/${slug}`, destination: `/sciences/biology/${slug}`, permanent: true,
+            })),
           ];
         },
         async rewrites() {

@@ -125,7 +125,8 @@ export default async function ScienceEntryPage({ params }: Props) {
                 <li key={s.title}>{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a> : s.title}</li>
               ))}
             </ul>
-            {(b.id === "medicine" || b.id === "botany") && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة الطبيب أو الطبيب البيطري.</p>}
+            {(b.id === "medicine" || e.kind === "botany") && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة الطبيب أو الطبيب البيطري.</p>}
+            {b.id === "psychology" && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة المختص النفسي.</p>}
           </section>
 
           {(prev || next) && (

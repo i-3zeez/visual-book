@@ -1,0 +1,146 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {
+  "0": "الفصل الثاني: في تاريخ المشاعر الأخلاقية"
+ },
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المشرّح النفسيّ",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب في ضوء مصباح عليه دفاتر ملاحظات ومجهر قديم.",
+    "prompt": "A lamp-lit desk with notebooks and an old microscope",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الشكر والانتقام",
+    "kind": "palace",
+    "mood": "كبرياء",
+    "description": "بهو قصر واسع تتلألأ أرضه الرخامية في ضوء الظهيرة.",
+    "prompt": "A vast palace hall with gleaming marble floor at noon",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "**44. الشكر والانتقام.**"
+   },
+   {
+    "title": "الصدق والخداع",
+    "kind": "alley",
+    "mood": "حيرة",
+    "description": "زقاق ضيّق تتقاطع فيه الظلال والأنوار.",
+    "prompt": "A narrow alley of crossing shadows and light",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**52. موضع الصدق في الخداع.**"
+   },
+   {
+    "title": "الانقسام على النفس",
+    "kind": "room",
+    "mood": "حنان",
+    "description": "غرفة هادئة فيها مهد صغير ونافذة على الليل.",
+    "prompt": "A quiet room with a small cradle and a window to the night",
+    "moods": [
+     "tenderness"
+    ],
+    "anchor": "**57. الأخلاق بوصفها انقساماً للإنسان على نفسه.**"
+   },
+   {
+    "title": "القدرة على الانتظار",
+    "kind": "shore",
+    "mood": "صبر",
+    "description": "شاطئ إغريقيّ عند الغروب وخيمة محارب على الرمل.",
+    "prompt": "A Greek shore at sunset with a warrior's tent on the sand",
+    "moods": [
+     "patience"
+    ],
+    "anchor": "**61. القدرة على الانتظار.**"
+   },
+   {
+    "title": "جرّة الأمل",
+    "kind": "dawn",
+    "mood": "رجاء",
+    "description": "جرّة فخّارية قديمة مغلقة على حافّة نافذة عند الفجر.",
+    "prompt": "An ancient closed clay jar on a window sill at dawn",
+    "moods": [
+     "hope"
+    ],
+    "anchor": "**71. الأمل.**"
+   },
+   {
+    "title": "القويّ والضعيف",
+    "kind": "court",
+    "mood": "حكمة",
+    "description": "ساحة حكم قديمة بأعمدة حجرية ومقعد مرتفع خالٍ.",
+    "prompt": "An ancient court with stone columns and an empty raised seat",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**81. أخطاء المتألّم والفاعل.**"
+   },
+   {
+    "title": "أصل العدل",
+    "kind": "city",
+    "mood": "حكمة",
+    "description": "ميناء مدينة قديمة تتقابل فيه سفينتان على الماء.",
+    "prompt": "An ancient harbour city where two ships face each other",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**92. أصل العدل.**"
+   },
+   {
+    "title": "العُرف والعادة",
+    "kind": "field",
+    "mood": "تأمّل",
+    "description": "قرية قديمة بين الحقول ودروب ترابية عند العصر.",
+    "prompt": "An old village among fields and dirt paths in the afternoon",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**96. العُرف والأخلاقيّ.**"
+   },
+   {
+    "title": "عاصفة بلا ذنب",
+    "kind": "storm",
+    "mood": "تأمّل",
+    "description": "سهل تحت عاصفة رعدية ومطر غزير.",
+    "prompt": "A plain under a thunderstorm and heavy rain",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**102. «الإنسان يفعل الخير دائماً».**"
+   },
+   {
+    "title": "عند الشلّال",
+    "kind": "mountain",
+    "mood": "دهشة",
+    "description": "شلّال عظيم بين صخور جبلية تتكسّر مياهه.",
+    "prompt": "A great waterfall among mountain rocks",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**106. عند الشلّال.**"
+   },
+   {
+    "title": "الفراشة والنور",
+    "kind": "garden",
+    "mood": "حرّية",
+    "description": "فراشة تخرج من شرنقتها في حديقة يغمرها الضوء.",
+    "prompt": "A butterfly emerging from its cocoon in a sunlit garden",
+    "moods": [
+     "freedom"
+    ],
+    "anchor": "**107. انعدام المسؤولية والبراءة.**"
+   }
+  ]
+ }
+}

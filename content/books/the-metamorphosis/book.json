@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-metamorphosis",
+  "title": "المسخ",
+  "subtitle": "رواية قصيرة",
+  "author": "فرانز كافكا",
+  "authorDates": "1883–1924",
+  "year": 1915,
+  "category": "رواية قصيرة",
+  "language": "ar",
+  "era": "براغ، أوائل القرن العشرين",
+  "description": "يستيقظ غريغور زامزا، البائع المتجوّل الذي يعيل أسرته كلها، ذات صباح فيجد نفسه قد تحوّل إلى حشرة هائلة. رواية كافكا الأشهر عن الوحدة والواجب، وعن أسرة تتغيّر نظرتها إلى ابنها حين يعجز عن العطاء.",
+  "longDescription": [
+    "الرواية كاملة بفصولها الثلاثة: صباح التحوّل وزيارة وكيل الشركة، ثم الأيام الطويلة التي ترعاه فيها أخته غريته وتتبدّل فيها الأسرة، ثم المستأجرون الثلاثة وعزف الكمان والنهاية.",
+    "ترجمة عربية جديدة خاصة بالمنصة عن الأصل الألماني، فقرة بفقرة. كل صفحة تأتي بلوحة تصوّر مشهدها."
+  ],
+  "cover": {
+    "src": "/books/the-metamorphosis/cover.svg",
+    "alt": "غلاف المسخ: نافذة غرفة صغيرة عند الفجر يسيل عليها المطر، وظلّ داكن على الجدار",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a6b4a",
+  "tags": [
+    "رواية قصيرة",
+    "أدب ألماني",
+    "الوحدة والاغتراب"
+  ],
+  "moods": [
+    "solitude",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Die Verwandlung — Franz Kafka، نص طبعة 1915 كما في مدوّنة «68 German novels» (computationalstylistics) على GitHub",
+    "url": "https://github.com/computationalstylistics/68_german_novels/blob/master/corpus/kafka_verwandlung.txt",
+    "retrieved": "2026-12-08",
+    "sha256": "708ec56535ccb124a6be99cdb45ef5859b73734dda09155c6e339ac01be6e6d8",
+    "license": "الأصل الألماني في الملكية العامة في كل الدول (توفي كافكا سنة 1924، ونُشرت الرواية سنة 1915).",
+    "translation": "ترجمة عربية خاصة بمنصّة مرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/the-metamorphosis/translation/.",
+    "fidelityNote": "الترجمة كاملة: الفصول الثلاثة فقرة بفقرة (36 و30 و40 فقرة كما في الأصل). وخُفّفت مواضع قليلة لتناسب جمهور المنصّة دون مساس بالحبكة: «Teufel» صارت «تبّاً لهذا كله»؛ وصيحات «يا أبانا السماوي» و«آه يا إلهي» صارت «يا إلهي»؛ وتشبيه «نساء الحريم» صار «كنساء القصور»؛ و«مناجاة القدّيسين» صارت «دعواتها»؛ والبيرة صارت «شراباً»؛ وعيد الميلاد صار «العيد» (موضعان)؛ وظهور الأم بقميصها وتنانيرها تنزلق عنها صار «في ثياب خفيفة، تتعثّر في ثيابها المحلولة»؛ وتقبيل غريغور عنق أخته صار «يسند رأسه إليها حانياً، كما يفعل الأخ بأخته»؛ ورسم الخادمة الصليب صار «وردّدت النساء الثلاث الحمد بعده»؛ ووصف الأخت في الخاتمة («üppig» و«تمطّت بجسدها الفتي») صار «ممتلئة نضارة» و«مدّت قامتها الفتية»."
+  },
+  "rights": {
+    "authorDeathYear": 1924,
+    "authorDeathNote": "3 يونيو 1924، كيرلينغ قرب فيينا",
+    "firstPublicationYear": 1915,
+    "firstPublicationNote": "مجلة «Die weißen Blätter»، أكتوبر 1915، ثم كتاباً عن دار كورت فولف في لايبزيغ في العام نفسه",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة 68 German novels (computationalstylistics) على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص كافكا الألماني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ 1995 في دول قاعدة «الحياة + 70»، ومنذ 1975 في السعودية (الحياة + 50)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Die Verwandlung — نص الأصل الألماني (68 German novels)",
+        "url": "https://github.com/computationalstylistics/68_german_novels/blob/master/corpus/kafka_verwandlung.txt",
+        "date": "2026-12-08"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-08",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (كافكا ت 1924، مضى أكثر من 100 سنة)، والترجمة من عمل المنصة. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 78,
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات تعبيرية من أوائل القرن العشرين بروح الرسم الأوروبي الوسطي، غرف برجوازية ضيّقة في براغ، ألوان خافتة (أخضر زيتي، رمادي، بنّي، مغرة) مع ضوء غاز دافئ. غريغور لا يُصوَّر أبداً بتفاصيله، بل ظلاً داكناً مبهماً كما أراد كافكا نفسه لغلاف الطبعة الأولى.",
+    "promptPrefix": "Early 20th-century expressionist oil painting, cramped bourgeois Prague apartment, muted palette of olive green, grey, brown and ochre, warm gaslight, painterly brushwork, mature literary illustration, no text, 3:2 landscape composition",
+    "negativePrompt": "insect close-up, bug anatomy, gore, horror, cartoon, anime, text, watermark, modern objects, neon, 3D render, religious symbols",
+    "aspectRatio": "3:2",
+    "seedPolicy": "مرجع ثابت لكل شخصية، خصوصاً غريته والأب والأم."
+  },
+  "characters": [
+    {
+      "id": "gregor",
+      "name": "غريغور زامزا",
+      "role": "البائع المتجوّل الذي يستيقظ متحوّلاً",
+      "visual": "Never shown directly: only a large dark indistinct shadow"
+    },
+    {
+      "id": "grete",
+      "name": "غريته",
+      "role": "أخته الصغرى، عازفة الكمان",
+      "visual": "Girl of seventeen, light brown hair, simple dress, violin"
+    },
+    {
+      "id": "father",
+      "name": "السيد زامزا",
+      "role": "الأب",
+      "visual": "Heavy elderly man with white hair, later in a stiff blue uniform with gold buttons"
+    },
+    {
+      "id": "mother",
+      "name": "السيدة زامزا",
+      "role": "الأم المريضة بالربو",
+      "visual": "Frail grey-haired woman in a plain house dress"
+    },
+    {
+      "id": "clerk",
+      "name": "الوكيل",
+      "role": "وكيل الشركة التي يعمل فيها غريغور",
+      "visual": "Stiff middle-aged manager in a formal coat and hat"
+    },
+    {
+      "id": "charwoman",
+      "name": "الخادمة العجوز",
+      "role": "خادمة باليومية",
+      "visual": "Tall bony old woman with white hair and a bonnet"
+    },
+    {
+      "id": "lodgers",
+      "name": "المستأجرون الثلاثة",
+      "role": "سادة يستأجرون غرفة في الشقة",
+      "visual": "Three serious bearded gentlemen in dark suits"
+    }
+  ],
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "074",
+    "075",
+    "076",
+    "077",
+    "078"
+  ],
+  "section": "novels"
+}

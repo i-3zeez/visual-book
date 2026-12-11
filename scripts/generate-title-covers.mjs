@@ -46,6 +46,17 @@ ${[0, 1, 2, 3].map((k) => `<path d="M-130,${84 + k * 18} C-90,${74 + k * 18} -50
 <path d="M30,60 C55,-20 90,-100 128,-180" stroke="${INK}" stroke-width="2"/>
 ${star(-90, -110, 14)}${star(-50, -160, 8)}` },
 
+  // باب غرفة مغلق يتسرّب من تحته الضوء، وتفاحة عند عتبته: «المسخ» لكافكا
+  "the-metamorphosis": { bg: ["#10131c", "#2c3448", "#7a8aa0"], frame: "arch", art: `
+<rect x="-80" y="-170" width="160" height="300" rx="6" fill="${INK}"/>
+<rect x="-62" y="-150" width="124" height="110" rx="3" stroke-width="2.5" opacity=".85"/>
+<rect x="-62" y="-20" width="124" height="130" rx="3" stroke-width="2.5" opacity=".85"/>
+<circle cx="50" cy="-15" r="7" fill="url(#eg)" stroke="none"/>
+<path d="M-80,138 L80,138 L150,172 L-150,172 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<circle cx="-110" cy="150" r="22" fill="url(#eg)" stroke="none"/>
+<path d="M-110,128 C-108,118 -102,112 -94,110" stroke-width="2.5"/>
+${star(120, -150, 10)}${star(-130, -110, 7)}` },
+
   // سحابة عاصفة وبرق ومطر
   "al-awasif": { bg: ["#140f22", "#3c2e5a", "#8a6a7a"], frame: "ring", art: `
 <path d="M-140,-10 C-165,-60 -110,-105 -65,-85 C-45,-150 50,-155 75,-95 C115,-125 170,-85 148,-35 C178,-15 160,30 115,30 L-105,30 C-155,30 -170,0 -140,-10 Z" fill="${INK}"/>

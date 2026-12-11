@@ -1,0 +1,159 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المطر الأبديّ",
+    "kind": "storm",
+    "mood": "أسى",
+    "description": "مطر وبَرَد وثلج ينصبّ على أرض موحلة مظلمة.",
+    "prompt": "Rain, hail and snow pouring on a dark muddy ground",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "تشاكّو",
+    "kind": "night",
+    "mood": "أسى",
+    "description": "ظلّ رجل جالس وحيداً تحت مطر غزير في الظلام.",
+    "prompt": "A lone seated shadow under heavy rain in the dark",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فقلت له: «لعلّ الكرب"
+   }
+  ],
+  "1": [
+   {
+    "title": "الأثقال المتدحرجة",
+    "kind": "cave",
+    "mood": "أسى",
+    "description": "صخور كبيرة تتدحرج في حلقة صخرية مظلمة.",
+    "prompt": "Huge boulders rolling in a dark rocky ring",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "عجلة الحظّ",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "description": "أفلاك سماوية تدور حول نور بعيد.",
+    "prompt": "Celestial spheres turning around a distant light",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "فقلت: «يا معلّمي، قل لي أيضاً: هذا الحظّ"
+   },
+   {
+    "title": "مستنقع ستيكس",
+    "kind": "river",
+    "mood": "أسى",
+    "description": "مستنقع أسود يغلي تحت ضباب كثيف.",
+    "prompt": "A black seething marsh under thick fog",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فقطعنا الحلقة إلى الضفّة الأخرى"
+   }
+  ],
+  "2": [
+   {
+    "title": "الإشارات النارية",
+    "kind": "night",
+    "mood": "رهبة",
+    "description": "برج عالٍ على مستنقع تضيء قمّته شعلتان.",
+    "prompt": "A tall tower over a marsh with two flames on its top",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "زورق فليغياس",
+    "kind": "river",
+    "mood": "رهبة",
+    "description": "زورق صغير يشقّ ماءً موحلاً مظلماً.",
+    "prompt": "A small boat cutting through dark muddy water",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "أقول، مواصلاً"
+   },
+   {
+    "title": "مدينة ديس",
+    "kind": "ruins",
+    "mood": "رهبة",
+    "description": "أسوار حديدية حمراء لمدينة حصينة في وادٍ مظلم.",
+    "prompt": "Red iron walls of a fortified city in a dark valley",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وقال المعلّم الطيّب: «الآن يا بنيّ، تقترب المدينة"
+   }
+  ],
+  "3": [
+   {
+    "title": "البرج المتوهّج",
+    "kind": "ruins",
+    "mood": "رهبة",
+    "description": "قمّة برج متوهّجة فوق ضباب أسود.",
+    "prompt": "A glowing tower top above black fog",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الرسول السماويّ",
+    "kind": "storm",
+    "mood": "رجاء",
+    "description": "ريح عاتية تشقّ الضباب فوق مستنقع.",
+    "prompt": "A mighty wind cleaving fog above a marsh",
+    "moods": [
+     "hope"
+    ],
+    "anchor": "وكان قد أخذ يأتي فوق الأمواج"
+   },
+   {
+    "title": "سهل القبور",
+    "kind": "cemetery",
+    "mood": "أسى",
+    "description": "سهل واسع من التوابيت الحجرية المتّقدة.",
+    "prompt": "A vast plain of glowing stone tombs",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "ودخلناها بلا أيّ قتال"
+   }
+  ],
+  "4": [
+   {
+    "title": "فاريناتا",
+    "kind": "cemetery",
+    "mood": "كبرياء",
+    "description": "رجل منتصب في تابوت حجريّ مفتوح بوجه متعالٍ.",
+    "prompt": "A man standing upright in an open stone tomb with a proud face",
+    "moods": [
+     "pride"
+    ]
+   },
+   {
+    "title": "الأب الباكي",
+    "kind": "cemetery",
+    "mood": "فقد",
+    "description": "ظلّ شيخ يطلّ من قبر مفتوح.",
+    "prompt": "An old man's shade peering from an open tomb",
+    "moods": [
+     "loss"
+    ],
+    "anchor": "عندئذ نهض إلى الفتحة المكشوفة"
+   }
+  ]
+ }
+}

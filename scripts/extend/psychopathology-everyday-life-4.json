@@ -1,0 +1,67 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الذاكرة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب عالم في فيينا عليه أوراق وكتب مكدّسة في نظام خاصّ، وضوء نافذة.",
+    "prompt": "A Viennese scholar's study around 1900 with stacked papers and books on a desk, window light, no people",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الواجهة المنسيّة",
+    "kind": "city",
+    "mood": "حيرة",
+    "description": "شارع في وسط فيينا القديمة فيه واجهة دكّان تعرض صناديق حديدية صغيرة.",
+    "prompt": "Street in old central Vienna around 1900 with a shop window displaying small iron cash boxes",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "(ب) كنت قد تكفّلت"
+   },
+   {
+    "title": "الفهرس الضائع",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "فهرس كتب مطويّ بين أكوام أوراق على مكتب.",
+    "prompt": "A small book catalogue half hidden among piles of papers on a desk, 1900",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "(د) إنّ إضاعة شيء"
+   },
+   {
+    "title": "نزهة المساء",
+    "kind": "dusk",
+    "mood": "حنين",
+    "description": "رجلان يتمشّيان في طريق ريفيّ عند الغروب يتحادثان.",
+    "prompt": "Two men in 1890s suits walking and talking on a country road at sunset, seen from behind",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "(هـ) في صيف هذا العام"
+   },
+   {
+    "title": "الحصان الجامح",
+    "kind": "city",
+    "mood": "دهشة",
+    "description": "شارع باريسيّ في القرن التاسع عشر وعربة يجرّها حصان جامح.",
+    "prompt": "A 19th-century Paris boulevard with a runaway horse pulling a carriage",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "حين كنت أكتب الفصول الأخيرة"
+   }
+  ]
+ }
+}

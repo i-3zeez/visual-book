@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "slug": "critique-of-pure-reason-5",
+ "title": "نقد العقل المحض",
+ "subtitle": "الجزء الخامس: وحدة الوعي وحدود المقولات",
+ "author": "إيمانويل كانط",
+ "authorDates": "1724–1804م",
+ "language": "ar",
+ "era": "بروسيا، 1781–1787",
+ "year": 1781,
+ "category": "فلسفة",
+ "description": "الجزء الخامس من «نقد العقل المحض»: تتمّة الاستنباط المتعالي (§§ 17–23). ما الذي يجعل تصوّراتنا معرفة بموضوع؟ ولماذا نقول «الجسم ثقيل» لا «أحسّ بثقل حين أحمله»؟ وما الحدّ الذي لا تتجاوزه مفاهيم الفهم؟ بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+ "longDescription": [
+  "يجعل كانط وحدة الوعي بالذات المبدأ الأعلى لكلّ استعمال للفهم، ويميّز بين الوحدة الموضوعية والوحدة الذاتية، ويعرّف الحكم تعريفاً جديداً بمثال «الأجسام ثقيلة».",
+  "ثمّ يبيّن أنّ كلّ حدس حسّيّ يقع تحت المقولات، وأنّ المقولات لا تعطي معرفة إلّا بموضوعات تجربة ممكنة: فأن تفكّر في شيء غير أن تعرفه."
+ ],
+ "cover": {
+  "src": "/books/critique-of-pure-reason-5/cover.svg",
+  "alt": "غلاف نقد العقل المحض، الجزء الخامس",
+  "overlayTitle": true
+ },
+ "accentColor": "#1f2f4a",
+ "tags": [
+  "فلسفة",
+  "أدب ألماني",
+  "كانط",
+  "ترجمة مَرقوم",
+  "نظرية المعرفة"
+ ],
+ "moods": [
+  "contemplation",
+  "wisdom"
+ ],
+ "source": {
+  "name": "Kritik der reinen Vernunft — Immanuel Kant، النص الألماني للطبعة الثانية (1787) كما في مستودع mbykov/diglossa.data على GitHub",
+  "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+  "retrieved": "2026-12-11",
+  "license": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+  "fidelityNote": "ترجمة كاملة لـ§§ 17–23 من الطبعة الثانية (من «مبدأ الوحدة التأليفية للإدراك الواعي» إلى حدود استعمال المقولات)، دون اختصار ولا حذف، بالمصطلح نفسه في الأجزاء السابقة. وأُدخلت حواشي كانط في المتن بين قوسين، وأُضيفت عناوين فرعية للتقسيم. وعبارة كانط عن «فهم إلهيّ» يحدس بنفسه تُرجمت «العلم الإلهيّ، الذي ... تُوجَد الموضوعات بتصوّره»، وهي تنزيه لعلم الخالق عن أن يحتاج إلى ما يحتاج إليه فهم الإنسان. ولم نحتج إلى تخفيف شيء.",
+  "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/critique-of-pure-reason-5/translation/."
+ },
+ "status": "published",
+ "shelf": "books",
+ "pageCount": 6,
+ "pages": [
+  "001",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006"
+ ],
+ "artDirection": {
+  "style": "نقوش القرن الثامن عشر: مكتبة أستاذ في كونيغسبرغ، وشمعة على أوراق، وسماء نجوم فوق المدينة، وبوصلة وكرة أرضية. أزرق ليلي وفضّي وذهبي باهت.",
+  "promptPrefix": "18th-century copperplate engraving style, a scholar's study in Koenigsberg, a candle over manuscripts, a starry sky above the old city, a compass and a globe, night blue, silver and pale gold, no text",
+  "negativePrompt": "cartoon, nudity, gore, text, watermark",
+  "aspectRatio": "3:2",
+  "seedPolicy": "بذرة ثابتة لكل صفحة."
+ },
+ "characters": [],
+ "narration": {
+  "note": "لا إلقاء صوتي لهذا الكتاب."
+ },
+ "rights": {
+  "authorDeathYear": 1804,
+  "authorDeathNote": "12 فبراير 1804، كونيغسبرغ",
+  "firstPublicationYear": 1781,
+  "firstPublicationNote": "ريغا، عند يوهان فريدريش هارتكنوخ، 1781 (الطبعة الأولى)، والطبعة الثانية المنقّحة 1787",
+  "termBasis": "death",
+  "applicableTerm": 50,
+  "contributors": [
+   {
+    "role": "translator",
+    "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+    "rightsStatus": "own-work",
+    "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+   },
+   {
+    "role": "digital-edition",
+    "name": "مستودع mbykov/diglossa.data على GitHub (نص الطبعة الثانية)",
+    "rightsStatus": "base-text-only",
+    "note": "أُخذ نص كانط وحده للترجمة عنه، دون حواشٍ أو تعليقات محرّرين."
+   }
+  ],
+  "licenseType": "public-domain",
+  "licenseDetails": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+  "commercialUse": "allowed",
+  "classification": "yellow",
+  "documents": [
+   {
+    "title": "مستودع mbykov/diglossa.data على GitHub: Kritik der reinen Vernunft، استنباط المقولات §§ 17–23 (نص ألماني)",
+    "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+    "date": "2026-12-11"
+   }
+  ],
+  "reviews": [
+   {
+    "date": "2026-12-11",
+    "reviewer": "Claude (إعداد أولي)",
+    "decision": "note",
+    "note": "سجل أولي. الأصل ملك عام (كانط ت 1804)، والترجمة من عمل المنصة، دون تخفيف. بانتظار اعتماده."
+   },
+   {
+    "date": "2026-12-11",
+    "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+    "decision": "approved",
+    "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمده» لنشر نقد العقل المحض ٥ (§§ 17–23)."
+   }
+  ]
+ },
+ "section": "philosophy"
+}

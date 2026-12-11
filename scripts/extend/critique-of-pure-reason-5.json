@@ -1,0 +1,91 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطّ في المكان",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "يد تخطّ خطّاً مستقيماً بريشة على ورق قديم بجوار فرجار.",
+    "prompt": "A hand drawing a straight line with a quill on old paper beside a compass",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "فهم يحدس",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "سماء ليلية صافية مرصّعة بالنجوم فوق تلال هادئة.",
+    "prompt": "A clear night sky full of stars over quiet hills",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "غير أنّ هذا المبدأ ليس"
+   }
+  ],
+  "1": [
+   {
+    "title": "الأجسام ثقيلة",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "حجر ثقيل على كفّة ميزان نحاسيّ قديم.",
+    "prompt": "A heavy stone on the pan of an old brass balance",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "وظائف الحكم",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "كتاب منطق قديم مفتوح على جداول بجانب شمعة.",
+    "prompt": "An old logic book open to tables beside a candle",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "أمّا إذا فحصت بدقّة"
+   }
+  ],
+  "2": [
+   {
+    "title": "حدود المعرفة",
+    "kind": "nature",
+    "mood": "حكمة",
+    "description": "ساحل يلتقي فيه البرّ بالبحر الواسع تحت ضباب.",
+    "prompt": "A shoreline where land meets a vast misty sea",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "أن تفكّر وأن تعرف",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب فيلسوف في كونيغسبرغ ليلاً بمصباح زيتيّ.",
+    "prompt": "A philosopher's desk in Königsberg at night with an oil lamp",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**§ 22."
+   },
+   {
+    "title": "وراء الحسّ",
+    "kind": "nature",
+    "mood": "تأمّل",
+    "description": "أفق ضبابيّ لا يُرى ما وراءه عند الفجر.",
+    "prompt": "A misty horizon at dawn beyond which nothing can be seen",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "فإذا افترضنا إذن"
+   }
+  ]
+ }
+}

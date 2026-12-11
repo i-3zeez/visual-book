@@ -1,0 +1,94 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بيير في البيت الكبير",
+    "kind": "palace",
+    "mood": "حيرة",
+    "description": "قاعة استقبال فخمة في قصر بطرسبورغي تتلألأ فيها الثريّات.",
+    "prompt": "Grand reception hall of a St Petersburg palace with crystal chandeliers, 1805, no people in focus",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سهرة يوم الاسم",
+    "kind": "room",
+    "mood": "ترقّب",
+    "description": "مائدة عشاء طويلة بالشموع في بيت أرستقراطيّ.",
+    "prompt": "Long candlelit dinner table in an aristocratic Russian house, 1805",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الممرّ في الثلج",
+    "kind": "snow",
+    "mood": "تكدّر",
+    "description": "ممرّ مكنوس بين كومتي ثلج إلى بيوت زجاجية في ضيعة ريفيّة، ومجرفة مغروسة في الثلج.",
+    "prompt": "Swept path between snow banks leading to greenhouses on a Russian country estate, a shovel stuck in the snow, winter morning",
+    "moods": [
+     "solitude"
+    ]
+   },
+   {
+    "title": "أمام المرآة",
+    "kind": "room",
+    "mood": "حزن",
+    "description": "غرفة هادئة فيها مرآة وثوب رماديّ على كرسيّ ونور شمعة.",
+    "prompt": "Quiet room with a mirror, a grey dress on a chair and candlelight, 19th century Russian manor",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وبقيت الأميرة ماريا وحدها"
+   }
+  ],
+  "3": [
+   {
+    "title": "السوناتا",
+    "kind": "room",
+    "mood": "حنين",
+    "description": "بيان قديم مفتوح في غرفة أرائك مضاءة بالشموع مساءً.",
+    "prompt": "An open old clavichord in a candlelit drawing room in the evening, 19th century Russian manor",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "وبعد الشاي انتقل الجمع"
+   }
+  ],
+  "4": [
+   {
+    "title": "الحديقة الشتوية",
+    "kind": "room",
+    "mood": "صدمة",
+    "description": "حديقة شتوية زجاجية فيها نباتات خضراء وثلج خلف الزجاج.",
+    "prompt": "A glass winter garden conservatory with green plants and snow outside the windows, Russian manor",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "لن أتزوّج",
+    "kind": "study",
+    "mood": "عزم",
+    "description": "مكتب عتيق فيه أريكة في زاوية ومنضدة عليها علبة نشوق.",
+    "prompt": "Old study with a sofa in the corner and a snuffbox on a desk, 19th century Russian manor",
+    "moods": [
+     "loyalty"
+    ],
+    "anchor": "رسالتي في الحياة أخرى"
+   }
+  ]
+ }
+}

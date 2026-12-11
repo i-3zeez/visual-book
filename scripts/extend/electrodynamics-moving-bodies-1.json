@@ -1,0 +1,77 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المغناطيس والموصل",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "مغناطيس وملفّ نحاسي على منضدة مختبر قديم.",
+    "prompt": "A magnet and a copper coil on an old laboratory bench",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "لا سكون مطلق",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "description": "الأرض تسبح في الفضاء وأشعّة الشمس تمرّ بها.",
+    "prompt": "The Earth drifting in space with sunlight passing",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القطار في السابعة",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "قطار بخاري يصل إلى محطّة وساعتها تشير إلى السابعة.",
+    "prompt": "A steam train arriving at a station whose clock shows seven",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "ساعتان وشعاع",
+    "kind": "night",
+    "mood": "دهشة",
+    "description": "ساعتان متباعدتان وشعاع ضوء يذهب ويعود بينهما.",
+    "prompt": "Two distant clocks with a beam of light travelling between them",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القضيب المتحرّك",
+    "kind": "field",
+    "mood": "تأمّل",
+    "description": "قضيب معدني طويل ينزلق على سكّة مستقيمة في سهل.",
+    "prompt": "A long metal rod sliding along a straight track across a plain",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "التزامن ليس مطلقاً",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "ومضتا برق في طرفي السماء ورصيف قطار بينهما.",
+    "prompt": "Two lightning flashes at the ends of the sky with a train platform between",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

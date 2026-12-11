@@ -1,0 +1,81 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القار الغالي",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "خندق مظلم يغلي فيه قار أسود كثيف تعلوه فقاقيع.",
+    "prompt": "A dark ditch of boiling thick black pitch with bubbles, rocky banks, gloomy",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "دار صناعة السفن",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "دار صناعة سفن في البندقية شتاءً، قدور قار تغلي وسفن على اليابسة.",
+    "prompt": "Venetian Arsenal shipyard in winter, cauldrons of pitch boiling, ships hauled ashore, medieval",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وكما يغلي في دار صناعة السفن"
+   }
+  ],
+  "1": [
+   {
+    "title": "البطّة والصقر",
+    "kind": "river",
+    "mood": "دهشة",
+    "description": "بطّة تغطس في ماء داكن وصقر يحوم فوقها.",
+    "prompt": "A duck diving into dark water as a falcon swoops above",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الأردية الرصاصية",
+    "kind": "cave",
+    "mood": "حزن",
+    "description": "موكب بطيء من أشباح في أردية طويلة مذهّبة ثقيلة بقلانس منسدلة في وادٍ مظلم.",
+    "prompt": "A slow procession of hooded figures in heavy gilded long robes in a dark rocky valley, faces hidden",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الصقيع في الريف",
+    "kind": "snow",
+    "mood": "أمل",
+    "description": "ريف أبيض بالصقيع صباحاً وراعٍ يسوق شياهه.",
+    "prompt": "Countryside white with morning frost, a shepherd driving his sheep, late winter, medieval Italy",
+    "moods": [
+     "hope"
+    ]
+   },
+   {
+    "title": "العنقاء",
+    "kind": "dusk",
+    "mood": "دهشة",
+    "description": "طائر أسطوريّ ينبعث من رماده بين اللهب.",
+    "prompt": "A mythical phoenix rising from its ashes amid flames",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "هكذا يقرّ كبار الحكماء"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter, SiteHeader, SocialList } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
 
@@ -42,6 +42,7 @@ export default function ContactPage() {
               عبر الإيميل: <a href="mailto:info@marqom.net" dir="ltr">info@marqom.net</a>
             </p>
             <p>نسعى إلى الاطّلاع على رسائلكم والتجاوب معها في أقرب وقتٍ ممكن.</p>
+            <div className="contact-social"><SocialList /></div>
           </div>
           <PolicySign />
         </article>

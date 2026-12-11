@@ -1,0 +1,100 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "عالم اللغة وقواعد الزلل",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مكتب عالم لغة في فيينا عليه معاجم مفتوحة وأوراق ملاحظات.",
+    "prompt": "A Viennese linguist's desk with open dictionaries and note sheets",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "افتتاح الجلسة",
+    "kind": "palace",
+    "mood": "دهشة",
+    "description": "قاعة برلمان قديمة بمقاعد خشبية ومنصّة رئاسة.",
+    "prompt": "An old parliament hall with wooden benches and a speaker's rostrum",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وفي مقالة صغيرة موجّهة"
+   },
+   {
+    "title": "القرد والتفّاحة",
+    "kind": "garden",
+    "mood": "فرح",
+    "description": "تفّاحة حمراء مقضومة على طاولة في حديقة منزلية.",
+    "prompt": "A bitten red apple on a table in a home garden",
+    "moods": [
+     "joy"
+    ],
+    "anchor": "المثال (أ)"
+   },
+   {
+    "title": "ترام فيينا",
+    "kind": "city",
+    "mood": "حنين",
+    "description": "محطّة ترام في شارع فيينيّ قديم صباحاً.",
+    "prompt": "A tram stop on an old Viennese street in the morning",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "(د) «أنا مزكومة جدّاً"
+   },
+   {
+    "title": "شارع ماتيوس",
+    "kind": "alley",
+    "mood": "حنين",
+    "description": "شارع ضيّق قديم ومتجر سجّاد بواجهة زجاجية.",
+    "prompt": "A narrow old street with a carpet shop window",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "(و) تقول لي سيّدة"
+   },
+   {
+    "title": "عيادة التحليل",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "غرفة عيادة هادئة فيها أريكة وكرسيّ ومكتبة.",
+    "prompt": "A quiet consulting room with a couch, an armchair and bookshelves",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وفي الطريقة العلاجية النفسية"
+   },
+   {
+    "title": "نخب الرئيس",
+    "kind": "palace",
+    "mood": "فرح",
+    "description": "مائدة احتفال طويلة عليها كؤوس عصير وشموع.",
+    "prompt": "A long banquet table with juice glasses and candles",
+    "moods": [
+     "joy"
+    ],
+    "anchor": "خذ مثلاً قول المحتفي"
+   },
+   {
+    "title": "حاضر بكلّه",
+    "kind": "court",
+    "mood": "حكمة",
+    "description": "قاعة محكمة قديمة بمنصّة خشبية ونوافذ عالية.",
+    "prompt": "An old courtroom with a wooden bench and tall windows",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "ومن هنا ننتقل إلى اضطرابات الكلام"
+   }
+  ]
+ }
+}

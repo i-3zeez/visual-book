@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
 import { PageToc } from "@/components/PageToc";
+import { brand } from "@/components/BrandText";
 import "../owner.css";
 
 export const metadata: Metadata = {
@@ -52,13 +53,13 @@ export default function TermsPage() {
             <h2 className="vision-h">السلوك العام</h2>
             <p>يُحظر استخدام المنصّة في:</p>
             <ul className="contact-topics">
-              {BANNED.map((b) => <li key={b}>{b}</li>)}
+              {BANNED.map((b) => <li key={b}>{brand(b)}</li>)}
             </ul>
 
             {SECTIONS.map((s) => (
               <section key={s.title}>
                 <h2 className="vision-h">{s.title}</h2>
-                <p>{s.text}</p>
+                <p>{brand(s.text)}</p>
               </section>
             ))}
           </div>

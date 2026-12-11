@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
  * فهرس جانبي لصفحة «عن مَرقوم»: يُظلّل القسم الذي يقرؤه الزائر الآن، والضغط ينقل إليه مباشرة.
  * على الشاشات العريضة شريط ثابت على اليمين، وعلى الجوال شريط أفقي ثابت تحت الترويسة.
  */
-export function AboutToc({ items }: { items: { id: string; label: string }[] }) {
+export function AboutToc({ items, title }: { items: { id: string; label: string }[]; title?: string }) {
   const [active, setActive] = useState<string | undefined>(undefined);
 
   useEffect(() => {
@@ -56,6 +56,7 @@ export function AboutToc({ items }: { items: { id: string; label: string }[] }) 
 
   return (
     <nav className="about-spy" aria-label="أقسام الصفحة">
+      {title && <p className="about-spy-title">{title}</p>}
       <div className="about-spy-list">
         {items.map((it) => (
           <a

@@ -17,7 +17,7 @@ import { TocSpy } from "@/components/TocSpy";
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
   title: { default: "مَرقوم — منصّة القراءة المرئية", template: "%s · مَرقوم" },
-  description: "منصّة مَرقوم: نصوص أدبية عربية خالدة كما كُتبت، تصحبها لوحات فنية تصوّر مشاهدها.",
+  description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة.",
   applicationName: "مَرقوم",
   alternates: { canonical: "/" },
   openGraph: {

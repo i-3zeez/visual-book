@@ -1,0 +1,138 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "التراجع على الدانوب",
+    "kind": "river",
+    "mood": "عناء",
+    "description": "جيش يتراجع على ضفّة الدانوب في الخريف، وجبال بعيدة.",
+    "prompt": "An army retreating along the Danube bank in autumn, distant mountains, 1805",
+    "moods": [
+     "patience"
+    ]
+   },
+   {
+    "title": "ليلة الرسول",
+    "kind": "snow",
+    "mood": "أمل",
+    "description": "طريق ليليّة بين ثلج أبيض تحت سماء مرصّعة بالنجوم، وعربة بريد مسرعة.",
+    "prompt": "A night road between white snow under a starry sky, a speeding post carriage",
+    "moods": [
+     "hope"
+    ],
+    "anchor": "كانت الليلة مظلمة مرصّعة بالنجوم"
+   },
+   {
+    "title": "مكتب الوزير",
+    "kind": "study",
+    "mood": "برود",
+    "description": "مكتب وزير بشمعتين وأوراق كثيرة على طاولة كبيرة.",
+    "prompt": "A minister's study with two candles and piles of papers on a large table",
+    "moods": [
+     "pride"
+    ],
+    "anchor": "كان وزير الحرب قد أحنى رأسه"
+   }
+  ],
+  "1": [
+   {
+    "title": "عند المدفأة",
+    "kind": "palace",
+    "mood": "ظرف",
+    "description": "مكتب دبلوماسيّ فاخر بمدفأة ومائدة عشاء معدّة.",
+    "prompt": "A luxurious diplomat's study with a fireplace and a laid dinner table, early 19th century",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "نوم الشباب",
+    "kind": "room",
+    "mood": "فرح",
+    "description": "غرفة نوم هادئة بوسائد بيضاء وضوء شمعة خافت.",
+    "prompt": "A quiet bedroom with white pillows and dim candlelight",
+    "moods": [
+     "joy"
+    ],
+    "anchor": "ولمّا مضى الأمير أندريه إلى الغرفة"
+   }
+  ],
+  "2": [
+   {
+    "title": "جماعتنا",
+    "kind": "palace",
+    "mood": "مزاح",
+    "description": "صالون أنيق يجتمع فيه دبلوماسيون شبّان.",
+    "prompt": "An elegant salon with young diplomats gathered, early 19th century Vienna style",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في القصر",
+    "kind": "palace",
+    "mood": "هيبة",
+    "description": "قاعة قصر نمساويّ فخمة بنوافذ عالية.",
+    "prompt": "A grand Austrian palace hall with tall windows",
+    "moods": [
+     "pride"
+    ]
+   },
+   {
+    "title": "جسر تابور",
+    "kind": "river",
+    "mood": "دهشة",
+    "description": "جسر طويل على الدانوب وعليه جنود ومدافع صامتة.",
+    "prompt": "A long bridge over the Danube with soldiers and silent cannons",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "فيأتي الرقيب"
+   }
+  ],
+  "4": [
+   {
+    "title": "الطريق المسدودة",
+    "kind": "field",
+    "mood": "فوضى",
+    "description": "طريق موحلة تزدحم فيها العربات والمدافع في ثلاثة صفوف.",
+    "prompt": "A muddy road jammed with carts and cannons in three rows, 1805",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "عربة القائد",
+    "kind": "field",
+    "mood": "حكمة",
+    "description": "عربة قديمة تسير على طريق ريفيّ عند المساء.",
+    "prompt": "An old carriage on a country road at evening",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "فركبا العربة ومضيا"
+   }
+  ],
+  "5": [
+   {
+    "title": "نيران المعسكر",
+    "kind": "forest",
+    "mood": "سكينة",
+    "description": "جنود حول نيران معسكر في غابة عند الغسق.",
+    "prompt": "Soldiers around campfires in a forest at dusk, 1805",
+    "moods": [
+     "patience"
+    ]
+   }
+  ]
+ }
+}

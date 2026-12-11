@@ -1,0 +1,129 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الإهداء",
+    "kind": "palace",
+    "mood": "وقار",
+    "description": "قاعة رسمية في برلين وكتاب مجلّد على منضدة الوزير.",
+    "prompt": "A formal hall in Berlin with a bound book on a minister's desk",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الطريق الآمن للعلم",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "أستاذ يكتب على ضوء شمعة بين كتب الرياضيات والطبيعة.",
+    "prompt": "A professor writing by candlelight among books of mathematics and physics",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "ثورة كوبرنيكوس",
+    "kind": "cosmos",
+    "mood": "دهشة",
+    "description": "الشمس في المركز والكواكب تدور حولها في سماء صافية.",
+    "prompt": "The sun at the centre with planets orbiting in a clear sky",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المعرفة والتجربة",
+    "kind": "dawn",
+    "mood": "تأمّل",
+    "description": "نافذة تنفتح على ضوء الصباح فوق مدينة قديمة.",
+    "prompt": "A window opening onto morning light over an old city",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "المعرفة القبلية",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "أدوات هندسية وورقة عليها دوائر ومثلّثات.",
+    "prompt": "Geometric instruments and a sheet with circles and triangles",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "حمامة العقل",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "description": "حمامة تحلّق عالياً في سماء صافية بلا هواء تحت النجوم.",
+    "prompt": "A dove flying high into a clear thin sky under the stars",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "التحليلي والتأليفي",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "ميزان نحاسي فوق مخطوطات مفتوحة.",
+    "prompt": "A brass balance over open manuscripts",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "سبعة وخمسة",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "لوح عليه أعداد وأصابع تعدّ في ضوء خافت.",
+    "prompt": "A slate with numbers and fingers counting in dim light",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "المسألة الكبرى",
+    "kind": "night",
+    "mood": "تأمّل",
+    "description": "سماء النجوم فوق كونيغسبرغ ليلاً.",
+    "prompt": "The starry sky above Koenigsberg at night",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "علم خاص",
+    "kind": "study",
+    "mood": "وقار",
+    "description": "مخطط بناء كبير منشور على منضدة المعماري.",
+    "prompt": "A large architectural plan spread on an architect's table",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

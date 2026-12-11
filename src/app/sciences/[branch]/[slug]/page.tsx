@@ -7,26 +7,35 @@ import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { getAllScienceEntries, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
+import { getPersonLinker } from "@/lib/person-links";
+import { isUnitUse, linkPeople, type LinkCtx } from "@/components/PeopleText";
 import "../../sciences.css";
 import "../../../people.css";
 
 /** نص عربي فيه معادلات بين [[ و]]: تُعرض المعادلة من اليسار داخل bdi حتى لا يختلط اتجاهها،
- *  وأسماء العلماء بين علامتي تنصيص وبخط أكبر (sc-name) */
-function M({ text, names }: { text: string; names?: RegExp | null }) {
+ *  وأسماء العلماء بين علامتي تنصيص وبخط أكبر (sc-name)، ومن له سيرة يصير اسمه رابطاً إلى صفحته */
+interface Ctx { names?: RegExp | null; L: LinkCtx }
+function M({ text, names, L }: { text: string } & Ctx) {
   const parts = text.split(/\[\[(.+?)\]\]/g);
-  return <>{parts.map((t, i) => (i % 2 ? <bdi key={i} dir="ltr" className="sc-math">{t}</bdi> : <Named key={i} text={t} names={names} />))}</>;
+  return <>{parts.map((t, i) => (i % 2 ? <bdi key={i} dir="ltr" className="sc-math">{t}</bdi> : <Named key={i} text={t} names={names} L={L} />))}</>;
 }
 
-function Named({ text, names }: { text: string; names?: RegExp | null }) {
-  if (!names) return <>{text}</>;
+function Named({ text, names, L }: { text: string } & Ctx) {
+  if (!names) return <>{linkPeople(text, L)}</>;
   const out: React.ReactNode[] = [];
+  const seen = L.seen ?? new Set<string>();
   let last = 0;
   for (const m of text.matchAll(names)) {
     const at = m.index! + m[1].length;
-    out.push(text.slice(last, at), <span key={at} className="sc-name">{m[2]}</span>);
+    const slug = L.linker?.slugOf.get(m[2]);
+    out.push(...linkPeople(text.slice(last, at), { ...L, seen }));
+    if (slug && !seen.has(slug) && !isUnitUse(text, at, m[2])) {
+      seen.add(slug);
+      out.push(<Link key={at} href={`/people/${slug}`} className="person-link sc-name">{m[2]}</Link>);
+    } else out.push(<span key={at} className="sc-name">{m[2]}</span>);
     last = at + m[2].length;
   }
-  out.push(text.slice(last));
+  out.push(...linkPeople(text.slice(last), { ...L, seen }));
   return <>{out}</>;
 }
 
@@ -51,6 +60,10 @@ export default async function ScienceEntryPage({ params }: Props) {
   const kind = kindOf(b, e.kind);
   const peopleMap = await getPeopleMap();
   const names = await getScienceNames();
+  const linker = await getPersonLinker();
+  /** سياق ربط لكل قسم: أول ذكر فقط */
+  const L = (): LinkCtx => ({ linker, seen: new Set<string>() });
+  const lSum = L(), lBody = L(), lSym = L(), lEx = L(), lFacts = L();
   const people = (e.people ?? []).map((s) => peopleMap.get(s)).filter((p) => !!p);
   const siblings = (await getBranchEntries(b.id)).filter((x) => x.kind === e.kind);
   const at = siblings.findIndex((x) => x.slug === e.slug);
@@ -70,7 +83,7 @@ export default async function ScienceEntryPage({ params }: Props) {
           <div className="eyebrow">{b.name} · {kind?.name}{year && ` · ${year}`}</div>
           <h1>{e.title}</h1>
           {e.titleLatin && <div className="pp-fullname latin">{e.titleLatin}</div>}
-          <p>{e.summary}</p>
+          <p>{linkPeople(e.summary, lSum)}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
@@ -89,7 +102,7 @@ export default async function ScienceEntryPage({ params }: Props) {
 
           <section className="section" id="about">
             <h2>{e.formula ? "نصّ القانون وشرحه" : "عن المادة"}</h2>
-            <div className="prose">{e.body.map((t, i) => <p key={i}><M names={names} text={t} /></p>)}</div>
+            <div className="prose">{e.body.map((t, i) => <p key={i}><M names={names} L={lBody} text={t} /></p>)}</div>
           </section>
 
           {e.formula && (
@@ -99,7 +112,7 @@ export default async function ScienceEntryPage({ params }: Props) {
               {!!e.symbols?.length && (
                 <dl className="sc-symbols">
                   {e.symbols.map((s) => (
-                    <div key={s.s}><dt dir="ltr">{s.s}</dt><dd><M names={names} text={s.meaning} /></dd></div>
+                    <div key={s.s}><dt dir="ltr">{s.s}</dt><dd><M names={names} L={lSym} text={s.meaning} /></dd></div>
                   ))}
                 </dl>
               )}
@@ -110,9 +123,9 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="example">
               <h2>مثال محلول</h2>
               <div className="sc-example">
-                <p className="sc-problem"><strong>المسألة:</strong> <M names={names} text={e.example.problem} /></p>
-                <ol className="sc-steps">{e.example.steps.map((s, i) => <li key={i}><M names={names} text={s} /></li>)}</ol>
-                <p className="sc-answer"><strong>الجواب:</strong> <M names={names} text={e.example.answer} /></p>
+                <p className="sc-problem"><strong>المسألة:</strong> <M names={names} L={lEx} text={e.example.problem} /></p>
+                <ol className="sc-steps">{e.example.steps.map((s, i) => <li key={i}><M names={names} L={lEx} text={s} /></li>)}</ol>
+                <p className="sc-answer"><strong>الجواب:</strong> <M names={names} L={lEx} text={e.example.answer} /></p>
               </div>
             </section>
           )}
@@ -121,17 +134,17 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="facts">
               <h2>حقائق سريعة</h2>
               <dl className="sc-facts">
-                {e.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><M names={names} text={f.value} /></dd></div>)}
+                {e.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd><M names={names} L={lFacts} text={f.value} /></dd></div>)}
               </dl>
             </section>
           )}
 
-          {e.sections?.map((sec, n) => (
+          {e.sections?.map((sec, n) => { const lSec = L(); return (
             <section key={sec.title} className="section" id={`part-${n + 1}`}>
               <h2>{sec.title}</h2>
-              <div className="prose">{sec.paras.map((t, i) => <p key={i}><M names={names} text={t} /></p>)}</div>
+              <div className="prose">{sec.paras.map((t, i) => <p key={i}><M names={names} L={lSec} text={t} /></p>)}</div>
             </section>
-          ))}
+          ); })}
 
           {!!people.length && (
             <section className="section" id="people">

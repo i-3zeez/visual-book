@@ -192,7 +192,11 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
   background: var(--surface); color: var(--ink-soft); font-size: 0.95rem; white-space: nowrap;
 }
 .pp-toc a:hover { border-color: var(--accent); color: var(--accent); }
-.pp-toc-center { justify-content: center; mask-image: none; }
+.pp-toc-center { mask-image: none; }
+/* أشرطة الوصول السريع في الوسط بكل الموقع (طلب أبو سعود 11 ديسمبر): هوامش تلقائية بدل justify-content
+   حتى لا يُقصّ أول زر حين يضيق الشريط على الجوال ويصير قابلاً للتمرير */
+.pp-toc > a:first-of-type { margin-inline-start: auto; }
+.pp-toc > a:last-of-type { margin-inline-end: auto; }
 .pp-body .section { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
 .pp-body .section h2::before { content: "✦ "; font-size: 0.75em; opacity: 0.8; }
 

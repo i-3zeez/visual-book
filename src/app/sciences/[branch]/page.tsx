@@ -8,6 +8,8 @@ import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { BRANCHES, getBranch, getBranchEntries, getBranchInfo, scienceHref, yearText } from "@/lib/sciences";
 import { arabicNumber } from "@/lib/text";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
 import "../sciences.css";
 
@@ -28,6 +30,7 @@ export default async function BranchPage({ params }: Props) {
   if (!b) notFound();
   const entries = await getBranchEntries(b.id);
   const info = await getBranchInfo(b.id);
+  const linker = await getPersonLinker();
   const peopleMap = await getPeopleMap();
   // الأقسام الفرعية بترتيب المالك، وداخل كل قسم ترتيب زمني بحسب الاكتشاف
   const groups = b.kinds.map((k) => ({ k, list: entries.filter((e) => e.kind === k.id) })).filter((g) => g.list.length);
@@ -41,7 +44,7 @@ export default async function BranchPage({ params }: Props) {
         </nav>
         <section className="pp-intro">
           <h1>{b.name}</h1>
-          <p>{b.intro}</p>
+          <p>{linkPeople(b.intro, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <nav className="sc-switch" aria-label="أقسام العلوم">
@@ -60,7 +63,7 @@ export default async function BranchPage({ params }: Props) {
             {info.history.map((h) => (
               <div key={h.title} className="sc-era">
                 <h3>{h.title}</h3>
-                <div className="prose">{h.paras.map((t, i) => <p key={i}>{t}</p>)}</div>
+                <div className="prose">{(() => { const seen = new Set<string>(); return h.paras.map((t, i) => <p key={i}>{linkPeople(t, { linker, seen })}</p>); })()}</div>
               </div>
             ))}
           </section>

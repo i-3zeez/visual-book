@@ -94,7 +94,7 @@ export function SiteFooter() {
           <Link href="/publishing-policy">سياسة النشر</Link>
           <Link href="/terms">شروط الاستخدام</Link>
           <Link href="/privacy">سياسة الخصوصيّة</Link>
-          <a href="mailto:support@marqom.net" className="footer-support">الدعم: <span dir="ltr">support@marqom.net</span></a>
+          <a href="mailto:support@marqom.net" className="footer-support">الدعم</a>
           <Link href="/report">الإبلاغ عن محتوى</Link>
         </nav>
       </div>

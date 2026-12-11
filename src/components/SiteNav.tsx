@@ -133,7 +133,6 @@ export function SiteNav() {
                     onClick={closeAll}
                   >
                     <span className="nav-menu-name">{sub.name}</span>
-                    <span className="nav-menu-desc">{sub.source === "visitors" ? "من مشاركات الزوّار" : sub.source === "artworks" ? "لوحات من الملكية العامة" : sub.source === "poets" ? "سيرهم ودواوينهم ومقتطفات" : "نصوص من الملكية العامة"}</span>
                   </Link>
                 ))}
               </div>

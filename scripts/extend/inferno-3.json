@@ -1,0 +1,136 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "على حافّة الجرف",
+    "kind": "ruins",
+    "mood": "تأمّل",
+    "description": "صخور متكسّرة في دائرة على حافّة هاوية مظلمة، وقبر حجريّ كبير.",
+    "prompt": "Broken rocks in a circle at the edge of a dark abyss, a large stone tomb",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "نجوم الفجر",
+    "kind": "cosmos",
+    "mood": "رجاء",
+    "description": "برج الحوت والدبّ الأكبر يتلألآن فوق أفق بعيد.",
+    "prompt": "The constellations Pisces and the Great Bear shining over a distant horizon",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "لكن اتبعني الآن"
+   }
+  ],
+  "1": [
+   {
+    "title": "الانهيار الصخريّ",
+    "kind": "mountain",
+    "mood": "رهبة",
+    "description": "انهيار صخريّ هائل ينحدر من قمّة جبل إلى سهل.",
+    "prompt": "A huge rockslide descending from a mountain peak to a plain",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "نهر الدم",
+    "kind": "river",
+    "mood": "أسى",
+    "description": "نهر أحمر يغلي يلتفّ كالقوس في سهل مظلم.",
+    "prompt": "A boiling red river curving like a bow across a dark plain",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "ورأيت خندقاً واسعاً"
+   },
+   {
+    "title": "القناطير",
+    "kind": "field",
+    "mood": "حذر",
+    "description": "مخلوقات نصفها خيل تعدو بالأقواس على ضفّة نهر أحمر.",
+    "prompt": "Centaurs with bows galloping along the bank of a red river, classical style",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "فاقتربنا من تلك الوحوش"
+   }
+  ],
+  "2": [
+   {
+    "title": "الغابة بلا درب",
+    "kind": "forest",
+    "mood": "وحشة",
+    "description": "غابة كثيفة من أشجار شوك ملتوية سوداء الأوراق بلا ثمار.",
+    "prompt": "A dense pathless forest of twisted thorny trees with dark leaves and no fruit",
+    "moods": [
+     "solitude"
+    ]
+   },
+   {
+    "title": "الغصن النازف",
+    "kind": "forest",
+    "mood": "أسى",
+    "description": "غصن مكسور من شجرة شوك تقطر منه قطرات داكنة.",
+    "prompt": "A broken twig of a thorn tree dripping dark drops",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فمددت يدي قليلاً"
+   },
+   {
+    "title": "كلاب الصيد",
+    "kind": "forest",
+    "mood": "فزع",
+    "description": "كلاب سود تعدو بين أشجار الشوك في غابة مظلمة.",
+    "prompt": "Black hounds racing between thorn trees in a dark forest",
+    "moods": [
+     "loss"
+    ],
+    "anchor": "وكانت الغابة خلفهما ملأى"
+   }
+  ],
+  "3": [
+   {
+    "title": "الرمل الملتهب",
+    "kind": "desert",
+    "mood": "رهبة",
+    "description": "صحراء رملية تتساقط عليها رقائق من نار كالثلج.",
+    "prompt": "A sandy desert under slowly falling flakes of fire like snow",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "الجدول الأحمر",
+    "kind": "desert",
+    "mood": "سكون",
+    "description": "جدول صغير أحمر بين حافّتين حجريتين يعبر رملاً ملتهباً.",
+    "prompt": "A small red stream between stone banks crossing burning sand",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "ومضينا صامتين"
+   },
+   {
+    "title": "شيخ كريت",
+    "kind": "cave",
+    "mood": "حكمة",
+    "description": "تمثال عملاق رأسه ذهب وصدره فضّة داخل جبل، تقطر من شقوقه دموع.",
+    "prompt": "A giant statue inside a mountain, golden head, silver chest, bronze and iron body, tears dripping from cracks",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "وفي داخل الجبل يقف شيخ عظيم"
+   }
+  ]
+ }
+}

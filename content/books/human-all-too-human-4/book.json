@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "human-all-too-human-4",
+  "title": "إنسانيّ، مفرط في إنسانيّته",
+  "subtitle": "كتاب للعقول الحرّة، المجلّد الأول، الجزء الرابع: من نفوس الفنّانين والكتّاب (172–213)",
+  "author": "فريدريش نيتشه",
+  "authorDates": "1844–1900م",
+  "language": "ar",
+  "era": "سورنتو وبازل، 1878",
+  "year": 1878,
+  "category": "فلسفة",
+  "description": "الجزء الرابع من «إنسانيّ، مفرط في إنسانيّته»: تتمّة الفصل الرابع «من نفوس الفنّانين والكتّاب». لماذا يكتب أكثر المفكّرين كتابة رديئة؟ ولماذا يؤثّر الناقص أكثر من الكامل؟ وكيف يعيش الكتاب حياته بعد أن يفارق صاحبه؟ شذرات قصيرة لاذعة عن الكتابة والقراءة والفنّ. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "يتنقّل نيتشه بين عازف البيانو وشكسبير وبيتهوفن، ويكتب حِكماً قصيرة عن الكتّاب والقرّاء: المفارقة في رأس القارئ، والتقابل باب ضيّق للخطأ، والأفكار تركب عربة الإيقاع لأنّها لا تقدر على المشي.",
+    "ثمّ يطيل في الأسلوب على خُطى الإغريق، والكتاب الذي يكاد يصير إنساناً، وسؤال أفلاطون وأرسطو عن أثر المأساة في النفوس. يضمّ هذا الجزء الشذرات من 172 إلى 213، وتتبعه خاتمة الفصل في جزء لاحق."
+  ],
+  "cover": {
+    "src": "/books/human-all-too-human-4/cover.svg",
+    "alt": "غلاف إنسانيّ، مفرط في إنسانيّته، الجزء الرابع",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3d4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "نيتشه",
+    "ترجمة مَرقوم",
+    "شذرات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "retrieved": "2026-12-11",
+    "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الشذرات 172–213 من الفصل الرابع كاملة عن الألمانية بأرقامها وعناوينها، دون حذف شذرة. وفي هذا الجزء تخفيفات يسيرة: في الشذرة 175 صارت «القداسة» الساخرة «الوقار»، وفي 190 صارت «الخطيئة المميتة» «الذنب الأكبر»، وفي 194 صار «قرع الأجراس» «الدويّ المهيب»، وفي 208 صار قوله «الخلود الحقيقيّ الوحيد هو خلود الحركة» «في الدنيا نوع حقيقيّ من البقاء هو بقاء الأثر»، وفي 212 صار مثال «لذّة الحبّ» «الأكل عند الجوع»، وفي 213 صار «عيد الساتورناليا» «أعياد الرومان القديمة التي كان العبيد يُعفَون فيها من الخدمة». والكتاب يعبّر عن آراء نيتشه وحده، نشرناه أمانةً للنص.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-4/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+    "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1900,
+    "authorDeathNote": "25 أغسطس 1900، فايمار",
+    "firstPublicationYear": 1878,
+    "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches Allzumenschliches I (نص ألماني، الفصل الرابع، الشذرات 172–213)",
+        "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+        "date": "2026-12-11"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-11",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (نيتشه ت 1900)، والترجمة من عمل المنصة، مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماده."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

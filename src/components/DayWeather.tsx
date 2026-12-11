@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 /**
- * حالة الجو عند الزائر بجانب اسم اليوم في لوحة الساعة: درجة الحرارة وأيقونة (شمس، غيمة، مطر…).
+ * حالة الجو عند الزائر بجانب اسم اليوم في لوحة الساعة: درجة الحرارة وأيقونة (شمس، غيمة، مطر…) ووصف الحالة تحتها.
  * - الموقع التقريبي من عنوان الـIP (get.geojs.io) بلا نافذة إذن، وإن تعذّر فمن المنطقة الزمنية للجهاز.
  * - الطقس من Open-Meteo: مجاني بلا مفتاح، يطلبه المتصفّح مباشرة فلا يستهلك دوال Netlify.
  * - يُحفظ في sessionStorage نصف ساعة، ويختفي بهدوء إن فشل أي شيء.
@@ -28,9 +28,9 @@ const ZONE_COORDS: Record<string, [number, number]> = {
 };
 
 /** رموز WMO التي يعيدها Open-Meteo → نوع الأيقونة ووصفها */
-function describe(code: number): [Kind, string] {
-  if (code === 0) return ["sun", "صحو"];
-  if (code === 1) return ["sun", "صحو غالباً"];
+function describe(code: number, day: boolean): [Kind, string] {
+  if (code === 0) return ["sun", day ? "مشمس" : "صافٍ"];
+  if (code === 1) return ["sun", day ? "مشمس غالباً" : "صافٍ غالباً"];
   if (code === 2) return ["sun-cloud", "غائم جزئياً"];
   if (code === 3) return ["cloud", "غائم"];
   if (code === 45 || code === 48) return ["fog", "ضباب"];
@@ -139,11 +139,14 @@ export function DayWeather({ digits }: { digits: (s: string) => string }) {
   }, []);
 
   if (!w) return null;
-  const [kind, label] = describe(w.code);
+  const [kind, label] = describe(w.code, w.day);
   const temp = digits(String(w.t));
   return (
     <span className="dp-weather" title={`${label} · ${temp}°`} aria-label={`الجو الآن: ${label}، ${temp} درجة`}>
-      <WeatherIcon kind={kind} day={w.day} />
+      <span className="dp-wx-col">
+        <WeatherIcon kind={kind} day={w.day} />
+        <span className="dp-wx-label">{label}</span>
+      </span>
       <span className="dp-temp" dir="ltr">{temp}°</span>
     </span>
   );

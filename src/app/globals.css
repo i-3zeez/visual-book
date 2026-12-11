@@ -970,6 +970,8 @@ html, body { overflow-x: clip; }
 .dp-weekday { font-family: var(--font-display); font-size: 1.3rem; color: var(--accent); }
 .dp-day-row { margin-top: 0.45rem; display: flex; align-items: center; justify-content: center; gap: 0.9rem; min-height: 2rem; }
 .dp-weather { display: inline-flex; align-items: center; gap: 0.3rem; padding-inline-start: 0.9rem; border-inline-start: 1px solid var(--line); animation: dp-in 0.7s var(--ease) both; }
+.dp-wx-col { display: inline-flex; flex-direction: column; align-items: center; gap: 0.1rem; line-height: 1; }
+.dp-wx-label { font-size: 0.72rem; line-height: 1.2; color: var(--muted, inherit); white-space: nowrap; }
 .dp-temp { font-family: var(--font-display); font-size: 1.25rem; color: var(--ink); font-variant-numeric: tabular-nums; }
 .wx-icon { flex: none; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
 .wx-sun { stroke: var(--gold, #c9a45c); fill: none; }

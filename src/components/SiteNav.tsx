@@ -4,10 +4,12 @@ import { IntentLink as Link } from "./IntentLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
-import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS } from "@/lib/explore";
+import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
+/** رفوف تُعرض داخل قوائم مجمّعة: «النثر» (الشعر والخواطر) و«الفن» (الموسيقى واللوحات) */
+const GROUPED = new Set(["poetry", "reflections", "art"]);
 
 /** يغلق القائمة عند الضغط خارجها أو بزرّ Esc */
 function useDismiss(open: boolean, close: () => void, ref: React.RefObject<HTMLElement | null>) {
@@ -45,11 +47,71 @@ export function SiteNav() {
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
   const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
 
+  /** «الفن»: الموسيقى واللوحات الفنية بفرعيها (العالمية ولوحات المُبدعين) في قائمة واحدة */
+  const artShelf = shelves.find((s) => s.id === "art");
+  const artLinks: ExploreLink[] = [
+    ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: "أعلام الموسيقى ومقطوعاتهم" })),
+    ...(artShelf?.subs ?? []).map((sub) => ({ href: subHref("art", sub.id), name: sub.name, description: sub.source === "visitors" ? "من مشاركات الزوّار" : "لوحات من الملكية العامة" })),
+  ];
+  /** «النثر»: فروع الشعر والخواطر */
+  const proseLinks: ExploreLink[] = shelves
+    .filter((s) => s.id === "poetry" || s.id === "reflections")
+    .flatMap((s) => (s.subs ?? []).map((sub) => ({ href: subHref(s.id, sub.id), name: sub.name, description: `${s.short} · ${sub.source === "visitors" ? "من مشاركات الزوّار" : sub.source === "poets" ? "سيرهم ومقتطفات" : "نصوص من الملكية العامة"}` })));
+  const artActive = MAIN_SECTIONS.some((m) => mainActive(m.match)) || active("art") || pathname.startsWith("/art/");
+
+  /** قائمة منسدلة بروابط بسيطة (العلوم، استكشف) */
+  const menu = (id: string, label: string, links: readonly ExploreLink[], isActive: boolean) => (
+    <div className="nav-group" data-open={open === id || undefined}>
+      <button
+        type="button"
+        className="nav-trigger"
+        aria-expanded={open === id}
+        aria-controls={`${uid}-${id}`}
+        data-active={isActive || undefined}
+        onClick={() => setOpen((o) => (o === id ? null : id))}
+      >
+        {label}
+        <ChevronDownIcon className="nav-chev" />
+      </button>
+      <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id}>
+        {links.map((e) => (
+          <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
+            <span className="nav-menu-name">{e.name}</span>
+            <span className="nav-menu-desc">{e.description}</span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+  const sheetMenu = (id: string, label: string, links: readonly ExploreLink[]) => (
+    <div className="nav-sheet-group" data-open={open === id || undefined}>
+      <button
+        type="button"
+        className="nav-sheet-item"
+        aria-expanded={open === id}
+        onClick={() => setOpen((o) => (o === id ? null : id))}
+      >
+        {label}
+        <ChevronDownIcon className="nav-chev" />
+      </button>
+      <div className="nav-sheet-subs" inert={open !== id}>
+        <div>
+          {links.map((e) => (
+            <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
+              {e.name}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+
   return (
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef}>
         {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
-        {shelves.map((s) =>
+        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
+        {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
           s.subs ? (
             <div key={s.id} className="nav-group" data-open={open === s.id || undefined}>
               <button
@@ -81,29 +143,10 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
-        {MAIN_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={mainActive(m.match) || undefined}>{m.name}</Link>)}
+        {menu("prose", "النثر", proseLinks, active("poetry") || active("reflections"))}
+        {menu("arts", "الفن", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
-        <div className="nav-group" data-open={open === "explore" || undefined}>
-          <button
-            type="button"
-            className="nav-trigger"
-            aria-expanded={open === "explore"}
-            aria-controls={`${uid}-explore`}
-            data-active={EXPLORE.some((e) => pathname === e.href) || undefined}
-            onClick={() => setOpen((o) => (o === "explore" ? null : "explore"))}
-          >
-            استكشف
-            <ChevronDownIcon className="nav-chev" />
-          </button>
-          <div className="nav-menu" id={`${uid}-explore`} inert={open !== "explore"}>
-            {EXPLORE.map((e) => (
-              <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
-                <span className="nav-menu-name">{e.name}</span>
-                <span className="nav-menu-desc">{e.description}</span>
-              </Link>
-            ))}
-          </div>
-        </div>
+        {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
       </nav>
 
       <div className="nav-mobile" ref={sheetRef}>
@@ -120,7 +163,8 @@ export function SiteNav() {
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
             {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
-            {shelves.map((s) =>
+            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
+            {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
               s.subs ? (
                 <div key={s.id} className="nav-sheet-group" data-open={open === s.id || undefined}>
                   <button
@@ -147,28 +191,10 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
-            {MAIN_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
+            {sheetMenu("prose", "النثر", proseLinks)}
+            {sheetMenu("arts", "الفن", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
-            <div className="nav-sheet-group" data-open={open === "explore" || undefined}>
-              <button
-                type="button"
-                className="nav-sheet-item"
-                aria-expanded={open === "explore"}
-                onClick={() => setOpen((o) => (o === "explore" ? null : "explore"))}
-              >
-                استكشف
-                <ChevronDownIcon className="nav-chev" />
-              </button>
-              <div className="nav-sheet-subs" inert={open !== "explore"}>
-                <div>
-                  {EXPLORE.map((e) => (
-                    <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
-                      {e.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </div>
+            {sheetMenu("explore", "استكشف", EXPLORE)}
           </nav>
         </div>
       </div>

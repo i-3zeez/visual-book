@@ -21,7 +21,9 @@ import { portraitUrl, toCard } from "@/lib/people-view";
 import { g, type Work } from "@/lib/people-types";
 import { getShelf, getSubShelf } from "@/lib/shelves";
 import { workType } from "@/lib/work-type";
+import { getBranch, getScienceForPerson, scienceHref } from "@/lib/sciences";
 import "../../people.css";
+import "../../sciences/sciences.css";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -123,6 +125,7 @@ export default async function PersonPage({ params }: Props) {
   const isMusician = p.fields.includes("music");
 
   const G = g(p);
+  const science = await getScienceForPerson(slug);
   const toc = [
     ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
     ...(p.journeys?.length ? [["journeys", G("خريطة رحلاته", "خريطة رحلاتها")]] : []),
@@ -130,6 +133,7 @@ export default async function PersonPage({ params }: Props) {
     ...(p.inspiredWorks?.length ? [["inspired", isPainter ? G("أعمال استلهمته", "أعمال استلهمتها") : G("أعمال مستوحاة منه", "أعمال مستوحاة منها")]] : []),
     ...(p.bio.death?.length ? [["death", G("وفاته", "وفاتها")]] : []),
     ["distinction", G("ما تميّز به", "ما تميّزت به")],
+    ...(science.length ? [["science", "في أقسام العلوم"]] : []),
     ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
     ["sources", "المصادر"],
   ] as const;
@@ -288,6 +292,19 @@ export default async function PersonPage({ params }: Props) {
               return <li key={i}>{rest.length ? <><strong>{head}</strong> {rest.join(": ")}</> : t}</li>;
             })}</ul>
           </section>
+
+          {!!science.length && (
+            <section id="science" className="section">
+              <h2>في أقسام العلوم</h2>
+              <ul className="sc-person-list">
+                {science.map((e) => (
+                  <li key={`${e.branch}/${e.slug}`}>
+                    <Link href={scienceHref(e)}><span>{e.title}</span><small>{getBranch(e.branch)?.name}</small></Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {!!relations.length && (
             <section id="network" className="section">

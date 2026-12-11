@@ -1,0 +1,76 @@
+/* ——— أقسام العلوم: الفيزياء والفلك والطب ——— */
+.sc-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.2rem; padding: 1rem 0 4rem; }
+.sc-branch {
+  display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;
+  padding: 2rem 1.4rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.2);
+  background: var(--surface); color: var(--ink); text-decoration: none; position: relative; overflow: hidden;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s;
+}
+.sc-branch:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover, var(--shadow)); border-color: var(--gold, var(--accent)); }
+.sc-branch-icon { font-size: 2.6rem; line-height: 1; color: var(--gold, var(--accent)); }
+.sc-branch strong { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); }
+.sc-branch-tag { color: var(--ink-soft); }
+.sc-branch-count { font-size: 0.9rem; color: var(--muted); }
+
+.sc-switch { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 1.2rem; }
+.sc-switch a { padding: 0.4rem 1.1rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; }
+.sc-switch a[aria-current="page"] { border-color: var(--gold, var(--accent)); color: var(--accent); background: var(--surface); }
+
+.sc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 1rem; padding-bottom: 1.5rem; }
+.sc-card {
+  display: flex; flex-direction: column; gap: 0.45rem; padding: 1.1rem 1.2rem; position: relative; overflow: hidden;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+.sc-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--gold, var(--accent)); }
+.sc-card-title { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--accent); line-height: 1.5; }
+.sc-card-formula { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 1.05rem; color: var(--ink); text-align: left; }
+.sc-card-sum { color: var(--ink-soft); line-height: 1.8; font-size: 0.98rem; }
+.sc-card-year { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
+
+.sc-figure { margin: 0 auto 1.5rem; max-width: 760px; text-align: center; }
+.sc-figure img { width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: var(--radius); background: #05070d; }
+.sc-figure figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
+.sc-figure figcaption a { color: inherit; }
+
+.sc-formula {
+  font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: clamp(1.4rem, 3vw, 2rem);
+  text-align: center; padding: 1.2rem 1rem; margin-bottom: 1.2rem; color: var(--ink);
+  border: 1px solid var(--gold, var(--accent)); border-radius: var(--radius); background: var(--surface);
+}
+.sc-symbols, .sc-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 0.6rem 1.2rem; margin: 0; }
+.sc-symbols div, .sc-facts div { display: flex; gap: 0.7rem; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px dashed var(--line); }
+.sc-symbols dt { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 1.15rem; min-width: 2.4rem; color: var(--accent); }
+.sc-facts { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.sc-facts dt { color: var(--muted); min-width: 7rem; }
+.sc-symbols dd, .sc-facts dd { margin: 0; color: var(--ink-soft); line-height: 1.8; }
+
+.sc-example { max-width: 44rem; font-size: 1.08rem; line-height: 2; color: var(--ink-soft); padding: 1.2rem 1.4rem; border-inline-start: 3px solid var(--gold, var(--accent)); background: var(--surface); border-radius: var(--radius-sm, 6px); }
+.sc-example p { margin: 0; }
+.sc-steps { margin: 0.6rem 0; padding-inline-start: 1.4rem; }
+.sc-steps li { margin: 0.25rem 0; }
+.sc-answer strong, .sc-problem strong { color: var(--accent); }
+.sc-sources { padding-inline-start: 1.2rem; line-height: 2; color: var(--ink-soft); }
+.sc-note { color: var(--muted); font-size: 0.95rem; }
+.sc-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.5rem 0 3rem; }
+
+/* قسم «في أقسام العلوم» في صفحة العالِم */
+.sc-person-list { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0; margin: 0; list-style: none; }
+.sc-person-list a { display: inline-flex; flex-direction: column; padding: 0.55rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none; }
+.sc-person-list a:hover { border-color: var(--gold, var(--accent)); }
+.sc-person-list small { color: var(--muted); }
+
+/* اللمعة: زجاج أبيض خفيف مثل بقية العناصر التفاعلية (متغيرات --shine-*) */
+:where(.sc-card, .sc-branch, .sc-switch a, .sc-person-list a) { position: relative; isolation: isolate; --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo); }
+.sc-card::after, .sc-branch::after, .sc-switch a::after, .sc-person-list a::after {
+  content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(110deg, transparent 34%, var(--shine-lo) 44%, var(--shine-hi) 50%, var(--shine-lo) 56%, transparent 66%) 0% 0 / 400% 100% no-repeat;
+}
+.sc-switch a, .sc-person-list a { overflow: hidden; }
+:is(.sc-card, .sc-branch, .sc-switch a, .sc-person-list a):focus-visible::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
+@media (hover: hover) and (pointer: fine) {
+  :is(.sc-card, .sc-branch, .sc-switch a, .sc-person-list a):hover::after { background-position: 100% 0; transition: background-position var(--shine-dur) var(--shine-ease); }
+}
+@media (prefers-reduced-motion: reduce) { .sc-card, .sc-branch { transition: none; } .sc-card:hover, .sc-branch:hover { transform: none; } }
+.sc-math { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; white-space: nowrap; unicode-bidi: isolate; }
+@media (max-width: 520px) { .sc-math { white-space: normal; } }

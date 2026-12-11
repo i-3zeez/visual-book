@@ -1516,13 +1516,21 @@ html, body { overflow-x: clip; }
    تُلتقط تلقائياً بـ target=_blank + href يبدأ بـ http، فأي رابط خارجي يُضاف لاحقاً يأخذها.
    روابط الصور مستثناة. */
 html a[target="_blank"][href^="http"]:not(:has(img)) { transition: color 0.2s var(--ease), border-color 0.2s var(--ease); }
-html a[target="_blank"][href^="http"]:not(:has(img))::after {
+html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn)::after {
   content: "↖"; display: inline-block; margin-inline-start: 0.25em; font-size: 0.8em; line-height: 1;
   font-family: system-ui, sans-serif; unicode-bidi: isolate; text-decoration: none;
   transition: transform 0.2s var(--ease);
 }
 html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: #fff; border-bottom-color: currentColor; }
-html a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible)::after { transform: translate(-2px, -2px); }
+html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn):is(:hover, :focus-visible)::after { transform: translate(-2px, -2px); }
+/* روابط المصادر الخارجية: خطّ متقطّع تحتها في كل الموقع (طلب أبو سعود)، بدل الخطّ المتّصل أو النقطي.
+   أيقونات «تواصل معنا» والأزرار مستثناة */
+html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn, .btn) {
+  text-decoration: none;
+  border-bottom: 1px dashed color-mix(in srgb, currentColor 60%, transparent);
+  padding-bottom: 0.05em;
+}
+html a[target="_blank"][href^="http"]:not(:has(img)):not(.icon-btn, .btn):is(:hover, :focus-visible) { border-bottom-color: currentColor; }
 /* على السمات الفاتحة لا يُرى الأبيض، فيأخذ لون الحبر الأغمق */
 html:is([data-theme="light"], [data-theme="sepia"]) a[target="_blank"][href^="http"]:not(:has(img)):is(:hover, :focus-visible) { color: var(--ink); }
 /* بطاقة «اقتراح استماع» كحلية في كل السمات: رابط المصدر فيها يبيضّ ويُسطَّر عند المرور أو اللمس

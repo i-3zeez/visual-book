@@ -13,7 +13,6 @@ import { ScrollMemory } from "@/components/ScrollMemory";
 import { ReadingSync } from "@/components/ReadingSync";
 import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
-import { BackTrail } from "@/components/BackTrail";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -56,7 +55,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ReadingSync />
         <SameLinkReload />
         <TocSpy />
-        <BackTrail />
       </body>
     </html>
   );

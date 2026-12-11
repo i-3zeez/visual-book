@@ -8,12 +8,13 @@ import { Poem } from "./Poem";
 import { MOODS, isMoodId, moodsOfDay, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
 import type { PublicSubmission } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
+import { useBackState } from "@/lib/back-state";
 
 /**
  * «بمَ تشعر اليوم؟» — المزاج الثقافي.
  * يختار الزائر شعوره، فيقترح مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف.
  * المحتوى الثابت يأتي محسوباً من الخادم (pools)، ومشاركات الزوّار المعتمدة تُجلب عند أول اختيار.
- * لا يُحفظ الاختيار: كل فتح أو تحديث أو تنقّل يبدأ بلا شعور محدّد، والضغط على الشعور المحدّد مرة ثانية يلغيه.
+ * لا يُحفظ الاختيار: كل فتح أو تحديث أو تنقّل يبدأ بلا شعور محدّد (إلا الرجوع بزرّ «الخلف» فيعيد ما كان)، والضغط على الشعور المحدّد مرة ثانية يلغيه.
  */
 
 type Picks = Partial<Record<MoodSlot, MoodPick>>;
@@ -116,11 +117,12 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
 }
 
 export function MoodPicker({ pools }: { pools: MoodPools }) {
-  const [mood, setMood] = useState<MoodId | null>(null);
+  // الشعور المختار واقتراحاته يبقيان عند الرجوع إلى الرئيسية بزرّ الرجوع فقط
+  const [mood, setMood] = useBackState<MoodId | null>("mood", null);
   const eligible = useMemo(() => MOODS.map((m) => m.id).filter((id) => SLOTS.filter(({ id: s }) => pools[id][s].length > 0).length >= 3), [pools]);
   // أمزجة اليوم تُحسب في المتصفّح بتاريخ جهاز الزائر؛ قبلها نعرض أول ستة حتى لا تقفز الصفحة
   const [dayMoods, setDayMoods] = useState<MoodId[]>(() => eligible.slice(0, 6));
-  const [picks, setPicks] = useState<Picks>({});
+  const [picks, setPicks] = useBackState<Picks>("mood-picks", {});
   const [visitors, setVisitors] = useState<MoodPick[] | null>(null);
   const [visitorMoods, setVisitorMoods] = useState<Record<string, MoodId[]>>({});
   const loading = useRef(false);
@@ -152,6 +154,9 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
       })
       .catch(() => setVisitors([]));
   }, []);
+
+  // شعور مُستعاد بالرجوع: نجلب مشاركات الزوّار كما لو اختاره الآن
+  useEffect(() => { if (mood) loadVisitors(); }, [mood, loadVisitors]);
 
   const choose = (m: MoodId) => {
     setMood(m);

@@ -1,0 +1,8 @@
+# إعدادات Netlify التي تحتاجها الشيفرة نفسها (أوامر البناء تبقى في لوحة Netlify).
+
+[build.environment]
+  # حماية من «اختلاف النسخ» (Skew Protection): كل نشر جديد كان يجعل أي تبويب مفتوح من النسخة
+  # السابقة يحمّل الصفحة التالية تحميلاً كاملاً بدل التنقّل الداخلي (Next.js يقارن رقم النسخة)،
+  # فتنقطع الموسيقى ويضيع موضع الرجوع. مع هذا الخيار يبقى التبويب المفتوح يتنقّل داخلياً على
+  # نسخته حتى يُحدَّث. https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/#skew-protection
+  NETLIFY_NEXT_SKEW_PROTECTION = "true"

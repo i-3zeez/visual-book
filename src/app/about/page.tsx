@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { brand } from "@/components/BrandText";
 import Link from "next/link";
 import { AboutToc } from "@/components/AboutToc";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -54,9 +55,9 @@ const SECTIONS: Section[] = [
     ],
   },
   {
-    num: "٤", title: "مشاركات المُبدعين",
+    num: "٤", title: "مشاركات الأعضاء",
     blocks: [
-      "تتيح مَرقوم للمبدعين مساحةً لنشر أعمالهم الأدبيّة والشعريّة والفَنّيّة، إيمانًا منها بأنّ الثقافة لا تَقتَصِرُ على حِفظ الماضي، بل تَمتَدُّ إلى صناعة الحاضر واستِشراف المستقبل.",
+      "تتيح مَرقوم للأعضاء مساحةً لنشر أعمالهم الأدبيّة والشعريّة والفَنّيّة، إيمانًا منها بأنّ الثقافة لا تَقتَصِرُ على حِفظ الماضي، بل تَمتَدُّ إلى صناعة الحاضر واستِشراف المستقبل.",
       "ويلتزم المشارك بما يلي:",
       { list: [
         "أن يكون العمل المنشور من إبداعه، أو أن يمتلك الحقّ في نشره.",
@@ -65,7 +66,7 @@ const SECTIONS: Section[] = [
         "الالتزام بالأنظمة المعمولِ بها وسياسات المنصّة.",
         "تحمّل المسؤوليّة عن المحتوى الذي يقدّمه.",
       ] },
-      "ويحتفظ المُبدع بحقوق مُلكيّة أعماله، ويَمنَح المنصّة، عند موافقته على النشر، إذنًا غير حصري بعَرضها ضِمنَ خدماتها، وِفقَ شروط النشر المُعتَمَدَة.",
+      "ويحتفظ العضو بحقوق مُلكيّة أعماله، ويَمنَح المنصّة، عند موافقته على النشر، إذنًا غير حصري بعَرضها ضِمنَ خدماتها، وِفقَ شروط النشر المُعتَمَدَة.",
       "وتحتفظُ إدارة مَرقوم بحَقّ مُراجعة المُشاركات أو رفضها أو إزالتها عند مُخالفتها لسياسات المنصّة أو الأنظمة المعمولِ بها.",
     ],
   },
@@ -110,15 +111,15 @@ export default function AboutPage() {
           </header>
           <div className="owner-body">
             <div className="about-intro">
-              {INTRO.map((p, i) => <p key={i}>{p}</p>)}
+              {INTRO.map((p, i) => <p key={i}>{brand(p)}</p>)}
             </div>
             {SECTIONS.map((s) => (
               <section key={s.num} id={`s${s.num}`} className="about-section">
                 <h2><span className="about-num">{s.num}.</span> {s.title}</h2>
                 {s.blocks.map((b, i) =>
                   typeof b === "string"
-                    ? <p key={i}>{b}{s.num === "٨" && i === s.blocks.length - 1 && <>{" "}<Link href="/contact" className="policy-link">«تواصل معنا»</Link></>}</p>
-                    : <ul key={i} className="about-list">{b.list.map((li) => <li key={li}>{li}</li>)}</ul>,
+                    ? <p key={i}>{brand(b)}{s.num === "٨" && i === s.blocks.length - 1 && <>{" "}<Link href="/contact" className="policy-link">«تواصل معنا»</Link></>}</p>
+                    : <ul key={i} className="about-list">{b.list.map((li) => <li key={li}>{brand(li)}</li>)}</ul>,
                 )}
               </section>
             ))}

@@ -33,7 +33,7 @@ export default async function SciencePage() {
           <div className="pp-intro-links">
             <Link href="/network" className="btn btn-primary">شبكة التأثير</Link>
             <Link href="/map" className="btn">الخريطة الثقافية</Link>
-            <Link href="/atlas" className="btn">الأطلس الزمني</Link>
+            <Link href="/atlas" className="btn">الأطلس الزمني للثقافة</Link>
           </div>
           <div className="ornament" aria-hidden>✦</div>
         </section>

@@ -6,7 +6,7 @@ import { countryNames, getAtlasEvents, getAtlasPeople, getEras } from "@/lib/atl
 import "../atlas.css";
 
 export const metadata: Metadata = {
-  title: "الأطلس الزمني الثقافي",
+  title: "الأطلس الزمني للثقافة",
   description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.",
   alternates: { canonical: "/atlas" },
 };
@@ -19,7 +19,7 @@ export default async function AtlasPage() {
       <main className="container atlas-page">
         <header className="atlas-hero">
           <p className="atlas-kicker">استكشف</p>
-          <h1>الأطلس الزمني الثقافي</h1>
+          <h1>الأطلس الزمني للثقافة</h1>
           <p className="lead">هل تعلم أن بيتهوفن وغوته تقابلا، وأن دوستويفسكي وُلد في العام الذي مات فيه نابليون؟ اختر حقبة أو سنة أو مبدعاً، وانظر مَن كان يعاصر مَن، وما الذي كان يجري في العالم من حولهم.</p>
           <div className="atlas-links">
             <Link href="/map" className="btn">الخريطة الثقافية: أعلام كل بلد</Link>

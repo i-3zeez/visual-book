@@ -36,7 +36,7 @@ export default async function NetworkPage() {
           <p>المبدعون لا يعيشون في جزر: شاعر يلهم رسّاماً، وروائي يُلهم موسيقياً، وفيلسوف يتتلمذ عليه طبيب. هنا {arabicNumber(edges.length)} علاقة بين {arabicNumber(nodes.length)} علَماً، كلّ منها موثّق بمصدره.</p>
           <div className="pp-intro-links">
             <Link href="/map" className="btn">الخريطة الثقافية: أعلام كل بلد</Link>
-            <Link href="/atlas" className="btn">الأطلس الزمني: مَن عاصر مَن؟</Link>
+            <Link href="/atlas" className="btn">الأطلس الزمني للثقافة: مَن عاصر مَن؟</Link>
           </div>
           <div className="ornament" aria-hidden>✦</div>
         </section>

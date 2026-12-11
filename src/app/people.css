@@ -40,14 +40,7 @@
 .pp-intro-links { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
 .pp-stats { display: flex; gap: 0.6rem 2rem; justify-content: center; flex-wrap: wrap; margin-top: 1.3rem; color: var(--muted); }
 .pp-stats strong { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); margin-inline-end: 0.3rem; }
-.pp-intro-museum, .pp-intro-music {
-  margin-top: 1.5rem; padding: 3rem clamp(1rem, 4vw, 3rem) 2.4rem; border-radius: calc(var(--radius) * 1.6);
-  background:
-    radial-gradient(ellipse at top, color-mix(in srgb, var(--title-glow, var(--accent)) 22%, transparent), transparent 70%),
-    var(--surface);
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
-  box-shadow: var(--shadow);
-}
+/* عناوين الأقسام موحّدة بلا مربّع خلفي (طلب المالك 11 ديسمبر) */
 
 /* ——— الأدوات: شرائح المجالات والبحث ——— */
 .pp-toolbar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; margin: 1.5rem 0 1.8rem; }

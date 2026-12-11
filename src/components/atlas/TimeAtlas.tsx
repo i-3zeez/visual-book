@@ -25,11 +25,11 @@ const MAX_YEAR = 2000;
 const EVENT_KIND = { politics: "حدث تاريخي", culture: "حدث ثقافي", science: "حدث علمي" } as const;
 
 /**
- * الأطلس الزمني الثقافي: يختار الزائر حقبة أو سنة أو مبدعاً بعينه، فيرى مَن عاصر مَن في الأدب
+ * الأطلس الزمني للثقافة: يختار الزائر حقبة أو سنة أو مبدعاً بعينه، فيرى مَن عاصر مَن في الأدب
  * والفِكر والرسم والموسيقى على خطّ زمني، مع الأحداث التاريخية الواقعة في المدّة نفسها.
  */
 export function TimeAtlas({ people, events, eras, countryNames }: Props) {
-  const [mode, setMode] = useState<Mode>({ kind: "era", id: eras.find((e) => e.id === "enlightenment")?.id ?? eras[0].id });
+  const [mode, setMode] = useState<Mode>({ kind: "era", id: eras[0].id });
   const [field, setField] = useState<"all" | AtlasField>("all");
   const [country, setCountry] = useState<string | null>(null);
   const loaded = useRef(false);

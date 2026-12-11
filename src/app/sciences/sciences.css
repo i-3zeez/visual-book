@@ -27,6 +27,8 @@
 .sc-card-formula { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 1.05rem; color: var(--ink); text-align: left; }
 .sc-card-sum { color: var(--ink-soft); line-height: 1.8; font-size: 0.98rem; }
 .sc-card-year { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
+.sc-card-kind { font-size: 0.78rem; color: var(--gold, var(--muted)); letter-spacing: 0; }
+.sc-order-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1.25rem; }
 
 .sc-figure { margin: 0 auto 1.5rem; max-width: 760px; text-align: center; }
 .sc-figure img { width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: var(--radius); background: #05070d; }

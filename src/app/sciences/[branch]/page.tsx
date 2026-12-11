@@ -6,7 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { BRANCHES, getBranch, getBranchEntries, getBranchInfo, scienceHref, yearText } from "@/lib/sciences";
+import { BRANCHES, getBranch, getBranchEntries, getBranchInfo, kindOf, scienceHref, yearText } from "@/lib/sciences";
 import { arabicNumber } from "@/lib/text";
 import "../../people.css";
 import "../sciences.css";
@@ -27,7 +27,6 @@ export default async function BranchPage({ params }: Props) {
   const b = getBranch((await params).branch);
   if (!b) notFound();
   const entries = await getBranchEntries(b.id);
-  const kinds = b.kinds.filter((k) => entries.some((e) => e.kind === k.id));
   const info = await getBranchInfo(b.id);
   const peopleMap = await getPeopleMap();
   const scientists = info.scientists.map((s) => peopleMap.get(s)).filter((p) => !!p);
@@ -75,27 +74,18 @@ export default async function BranchPage({ params }: Props) {
         <section id="topics">
           <h2 className="sc-part">القوانين والشروحات</h2>
           <LiveFilter placeholder={`ابحث في ${b.name}…`} label={`بحث في ${b.name}`} />
-          <nav className="pp-toc pp-toc-center" aria-label="الفروع">
-            {kinds.map((k) => <a key={k.id} href={`#${k.id}`}>{k.name}</a>)}
-          </nav>
-          {kinds.map((k) => (
-            <section key={k.id} id={k.id} className="pp-hall">
-              <div className="pp-hall-head">
-                <h2>{k.name}</h2>
-                <span>{k.desc}</span>
-              </div>
-              <div className="sc-grid">
-                {entries.filter((e) => e.kind === k.id).map((e) => (
-                  <Link key={e.slug} href={scienceHref(e)} className="sc-card">
-                    <strong className="sc-card-title">{e.title}</strong>
-                    {e.formula && <span className="sc-card-formula" dir="ltr">{e.formula}</span>}
-                    <span className="sc-card-sum">{e.summary.replace(/\[\[|\]\]/g, "")}</span>
-                    {(e.year !== undefined || e.yearLabel) && <span className="sc-card-year">{yearText(e)}</span>}
-                  </Link>
-                ))}
-              </div>
-            </section>
-          ))}
+          <p className="sc-order-note">مرتّبة من الأقدم اكتشافاً إلى الأحدث.</p>
+          <div className="sc-grid">
+            {entries.map((e) => (
+              <Link key={e.slug} href={scienceHref(e)} className="sc-card">
+                <span className="sc-card-kind">{kindOf(b, e.kind)?.name}</span>
+                <strong className="sc-card-title">{e.title}</strong>
+                {e.formula && <span className="sc-card-formula" dir="ltr">{e.formula}</span>}
+                <span className="sc-card-sum">{e.summary.replace(/\[\[|\]\]/g, "")}</span>
+                {(e.year !== undefined || e.yearLabel) && <span className="sc-card-year">{yearText(e)}</span>}
+              </Link>
+            ))}
+          </div>
         </section>
       </main>
       <SiteFooter />

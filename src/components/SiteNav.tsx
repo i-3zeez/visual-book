@@ -110,8 +110,6 @@ export function SiteNav() {
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef}>
         {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
-        {/* «العلوم» ثم «الكتب» (طلب المالك 11 ديسمبر مساءً) */}
-        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
         {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
           s.subs ? (
             <div key={s.id} className="nav-group" data-open={open === s.id || undefined}>
@@ -145,7 +143,9 @@ export function SiteNav() {
           ),
         )}
         {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
-        {menu("arts", "الفن", artLinks, artActive)}
+        {/* الترتيب (طلب المالك 11 ديسمبر مساءً): الكتب، الأدب، العلوم، الفنون */}
+        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
+        {menu("arts", "الفنون", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
       </nav>
@@ -164,7 +164,6 @@ export function SiteNav() {
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
             {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
-            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
             {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
               s.subs ? (
                 <div key={s.id} className="nav-sheet-group" data-open={open === s.id || undefined}>
@@ -193,7 +192,8 @@ export function SiteNav() {
               ),
             )}
             {sheetMenu("prose", "الأدب", proseLinks)}
-            {sheetMenu("arts", "الفن", artLinks)}
+            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
+            {sheetMenu("arts", "الفنون", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}
           </nav>

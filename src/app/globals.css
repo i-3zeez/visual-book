@@ -1745,3 +1745,29 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
   .rail { --rail-n: 2; --rail-gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .rail .rail-track { scroll-behavior: auto; } }
+
+/* ===== «تواصل معنا»: أيقونات دائرية أسفل الصفحة على اليسار فوق التذييل ===== */
+.social-strip { margin-top: 3rem; }
+.social-strip-inner {
+  display: flex; align-items: center; justify-content: flex-end; /* اليسار في الاتجاه العربي */
+  gap: 1rem; padding-block: 1.1rem;
+}
+.social-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; color: var(--accent); }
+.social-list { display: flex; gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
+.icon-btn.social-btn {
+  width: 46px; height: 46px;
+  color: var(--accent);
+  background: var(--surface);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+  box-shadow: 0 1px 2px rgba(17, 28, 52, 0.06);
+  transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s var(--ease);
+}
+.icon-btn.social-btn svg { width: 21px; height: 21px; }
+.icon-btn.social-btn:is(:hover, :focus-visible) {
+  background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+  transform: translateY(-2px);
+}
+@media (max-width: 640px) {
+  .social-strip-inner { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .icon-btn.social-btn:is(:hover, :focus-visible) { transform: none; } }

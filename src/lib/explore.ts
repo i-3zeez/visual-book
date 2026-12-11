@@ -23,12 +23,12 @@ export const INTRO_SECTIONS: readonly { href: string; name: string; match?: stri
 /** قائمة «العلوم» المنسدلة في الترويسة (src/lib/sciences.ts) */
 export const SCIENCE_LINKS: readonly ExploreLink[] = [
   { href: "/sciences/astronomy", name: "الفَلَك", description: "النظام الشمسي والنجوم والمجرّات والكون" },
-  { href: "/sciences/medicine", name: "الطب", description: "التشريح والأمراض والعلاج والجراحة والوقاية" },
+  { href: "/sciences/medicine", name: "الطِبّ", description: "التشريح والأمراض والعلاج والجراحة والوقاية" },
   { href: "/sciences/chemistry", name: "الكيمياء", description: "العناصر والتفاعلات بأمثلة محلولة" },
   { href: "/sciences/physics", name: "الفيزياء", description: "قوانين الطبيعة بأمثلة محلولة" },
-  { href: "/sciences/biology", name: "الأحياء", description: "الحيوان والنبات والخلية والوراثة والبيئة" },
-  { href: "/sciences/earth", name: "علم الأرض", description: "الصخور والزلازل والمحيطات والغلاف الجوي" },
-  { href: "/sciences/psychology", name: "علم النفس", description: "الإدراك والتعلّم والجماعة والنمو والعلاج" },
+  { href: "/sciences/biology", name: "الأَحياء", description: "الحيوان والنبات والخلية والوراثة والبيئة" },
+  { href: "/sciences/earth", name: "عِلم الأَرض", description: "الصخور والزلازل والمحيطات والغلاف الجوي" },
+  { href: "/sciences/psychology", name: "عِلم النَفس", description: "الإدراك والتعلّم والجماعة والنمو والعلاج" },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

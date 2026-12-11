@@ -1,0 +1,380 @@
+{
+  "mode": "match",
+  "target": 1300,
+  "max": 1750,
+  "from": 0,
+  "skip": {},
+  "chapterTitles": {},
+  "existingChapter": {},
+  "defaultKind": "room",
+  "scenes": {
+    "0": [
+      {
+        "title": "صباح التحوّل",
+        "kind": "dawn",
+        "mood": "ذهول",
+        "characters": [
+          "gregor"
+        ],
+        "description": "غرفة صغيرة في شقة براغية عند الفجر، والغطاء منزلق عن سرير يغطيه ظلّ داكن غريب، ولوحة سيدة بالفراء معلّقة على الجدار.",
+        "prompt": "Small bourgeois bedroom in early 1900s Prague at grey dawn, rumpled bed with a dark mysterious shadowy shape under the blanket, framed picture of a lady in furs on the wall",
+        "moods": [
+          "solitude",
+          "contemplation"
+        ]
+      },
+      {
+        "anchor": "ثم اتجه بصر غريغور إلى النافذة",
+        "title": "مطر على زجاج النافذة",
+        "kind": "room",
+        "mood": "كآبة",
+        "characters": [
+          "gregor"
+        ],
+        "description": "نافذة مبتلّة بقطرات المطر تطلّ على شارع رمادي، وصوت المطر على حافّة الصفيح.",
+        "prompt": "Rain drops on a window pane, grey overcast street outside, gloomy morning light in a small room",
+        "moods": [
+          "solitude"
+        ]
+      },
+      {
+        "anchor": "ونظر إلى المنبّه",
+        "title": "المنبّه على الخزانة",
+        "kind": "room",
+        "mood": "قلق",
+        "characters": [
+          "gregor"
+        ],
+        "description": "منبّه نحاسي على خزانة خشبية يشير إلى السادسة والنصف، وضوء الصباح يزداد.",
+        "prompt": "Brass alarm clock on a wooden chest showing half past six, morning light growing, anxious stillness"
+      },
+      {
+        "anchor": "كان إلقاء الغطاء",
+        "title": "محاولة النهوض",
+        "kind": "room",
+        "mood": "عناء",
+        "characters": [
+          "gregor"
+        ],
+        "description": "سرير يتأرجح وغطاء ملقى، وظلّ ثقيل يحاول أن ينقلب نحو حافّته.",
+        "prompt": "Heavy dark shape struggling at the edge of a bed, tossed blanket, early morning room, sense of effort"
+      },
+      {
+        "anchor": "«لقد سقط شيء هناك",
+        "title": "الوكيل في البهو",
+        "kind": "room",
+        "mood": "ترقّب",
+        "characters": [
+          "clerk",
+          "father",
+          "mother"
+        ],
+        "description": "بهو شقة قديم، ووكيل الشركة بمعطف رسمي يقف أمام الباب المغلق، والأب والأم خلفه قلقين.",
+        "prompt": "Old apartment hallway, company manager in formal coat standing before a locked bedroom door, worried elderly parents behind him"
+      },
+      {
+        "anchor": "«يا سيد زامزا،» نادى الوكيل",
+        "title": "توبيخ عبر الباب",
+        "kind": "room",
+        "mood": "توتّر",
+        "characters": [
+          "clerk"
+        ],
+        "description": "الوكيل منحنٍ نحو ثقب الباب يتكلّم بصوت مرتفع، وظلّ طويل على الأرض.",
+        "prompt": "Manager bending toward a keyhole speaking sternly, long shadow across the floorboards"
+      },
+      {
+        "anchor": "دفع غريغور نفسه ببطء",
+        "title": "الباب ينفتح",
+        "kind": "room",
+        "mood": "رهبة",
+        "characters": [
+          "gregor",
+          "clerk",
+          "mother",
+          "father"
+        ],
+        "description": "باب ينفتح ببطء، والوكيل يتراجع نحو السلّم ويده على فمه، والأم ساقطة على الأرض، والأب يقبض يده.",
+        "prompt": "Bedroom door slowly opening, horrified manager backing toward the staircase hand over mouth, mother collapsing, father clenching his fist, dramatic light"
+      },
+      {
+        "anchor": "«أمي، أمي،»",
+        "title": "الطرد بالعصا",
+        "kind": "room",
+        "mood": "فزع",
+        "characters": [
+          "gregor",
+          "father"
+        ],
+        "description": "الأب يلوّح بعصا وجريدة، وريح من النافذة تعبث بالستائر والأوراق، وظلّ يُدفع نحو الباب.",
+        "prompt": "Father waving a cane and newspaper, wind from an open window blowing curtains and papers, dark shape pushed back toward a doorway",
+        "moods": [
+          "sorrow"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "غسق في الغرفة",
+        "kind": "dusk",
+        "mood": "وحدة",
+        "characters": [
+          "gregor"
+        ],
+        "description": "غرفة مظلمة يتسلل إليها ضوء مصباح الشارع، وصحن حليب عند الباب.",
+        "prompt": "Dark room at dusk, light of a street lamp on the ceiling, a bowl of milk with bread near the door",
+        "moods": [
+          "solitude"
+        ]
+      },
+      {
+        "anchor": "وكان الغاز مضاءً",
+        "title": "ضوء الغاز في غرفة الجلوس",
+        "kind": "room",
+        "mood": "حنين",
+        "characters": [
+          "father",
+          "mother",
+          "grete"
+        ],
+        "description": "شقّ ضوء من باب غرفة الجلوس حيث مصباح الغاز، وصمت بعد أمسيات كان الأب يقرأ فيها الجريدة بصوت عالٍ.",
+        "prompt": "Thin line of warm gaslight under a living room door, silent apartment in evening",
+        "moods": [
+          "nostalgia"
+        ]
+      },
+      {
+        "anchor": "وفي الصباح الباكر",
+        "title": "الأخت تجلب الطعام",
+        "kind": "room",
+        "mood": "رحمة",
+        "characters": [
+          "grete"
+        ],
+        "description": "فتاة شابة تفتح الباب على أطراف أصابعها وتضع على جريدة قديمة أطباقاً شتّى.",
+        "prompt": "Young girl on tiptoe placing several dishes of food on an old newspaper on the floor, morning light, gentle care",
+        "moods": [
+          "hope"
+        ]
+      },
+      {
+        "anchor": "وعرف غريغور الآن",
+        "title": "حساب الأسرة",
+        "kind": "room",
+        "mood": "قلق",
+        "characters": [
+          "father",
+          "mother",
+          "grete"
+        ],
+        "description": "الأب يفتح صندوقاً حديدياً صغيراً ويُخرج أوراقاً ودفاتر حسابات على مائدة، والأم والأخت تصغيان.",
+        "prompt": "Father opening a small iron strongbox at a table, papers and account books, mother and daughter listening under a lamp"
+      },
+      {
+        "anchor": "وكثيراً ما كان يستلقي",
+        "title": "عند النافذة",
+        "kind": "night",
+        "mood": "حنين",
+        "characters": [
+          "gregor"
+        ],
+        "description": "كرسي مدفوع إلى النافذة، ومستشفى رمادي في الضفة الأخرى من الشارع يذوب في ضباب الليل.",
+        "prompt": "Armchair pushed against a window at night, grey hospital building across the street dissolving into mist, melancholy",
+        "moods": [
+          "nostalgia",
+          "solitude"
+        ]
+      },
+      {
+        "anchor": "وسرعان ما تحقّقت",
+        "title": "إفراغ الغرفة",
+        "kind": "room",
+        "mood": "حزن",
+        "characters": [
+          "mother",
+          "grete"
+        ],
+        "description": "المرأتان تسحبان خزانة ثقيلة، والغرفة تتعرّى من أثاثها، وصورة السيدة بالفراء على الجدار.",
+        "prompt": "Mother and daughter dragging a heavy chest of drawers out of a room, bare walls, framed picture of lady in furs remaining",
+        "moods": [
+          "sorrow"
+        ]
+      },
+      {
+        "anchor": "وهكذا اندفع خارجاً",
+        "title": "إغماءة الأم",
+        "kind": "room",
+        "mood": "فزع",
+        "characters": [
+          "mother",
+          "grete"
+        ],
+        "description": "الأم مغمى عليها على الأريكة، والأخت تبحث بين القوارير عن دواء، وقارورة مكسورة.",
+        "prompt": "Mother fainted on a sofa, sister searching among medicine bottles, a broken vial on the floor"
+      },
+      {
+        "anchor": "«كنت أتوقّع ذلك،»",
+        "title": "الأب في زيّ الخدمة",
+        "kind": "room",
+        "mood": "قسوة",
+        "characters": [
+          "father"
+        ],
+        "description": "الأب واقفاً منتصباً في زيّ أزرق بأزرار ذهبية، يملأ جيوبه بالتفاح ويرميه.",
+        "prompt": "Elderly father standing upright in a stiff blue uniform with gold buttons, pockets full of apples, throwing them, red apples rolling on the floor",
+        "moods": [
+          "sorrow"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "التفاحة والجرح",
+        "kind": "room",
+        "mood": "ألم",
+        "characters": [
+          "gregor"
+        ],
+        "description": "غرفة مظلمة، وتفاحة حمراء على الأرض، والباب إلى غرفة الجلوس مفتوح قليلاً في المساء.",
+        "prompt": "Dark room, a single red apple on the floorboards, door to the lit living room left ajar in the evening",
+        "moods": [
+          "sorrow"
+        ]
+      },
+      {
+        "anchor": "وكان الأب يرفض",
+        "title": "نوم الأب في الزيّ",
+        "kind": "room",
+        "mood": "تعب",
+        "characters": [
+          "father",
+          "mother",
+          "grete"
+        ],
+        "description": "الأب نائم في كرسيه بزيّه الملطّخ، والأم تخيط تحت المصباح، والأخت تدرس الاختزال.",
+        "prompt": "Father asleep in an armchair in a stained uniform, mother sewing under a lamp, sister studying at the table, weary household",
+        "moods": [
+          "sorrow"
+        ]
+      },
+      {
+        "anchor": "كان غريغور يقضي الليالي",
+        "title": "غرفة مهملة",
+        "kind": "room",
+        "mood": "إهمال",
+        "characters": [
+          "charwoman"
+        ],
+        "description": "غرفة مغبرّة تكدّس فيها أثاث فائض وصناديق، والخادمة العجوز بقبعتها تطلّ من الباب.",
+        "prompt": "Dusty neglected room cluttered with surplus furniture and boxes, old charwoman in a bonnet peering in at the doorway",
+        "moods": [
+          "solitude"
+        ]
+      },
+      {
+        "anchor": "ولأن المستأجرين",
+        "title": "المستأجرون الثلاثة",
+        "kind": "room",
+        "mood": "غربة",
+        "characters": [
+          "lodgers"
+        ],
+        "description": "ثلاثة سادة ملتحون يجلسون إلى رأس المائدة ويتفحّصون الطعام، والأسرة واقفة في الخدمة.",
+        "prompt": "Three bearded gentlemen lodgers seated at the head of a dining table inspecting food, family standing aside serving"
+      },
+      {
+        "anchor": "وبدأت الأخت تعزف",
+        "title": "عزف الكمان",
+        "kind": "room",
+        "mood": "شجن",
+        "characters": [
+          "grete",
+          "lodgers",
+          "father",
+          "mother"
+        ],
+        "description": "الفتاة تعزف الكمان أمام نوتة، وضوء دافئ، وظلّ ينسلّ من باب مفتوح نحو الموسيقى.",
+        "prompt": "Young woman playing the violin by a music stand in warm lamplight, three lodgers bored by the window, a dark shape creeping from a doorway toward the music",
+        "moods": [
+          "nostalgia",
+          "sorrow"
+        ]
+      },
+      {
+        "anchor": "«يا والديّ العزيزين،»",
+        "title": "قرار الأخت",
+        "kind": "room",
+        "mood": "حسم",
+        "characters": [
+          "grete",
+          "father",
+          "mother"
+        ],
+        "description": "الأخت تضرب المائدة بيدها، والأب منهار في كرسيه، والأم تسعل ممسكة صدرها.",
+        "prompt": "Sister striking the table with her hand, father slumped in a chair, mother coughing, tense lamplit room"
+      },
+      {
+        "anchor": "«الآن يجوز لي ربما",
+        "title": "العودة الأخيرة",
+        "kind": "night",
+        "mood": "سكينة",
+        "characters": [
+          "gregor"
+        ],
+        "description": "غرفة مظلمة، وضوء الفجر الأول خلف النافذة، والمفتاح يدور في الباب المغلق.",
+        "prompt": "Dark room, first light of dawn faintly appearing behind the window, key turned in a locked door, quiet stillness",
+        "moods": [
+          "serenity",
+          "sorrow"
+        ]
+      },
+      {
+        "anchor": "وحين جاءت الخادمة",
+        "title": "صباح آخر",
+        "kind": "dawn",
+        "mood": "صمت",
+        "characters": [
+          "charwoman",
+          "father",
+          "mother",
+          "grete"
+        ],
+        "description": "الخادمة العجوز عند باب الغرفة بالمكنسة، والأسرة في ثياب النوم تقف صامتة في ضوء الصباح.",
+        "prompt": "Old charwoman with a broom at a bedroom doorway, family in nightclothes standing silent in pale morning light",
+        "moods": [
+          "sorrow",
+          "contemplation"
+        ]
+      },
+      {
+        "anchor": "«غادروا شقّتي",
+        "title": "رحيل المستأجرين",
+        "kind": "alley",
+        "mood": "حزم",
+        "characters": [
+          "father",
+          "lodgers"
+        ],
+        "description": "ثلاثة سادة ينزلون السلّم بقبعاتهم وعصيّهم، والأب واقف على البسطة يراقبهم.",
+        "prompt": "Three gentlemen in hats with canes descending a stairwell, father watching firmly from the landing"
+      },
+      {
+        "anchor": "ثم غادر ثلاثتهم",
+        "title": "نزهة الربيع",
+        "kind": "field",
+        "mood": "أمل",
+        "characters": [
+          "father",
+          "mother",
+          "grete"
+        ],
+        "description": "عربة ترام يغمرها شمس الربيع الدافئة تخرج إلى الريف، والأسرة الثلاثة جالسون، والابنة تنهض وتمدّ قامتها.",
+        "prompt": "Sunlit tram car heading out into green spring countryside, three family members seated, the daughter standing up in warm sunshine",
+        "moods": [
+          "hope",
+          "serenity"
+        ]
+      }
+    ]
+  }
+}

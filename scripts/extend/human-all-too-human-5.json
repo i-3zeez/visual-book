@@ -1,0 +1,90 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أوتار ونغم",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "آلات وترية قديمة معلّقة على جدار غرفة موسيقى.",
+    "prompt": "Old string instruments hanging on the wall of a music room",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "لغة الإشارة",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "يدان تتحرّكان في ضوء شمعة على خلفية داكنة.",
+    "prompt": "Two expressive hands gesturing in candlelight against a dark background",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**216."
+   },
+   {
+    "title": "آذان العقل",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "قاعة أوركسترا كبيرة خالية بمقاعد مخملية.",
+    "prompt": "A large empty orchestra hall with velvet seats",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**217."
+   },
+   {
+    "title": "أعمدة الحجر",
+    "kind": "palace",
+    "mood": "حكمة",
+    "description": "أعمدة معبد إغريقيّ حجرية في ضوء العصر.",
+    "prompt": "Stone columns of a Greek temple in afternoon light",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**218."
+   }
+  ],
+  "1": [
+   {
+    "title": "مسرح الكلاسيكيين",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "خشبة مسرح فرنسيّ من القرن السابع عشر بستارة مخملية.",
+    "prompt": "A seventeenth-century French theater stage with a velvet curtain",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "أنقاض المعبد",
+    "kind": "palace",
+    "mood": "حزن",
+    "description": "أروقة معبد قديم متهدّمة عند الغروب.",
+    "prompt": "Ruined colonnades of an ancient temple at sunset",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وهو بايرون نفسه"
+   },
+   {
+    "title": "شفق الفنّ",
+    "kind": "nature",
+    "mood": "حنين",
+    "description": "سماء متوهّجة بعد غروب الشمس فوق ساحل إيطاليّ.",
+    "prompt": "A glowing sky after sunset above an Italian coast",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "**222."
+   }
+  ]
+ }
+}

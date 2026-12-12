@@ -127,6 +127,7 @@ export default async function ArtworkPage({ params }: Props) {
               {(art.location?.museum || art.location?.city) && (
                 <div><dt>مكانها اليوم</dt><dd>{[art.location.museum, art.location.city].filter(Boolean).join("، ")}</dd></div>
               )}
+              <div><dt>النوع</dt><dd>{art.genre}</dd></div>
               {art.movement && <div><dt>المدرسة الفنية</dt><dd>{art.movement}</dd></div>}
             </dl>
             {!!art.tags?.length && (

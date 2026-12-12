@@ -61,10 +61,10 @@ export function VisitorWall({ kind, limit, moreHref, compact, rail }: { kind: Su
   }, [kind]);
 
   const [sort] = useShelfSort();
-  // الأقدمية لمشاركات الزوّار = تاريخ نشرها؛ المصنّف = الأسلوب أو نوع القصيدة
+  // الأقدمية لمشاركات الزوّار = تاريخ نشرها؛ النوع = أسلوب اللوحة (الشعر والخواطر بلا نوع)
   const ordered = items && sortByShelf(items, sort, (s) => ({
     year: Date.parse(s.publishedAt || s.createdAt) || undefined,
-    category: s.style,
+    category: kind === "art" ? s.style : undefined,
     author: s.name,
     title: s.title,
   }));

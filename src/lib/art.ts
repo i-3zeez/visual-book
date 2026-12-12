@@ -23,6 +23,8 @@ export interface Artwork {
   dimensions?: string;
   location?: { museum?: string; city?: string };
   movement?: string;
+  /** النوع المختصر الظاهر تحت البطاقة وفي ترتيب «النوع»، مثل: تجريدي، سريالي، تشكيلي، انطباعي */
+  genre: string;
   /** commons: اسم الملف في ويكيميديا كومنز، أو src: صورة مرفوعة إلى الموقع (من لوحة التحكم) */
   image: { commons?: string; src?: string; alt: string; aspect?: number };
   /** رقم اختياري لترتيب اللوحات يدوياً (الأصغر أولاً)؛ بدونه تُرتّب حسب السنة */
@@ -39,7 +41,7 @@ export interface Artwork {
   moods?: MoodId[];
 }
 
-export type ArtworkSummary = Pick<Artwork, "slug" | "title" | "artist" | "date" | "year" | "image" | "summary" | "location" | "movement">;
+export type ArtworkSummary = Pick<Artwork, "slug" | "title" | "artist" | "date" | "year" | "image" | "summary" | "location" | "movement" | "genre">;
 
 const ART_DIR = path.join(process.cwd(), "content", "art");
 

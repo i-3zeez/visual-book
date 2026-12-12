@@ -6,6 +6,7 @@ import { arabicNumber } from "@/lib/text";
 import type { BookSummary } from "@/lib/types";
 import { groupParts, type ShelfBook } from "@/lib/book-parts";
 import { SortedItems } from "./ShelfSort";
+import { NO_CATEGORY_SHELVES } from "@/lib/sort";
 
 
 export function BookCard({ book }: { book: ShelfBook }) {
@@ -42,7 +43,7 @@ export function ShelfGrid({ books, label, limit, more, rail }: { books: BookSumm
         limit={limit}
         items={groupParts(books).map((b) => ({
           id: b.slug,
-          keys: { year: b.year, category: b.category, author: b.author, title: b.title },
+          keys: { year: b.year, category: NO_CATEGORY_SHELVES.has(b.shelf) ? undefined : b.category, author: b.author, title: b.title },
           node: <BookCard book={b} />,
         }))}
       />

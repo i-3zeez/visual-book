@@ -1,5 +1,5 @@
 /**
- * ترتيب أعمال الرفوف: حسب الأقدمية أو المصنّف أو الكاتب.
+ * ترتيب أعمال الرفوف: حسب الأقدمية أو النوع أو الكاتب.
  * يعمل في المتصفّح والخادم معاً، والاختيار يُحفظ على جهاز القارئ (preferences.ts → useShelfSort).
  */
 
@@ -8,16 +8,19 @@ export type ShelfSort = "default" | "oldest" | "category" | "author";
 export const SHELF_SORTS: { id: ShelfSort; label: string; hint: string }[] = [
   { id: "default", label: "المقترَح", hint: "ترتيب المكتبة المقترَح" },
   { id: "oldest", label: "الأقدمية", hint: "الأقدم زمناً أولاً" },
-  { id: "category", label: "المصنّف", hint: "حسب نوع العمل" },
+  { id: "category", label: "النوع", hint: "حسب نوع العمل" },
   { id: "author", label: "الكاتب", hint: "حسب اسم الكاتب أبجدياً" },
 ];
 
 /** اسم صاحب العمل بحسب الرفّ: الرسّام في رفّ الرسم، والشاعر في رفّ الشعر، والكاتب فيما سواهما */
 const AUTHOR_LABELS: Record<string, string> = { art: "الرسّام", poetry: "الشاعر" };
 
+/** رفوف بلا ترتيب «النوع» (قرار المالك 12 ديسمبر): الشعر والخواطر */
+export const NO_CATEGORY_SHELVES = new Set(["poetry", "reflections"]);
+
 export function shelfSorts(shelf?: string) {
   const who = (shelf && AUTHOR_LABELS[shelf]) || "الكاتب";
-  return SHELF_SORTS.map((s) => (s.id === "author" ? { ...s, label: who, hint: `حسب اسم ${who} أبجدياً` } : s));
+  return SHELF_SORTS.filter((s) => !(s.id === "category" && shelf && NO_CATEGORY_SHELVES.has(shelf))).map((s) => (s.id === "author" ? { ...s, label: who, hint: `حسب اسم ${who} أبجدياً` } : s));
 }
 
 export const isShelfSort = (v: unknown): v is ShelfSort => SHELF_SORTS.some((s) => s.id === v);
@@ -60,6 +63,8 @@ function compareYear(a?: number, b?: number) {
 export function sortByShelf<T>(items: readonly T[], mode: ShelfSort, keys: (item: T) => SortKeys): T[] {
   if (mode === "default") return [...items];
   const rows = items.map((item, i) => ({ item, i, k: keys(item) }));
+  // رفّ بلا نوع (الشعر والخواطر): «النوع» المختار في رفّ آخر لا يغيّر ترتيبه
+  if (mode === "category" && rows.every((r) => !r.k.category)) return [...items];
   const cmp = (a: SortKeys, b: SortKeys) => {
     switch (mode) {
       case "oldest":

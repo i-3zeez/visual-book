@@ -61,11 +61,13 @@
   "works": [
     {
       "title": "السيمفونية الكلاسيكية",
+      "titleEn": "Classical Symphony",
       "year": 1917,
       "kind": "سيمفونية"
     },
     {
       "title": "روميو وجولييت",
+      "titleEn": "Romeo and Juliet",
       "year": 1935,
       "kind": "باليه",
       "audio": {
@@ -77,16 +79,19 @@
     },
     {
       "title": "بيتر والذئب",
+      "titleEn": "Peter and the Wolf",
       "year": 1936,
       "kind": "حكاية موسيقية"
     },
     {
       "title": "الحرب والسلام",
+      "titleEn": "War and Peace",
       "year": 1946,
       "kind": "أوبرا"
     },
     {
       "title": "سوناتا البيانو الثانية",
+      "titleEn": "Piano Sonata No. 2",
       "year": 1912,
       "kind": "سوناتا للبيانو",
       "audio": {

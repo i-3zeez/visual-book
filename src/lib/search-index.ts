@@ -81,7 +81,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
       if (seen.has(w.title)) continue;
       seen.add(w.title);
       const href = w.ref?.type === "book" ? `/books/${w.ref.slug}` : w.ref?.type === "art" ? `/art/${w.ref.slug}` : personHref(p.slug);
-      out.push({ t: w.title, d: p.name, h: href, k: "work", s, x: [w.titleOriginal, w.kind].filter(Boolean).join(" ") });
+      out.push({ t: w.title, d: p.name, h: href, k: "work", s, x: [w.titleEn, w.titleOriginal, w.kind].filter(Boolean).join(" ") });
     }
   }
   for (const sc of await getAllSchools()) {

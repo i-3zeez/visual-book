@@ -3,6 +3,7 @@ import { commonsPage } from "@/lib/art";
 import { commonsAudioSources } from "@/lib/commons-audio";
 import { getPeopleMap } from "@/lib/people";
 import type { Person } from "@/lib/people-types";
+import { workTitle } from "@/lib/work-title";
 
 /** ما يحتاجه المشغّل الصغير داخل السطر لمقطوعة لها تسجيل حرّ في works[].audio */
 export interface WorkPlay {
@@ -19,7 +20,7 @@ function playOf(person: Person, w: Person["works"][number]): WorkPlay | null {
   if (!au) return null;
   return {
     work: w.title,
-    title: `${person.name}: ${w.title}${au.part ? `، ${au.part}` : ""}`,
+    title: `${person.name}: ${workTitle(w)}${au.part ? `، ${au.part}` : ""}`,
     sources: au.src ? [{ src: au.src, type: "audio/mpeg" }] : commonsAudioSources(au.commons!),
     credit: [au.part, au.performer, au.license].filter(Boolean).join(" · "),
     creditHref: au.commons ? commonsPage(au.commons) : undefined,

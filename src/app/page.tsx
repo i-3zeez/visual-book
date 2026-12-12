@@ -22,6 +22,8 @@ import { ShelfSortBar } from "@/components/ShelfSort";
 import { MoodPicker } from "@/components/MoodPicker";
 import { DailyDua } from "@/components/DailyDua";
 import { getMoodPools } from "@/lib/mood-picks";
+import { getPersonLinker } from "@/lib/person-links";
+import { linkPeople } from "@/components/PeopleText";
 
 /** عدد المواد في كل شريط من أشرطة الرئيسية (طلب أبو سعود: ٨ موحّدة) */
 const HOME_ITEMS = 8;
@@ -36,6 +38,7 @@ export default async function LibraryPage() {
   const weekly = Array.from({ length: 9 }, (_, k) => ({ week: thisWeek + k, book: bySlug.get(bookOfWeek(thisWeek + k)) }))
     .filter((w): w is { week: number; book: NonNullable<typeof w.book> } => !!w.book);
   const issue = (await getIssues())[0];
+  const linker = await getPersonLinker();
   const moodPools = await getMoodPools();
   return (
     <>
@@ -69,7 +72,7 @@ export default async function LibraryPage() {
                   <div className="eyebrow">كتاب الأسبوع</div>
                   <h2><Link href={`/books/${featured.slug}`}>{featured.title}</Link></h2>
                   <div className="meta">{featured.author}{featured.subtitle ? ` · ${featured.subtitle}` : ""}</div>
-                  <p>{featured.description}</p>
+                  <p>{linkPeople(featured.description, { linker })}</p>
                   <ReadActions slug={featured.slug} pageIds={featured.pageIds} />
                   <BookProgress slug={featured.slug} pageIds={featured.pageIds} />
                 </div>

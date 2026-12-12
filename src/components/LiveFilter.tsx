@@ -14,7 +14,7 @@ import { CloseIcon, SearchIcon } from "./Icons";
 /** البطاقات التي تُصفّى في أي قسم: كتب، لوحات، أعلام، مدارس، مشاركات الزوّار، مقالات المجلة */
 const ITEMS = [
   ".book-card", ".art-card", ".pp-card", ".pp-school", ".vs-note-card", ".upcoming-card",
-  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item", ".sc-card", ".mg-term",
+  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item", ".sc-card", ".mg-term", ".sc-dt-row",
 ].join(", ");
 /** الحاويات التي تختفي إن لم يبقَ فيها شيء مطابق */
 const GROUPS = [".shelf-block", ".pp-hall", ".subshelf-panel", ".section", ".mag-latest", ".mood", ".sc-kind", ".mg-group"].join(", ");

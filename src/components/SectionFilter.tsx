@@ -9,12 +9,12 @@ import { arabicNumber } from "@/lib/text";
  * خانة بحث داخل قسم واحد (مثل «الأمراض» في الطِبّ): تُخفي بطاقات القسم التي لا تطابق المكتوب،
  * بالعنوان والملخّص، مع تطبيع عربي (الهمزات والتشكيل). طلب أبو سعود 12 ديسمبر 2026.
  */
-export function SectionFilter({ section, placeholder }: { section: string; placeholder: string }) {
+export function SectionFilter({ section, placeholder, item = ".sc-card" }: { section: string; placeholder: string; item?: string }) {
   const [q, setQ] = useState("");
   const [left, setLeft] = useState<number | null>(null);
   const id = useId();
   useEffect(() => {
-    const cards = Array.from(document.querySelectorAll<HTMLElement>(`#${section} .sc-card`));
+    const cards = Array.from(document.querySelectorAll<HTMLElement>(`#${section} ${item}`));
     const needle = normalize(q.trim());
     const tokens = needle.split(" ").filter(Boolean);
     let n = 0;
@@ -24,7 +24,7 @@ export function SectionFilter({ section, placeholder }: { section: string; place
       if (hit) n++;
     }
     setLeft(needle ? n : null);
-  }, [q, section]);
+  }, [q, section, item]);
   return (
     <div className="sc-section-filter">
       <label htmlFor={id} className="sr-only">{placeholder}</label>

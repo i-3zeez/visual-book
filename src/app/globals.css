@@ -1696,7 +1696,9 @@ body:not(:has(.reader))::before {
 :is(
   .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
   .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
-  .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title
+  .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title,
+  /* كل اسم علَم مربوط بصفحته في أي نصّ بالموقع (طلب أبو سعود 12 ديسمبر) */
+  a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))
 )::after {
   content: "←";
   display: inline-block;
@@ -1717,7 +1719,8 @@ body:not(:has(.reader))::before {
 }
 @media (hover: hover) {
   :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-      .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):hover::after,
+      .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+      a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):hover::after,
   .pp-card:hover .pp-card-name::after,
   .book-card:hover h3 a::after,
   .art-card:hover .art-card-text h3 a::after,
@@ -1731,7 +1734,8 @@ body:not(:has(.reader))::before {
   }
 }
 :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
-    .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a):focus-visible::after,
+    .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
+    a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):focus-visible::after,
 .pp-card:focus-visible .pp-card-name::after,
 .search-hit[data-active] .search-hit-title::after,
 .upcoming-card:focus-visible .upcoming-name::after,
@@ -1890,3 +1894,9 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 }
 .brand:hover .logo-rays, .brand:focus-visible .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
 @media (prefers-reduced-motion: reduce) { .hero-logo-fx-layer, .logo-rays { transition: none; } }
+
+/* داخل الفقرات: سهم اسم العلَم يرتفع فوق نهاية الاسم بدل أن يغطّي الكلمة التالية */
+:is(a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):not(.otd-name, .pp-rel-name, .pp-work-title, .nw-panel-name, .cmap-group li > a:first-child) { position: relative; }
+:is(a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):not(.otd-name, .pp-rel-name, .pp-work-title, .nw-panel-name, .cmap-group li > a:first-child)::after {
+  position: absolute; inset-inline-end: -0.55em; top: -0.55em; width: auto; margin: 0; font-size: 0.7em;
+}

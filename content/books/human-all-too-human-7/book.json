@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "human-all-too-human-7",
+  "title": "إنسانيّ، مفرط في إنسانيّته",
+  "subtitle": "الجزء السابع: الطبيب والعلم وتمثال الإنسانية",
+  "author": "فريدريش نيتشه",
+  "authorDates": "1844–1900م",
+  "language": "ar",
+  "era": "سورنتو وبازل، 1878",
+  "year": 1878,
+  "category": "فلسفة",
+  "description": "الجزء السابع من كتاب نيتشه: بقية الفصل الخامس «علامات الثقافة العليا والدنيا» (239–260). لماذا يُرى المستقبل الأفضل أسوأ من بعض الوجوه؟ وما الذي يحتاجه الطبيب الحقّ؟ ولماذا تحتاج الثقافة العليا «دماغاً مزدوجاً»؟ بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "هذا الجزء هو الشذرات 239–260 من الفصل الخامس، بعد حذف ما يمسّ الدين.",
+    "فيه مستقبل الطبيب، وعبء الثقافة الذي يقرّب من الجنون، والجنديّ الذي يتعلّم المشية الجديدة، ولذّة المعرفة، والخرافة في المتزامن، وتمثال برسيوس الذي صبّه تشلّيني."
+  ],
+  "cover": {
+    "src": "/books/human-all-too-human-7/cover.svg",
+    "alt": "غلاف إنسانيّ مفرط في إنسانيّته، الجزء السابع",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3d4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "نيتشه",
+    "ترجمة مَرقوم",
+    "شذرات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الشذرات 239–260 من الفصل الخامس، عن الطبعة النقدية. وحُذف كاملاً ما يسيء إلى الدين أو يخالف الذوق: 238 («الإله الصائر»)، و242 (التربية بعد ترك الإيمان بالله وعنايته)، و245 («أخطاء الأديان» و«لم يعد يعيننا إيماء إله»)، و247 (أنّ الإنسان من القرد وإليه)، و259 (العلاقات في التربية الإغريقية). وحُذف من 239 أنّ ما نما «من الدين وفي جواره» لا ينمو إذا «هُدم»، فبقي الكلام عامّاً في المواسم؛ ومن 240 سخرية فولتير من الزواج والكنيسة، فصار «سخر القرن الثامن عشر، وقبله القرن السادس عشر، من موضوعات كثيرة»؛ ومن 241 «جناحا ملاك» فصار «جناحان»؛ ومن 243 «الأطبّاء الروحيّون، أي رعاة النفوس، وفنون رقاهم» وختامها «ولا يحتاج إلى أن يُصلب»، و«المخلّص» صار «منقذاً»؛ ومن 244 ذكر المسيحية مرّتين؛ ومن 251 «الدين» في «الميتافيزيقا والدين والفنّ»؛ و«نصفهم رجال دين دنيويّون» في 250 صار «نصفهم موظّفون للتعليم». وأُضيفت عناوين فرعية للتقسيم.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-7/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+    "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1900,
+    "authorDeathNote": "25 أغسطس 1900، فايمار",
+    "firstPublicationYear": 1878,
+    "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches Allzumenschliches I (نص ألماني، الفصل الخامس، الشذرات 224–237)",
+        "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (نيتشه ت 1900)، والترجمة من عمل المنصة، مع حذف وتخفيف مذكورين في fidelityNote. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد السبعة» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

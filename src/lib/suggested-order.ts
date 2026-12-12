@@ -5,10 +5,10 @@
  */
 const BOOKS_EASY_FIRST = [
   // الروايات والمسرح
-  "animal-farm", "the-metamorphosis", "white-nights", "caucasian-prisoner", "majdulin", "al-fadila", "fi-sabil-al-taj",
+  "animal-farm", "the-metamorphosis", "a-hunger-artist", "white-nights", "caucasian-prisoner", "majdulin", "al-fadila", "fi-sabil-al-taj",
   "al-shair", "captains-daughter", "hayy-ibn-yaqzan", "al-sid-mutran", "macbeth-mutran", "war-and-peace", "inferno",
   // الأدب والحكمة
-  "kalila-wa-dimna", "al-bukhala", "al-mustatraf", "tawq-al-hamama", "al-adab-al-kabir", "al-sadaqa-wal-sadiq",
+  "kalila-wa-dimna", "al-bukhala", "al-mustajad", "al-mustatraf", "tawq-al-hamama", "al-adab-al-kabir", "al-sadaqa-wal-sadiq",
   // الفلسفة والفكر
   "the-prince", "discourse-on-method", "human-all-too-human", "al-tibb-al-ruhani", "psychopathology-everyday-life",
   "history-for-life", "electrodynamics-moving-bodies", "critique-of-pure-reason",

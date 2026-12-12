@@ -53,6 +53,8 @@ export const BOOK_OF_WEEK_ORDER: readonly string[] = [
   "al-tibb-al-ruhani",
   "al-masakin",
   "al-mustatraf",
+  "a-hunger-artist",
+  "al-mustajad-1",
 ];
 
 /** بداية الأسبوع الأول: الأحد 6 ديسمبر 2026، منتصف الليل بتوقيت الرياض */

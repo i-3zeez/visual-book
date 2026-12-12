@@ -1,0 +1,103 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "مواسم الثقافة",
+        "kind": "garden",
+        "mood": "تأمّل",
+        "description": "بستان في الخريف وثمار ناضجة على الأغصان.",
+        "prompt": "An orchard in autumn with ripe fruit on the branches",
+        "moods": [
+          "contemplation"
+        ]
+      },
+      {
+        "title": "مستقبل الطبيب",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "حقيبة طبيب جلدية وسمّاعة قديمة على مكتب.",
+        "prompt": "A leather doctor's bag and an old stethoscope on a desk, 1870s",
+        "moods": [
+          "wisdom"
+        ],
+        "anchor": "**243."
+      }
+    ],
+    "1": [
+      {
+        "title": "عبء الثقافة",
+        "kind": "mountain",
+        "mood": "تأمّل",
+        "description": "وادٍ جليديّ قديم تحوّل إلى مروج خضراء.",
+        "prompt": "A former glacial valley turned to green meadows with streams",
+        "moods": [
+          "contemplation"
+        ]
+      },
+      {
+        "title": "المشية الجديدة",
+        "kind": "field",
+        "mood": "تأمّل",
+        "description": "جنديّ شابّ يتدرّب على المشي في ساحة تدريب.",
+        "prompt": "A young soldier learning to march on a parade ground, 19th century",
+        "moods": [
+          "hope"
+        ],
+        "anchor": "**248."
+      },
+      {
+        "title": "الآداب",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "قاعة احتفال عامّة يلتقي فيها الناس بتكلّف.",
+        "prompt": "A formal public reception hall, 19th century",
+        "moods": [
+          "contemplation"
+        ],
+        "anchor": "**250."
+      }
+    ],
+    "2": [
+      {
+        "title": "مستقبل العلم",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "دماغ مرسوم في كتاب تشريح قديم إلى جانب نول نسيج.",
+        "prompt": "An old anatomy book showing a brain beside a weaving loom",
+        "moods": [
+          "contemplation"
+        ]
+      },
+      {
+        "title": "الخرافة في المتزامن",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "بومة على غصن وساعة متوقّفة في ليل ساكن.",
+        "prompt": "An owl on a branch and a stopped clock on a still night",
+        "moods": [
+          "perplexity"
+        ],
+        "anchor": "**255."
+      }
+    ],
+    "3": [
+      {
+        "title": "تمثال الإنسانية",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "فرن صبّ برونز يتوهّج ومعدن مصهور يُسكب في قالب.",
+        "prompt": "A glowing bronze foundry, molten metal poured into a mould, Renaissance",
+        "moods": [
+          "wonder"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "مقدّمة الكتاب",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "كاتب عباسيّ يكتب على ضوء سراج.",
+        "prompt": "An Abbasid scribe writing by oil lamp",
+        "moods": [
+          "wisdom"
+        ]
+      },
+      {
+        "title": "العجوز والشاة",
+        "kind": "desert",
+        "mood": "تأمّل",
+        "description": "خيمة عجوز في البادية وشاة صغيرة إلى جانبها.",
+        "prompt": "An old woman's tent in the desert with a small goat beside it",
+        "moods": [
+          "generosity"
+        ],
+        "anchor": "قال أبو الحسن المدايني"
+      }
+    ],
+    "1": [
+      {
+        "title": "صدقات الصحابة",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "قافلة إبل محمّلة تدخل المدينة القديمة.",
+        "prompt": "A loaded camel caravan entering old Medina at dawn, no faces",
+        "moods": [
+          "generosity"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "بستان الغلام",
+        "kind": "garden",
+        "mood": "تأمّل",
+        "description": "حائط نخيل وغلام أسود يطعم كلباً رغيفاً.",
+        "prompt": "A palm garden where a young man feeds a dog a loaf of bread",
+        "moods": [
+          "generosity"
+        ],
+        "anchor": "يروى أن عبد الله بن جعفر خرج"
+      },
+      {
+        "title": "دار في السوق",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "دار قديمة في سوق المدينة عند الليل.",
+        "prompt": "An old house in a market street at night",
+        "moods": [
+          "generosity"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "خزيمة بن بشر",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "فارس ملثّم يقف بباب بيت في الليل ومعه كيس مال.",
+        "prompt": "A veiled rider at a house door at night holding a purse",
+        "moods": [
+          "generosity",
+          "loyalty"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "ابن الزبير ومعاوية",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "كتاب مختوم يُسلَّم في قصر أمويّ.",
+        "prompt": "A sealed letter delivered in an Umayyad palace",
+        "moods": [
+          "wisdom"
+        ]
+      },
+      {
+        "title": "ديوان الخراج",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "ديوان عباسيّ فيه كتّاب ودفاتر حساب.",
+        "prompt": "An Abbasid tax office with clerks and ledgers in Samarra",
+        "moods": [
+          "generosity"
+        ],
+        "anchor": "قال عبد الله بن سليمان"
+      }
+    ],
+    "5": [
+      {
+        "title": "الإيثار",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "ساحة مدينة قديمة بمصر عند الفجر.",
+        "prompt": "An old Egyptian city square at dawn",
+        "moods": [
+          "generosity"
+        ]
+      },
+      {
+        "title": "الإسكندر وملك الصين",
+        "kind": "field",
+        "mood": "تأمّل",
+        "description": "معسكران عظيمان متقابلان في سهل واسع.",
+        "prompt": "Two great armies encamped facing each other on a wide plain",
+        "moods": [
+          "wisdom"
+        ],
+        "anchor": "حكاية قال القاضي أبو القاسم"
+      }
+    ],
+    "6": [
+      {
+        "title": "الحطيئة",
+        "kind": "desert",
+        "mood": "تأمّل",
+        "description": "شاعر بدويّ يمشي في الصحراء نحو خباء بعيد.",
+        "prompt": "A Bedouin poet walking in the desert toward a distant tent",
+        "moods": [
+          "generosity"
+        ]
+      },
+      {
+        "title": "حاتم الطائيّ",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "نار ضيافة مشتعلة أمام خيمة في ليلة شتاء.",
+        "prompt": "A hospitality fire burning before a tent on a winter night",
+        "moods": [
+          "generosity"
+        ],
+        "anchor": "وحدث الهيثم بن عدي"
+      }
+    ],
+    "7": [
+      {
+        "title": "الوزير والسجين",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "غرفة في قصر عباسيّ ليلاً ومصلّى مبسوط.",
+        "prompt": "A room in an Abbasid palace at night with a prayer rug spread",
+        "moods": [
+          "loyalty"
+        ]
+      },
+      {
+        "title": "زين العابدين",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "طائفون حول الكعبة في زحام عظيم، من بعيد.",
+        "prompt": "Pilgrims circling the Kaaba in a great crowd, seen from afar, no faces",
+        "moods": [
+          "wonder"
+        ],
+        "anchor": "قال أبو الفرج الأصبهاني: حدثني بن محمد"
+      }
+    ],
+    "8": [
+      {
+        "title": "الشاعر والخليفة",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "شعراء يقفون أمام خليفة أمويّ في مجلسه.",
+        "prompt": "Poets standing before an Umayyad caliph in his court",
+        "moods": [
+          "pride"
+        ]
+      },
+      {
+        "title": "الصديقان",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "كيس مال مختوم على حصير في بيت متواضع ليلة العيد.",
+        "prompt": "A sealed purse on a mat in a modest house on the eve of Eid",
+        "moods": [
+          "friendship",
+          "generosity"
+        ],
+        "anchor": "قال الواقدي"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "القفص الصغير",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "قفص صغير بقضبان على قشّ منثور، تضيئه المشاعل في الليل.",
+        "prompt": "A small barred cage on scattered straw lit by torches at night",
+        "moods": [
+          "solitude",
+          "wonder"
+        ]
+      },
+      {
+        "title": "الحرّاس",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "ثلاثة رجال يلعبون الورق في ركن بعيد من قاعة شبه مظلمة.",
+        "prompt": "Three men playing cards in a far corner of a dim hall",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "وإلى جانب المتفرّجين المتعاقبين"
+      }
+    ],
+    "1": [
+      {
+        "title": "اليوم الأربعون",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "مدرّج مزدحم وقفص مزيّن بأكاليل الزهر وفرقة موسيقى.",
+        "prompt": "A crowded amphitheatre, a cage wreathed in flowers, a military band",
+        "moods": [
+          "pride",
+          "sorrow"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "الصور الفوتوغرافية",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "صور فوتوغرافية قديمة معروضة للبيع على طاولة.",
+        "prompt": "Old photographs laid out for sale on a table",
+        "moods": [
+          "sorrow"
+        ]
+      },
+      {
+        "title": "انصراف الناس",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "سوق عروض في مدينة أوروبية والناس يمضون إلى خيمة أخرى.",
+        "prompt": "A European fairground, crowds drifting toward another tent",
+        "moods": [
+          "loss"
+        ],
+        "anchor": "وحين كان شهود هذه المشاهد"
+      }
+    ],
+    "3": [
+      {
+        "title": "قرب الإسطبلات",
+        "kind": "field",
+        "mood": "تأمّل",
+        "description": "خيمة سيرك كبيرة وممرّ ضيّق إلى الإسطبلات.",
+        "prompt": "A big circus tent and a narrow passage to the stables",
+        "moods": [
+          "solitude"
+        ]
+      },
+      {
+        "title": "لوحة الأرقام",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "لوحة صغيرة باهتة عليها رقم قديم معلّقة على قفص.",
+        "prompt": "A small faded number board hanging on a cage",
+        "moods": [
+          "loss"
+        ],
+        "anchor": "عائق صغير على كلّ حال"
+      }
+    ],
+    "4": [
+      {
+        "title": "الكلمات الأخيرة",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "قشّ متعفّن في قفص مهجور وعصيّ تقلّبه.",
+        "prompt": "Rotten straw in an abandoned cage stirred with poles",
+        "moods": [
+          "sorrow"
+        ]
+      },
+      {
+        "title": "النمر",
+        "kind": "field",
+        "mood": "تأمّل",
+        "description": "نمر أرقط فتيّ يتقلّب في قفص والناس يتزاحمون حوله.",
+        "prompt": "A young leopard prowling in a cage, crowds pressing around",
+        "moods": [
+          "freedom"
+        ],
+        "anchor": "فقال المشرف: «والآن رتّبوا المكان"
+      }
+    ]
+  }
+}

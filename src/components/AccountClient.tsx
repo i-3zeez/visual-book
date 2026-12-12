@@ -89,6 +89,22 @@ function SignIn() {
     }
   }, []);
 
+  // رابط الرسالة يشير إلى marqom.net نفسه (/account?token_hash=…) لا إلى نطاق Supabase،
+  // فتطابق الروابط نطاق المرسل ولا تنزل الرسالة في البريد غير الهام
+  useEffect(() => {
+    const q = new URLSearchParams(location.search);
+    const tokenHash = q.get("token_hash");
+    if (!tokenHash) return;
+    const type = (q.get("type") || "email") as "email" | "magiclink" | "signup";
+    history.replaceState(null, "", location.pathname);
+    setBusy(true);
+    getSupabase()
+      .then((sb) => sb.auth.verifyOtp({ token_hash: tokenHash, type }))
+      .then(({ error }) => { if (error) throw error; })
+      .catch(() => setError("انتهت صلاحية رابط الدخول أو استُعمل من قبل. اطلب رابطاً جديداً."))
+      .finally(() => setBusy(false));
+  }, []);
+
   // الرجوع من صفحة قوقل بزرّ الرجوع يعيد الصفحة من ذاكرة المتصفّح والزرّ معلّق؛ نعيده لحاله
   useEffect(() => {
     const reset = (e: PageTransitionEvent) => { if (e.persisted) setBusy(false); };

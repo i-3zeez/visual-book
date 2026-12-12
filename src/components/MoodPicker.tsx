@@ -9,6 +9,7 @@ import { MOODS, isMoodId, moodsOfDay, type MoodId, type MoodPick, type MoodPools
 import type { PublicSubmission } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 import { useBackState } from "@/lib/back-state";
+import { nameColor } from "@/lib/member-titles";
 
 /**
  * «بمَ تشعر اليوم؟» — المزاج الثقافي.
@@ -42,7 +43,7 @@ function shortProse(text: string, max = 230) {
 
 /** مشاركة زائر معتمدة ← عنصر اقتراح */
 function visitorPick(s: PublicSubmission & { kind: "poem" | "reflection" | "art" }): MoodPick {
-  const base = { key: `v/${s.id}`, title: s.title || "بلا عنوان", by: s.name, href: `/visitors/${s.id}`, visitor: true, from: visitorShelf(s.kind).name };
+  const base = { key: `v/${s.id}`, title: s.title || "بلا عنوان", by: s.name, href: `/visitors/${s.id}`, visitor: true, from: visitorShelf(s.kind).name, byClass: s.badge ? nameColor(s.badge.id, s.badge.plain) : undefined };
   if (s.kind === "art") {
     return { ...base, slot: "art", excerpt: s.about ? shortProse(s.about, 160) : undefined, image: { src: `/api/submissions/${s.id}/image`, alt: s.title || "رسمة زائر" } };
   }
@@ -93,7 +94,7 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
           <div className="mood-src">
             <div className="mood-src-text">
               <h3 className="mood-card-title">{pick.title}</h3>
-              <div className="mood-card-by">{pick.by}</div>
+              <div className="mood-card-by">{pick.byClass ? <span className={pick.byClass}>{pick.by}</span> : pick.by}</div>
               {pick.from && <div className="mood-card-from">{pick.from}</div>}
             </div>
             <div className="mood-book-cover mood-src-cover" title={`من «${pick.source.title}»`}>
@@ -103,7 +104,7 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
         ) : (
           <>
             <h3 className="mood-card-title">{pick.title}</h3>
-            <div className="mood-card-by">{pick.by}</div>
+            <div className="mood-card-by">{pick.byClass ? <span className={pick.byClass}>{pick.by}</span> : pick.by}</div>
             {pick.from && <div className="mood-card-from">{pick.from}</div>}
           </>
         )}

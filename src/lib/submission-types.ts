@@ -51,6 +51,8 @@ export interface PublicSubmission {
   moods?: MoodId[];
   book?: string;
   rating?: number;
+  /** شارة صاحب المشاركة إن كان عضواً (لتلوين اسمه)، بلا معرّف حسابه */
+  badge?: { id: string | null; plain: boolean };
 }
 
 /** ما يُعرض للعموم من مراجعة الكتاب: الاسم والتقييم والتعليق والتاريخ فقط */

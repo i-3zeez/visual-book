@@ -68,6 +68,8 @@ export interface MoodPick {
   href: string;
   image?: { src: string; alt: string; overlayTitle?: boolean };
   visitor?: boolean;
+  /** صنف لون اسم صاحب المشاركة (شارته) إن كان عضواً */
+  byClass?: string;
   /** للمقطوعات: تسجيل حرّ من كومنز يُشغَّل في البطاقة */
   audio?: { sources: { src: string; type?: string }[]; credit: string; creditHref?: string };
 }

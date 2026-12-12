@@ -12,6 +12,8 @@ import { Poem } from "@/components/Poem";
 import "@/app/visitors.css";
 import "@/app/art.css";
 import { ShareGlyph } from "@/components/ShareGlyph";
+import { memberBadges } from "@/lib/member-badges";
+import { nameColor } from "@/lib/member-titles";
 
 export const dynamic = "force-dynamic";
 
@@ -48,6 +50,9 @@ export default async function VisitorPage({ params }: Props) {
   const isArt = s.kind === "art";
   const isPoem = s.kind === "poem";
   const shelf = visitorShelf(s.kind);
+  // اسم صاحب المشاركة بلون شارته إن كان عضواً
+  const badge = s.userId ? (await memberBadges([s.userId])).get(s.userId) : undefined;
+  const name = badge ? <span className={nameColor(badge.id, badge.plain)}>{s.name}</span> : s.name;
   const share = { art: { href: "/share/drawing", label: "انشر رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" } }[s.kind];
 
   return (
@@ -68,7 +73,7 @@ export default async function VisitorPage({ params }: Props) {
             </figure>
             <header className="art-title">
               <h1>{s.title || "بلا عنوان"}</h1>
-              <div className="by">بريشة {s.name}</div>
+              <div className="by">بريشة {name}</div>
             </header>
             <div className="vs-art-body">
               {s.about && <div className="vs-prose">{s.about}</div>}
@@ -87,7 +92,7 @@ export default async function VisitorPage({ params }: Props) {
             <header>
               <div className="vs-eyebrow">{s.style ? `قصيدة · ${s.style}` : "قصيدة"}</div>
               <h1>{s.title || "قصيدة"}</h1>
-              <div className="vs-by">{s.name}{s.occasion ? ` · ${s.occasion}` : ""} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
+              <div className="vs-by">{name}{s.occasion ? ` · ${s.occasion}` : ""} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
             </header>
             <Poem text={s.text ?? ""} />
             <div className="ornament" aria-hidden>✦</div>
@@ -97,7 +102,7 @@ export default async function VisitorPage({ params }: Props) {
             <header>
               <div className="vs-eyebrow">خاطرة</div>
               <h1>{s.title || "خاطرة"}</h1>
-              <div className="vs-by">{s.name} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
+              <div className="vs-by">{name} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
             </header>
             <div className="vs-prose">{s.text}</div>
             <div className="ornament" aria-hidden>✦</div>

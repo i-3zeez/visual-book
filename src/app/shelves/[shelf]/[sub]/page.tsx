@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfBrowser, SubShelfContent, SubShelfNav } from "@/components/SubShelf";
-import { SHELVES, getSubShelf, type ShelfDef } from "@/lib/shelves";
+import { SHELVES, STATIC_TABS, getSubShelf, type ShelfDef } from "@/lib/shelves";
 import { ShelfSortBar } from "@/components/ShelfSort";
 
 type Props = { params: Promise<{ shelf: string; sub: string }> };
@@ -39,10 +39,17 @@ export default async function SubShelfPage({ params }: Props) {
         <LiveFilter placeholder={`ابحث في ${sub.name}…`} label={`بحث في ${sub.name}`} />
         <ShelfBrowser current={shelf.id} currentSub={sub.id}>
         {/* أزرار الأقسام و«ترتيب حسب» لاصقتان معاً، والعناصر شبكة ٤ في كل صف بمقاس واحد */}
-        <div className="subshelf-sticky">
-          <SubShelfNav shelf={shelf} current={sub.id} />
-          <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
-        </div>
+        {STATIC_TABS.has(shelf.id) ? (
+          <>
+            <SubShelfNav shelf={shelf} current={sub.id} />
+            <div className="subshelf-sticky"><ShelfSortBar className="sort-bar-center" shelf={shelf.id} /></div>
+          </>
+        ) : (
+          <div className="subshelf-sticky">
+            <SubShelfNav shelf={shelf} current={sub.id} />
+            <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
+          </div>
+        )}
         <div className="subshelf-grid4">
           <SubShelfContent shelf={shelf} sub={sub} />
         </div>

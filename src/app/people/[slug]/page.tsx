@@ -34,7 +34,7 @@ import { withPlays } from "@/components/WorkMentions";
 import { personPlays, type WorkPlay } from "@/lib/work-plays";
 import "../../people.css";
 import "../../sciences/sciences.css";
-import { workTitle } from "@/lib/work-title";
+import { workKey, workTitle } from "@/lib/work-title";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -147,7 +147,9 @@ export default async function PersonPage({ params }: Props) {
   const isMusician = p.fields.includes("music");
 
   const G = g(p);
-  const L = { linker: await getPersonLinker(), self: p.slug };
+  const linker = await getPersonLinker();
+  const workEn = new Map([...(linker?.workEn ?? []), ...p.works.filter((w) => w.titleEn).map((w) => [workKey(w.title), w.titleEn!] as const)]);
+  const L = { linker, self: p.slug, workEn };
   /** مقطوعات العلَم المسموعة: مشغّل صغير بعد أول ذكر لكل منها في السيرة */
   const plays = { list: personPlays(p), seen: new Set<string>() };
   const T = (t: string) => linkPeople(t, L);

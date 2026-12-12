@@ -18,7 +18,7 @@ export function withPlays(nodes: ReactNode[], plays: WorkPlay[], seen: Set<strin
       return { p, re: c.includes(" ") ? `«?${esc(c)}»?` : `«${esc(c)}»` };
     })
     .sort((a, b) => b.re.length - a.re.length);
-  const re = new RegExp(`(?<![\\p{L}\\p{M}])(?:${alts.map((a) => `(${a.re})`).join("|")})(?![\\p{L}\\p{M}])`, "gu");
+  const re = new RegExp(`(?<![\\p{L}\\p{M}])(?:${alts.map((a) => `(${a.re})`).join("|")})(?![\\p{L}\\p{M}])(?: · \u2068[^\u2069]*\u2069)?`, "gu");
   const out: ReactNode[] = [];
   nodes.forEach((n, ni) => {
     if (typeof n !== "string") { out.push(n); return; }

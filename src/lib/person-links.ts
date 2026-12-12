@@ -1,6 +1,7 @@
 import { cache } from "react";
 import { getAllPeople } from "./people";
 import { EXTRA_SCIENCE_NAMES, namesPattern } from "./science-names";
+import { workKey } from "./work-title";
 
 /**
  * روابط سريعة لأسماء الأعلام داخل النصوص (طلب أبو سعود 11 ديسمبر 2026): كل اسم علَم له سيرة في
@@ -10,6 +11,8 @@ import { EXTRA_SCIENCE_NAMES, namesPattern } from "./science-names";
 export interface PersonLinker {
   re: RegExp;
   slugOf: Map<string, string>;
+  /** عناوين الأعمال الموسيقية ← أسماؤها الإنجليزية (ما لا يلتبس بين عملين) */
+  workEn: Map<string, string>;
 }
 
 /** أسماء تلتبس بكلمات عامة فلا تُربط إلا بالاسم الكامل: «ليست» (ليست)، «الكندي» (نسبة إلى كندا) */
@@ -61,5 +64,14 @@ export const getPersonLinker = cache(async (): Promise<PersonLinker | null> => {
   // «جول بورديه» ليست جول، و«سول هيرتز» ليس هيرتز
   const blockers = [...EXTRA_SCIENCE_NAMES, ...SHORT_BLOCK].filter((n) => n.includes(" ") && !slugOf.has(n));
   const re = namesPattern([...slugOf.keys(), ...blockers]);
-  return re ? { re, slugOf } : null;
+  const workEn = new Map<string, string>();
+  const workClash = new Set<string>();
+  for (const p of await getAllPeople()) for (const w of p.works) {
+    if (!w.titleEn) continue;
+    const k = workKey(w.title), had = workEn.get(k);
+    if (had !== undefined && had !== w.titleEn) workClash.add(k);
+    else workEn.set(k, w.titleEn);
+  }
+  for (const k of workClash) workEn.delete(k);
+  return re ? { re, slugOf, workEn } : null;
 });

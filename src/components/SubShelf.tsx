@@ -13,6 +13,11 @@ import { PersonCard } from "./people/PersonCard";
 import { getAllPeople } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { isArabPerson } from "@/lib/digits";
+import { Rail } from "./Rail";
+import { ShelfSortBar } from "./ShelfSort";
+
+/** صفحة الرفّ الرئيسي: كل قسم شريط أفقي (٤ بطاقات وسهم للتالية) ومعه «عرض الكل» إلى صفحة القسم (شبكة ٤ في كل صف)،
+ *  وخانة «ترتيب حسب» لاصقة تحت أزرار الأقسام (طلب أبو سعود 12 ديسمبر 2026) */
 
 /** شعراء العربية المحدثون (من وُلد منذ 1850) مرتّبين بالمولد: يظهرون في رفّ الشعر ببطاقاتهم */
 async function modernPoets() {
@@ -36,24 +41,28 @@ export function SubShelfNav({ shelf, current }: { shelf: ShelfDef; current?: str
 }
 
 /** محتوى رفّ فرعي. preview: معاينة مختصرة داخل صفحة الرفّ الرئيسي */
-export async function SubShelfContent({ shelf, sub, preview }: { shelf: ShelfDef; sub: SubShelf; preview?: boolean }) {
+/** rail: كل العناصر صفّاً أفقياً (يُلفّ بـ<Rail>) */
+export async function SubShelfContent({ shelf, sub, preview, rail }: { shelf: ShelfDef; sub: SubShelf; preview?: boolean; rail?: boolean }) {
   if (sub.source === "visitors") {
+    if (rail) return <VisitorWall kind={sub.visitorKind!} compact rail />;
     return <VisitorWall kind={sub.visitorKind!} limit={preview ? 4 : undefined} compact={preview} />;
   }
   if (sub.source === "poets") {
     const poets = await modernPoets();
     return (
-      <div className="pp-grid" aria-label={sub.name}>
-        {(preview ? poets.slice(-6).reverse() : poets).map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}
+      <div className={rail ? "pp-grid rail-track" : "pp-grid"} aria-label={sub.name}>
+        {(rail ? [...poets].reverse() : preview ? poets.slice(-6).reverse() : poets).map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}
       </div>
     );
   }
   if (sub.source === "artworks") {
     const artworks = await getAllArtworks();
+    if (rail) return <ArtGallery artworks={artworks} label={sub.name} rail />;
     return <ArtGallery artworks={artworks} label={sub.name} limit={preview ? 6 : undefined} />;
   }
   const books = booksInSub(await getAllBooks(), shelf.id, sub.id);
   if (!books.length) return <p className="subshelf-desc subshelf-soon">تُضاف كتب هذا القسم قريباً.</p>;
+  if (rail) return <ShelfGrid books={books} label={sub.name} rail />;
   return <ShelfGrid books={books} label={sub.name} limit={preview ? 4 : undefined} />;
 }
 
@@ -66,13 +75,20 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
         : sub.source === "books" ? groupParts(booksInSub(await getAllBooks(), shelf.id, sub.id)).length
         : null),
   );
+  const carousel = true;
+  const toc = (shelf.subs?.length ?? 0) > 1 && (
+    <nav className="pp-toc pp-toc-center" aria-label={`أقسام ${shelf.name}`}>
+      {shelf.subs!.map((sub) => <a key={sub.id} href={`#sub-${sub.id}`}>{sub.name}</a>)}
+    </nav>
+  );
   return (
-    <div className="subshelf-panels">
-      {(shelf.subs?.length ?? 0) > 1 && (
-        <nav className="pp-toc pp-toc-center" aria-label={`أقسام ${shelf.name}`}>
-          {shelf.subs!.map((sub) => <a key={sub.id} href={`#sub-${sub.id}`}>{sub.name}</a>)}
-        </nav>
-      )}
+    <div className={carousel ? "subshelf-panels subshelf-carousel" : "subshelf-panels"}>
+      {carousel ? (
+        <div className="subshelf-sticky">
+          {toc}
+          <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
+        </div>
+      ) : toc}
       {shelf.subs?.map((sub, i) => (
         <section key={sub.id} className="subshelf-panel" aria-labelledby={`sub-${sub.id}`}>
           <div className="subshelf-head">
@@ -82,7 +98,9 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
             </Link>
           </div>
           <p className="subshelf-desc">{sub.description}</p>
-          <SubShelfContent shelf={shelf} sub={sub} preview />
+          {carousel ? (
+            <Rail label={sub.name} className="rail-4"><SubShelfContent shelf={shelf} sub={sub} rail /></Rail>
+          ) : <SubShelfContent shelf={shelf} sub={sub} preview />}
         </section>
       ))}
     </div>

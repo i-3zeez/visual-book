@@ -33,7 +33,7 @@ const COPY = {
     lead: "شارك قصيدتك قرّاء مَرقوم، فصيحةً أو تفعيلةً أو نبطية. تُنشر هنا بعد مراجعتها، باسمك أو بلقبك.",
     cta: "شارك قصيدتك",
     href: "/share/poem",
-    empty: "لم تُنشر قصائد الزوّار بعد. كن أوّل من يشارك.",
+    empty: "رُبَّ بيتٍ من الشِّعرِ خلَّدَ صاحبَهُ عبرَ العصور؛ فاجعلْ لكَ في مَرقوم أثرًا يُشكَر، بِنَشر إبداعك وما جادَت بهِ قَريحتك.",
   },
 } as const;
 
@@ -45,7 +45,9 @@ function excerpt(text = "", n = 260) {
 
 /** دعوة واضحة للمشاركة، ثم ما اعتُمد من مشاركات الزوّار */
 /** compact: معاينة بلا لوح الدعوة الكبير (لصفحة الرفّ الرئيسي) */
-export function VisitorWall({ kind, limit, moreHref, compact }: { kind: SubmissionKind; limit?: number; moreHref?: string; compact?: boolean }) {
+/** rail: البطاقات صفّ أفقي داخل <Rail> */
+export function VisitorWall({ kind, limit, moreHref, compact, rail }: { kind: SubmissionKind; limit?: number; moreHref?: string; compact?: boolean; rail?: boolean }) {
+  const R = rail ? " rail-track" : "";
   const c = COPY[kind];
   const [items, setItems] = useState<PublicSubmission[] | null>(null);
 
@@ -92,7 +94,7 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
           </div>
         ) : <p className="vs-empty">{c.empty}</p>
       ) : kind === "art" ? (
-        <div className="art-gallery vs-gallery">
+        <div className={`art-gallery vs-gallery${R}`}>
           {shown.map((s) => (
             <article key={s.id} className="art-card">
               <Link href={`/visitors/${s.id}`} className="art-frame" aria-label={s.title || "رسمة زائر"}>
@@ -114,7 +116,7 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
           ))}
         </div>
       ) : kind === "poem" ? (
-        <div className="vs-notes vs-poems">
+        <div className={`vs-notes vs-poems${R}`}>
           {shown.map((s) => (
             <article key={s.id} className="vs-note-card vs-poem-card">
               <Link href={`/visitors/${s.id}`}>
@@ -126,7 +128,7 @@ export function VisitorWall({ kind, limit, moreHref, compact }: { kind: Submissi
           ))}
         </div>
       ) : (
-        <div className="vs-notes">
+        <div className={`vs-notes${R}`}>
           {shown.map((s) => (
             <article key={s.id} className="vs-note-card">
               <Link href={`/visitors/${s.id}`}>

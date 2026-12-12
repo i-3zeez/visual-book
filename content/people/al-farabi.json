@@ -4,15 +4,49 @@
   "fullName": "أبو نصر محمد ابن محمد الفارابي",
   "nameLatin": "al-Farabi",
   "epithet": "المعلّم الثاني",
-  "fields": ["philosophy", "music", "science"],
-  "roles": ["فيلسوف", "منطقي", "عالم موسيقى"],
+  "fields": [
+    "philosophy",
+    "music",
+    "science"
+  ],
+  "roles": [
+    "فيلسوف",
+    "منطقي",
+    "عالم موسيقى"
+  ],
   "country": "KZ",
-  "countries": ["IQ", "SY"],
+  "countries": [
+    "IQ",
+    "SY"
+  ],
   "era": "العصر العباسي",
-  "born": { "year": 870, "approx": true, "label": "نحو 257هـ / 870م", "place": { "name": "فاراب (أترار)", "country": "KZ", "lat": 42.85, "lon": 68.3 } },
-  "died": { "year": 950, "label": "339هـ / 950م", "place": { "name": "دمشق", "country": "SY", "lat": 33.51, "lon": 36.29 } },
+  "born": {
+    "year": 870,
+    "approx": true,
+    "label": "نحو 257هـ / 870م",
+    "place": {
+      "name": "فاراب (أترار)",
+      "country": "KZ",
+      "lat": 42.85,
+      "lon": 68.3
+    }
+  },
+  "died": {
+    "year": 950,
+    "label": "339هـ / 950م",
+    "place": {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29
+    }
+  },
   "summary": "فيلسوف موسوعي شرح منطق أرسطو حتى سُمّي «المعلّم الثاني»، وكتب أهم كتاب عربي في نظرية الموسيقى.",
-  "portrait": {"commons": "Al-Farabi , Sayr mulhimah min al-Sharq wa-al-Gharb.png", "alt": "صورة متخيَّلة لـالفارابي", "imagined": true},
+  "portrait": {
+    "commons": "Al-Farabi , Sayr mulhimah min al-Sharq wa-al-Gharb.png",
+    "alt": "صورة متخيَّلة لـالفارابي",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في فاراب على نهر سيحون في آسيا الوسطى، وتعلّم فيها مبادئ العلوم واللغات، ثم رحل إلى بغداد عاصمة العلم في عصره."
@@ -31,27 +65,76 @@
     ]
   },
   "works": [
-    { "title": "آراء أهل المدينة الفاضلة", "kind": "فلسفة سياسية" },
-    { "title": "كتاب الموسيقى الكبير", "kind": "نظرية موسيقى" },
-    { "title": "إحصاء العلوم", "kind": "تصنيف العلوم" },
-    { "title": "كتاب الحروف", "kind": "لغة وفلسفة" }
+    {
+      "title": "آراء أهل المدينة الفاضلة",
+      "kind": "فلسفة سياسية"
+    },
+    {
+      "title": "كتاب الموسيقى الكبير",
+      "kind": "نظرية موسيقى"
+    },
+    {
+      "title": "إحصاء العلوم",
+      "kind": "تصنيف العلوم"
+    },
+    {
+      "title": "كتاب الحروف",
+      "kind": "لغة وفلسفة"
+    }
   ],
   "journeys": [
-    { "name": "فاراب", "country": "KZ", "lat": 42.85, "lon": 68.3, "note": "مولده" },
-    { "name": "بغداد", "country": "IQ", "lat": 33.31, "lon": 44.36, "note": "دراسة المنطق والتأليف" },
-    { "name": "حلب", "country": "SY", "lat": 36.2, "lon": 37.16, "note": "في كنف سيف الدولة" },
-    { "name": "دمشق", "country": "SY", "lat": 33.51, "lon": 36.29, "to": 950, "note": "وفاته" }
+    {
+      "name": "فاراب",
+      "country": "KZ",
+      "lat": 42.85,
+      "lon": 68.3,
+      "note": "مولده"
+    },
+    {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36,
+      "note": "دراسة المنطق والتأليف"
+    },
+    {
+      "name": "حلب",
+      "country": "SY",
+      "lat": 36.2,
+      "lon": 37.16,
+      "note": "في كنف سيف الدولة"
+    },
+    {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29,
+      "to": 950,
+      "note": "وفاته"
+    }
   ],
   "relations": [
     {
       "to": "ibn-sina",
       "type": "influenced",
       "note": "روى ابن سينا في سيرته أنه قرأ «ما بعد الطبيعة» لأرسطو أربعين مرة فلم يفهمه، حتى وقع على رسالة للفارابي في أغراضه ففهمه.",
-      "source": { "name": "Wikipedia — Avicenna", "url": "https://en.wikipedia.org/wiki/Avicenna" }
+      "source": {
+        "name": "Wikipedia — Avicenna",
+        "url": "https://en.wikipedia.org/wiki/Avicenna"
+      }
     }
   ],
   "sources": [
-    { "name": "Stanford Encyclopedia of Philosophy — al-Farabi", "url": "https://plato.stanford.edu/entries/al-farabi/" },
-    { "name": "Encyclopaedia Britannica — al-Fārābī", "url": "https://www.britannica.com/biography/al-Farabi" }
+    {
+      "name": "Stanford Encyclopedia of Philosophy — al-Farabi",
+      "url": "https://plato.stanford.edu/entries/al-farabi/"
+    },
+    {
+      "name": "Encyclopaedia Britannica — al-Fārābī",
+      "url": "https://www.britannica.com/biography/al-Farabi"
+    }
+  ],
+  "schools": [
+    "abbasid-music"
   ]
 }

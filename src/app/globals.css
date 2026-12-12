@@ -1043,7 +1043,8 @@ html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { .dp-event, .dp-weather { animation: none; } .dp-dots span { transition: none; } }
 
 /* صفحة الرفّ الرئيسي: معاينتان متتاليتان طولياً، واحدة لكل رفّ فرعي */
-.subshelf-panels { display: grid; gap: 1.8rem; padding-bottom: 3rem; }
+.subshelf-panels { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.8rem; padding-bottom: 3rem; }
+.subshelf-panel { min-width: 0; }
 .subshelf-panel {
   position: relative; padding: 1.6rem clamp(1rem, 2.5vw, 2rem) 1.8rem; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
@@ -1051,6 +1052,26 @@ html, body { overflow-x: clip; }
   animation: panel-in 0.6s var(--ease) both;
 }
 .subshelf-panel + .subshelf-panel { animation-delay: 0.12s; }
+/* صفحات الرفوف: أزرار الأقسام وخانة «ترتيب حسب» تحتها لاصقتان معاً أثناء التمرير، والأقسام أشرطة أفقية */
+.subshelf-sticky {
+  position: sticky; top: var(--header-h, 64px); z-index: 20;
+  display: grid; justify-items: center; gap: 0.1rem; padding-bottom: 0.5rem;
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+}
+.subshelf-sticky .pp-toc { position: static; margin-bottom: 0; background: none; backdrop-filter: none; width: 100%; padding-bottom: 0.3rem; }
+.sort-bar-center { justify-content: center; margin: 0; font-size: 0.9rem; }
+.subshelf-carousel .rail { margin-bottom: 0.5rem; }
+.subshelf-carousel [id^="sub-"] { scroll-margin-top: calc(var(--header-h, 64px) + 8rem); }
+.rail.rail-4 { --rail-n: 4; }
+@media (max-width: 900px) { .rail.rail-4 { --rail-n: 3; } }
+@media (max-width: 720px) { .rail.rail-4 { --rail-n: 2; --rail-gap: 1rem; } }
+.subshelf-carousel .rail .pp-grid.rail-track > *, .subshelf-carousel .rail .vs-notes.rail-track > * { height: 100%; }
+/* صفحة القسم («عرض الكل»): ٤ في كل صف بالمقاس نفسه، ثم ٣ ثم ٢ على الشاشات الأصغر */
+.subshelf-sticky .subshelf-nav { margin: 0; padding: 0.6rem 0 0.3rem; }
+.subshelf-grid4 { margin-top: 1rem; }
+.subshelf-grid4 :is(.shelf, .art-gallery, .pp-grid, .vs-notes) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) { .subshelf-grid4 :is(.shelf, .art-gallery, .pp-grid, .vs-notes) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .subshelf-grid4 :is(.shelf, .art-gallery, .pp-grid, .vs-notes) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @keyframes panel-in { from { opacity: 0; transform: translateY(14px); } }
 .subshelf-panel .subshelf-head { align-items: center; margin-bottom: 0.3rem; }
 .subshelf-panel .subshelf-head h2 { font-size: clamp(1.6rem, 3vw, 2rem); }
@@ -1823,3 +1844,12 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   line-height: 1.4; overflow: visible; box-decoration-break: clone; -webkit-box-decoration-break: clone;
 }
 @media (prefers-reduced-motion: reduce) { .hero:not(.home-hero) h1, .book-hero h1 { animation: none; } }
+
+/* بطاقات الأشرطة الأفقية وشبكة «عرض الكل»: نص العنوان والمؤلف في الوسط وأصغر درجة (طلب أبو سعود 12 ديسمبر) */
+:is(.rail, .subshelf-grid4) :is(.book-card, .art-card) { text-align: center; }
+:is(.rail, .subshelf-grid4) .book-card h3 { font-size: 1.15rem; }
+:is(.rail, .subshelf-grid4) .book-card .meta { font-size: 0.85rem; }
+:is(.rail, .subshelf-grid4) .art-card h3 { font-size: 1.05rem; }
+:is(.rail, .subshelf-grid4) .art-card .meta { font-size: 0.82rem; }
+/* «ترتيب حسب» في الرئيسية: طرفه الأيسر على محاذاة آخر بطاقة في الشريط تحته (حاشية السهمين + حاشية الشريط) */
+@media (min-width: 761px) { .shelf-block .sort-bar-inline { margin-inline-end: calc(3.2rem + 10px); } }

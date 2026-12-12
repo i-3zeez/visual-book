@@ -35,7 +35,10 @@
     }
   },
   "summary": "صوت العرب الأكبر، كانت حفلاتها الشهرية تجمع العالم العربي حول المذياع.",
-  "portrait": {"commons": "Singer Umm Kulthum (cropped).jpg", "alt": "أم كلثوم سنة 1938"},
+  "portrait": {
+    "commons": "Singer Umm Kulthum (cropped).jpg",
+    "alt": "أم كلثوم سنة 1938"
+  },
   "bio": {
     "early": [
       "وُلدت في قرية طماي الزهايرة بالدقهلية، وكان أبوها إماماً ينشد في المناسبات، فتعلّمت منه الإنشاد، وكانت تغنّي صغيرة متنكّرة في زيّ صبي."
@@ -116,5 +119,8 @@
       "name": "Wikipedia — Umm Kulthum",
       "url": "https://en.wikipedia.org/wiki/Umm_Kulthum"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

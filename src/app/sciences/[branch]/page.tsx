@@ -135,7 +135,7 @@ export default async function BranchPage({ params }: Props) {
                           <Link href={scienceHref(e)} className="sc-card sc-ledger-item">
                             <span className="sc-ledger-year">{yearText(e)}</span>
                             <span className="sc-ledger-body">
-                              <strong className="sc-card-title">{e.title}</strong>
+                              <strong className="sc-card-title"><span className="sc-ledger-u">{e.title}</span></strong>
                               <span className="sc-card-sum">{e.summary.replace(/\[\[|\]\]/g, "")}</span>
                             </span>
                           </Link>

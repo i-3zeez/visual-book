@@ -180,12 +180,46 @@
   display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.9rem; align-items: baseline;
   padding: 0.85rem 0.3rem; border: 0; border-radius: 0; background: none; overflow: visible;
 }
-.sc-ledger .sc-ledger-item:hover { transform: none; box-shadow: none; background: color-mix(in srgb, var(--gold, var(--accent)) 8%, transparent); }
 .sc-ledger-year { color: var(--gold, var(--accent)); font-size: 0.85rem; line-height: 1.6; }
 .sc-ledger-body { display: flex; flex-direction: column; gap: 0.2rem; }
 .sc-ledger .sc-card-title { font-size: 1.15rem; line-height: 1.5; }
 .sc-ledger .sc-card-sum { font-size: 0.92rem; line-height: 1.75; }
-.sc-ledger .sc-ledger-item:hover .sc-card-title { text-decoration: underline dashed; text-underline-offset: 0.35em; }
+/* تأشير الفهارس (12 ديسمبر): خلفية تتلاشى، شريط ذهبي يمتدّ من اليمين، النص ينزاح قليلاً، والخط المتقطّع يُرسَم من اليمين لليسار */
+.sc-ledger .sc-ledger-item {
+  --lg-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  transition: background-color 0.45s var(--lg-ease);
+}
+.sc-ledger .sc-ledger-item::before {
+  content: ""; position: absolute; inset-block: 0.35rem; inset-inline-start: 0; width: 3px; border-radius: 3px;
+  background: var(--gold, var(--accent)); transform: scaleY(0); transform-origin: top; transition: transform 0.45s var(--lg-ease);
+}
+.sc-ledger .sc-ledger-item:hover { transform: none; box-shadow: none; }
+.sc-ledger-year, .sc-ledger-body { transition: transform 0.45s var(--lg-ease), color 0.45s var(--lg-ease); }
+.sc-ledger .sc-card-title { align-self: flex-start; }
+.sc-ledger-u {
+  padding-bottom: 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background: repeating-linear-gradient(to left, currentColor 0 7px, transparent 7px 11px) right bottom / 0% 1.5px no-repeat;
+  transition: background-size 0.6s var(--lg-ease) 0.05s;
+}
+.sc-ledger .sc-ledger-item:focus-visible,
+.sc-ledger .sc-ledger-item:active {
+  background-color: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent);
+}
+.sc-ledger .sc-ledger-item:is(:focus-visible, :active)::before { transform: scaleY(1); }
+.sc-ledger .sc-ledger-item:is(:focus-visible, :active) .sc-ledger-u { background-size: 100% 1.5px; }
+@media (hover: hover) {
+  .sc-ledger .sc-ledger-item:hover {
+    background-color: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent);
+  }
+  .sc-ledger .sc-ledger-item:hover .sc-ledger-body { transform: translateX(-6px); }
+  .sc-ledger .sc-ledger-item:hover .sc-ledger-year { transform: translateX(-4px); color: var(--accent); }
+  .sc-ledger .sc-ledger-item:hover .sc-ledger-u { background-size: 100% 1.5px; }
+  .sc-ledger .sc-ledger-item:hover::before { transform: scaleY(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sc-ledger .sc-ledger-item, .sc-ledger .sc-ledger-item::before, .sc-ledger-year, .sc-ledger-body, .sc-ledger-u { transition: none; }
+  .sc-ledger .sc-ledger-item:hover :is(.sc-ledger-body, .sc-ledger-year) { transform: none; }
+}
 @media (max-width: 860px) {
   .sc-ledgers { grid-template-columns: 1fr; gap: 1rem; }
   .sc-ledger { padding: 1.1rem 1rem 0.4rem; }

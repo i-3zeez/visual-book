@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "العاصفة",
+    "kind": "sea",
+    "mood": "رهبة",
+    "description": "سفن قديمة تتقاذفها أمواج عاتية تحت سماء سوداء يشقّها البرق.",
+    "prompt": "Ancient ships tossed by huge waves under a black sky split by lightning, dramatic seascape",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ]
+ }
+}

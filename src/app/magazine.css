@@ -145,7 +145,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-cover-mast {
   font-family: var(--font-display); color: var(--gold-soft, #e8cf96); line-height: 1;
-  font-size: clamp(3rem, 7vw, 4.6rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+  font-size: clamp(2.3rem, 5vw, 3.3rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
 }
 .mag-cover-meta {
   display: grid; gap: 0.1rem; text-align: left; font-size: 0.9rem; line-height: 1.6; padding-top: 0.6rem;
@@ -161,7 +161,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-cover-bottom li { font-size: 1rem; line-height: 1.6; color: #eadfc8; }
 .mag-cover-bottom li::before { content: "✦ "; color: var(--gold, #c9a45c); font-size: 0.75em; }
 .mag-cover-small .mag-cover-top { padding: 0.9rem 1rem 0; }
-.mag-cover-small .mag-cover-mast { font-size: 2.2rem; }
+.mag-cover-small .mag-cover-mast { font-size: 1.8rem; }
 .mag-cover-small .mag-cover-meta { font-size: 0.72rem; }
 .mag-cover-small .mag-cover-bottom { padding: 0 1rem 1rem; }
 .mag-cover-small .mag-cover-bottom strong { font-size: 1.15rem; }

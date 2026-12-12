@@ -1,6 +1,6 @@
 "use client";
 
-import { memberHref, rpcPublic } from "./auth";
+import { rpcPublic } from "./auth";
 
 /** عضو انضمّ إلى مَرقوم أو وُلد في يوم معيّن (من دالّة members_on_day في Supabase) */
 export interface MemberDay { id: string; name: string; avatar_url: string | null; kind: "join" | "birth"; year: number | null; title_id?: string | null; title_plain?: boolean | null }
@@ -18,4 +18,3 @@ export async function membersOnDay(day: string): Promise<MemberDay[]> {
   return list;
 }
 
-export { memberHref };

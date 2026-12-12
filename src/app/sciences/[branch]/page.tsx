@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SectionFilter } from "@/components/SectionFilter";
+import { DiseaseTable } from "@/components/DiseaseTable";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getPeopleMap } from "@/lib/people";
@@ -120,6 +121,7 @@ export default async function BranchPage({ params }: Props) {
           <h2 className="sc-part">{topicsTitle}</h2>
           <nav className="sc-kinds" aria-label={`أقسام ${b.name}`}>
             {groups.map(({ k, list }) => <a key={k.id} href={`#${k.id}`}>{k.name} <small>{arabicNumber(list.length)}</small></a>)}
+            {groups.some((g) => g.k.id === "diseases") && <a href="#diseases-table">جدول مكتشفي الأمراض</a>}
           </nav>
           <LiveFilter placeholder={`ابحث في ${b.name}…`} label={`بحث في ${b.name}`} />
           <p className="sc-order-note">{natural ? "مرتّبة في كل قسم من الأقدم اكتشافاً إلى الأحدث." : "مرتّبة في كل قسم من الأقدم إلى الأحدث."}</p>
@@ -140,6 +142,7 @@ export default async function BranchPage({ params }: Props) {
               </div>
             </section>
           ))}
+          {groups.some((g) => g.k.id === "diseases") && <DiseaseTable entries={entries.filter((e) => e.kind === "diseases")} linker={linker} />}
         </section>
       </main>
       <SiteFooter />

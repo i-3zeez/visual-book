@@ -135,6 +135,26 @@
 .sc-section-count { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
 .sc-branch-tagline { font-size: 1.15rem; color: var(--accent); margin-bottom: 0.4rem; }
 
+/* جدول مكتشفي الأمراض (DiseaseTable) */
+.sc-dt-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin-bottom: 1.5rem; }
+.sc-dt-table { width: 100%; border-collapse: collapse; font-size: 0.98rem; }
+.sc-dt-table thead th {
+  background: var(--accent); color: var(--surface); font-weight: 700;
+  text-align: start; padding: 0.75rem 1rem; white-space: nowrap;
+}
+.sc-dt-table tbody th, .sc-dt-table td { text-align: start; vertical-align: top; padding: 0.7rem 1rem; border-top: 1px solid var(--line); font-weight: normal; }
+.sc-dt-table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 4%, transparent); }
+.sc-dt-table tbody tr:hover { background: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent); }
+.sc-dt-name { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 1px dashed currentColor; }
+.sc-dt-name:hover { color: var(--gold, var(--accent)); }
+.sc-dt-by { display: block; }
+.sc-dt-unknown { display: block; color: var(--muted); font-style: italic; }
+.sc-dt-note { display: block; color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; line-height: 1.6; }
+.sc-dt-year { white-space: nowrap; color: var(--muted); }
+@media (max-width: 600px) {
+  .sc-dt-table { font-size: 0.9rem; }
+  .sc-dt-table thead th, .sc-dt-table tbody th, .sc-dt-table td { padding: 0.55rem 0.6rem; }
+}
 /* ——— الأقسام الخمسة في صفحة العلوم (12 ديسمبر) ——— */
 .sc-field { scroll-margin-top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem)); }
 .sc-field .sc-part a { color: inherit; text-decoration: none; }

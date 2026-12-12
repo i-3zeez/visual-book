@@ -2177,3 +2177,50 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .card-progress .progress-track > span { border-radius: 3px; transition: width 0.6s var(--ease); }
 .card-progress-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; font-size: 0.8rem; color: var(--muted); }
 .card-progress-meta strong { color: var(--accent); font-size: 0.88rem; }
+
+/* ——— البطاقات: النموذج ١ (اختيار أبو سعود 12 ديسمبر) ———
+   بطاقات الأعلام والموسيقى (.pp-card) والمدارس (.pp-school) وموادّ العلوم (.sc-card) مدمجة،
+   وعلى جهتها اليمنى حاشية مقال المجلّة نفسها (مشربية كحلية خفيفة)، تتوهّج بالذهبي عند التأشير أو اللمس. */
+:root {
+  --card-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2736%27%20height%3D%2736%27%20viewBox%3D%270%200%2036%2036%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M0%200L36%2036M36%200L0%2036%27%2F%3E%3Cpath%20d%3D%27M0%2018L18%200L36%2018L18%2036Z%27%2F%3E%3Cpath%20d%3D%27M1%200V36M35%200V36%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E");
+  --card-gold: #c9a45c;
+}
+[data-theme="dark"] { --card-gold: #f1d68f; }
+:is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)) {
+  position: relative; isolation: isolate;
+  border: 1px solid var(--line); border-radius: 12px;
+  padding-block: 0.65rem; padding-inline: 2.15rem 0.8rem;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+.pp-card.pp-card { gap: 0.75rem; border-inline-start: 1px solid var(--line); }
+.pp-school.pp-school, .sc-card.sc-card:not(.sc-ledger-item) { border-top: 1px solid var(--line); gap: 0.15rem; }
+:is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item))::before {
+  content: ""; position: absolute; top: 6px; bottom: 6px; right: 7px; width: 20px; z-index: 0; pointer-events: none;
+  background: var(--accent); opacity: 0.45;
+  -webkit-mask: var(--card-margin) center 0 / 20px 20px repeat-y; mask: var(--card-margin) center 0 / 20px 20px repeat-y;
+  transition: opacity 0.3s, filter 0.3s, background-color 0.3s;
+}
+.pp-card .pp-portrait.pp-portrait { width: 58px; height: 58px; box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent); }
+.pp-card .pp-mono.pp-mono { font-size: 1.5rem; }
+.sc-card:not(.sc-ledger-item) .sc-card-title.sc-card-title { font-size: 1.22rem; line-height: 1.45; }
+.sc-card:not(.sc-ledger-item) .sc-card-sum.sc-card-sum { font-size: 0.94rem; line-height: 1.7; }
+.pp-school.pp-school strong { font-size: 1.25rem; line-height: 1.45; }
+.pp-school.pp-school p { margin-top: 0.15rem; font-size: 0.94rem; line-height: 1.7; }
+:is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):focus-visible {
+  transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--gold, #c9a45c);
+}
+:is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):focus-visible::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+@media (hover: hover) and (pointer: fine) {
+  :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):hover {
+    transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--gold, #c9a45c);
+  }
+  :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):hover::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+  .pp-card:hover .pp-card-name { color: var(--accent); }
+}
+@media (hover: none) {
+  :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):active { border-color: var(--gold, #c9a45c); }
+  :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):active::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):is(:hover, :focus-visible) { transform: none; }
+}

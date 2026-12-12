@@ -496,3 +496,37 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-music-card h3 a { color: inherit; text-decoration: none; }
 .pp-music-card .meta { font-size: 0.82rem; color: var(--muted); }
 @media (hover: hover) { .pp-music-card:hover .pp-music-face { transform: translateY(-5px); border-color: var(--gold, var(--accent)); } }
+
+/* صفحة العَلَم مضغوطة (طلبه 12 ديسمبر): عناوين أصغر ومسافات أقل فلا تطول الصفحة */
+.pp-body .section { padding: 0.9rem 0; }
+.pp-body .section::before { inset-block: 0.25rem; }
+.pp-body .section h2 { font-size: 1.3rem; margin: 0 0 0.45rem; }
+.pp-body .prose { font-size: 1.02rem; line-height: 1.85; }
+.pp-body .prose p { margin: 0 0 0.45rem; }
+.pp-body .prose p:last-child { margin-bottom: 0; }
+.pp-body .pp-onsite-rail { margin-bottom: 0; }
+.pp-body .rail .rail-track { padding-block: 0.5rem 0.8rem; }
+.pp-body .pp-sources { line-height: 1.8; font-size: 0.95rem; }
+.pp-body .source-note { margin-top: 0.4rem; font-size: 0.88rem; }
+
+/* السابق والتالي في المجلس + العودة إليه، تحت المصادر */
+.pp-pager {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.8rem; align-items: stretch;
+  padding: 1rem 0 0.5rem; border-top: 1px solid var(--line); margin-top: 0.4rem;
+}
+.pp-pager a {
+  display: grid; gap: 0.1rem; padding: 0.55rem 0.9rem; border: 1px solid var(--line); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--ink); text-decoration: none; min-width: 0;
+  transition: border-color var(--hover-dur, 0.2s) var(--ease), transform var(--hover-dur, 0.2s) var(--ease), box-shadow var(--hover-dur, 0.2s) var(--ease);
+}
+.pp-pager small { color: var(--muted); font-size: 0.8rem; }
+.pp-pager strong { font-weight: 400; font-size: 1.05rem; color: var(--accent); }
+.pp-pager-prev { text-align: start; justify-self: start; max-width: 100%; }
+.pp-pager-next { text-align: end; justify-self: end; max-width: 100%; }
+.pp-pager-hall { text-align: center; }
+@media (hover: hover) { .pp-pager a:hover { border-color: var(--gold, var(--accent)); transform: translateY(-2px); box-shadow: var(--shadow); } }
+.pp-pager a[data-fx-on] { border-color: var(--gold, var(--accent)); }
+@media (max-width: 640px) {
+  .pp-pager { grid-template-columns: 1fr 1fr; }
+  .pp-pager-hall { grid-column: 1 / -1; grid-row: 2; }
+}

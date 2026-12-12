@@ -213,3 +213,42 @@ span.acc-avatar { cursor: default; }
 .acc-confirm-cancel, .acc-confirm-cancel:hover { background: var(--accent) !important; border-color: var(--accent) !important; color: var(--accent-ink) !important; }
 @keyframes acc-pop { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: none; } }
 .acc-confirm-actions .btn { white-space: nowrap; }
+
+/* تقويم تاريخ الميلاد (بدل حقل المتصفّح) */
+.bp { position: relative; }
+.bp-field-row { display: flex; align-items: center; gap: 0.8rem; }
+.bp-field {
+  flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; cursor: pointer;
+  padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-2, var(--surface));
+  color: var(--ink); font: inherit; text-align: start; transition: border-color 0.2s, box-shadow 0.2s;
+}
+.bp-field:hover, .bp-field[aria-expanded="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+.bp-placeholder { color: var(--muted); }
+.bp-field svg { width: 22px; height: 22px; fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; flex: none; }
+.bp-pop {
+  margin-top: 0.5rem; width: 100%; max-width: 360px; box-sizing: border-box;
+  padding: 0.8rem; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--gold, var(--accent));
+  border-radius: 16px; box-shadow: var(--shadow); animation: fadein 0.2s ease;
+}
+.bp-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.6rem; min-height: 2.4rem; }
+.bp-head > .bp-title-btn:only-child { margin-inline: auto; }
+.bp-title { font-family: var(--font-display); font-size: 1.15rem; color: var(--accent); }
+.bp-title-btn { border: 0; background: none; padding: 0.15rem 0.45rem; border-radius: 8px; font: inherit; font-family: var(--font-display); font-size: 1.15rem; color: var(--accent); cursor: pointer; }
+.bp-title-btn:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.bp-nav { width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--ink); cursor: pointer; font-size: 1rem; }
+.bp-nav:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.bp-nav:disabled { opacity: 0.3; cursor: default; }
+.bp-grid { display: grid; gap: 0.35rem; }
+.bp-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.bp-grid-7 { grid-template-columns: repeat(7, 1fr); }
+.bp-wd { text-align: center; font-size: 0.78rem; color: var(--muted); padding-block: 0.2rem; }
+.bp-cell {
+  padding: 0.6rem 0.2rem; border-radius: 10px; border: 1px solid transparent; background: none; color: var(--ink);
+  font: inherit; font-size: 0.98rem; cursor: pointer; transition: background 0.15s, color 0.15s;
+}
+.bp-day { padding: 0.4rem 0; min-width: 0; }
+.bp-grid-7 .bp-cell { font-size: 0.92rem; }
+.bp-cell:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); }
+.bp-cell[data-now] { border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+.bp-cell[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.bp-cell:disabled { opacity: 0.25; cursor: default; }

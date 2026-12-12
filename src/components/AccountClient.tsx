@@ -6,6 +6,7 @@ import { authEnabled, callbackUrl, getSupabase, memberHref, NEXT_KEY, SOCIAL, us
 import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, uploadAvatar, type Profile } from "@/lib/account";
 import { MEMBER_TITLE } from "@/lib/members-day";
 import { initialOf } from "./AccountButton";
+import { BirthPicker } from "./BirthPicker";
 import { isOwnerId } from "@/lib/owners";
 
 export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string }
@@ -439,7 +440,6 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
 
   const dirty = draft.display_name !== profile.display_name || draft.bio !== profile.bio
     || (draft.birthdate ?? "") !== (profile.birthdate ?? "") || !!draft.hide_birthdate !== !!profile.hide_birthdate;
-  const today = new Date().toISOString().slice(0, 10);
 
   return (
     <div className="acc-dash">
@@ -482,11 +482,10 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
               onChange={(e) => setDraft({ ...draft, bio: e.target.value })} placeholder="سطران عنك وعن قراءاتك"
             />
           </label>
-          <label className="vs-field">
+          <div className="vs-field">
             <span className="vs-label">تاريخ الميلاد <i>اختياري</i></span>
-            <input type="date" dir="ltr" min="1900-01-01" max={today} value={draft.birthdate ?? ""}
-              onChange={(e) => setDraft({ ...draft, birthdate: e.target.value || null })} />
-          </label>
+            <BirthPicker label="تاريخ الميلاد" value={draft.birthdate ?? null} onChange={(v) => setDraft({ ...draft, birthdate: v })} />
+          </div>
           <label className="acc-check">
             <input type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
             <span>أخفِ تاريخ ميلادي عن العرض</span>

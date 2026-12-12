@@ -149,14 +149,8 @@ export function magImageUrl(img: Pick<MagImage, "commons" | "src">, width?: numb
 }
 
 export function magImageCredit(img: MagImage) {
-  if (img.commons) return { text: "ويكيميديا كومنز — ملكية عامة", href: commonsPage(img.commons) };
+  if (img.commons) return { text: "ويكيميديا كومنز", href: commonsPage(img.commons) };
   return img.credit ? { text: img.credit } : null;
-}
-
-/** وقت القراءة التقريبي بالدقائق (نحو ١٨٠ كلمة عربية في الدقيقة) */
-export function readingMinutes(a: Pick<Article, "body" | "facts">) {
-  const words = (a.body + " " + (a.facts ?? []).join(" ")).split(/\s+/).filter(Boolean).length;
-  return Math.max(1, Math.round(words / 180));
 }
 
 export const issueHref = (slug: string) => `/magazine/${slug}`;

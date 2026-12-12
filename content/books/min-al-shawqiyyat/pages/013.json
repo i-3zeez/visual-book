@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 13,
+  "chapter": "قم للمعلّم (الأبيات ٢٥–٣٦)",
+  "form": "verse",
+  "text": "تجد الذين بنى «المسلة» جدهم\nلا يحسنون لإبرة تشكيلا\n\nويدللون إذا أريد قيادهم\nكالبهم تأنس إذ ترى التدليلا\n\nيتلو الرجال عليهم شهواتهم\nفالناجحون ألدهم ترتيلا\n\nالجهل لا تحيا عليه جماعة\nكيف الحياة على يدي عزريلا\n\nوالله لولا ألسن وقرائح\nدارت على فطن الشباب شمولا\n\nوتعهدت من أربعين نفوسهم\nتغزو القنوط وتغرس التأميلا\n\nعرفت مواضع جدبهم فتتابعت\nكالعين فيضا والغمام مسيلا\n\nتسدي الجميل إلى البلاد وتستحي\nمن أن تكافأ بالثناء جميلا\n\nما كان دنلوب ولا تعليمه\nعند الشدائد يغنيان فتيلا\n\nربوا على الإنصاف فتيان الحمى\nتجدوهم كهف الحقوق كهولا\n\nفهو الذي يبني الطباع قويمة\nوهو الذي يبني النفوس عدولا\n\nويقيم منطق كل أعوج منطق\nويريه رأيا في الأمور أصيلا",
+  "scene": {
+    "title": "قم للمعلّم",
+    "description": "معلّم وتلاميذه في كتّاب قديم.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasquale_de'_Rossi_-_School_Teaching%2C_a_Teacher_with_Four_Pupils_-_KMS562_-_Statens_Museum_for_Kunst.jpg?width=1280",
+    "commons": "Pasquale de' Rossi - School Teaching, a Teacher with Four Pupils - KMS562 - Statens Museum for Kunst.jpg",
+    "alt": "قم للمعلّم",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "hope"
+  ]
+}

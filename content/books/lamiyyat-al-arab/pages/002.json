@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-arab",
+  "number": 2,
+  "chapter": "لامية العرب (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "ثلاثة أصحاب فؤاد مشيع\nوأبيض إصليت وصفراء عيطل\n\nهتوف من الملس المتون يزينها\nرصائع قد نيطت إليها ومحمل\n\nإذا زل عنها السهم حنت كأنها\nمرزأة عجلى ترن وتعول\n\nولست بمهياف يعشي سوامه\nمجذعة سقبانها وهي بهل\n\nولا جبأ أكهى مرب بعرسه\nيطالعها في شأنه كيف يفعل\n\nولا خرق هيق كأن فؤاده\nيظل به المكاء يعلو ويسفل\n\nولا خالف دارية متغزل\nيروح ويغدو داهنا يتكحل\n\nولست بعل شره دون خيره\nألف إذا ما رعته اهتاج أعزل\n\nولست بمحيار الظلام إذا انتحت\nهدى الهوجل العسيف يهماء هوجل\n\nإذا الأمعز الصوان لاقى مناسمي\nتطاير منه قادح ومفلل",
+  "scene": {
+    "title": "ثلاثة أصحاب",
+    "description": "قوس وسيف على رمل الصحراء وقلب الفارس الشجاع.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Philog%C3%A8ne_Tschaggeny_-_An_Arabian_in_the_desert.jpg?width=1280",
+    "commons": "Charles-Philogène Tschaggeny - An Arabian in the desert.jpg",
+    "alt": "ثلاثة أصحاب",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

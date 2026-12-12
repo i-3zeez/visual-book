@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "wahy-al-qalam-1",
+  "title": "وحي القلم",
+  "subtitle": "الجزء الأول: اليمامتان، والعيد، والربيع، والبحر",
+  "author": "مصطفى صادق الرافعي",
+  "authorDates": "1880–1937م",
+  "language": "ar",
+  "era": "طنطا، مصر",
+  "year": 1937,
+  "category": "خواطر ومقالات",
+  "description": "آخر كتب الرافعي وأشهرها: مقالات وخواطر كتبها لمجلّة «الرسالة»، بلغة عالية وخيال واسع. في هذا الجزء قصّة «اليمامتان» ومقالات العيد والربيع والبحر.",
+  "longDescription": [
+    "جمع الرافعي في «وحي القلم» مقالاته التي نشرها في مجلّة «الرسالة» في سنواته الأخيرة، فجاء كتاباً من أجمل النثر العربي الحديث.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وقصّة «اليمامتان» عن ابنة المقوقس حين فتح المسلمون مصر، ومقالَي العيد «اجتلاء العيد» و«المعنى السياسي في العيد»، و«الربيع»، و«أيها البحر»، و«في الربيع الأزرق»."
+  ],
+  "cover": {
+    "src": "/books/wahy-al-qalam-1/cover.svg",
+    "alt": "غلاف وحي القلم",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3e5a",
+  "tags": [
+    "خواطر",
+    "مقالات",
+    "الرافعي",
+    "أدب حديث"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation",
+    "joy"
+  ],
+  "source": {
+    "name": "«وحي القلم» للرافعي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.WahyQalam/1356MustafaSadiqRafici.WahyQalam.Shamela0011755-ara1",
+    "retrieved": "2026-12-12",
+    "license": "توفي الرافعي 1937: انقضت الحماية بمعيار 50 سنة (1988) و70 سنة (2008). لم يُنقل تصدير العريان.",
+    "fidelityNote": "النص كما في المصدر بعد حذف أرقام الصفحات والحواشي الملتصقة بالكلمات. لم ننقل «تصدير» محمد سعيد العريان (ت 1964، فحقّه قائم بمعيار السبعين سنة) ولا رسالة الأستاذ الإمام، واخترنا من أوّل المجلّد الأول المقالات المذكورة بترتيبها، وتركنا «صدر الكتاب» و«عرش الورد» لجزء لاحق. والأرقام التي يفصل بها الرافعي خواطره صارت ٭ ٭ ٭."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 16,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1937,
+    "authorDeathNote": "10 مايو 1937، طنطا",
+    "firstPublicationYear": 1937,
+    "firstPublicationNote": "نُشرت المقالات في مجلّة «الرسالة» 1934–1937، وجُمعت كتاباً سنة 1937",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع. لم يُنقل تصدير العريان."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي الرافعي 1937: انقضت الحماية بمعيار 50 سنة (1988) و70 سنة (2008). لم يُنقل تصدير العريان.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.WahyQalam/1356MustafaSadiqRafici.WahyQalam.Shamela0011755-ara1",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل أكثر من سبعين سنة فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة» (2026-12-12 21:27Z) بعد عرض العناوين الستة ومصادرها."
+      }
+    ]
+  }
+}

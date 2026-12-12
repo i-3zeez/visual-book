@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "diwan-al-shafii",
+  "number": 5,
+  "chapter": "قافية الباء (٣)",
+  "form": "verse",
+  "text": "ومن يذق الدنيا فإني طعمتها\nوسيق إلينا عذبها وعذابها\n\nفلم أرها إلا غرورا وباطلا\nكما لاح في ظهر الفلاة سرابها\n\nوما هي إلا جيفة مستحيلة\nعليها كلاب همهن اجتذابها\n\nفإن تجنبتها كنت سلما لأهلها\nوإن تجتذبك نازعتك كلابها\n\nفطوبى لنفس أولعت قعر دارها\nمغلقة الأبواب مرخى حجابها",
+  "scene": {
+    "title": "ومن يذق الدنيا فإني",
+    "description": "أبيات حكمة للإمام الشافعي.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Illuminated_manuscript_of_the_Qur'an%2C_probably_from_Turkey%2C_Doris_Duke_Foundation_for_Islamic_Art_10.16.JPG?width=1280",
+    "commons": "Illuminated manuscript of the Qur'an, probably from Turkey, Doris Duke Foundation for Islamic Art 10.16.JPG",
+    "alt": "ومن يذق الدنيا فإني",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

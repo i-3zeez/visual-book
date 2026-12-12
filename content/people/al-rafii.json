@@ -78,11 +78,18 @@
       "title": "رسائل الأحزان",
       "year": 1924,
       "kind": "نثر",
-      "ref": { "type": "book", "slug": "rasail-al-ahzan" }
+      "ref": {
+        "type": "book",
+        "slug": "rasail-al-ahzan"
+      }
     },
     {
       "title": "وحي القلم",
-      "kind": "مقالات"
+      "kind": "مقالات",
+      "ref": {
+        "type": "book",
+        "slug": "wahy-al-qalam-1"
+      }
     }
   ],
   "journeys": [

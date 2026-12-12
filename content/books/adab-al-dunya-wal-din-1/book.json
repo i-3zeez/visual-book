@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "slug": "adab-al-dunya-wal-din-1",
+  "title": "أدب الدنيا والدين",
+  "subtitle": "الجزء الأول: فضل العقل وذمّ الهوى، وأدب العلم",
+  "author": "أبو الحسن الماوردي",
+  "authorDates": "364–450هـ / 974–1058م",
+  "language": "ar",
+  "era": "العصر العباسي، بغداد",
+  "year": 1040,
+  "category": "حكمة وأدب",
+  "section": "adab",
+  "description": "كتاب الماوردي في آداب المرء مع نفسه ودينه ودنياه، يجمع الآية والحديث وقول الحكيم وبيت الشاعر. في هذا الجزء: فضل العقل وذمّ الهوى، وأدب العلم والمتعلّم والعالم.",
+  "longDescription": [
+    "أبو الحسن الماوردي قاضي القضاة في بغداد، صاحب «الأحكام السلطانية»، وكتابه «أدب الدنيا والدين» من أشهر كتب الأخلاق في التراث، وكان يُدرَّس في المدارس قروناً.",
+    "يضمّ هذا الجزء مقدّمة الكتاب والبابين الأول والثاني: «فضل العقل وذمّ الهوى» و«أدب العلم» بفصوله في التعلّم وأدب المتعلّم وآداب العلماء."
+  ],
+  "cover": {
+    "src": "/books/adab-al-dunya-wal-din-1/cover.svg",
+    "alt": "غلاف أدب الدنيا والدين",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a4a2e",
+  "tags": [
+    "حكمة",
+    "أدب السلوك",
+    "العقل",
+    "العلم",
+    "الماوردي"
+  ],
+  "moods": [
+    "wisdom"
+  ],
+  "source": {
+    "name": "«أدب الدنيا والدين» للماوردي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AdabDunyaWaDin/0450AbuHasanMawardi.AdabDunyaWaDin.Shamela0000765-ara1",
+    "retrieved": "2026-12-12",
+    "license": "المؤلّف توفي 450هـ: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف أرقام الصفحات وبقايا الترميز. عناوين الأبواب والفصول من المصدر (كانت بين معقوفين). وأبقينا إحالات الآيات إلى سورها بين معقوفين كما في النسخة. هذا الجزء: المقدّمة والبابان الأول والثاني كاملين بلا حذف."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 47,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1058,
+    "authorDeathNote": "ربيع الأول 450هـ / 1058م، بغداد",
+    "firstPublicationYear": 1040,
+    "firstPublicationNote": "أُلّف في النصف الأول من القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي 450هـ: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0450AbuHasanMawardi/0450AbuHasanMawardi.AdabDunyaWaDin/0450AbuHasanMawardi.AdabDunyaWaDin.Shamela0000765-ara1",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل أكثر من سبعين سنة فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة» (2026-12-12 21:27Z) بعد عرض العناوين الستة ومصادرها."
+      }
+    ]
+  }
+}

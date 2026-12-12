@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 6,
+  "chapter": "الهمزيّة النبويّة (الأبيات ٦١–٧٢)",
+  "form": "verse",
+  "text": "جرت الفصاحة من ينابيع النهى\nمن دوحه وتفجر الإنشاء\n\nفي بحره للسابحين به على\nأدب الحياة وعلمها إرساء\n\nبك يا ابن عبد الله قامت سمحة\nبالحق من ملل الهدى غراء\n\nبنيت على التوحيد وهي حقيقة\nنادى بها سقراط والقدماء\n\nوجد الزعاف من السموم لأجلها\nكالشهد ثم تتابع الشهداء\n\nلما دعوت الناس لبى عاقل\nوأصم منك الجاهلين نداء\n\nأبوا الخروج إليك من أوهامهم\nوالناس في أوهامهم سجناء\n\nومن العقول جداول وجلامد\nومن النفوس حرائر وإماء\n\nداء الجماعة من أرسطاليس لم\nيوصف له حتى أتيت دواء\n\nفرسمت بعدك للعباد حكومة\nلا سوقة فيها ولا أمراء\n\nالله فوق الخلق فيها وحده\nوالناس تحت لوائها أكفاء\n\nوالدين يسر والخلافة بيعة\nوالأمر شورى والحقوق قضاء",
+  "scene": {
+    "title": "يا من له الأخلاق",
+    "description": "قافلة في الصحراء عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Camel_Caravan_at_Rest_by_Mariano_de_Franceschi.jpg?width=1280",
+    "commons": "Camel Caravan at Rest by Mariano de Franceschi.jpg",
+    "alt": "يا من له الأخلاق",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

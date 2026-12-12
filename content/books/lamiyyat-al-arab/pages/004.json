@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-arab",
+  "number": 4,
+  "chapter": "لامية العرب (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "مهرتة فوه كأن شدوقها\nشقوق العصي كالحات وبسل\n\nفضج وضجت بالبراح كأنها\nوإياه نوح فوق علياء ثكل\n\nوأغضى وأغضت واتسى واتست به\nمراميل عزاها وعزته مرمل\n\nشكا وشكت ثم ارعوى بعد وارعوت\nوللصبر إن لم ينفع الشكو أجمل\n\nوفاء وفاءت بادرات وكلها\nعلى نكظ مما يكاتم مجمل\n\nوتشرب أسآري القطا الكدر بعدما\nسرت قربا أحناؤها تتصلصل\n\nهممت وهمت وابتدرنا وأسدلت\nوشمر مني فارط متمهل\n\nفوليت عنها وهي تكبو لعقره\nيباشره منها ذقون وحوصل\n\nكأن وغاها حجرتيه وحوله\nأضاميم من سفر القبائل نزل\n\nتوافين من شتى إليه فضمها\nكما ضم أذواد الأصاريم منهل",
+  "scene": {
+    "title": "الذئاب والقطا",
+    "description": "قطا يسرب إلى ماء في الفجر في واد صخري.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chestnut-bellied_sandgrouse_(Pterocles_exustus)%2C_Kenya.jpg?width=1280",
+    "commons": "Chestnut-bellied sandgrouse (Pterocles exustus), Kenya.jpg",
+    "alt": "الذئاب والقطا",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

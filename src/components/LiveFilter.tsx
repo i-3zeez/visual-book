@@ -4,7 +4,7 @@ import "@/app/search.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { KIND_LABELS, normalize, normalizeWithMap, search, type PreparedEntry, type SearchHit } from "@/lib/search";
+import { KIND_LABELS, matchesQuery, normalize, normalizeWithMap, search, type PreparedEntry, type SearchHit } from "@/lib/search";
 import { loadSearchIndex } from "@/lib/search-load";
 import { Flag } from "./Flag";
 import { Highlight } from "./SiteSearch";
@@ -73,7 +73,7 @@ export function LiveFilter({ placeholder = "ابحث في هذا القسم…",
       for (const el of items) {
         if (!el.dataset.filterText) el.dataset.filterText = normalize(el.textContent ?? "");
         const hay = el.dataset.filterText;
-        const ok = !tokens.length || tokens.every((t) => hay.includes(t));
+        const ok = !tokens.length || matchesQuery(hay, tokens);
         if (ok !== !el.hasAttribute("data-filtered-out")) el.toggleAttribute("data-filtered-out", !ok);
         if (ok) {
           shown++;

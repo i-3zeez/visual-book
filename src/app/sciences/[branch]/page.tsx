@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
+import { SectionFilter } from "@/components/SectionFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getPeopleMap } from "@/lib/people";
@@ -87,6 +88,7 @@ export default async function BranchPage({ params }: Props) {
             <section key={k.id} id={k.id} className="sc-kind">
               <h3 className="sc-kind-title">{k.name}</h3>
               <p className="sc-kind-desc">{k.desc}</p>
+              {k.id === "diseases" && <SectionFilter section={k.id} placeholder="ابحث عن مرض…" />}
               <div className="sc-grid">
                 {list.map((e) => (
                   <Link key={e.slug} href={scienceHref(e)} className="sc-card">

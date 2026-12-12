@@ -3,8 +3,8 @@
 import { useMemo, useState } from "react";
 import { FIELD_LABELS, type PersonField } from "@/lib/people-types";
 import { PersonCard, type PersonCardData } from "./PersonCard";
+import { matchesQuery, normalize } from "@/lib/search";
 
-const strip = (s: string) => s.replace(/[ً-ْـ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").toLowerCase();
 
 /** قائمة الأعلام مع تصفية بالمجال وبحث بالاسم وترتيب زمني أو أبجدي */
 export function PeopleBrowser({ people, fields }: { people: PersonCardData[]; fields: PersonField[] }) {
@@ -12,10 +12,10 @@ export function PeopleBrowser({ people, fields }: { people: PersonCardData[]; fi
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<"time" | "abc">("time");
   const list = useMemo(() => {
-    const nq = strip(q.trim());
+    const nq = q.trim();
     const out = people.filter((p) =>
       (field === "all" || p.fields.includes(field)) &&
-      (!nq || strip(`${p.name} ${p.epithet ?? ""} ${p.roles.join(" ")} ${p.era ?? ""}`).includes(nq)),
+      (!nq || matchesQuery(normalize(`${p.name} ${p.epithet ?? ""} ${p.roles.join(" ")} ${p.era ?? ""}`), normalize(nq).split(" ").filter(Boolean))),
     );
     return sort === "abc" ? [...out].sort((a, b) => a.name.localeCompare(b.name, "ar")) : out;
   }, [people, field, q, sort]);

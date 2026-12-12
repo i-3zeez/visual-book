@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/war-and-peace-9/images/002.svg",
-    "alt": "قاعة بيت نبيل مضاءة بشمعة واحدة وثريّا مغطّاة.",
-    "status": "placeholder",
-    "prompt": "A noble Moscow house hall lit by a single candle, a covered chandelier",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dominique_Hagen_-_An_Interior_in_Moscow_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Dominique Hagen - An Interior in Moscow - Google Art Project.jpg",
+    "alt": "البيت كما هو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

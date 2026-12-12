@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/al-mustajad-1/images/003.svg",
-    "alt": "دار قديمة في سوق المدينة عند الليل.",
-    "status": "placeholder",
-    "prompt": "An old house in a market street at night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopold_Carl_M%C3%BCller_-_Oriental_Street.jpg?width=1280",
+    "commons": "Leopold Carl Müller - Oriental Street.jpg",
+    "alt": "دار في السوق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

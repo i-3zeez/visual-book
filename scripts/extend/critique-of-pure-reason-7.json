@@ -1,0 +1,93 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "مَلَكة الحكم",
+        "kind": "court",
+        "mood": "تأمّل",
+        "description": "قاضٍ يتأمّل أوراق قضيّة في قاعة محكمة قديمة.",
+        "prompt": "An old courtroom, a judge contemplating case papers, 18th century",
+        "moods": [
+          "wisdom"
+        ]
+      },
+      {
+        "title": "عربة المشي",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "عربة أطفال خشبية قديمة للتعلّم على المشي في غرفة هادئة.",
+        "prompt": "An antique wooden baby walker in a quiet room",
+        "moods": [
+          "innocence"
+        ],
+        "anchor": "وهذه هي الفائدة الوحيدة الكبرى للأمثلة"
+      }
+    ],
+    "1": [
+      {
+        "title": "الحدّ الثالث",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "صحن خزفيّ وفرجار ودائرة مرسومة على ورقة.",
+        "prompt": "A porcelain plate beside a compass and a drawn circle on paper",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "خمس نقاط",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "خمس نقاط من الحبر على ورقة بيضاء.",
+        "prompt": "Five ink dots in a row on a white sheet",
+        "moods": [
+          "contemplation"
+        ]
+      },
+      {
+        "title": "مفهوم الكلب",
+        "kind": "garden",
+        "mood": "تأمّل",
+        "description": "كلب مرسوم بخطوط قليلة على ورقة تحت شجرة.",
+        "prompt": "A dog sketched in a few lines on paper under a tree",
+        "moods": [
+          "wonder"
+        ],
+        "anchor": "فمفهوم الكلب يعني قاعدة"
+      }
+    ],
+    "3": [
+      {
+        "title": "مخطَّطات المقولات",
+        "kind": "night",
+        "mood": "تأمّل",
+        "description": "ساعة رملية على مكتب في ضوء شمعة.",
+        "prompt": "An hourglass on a desk in candlelight",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "المقولات بلا مخطَّطات",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مخطوطة مفتوحة ونظّارة على مكتب كونيغسبرغ.",
+        "prompt": "An open manuscript and spectacles on a Königsberg desk",
+        "moods": [
+          "wisdom"
+        ]
+      }
+    ]
+  }
+}

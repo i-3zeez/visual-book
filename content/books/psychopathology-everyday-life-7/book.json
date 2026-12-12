@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "psychopathology-everyday-life-7",
+  "title": "علم النفس المرضي للحياة اليومية",
+  "subtitle": "الجزء السابع: الأفعال العَرَضية والأخطاء",
+  "author": "سيغموند فرويد",
+  "authorDates": "1856–1939م",
+  "language": "ar",
+  "era": "فيينا، 1901–1904",
+  "year": 1901,
+  "category": "علم النفس",
+  "description": "الجزء السابع من كتاب فرويد: الفصل الثامن «الأفعال العَرَضية وأفعال الأعراض» والفصل التاسع «الأخطاء». لماذا مزّقت سيّدة ورقة المئة غولدن؟ وماذا قال معطف ملقى على كرسيّ؟ ولماذا أخطأ فرويد في اسم والد هانيبال؟ بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "هذا الجزء هو الفصلان الثامن والتاسع من طبعة 1904.",
+    "في الثامن الأفعال الصغيرة التي نأتيها «بلا قصد»: العبث بالنقود والثياب، وورقة المئة غولدن، والمعطف على الكرسيّ، وخاتمته في أنّ كلّ إنسان يحلّل من حوله أكثر ممّا يعرف نفسه. وفي التاسع أخطاء الذاكرة التي وقعت في كتابه «تفسير الأحلام» وما وراءها."
+  ],
+  "cover": {
+    "src": "/books/psychopathology-everyday-life-7/cover.svg",
+    "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء السابع",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a1a",
+  "tags": [
+    "علم النفس",
+    "أدب ألماني",
+    "فرويد",
+    "ترجمة مَرقوم",
+    "الذاكرة"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
+    "url": "https://www.gutenberg.org/ebooks/24429",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الفصلين الثامن («الأفعال العَرَضية وأفعال الأعراض») والتاسع («الأخطاء») من طبعة 1904. وحُذف كاملاً: المثال (أ) من الفصل الثامن، وهو قصّة الشابّة التي جرحت إصبعها يوم زفافها وتفسيره بأمور الزوجية؛ ومثال الصبيّ الذي كان يعجن لبّ الخبز وما صنعه منه وقصّة تاركوينيوس، لأنّ تفسيرهما جنسيّ؛ فصارت عبارة «بمثالين» «بمثال». وخُفّف: «كلّ أثر للتعرّي» صار «كلّ أثر لإهمال في الهندام»، و«زيوس خصى أباه» صار «نكّل بأبيه»، وفي مثال ورقة المئة غولدن حُذفت عبارة «وإلى طفل» بين قوسين. وأُضيفت عناوين فرعية للتقسيم.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-7/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 9,
+  "artDirection": {
+    "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: مائدة نُزُل صيفيّ، وواجهات محلّات في فيينا القديمة، ومكتب مزدحم بالكتب، وشوارع باريس ليلاً. بنّي داكن وكريمي وذهبي.",
+    "promptPrefix": "early 20th-century sepia illustration, a Vienna street with a red mailbox, a doctor's desk with letters and proof sheets, a small shop, dark brown, cream and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1939,
+    "authorDeathNote": "23 سبتمبر 1939، لندن",
+    "firstPublicationYear": 1901,
+    "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل السابع",
+        "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع حذف وتخفيف مذكورين في fidelityNote. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد السبعة» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "section": "philosophy",
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ]
+}

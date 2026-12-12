@@ -1,11 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { hasStoredSession, useSession } from "@/lib/auth";
 import { addHighlight, deleteProgress, listHighlights, removeHighlights, type Highlight } from "@/lib/account";
 import { clearProgress, MARK_COLORS, saveProgress, useProgress, type MarkColor } from "@/lib/preferences";
-import { QuoteIcon, StickyIcon } from "./Icons";
+import { QuoteIcon, UndoIcon } from "./Icons";
 
 /**
  * أدوات العضو في القارئ: فاصل القراءة (Sticky note) والاقتباس المظلَّل.
@@ -36,11 +36,30 @@ export function useMember() {
   return ready ? !!session : stored;
 }
 
+/** يُبقي العنصر المنبثق داخل حدود الشاشة (الفاصل قد يقع عند طرف السطر) */
+function useKeepInView(ref: RefObject<HTMLElement | null>, active: unknown) {
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    el.style.removeProperty("--rt-shift");
+    const r = el.getBoundingClientRect();
+    const pad = 8;
+    let shift = 0;
+    if (r.left < pad) shift = pad - r.left;
+    else if (r.right > window.innerWidth - pad) shift = window.innerWidth - pad - r.right;
+    if (shift) el.style.setProperty("--rt-shift", `${shift}px`);
+  }, [ref, active]);
+}
+
 /** زر للأعضاء فقط: للزائر يهتزّ ويُظهر رسالة صغيرة فوقه */
-function GateButton({ member, onMember, className, children, label, pressed, expanded }: {
+function GateButton({ member, onMember, className, children, label, pressed, expanded, inline }: {
   member: boolean; onMember: () => void; className: string; children: React.ReactNode; label: string; pressed?: boolean; expanded?: boolean;
+  /** الزر داخل نص الصفحة، فتُرسم الرسالة بـCSS ولا تدخل في النص */
+  inline?: boolean;
 }) {
   const [nudge, setNudge] = useState(0);
+  const msgRef = useRef<HTMLSpanElement>(null);
+  useKeepInView(msgRef, nudge);
   const timer = useRef<number>(0);
   useEffect(() => () => clearTimeout(timer.current), []);
   const onClick = () => {
@@ -57,21 +76,23 @@ function GateButton({ member, onMember, className, children, label, pressed, exp
       >
         {children}
       </button>
-      {nudge > 0 && <span className="rt-login-msg" role="status">{LOGIN_MSG}</span>}
+      {nudge > 0 && (inline
+        ? <span className="rt-login-msg" role="status" aria-label={LOGIN_MSG} data-label={LOGIN_MSG} ref={msgRef} />
+        : <span className="rt-login-msg" role="status">{LOGIN_MSG}</span>)}
     </span>
   );
 }
 
 function Swatches({ value, onPick, label }: { value: MarkColor | null; onPick: (c: MarkColor) => void; label: string }) {
   return (
-    <div className="rt-swatches" role="radiogroup" aria-label={label}>
+    <span className="rt-swatches" role="radiogroup" aria-label={label}>
       {MARK_COLORS.map((c) => (
         <button
           key={c.id} type="button" role="radio" aria-checked={value === c.id} title={c.label} aria-label={c.label}
           className={`rt-swatch hl-${c.id}`} onClick={() => onPick(c.id)}
         />
       ))}
-    </div>
+    </span>
   );
 }
 
@@ -80,17 +101,24 @@ export function BookmarkFlag({ slug, pageId }: { slug: string; pageId: string })
   const member = useMember();
   const progress = useProgress(slug);
   if (!member || !progress || progress.pageId !== pageId || !progress.color) return null;
-  return <div className={`rt-flag hl-${progress.color}`} aria-label="فاصلك هنا"><span>فاصلك هنا</span></div>;
+  return <div className={`rt-flag hl-${progress.color}`} aria-label="فاصل"><span>فاصل</span></div>;
 }
 
-/** زرّا الفاصل والاقتباس أسفل الصفحة */
-export function ReaderTools({ slug, pageId, quoting, onQuote }: { slug: string; pageId: string; quoting: boolean; onQuote: () => void }) {
+/**
+ * الفاصل: ورقة لاصقة صغيرة في نهاية آخر سطر من نص الصفحة.
+ * كلمة «فاصل» مرسومة بـCSS (لا نص في الصفحة) كي لا تدخل في مواضع الاقتباس ولا في النسخ.
+ */
+export function BookmarkTag({ slug, pageId }: { slug: string; pageId: string }) {
   const member = useMember();
   const progress = useProgress(slug);
   const here = member && progress?.pageId === pageId && !!progress.color;
   const [open, setOpen] = useState(false);
   const [note, setNote] = useState<string | null>(null);
-  const boxRef = useRef<HTMLDivElement>(null);
+  const boxRef = useRef<HTMLSpanElement>(null);
+  const popRef = useRef<HTMLSpanElement>(null);
+  const noteRef = useRef<HTMLSpanElement>(null);
+  useKeepInView(popRef, open);
+  useKeepInView(noteRef, note);
 
   useEffect(() => {
     if (!open) return;
@@ -111,7 +139,7 @@ export function ReaderTools({ slug, pageId, quoting, onQuote }: { slug: string; 
     rememberColor(c);
     saveProgress(slug, pageId, 0, c);
     setOpen(false);
-    setNote("وُضع فاصلك هنا، وستعود إليه متى شئت");
+    setNote("وُضع الفاصل هنا، وستعود إليه متى شئت");
   };
   const remove = () => {
     clearProgress(slug);
@@ -121,28 +149,37 @@ export function ReaderTools({ slug, pageId, quoting, onQuote }: { slug: string; 
   };
 
   return (
-    <div className="rt-row" ref={boxRef}>
-      <div className="rt-item">
-        <GateButton
-          member={member} onMember={() => setOpen((o) => !o)} expanded={member ? open : undefined}
-          className={`btn rt-btn${here ? ` rt-on hl-${progress!.color}` : ""}`} label={here ? "فاصلك على هذه الصفحة" : "ضع فاصلاً على هذه الصفحة"}
-        >
-          <StickyIcon /> {here ? "فاصلك هنا" : "ضع الفاصل"}
-        </GateButton>
-        {open && (
-          <div className="rt-pop">
-            <span className="rt-pop-title">{here ? "غيّر لون الفاصل" : "اختر لون الفاصل"}</span>
-            <Swatches value={here ? progress!.color ?? null : null} onPick={place} label="لون الفاصل" />
-            {here && <button type="button" className="rt-link" onClick={remove}>أزِل الفاصل</button>}
-          </div>
-        )}
-      </div>
+    <span className="rt-tag-wrap" ref={boxRef} data-nosel="">
+      <GateButton
+        member={member} onMember={() => setOpen((o) => !o)} expanded={member ? open : undefined}
+        className={`rt-tag hl-${here ? progress!.color : "yellow"}${here ? " rt-on" : ""}`}
+        label={here ? "فاصل: فاصلك على هذه الصفحة" : "فاصل: ضع فاصلاً على هذه الصفحة"}
+        inline
+      >
+        <span className="rt-tag-label" data-label="فاصل" aria-hidden />
+      </GateButton>
+      {open && (
+        <span className="rt-pop rt-pop-tag" ref={popRef}>
+          <span className="rt-pop-title" data-label={here ? "غيّر لون الفاصل" : "اختر لون الفاصل"} />
+          <Swatches value={here ? progress!.color ?? null : null} onPick={place} label="لون الفاصل" />
+          {here && <button type="button" className="rt-link" onClick={remove} aria-label="أزِل الفاصل" data-label="أزِل الفاصل" />}
+        </span>
+      )}
+      {note && <span className="rt-tag-note" role="status" aria-label={note} data-label={note} ref={noteRef} />}
+    </span>
+  );
+}
+
+/** زر الاقتباس أسفل الصفحة */
+export function ReaderTools({ quoting, onQuote }: { quoting: boolean; onQuote: () => void }) {
+  const member = useMember();
+  return (
+    <div className="rt-row">
       <div className="rt-item">
         <GateButton member={member} onMember={onQuote} pressed={member ? quoting : undefined} className="btn rt-btn" label="اقتباس">
           <QuoteIcon /> اقتباس
         </GateButton>
       </div>
-      {note && <p className="rt-note" role="status">{note}</p>}
     </div>
   );
 }
@@ -195,6 +232,42 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
   const [note, setNote] = useState<string | null>(null);
   const itemsRef = useRef(items);
   itemsRef.current = items;
+  // سجلّ التراجع لهذه الصفحة: كل خطوة = ما أُضيف (إن وُجد) وما أُزيل بسببها
+  const historyRef = useRef<{ added: Highlight | null; removed: Highlight[] }[]>([]);
+  const [canUndo, setCanUndo] = useState(false);
+  const undoing = useRef(false);
+  useEffect(() => { historyRef.current = []; setCanUndo(false); }, [slug, pageId, member]);
+
+  /** التراجع عن آخر خطوة: يُحذف الاقتباس الأخير من الحساب، ويعود ما أُزيل أو دُمج بسببه */
+  const undo = useCallback(async () => {
+    if (undoing.current) return;
+    const step = historyRef.current.pop();
+    setCanUndo(historyRef.current.length > 0);
+    if (!step) { setNote("لا شيء للتراجع عنه"); return; }
+    undoing.current = true;
+    const prev = itemsRef.current;
+    setItems(prev.filter((h) => h.id !== step.added?.id).concat(step.removed));
+    try {
+      if (step.added) await removeHighlights([step.added.id]);
+      const back = await Promise.all(step.removed.map(({ id: _id, created_at: _c, ...rest }) => addHighlight(rest)));
+      const oldIds = new Set(step.removed.map((h) => h.id));
+      setItems((xs) => xs.filter((h) => !oldIds.has(h.id)).concat(back));
+      // مُعرّفات ما أُعيد تغيّرت: حدّث بها الخطوات الأقدم
+      const map = new Map(step.removed.map((h, i) => [h.id, back[i]]));
+      for (const st of historyRef.current) {
+        if (st.added && map.has(st.added.id)) st.added = map.get(st.added.id)!;
+        st.removed = st.removed.map((h) => map.get(h.id) ?? h);
+      }
+      setNote("تمّ التراجع");
+    } catch {
+      setItems(prev);
+      historyRef.current.push(step);
+      setCanUndo(true);
+      setNote("تعذّر التراجع الآن");
+    } finally {
+      undoing.current = false;
+    }
+  }, []);
 
   useEffect(() => { setColor(lastColor()); }, []);
 
@@ -231,7 +304,9 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
       const hit = current.find((h) => start >= h.start_at && start <= h.end_at);
       if (!hit) return;
       setItems(current.filter((h) => h.id !== hit.id));
-      removeHighlights([hit.id]).then(() => setNote("أُزيل الاقتباس")).catch(() => { setItems(itemsRef.current.concat(hit)); setNote("تعذّر الحفظ الآن"); });
+      removeHighlights([hit.id])
+        .then(() => { historyRef.current.push({ added: null, removed: [hit] }); setCanUndo(true); setNote("أُزيل الاقتباس"); })
+        .catch(() => { setItems(itemsRef.current.concat(hit)); setNote("تعذّر الحفظ الآن"); });
       return;
     }
 
@@ -249,6 +324,8 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
       await removeHighlights(over.map((h) => h.id).filter((id) => !id.startsWith("tmp-")));
       const saved = await addHighlight({ book: slug, page_id: pageId, start_at: s, end_at: e, color, quote });
       setItems((xs) => xs.map((h) => (h.id === temp.id ? saved : h)));
+      historyRef.current.push({ added: saved, removed: over.filter((h) => !h.id.startsWith("tmp-")) });
+      setCanUndo(true);
       setNote("حُفظ الاقتباس في حسابك");
     } catch {
       setItems((xs) => xs.filter((h) => h.id !== temp.id));
@@ -276,6 +353,7 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
       }, 900);
     };
     const onClick = (e: MouseEvent) => {
+      if ((e.target as Element)?.closest?.("[data-nosel]")) return;
       const sel = window.getSelection();
       if (sel?.isCollapsed && (e.target as Node) && root.contains(e.target as Node)) take();
     };
@@ -298,10 +376,17 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
   // Esc يُنهي وضع الاقتباس
   useEffect(() => {
     if (!quoting) return;
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") onDone(); };
+    const esc = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onDone();
+      // Ctrl+Z (أو ⌘Z في الماك): تراجع عن آخر اقتباس
+      else if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && (e.code === "KeyZ" || e.key.toLowerCase() === "z")) {
+        e.preventDefault();
+        undo();
+      }
+    };
     document.addEventListener("keydown", esc);
     return () => document.removeEventListener("keydown", esc);
-  }, [quoting, onDone]);
+  }, [quoting, onDone, undo]);
 
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
@@ -313,6 +398,7 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
         <>
           <span className="rt-quote-hint">حدّد ما أعجبك من النص</span>
           <Swatches value={color} onPick={(c) => { setColor(c); rememberColor(c); }} label="لون الاقتباس" />
+          <button type="button" className="btn rt-btn" onClick={undo} disabled={!canUndo} title="تراجع (Ctrl+Z)" aria-keyshortcuts="Control+Z Meta+Z"><UndoIcon /> تراجع</button>
           <button type="button" className="btn rt-btn rt-on" onClick={onDone} aria-pressed="true"><QuoteIcon /> إنهاء</button>
         </>
       )}

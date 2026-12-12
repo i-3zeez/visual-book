@@ -2037,7 +2037,7 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   z-index: 46; background: var(--surface); border-radius: 14px;
   box-shadow: 0 0 0 clamp(0.75rem, 2vw, 1.5rem) var(--surface), 0 30px 80px -20px rgba(0, 0, 0, 0.6);
 }
-.reader.quoting .page-end, .reader.quoting .notes, .reader.quoting .rt-flag { opacity: 0.12; pointer-events: none; }
+.reader.quoting .page-end, .reader.quoting .notes, .reader.quoting .rt-flag, .reader.quoting .rt-tag-wrap { opacity: 0.12; pointer-events: none; }
 .reader.quoting .page-arrow, .reader.quoting .reader-bar { pointer-events: none; }
 .reader.quoting .quote-zone { cursor: text; }
 .reader.quoting .quote-zone ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
@@ -2050,13 +2050,44 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 }
 .rt-quote-bar-note { padding: 0.45rem 1rem; }
 .rt-quote-hint { font-size: 0.85rem; color: var(--muted); }
+.rt-quote-bar .rt-btn:disabled { opacity: 0.45; cursor: default; }
 .rt-quote-note { font-size: 0.85rem; color: var(--accent); }
 @media (max-width: 520px) {
   .rt-quote-bar { border-radius: 18px; gap: 0.5rem 0.75rem; }
   .rt-quote-hint { flex-basis: 100%; text-align: center; }
 }
-@media (prefers-reduced-motion: reduce) { .rt-shake, .rt-flag { animation: none; } }
-@media print { .rt-row, .rt-flag, .rt-quote-bar { display: none !important; } }
+
+/* الفاصل: ورقة لاصقة في نهاية آخر سطر من نص الصفحة */
+.rt-tag-wrap {
+  position: relative; display: inline-block; vertical-align: middle; margin-inline-start: 0.6em;
+  text-indent: 0; line-height: 1; user-select: none; -webkit-user-select: none; white-space: nowrap;
+}
+.rt-tag-wrap .rt-gate { vertical-align: middle; }
+.rt-tag {
+  display: inline-block; cursor: pointer; font: inherit; font-size: 0.8rem; line-height: 1.25; color: #10131c;
+  padding: 0.42em 0.85em 0.5em 1.05em; border: 0;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--hl) 40%, #fff), color-mix(in srgb, var(--hl) 55%, #fff));
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 16% 100%, 0 70%);
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.2)); transform: rotate(-3deg);
+  transition: transform 0.2s var(--ease), background 0.2s;
+}
+.rt-tag.rt-on { background: linear-gradient(160deg, color-mix(in srgb, var(--hl) 92%, #fff), var(--hl)); }
+.rt-tag:hover, .rt-tag:focus-visible { transform: rotate(-3deg) translateY(-2px); }
+.rt-tag:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.rt-tag.rt-shake { animation: rt-shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+.rt-tag-label::before, .rt-tag-wrap [data-label]::before { content: attr(data-label); }
+.rt-tag-wrap .rt-login-msg, .rt-pop-tag, .rt-tag-note { margin-left: var(--rt-shift, 0px); white-space: normal; text-align: center; }
+.rt-tag-wrap .rt-login-msg { font-size: 0.78rem; line-height: 1.6; max-width: min(80vw, 16rem); }
+.rt-tag-wrap .rt-login-msg::after { left: calc(50% - var(--rt-shift, 0px)); }
+.rt-pop-tag { line-height: 1.5; }
+.rt-pop-tag .rt-pop-title, .rt-pop-tag .rt-link { font-size: 0.82rem; }
+.rt-tag-note {
+  position: absolute; top: calc(100% + 0.45rem); left: 50%; transform: translateX(-50%); z-index: 5;
+  width: max-content; max-width: min(80vw, 16rem); font-size: 0.8rem; line-height: 1.6; color: var(--accent);
+  animation: fadein 0.2s ease;
+}
+@media (prefers-reduced-motion: reduce) { .rt-shake, .rt-flag, .rt-tag.rt-shake { animation: none; } }
+@media print { .rt-row, .rt-flag, .rt-quote-bar, .rt-tag-wrap { display: none !important; } }
 
 /* ==========================================================================
    أيقونات الترويسة (يسار): تأثير واضح عند التأشير، لكل أيقونة حركتها

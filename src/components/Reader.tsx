@@ -14,7 +14,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { SiteNav } from "./SiteNav";
 import { MusicToggle } from "./BackgroundMusic";
 import { LogoMark, LogoRays } from "./Logo";
-import { BookmarkFlag, QuoteLayer, ReaderTools, useMember } from "./ReaderTools";
+import { BookmarkFlag, BookmarkTag, QuoteLayer, ReaderTools, useMember } from "./ReaderTools";
 
 export interface ReaderProps {
   slug: string;
@@ -50,6 +50,9 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
   useEffect(() => {
     if (!member && !hasStoredSession()) saveProgress(slug, pageId, 0);
   }, [slug, pageId, member]);
+
+  // الفاصل في نهاية آخر سطر من النص
+  const bookmarkTag = useMemo(() => <BookmarkTag slug={slug} pageId={pageId} />, [slug, pageId]);
 
   // وضع الاقتباس: يُظلَّل ما حول نص الكتاب
   const textRef = useRef<HTMLDivElement>(null);
@@ -171,10 +174,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
         <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`}>
           <BookmarkFlag slug={slug} pageId={pageId} />
           {page.chapter && <div className="chapter">{page.chapter}</div>}
-          <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
+          <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} tail={bookmarkTag} /></div>
           <div className="page-end">
             <div className="ornament" aria-hidden>✦</div>
-            <ReaderTools slug={slug} pageId={pageId} quoting={quoting} onQuote={toggleQuote} />
+            <ReaderTools quoting={quoting} onQuote={toggleQuote} />
             {!nextId && <p>انتهت الصفحات المتاحة من هذه النسخة التجريبية.</p>}
             <div className="page-end-nav">
               {nextId ? <Link className="btn" href={href(nextId)}>الصفحة التالية</Link> : <Link className="btn" href={`/books/${slug}`}>العودة إلى الكتاب</Link>}

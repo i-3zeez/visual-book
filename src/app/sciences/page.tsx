@@ -31,7 +31,6 @@ export default function SciencesPage() {
         {FIELDS.map((f) => (
           <section key={f.id} id={f.id} className="sc-field">
             <h2 className="sc-part"><Link href={`/sciences/${f.id}`}>{f.name}</Link></h2>
-            <p className="sc-field-desc">{f.desc}</p>
             <BranchCards field={f} />
           </section>
         ))}

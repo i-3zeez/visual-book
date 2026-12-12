@@ -61,7 +61,7 @@ export default async function MuseumPage() {
             <section key={h.id} id={h.id} className="pp-hall">
               <div className="pp-hall-head">
                 <h2>{h.name}</h2>
-                <span>{h.desc} · {arabicNumber(list.length)}</span>
+                <span>{h.desc}</span>
                 {h.id === "scientists" && <Link href="/science" className="pp-hall-more">الخط الزمني للعلماء ومن أثّر في من ←</Link>}
                 {h.id === "musicians" && <Link href="/music" className="pp-hall-more">قاعة الموسيقى والتسجيلات ←</Link>}
               </div>

@@ -21,8 +21,10 @@ export function LogoRays() {
     const a = (((i * 360) / 32 + 5.6) * Math.PI) / 180;
     const long = i % 2 === 0;
     const r2 = long ? 140 : 95;
+    // تقريب الأرقام حتى يتطابق ما يرسمه الخادم والمتصفّح (يُستعمل داخل القارئ وهو مكوّن متصفّح)
+    const f = (n: number) => Math.round(n * 100) / 100;
     return (
-      <line key={i} x1={40 * Math.cos(a)} y1={40 * Math.sin(a)} x2={r2 * Math.cos(a)} y2={r2 * Math.sin(a)}
+      <line key={i} x1={f(40 * Math.cos(a))} y1={f(40 * Math.sin(a))} x2={f(r2 * Math.cos(a))} y2={f(r2 * Math.sin(a))}
         strokeWidth={long ? 3 : 1.8} strokeLinecap="round" opacity={0.6} />
     );
   });

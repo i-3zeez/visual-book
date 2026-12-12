@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "critique-of-pure-reason-7",
+  "title": "نقد العقل المحض",
+  "subtitle": "الجزء السابع: مَلَكة الحكم والتخطيط",
+  "author": "إيمانويل كانط",
+  "authorDates": "1724–1804م",
+  "language": "ar",
+  "era": "بروسيا، 1781–1787",
+  "year": 1781,
+  "category": "فلسفة",
+  "description": "الجزء السابع من «نقد العقل المحض»: بداية «تحليل المبادئ». ما مَلَكة الحكم، ولماذا لا تُعلَّم بل تُمرَّن؟ وكيف تنطبق مفاهيم الفهم المحضة على ما نراه؟ هنا يقدّم كانط «المخطَّط» حدّاً ثالثاً بين المقولة والظاهرة، وهو الزمان. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "هذا الجزء هو مدخل «التحليل المتعالي للمبادئ» (في مَلَكة الحكم المتعالية عموماً) والفصل الأوّل منه (في تخطيط مفاهيم الفهم المحضة)، من الطبعة الثانية 1787.",
+    "فيه أنّ الأمثلة «عربة المشي لمَلَكة الحكم»، وأنّ مفهوم الكلب قاعدة ترسم بها المخيّلة شكلاً عامّاً، وأنّ المخطَّط «فنّ خفيّ في أعماق النفس الإنسانية»، ثم مخطَّطات المقولات واحدة واحدة."
+  ],
+  "cover": {
+    "src": "/books/critique-of-pure-reason-7/cover.svg",
+    "alt": "غلاف نقد العقل المحض، الجزء السابع",
+    "overlayTitle": true
+  },
+  "accentColor": "#1f2f4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "كانط",
+    "ترجمة مَرقوم",
+    "نظرية المعرفة"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Kritik der reinen Vernunft — Immanuel Kant، النص الألماني للطبعة الثانية (1787) كما في مستودع mbykov/diglossa.data على GitHub",
+    "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة لمدخل «تحليل المبادئ» وللفصل الأوّل في «التخطيط»، بلا حذف، عن الطبعة الثانية. وتُركت حاشية كانط الوحيدة في المدخل كما في الأجزاء السابقة. والمصطلحات كما في الأجزاء السابقة: «المتعالي» لـtranszendental، و«المتنوّع» لـMannigfaltige، و«الإدراك الواعي» لـApperzeption، و«تأليفي»، و«المخيّلة» لـEinbildungskraft؛ و«مَلَكة الحكم» لـUrteilskraft، و«المخطَّط» و«التخطيط» لـSchema وSchematismus. وتُرجمت العبارة اللاتينية في آخر الفصل بين قوسين. والعناوين الفرعية من وضع المنصّة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/critique-of-pure-reason-7/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "نقوش القرن الثامن عشر: مكتبة أستاذ في كونيغسبرغ، وشمعة على أوراق، وسماء نجوم فوق المدينة، وبوصلة وكرة أرضية. أزرق ليلي وفضّي وذهبي باهت.",
+    "promptPrefix": "18th-century copperplate engraving style, a scholar's study in Koenigsberg, a candle over manuscripts, a starry sky above the old city, a compass and a globe, night blue, silver and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1804,
+    "authorDeathNote": "12 فبراير 1804، كونيغسبرغ",
+    "firstPublicationYear": 1781,
+    "firstPublicationNote": "ريغا، عند يوهان فريدريش هارتكنوخ، 1781 (الطبعة الأولى)، والطبعة الثانية المنقّحة 1787",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع mbykov/diglossa.data على GitHub (نص الطبعة الثانية)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص كانط وحده للترجمة عنه، دون حواشٍ أو تعليقات محرّرين."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (كانط ت 1804)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع mbykov/diglossa.data على GitHub: Kritik der reinen Vernunft، استنباط المقولات §§ 24–27 (نص ألماني)",
+        "url": "https://github.com/mbykov/diglossa.data/tree/HEAD/German/Kant/Kritik_der_reinen_Vernunft",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (كانط ت 1804)، والترجمة من عمل المنصة، بلا حذف. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد السبعة» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

@@ -104,7 +104,18 @@ export interface Progress {
   /** موضع الاستماع بالثواني داخل صفحة pageId */
   time: number;
   updatedAt: number;
+  /** لون فاصل القراءة (Sticky note) الذي وضعه العضو على هذه الصفحة */
+  color?: MarkColor | null;
 }
+
+/** ألوان الفسفوري المتاحة للفاصل والاقتباس */
+export type MarkColor = "blue" | "pink" | "yellow" | "green";
+export const MARK_COLORS: { id: MarkColor; label: string }[] = [
+  { id: "blue", label: "الفسفوري الأزرق" },
+  { id: "pink", label: "الفسفوري الوردي" },
+  { id: "yellow", label: "الفسفوري الأصفر" },
+  { id: "green", label: "الفسفوري الأخضر" },
+];
 
 export function getProgress(slug: string): Progress | null {
   const store = progressStore();
@@ -121,10 +132,18 @@ export function useProgress(slug: string) {
   return useSyncExternalStore(subscribe, getSnap, () => null);
 }
 
-export function saveProgress(slug: string, pageId: string, time: number) {
-  writeKey(progressKey(slug), { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() }, progressStore());
+export function saveProgress(slug: string, pageId: string, time: number, color?: MarkColor) {
+  const p: Progress = { pageId, time: Math.max(0, Math.round(time * 10) / 10), updatedAt: Date.now() };
+  if (color) p.color = color;
+  writeKey(progressKey(slug), p, progressStore());
   // للعضو المسجَّل: يُرفع الموضع إلى حسابه (انظر ReadingSync)
   try { window.dispatchEvent(new CustomEvent("vb:progress", { detail: slug })); } catch { /* خادم */ }
+}
+
+/** إزالة الموضع من الجهاز (إزالة الفاصل) */
+export function clearProgress(slug: string) {
+  try { progressStore()?.removeItem(progressKey(slug)); } catch { /* ممنوع */ }
+  emit();
 }
 
 /** كتابة موضع جاء من الحساب (أحدث من الجهاز) دون إعادة رفعه */

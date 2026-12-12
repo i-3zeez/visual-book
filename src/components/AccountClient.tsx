@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { authEnabled, callbackUrl, getSupabase, SOCIAL, useSession } from "@/lib/auth";
 import {
+  listHighlights, removeHighlights, type Highlight,
   deleteAccount, listFavorites, loadProfile, PROFILE_LIMITS, saveProfile, setFavorite, syncReading, uploadAvatar,
   type Profile,
 } from "@/lib/account";
@@ -225,6 +226,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
   const [favs, setFavs] = useState<string[] | null>(null);
   const [reading, setReading] = useState<string[] | null>(null);
   const [entries, setEntries] = useState<MyEntry[] | null>(null);
+  const [quotes, setQuotes] = useState<Highlight[] | null>(null);
   const [confirmDelete, setConfirmDelete] = useState("");
   const [deleting, setDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState<string | null>(null);
@@ -235,6 +237,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
     if (location.hash.includes("access_token")) history.replaceState(null, "", location.pathname);
     loadProfile().then((p) => { setProfile(p); setDraft(p); }).catch(() => setProfileError("تعذّر تحميل ملفّك الآن."));
     listFavorites().then(setFavs).catch(() => setFavs([]));
+    listHighlights().then(setQuotes).catch(() => setQuotes([]));
     syncReading(localProgressSlugs()).then(setReading).catch(() => setReading(localProgressSlugs()));
     getToken().then((t) => fetch("/api/me", { headers: { Authorization: `Bearer ${t}` }, cache: "no-store" }))
       .then((r) => (r.ok ? r.json() : { items: [] }))
@@ -404,6 +407,34 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
                       <span className="progress-track" aria-hidden><span style={{ width: `${pct}%` }} /></span>
                     </span>
                   </Link>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
+
+      <section className="acc-card" aria-labelledby="acc-quotes">
+        <h2 id="acc-quotes">اقتباساتي</h2>
+        {quotes === null ? <p className="acc-muted">…</p> : quotes.length === 0 ? (
+          <p className="acc-muted">لا اقتباسات بعد. اضغط «اقتباس» أسفل أيّ صفحة في القارئ ثم حدّد ما أعجبك.</p>
+        ) : (
+          <ul className="acc-quotes">
+            {quotes.map((q) => {
+              const b = bySlug.get(q.book);
+              const idx = b ? b.pageIds.indexOf(q.page_id) : -1;
+              return (
+                <li key={q.id} className={`hl-${q.color}`}>
+                  <blockquote>«{q.quote}»</blockquote>
+                  <div className="acc-quote-meta">
+                    {b ? (
+                      <Link href={`/books/${b.slug}/read/${q.page_id}`}>{b.title}{idx >= 0 ? ` — صفحة ${arabicNumber(idx + 1)}` : ""}</Link>
+                    ) : <span />}
+                    <button type="button" className="acc-link" onClick={() => {
+                      setQuotes((xs) => xs?.filter((x) => x.id !== q.id) ?? null);
+                      removeHighlights([q.id]).catch(() => setQuotes((xs) => (xs ? [q, ...xs] : xs)));
+                    }}>أزِل</button>
+                  </div>
                 </li>
               );
             })}

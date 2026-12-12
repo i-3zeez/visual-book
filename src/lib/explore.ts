@@ -26,7 +26,7 @@ export const SCIENCE_LINKS: readonly ExploreLink[] = [
   { href: "/sciences/language", name: "علوم اللغة والدلالة", description: "اللسانيّات، السيميائيَّات، علم الدلالة، البلاغة، والنحو والصرف." },
   { href: "/sciences/humanities", name: "العلوم الإنسانيّة والاجتماعيّة", description: "علم النَفس، علم الاجتماع، الأنثروبولوجيا، علم الآثار، والدراسات الثقافيّة." },
   { href: "/sciences/politics", name: "العلوم السياسيّة", description: "الجيوسياسة، العلاقات الدوليّة، الفِكر السياسي، الدراسات الاستراتيجيّة، الاقتصاد، والقانون." },
-  { href: "/sciences/natural", name: "العلوم الطبيعيّة", description: "الفَلَك، الفِيزياء، الكِيمياء، الأَحياء، والجيولوجيا." },
+  { href: "/sciences/natural", name: "العلوم الطبيعيّة", description: "الفَلَك، الطِبّ، الفيزياء، الكيمياء، الأحياء، والجيولوجيا." },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

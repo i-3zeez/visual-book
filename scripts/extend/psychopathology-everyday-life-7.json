@@ -1,0 +1,119 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "بلا قصد",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "يد تعبث بسلسلة ساعة جيب على مكتب خشبيّ.",
+        "prompt": "A hand fiddling with a pocket-watch chain on a wooden desk, Vienna 1900",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "ورقة المئة غولدن",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "ورقة نقدية نمساوية قديمة ممزّقة نصفين على مكتب.",
+        "prompt": "An old Austrian banknote torn in two halves on a writing desk",
+        "moods": [
+          "perplexity"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "العادات الصغيرة",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "قطع نقدية وقلم رصاص وعصا على طاولة صغيرة.",
+        "prompt": "Coins, a pencil and a walking stick on a small table",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "المعطف على الكرسيّ",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "مائدة فطور صغيرة عند نافذة فندق، ومعطف صوفيّ ثقيل على ظهر كرسيّ.",
+        "prompt": "A small breakfast table by a hotel window, a heavy wool coat draped over a chair",
+        "moods": [
+          "perplexity"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "اعرف نفسك",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مرآة قديمة فوق مكتب عليه أوراق مبعثرة.",
+        "prompt": "An old mirror above a desk with scattered papers",
+        "moods": [
+          "wisdom"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "title": "الأخطاء",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "كتاب مفتوح وقلم وتصحيحات بالحبر على الهامش.",
+        "prompt": "An open book with ink corrections in the margin",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "title": "ثلاثة أخطاء في كتاب",
+        "kind": "field",
+        "mood": "تأمّل",
+        "description": "قطار ليلي يقف في محطّة صغيرة تحت الفوانيس.",
+        "prompt": "A night train halted at a small station under lamps, 1900",
+        "moods": [
+          "perplexity"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "title": "وراء كلّ خطأ كبت",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "رسائل قديمة مربوطة بشريط على مكتب مظلم.",
+        "prompt": "Old letters tied with a ribbon on a dark desk",
+        "moods": [
+          "contemplation"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "title": "الخطأ والجهل",
+        "kind": "river",
+        "mood": "تأمّل",
+        "description": "وادٍ فيه نهر وكروم على السفوح.",
+        "prompt": "A river valley with vineyards on the slopes, Wachau",
+        "moods": [
+          "wisdom"
+        ]
+      }
+    ]
+  }
+}

@@ -2,16 +2,19 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { hasStoredSession } from "@/lib/auth";
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import type { Page } from "@/lib/types";
 import { FONT_SCALES, saveProgress, usePreferences } from "@/lib/preferences";
 import { arabicNumber } from "@/lib/text";
 import { PageText } from "./PageText";
 import { SettingsSheet } from "./SettingsSheet";
-import { BookIcon, ImageIcon, NextIcon, PrevIcon, SettingsIcon } from "./Icons";
+import { ImageIcon, NextIcon, PrevIcon, SettingsIcon } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
+import { SiteNav } from "./SiteNav";
 import { MusicToggle } from "./BackgroundMusic";
-import { LogoMark } from "./Logo";
+import { LogoMark, LogoRays } from "./Logo";
+import { BookmarkFlag, QuoteLayer, ReaderTools, useMember } from "./ReaderTools";
 
 export interface ReaderProps {
   slug: string;
@@ -41,10 +44,21 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
   const hasImage = !!page.image?.src && prefs.showImages;
   const href = useCallback((id: string) => `/books/${slug}/read/${id}`, [slug]);
 
-  // حفظ آخر صفحة مفتوحة (لزر «تابع القراءة»)
+  // الزائر: تُحفظ آخر صفحة مفتوحة لهذه الجلسة فقط. العضو: موضعه هو الفاصل الذي يضعه بنفسه،
+  // فإن خرج دون أن يضعه لا يُحفظ له تقدّم جديد (طلب المالك 12 ديسمبر).
+  const member = useMember();
   useEffect(() => {
-    saveProgress(slug, pageId, 0);
-  }, [slug, pageId]);
+    if (!member && !hasStoredSession()) saveProgress(slug, pageId, 0);
+  }, [slug, pageId, member]);
+
+  // وضع الاقتباس: يُظلَّل ما حول نص الكتاب
+  const textRef = useRef<HTMLDivElement>(null);
+  const [quoting, setQuoting] = useState(false);
+  const toggleQuote = useCallback(() => {
+    if (!quoting) textRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    setQuoting(!quoting);
+  }, [quoting]);
+  const endQuote = useCallback(() => setQuoting(false), []);
 
   // حجم الخط على مستوى الجذر
   useEffect(() => {
@@ -61,7 +75,7 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
   // اختصارات لوحة المفاتيح
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (settingsOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (settingsOpen || quoting || e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       if (e.key === "ArrowLeft") { e.preventDefault(); goTo(nextId); }
@@ -76,7 +90,7 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [settingsOpen, goTo, nextId, prevId, prefs.fontScale, update]);
+  }, [settingsOpen, quoting, goTo, nextId, prevId, prefs.fontScale, update]);
 
   // السحب على الشاشات اللمسية: السحب نحو اليمين = الصفحة التالية (اتجاه تقليب الكتاب العربي)
   const touch = useRef<{ x: number; y: number; t: number } | null>(null);
@@ -87,7 +101,7 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
   const onTouchEnd = (e: React.TouchEvent) => {
     const s = touch.current;
     touch.current = null;
-    if (!s) return;
+    if (!s || quoting) return;
     const p = e.changedTouches[0];
     const dx = p.clientX - s.x, dy = p.clientY - s.y;
     if (Math.abs(dx) > 80 && Math.abs(dx) > Math.abs(dy) * 1.8 && Date.now() - s.t < 600) {
@@ -109,21 +123,19 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
 
   return (
     <div
-      className="reader"
+      className={`reader${quoting ? " quoting" : ""}`}
       data-motion={prefs.motion ? "on" : "off"}
     >
       <header className="reader-bar">
         <Link href="/" className="brand reader-brand" aria-label="منصّة مَرقوم — الرئيسية">
-          <LogoMark />
+          <span className="brand-logo"><LogoRays /><LogoMark /></span>
           <span className="brand-mark">مَرقوم</span>
         </Link>
-        <Link href={`/books/${slug}`} className="icon-btn" aria-label={`العودة إلى صفحة ${bookTitle}`} title="صفحة الكتاب">
-          <BookIcon />
-        </Link>
-        <div className="title">
+        <SiteNav />
+        <Link href={`/books/${slug}`} className="title" title="صفحة الكتاب">
           <strong>{bookTitle}</strong>
           <span>صفحة {arabicNumber(index + 1)} من {arabicNumber(total)}</span>
-        </div>
+        </Link>
         <div className="tools">
           <button className="icon-btn hide-sm" aria-pressed={prefs.showImages} onClick={() => update({ showImages: !prefs.showImages })}
             aria-label={prefs.showImages ? "إخفاء اللوحات" : "إظهار اللوحات"} title="اللوحات"><ImageIcon /></button>
@@ -148,10 +160,12 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
         )}
 
         <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`}>
+          <BookmarkFlag slug={slug} pageId={pageId} />
           {page.chapter && <div className="chapter">{page.chapter}</div>}
-          <PageText text={page.text} activeIndex={-1} />
+          <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
           <div className="page-end">
             <div className="ornament" aria-hidden>✦</div>
+            <ReaderTools slug={slug} pageId={pageId} quoting={quoting} onQuote={toggleQuote} />
             {!nextId && <p>انتهت الصفحات المتاحة من هذه النسخة التجريبية.</p>}
             <div className="page-end-nav">
               {nextId ? <Link className="btn" href={href(nextId)}>الصفحة التالية</Link> : <Link className="btn" href={`/books/${slug}`}>العودة إلى الكتاب</Link>}
@@ -180,6 +194,7 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
         <button className="page-arrow page-arrow-next" onClick={() => goTo(nextId)} aria-label="الصفحة التالية" title="الصفحة التالية"><NextIcon /></button>
       )}
 
+      <QuoteLayer slug={slug} pageId={pageId} textRef={textRef} quoting={quoting} onDone={endQuote} />
       {settingsOpen && <SettingsSheet prefs={prefs} update={update} onClose={() => setSettingsOpen(false)} />}
 
     </div>

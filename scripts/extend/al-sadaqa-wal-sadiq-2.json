@@ -1,0 +1,145 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "رسائل الإخوان",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "رسالة مطويّة وقلم قصب ومحبرة على مكتب عباسيّ.",
+        "prompt": "A folded letter, a reed pen and an inkwell on an Abbasid desk",
+        "moods": [
+          "friendship"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "صديقان كثير",
+        "kind": "court",
+        "mood": "تأمّل",
+        "description": "مجلس بغداديّ يتحادث فيه رجلان وقوران.",
+        "prompt": "Two dignified men conversing in a Baghdad majlis",
+        "moods": [
+          "friendship"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "الوشاة",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "رجلان يتهامسان في زقاق بغداديّ ضيّق.",
+        "prompt": "Two men whispering in a narrow Baghdad alley",
+        "moods": [
+          "anxiety"
+        ]
+      },
+      {
+        "title": "ابن الزيّات والصوليّ",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "رسائل مختومة على مكتب ديوان عباسيّ.",
+        "prompt": "Sealed letters on an Abbasid chancery desk",
+        "moods": [
+          "loss"
+        ],
+        "anchor": "كتب محمد بن عبد الملك بن محمد الزيات"
+      }
+    ],
+    "3": [
+      {
+        "title": "المأمون وصديقه",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "شيخ خراسانيّ يدخل على خليفة في قصر بغداديّ.",
+        "prompt": "An old Khurasani man entering a caliph's palace in Baghdad",
+        "moods": [
+          "friendship",
+          "wisdom"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "الصداقة والعلاقة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "شيخان يتحاوران في مجلس علم بين الكتب.",
+        "prompt": "Two elders in dialogue in a scholarly gathering among books",
+        "moods": [
+          "wisdom"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "title": "بين الصديق والعاشق",
+        "kind": "garden",
+        "mood": "تأمّل",
+        "description": "بستان بغداديّ على دجلة عند الأصيل.",
+        "prompt": "A Baghdad garden on the Tigris at dusk",
+        "moods": [
+          "friendship"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "title": "زر غبّاً تزدد حبّاً",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "باب بيت بغداديّ قديم يُطرق عند الضحى.",
+        "prompt": "The door of an old Baghdad house knocked upon in late morning",
+        "moods": [
+          "friendship"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "title": "صديقي العقل",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "حكيم إغريقيّ عجوز يجلس في ظلّ رواق.",
+        "prompt": "An old Greek sage sitting in the shade of a portico",
+        "moods": [
+          "wisdom"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "title": "حنين الأعرابي",
+        "kind": "desert",
+        "mood": "تأمّل",
+        "description": "أعرابيّ على راحلته في البادية يتّجه نحو حيّه.",
+        "prompt": "A Bedouin on his camel in the desert heading back to his tribe",
+        "moods": [
+          "nostalgia",
+          "friendship"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "title": "عتاب الكرام",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "قلم قصب ورسالة عتاب على مكتب في ضوء سراج.",
+        "prompt": "A reed pen and a letter of reproach on a desk by lamplight",
+        "moods": [
+          "friendship",
+          "loyalty"
+        ]
+      }
+    ]
+  }
+}

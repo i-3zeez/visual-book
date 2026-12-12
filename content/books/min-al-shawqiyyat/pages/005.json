@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 5,
+  "chapter": "الهمزيّة النبويّة (الأبيات ٤٩–٦٠)",
+  "form": "verse",
+  "text": "صدر البيان له إذا التقت اللغى\nوتقدم البلغاء والفصحاء\n\nنسخت به التوراة وهي وضيئة\nوتخلف الإنجيل وهو ذكاء\n\nلما تمشى في «الحجاز» حكيمه\nفضت «عكاظ» به وقام حراء\n\nأزرى بمنطق أهله وبيانهم\nوحي يقصر دونه البلغاء\n\nحسدوا فقالوا شاعر أو ساحر\nومن الحسود يكون الاستهزاء\n\nقد نال ب «الهادي» الكريم وب «الهدى»\nما لم تنل من سؤدد سيناء\n\nأمسى كأنك من جلالك أمة\nوكأنه من أنسه بيداء\n\nيوحى إليك الفوز في ظلماته\nمتتابعا تجلى به الظلماء\n\nدين يشيد آية في آية\nلبناته السورات والأضواء\n\nالحق فيه هو الأساس وكيف لا\nوالله جل جلاله البناء\n\nأما حديثك في العقول فمشرع\nوالعلم والحكم الغوالي الماء\n\nهو صبغة الفرقان نفحة قدسه\nوالسين من سوراته والراء",
+  "scene": {
+    "title": "وُلد الهدى",
+    "description": "فجر يطلع على مكّة وجبالها.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Khudayri_street%2C_Cairo_Alberto_Pasini.jpg?width=1280",
+    "commons": "Al-Khudayri street, Cairo Alberto Pasini.jpg",
+    "alt": "وُلد الهدى",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "serenity"
+  ]
+}

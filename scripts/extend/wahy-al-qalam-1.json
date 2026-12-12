@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "قلم ودواة على مكتب قديم.",
+    "prompt": "A pen and inkwell on an old desk",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "اليمامتان",
+    "kind": "palace",
+    "mood": "",
+    "description": "قصر قديم في مصر وفتاتان تطلّان من شرفته.",
+    "prompt": "An old palace in Egypt with two young women at a balcony",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "اجتلاء العيد",
+    "kind": "city",
+    "mood": "",
+    "description": "أطفال بثياب العيد في حارة قديمة.",
+    "prompt": "Children in festive clothes in an old Cairo alley",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "المعنى السياسي في العيد",
+    "kind": "city",
+    "mood": "",
+    "description": "جموع المصلّين في ساحة مدينة صباح العيد.",
+    "prompt": "Crowds gathering in a city square on a festive morning",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الربيع",
+    "kind": "garden",
+    "mood": "",
+    "description": "حديقة مزهرة في الربيع.",
+    "prompt": "A garden in full spring bloom",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أيها البحر",
+    "kind": "sea",
+    "mood": "",
+    "description": "شاطئ البحر المتوسّط في الإسكندرية.",
+    "prompt": "The Mediterranean shore at Alexandria",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "في الربيع الأزرق",
+    "kind": "shore",
+    "mood": "",
+    "description": "شاطئ صيفي وناس يتنزّهون.",
+    "prompt": "A summer beach with strollers",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

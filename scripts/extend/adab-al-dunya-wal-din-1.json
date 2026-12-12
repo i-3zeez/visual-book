@@ -1,0 +1,96 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "مخطوط عربي قديم مفتوح.",
+    "prompt": "An open old Arabic manuscript",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فضل العقل",
+    "kind": "study",
+    "mood": "",
+    "description": "حكيم يتأمّل في مكتبة.",
+    "prompt": "A sage contemplating in a library",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذمّ الهوى",
+    "kind": "desert",
+    "mood": "",
+    "description": "طريقان يفترقان في الصحراء.",
+    "prompt": "Two roads parting in the desert",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أدب العلم",
+    "kind": "study",
+    "mood": "",
+    "description": "حلقة علم في مسجد قديم.",
+    "prompt": "A study circle in an old mosque courtyard",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "التعلّم",
+    "kind": "study",
+    "mood": "",
+    "description": "طالب علم يقرأ كتاباً.",
+    "prompt": "A young student reading a book",
+    "moods": [
+     "wisdom",
+     "hope"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أدب المتعلّم",
+    "kind": "study",
+    "mood": "",
+    "description": "تلميذ يجلس بأدب أمام شيخه.",
+    "prompt": "A pupil sitting respectfully before his teacher",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "آداب العلماء",
+    "kind": "study",
+    "mood": "",
+    "description": "عالم شيخ بين كتبه.",
+    "prompt": "An elderly scholar among his books",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

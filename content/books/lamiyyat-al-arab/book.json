@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamiyyat-al-arab",
+  "title": "لاميّة العرب",
+  "subtitle": "قصيدة الصعلوك الفارس",
+  "author": "الشنفرى الأزدي",
+  "authorDates": "ت. نحو 70 ق.هـ / نحو 525م",
+  "language": "ar",
+  "era": "العصر الجاهلي، جبال السراة وتهامة",
+  "year": 520,
+  "category": "شعر",
+  "description": "أشهر قصائد الصعاليك: يودّع فيها الشنفرى قومه ويختار الصحراء ووحوشها أهلاً، ويصف جوعه وصبره وعزّة نفسه في ثمانية وستين بيتاً من أمتن الشعر العربي.",
+  "longDescription": [
+    "الشنفرى شاعر جاهلي من الأزد، عاش صعلوكاً عدّاءً في الجبال والفيافي، وتُروى عنه أخبار كثيرة في سرعة العدو والإغارة. وسُمّيت قصيدته «لاميّة العرب» لأنها تُعدّ لسان العربي في الأنفة والصبر وعزّة النفس.",
+    "يبدأ الشاعر بوداع قومه «أقيموا بني أمّي صدور مطيّكم»، ثم يصف أصحابه الثلاثة: قلبه وسيفه وقوسه، ويرسم صورة الذئب الجائع والقطا الوارد إلى الماء، ويختم بليلة باردة ويوم قائظ يقضيهما وحيداً على قمم الجبال."
+  ],
+  "cover": {
+    "src": "/books/lamiyyat-al-arab/cover.svg",
+    "alt": "غلاف لاميّة العرب",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a3a1e",
+  "tags": [
+    "شعر جاهلي",
+    "الصعاليك",
+    "الصبر",
+    "الصحراء"
+  ],
+  "moods": [
+    "pride",
+    "patience",
+    "solitude"
+  ],
+  "source": {
+    "name": "ديوان الشنفرى (نسخة JK) مقابَلاً بـ«شرح لامية العرب» المنسوب إلى المبرّد (نسخة ShamAY)، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.SharhLamiyya/0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+    "retrieved": "2026-12-12",
+    "license": "الشعر في الملكية العامة: الشاعر جاهلي، والشارح توفي 285هـ.",
+    "fidelityNote": "نسخة الديوان الرقمية دخلتها أشطار من قصائد أخرى واضطرب فيها ترتيب بيتين، فاعتمدنا نصّ الأبيات كما في شرح المبرّد بترتيبه، وحذفنا الأشطار الدخيلة («جلبنا الخيل…»، «زعمت قتيبة…» وأمثالهما). وأعدنا بيتي «إذا الأمعز الصوّان…» و«كأنّ وغاها…» إلى موضعيهما من الشرح. وأخذنا من نسخة الديوان ما هو أصحّ في الرواية المشهورة حيث في الشرح خطأ نسخ ظاهر: «عجلى ترنّ» بدل «ثكلى تحنّ» المدمجة، و«كظهر» و«فرعل» و«أنعل» و«متكشّف» و«مهلهلة» و«مهرّتة» و«منحوضاً» و«أحاظة» و«إنساً… الإنس». النص بلا تشكيل كما في المصدر، والعدد 68 بيتاً."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: جبال السراة، وذئاب وقطا ووعول، وفارس وحيد، رمل ذهبي وليل أزرق. بلا دم.",
+    "promptPrefix": "orientalist desert painting, Arabian mountains, a lone Bedouin warrior, wolves, sandgrouse and ibex, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 525,
+    "authorDeathNote": "نحو 70 قبل الهجرة / نحو 525م، في بلاد الأزد",
+    "firstPublicationYear": 525,
+    "firstPublicationNote": "شعر جاهلي متناقَل رواية، ودوّن في كتب الأدب والشروح منذ القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "commentator",
+        "name": "أبو العبّاس المبرّد (الشرح المنسوب إليه، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 285هـ / 898م.",
+        "deathYear": 898
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI (نسختا JK وShamAY)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر جاهلي، والشارح من القرن الثالث الهجري: ملك عام بكل المعايير.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "شرح لامية العرب المنسوب إلى المبرّد في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0285IbnYazidMubarrad/0285IbnYazidMubarrad.SharhLamiyya/0285IbnYazidMubarrad.SharhLamiyya.ShamAY0037226-ara1",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر جاهلي ملك عام. التحفّظ الوحيد على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة» (2026-12-12 21:27Z) بعد عرض العناوين الستة ومصادرها."
+      }
+    ]
+  }
+}

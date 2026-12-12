@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-arab",
+  "number": 7,
+  "chapter": "لامية العرب (الأبيات ٦١–٦٨)",
+  "form": "verse",
+  "text": "ويوم من الشعرى يذوب لوابه\nأفاعيه في رمضائه تتململ\n\nنصبت له وجهي ولا كن دونه\nولا ستر إلا الأتحمي المرعبل\n\nوضاف إذا هبت له الريح طيرت\nلبائد عن أعطافه ما ترجل\n\nبعيد بمس الدهن والفلي عهده\nله عبس عاف من الغسل محول\n\nوخرق كظهر الترس قفر قطعته\nبعاملتين ظهره ليس يعمل\n\nفألحقت أولاه بأخراه موفيا\nعلى قنة أقعي مرارا وأمثل\n\nترود الأراوي الصحم حولي كأنها\nعذارى عليهن الملاء المذيل\n\nويركدن بالآصال حولي كأنني\nمن العصم أدفى ينتحي الكيح أعقل",
+  "scene": {
+    "title": "يوم من الشعرى",
+    "description": "قمّة جبل صخري تحت شمس الهاجرة ووعول جبلية حولها.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nubian_Ibex_in_Negev.JPG?width=1280",
+    "commons": "Nubian Ibex in Negev.JPG",
+    "alt": "يوم من الشعرى",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "solitude"
+  ]
+}

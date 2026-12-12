@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 16,
+  "chapter": "رثاء عمر المختار (الأبيات ١–١٢)",
+  "form": "verse",
+  "text": "ركزوا رفاتك في الرمال لواء\nيستنهض الوادي صباح مساء\n\nيا ويحهم نصبوا منارا من دم\nتوحي إلى جيل الغد البغضاء\n\nما ضر لو جعلوا العلاقة في غد\nبين الشعوب مودة وإخاء\n\nجرح يصيح على المدى وضحية\nتتلمس الحرية الحمراء\n\nيا أيها السيف المجرد بالفلا\nيكسو السيوف على الزمان مضاء\n\nتلك الصحارى غمد كل مهند\nأبلى فأحسن في العدو بلاء\n\nوقبور موتى من شباب أمية\nوكهولهم لم يبرحوا أحياء\n\nلو لاذ بالجوزاء منهم معقل\nدخلوا على أبراجها الجوزاء\n\nفتحوا الشمال سهوله وجباله\nوتوغلوا فاستعمروا الخضراء\n\nوبنوا حضارتهم فطاول ركنها\n«دار السلام» و«جلق» الشماء\n\nخيرت فاخترت المبيت على الطوى\nلم تبن جاها أو تلم ثراء\n\nإن البطولة أن تموت من الظما\nليس البطولة أن تعب الماء",
+  "scene": {
+    "title": "عمر المختار",
+    "description": "فارس عربي شيخ في صحراء برقة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arab-Horseman-also-known-as-Horsemen-with-White-Horse-Adolphe-Joseph-Thomas-Monticelli-Oil-Painting.jpg?width=1280",
+    "commons": "Arab-Horseman-also-known-as-Horsemen-with-White-Horse-Adolphe-Joseph-Thomas-Monticelli-Oil-Painting.jpg",
+    "alt": "عمر المختار",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "loss"
+  ]
+}

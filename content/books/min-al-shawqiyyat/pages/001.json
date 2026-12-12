@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 1,
+  "chapter": "الهمزيّة النبويّة (الأبيات ١–١٢)",
+  "form": "verse",
+  "text": "ولد الهدى فالكائنات ضياء\nوفم الزمان تبسم وثناء\n\nالروح والملأ الملائك حوله\nللدين والدنيا به بشراء\n\nوالعرش يزهو والحظيرة تزدهي\nوالمنتهى والسدرة العصماء\n\nوحديقة الفرقان ضاحكة الربا\nبالترجمان شذية غناء\n\nوالوحي يقطر سلسلا من سلسل\nواللوح والقلم البديع رواء\n\nنظمت أسامي الرسل فهي صحيفة\nفي اللوح واسم محمد طغراء\n\nاسم الجلالة في بديع حروفه\nألف هنالك واسم «طه» الباء\n\nيا خير من جاء الوجود تحية\nمن مرسلين إلى الهدى بك جاءوا\n\nبيت النبيين الذي لا يلتقي\nإلا الحنائف فيه والحنفاء\n\nخير الأبوة حازهم لك «آدم»\nدون الأنام وأحرزت حواء\n\nهم أدركوا عز النبوة وانتهت\nفيها إليك العزة القعساء\n\nخلقت لبيتك وهو مخلوق لها\nإن العظائم كفؤها العظماء",
+  "scene": {
+    "title": "وُلد الهدى",
+    "description": "فجر يطلع على مكّة وجبالها.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous_Venetian_orientalist_painting%2C_The_Reception_of_the_Ambassadors_in_Damascus'%2C_1511%2C_the_Louvre.jpg?width=1280",
+    "commons": "Anonymous Venetian orientalist painting, The Reception of the Ambassadors in Damascus', 1511, the Louvre.jpg",
+    "alt": "وُلد الهدى",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "serenity"
+  ]
+}

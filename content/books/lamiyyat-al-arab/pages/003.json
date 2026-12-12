@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-arab",
+  "number": 3,
+  "chapter": "لامية العرب (الأبيات ٢١–٣٠)",
+  "form": "verse",
+  "text": "أديم مطال الجوع حتى أميته\nوأضرب عنه الذكر صفحا فأذهل\n\nوأستف ترب الأرض كيلا يرى له\nعلي من الطول امرؤ متطول\n\nولولا اجتناب الذأم لم يلف مشرب\nيعاش به إلا لدي ومأكل\n\nولكن نفسا حرة لا تقيم بي\nعلى الذأم إلا ريثما أتحول\n\nوأطوي على الخمص الحوايا كما انطوت\nخيوطة ماري تغار وتفتل\n\nوأغدو على القوت الزهيد كما غدا\nأزل تهاداه التنائف أطحل\n\nغدا طاويا يعارض الريح هافيا\nيخوت بأذناب الشعاب ويعسل\n\nفلما لواه القوت من حيث أمه\nدعا فأجابته نظائر نحل\n\nمهلهلة شيب الوجوه كأنها\nقداح بكفي ياسر تتقلقل\n\nأو الخشرم المبعوث حثحث دبره\nمحابيض أرداهن سام معسل",
+  "scene": {
+    "title": "أديم مطال الجوع",
+    "description": "ذئب أطحل نحيل يعدو في شعاب الصحراء في مهبّ الريح.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canis_aureus_(Golden_jackal)%2C_Burgers_zoo%2C_Arnhem%2C_the_Netherlands.JPG?width=1280",
+    "commons": "Canis aureus (Golden jackal), Burgers zoo, Arnhem, the Netherlands.JPG",
+    "alt": "أديم مطال الجوع",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "patience"
+  ]
+}

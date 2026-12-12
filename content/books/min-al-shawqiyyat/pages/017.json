@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 17,
+  "chapter": "رثاء عمر المختار (الأبيات ١٣–٢٤)",
+  "form": "verse",
+  "text": "أفريقيا مهد الأسود ولحدها\nضجت عليك أراجلا ونساء\n\nوالمسلمون على اختلاف ديارهم\nلا يملكون مع المصاب عزاء\n\nوالجاهلية من وراء قبورهم\nيبكون زيد الخيل والفلحاء\n\nفي ذمة الله الكريم وحفظه\nجسد ب «برقة» وسد الصحراء\n\nلم تبق منه رحى الوقائع أعظما\nتبلى ولم يبق الرماح دماء\n\nكرفات نسر أو بقية ضيغم\nباتا وراء السافيات هباء\n\nبطل البداوة لم يكن يغزو على\n«تنك» ولم يك يركب الأجواء\n\nلكن أخو خيل حمى صهواتها\nوأدار من أعرافها الهيجاء\n\nلبى قضاء الأرض أمس بمهجة\nلم تخش إلا للسماء قضاء\n\nوافاه مرفوع الجبين كأنه\nسقراط جر إلى القضاة رداء\n\nشيخ تمالك سنه لم ينفجر\nكالطفل من خوف العقاب بكاء\n\nوأخو أمور عاش في سرائها\nفتغيرت فتوقع الضراء",
+  "scene": {
+    "title": "عمر المختار",
+    "description": "فارس عربي شيخ في صحراء برقة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Boulanger_Gustave_Clarence_Rudolphe_An_Arab_Horseman.jpg?width=1280",
+    "commons": "Boulanger Gustave Clarence Rudolphe An Arab Horseman.jpg",
+    "alt": "عمر المختار",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "loss"
+  ]
+}

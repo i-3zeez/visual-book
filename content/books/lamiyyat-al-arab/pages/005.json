@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-arab",
+  "number": 5,
+  "chapter": "لامية العرب (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "فعبت غشاشا ثم مرت كأنها\nمع الصبح ركب من أحاظة مجفل\n\nوآلف وجه الأرض عند افتراشها\nبأهدأ تنبيه سناسن قحل\n\nوأعدل منحوضا كأن فصوصه\nكعاب دحاها لاعب وهي مثل\n\nفإن تبتئس بالشنفرى أم قسطل\nلما اغتبطت بالشنفرى قبل أطول\n\nطريد جنايات تياسرن لحمه\nعقيرته لأيها حم أول\n\nتنام إذا ما نام يقظى عيونها\nحثاثا إلى مكروهه تتغلغل\n\nوإلف هموم ما تزال تعوده\nعيادا كحمى الربع أو هي أثقل\n\nإذا وردت أصدرتها ثم إنها\nتثوب فتأتي من تحيت ومن عل\n\nفإما تريني كابنة الرمل ضاحيا\nعلى رقة أحفى ولا أتنعل\n\nفإني لمولى الصبر أجتاب بزه\nعلى مثل قلب السمع والحزم أنعل",
+  "scene": {
+    "title": "مولى الصبر",
+    "description": "رجل يمشي حافياً على رمل الصحراء الحار.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1922_-_Mountains_and_Desert_-_Will_Shuster_framed.jpg?width=1280",
+    "commons": "1922 - Mountains and Desert - Will Shuster framed.jpg",
+    "alt": "مولى الصبر",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "patience",
+    "pride"
+  ]
+}

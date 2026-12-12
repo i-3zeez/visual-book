@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "book": "diwan-al-shafii",
+  "number": 36,
+  "chapter": "قافية السين (١٦)",
+  "form": "verse",
+  "text": "بموقف ذلي دون عزتك العظمى\nبمخفي سر لا أحيط به علما\n\nبإطراق رأسي باعترافي بذلتي\nبمد يدي استمطر الجود والرحمى\n\nبأسمائك الحسنى التي بعض وصفها\nلعزتها يستغرق النثر والنظما\n\nبعهد قديم من ألست بربكم؟\nبمن كان مكنونا فعرف بالأسما\n\nأذقنا شراب الأنس يا من إذا سقى\nمحبا شرابا لا يضام ولا يظما",
+  "scene": {
+    "title": "بموقف ذلي دون عزتك",
+    "description": "أبيات حكمة للإمام الشافعي.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andalusian_astrolabe_420_AH.jpg?width=1280",
+    "commons": "Andalusian astrolabe 420 AH.jpg",
+    "alt": "بموقف ذلي دون عزتك",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

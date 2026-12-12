@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 4,
+  "chapter": "الهمزيّة النبويّة (الأبيات ٣٧–٤٨)",
+  "form": "verse",
+  "text": "وإذا حميت الماء لم يورد ولو\nأن القياصر والملوك ظماء\n\nوإذا أجرت فأنت بيت الله لم\nيدخل عليه المستجير عداء\n\nوإذا ملكت النفس قمت ببرها\nولو ان ما ملكت يداك الشاء\n\nوإذا بنيت فخير زوج عشرة\nوإذا ابتنيت فدونك الآباء\n\nوإذا صحبت رأى الوفاء مجسما\nفي بردك الأصحاب والخلطاء\n\nوإذا أخذت العهد أو أعطيته\nفجميع عهدك ذمة ووفاء\n\nوإذا مشيت على العدا فغضنفر\nوإذا جريت فإنك النكباء\n\nوتمد حلمك للسفيه مداريا\nحتى يضيق بعرضك السفهاء\n\nفي كل نفس من سطاك مهابة\nولكل نفس في نداك رجاء\n\nوالرأي لم ينض المهند دونه\nكالسيف لم تضرب به الآراء\n\nيا أيها الأمي حسبك رتبة\nفي العلم أن دانت بك العلماء\n\nالذكر آية ربك الكبرى التي\nفيها لباغي المعجزات غناء",
+  "scene": {
+    "title": "وُلد الهدى",
+    "description": "فجر يطلع على مكّة وجبالها.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Mosque_in_Cairo%2C_by_Henry_Ossawa_Tanner.jpg?width=1280",
+    "commons": "A Mosque in Cairo, by Henry Ossawa Tanner.jpg",
+    "alt": "وُلد الهدى",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "serenity"
+  ]
+}

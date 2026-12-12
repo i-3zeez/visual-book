@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "book": "min-al-shawqiyyat",
+  "number": 2,
+  "chapter": "الهمزيّة النبويّة (الأبيات ١٣–٢٤)",
+  "form": "verse",
+  "text": "بك بشر الله السماء فزينت\nوتضوعت مسكا بك الغبراء\n\nوبدا محياك الذي قسماته\nحق وغرته هدى وحياء\n\nوعليه من نور النبوة رونق\nومن الخليل وهديه سيماء\n\nأثنى «المسيح» عليه خلف سمائه\nوتهللت واهتزت «العذراء»\n\nيوم يتيه على الزمان صباحه\nومساؤه ب «محمد» وضاء\n\nالحق عالي الركن فيه مظفر\nفي الملك لا يعلو عليه لواء\n\nذعرت عروش الظالمين فزلزلت\nوعلت على تيجانهم أصداء\n\nوالنار خاوية الجوانب حولهم\nخمدت ذوائبها وغاض الماء\n\nوالآي تترى والخوارق جمة\n«جبريل» رواح بها غداء\n\nنعم اليتيم بدت مخايل فضله\nواليتم رزق بعضه وذكاء\n\nفي المهد يستسقى الحيا برجائه\nوبقصده تستدفع البأساء\n\nبسوى الأمانة في الصبا والصدق لم\nيعرفه أهل الصدق والأمناء",
+  "scene": {
+    "title": "وُلد الهدى",
+    "description": "فجر يطلع على مكّة وجبالها.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Frederick_Lewis_-_Study_for_'The_Courtyard_of_the_Coptic_Patriarch's_House_in_Cairo'_-_Google_Art_Project.jpg?width=1280",
+    "commons": "John Frederick Lewis - Study for 'The Courtyard of the Coptic Patriarch's House in Cairo' - Google Art Project.jpg",
+    "alt": "وُلد الهدى",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "serenity"
+  ]
+}

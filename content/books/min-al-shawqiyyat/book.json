@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-al-shawqiyyat",
+  "title": "من الشوقيّات",
+  "subtitle": "مختارات من شعر أمير الشعراء",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932م",
+  "language": "ar",
+  "era": "القاهرة، مطلع القرن العشرين",
+  "year": 1927,
+  "category": "شعر",
+  "description": "مختارات من ديوان أمير الشعراء: «الهمزيّة النبويّة» في مدح النبي ﷺ، و«قم للمعلّم وفِّه التبجيلا»، ورثاء عمر المختار، وحكايتان من حكاياته الطريفة على ألسنة الناس.",
+  "longDescription": [
+    "أحمد شوقي شاعر مصر الأكبر، بايعه الشعراء بإمارة الشعر سنة 1927، وجُمع شعره في أربعة أجزاء باسم «الشوقيّات».",
+    "اخترنا هنا قصيدته في المولد النبوي «وُلد الهدى فالكائنات ضياء»، وقصيدته في المعلّم، ورثاءه البطل الليبي عمر المختار، وحكايتين من باب «الحكايات» كتبهما للفتيان."
+  ],
+  "cover": {
+    "src": "/books/min-al-shawqiyyat/cover.svg",
+    "alt": "غلاف من الشوقيّات",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e2e5a",
+  "tags": [
+    "شعر حديث",
+    "أمير الشعراء",
+    "المديح النبوي",
+    "حكايات"
+  ],
+  "moods": [
+    "serenity",
+    "pride",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«الشوقيّات» لأحمد شوقي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Shawqiyyat/1359AhmadShawqi.Shawqiyyat.Hindawi070706142-ara1",
+    "retrieved": "2026-12-12",
+    "license": "الشعر في الملكية العامة: توفي شوقي 1932 (انقضت الخمسون سنة في 1983 والسبعون في 2003).",
+    "fidelityNote": "الأبيات كما في المصدر بعد حذف أرقام الصفحات، وفصل بيتين التصق صدرهما بعجزهما. لم ننقل حواشي النسخة ولا تواريخ القصائد. وحذفنا من «الهمزيّة النبويّة» ثلاثة عشر بيتاً مراعاةً لجمهور المنصّة: بيت «السلافة والندماء»، وبيتي إيزيس وكهّان وادي النيل، وبيتي «الاشتراكيون أنت إمامهم»، وخمسة أبيات في الإسراء فيها غلوّ («أنت الجمال بها وأنت المجتلى…» و«العرش تحتك سدّة…» وما يتّصل بها)، وبيتي «ما جئت بابك مادحاً بل داعياً / أدعوك عن قومي»، وبيت التوسّل الأخير («خير الوسائل…»). وحذفنا من «قم للمعلّم» بيت «لو كنت أعتقد الصليب…» وبيت «سقراط أعطى الكأس… يشتهي التقبيلا»."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 20,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المستشرقين ورسوم الكتب في مطلع القرن العشرين: مكّة والصحراء، وكتّاب ومعلّم، وفارس في برقة، وأسواق وقصور. كحلي وذهبي.",
+    "promptPrefix": "orientalist painting and early 20th-century book illustration, Mecca valley, desert caravans, an old school, a Libyan horseman, bazaars and palaces, navy and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "14 أكتوبر 1932، القاهرة",
+    "firstPublicationYear": 1898,
+    "firstPublicationNote": "الجزء الأول من «الشوقيّات» صدر 1898، وتتابعت الأجزاء حتى بعد وفاته",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي شوقي 1932: انقضت الحماية بمعيار 50 سنة (1983) و70 سنة (2003).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«الشوقيّات» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Shawqiyyat/1359AhmadShawqi.Shawqiyyat.Hindawi070706142-ara1",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الشاعر توفي 1932 فالنص ملك عام بالمعيارين. التحفّظ على النسخة الرقمية كسائر نسخ هنداوي."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة» (2026-12-12 21:27Z) بعد عرض العناوين الستة ومصادرها."
+      }
+    ]
+  }
+}

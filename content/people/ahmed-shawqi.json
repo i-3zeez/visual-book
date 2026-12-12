@@ -42,7 +42,10 @@
     }
   },
   "summary": "أمير الشعراء الذي أعاد للقصيدة العربية فخامتها، وأدخل المسرح الشعري إلى العربية.",
-  "portrait": {"commons": "Ahmad shawqy.jpg", "alt": "أحمد شوقي"},
+  "portrait": {
+    "commons": "Ahmad shawqy.jpg",
+    "alt": "أحمد شوقي"
+  },
   "bio": {
     "early": [
       "وُلد في القاهرة لأسرة ذات أصول متعددة، ونشأ في كنف جدّته في قصر الخديوي إسماعيل، ودرس الحقوق والترجمة."
@@ -64,7 +67,11 @@
   "works": [
     {
       "title": "الشوقيات",
-      "kind": "ديوان"
+      "kind": "ديوان",
+      "ref": {
+        "type": "book",
+        "slug": "min-al-shawqiyyat"
+      }
     },
     {
       "title": "مصرع كليوباترا",
@@ -75,7 +82,10 @@
       "title": "مجنون ليلى",
       "year": 1931,
       "kind": "مسرحية شعرية",
-      "ref": { "type": "book", "slug": "majnun-layla" }
+      "ref": {
+        "type": "book",
+        "slug": "majnun-layla"
+      }
     },
     {
       "title": "عنترة",

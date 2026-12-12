@@ -473,6 +473,57 @@ ${star(0, -150, 22)}${sky([[-140, -160, 7], [130, -170, 6], [-70, -175, 5], [80,
 <path d="M-80,-95 L70,-105 C62,-50 64,-10 80,40 L-70,48 C-78,-10 -76,-50 -80,-95 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
 <path d="M120,-170 L95,-105 L120,-105 L90,-30" stroke-width="6" fill="none"/>
 ${waves(132, 3, -170, 170, 8, 40, 3)}` },
+
+  // ذئب يعوي على قمّة جبل تحت هلال: لامية العرب للشنفرى
+  "lamiyyat-al-arab": { bg: ["#140e0a", "#3e2a18", "#a0783e"], frame: "ring", art: `
+<path d="M-170,170 L-60,20 L-10,70 L60,-30 L170,170 Z" fill="${INK}" stroke-width="4"/>
+<path d="M40,-30 L48,-62 L56,-52 L66,-88 L72,-56 L92,-48 L84,-36 L100,-18 L80,-22 L74,-6 L60,-30 Z" fill="url(#eg)" stroke="none"/>
+${crescent(-80, -120, 38, 20)}${star(40, -160, 9)}${star(120, -120, 7)}${star(-140, -40, 6)}` },
+
+  // قلم ودواة ونجمة: ديوان الإمام الشافعي (الحكمة)
+  "diwan-al-shafii": { bg: ["#0c1610", "#1f3a2a", "#7a9a6a"], frame: "ring", art: `
+<path d="M-60,40 L60,40 L48,150 L-48,150 Z" fill="${INK}" stroke-width="4"/>
+<ellipse cx="0" cy="40" rx="60" ry="14" fill="url(#eg)" stroke="none" opacity=".85"/>
+<path d="M10,30 C30,-60 70,-130 120,-185 C108,-110 80,-50 22,32 Z" fill="url(#eg)" stroke="none"/>
+<path d="M14,28 C40,-50 80,-120 118,-180" stroke="${INK}" stroke-width="2"/>
+${star(-100, -110, 18)}${star(-140, -170, 8)}${star(-40, -170, 6)}` },
+
+  // قبّة ومئذنة تحت هلال، وريشة: من الشوقيات
+  "min-al-shawqiyyat": { bg: ["#0a0e1e", "#1e2e5a", "#6a7aa0"], frame: "arch", art: `
+<path d="M-110,160 L-110,40 C-110,-40 110,-40 110,40 L110,160 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-60,40 C-60,-10 60,-10 60,40" stroke-width="3" opacity=".8"/>
+<rect x="130" y="-120" width="26" height="280" fill="${INK}" stroke-width="3"/>
+<path d="M130,-120 L143,-160 L156,-120 Z" fill="url(#eg)" stroke="none"/>
+${crescent(0, -110, 30, 0)}${star(-130, -150, 9)}${star(-60, -175, 6)}` },
+
+  // شبكة صيّاد وطائر ونجوم: صيد الخاطر
+  "sayd-al-khatir-1": { bg: ["#16100a", "#3a2e1e", "#9a7a4a"], frame: "ring", art: `
+<path d="M-150,170 C-100,60 100,60 150,170" fill="${INK}" stroke-width="4"/>
+${[-120, -80, -40, 0, 40, 80, 120].map((x) => `<line x1="${x}" y1="${170 - Math.max(0, 110 - Math.abs(x) * 0.7)}" x2="${x * 0.6}" y2="170" stroke-width="1.6" opacity=".7"/>`).join("")}
+<g transform="translate(10,-60) scale(1.05)">${dove}</g>
+${star(-110, -150, 14)}${star(120, -160, 9)}${star(-150, -60, 6)}` },
+
+  // قلم يكتب وشعاع ينزل عليه: وحي القلم
+  "wahy-al-qalam-1": { bg: ["#0c121e", "#2a3e5a", "#8a9ab0"], frame: "arch", art: `
+<path d="M-150,120 C-80,100 80,100 150,120 L150,170 L-150,170 Z" fill="${INK}" stroke-width="4"/>
+${[0, 1, 2].map((k) => `<path d="M-120,${132 + k * 12} C-60,${124 + k * 12} 60,${124 + k * 12} 120,${132 + k * 12}" stroke-width="1.6" opacity=".7"/>`).join("")}
+<path d="M-20,110 L60,-90 L80,-80 L0,118 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-20,110 L-6,96" stroke="${INK}" stroke-width="3"/>
+<path d="M-40,-190 L120,-190 L80,-90 L40,-90 Z" fill="url(#eg)" stroke="none" opacity=".25"/>
+${star(-110, -140, 12)}${star(130, -150, 8)}` },
+
+  // ميزان بين كفّتين: كتاب ودنيا، أدب الدنيا والدين
+  "adab-al-dunya-wal-din-1": { bg: ["#101a0c", "#2e4a22", "#8aa06a"], frame: "ring", art: `
+<line x1="0" y1="-160" x2="0" y2="150" stroke-width="6"/>
+<path d="M-60,150 L60,150 L40,130 L-40,130 Z" fill="url(#eg)" stroke="none"/>
+<line x1="-140" y1="-120" x2="140" y2="-120" stroke-width="5"/>
+<circle cx="0" cy="-170" r="12" fill="url(#eg)" stroke="none"/>
+<line x1="-130" y1="-120" x2="-160" y2="0"/><line x1="-130" y1="-120" x2="-100" y2="0"/>
+<line x1="130" y1="-120" x2="100" y2="0"/><line x1="130" y1="-120" x2="160" y2="0"/>
+<path d="M-170,0 C-160,30 -100,30 -90,0 Z" fill="${INK}" stroke-width="3"/>
+<path d="M90,0 C100,30 160,30 170,0 Z" fill="${INK}" stroke-width="3"/>
+<path d="M-152,-4 L-108,-4 L-108,-26 L-130,-20 L-152,-26 Z" fill="url(#eg)" stroke="none"/>
+${star(130, -26, 12)}${star(-60, -180, 6)}${star(70, -180, 6)}` },
 };
 BOOKS["iliad-2"] = BOOKS["iliad-1"];
 BOOKS["odyssey-2"] = BOOKS["odyssey-1"];

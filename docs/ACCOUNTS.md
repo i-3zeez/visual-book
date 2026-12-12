@@ -32,13 +32,15 @@
 <div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;background:#f6f1e7;padding:32px;text-align:center;color:#1b2233">
   <h2 style="color:#1f3a6b;margin:0 0 12px">مَرقوم</h2>
   <p style="font-size:16px">اضغط الزرّ لتدخل إلى حسابك:</p>
-  <p><a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#1f3a6b;color:#fff;padding:12px 28px;border-radius:999px;text-decoration:none;font-size:16px">ادخل إلى مَرقوم</a></p>
+  <p><a href="{{ .SiteURL }}/account?token_hash={{ .TokenHash }}&type=email" style="display:inline-block;background:#1f3a6b;color:#fff;padding:12px 28px;border-radius:999px;text-decoration:none;font-size:16px">ادخل إلى مَرقوم</a></p>
   <p style="font-size:14px;color:#6b6250">أو اكتب هذا الرمز في الصفحة:</p>
   <p style="font-size:28px;letter-spacing:6px;color:#9c7a35;font-weight:bold" dir="ltr">{{ .Token }}</p>
   <p style="font-size:12px;color:#8a8170">إن لم تطلب الدخول فتجاهل هذه الرسالة.</p>
 </div>
 ```
    ضع القالب نفسه في **Confirm signup** أيضاً (أول دخول لعضو جديد يستعمله).
+   الرابط يشير إلى marqom.net نفسه لا إلى نطاق supabase.co: اختلاف نطاق الرابط عن نطاق المرسل يُنزل الرسالة في البريد غير الهام (خاصة Outlook). صفحة /account تتحقّق من `token_hash` بنفسها.
+   ولوصول الرسائل إلى الوارد أضف في Cloudflare سجلّ TXT باسم `_dmarc` وقيمته `v=DMARC1; p=none;`.
 5. قوقل: Google Cloud Console ← APIs & Services ← Credentials ← OAuth client ID (Web application)، Authorized redirect URI: `https://<ref>.supabase.co/auth/v1/callback`. انسخ Client ID و Client secret إلى Supabase ← Authentication ← Sign In / Providers ← Google.
 6. آبل (اختياري): يحتاج عضوية Apple Developer (٩٩$ سنوياً)، ومفتاح Supabase لآبل على الويب يلزم تجديده كل ٦ أشهر. التفاصيل: https://supabase.com/docs/guides/auth/social-login/auth-apple?platform=web
 

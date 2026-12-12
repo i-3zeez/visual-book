@@ -3,12 +3,15 @@ import { adminKeyState, isAdmin, listSubmissions, moderate, setMoods, type Moder
 import { cleanMoods } from "@/lib/moods";
 import type { SubmissionStatus } from "@/lib/submission-types";
 import { requestHost } from "@/lib/request-host";
+import { ownerFromRequest } from "@/lib/auth-server";
 
 export const dynamic = "force-dynamic";
 
 const noStore = { "Cache-Control": "private, no-store" };
 
-function guard(req: NextRequest) {
+async function guard(req: NextRequest) {
+  // صاحب الموقع بحسابه في مَرقوم لا يحتاج كلمة المرور
+  if (await ownerFromRequest(req.headers)) return null;
   const key = adminKeyState();
   if (key.state !== "ok") {
     const message = key.state === "short"
@@ -26,7 +29,7 @@ function guard(req: NextRequest) {
 }
 
 export async function GET(req: NextRequest) {
-  const denied = guard(req);
+  const denied = await guard(req);
   if (denied) return denied;
   const s = req.nextUrl.searchParams.get("status");
   const status: SubmissionStatus = s === "approved" || s === "rejected" ? s : "pending";
@@ -35,7 +38,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  const denied = guard(req);
+  const denied = await guard(req);
   if (denied) return denied;
   const body = (await req.json().catch(() => null)) as { id?: string; action?: string; moods?: unknown } | null;
   if (body?.id && body.action === "moods") {

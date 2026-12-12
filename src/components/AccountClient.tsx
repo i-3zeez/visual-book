@@ -6,6 +6,7 @@ import { authEnabled, callbackUrl, getSupabase, memberHref, NEXT_KEY, SOCIAL, us
 import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, uploadAvatar, type Profile } from "@/lib/account";
 import { MEMBER_TITLE } from "@/lib/members-day";
 import { initialOf } from "./AccountButton";
+import { isOwnerId } from "@/lib/owners";
 
 export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string }
 
@@ -144,6 +145,22 @@ function SignIn() {
       setError("انتهت صلاحية رابط الدخول أو استُعمل من قبل. اطلب رابطاً جديداً.");
       history.replaceState(null, "", location.pathname);
     }
+  }, []);
+
+  // رابط الرسالة يشير إلى marqom.net نفسه (/account?token_hash=…) لا إلى نطاق Supabase،
+  // فتطابق الروابط نطاق المرسل ولا تنزل الرسالة في البريد غير الهام
+  useEffect(() => {
+    const q = new URLSearchParams(location.search);
+    const tokenHash = q.get("token_hash");
+    if (!tokenHash) return;
+    const type = (q.get("type") || "email") as "email" | "magiclink" | "signup";
+    history.replaceState(null, "", location.pathname);
+    setBusy(true);
+    getSupabase()
+      .then((sb) => sb.auth.verifyOtp({ token_hash: tokenHash, type }))
+      .then(({ error }) => { if (error) throw error; })
+      .catch(() => setError("انتهت صلاحية رابط الدخول أو استُعمل من قبل. اطلب رابطاً جديداً."))
+      .finally(() => setBusy(false));
   }, []);
 
   // الرجوع من صفحة قوقل بزرّ الرجوع يعيد الصفحة من ذاكرة المتصفّح والزرّ معلّق؛ نعيده لحاله
@@ -437,6 +454,7 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
         <form className="acc-form" onSubmit={onSave} noValidate>
           <h1 id="acc-h">الهوية الشخصية</h1>
           {profile.joined_at && <p className="acc-muted acc-small">انضممت إلى مَرقوم في {fmtDate(profile.joined_at)}</p>}
+          {isOwnerId(userId) && <p className="acc-small"><Link href="/admin">لوحة المراجعة (صاحب الموقع)</Link></p>}
           <label className="vs-field">
             <span className="vs-label">اسم العرض</span>
             <input

@@ -33,15 +33,15 @@
 .sc-card-kind { font-size: 0.78rem; color: var(--gold, var(--muted)); letter-spacing: 0; }
 .sc-kinds {
   position: sticky; top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem) - 1px); z-index: 19;
-  display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; padding: 0.5rem 0 0.6rem;
+  display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; padding: 0.3rem 0 0.4rem;
   background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
 }
-.sc-kinds a { padding: 0.35rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.95rem; background: var(--surface); white-space: nowrap; }
+.sc-kinds a { padding: 0.2rem 0.75rem; line-height: 1.7; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.86rem; background: var(--surface); white-space: nowrap; }
 .sc-kinds a:hover, .sc-kinds a[data-active] { border-color: var(--accent); color: var(--accent); }
 .sc-kinds a[data-active] { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
 @media (max-width: 860px) {
   .sc-kinds { gap: 0.3rem; padding: 0.4rem 0 0.5rem; }
-  .sc-kinds a { padding: 0.25rem 0.7rem; font-size: 0.85rem; }
+  .sc-kinds a { padding: 0.15rem 0.6rem; font-size: 0.8rem; }
   .sc-kinds::-webkit-scrollbar { display: none; }
 }
 .sc-kinds small { color: var(--muted); margin-inline-start: 0.2rem; }
@@ -111,7 +111,7 @@
 /* اسم الفرع في الشريط اللاصق بعد تجاوز عنوان الصفحة، بلمعان العنوان نفسه (طلب المالك 11 ديسمبر) */
 .pp-toc .toc-title {
   position: absolute; inset-inline-start: 0; top: 50%; translate: 0 -50%; pointer-events: none;
-  font-family: var(--font-display); font-weight: 700; font-size: 2.1rem; line-height: 1.4; padding-inline: 0.2em;
+  font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; line-height: 1.4; padding-inline: 0.2em;
   background: linear-gradient(100deg, var(--accent) 20%, color-mix(in srgb, var(--accent) 55%, #fff3cf) 50%, var(--accent) 80%) 0 0 / 250% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: pp-gold 6s ease-in-out infinite;

@@ -374,4 +374,10 @@ span.acc-avatar { cursor: default; }
 .tp { max-width: 380px; }
 .tp-row { cursor: pointer; }
 .tp-label-btn { border: 0; background: none; padding: 0.15rem 0; font: inherit; cursor: pointer; text-align: start; }
-.tp-label-btn:hover .tp-label { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.tp-label-btn, .tp-label-btn:hover .tp-label { text-decoration: none; }
+/* التأشير على الشارة يظلّلها بمستطيل مثل المختارة (بدل الخط تحتها) */
+.tp-row { transition: background 0.15s, border-color 0.15s; }
+@media (hover: hover) {
+  .tp-row:has(.tp-label-btn:hover) { border-color: var(--line); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+}
+.tp-row[data-on] { background: color-mix(in srgb, var(--accent) 10%, transparent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }

@@ -9,6 +9,12 @@ import { Poem } from "./Poem";
 import { ShareGlyph } from "./ShareGlyph";
 import { useShelfSort } from "@/lib/preferences";
 import { sortByShelf } from "@/lib/sort";
+import { nameColor } from "@/lib/member-titles";
+
+/** اسم صاحب المشاركة، بلون شارته إن كان عضواً */
+function By({ s }: { s: PublicSubmission }) {
+  return s.badge ? <span className={nameColor(s.badge.id, s.badge.plain)}>{s.name}</span> : <>{s.name}</>;
+}
 
 const COPY = {
   reflection: {
@@ -110,7 +116,7 @@ export function VisitorWall({ kind, limit, moreHref, compact, rail }: { kind: Su
               </Link>
               <div className="art-card-text">
                 {s.title && <h3><Link href={`/visitors/${s.id}`}>{s.title}</Link></h3>}
-                <div className="meta">{[s.name, s.style, s.date].filter(Boolean).join(" · ")}</div>
+                <div className="meta"><By s={s} />{[s.style, s.date].filter(Boolean).map((x) => ` · ${x}`).join("")}</div>
               </div>
             </article>
           ))}
@@ -122,7 +128,7 @@ export function VisitorWall({ kind, limit, moreHref, compact, rail }: { kind: Su
               <Link href={`/visitors/${s.id}`}>
                 {s.title && <h3>{s.title}</h3>}
                 <Poem text={s.text ?? ""} limit={3} className="poem-excerpt" />
-                <div className="vs-by">— {s.name}{s.style ? ` · ${s.style}` : ""}</div>
+                <div className="vs-by">— <By s={s} />{s.style ? ` · ${s.style}` : ""}</div>
               </Link>
             </article>
           ))}
@@ -134,7 +140,7 @@ export function VisitorWall({ kind, limit, moreHref, compact, rail }: { kind: Su
               <Link href={`/visitors/${s.id}`}>
                 {s.title && <h3>{s.title}</h3>}
                 <p>{excerpt(s.text)}</p>
-                <div className="vs-by">— {s.name}</div>
+                <div className="vs-by">— <By s={s} /></div>
               </Link>
             </article>
           ))}

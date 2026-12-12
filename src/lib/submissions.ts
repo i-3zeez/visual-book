@@ -110,8 +110,12 @@ export function sniffImage(buf: Uint8Array): "image/jpeg" | "image/png" | "image
   return null;
 }
 
-export function toPublic(s: Submission): PublicSubmission {
+import type { Badge } from "./member-badges";
+
+export function toPublic(s: Submission, badges?: Map<string, Badge>): PublicSubmission {
+  const badge = s.userId ? badges?.get(s.userId) : undefined;
   return {
+    ...(badge ? { badge } : {}),
     id: s.id, kind: s.kind, createdAt: s.createdAt, publishedAt: s.reviewedAt ?? s.createdAt,
     name: s.name, title: s.title, text: s.text, about: s.about, style: s.style,
     occasion: s.occasion, date: s.date, image: s.image, moods: s.moods, book: s.book, rating: s.rating,

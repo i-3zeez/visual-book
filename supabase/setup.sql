@@ -226,3 +226,14 @@ returns json language sql stable security definer set search_path = '' as $$
 $$;
 revoke all on function public.member_public(uuid) from public;
 grant execute on function public.member_public(uuid) to anon, authenticated;
+
+-- ——— شارات أصحاب المشاركات المنشورة (12 ديسمبر): لون اسم صاحب القصيدة/الخاطرة/اللوحة ———
+-- يُستدعى من خادم الموقع فقط بمعرّفات أصحاب المشاركات، ولا يُرجع إلا الشارة ولونها
+create or replace function public.member_badges(ids uuid[])
+returns table (id uuid, title_id text, title_plain boolean)
+language sql stable security definer set search_path = '' as $$
+  select p.id, p.title_id, p.title_plain from public.profiles p
+   where p.id = any(ids[1:200]) and p.display_name <> '';
+$$;
+revoke all on function public.member_badges(uuid[]) from public;
+grant execute on function public.member_badges(uuid[]) to anon, authenticated;

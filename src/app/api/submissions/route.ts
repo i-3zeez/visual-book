@@ -6,6 +6,7 @@ import { ANONYMOUS, LIMITS, isSubmissionKind, type Submission, type SubmissionKi
 import { clientIp, requestHost } from "@/lib/request-host";
 import { cleanMoods } from "@/lib/moods";
 import { userFromRequest } from "@/lib/auth-server";
+import { memberBadges } from "@/lib/member-badges";
 
 export const dynamic = "force-dynamic";
 
@@ -17,9 +18,11 @@ export async function GET(req: NextRequest) {
   const kind: SubmissionKind | undefined = isSubmissionKind(k) ? k : undefined;
   try {
     // مراجعات الكتب لها مسارها الخاص (/api/reviews) ولا تظهر على رفوف المشاركات
-    const items = (await listSubmissions("approved", requestHost(req.headers), kind))
-      .filter((s) => s.kind !== "review")
-      .map(toPublic);
+    const list = (await listSubmissions("approved", requestHost(req.headers), kind))
+      .filter((s) => s.kind !== "review");
+    // اسم صاحب المشاركة بلون شارته إن كان عضواً
+    const badges = await memberBadges(list.map((s) => s.userId));
+    const items = list.map((s) => toPublic(s, badges));
     return NextResponse.json({ items }, {
       headers: {
         // المتصفّح يسأل كل مرة، وشبكة Netlify تحفظ القائمة ٣٠ ثانية فقط

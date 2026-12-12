@@ -29,5 +29,7 @@ export const WhatsAppIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...
 export const MailIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="M4 7l8 6 8-6" /></svg>);
 /** فاصل لاصق (Sticky note) بزاوية مثنيّة */
 export const StickyIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M5 4h14v10.5L14.5 19H5z" /><path d="M19 14.5h-4.5V19" /></svg>);
+/** تراجع: سهم ملتفّ (يتّجه يميناً مع الكتابة العربية) */
+export const UndoIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...base} {...p}><path d="M15 6l4 4-4 4" /><path d="M19 10H9.5a4.5 4.5 0 0 0 0 9H12" /></svg>);
 /** علامة اقتباس */
 export const QuoteIcon = (p: P) => (<svg viewBox="0 0 24 24" aria-hidden {...p}><path d="M10 7.5C7 8.3 5 10.6 5 13.6V17h4.6v-4.4H7.3c.1-1.7 1.2-2.9 3-3.4zM19 7.5c-3 .8-5 3.1-5 6.1V17h4.6v-4.4h-2.3c.1-1.7 1.2-2.9 3-3.4z" fill="currentColor" /></svg>);

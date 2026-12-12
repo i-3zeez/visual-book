@@ -1,0 +1,18 @@
+import Link from "next/link";
+
+const PAGES = [
+  { href: "/network", name: "شبكة العلاقات الثقافية" },
+  { href: "/map", name: "الخريطة الثقافية" },
+  { href: "/atlas", name: "الأطلس الزمني للثقافة" },
+];
+
+/** تنقّل سريع بين صفحات «استكشف» الثلاث بترتيب القائمة، والحالية مميّزة */
+export function ExploreSwitch({ current, className = "atlas-links" }: { current: string; className?: string }) {
+  return (
+    <nav className={className} aria-label="انتقال سريع">
+      {PAGES.map((p) => p.href === current
+        ? <Link key={p.href} href={p.href} className="btn btn-primary" aria-current="page">{p.name}</Link>
+        : <Link key={p.href} href={p.href} className="btn">{p.name}</Link>)}
+    </nav>
+  );
+}

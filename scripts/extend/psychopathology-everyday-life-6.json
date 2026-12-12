@@ -1,0 +1,105 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الباب والجرس",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "باب بيت فيينيّ قديم بجرس نحاسيّ.",
+    "prompt": "An old Viennese apartment door with a brass bell",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الدرج",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "درج حجريّ لولبيّ في عمارة قديمة.",
+    "prompt": "A stone spiral staircase in an old Vienna apartment building",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الشوكة الرنّانة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "مطرقة فحص وشوكة رنّانة على مكتب طبيب.",
+    "prompt": "A reflex hammer and a tuning fork on a doctor's desk",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "(ج) على مكتبي"
+   }
+  ],
+  "2": [
+   {
+    "title": "المحبرة",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "محبرة رخامية وتماثيل صغيرة على مكتب قديم.",
+    "prompt": "A marble inkstand among small bronze and terracotta statuettes on an old desk",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "الملح المنثور",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "ملح منثور على مائدة خشبية بجانب كأس.",
+    "prompt": "Spilled salt on a wooden table beside a glass",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "ويبدو أنّ إسقاط الأشياء"
+   }
+  ],
+  "3": [
+   {
+    "title": "الزجاجتان",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "زجاجتا دواء، زرقاء وبيضاء، على صينية.",
+    "prompt": "Two small medicine bottles, one blue and one white, on a tray",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "سباق الخيل",
+    "kind": "field",
+    "mood": "تأمّل",
+    "description": "حقل سباق خيل خالٍ في يوم غائم.",
+    "prompt": "An empty horse racing field on an overcast day",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الثريّا",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "ثريّا غاز ثقيلة متدلّية في صالون قديم.",
+    "prompt": "A heavy hanging gas chandelier in an old drawing room",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-al-khulafa-1",
+  "number": 5,
+  "chapter": "في صفته رضي الله عنه",
+  "text": "أخرج ابن سعد عن عائشة -رضي الله عنها- أن رجلا قال لها: صفي لنا أبا بكر، فقالت:\n\nرجل أبيض، نحيف، خفيف العارضين، أجنأ، لا يستمسك إزاره يسترخي على حقويه، معروق الوجه،، غائر العينين، ناتئ الجبهة، عاري الأشاجع. هذه صفته.\n\nوأخرج عن عائشة رضي الله عنها: أن أبا بكر كان يخضب بالحناء والكتم.\n\nوأخرج عن أنس قال: قدم رسول الله -عليه الصلاة والسلام- المدينة وليس في أصحابه أشمط غير أبي بكر، فلفها بالحناء والكتم.",
+  "scene": {
+    "title": "في صفته رضي الله عنه",
+    "description": "تاريخ الخلفاء: في صفته رضي الله عنه.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-al-khulafa-1/images/005.svg",
+    "alt": "تاريخ الخلفاء: في صفته رضي الله عنه.",
+    "status": "placeholder",
+    "prompt": "Early Islamic Medina, desert landscape with palm trees and a simple mosque, no people, warm painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty"
+  ]
+}

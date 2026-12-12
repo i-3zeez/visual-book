@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rihlat-ibn-battuta-1",
+  "number": 7,
+  "chapter": "الإسكندرية",
+  "text": "ولمدينة الإسكندرية أربعة أبواب باب السدرة وإليه يشرع طريق المغرب وباب رشيد وباب البحر والباب الأخضر وليس يفتح إلا يوم الجمعة فيخرج الناس منه إلى زيارة القبور ولها المرسى العظيم الشأن ولم أر في مراسي الدنيا مثله إلا ما كان من مرسى كولم وقاليقوط ببلاد الهند ومرسى الكفار بسرادق ببلاد الأتراك ومرسى الزيتون ببلاد الصين وسيقع ذكرها.",
+  "scene": {
+    "title": "الإسكندرية",
+    "description": "رحلة ابن بطوطة: الإسكندرية.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rihlat-ibn-battuta-1/images/007.svg",
+    "alt": "رحلة ابن بطوطة: الإسكندرية.",
+    "status": "placeholder",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

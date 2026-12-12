@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-itibar-1",
+  "number": 5,
+  "chapter": "هزيمة ابن مصال",
+  "text": "وجمع العسكر مع عباس وسيره إلى ابن مصال، على دلاص فكسرهم وقتل ابن مصال وقتل من السودان وغيرهم سبعة عشر ألف رجل، وحملوا رأس ابن مصال إلى القاهرة، ولم يبق لسيف الدين من تعانده ولا تشاققه.\n\nوخلع عليه الظافر خلع الوزارة ولقبه الملك العادل، وتولى الأمور.",
+  "scene": {
+    "title": "هزيمة ابن مصال",
+    "description": "الاعتبار: هزيمة ابن مصال.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-itibar-1/images/005.svg",
+    "alt": "الاعتبار: هزيمة ابن مصال.",
+    "status": "placeholder",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

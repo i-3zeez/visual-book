@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rihlat-ibn-battuta-1",
+  "number": 5,
+  "chapter": "الخروج من طنجة",
+  "text": "قال ابن الجزي: أخبرني شيخي قاضي الحماعة أخطب الخطباء أبو البركات محمد بن محمد إبراهيم السلمي هو ابن الحاج البلفيقي أنه جرى له مثل هذه الحكاية. قال قصدت مدينة بلش من بلاد الأندلس في ليلة عيد، برسم رواية الحديث المسلسل بالعيد عن أبي عبد الله ابن الكماد، وحضرت المصلى مع الناس، فلما فرغت الصلاة والخطبة، أقبل الناس بعضهم على بعض بالسلام، وأنا في ناحية لا يسلم علي أحد، فقصد إلي شيخ من أهل المدينة المذكورة، وأقبل علي بالسلام والإيناس، وقال: نظرت إليك، فرأيتك منتبذا من الناس، لا يسلم عليك أحد فعرفت أنك غريب فأحببت إيناسك جزاه الله خير الجزاء.",
+  "scene": {
+    "title": "الخروج من طنجة (٣)",
+    "description": "رحلة ابن بطوطة: الخروج من طنجة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rihlat-ibn-battuta-1/images/005.svg",
+    "alt": "رحلة ابن بطوطة: الخروج من طنجة.",
+    "status": "placeholder",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

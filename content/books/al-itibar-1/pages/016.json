@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-itibar-1",
+  "number": 16,
+  "chapter": "مهاجمة يبنى",
+  "text": "فأقمت بعسقلان لمحاربة الفرنج أربعة أشهر هجمنا فيها مدينة يبنى وقتلنا فيها نحو مائة نفس أخذنا منها أسارى.",
+  "scene": {
+    "title": "مهاجمة يبنى",
+    "description": "الاعتبار: مهاجمة يبنى.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-itibar-1/images/016.svg",
+    "alt": "الاعتبار: مهاجمة يبنى.",
+    "status": "placeholder",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

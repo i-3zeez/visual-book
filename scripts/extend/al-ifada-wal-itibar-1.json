@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول في خواص مصر العامة",
+    "kind": "city",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل الأول في خواص مصر العامة.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "river",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل الثاني.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "river",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل الثالث.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الرابع في اختصاص ما شوهد من آثارها القديمة",
+    "kind": "ruins",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل الرابع في اختصاص ما شوهد من آثارها القديمة.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الخامس",
+    "kind": "river",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل الخامس.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل السادس في غرائب أطعمتها",
+    "kind": "river",
+    "mood": "",
+    "description": "الإفادة والاعتبار: الفصل السادس في غرائب أطعمتها.",
+    "prompt": "Medieval Egypt, the Nile, pyramids and Cairo, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

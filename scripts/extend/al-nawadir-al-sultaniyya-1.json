@@ -1,0 +1,563 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: مقدّمة المؤلّف.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الأول",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: القسم الأول.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر ما شاهدناه من مواظبته على القواعد الدينية وملاحظته للأمور الشرعية",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر ما شاهدناه من مواظبته على القواعد الدينية وملاحظته للأمور الشرعية.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر عدله رحمه الله تعالى",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عدله رحمه الله تعالى.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر طرف من كرمه رحمه الله",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر طرف من كرمه رحمه الله.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر شجاعته قدس الله روحه",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر شجاعته قدس الله روحه.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر اهتمامه بأمر الجهاد",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر اهتمامه بأمر الجهاد.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "صبره واحتسابه رحمة الله عليه",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: صبره واحتسابه رحمة الله عليه.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ذكر نبذ من حلمه وعفوه رحمه الله",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر نبذ من حلمه وعفوه رحمه الله.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ذكر محافظته على أسباب المروءة",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر محافظته على أسباب المروءة.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "القسم الثاني في بيات تقلبات أحواله وفتوحاته في تواريخها",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: القسم الثاني في بيات تقلبات أحواله وفتوحاته في تواريخها.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر عودته إلى مصر في الوقعة الثانية",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عودته إلى مصر في الوقعة الثانية.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ذكر دعوه إلى مصر في الدفعة الثالثة",
+    "kind": "city",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر دعوه إلى مصر في الدفعة الثالثة.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ذكر وفاء أسد الدين ومصير الأمر إلى السلطان",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر وفاء أسد الدين ومصير الأمر إلى السلطان.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "ذكر قصد الإفرنج دمياط حرسها الله تعالى",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر قصد الإفرنج دمياط حرسها الله تعالى.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "ذكر طلبه والده",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر طلبه والده.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "ذكر موت العاضد",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر موت العاضد.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "ذكر أول غزوة غزاها من الديار المصرية",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر أول غزوة غزاها من الديار المصرية.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "ذكر وفاة والده نجم الدين",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر وفاة والده نجم الدين.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "ذكر وفاة نور الدين محمود ابن زنكي رحمه الله",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر وفاة نور الدين محمود ابن زنكي رحمه الله.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "ذكر منافقة الكند بأسوان",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر منافقة الكند بأسوان.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "ذكر قصد الإفرنج ثغر الإسكندرية",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر قصد الإفرنج ثغر الإسكندرية.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "ذكر خروج السلطان إلى الشام وأخذه دمشق",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر خروج السلطان إلى الشام وأخذه دمشق.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "ذكر تسيير سيف الدين أخاه عز الدين إلى لقائه",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر تسيير سيف الدين أخاه عز الدين إلى لقائه.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "ذكر مسير سيف الدين بنفسه",
+    "kind": "desert",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر مسير سيف الدين بنفسه.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "ذكر كسرة الرملة",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر كسرة الرملة.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "ذكر عود السلطان إلى الشام",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عود السلطان إلى الشام.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "ذكر وفاة الملك الصالح ووصول عز الدين إلى حلب",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر وفاة الملك الصالح ووصول عز الدين إلى حلب.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "ذكر مقايضة عز الدين أخاه عماد الدين بالبلاد",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر مقايضة عز الدين أخاه عماد الدين بالبلاد.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "ذكر عود السلطان من مصر",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عود السلطان من مصر.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "ذكر نزوله على الموصل",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر نزوله على الموصل.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "ذكر قصة شاه أرمن صاحب خلاط",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر قصة شاه أرمن صاحب خلاط.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "ذكر عود السلطان إلى الشام",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عود السلطان إلى الشام.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "ذكر غزات عين جالوت",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر غزات عين جالوت.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "34": [
+   {
+    "title": "ذكر غزاة أنشأها إلى الكرك",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر غزاة أنشأها إلى الكرك.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "ذكر إعطائه أخاه الملك العادل حلب",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر إعطائه أخاه الملك العادل حلب.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "36": [
+   {
+    "title": "ذكر وصولنا إلى خدمة رسلا",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر وصولنا إلى خدمة رسلا.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "37": [
+   {
+    "title": "ذكر غزواة أخرى إلى الكرك",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر غزواة أخرى إلى الكرك.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "38": [
+   {
+    "title": "ذكر خروج السلطان إلى جهة الموصل في الوقعة الثانية",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر خروج السلطان إلى جهة الموصل في الوقعة الثانية.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "39": [
+   {
+    "title": "ذكر موت شاه أرمن صاحب خلاط",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر موت شاه أرمن صاحب خلاط.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "40": [
+   {
+    "title": "ذكر صلح المواصلة معه",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر صلح المواصلة معه.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "41": [
+   {
+    "title": "ذكر عود السلطان إلى الشام",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر عود السلطان إلى الشام.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "42": [
+   {
+    "title": "ذكر مسير السلطان العادل إلى مصر",
+    "kind": "palace",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر مسير السلطان العادل إلى مصر.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "43": [
+   {
+    "title": "ذكر غزاة أنشأها إلى الكرك",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر غزاة أنشأها إلى الكرك.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "44": [
+   {
+    "title": "ذكر واقعة حطين المباركة على المؤمنين",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر واقعة حطين المباركة على المؤمنين.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "45": [
+   {
+    "title": "ذكر فتوح القدس الشريف حرسها الله تعالى",
+    "kind": "field",
+    "mood": "",
+    "description": "النوادر السلطانية والمحاسن اليوسفية: ذكر فتوح القدس الشريف حرسها الله تعالى.",
+    "prompt": "Saladin era Ayyubid army and Jerusalem walls, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

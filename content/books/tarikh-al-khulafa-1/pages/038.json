@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-al-khulafa-1",
+  "number": 38,
+  "chapter": "فصل",
+  "text": "أخرج الشيخان عن جابر -رضي الله عنه- قال: قال النبي صلى الله عليه وسلم: \"لو جاء مال البحرين أعطيتك هكذا وهكذا\". فلما جاء مال البحرين بعد وفاة النبي -صلى الله عليه وسلم- قال أبو بكر: من كان له عند النبي -صلى الله عليه وسلم- دين أو عدة فليأتنا، فجئت وأخبرته، فقال: خذ، فأخذت، فوجدتها خمسمائة، فأعطاني ألفا وخمسمائة.",
+  "scene": {
+    "title": "فصل",
+    "description": "تاريخ الخلفاء: فصل.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-al-khulafa-1/images/038.svg",
+    "alt": "تاريخ الخلفاء: فصل.",
+    "status": "placeholder",
+    "prompt": "Early Islamic Medina, desert landscape with palm trees and a simple mosque, no people, warm painting",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty"
+  ]
+}

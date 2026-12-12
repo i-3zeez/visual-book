@@ -65,8 +65,12 @@
       "kind": "محاورة"
     },
     {
-      "title": "الدفاع",
-      "kind": "محاورة"
+      "title": "دفاع سقراط",
+      "kind": "محاورة",
+      "ref": {
+        "type": "book",
+        "slug": "apology-of-socrates"
+      }
     },
     {
       "title": "فيدون",

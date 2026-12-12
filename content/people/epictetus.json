@@ -72,7 +72,11 @@
     {
       "title": "المختصر",
       "titleOriginal": "Enchiridion",
-      "kind": "حِكَم دوّنها أريانوس"
+      "kind": "حِكَم دوّنها أريانوس",
+      "ref": {
+        "type": "book",
+        "slug": "enchiridion"
+      }
     }
   ],
   "journeys": [

@@ -1,0 +1,107 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "sea",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "قصر إسبرطة",
+        "kind": "palace",
+        "mood": "دهشة",
+        "description": "قاعة قصر قديم بأعمدة وبريق برونز وذهب.",
+        "prompt": "Hall of an ancient palace with columns and gleaming bronze and gold, classical painting",
+        "moods": [
+          "wonder",
+          "nostalgia"
+        ]
+      },
+      {
+        "title": "الحصان الخشبيّ",
+        "kind": "ruins",
+        "mood": "ترقّب",
+        "description": "أسوار مدينة قديمة في الليل.",
+        "prompt": "Walls of an ancient city at night under moonlight",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "وعندئذ فكّرت هيلين ابنة زيوس"
+      }
+    ],
+    "1": [
+      {
+        "title": "الصباح في إسبرطة",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "وادٍ أخضر بين الجبال عند الفجر.",
+        "prompt": "A green valley among mountains at dawn, Greece",
+        "moods": [
+          "hope"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "جزيرة فاروس",
+        "kind": "shore",
+        "mood": "دهشة",
+        "description": "شاطئ رمليّ وصخور قرب البحر وفقمات.",
+        "prompt": "A sandy beach with rocks by the sea and seals resting",
+        "moods": [
+          "wonder",
+          "patience"
+        ]
+      },
+      {
+        "title": "النيل",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "نهر النيل عند الغروب ونخيل.",
+        "prompt": "The Nile river at sunset with palm trees, 19th century painting",
+        "moods": [
+          "nostalgia"
+        ],
+        "anchor": "فلمّا ظهر الفجر المولود باكراً ذو الأصابع الورديّة، جررنا"
+      }
+    ],
+    "3": [
+      {
+        "title": "الهديّة",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "إناء فضّيّ قديم مزخرف.",
+        "prompt": "An ornate ancient silver mixing bowl",
+        "moods": [
+          "generosity"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "إيثاكا",
+        "kind": "shore",
+        "mood": "ترقّب",
+        "description": "جزيرة صخريّة في بحر أزرق.",
+        "prompt": "A rocky Greek island in a blue sea",
+        "moods": [
+          "anxiety",
+          "loyalty"
+        ]
+      },
+      {
+        "title": "الكمين",
+        "kind": "sea",
+        "mood": "ترقّب",
+        "description": "سفينة قديمة في مضيق بين جزيرتين عند المساء.",
+        "prompt": "An ancient ship in a strait between two islands at dusk",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "وأمّا الخاطبون فركبوا ومضوا"
+      }
+    ]
+  }
+}

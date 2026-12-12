@@ -1,0 +1,115 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "ساحة أثينا",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "ساحة مدينة يونانية قديمة بأعمدتها.",
+        "prompt": "The ancient agora of Athens with its columns",
+        "moods": [
+          "pride",
+          "contemplation"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "الأكروبول",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "تلّ الأكروبول في أثينا من بعيد.",
+        "prompt": "The Acropolis of Athens seen from afar",
+        "moods": [
+          "perplexity",
+          "contemplation"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "دلفي",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "أطلال دلفي على سفح الجبل.",
+        "prompt": "The ruins of Delphi on the mountainside",
+        "moods": [
+          "wonder",
+          "wisdom"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "الرواق",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "رواق ذو أعمدة في ظلّ الظهيرة.",
+        "prompt": "A colonnade in the midday shade",
+        "moods": [
+          "perplexity",
+          "wisdom"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "الحصن",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "حصن قديم على ساحل البحر.",
+        "prompt": "An ancient fortress on the sea coast",
+        "moods": [
+          "loyalty",
+          "pride"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "title": "المدينة",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "بيوت أثينا القديمة تحت التلّ.",
+        "prompt": "Houses of ancient Athens below the hill",
+        "moods": [
+          "loyalty",
+          "contemplation"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "title": "الميزان",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "أطلال قاعة قديمة في ضوء العصر.",
+        "prompt": "Ruins of an ancient hall in afternoon light",
+        "moods": [
+          "patience",
+          "pride"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "title": "الغروب",
+        "kind": "sea",
+        "mood": "تأمّل",
+        "description": "شمس تغرب على البحر قرب أثينا.",
+        "prompt": "Sunset over the sea near Athens",
+        "moods": [
+          "serenity",
+          "hope"
+        ]
+      }
+    ]
+  }
+}

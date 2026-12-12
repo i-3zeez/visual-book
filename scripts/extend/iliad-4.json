@@ -1,0 +1,80 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "shore",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "جبل الأوليمب",
+        "kind": "nature",
+        "mood": "ترقّب",
+        "description": "قمم جبال شاهقة تحيط بها السحب فوق سهل بعيد.",
+        "prompt": "High mountain peaks wrapped in clouds above a distant plain, classical landscape painting",
+        "moods": [
+          "wonder"
+        ]
+      },
+      {
+        "title": "القوس",
+        "kind": "nature",
+        "mood": "ترقّب",
+        "description": "وعل جبليّ على صخرة عالية.",
+        "prompt": "A wild ibex on a high rock in the mountains",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "فأخرج في الحال قوسه المصقولة"
+      },
+      {
+        "title": "الخيام والسفن",
+        "kind": "shore",
+        "mood": "ترقّب",
+        "description": "سفن قديمة مسحوبة على شاطئ رمليّ وخيام.",
+        "prompt": "Ancient ships drawn up on a sandy beach with tents",
+        "moods": [
+          "loyalty"
+        ],
+        "anchor": "فما كنت لترى أغاممنون الجليل"
+      },
+      {
+        "title": "السحابة على البحر",
+        "kind": "sea",
+        "mood": "ترقّب",
+        "description": "سحابة عاصفة سوداء تقبل على البحر.",
+        "prompt": "A black storm cloud approaching over the sea, shepherd on a cliff",
+        "moods": [
+          "anxiety",
+          "pride"
+        ],
+        "anchor": "فبلغ الأيّاسين وهو يمشي"
+      },
+      {
+        "title": "الموج على الشاطئ",
+        "kind": "sea",
+        "mood": "ترقّب",
+        "description": "أمواج عالية تتكسّر على شاطئ صخريّ.",
+        "prompt": "High waves breaking on a rocky shore, spray",
+        "moods": [
+          "pride"
+        ],
+        "anchor": "وكما يضرب موج البحر الشاطئ"
+      },
+      {
+        "title": "شجرة الحور",
+        "kind": "nature",
+        "mood": "حزن",
+        "description": "شجرة حور وحيدة على ضفّة نهر.",
+        "prompt": "A lone poplar tree on a river bank, classical landscape",
+        "moods": [
+          "sorrow",
+          "loss"
+        ],
+        "anchor": "وهناك ضرب أيّاس بن تيلامون"
+      }
+    ]
+  }
+}

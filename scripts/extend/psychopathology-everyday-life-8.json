@@ -1,0 +1,63 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "المكتب",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مكتب طبيب في فيينا القديمة بالكتب والأوراق.",
+        "prompt": "A doctor's study in old Vienna with books and papers",
+        "moods": [
+          "contemplation",
+          "wisdom"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "الرسالة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "رسالة مكتوبة على طاولة قديمة بجانب قلم وحبر.",
+        "prompt": "A handwritten letter on an old desk beside pen and ink",
+        "moods": [
+          "perplexity",
+          "contemplation"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "الإرادة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مفترق طريقين في ريف هادئ.",
+        "prompt": "A fork in a country road in quiet countryside",
+        "moods": [
+          "freedom",
+          "contemplation"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "العربة",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "عربة خيل في شارع من شوارع فيينا القديمة.",
+        "prompt": "A horse-drawn cab in an old Vienna street",
+        "moods": [
+          "perplexity",
+          "anxiety"
+        ]
+      }
+    ]
+  }
+}

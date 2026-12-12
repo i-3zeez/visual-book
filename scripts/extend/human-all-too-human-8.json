@@ -1,0 +1,63 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "أطلال الإغريق",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "أطلال معبد إغريقيّ على تلّ عند الغروب.",
+        "prompt": "Greek ruins on a hill at sunset, landscape painting",
+        "moods": [
+          "contemplation",
+          "pride"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "البحر الإيجيّ",
+        "kind": "sea",
+        "mood": "تأمّل",
+        "description": "ساحل إغريقيّ صخريّ وبحر أزرق.",
+        "prompt": "A rocky Greek coast and blue Aegean sea",
+        "moods": [
+          "wonder",
+          "ambition"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "المدرسة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "قاعة درس قديمة بمقاعد خشبيّة.",
+        "prompt": "An old classroom with wooden desks, 19th century",
+        "moods": [
+          "wisdom",
+          "contemplation"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "المخطوطات",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مخطوطات وكتب قديمة مفتوحة على طاولة.",
+        "prompt": "Old manuscripts and open books on a table",
+        "moods": [
+          "wisdom",
+          "patience"
+        ]
+      }
+    ]
+  }
+}

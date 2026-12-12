@@ -1,0 +1,50 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "مأدبة النادي",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "قاعة مأدبة كبيرة بالشموع والثريّات في موسكو القديمة.",
+        "prompt": "A grand banquet hall with chandeliers in old Moscow, 1806",
+        "moods": [
+          "anxiety",
+          "pride"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "الغابة في الضباب",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "فسحة في غابة صنوبر يغطّيها ثلج ذائب وضباب.",
+        "prompt": "A clearing in a pine forest with melting snow and fog, winter morning",
+        "moods": [
+          "anxiety",
+          "sorrow"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "المكتب في الليل",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "مكتب واسع قديم تضيئه شمعة واحدة في الليل.",
+        "prompt": "A large old study lit by a single candle at night, 19th century Russia",
+        "moods": [
+          "sorrow",
+          "perplexity"
+        ]
+      }
+    ]
+  }
+}

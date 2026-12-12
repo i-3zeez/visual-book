@@ -524,7 +524,27 @@ ${star(-110, -140, 12)}${star(130, -150, 8)}` },
 <path d="M90,0 C100,30 160,30 170,0 Z" fill="${INK}" stroke-width="3"/>
 <path d="M-152,-4 L-108,-4 L-108,-26 L-130,-20 L-152,-26 Z" fill="url(#eg)" stroke="none"/>
 ${star(130, -26, 12)}${star(-60, -180, 6)}${star(70, -180, 6)}` },
+  // لفافة ومصباح زيت على حجر: المختصر لإبكتيتوس
+  "enchiridion": { bg: ["#12120c", "#33331f", "#8a8a5a"], frame: "ring", art: `
+<rect x="-150" y="90" width="300" height="60" fill="${INK}" stroke-width="4"/>
+<path d="M-110,90 C-110,40 -40,40 -40,90 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-40,62 C-20,56 0,62 20,70 L-40,84 Z" fill="${INK}" stroke-width="3"/>
+<path d="M20,70 C28,40 18,20 30,0 C40,20 34,44 26,70 Z" fill="url(#eg)" stroke="none"/>
+<path d="M40,90 L150,90 L150,60 C150,40 120,40 120,60 L120,90" fill="${INK}" stroke-width="3"/>
+<line x1="60" y1="70" x2="110" y2="70" stroke-width="2"/>
+${star(-110, -120, 14)}${star(90, -150, 8)}${star(-20, -180, 6)}` },
+
+  // عمود يونانيّ تحت شمس الصباح: دفاع سقراط
+  "apology-of-socrates": { bg: ["#140e08", "#3a2a16", "#a07a4a"], frame: "arch", art: `
+<circle cx="0" cy="-130" r="44" fill="url(#eg)" stroke="none" opacity=".9"/>
+<rect x="-46" y="-40" width="92" height="20" fill="${INK}" stroke-width="4"/>
+<rect x="-34" y="-20" width="68" height="150" fill="${INK}" stroke-width="4"/>
+<line x1="-17" y1="-20" x2="-17" y2="130" stroke-width="2"/><line x1="0" y1="-20" x2="0" y2="130" stroke-width="2"/><line x1="17" y1="-20" x2="17" y2="130" stroke-width="2"/>
+<rect x="-56" y="130" width="112" height="22" fill="${INK}" stroke-width="4"/>
+${star(-130, -60, 8)}${star(130, -70, 8)}${star(-90, -170, 5)}${star(100, -170, 5)}` },
 };
+BOOKS["iliad-4"] = BOOKS["iliad-1"];
+BOOKS["odyssey-4"] = BOOKS["odyssey-1"];
 BOOKS["iliad-2"] = BOOKS["iliad-1"];
 BOOKS["odyssey-2"] = BOOKS["odyssey-1"];
 BOOKS["iliad-3"] = BOOKS["iliad-1"];

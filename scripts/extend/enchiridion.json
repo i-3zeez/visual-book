@@ -1,0 +1,89 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "ما في أيدينا",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مصباح زيت على طاولة حجرية بجانب لفافة.",
+        "prompt": "An oil lamp on a stone table beside a scroll",
+        "moods": [
+          "wisdom",
+          "serenity"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "السفينة الراسية",
+        "kind": "sea",
+        "mood": "تأمّل",
+        "description": "سفينة قديمة راسية قرب ساحل صخري.",
+        "prompt": "An ancient ship anchored by a rocky shore",
+        "moods": [
+          "patience",
+          "contemplation"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "الطريق الهادئ",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "طريق ريفي بين أشجار الزيتون عند الغروب.",
+        "prompt": "A country road among olive trees at sunset",
+        "moods": [
+          "freedom",
+          "serenity"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "المدينة القديمة",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "أطلال مدينة رومانية بأعمدة قائمة.",
+        "prompt": "Ruins of a Roman city with standing columns",
+        "moods": [
+          "loyalty",
+          "wisdom"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "الرواق",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "رواق ذو أعمدة يطلّ على البحر.",
+        "prompt": "A colonnaded portico overlooking the sea",
+        "moods": [
+          "contemplation",
+          "patience"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "title": "الأفق",
+        "kind": "sea",
+        "mood": "تأمّل",
+        "description": "بحر هادئ عند الفجر وأفق مفتوح.",
+        "prompt": "A calm sea at dawn with an open horizon",
+        "moods": [
+          "hope",
+          "wisdom"
+        ]
+      }
+    ]
+  }
+}

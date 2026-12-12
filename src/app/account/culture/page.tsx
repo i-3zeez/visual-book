@@ -3,6 +3,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { CultureClient } from "@/components/CultureClient";
 import { getAccountBooks } from "@/lib/account-books";
 import "../../account.css";
+import "../../people.css";
 import "../../visitors.css";
 
 export const metadata: Metadata = {

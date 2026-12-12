@@ -334,6 +334,16 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
       setEmailChanged(true);
       history.replaceState(null, "", location.pathname);
     }
+    // قالب الرسالة برابط marqom.net نفسه: /account?token_hash=…&type=email_change
+    const q = new URLSearchParams(location.search);
+    const tokenHash = q.get("token_hash");
+    if (tokenHash && q.get("type") === "email_change") {
+      history.replaceState(null, "", location.pathname);
+      getSupabase()
+        .then((sb) => sb.auth.verifyOtp({ token_hash: tokenHash, type: "email_change" }))
+        .then(({ error }) => { if (!error) setEmailChanged(true); })
+        .catch(() => undefined);
+    }
   }, []);
 
   async function getToken() {

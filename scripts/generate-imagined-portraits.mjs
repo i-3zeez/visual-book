@@ -146,6 +146,7 @@ export const PEOPLE = {
   "fadwa-tuqan": { female: true, hat: "scarf", scarf: "#6b4a6b", dress: "modest", robe: "#3a4a5a", ornament: "ring", props: ["quill", "palm"], bg: "rose" },
   "ghazi-algosaibi": { hat: "ghutra", ghutraRed: true, dress: "thobe", robe: "#2b2620", ornament: "star", beard: "short", beardColor: "#4a4038", glasses: true, props: ["books", "palm"], bg: "sand" },
   "ihsan-abdel-quddous": { ...MODERN, hairColor: "#2b2b2b", robe: "#2a3a5a", tie: "#a8823e", props: ["pen"], bg: "sky" },
+  "al-maghut": { ...MODERN, hair: "receding", hairColor: "#4a4038", beard: "moustache", beardColor: "#4a4038", robe: "#3a3f4a", tie: null, props: ["pen"], bg: "stone" },
   "jabra": { ...MODERN, hair: "receding", hairColor: "#7a746a", beardColor: "#7a746a", robe: "#4a3a2a", tie: "#2f5e4e", glasses: true, props: ["books", "palette"], bg: "sage" },
   "muzaffar-al-nawab": { ...MODERN, hair: "receding", hairColor: "#d9d6cf", beardColor: "#d9d6cf", robe: "#2f3a2f", tie: null, age: "old", props: ["quill"], bg: "sage" },
   "salah-abdel-sabour": { ...MODERN, hairColor: "#2b2b2b", robe: "#3a3a4a", tie: "#6b2a2a", glasses: true, props: ["scroll"], bg: "stone", skin: "tan" },

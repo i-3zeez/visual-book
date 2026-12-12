@@ -333,7 +333,7 @@ span.acc-avatar { cursor: default; }
 .acs-field textarea { min-height: 3.6rem; resize: vertical; }
 .acs-hint { margin: 0; font-size: 0.8rem; color: var(--muted); }
 .acs-check { font-size: 0.85rem; margin-top: 0.2rem; }
-.acs-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.acs-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
 .acs .btn-sm { padding: 0.4rem 0.9rem; font-size: 0.88rem; }
 .acs-inline { display: flex; gap: 0.5rem; max-width: 460px; }
 .acs .bp-field { padding: 0.5rem 0.75rem; border-radius: 10px; font-size: 0.95rem; }
@@ -409,4 +409,30 @@ span.acc-avatar { cursor: default; }
   background:
     linear-gradient(to top left, transparent calc(50% - 1px), #c0392b calc(50% - 1px), #c0392b calc(50% + 1px), transparent calc(50% + 1px)),
     var(--bg);
+}
+
+/* ——— روابط جداول الحساب والنصوص الفارغة: خطّ متقطّع يُرسم من اليمين لليسار عند التأشير فقط
+   (نفس تأثير فهارس العلوم وجدول الأمراض، طلبه 12 ديسمبر) ——— */
+html :is(.acc-table, .acc-empty) a:not(.btn) {
+  border-bottom: 0 !important; text-decoration: none;
+  padding-bottom: 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background: repeating-linear-gradient(to left, currentColor 0 7px, transparent 7px 11px) right bottom / 0% 1.5px no-repeat;
+  transition: background-size 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s, color 0.3s ease;
+}
+html :is(.acc-table, .acc-empty) a:not(.btn):is(:focus-visible, :active) { background-size: 100% 1.5px; color: var(--gold, var(--accent)); }
+.acc-table tbody tr { transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.acc-table .acc-link { text-decoration: none; transition: color 0.3s ease, transform 0.3s ease; display: inline-block; }
+@media (hover: hover) {
+  html .acc-empty a:not(.btn):hover { background-size: 100% 1.5px; color: var(--gold, var(--accent)); }
+  /* الصفّ كلّه: خلفية ذهبية خفيفة وشريط ذهبي يمين، ويُرسم الخطّ تحت روابطه */
+  .acc-table tbody tr:hover {
+    background-color: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent);
+    box-shadow: inset -3px 0 0 var(--gold, var(--accent));
+  }
+  html .acc-table tbody tr:hover a:not(.btn) { background-size: 100% 1.5px; }
+  html .acc-table tbody tr a:not(.btn):hover { color: var(--gold, var(--accent)); }
+  .acc-table .acc-link:hover { color: #c0392b; transform: scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html :is(.acc-table, .acc-empty) a, .acc-table tbody tr, .acc-table .acc-link { transition: none; }
 }

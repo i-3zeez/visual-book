@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { authEnabled, callbackUrl, getSupabase, memberHref, NEXT_KEY, SOCIAL, useSession } from "@/lib/auth";
+import { authEnabled, callbackUrl, getSupabase, NEXT_KEY, SOCIAL, useSession } from "@/lib/auth";
 import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, uploadAvatar, type Profile } from "@/lib/account";
 import { TitlePicker, titleLabel } from "@/lib/member-titles";
 import { initialOf } from "./AccountButton";
@@ -503,7 +503,6 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
             <button className="btn btn-primary btn-sm" type="submit" disabled={!dirty || saving === "saving"}>
               {saving === "saving" ? "يُحفظ…" : saving === "saved" ? "حُفظ ✓" : "احفظ التغييرات"}
             </button>
-            <Link className="btn btn-sm" href={memberHref(userId)}>صفحتي كما يراها الأعضاء</Link>
           </div>
         </form>
       ),

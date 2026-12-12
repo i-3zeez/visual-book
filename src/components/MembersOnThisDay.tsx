@@ -1,14 +1,13 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { memberHref, membersOnDay, type MemberDay } from "@/lib/members-day";
+import { membersOnDay, type MemberDay } from "@/lib/members-day";
 import { arNum } from "@/lib/on-this-day-types";
 import { MemberTitle, nameColor } from "@/lib/member-titles";
 
 /** سطر الذكرى لعضو: انضمامه إلى مَرقوم، أو ميلاده بلقبه */
 export function MemberDayText({ m }: { m: MemberDay }) {
-  const name = <Link href={memberHref(m.id)} className={`otd-name ${nameColor(m.title_id, m.title_plain)}`}>{m.name}</Link>;
+  const name = <span className={`otd-name ${nameColor(m.title_id, m.title_plain)}`}>{m.name}</span>;
   return m.kind === "join"
     ? <>انضمام {name} إلى مَرقوم في أبرك ساعة</>
     : <>ميلاد {name} (<MemberTitle id={m.title_id} plain={m.title_plain} />)</>;

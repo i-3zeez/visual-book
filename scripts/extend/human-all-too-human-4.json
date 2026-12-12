@@ -1,0 +1,67 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "عازف البيان",
+    "kind": "palace",
+    "mood": "تأمّل",
+    "description": "بيان كبير مفتوح في قاعة موسيقى قديمة مضاءة بالشموع.",
+    "prompt": "A grand piano open in an old 19th-century concert hall lit by candles, no people",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "النقش البارز",
+    "kind": "study",
+    "mood": "دهشة",
+    "description": "نقش حجريّ بارز لزخارف نباتية يخرج نصفه من جدار.",
+    "prompt": "A stone relief of foliage ornaments half emerging from a wall, raking light",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "178. الناقص بوصفه المؤثّر"
+   },
+   {
+    "title": "الكتاب والكهرمان",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "حشرة محفوظة في قطعة كهرمان بجانب كتاب قديم مفتوح.",
+    "prompt": "An insect preserved in a piece of amber beside an old open book, warm light",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "208. الكتاب وقد صار إنساناً تقريباً"
+   },
+   {
+    "title": "مساء الخريف",
+    "kind": "garden",
+    "mood": "سكينة",
+    "description": "شجرة تسقط ثمارها في بستان هادئ في مساء خريفيّ.",
+    "prompt": "A tree dropping ripe fruit in a quiet orchard on an autumn evening",
+    "moods": [
+     "serenity"
+    ],
+    "anchor": "210. خصب هادئ"
+   },
+   {
+    "title": "الحجر والعمارة",
+    "kind": "palace",
+    "mood": "تأمّل",
+    "description": "أعمدة معبد يونانيّ قديم في ضوء الغروب.",
+    "prompt": "Columns of an ancient Greek temple in sunset light, no statues",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "218. الحجر صار حجراً"
+   }
+  ]
+ }
+}

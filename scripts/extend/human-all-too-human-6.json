@@ -1,0 +1,80 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الغصن المطعَّم",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "غصن شجرة مطعَّم في بستان عند الصباح.",
+    "prompt": "A grafted branch on a fruit tree in an orchard at morning",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "الطريق الآخر",
+    "kind": "mountain",
+    "mood": "تأمّل",
+    "description": "درب جبليّ يفترق عن الطريق المألوف.",
+    "prompt": "A mountain path branching away from the common road",
+    "moods": [
+     "freedom"
+    ],
+    "anchor": "**225."
+   }
+  ],
+  "1": [
+   {
+    "title": "السجين والنافذة",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "نافذة سجن صغيرة يدخل منها ضوء.",
+    "prompt": "A small prison window with light streaming in",
+    "moods": [
+     "freedom"
+    ]
+   },
+   {
+    "title": "الغابة",
+    "kind": "forest",
+    "mood": "تأمّل",
+    "description": "غابة كثيفة يخرج منها درب إلى فسحة مضيئة.",
+    "prompt": "A dense forest with a path leading to a bright clearing",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "**234."
+   }
+  ],
+  "2": [
+   {
+    "title": "المناطق الاستوائية",
+    "kind": "storm",
+    "mood": "تأمّل",
+    "description": "غابة استوائية تحت عاصفة مفاجئة.",
+    "prompt": "A tropical forest under a sudden storm, vivid colors",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "فلورنسا",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "أسطح فلورنسا وقبابها عند الغروب.",
+    "prompt": "Rooftops of Florence at sunset, Renaissance city, no crosses",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**237."
+   }
+  ]
+ }
+}

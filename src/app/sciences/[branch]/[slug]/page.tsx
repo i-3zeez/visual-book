@@ -101,7 +101,7 @@ export default async function ScienceEntryPage({ params }: Props) {
           )}
 
           <section className="section" id="about">
-            <h2>{e.formula ? "نصّ القانون وشرحه" : "عن المادة"}</h2>
+            <h2>{e.formula ? "نصّ القانون وشرحه" : e.kind === "diseases" ? "عن المرض" : "عن الموضوع"}</h2>
             <div className="prose">{e.body.map((t, i) => <p key={i}><M names={names} L={lBody} text={t} /></p>)}</div>
           </section>
 

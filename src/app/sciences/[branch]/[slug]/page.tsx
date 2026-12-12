@@ -6,7 +6,7 @@ import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { getAllScienceEntries, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
+import { fieldOf, isNatural, getAllScienceEntries, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
 import { getPersonLinker } from "@/lib/person-links";
 import { isUnitUse, linkPeople, type LinkCtx } from "@/components/PeopleText";
 import "../../sciences.css";
@@ -58,6 +58,7 @@ export default async function ScienceEntryPage({ params }: Props) {
   if (!e) notFound();
   const b = getBranch(branch)!;
   const kind = kindOf(b, e.kind);
+  const field = fieldOf(b.id);
   const peopleMap = await getPeopleMap();
   const names = await getScienceNames();
   const linker = await getPersonLinker();
@@ -76,6 +77,7 @@ export default async function ScienceEntryPage({ params }: Props) {
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span>
+          <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${b.id}`}>{b.name}</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${b.id}#${e.kind}`}>{kind?.name}</Link>
         </nav>
@@ -155,7 +157,7 @@ export default async function ScienceEntryPage({ params }: Props) {
 
           {!!people.length && (
             <section className="section" id="people">
-              <h2>{people.length > 1 ? "العلماء المرتبطون" : "العالِم المرتبط"}</h2>
+              <h2>{isNatural(b.id) ? (people.length > 1 ? "العلماء المرتبطون" : "العالِم المرتبط") : people.length > 1 ? "الأعلام المرتبطون" : "العلَم المرتبط"}</h2>
               <div className="pp-grid pp-grid-sm">{people.map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}</div>
             </section>
           )}

@@ -101,7 +101,7 @@ export function SiteNav() {
           {links.map((e) => (
             <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
               {e.name}
-              {id !== "explore" && <span className="nav-sheet-desc">{e.description}</span>}
+              {id !== "explore" && <span className={`nav-sheet-desc${e.description.length > 73 ? " is-long" : ""}`}>{e.description}</span>}
             </Link>
           ))}
         </div>

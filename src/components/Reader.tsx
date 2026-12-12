@@ -127,7 +127,7 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
       data-motion={prefs.motion ? "on" : "off"}
     >
       <header className="reader-bar">
-        <Link href="/" className="brand reader-brand" aria-label="منصّة مَرقوم — الرئيسية">
+        <Link href="/" className="brand reader-brand" data-touch-fx="" aria-label="منصّة مَرقوم — الرئيسية">
           <span className="brand-logo"><LogoRays /><LogoMark /></span>
           <span className="brand-mark">مَرقوم</span>
         </Link>

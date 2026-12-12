@@ -26,7 +26,7 @@
 }
 a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 
-/* ——— المجلّة تنفتح على صفحتين: عند المرور، وعلى الجوال حين تظهر في الشاشة (MagAutoOpen) ———
+/* ——— المجلّة تنفتح على صفحتين: عند المرور، وعلى الجوال لمسة تفتحها وأخرى تطويها (TouchFx) ———
    الغلاف ينقلب ١٨٠° على كعبه الأيمن (كالمجلّة العربية) فيصير باطنه الصفحة اليمنى، وتظهر تحته الصفحة اليسرى،
    ثم تتقلّب الأوراق واحدة بعد الأخرى من اليسار إلى اليمين. المشهد كله يصغر ويتوسّط مكان الغلاف ليتّسع للصفحتين،
    وعلى الشاشات الضيّقة يصغر أكثر فلا يخرج عن عرض الجوال. */
@@ -115,18 +115,32 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0;
   background: linear-gradient(105deg, transparent 28%, rgba(255, 255, 255, 0.16) 44%, rgba(255, 255, 255, 0.32) 50%, rgba(255, 255, 255, 0.16) 56%, transparent 72%) -150% 0 / 250% 100% no-repeat;
 }
+/* على اللمس: لمسة تفتح المجلّة وأخرى تطويها (TouchFx)؛ ‎:hover للمؤشّر فقط حتى لا يعلق مفتوحاً */
 @media (prefers-reduced-motion: no-preference) {
-  .mag-book:is(:hover, :focus-visible, .is-open) { z-index: 4; }
-  .mag-book:is(:hover, :focus-visible, .is-open) .mag-spread {
+  .mag-book:is(:focus-visible, [data-fx-on]) { z-index: 4; }
+  .mag-book:is(:focus-visible, [data-fx-on]) .mag-spread {
     transform: translateX(-50%) scale(var(--spread-s));
     transition-delay: 0s;
   }
-  .mag-book:is(:hover, :focus-visible, .is-open) .mag-flap { transform: rotateY(180deg); transition-delay: 0.1s; }
-  .mag-book:is(:hover, :focus-visible, .is-open) .mag-leaf:not(.mag-leaf-base) {
+  .mag-book:is(:focus-visible, [data-fx-on]) .mag-flap { transform: rotateY(180deg); transition-delay: 0.1s; }
+  .mag-book:is(:focus-visible, [data-fx-on]) .mag-leaf:not(.mag-leaf-base) {
     transform: rotateY(180deg) translateZ(calc((var(--i) + 1) * -1px));
     transition-delay: calc(1.05s + var(--i) * 0.55s);
   }
-  .mag-book:is(:hover, :focus-visible, .is-open) .mag-cover .mag-shine { animation: mag-shine 1.1s ease-out; }
+  .mag-book:is(:focus-visible, [data-fx-on]) .mag-cover .mag-shine { animation: mag-shine 1.1s ease-out; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .mag-book:hover { z-index: 4; }
+  .mag-book:hover .mag-spread {
+    transform: translateX(-50%) scale(var(--spread-s));
+    transition-delay: 0s;
+  }
+  .mag-book:hover .mag-flap { transform: rotateY(180deg); transition-delay: 0.1s; }
+  .mag-book:hover .mag-leaf:not(.mag-leaf-base) {
+    transform: rotateY(180deg) translateZ(calc((var(--i) + 1) * -1px));
+    transition-delay: calc(1.05s + var(--i) * 0.55s);
+  }
+  .mag-book:hover .mag-cover .mag-shine { animation: mag-shine 1.1s ease-out; }
 }
 @keyframes mag-shine {
   0% { opacity: 1; background-position: -150% 0; }

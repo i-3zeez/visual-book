@@ -732,6 +732,8 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
   opacity: 0; visibility: hidden; transform: translateY(-8px);
   transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s;
 }
+/* اللوح مفتوح: الصفحة الرئيسية خلفه ثابتة لا تتمرّر (SiteNav) */
+html.nav-locked, html.nav-locked body { overflow: hidden; overscroll-behavior: none; }
 .nav-sheet[data-open] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s; }
 .nav-sheet > nav { display: grid; padding: 0.5rem 1rem 1rem; }
 .nav-sheet-item {
@@ -740,6 +742,9 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
   background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; text-align: start;
 }
 .nav-sheet-item .nav-chev { width: 18px; height: 18px; }
+.nav-sheet-account { color: var(--accent); font-weight: 700; }
+.nav-sheet-account > span { display: inline-flex; align-items: center; gap: 0.5rem; }
+.nav-sheet-icon { width: 20px; height: 20px; }
 .nav-sheet-group[data-open] > .nav-sheet-item { color: var(--accent); }
 /* انفتاح الفروع بارتفاع متدرّج (grid 0fr → 1fr) */
 .nav-sheet-subs { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease); }
@@ -1927,8 +1932,14 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   -webkit-mask-size: 1260px 630px; mask-size: 1260px 630px;
   -webkit-mask-position: -578px -126px; mask-position: -578px -126px;
 }
-.hero-logo-fx:hover .hero-logo-fx-layer, .hero-logo-fx.is-on .hero-logo-fx-layer { opacity: 0.2; transform: translate(-50%, -50%) scale(1); }
-.hero-logo-fx:hover .logo-mark, .hero-logo-fx.is-on .logo-mark { transform: rotate(45deg); }
+/* ‎:hover فقط للأجهزة ذات المؤشّر؛ على اللمس لا يعلق التأثير: لمسة تفعّله وأخرى ترجعه (TouchFx ← data-fx-on) */
+@media (hover: hover) {
+  .hero-logo-fx:hover .hero-logo-fx-layer { opacity: 0.2; transform: translate(-50%, -50%) scale(1); }
+  .hero-logo-fx:hover .logo-mark { transform: rotate(45deg); }
+  .brand:hover .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
+}
+.hero-logo-fx[data-fx-on] .hero-logo-fx-layer { opacity: 0.2; transform: translate(-50%, -50%) scale(1); }
+.hero-logo-fx[data-fx-on] .logo-mark { transform: rotate(45deg); }
 
 /* شعار الترويسة: أشعّة ذهبية خلفه عند التأشير */
 .brand-logo { position: relative; display: inline-flex; }
@@ -1938,7 +1949,7 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   opacity: 0; transform: translate(-50%, -50%) scale(0.6) rotate(-20deg);
   transition: opacity 0.5s var(--ease), transform 0.8s var(--ease);
 }
-.brand:hover .logo-rays, .brand:focus-visible .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
+.brand:is(:focus-visible, [data-fx-on]) .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
 @media (prefers-reduced-motion: reduce) { .hero-logo-fx-layer, .logo-rays { transition: none; } }
 
 /* داخل الفقرات: سهم اسم العلَم يرتفع فوق نهاية الاسم بدل أن يغطّي الكلمة التالية */

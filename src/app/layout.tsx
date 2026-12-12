@@ -7,6 +7,7 @@ import "./globals.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
+import { TouchFx } from "@/components/TouchFx";
 import { QuickNav } from "@/components/QuickNav";
 import { CursorGlow } from "@/components/CursorGlow";
 import { ScrollMemory } from "@/components/ScrollMemory";
@@ -17,7 +18,7 @@ import { TocSpy } from "@/components/TocSpy";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
-  title: { default: "مَرقوم — منصّة القراءة المرئية", template: "%s · مَرقوم" },
+  title: { default: "مَرقوم — موسوعة الثقافة الرقمية", template: "%s · مَرقوم" },
   description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة.",
   applicationName: "مَرقوم",
   alternates: { canonical: "/" },
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ar_SA",
     siteName: "مَرقوم",
-    title: "مَرقوم — منصّة القراءة المرئية",
+    title: "مَرقوم — موسوعة الثقافة الرقمية",
     description: "نصوص أدبية خالدة تُقرأ وتُرى.",
   },
 };
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ReadingSync />
         <SameLinkReload />
         <TocSpy />
+        <TouchFx />
       </body>
     </html>
   );

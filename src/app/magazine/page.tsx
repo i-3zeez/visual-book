@@ -66,7 +66,7 @@ export default async function MagazinePage() {
               {issues.slice(1).map((i) => (
                 <div key={i.slug} className="mag-archive-item">
                   <MagazineCover issue={i} size="small" />
-                  <div><strong>العدد {arabicNumber(i.number)}</strong> · {i.month}</div>
+                  <div><Link href={issueHref(i.slug)}><strong>العدد {arabicNumber(i.number)}</strong> · {i.month}</Link></div>
                 </div>
               ))}
             </div>

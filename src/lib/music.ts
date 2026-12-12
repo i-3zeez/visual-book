@@ -6,8 +6,9 @@ import { useSyncExternalStore } from "react";
  * موسيقى الموقع الخلفية: مقطوعة «مَرقوم» تظهر تدريجياً عند فتح الموقع وتتكرّر بلا انقطاع طوال التصفّح
  * بمستوى ٢٥٪. عنصر الصوت واحد على مستوى الوحدة، فلا ينقطع عند التنقّل بين الصفحات.
  *
- * - المتصفحات تمنع التشغيل التلقائي بالصوت قبل أول تفاعل؛ فإن رُفض نبدأ مع أول
- *   نقرة أو لمسة أو ضغطة مفتاح أو تمرير.
+ * - المتصفحات (خصوصاً الجوال) تمنع الصوت قبل أول تفاعل؛ فإن رُفض تبدأ المقطوعة صامتة فوراً
+ *   ويرتفع صوتها مع أول لمسة أو نقرة أو ضغطة مفتاح في أي مكان، ثم تبقى شغّالة طول التصفّح.
+ * - إن أوقفها النظام (مكالمة، قفل الشاشة) تعود حين يرجع الزائر.
  * - تخفت الموسيقى وتتوقف حين يبدأ أي إلقاء صوتي في القارئ، وتعود حين يتوقف.
  * - اختيار الكتم يُحفظ على الجهاز.
  * - إن حمّل المتصفح الصفحة التالية تحميلاً كاملاً عند التنقّل داخل الموقع (يحدث أحياناً على
@@ -123,43 +124,94 @@ function shouldPlay() {
   return !state.muted && !ducked;
 }
 
-/** يحاول التشغيل؛ يعيد false إن منعه المتصفح */
+/** هل الحدث الجاري تفاعل حقيقي يسمح فيه المتصفح بالصوت؟ (إن لم يدعم المتصفح السؤال نجرّب) */
+function hasActivation() {
+  const ua = (navigator as Navigator & { userActivation?: { isActive: boolean } }).userActivation;
+  return !ua || ua.isActive;
+}
+
+function syncPlaying() {
+  set({ playing: !!audio && !audio.paused && !audio.muted });
+}
+
+/**
+ * الجوال يمنع الصوت قبل أول لمسة. حتى لا تبدأ المقطوعة متأخرة أو من أولها، نشغّلها صامتة فوراً
+ * (وهذا مسموح) فتجري مع فتح الموقع، ثم يُرفع الصوت مع أول لمسة في أي مكان.
+ */
+async function playSilently() {
+  if (!audio || !audio.paused) return;
+  audio.muted = true;
+  try { await audio.play(); } catch { audio.muted = false; }
+  syncPlaying();
+}
+
+/** يحاول التشغيل بالصوت؛ يعيد false إن منعه المتصفح */
 async function tryPlay(): Promise<boolean> {
   if (!audio || !shouldPlay()) return true;
-  if (!audio.paused) { fadeTo(MUSIC_VOLUME); return true; }
-  audio.volume = 0;
+  const a = audio;
+  if (!a.paused && !a.muted) { fadeTo(MUSIC_VOLUME); return true; }
+  if (!a.paused && a.muted) {
+    // تعمل صامتة: رفع الكتم يحتاج لمسة حقيقية وإلا أوقفها المتصفح
+    if (!hasActivation()) return false;
+    a.volume = 0;
+    a.muted = false;
+    if (a.paused) { void playSilently(); return false; }
+    resumeFrom = null;
+    fadeTo(MUSIC_VOLUME, undefined, RESUME_FADE_MS, Math.sqrt);
+    syncPlaying();
+    return true;
+  }
+  a.muted = false;
+  a.volume = 0;
   const resuming = resumeFrom !== null;
   try {
-    await audio.play();
+    await a.play();
     resumeFrom = null;
     fadeTo(MUSIC_VOLUME, undefined, resuming ? RESUME_FADE_MS : FADE_IN_MS, Math.sqrt);
+    syncPlaying();
     return true;
   } catch {
+    void playSilently();
     return false;
   }
 }
 
+/** إيقاف مقصود (كتم أو إلقاء)، لا انقطاع من النظام */
+let stopping = false;
 function stop() {
   if (!audio || audio.paused) return;
   const a = audio;
-  fadeTo(0, () => a.pause());
+  stopping = true;
+  fadeTo(0, () => { a.pause(); stopping = false; });
 }
 
 /**
  * المتصفحات لا تسمح بالتشغيل إلا داخل حدث «تفعيل» حقيقي: في الجوّال هو رفع الإصبع
  * (touchend / pointerup / click) لا لمسه (touchstart)، والتمرير لا يُعدّ تفاعلاً أصلاً.
- * فنستمع لكل هذه الأحداث حتى تبدأ الموسيقى مع أول لمسة مكتملة بدل أن تنتظر نقرة لاحقة.
+ * فنستمع لكل هذه الأحداث حتى يرتفع الصوت مع أول لمسة مكتملة بدل أن ينتظر نقرة لاحقة.
  */
 const UNLOCK_EVENTS = [
   "pointerdown", "pointerup", "mousedown", "touchstart", "touchend", "click",
   "keydown", "keyup", "wheel", "scroll",
 ] as const;
 
+let waiting = false;
 function waitForInteraction() {
+  if (waiting) return;
+  waiting = true;
   const unlock = async () => {
-    if (await tryPlay()) UNLOCK_EVENTS.forEach((e) => window.removeEventListener(e, unlock, true));
+    if (await tryPlay()) {
+      waiting = false;
+      UNLOCK_EVENTS.forEach((e) => window.removeEventListener(e, unlock, true));
+    }
   };
   UNLOCK_EVENTS.forEach((e) => window.addEventListener(e, unlock, { capture: true, passive: true }));
+}
+
+/** إن توقّفت المقطوعة لسبب خارج الموقع (مكالمة، قفل الشاشة، تبويب آخر في الجوال) نعيدها فوراً أو مع أول لمسة */
+function revive() {
+  if (!audio || !shouldPlay() || (!audio.paused && !audio.muted)) return;
+  void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });
 }
 
 /** يُستدعى مرة واحدة من المكوّن الجذري */
@@ -184,8 +236,12 @@ export function startMusic() {
   audio.preload = "auto";
   audio.volume = 0;
   audio.dataset.role = "background-music";
-  audio.addEventListener("play", () => set({ playing: true }));
-  audio.addEventListener("pause", () => set({ playing: false }));
+  audio.addEventListener("play", syncPlaying);
+  audio.addEventListener("volumechange", syncPlaying);
+  audio.addEventListener("pause", () => {
+    syncPlaying();
+    if (!stopping && document.visibilityState === "visible") revive();
+  });
   resumeFrom = readResumePosition();
   seekToResume(audio);
 
@@ -199,10 +255,12 @@ export function startMusic() {
   // فكانت الموسيقى تخفت إلى الصمت وتبقى صامتة
   window.addEventListener("pagehide", fadeOutOnLeave);
   // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي
-  window.addEventListener("pageshow", (e) => { if (e.persisted) void tryPlay(); });
-  // عودة التبويب إلى الواجهة: إن خفت الصوت لسبب عابر نعيده إلى مستواه
+  window.addEventListener("pageshow", (e) => { if (e.persisted) revive(); });
+  // عودة التبويب إلى الواجهة: إن خفت الصوت أو أوقفه النظام (الجوال) نعيده
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && audio && !audio.paused && shouldPlay() && audio.volume < MUSIC_VOLUME - 0.01) fadeTo(MUSIC_VOLUME);
+    if (document.visibilityState !== "visible" || !audio || !shouldPlay()) return;
+    if (audio.paused || audio.muted) revive();
+    else if (audio.volume < MUSIC_VOLUME - 0.01) fadeTo(MUSIC_VOLUME);
   });
 
   // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)

@@ -5,7 +5,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
-import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
+import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
+import { authEnabled, useMe } from "@/lib/auth";
 
 const shelves = SHELVES as readonly ShelfDef[];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
@@ -38,12 +39,39 @@ export function SiteNav() {
   const navRef = useRef<HTMLElement>(null);
   const sheetRef = useRef<HTMLDivElement>(null);
   const uid = useId();
+  const me = useMe();
   const closeAll = () => { setOpen(null); setSheet(false); };
 
   useDismiss(open !== null && !sheet, () => setOpen(null), navRef);
   useDismiss(sheet, closeAll, sheetRef);
   // الانتقال إلى صفحة أخرى يغلق القوائم
   useEffect(closeAll, [pathname]);
+  // لوح الجوال مفتوح: الصفحة خلفه لا تتحرّك مع السحب، ويتمرّر اللوح وحده
+  useEffect(() => {
+    if (!sheet) return;
+    const root = document.documentElement;
+    root.classList.add("nav-locked");
+    const panel = sheetRef.current?.querySelector<HTMLElement>(".nav-sheet");
+    let startY = 0;
+    const onStart = (e: TouchEvent) => { startY = e.touches[0]?.clientY ?? 0; };
+    const onMove = (e: TouchEvent) => {
+      if (!e.cancelable) return;
+      const t = e.target as Node | null;
+      if (!panel || !t || !panel.contains(t)) { e.preventDefault(); return; }
+      // داخل اللوح: يُمنع السحب فقط حين يبلغ اللوح أوّله أو آخره، فلا ينتقل التمرير للصفحة
+      const dy = (e.touches[0]?.clientY ?? 0) - startY;
+      const atTop = panel.scrollTop <= 0;
+      const atEnd = panel.scrollTop + panel.clientHeight >= panel.scrollHeight - 1;
+      if ((dy > 0 && atTop) || (dy < 0 && atEnd)) e.preventDefault();
+    };
+    document.addEventListener("touchstart", onStart, { passive: true });
+    document.addEventListener("touchmove", onMove, { passive: false });
+    return () => {
+      root.classList.remove("nav-locked");
+      document.removeEventListener("touchstart", onStart);
+      document.removeEventListener("touchmove", onMove);
+    };
+  }, [sheet]);
 
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
   const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
@@ -200,6 +228,21 @@ export function SiteNav() {
             {sheetMenu("arts", "الفنون", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}
+            {/* الأعضاء على الجوال: الدخول وإنشاء الحساب، أو صفحتا العضو */}
+            {authEnabled && (me ? (
+              <>
+                <Link className="nav-sheet-item nav-sheet-account" href="/account" onClick={closeAll}>
+                  <span><UserIcon className="nav-sheet-icon" /> الهوية الشخصية</span>
+                </Link>
+                <Link className="nav-sheet-item nav-sheet-account" href="/account/culture" onClick={closeAll}>
+                  <span><UserIcon className="nav-sheet-icon" /> الهوية الثقافية</span>
+                </Link>
+              </>
+            ) : (
+              <Link className="nav-sheet-item nav-sheet-account" href="/account" onClick={closeAll}>
+                <span><UserIcon className="nav-sheet-icon" /> تسجيل الدخول وإنشاء حساب</span>
+              </Link>
+            ))}
           </nav>
         </div>
       </div>

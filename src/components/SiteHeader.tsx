@@ -58,7 +58,7 @@ export function SiteHeader() {
     <ViewTransition name="site-header">
       <header className="site-header">
         <div className="container">
-          <Link href="/" className="brand" aria-label="منصّة مَرقوم — المكتبة">
+          <Link href="/" className="brand" data-touch-fx="" aria-label="منصّة مَرقوم — المكتبة">
             <span className="brand-logo"><LogoRays /><LogoMark /></span>
             <span className="brand-mark">مَرقوم</span>
             <span className="brand-sub">MARQOM</span>
@@ -83,7 +83,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Link href="/" className="brand footer-logo" aria-label="منصّة مَرقوم">
+          <Link href="/" className="brand footer-logo" data-touch-fx="" aria-label="منصّة مَرقوم">
             <span className="brand-logo"><LogoRays /><LogoMark size={26} /></span>
             <span className="brand-mark">مَرقوم</span>
           </Link>

@@ -1,0 +1,151 @@
+{
+  "slug": "berkeley",
+  "name": "جورج باركلي",
+  "nameLatin": "George Berkeley",
+  "wikidata": "Q82049",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "IE",
+  "countries": [
+    "GB",
+    "US"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1685,
+    "date": "1685-03-12",
+    "place": {
+      "name": "كيلكيني",
+      "country": "IE",
+      "lat": 52.65,
+      "lon": -7.25
+    }
+  },
+  "died": {
+    "year": 1753,
+    "date": "1753-01-14",
+    "place": {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26
+    }
+  },
+  "schools": [
+    "empiricism"
+  ],
+  "summary": "فيلسوف أيرلندي من أعلام التجريبية، قال إن وجود الأشياء هو أن تُدرَك.",
+  "portrait": {
+    "commons": "John Smibert - Bishop George Berkeley - Google Art Project (cropped).jpg",
+    "alt": "صورة جورج باركلي"
+  },
+  "bio": {
+    "early": [
+      "وُلد قرب كيلكيني في أيرلندا، ودرس في كلية ترينيتي بدبلن وصار زميلاً فيها شاباً."
+    ],
+    "life": [
+      "نشر في شبابه كتبه الكبرى: «مقالة في نظرية جديدة للإبصار» (1709)، و«رسالة في مبادئ المعرفة الإنسانية» (1710)، و«ثلاث محاورات بين هيلاس وفيلونوس» (1713).",
+      "سافر إلى رود آيلاند في أمريكا (1728–1731) يريد إنشاء كلية في برمودا، فلم يأتِ المال الموعود فعاد.",
+      "تولّى منصباً دينياً في كلوين بأيرلندا سنة 1734 وأقام فيها قرابة عشرين سنة."
+    ],
+    "death": [
+      "انتقل إلى أكسفورد سنة 1752، وتوفي فيها في 14 يناير 1753."
+    ],
+    "distinction": [
+      "«الوُجُودُ هُوَ الإِدْرَاكُ»: لا مادة خارج الإدراك.",
+      "نقد الأفكار المجرّدة عند لوك.",
+      "نظرية في الإبصار والمسافة."
+    ]
+  },
+  "works": [
+    {
+      "title": "مقالة في نظرية جديدة للإبصار",
+      "titleOriginal": "An Essay towards a New Theory of Vision",
+      "year": 1709,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "رسالة في مبادئ المعرفة الإنسانية",
+      "titleOriginal": "A Treatise Concerning the Principles of Human Knowledge",
+      "year": 1710,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "ثلاث محاورات بين هيلاس وفيلونوس",
+      "titleOriginal": "Three Dialogues between Hylas and Philonous",
+      "year": 1713,
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دبلن",
+      "country": "IE",
+      "lat": 53.35,
+      "lon": -6.26,
+      "from": 1700,
+      "to": 1713,
+      "note": "دراسته وكتبه الأولى"
+    },
+    {
+      "name": "نيوبورت، رود آيلاند",
+      "country": "US",
+      "lat": 41.49,
+      "lon": -71.31,
+      "from": 1729,
+      "to": 1731,
+      "note": "مشروع كلية برمودا"
+    },
+    {
+      "name": "كلوين",
+      "country": "IE",
+      "lat": 51.89,
+      "lon": -8.12,
+      "from": 1734,
+      "to": 1752
+    },
+    {
+      "name": "أكسفورد",
+      "country": "GB",
+      "lat": 51.75,
+      "lon": -1.26,
+      "from": 1752,
+      "to": 1753,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "locke",
+      "type": "wrote-about",
+      "note": "ناقش في «مبادئ المعرفة الإنسانية» قول لوك في الأفكار المجرّدة والمادة.",
+      "source": {
+        "name": "Wikipedia — George Berkeley",
+        "url": "https://en.wikipedia.org/wiki/George_Berkeley"
+      }
+    },
+    {
+      "to": "hume",
+      "type": "influenced",
+      "note": "بنى هيوم على تجريبية باركلي ونقده للأفكار المجرّدة.",
+      "source": {
+        "name": "Wikipedia — David Hume",
+        "url": "https://en.wikipedia.org/wiki/David_Hume"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — George Berkeley",
+      "url": "https://plato.stanford.edu/entries/berkeley/"
+    },
+    {
+      "name": "Wikipedia — George Berkeley",
+      "url": "https://en.wikipedia.org/wiki/George_Berkeley"
+    }
+  ]
+}

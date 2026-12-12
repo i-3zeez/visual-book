@@ -35,6 +35,7 @@
       "lon": 47.81
     }
   },
+  "schools": ["mutazila"],
   "summary": "أمير النثر العربي، كتب عن البخلاء والحيوان والبيان بأسلوب ساخر حيّ لا يملّ.",
   "portrait": {"commons": "Al-Jahiz stamp, 1968, Syria.jpg", "alt": "الجاحظ على طابع سوري (1968)", "imagined": true},
   "bio": {
@@ -74,6 +75,7 @@
     }
   ],
   "relations": [
+    {"to": "wasil-ibn-ata", "type": "wrote-about", "note": "روى الجاحظ في «البيان والتبيين» أخبار واصل وخطبه التي تجنّب فيها حرف الراء.", "source": {"name": "Wikipedia — Wasil ibn Ata", "url": "https://en.wikipedia.org/wiki/Wasil_ibn_Ata"}},
     {"to": "ibn-al-muqaffa", "type": "wrote-about", "note": "نقل الجاحظ في «البيان والتبيين» تعريف ابن المقفّع للبلاغة وأشاد ببيانه.", "source": {"name": "Wikipedia — Ibn al-Muqaffa'", "url": "https://en.wikipedia.org/wiki/Ibn_al-Muqaffa'"}}
   ],
   "journeys": [

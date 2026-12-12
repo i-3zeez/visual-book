@@ -1,0 +1,158 @@
+{
+  "slug": "fichte",
+  "name": "فيشته",
+  "fullName": "يوهان غوتليب فيشته",
+  "nameLatin": "Johann Gottlieb Fichte",
+  "wikidata": "Q102585",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "DE",
+  "era": "المثالية الألمانية",
+  "born": {
+    "year": 1762,
+    "date": "1762-05-19",
+    "place": {
+      "name": "رامناو",
+      "country": "DE",
+      "lat": 51.16,
+      "lon": 14.13
+    }
+  },
+  "died": {
+    "year": 1814,
+    "date": "1814-01-29",
+    "place": {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4
+    }
+  },
+  "schools": [
+    "german-idealism"
+  ],
+  "summary": "فيلسوف ألماني، أول أعلام المثالية الألمانية بعد كانط، وأول رئيس منتخب لجامعة برلين.",
+  "portrait": {
+    "commons": "Johann Gottlieb Fichte.jpg",
+    "alt": "صورة فيشته"
+  },
+  "bio": {
+    "early": [
+      "وُلد في قرية رامناو بسكسونيا لأسرة فقيرة من النسّاجين، فلفت نبوغه أحد النبلاء فتكفّل بتعليمه في مدرسة بفورتا ثم في يينا ولايبزيغ."
+    ],
+    "life": [
+      "قرأ فلسفة كانط فتعلّق بها، وزاره في كونيغسبرغ سنة 1791، ونُشر كتابه الأول بإعانته.",
+      "صار أستاذاً في جامعة يينا سنة 1794 فألقى فيها «أساس نظرية العلم»، فكان من تلاميذ فلسفته شيلنغ، ثم ترك يينا سنة 1799 إلى برلين.",
+      "ألقى في برلين أثناء احتلال نابليون «خطابات إلى الأمة الألمانية» (1808) يدعو فيها إلى نهضة بالتعليم.",
+      "شارك في تأسيس جامعة برلين وصار أول رئيس منتخب لها سنة 1811."
+    ],
+    "death": [
+      "أصابته حمّى التيفوس من زوجته التي كانت تمرّض الجرحى، فتوفي في برلين في 29 يناير 1814."
+    ],
+    "distinction": [
+      "فلسفة «الأَنَا» والفعل الحرّ.",
+      "الجسر بين كانط وهيغل.",
+      "«خطابات إلى الأمة الألمانية» والدعوة إلى التعليم."
+    ]
+  },
+  "works": [
+    {
+      "title": "أساس نظرية العلم",
+      "titleOriginal": "Grundlage der gesamten Wissenschaftslehre",
+      "year": 1794,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "مصير الإنسان",
+      "titleOriginal": "Die Bestimmung des Menschen",
+      "year": 1800,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "خطابات إلى الأمة الألمانية",
+      "titleOriginal": "Reden an die deutsche Nation",
+      "year": 1808,
+      "kind": "خطابات"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "رامناو",
+      "country": "DE",
+      "lat": 51.16,
+      "lon": 14.13,
+      "from": 1762,
+      "note": "مولده"
+    },
+    {
+      "name": "كونيغسبرغ",
+      "country": "RU",
+      "lat": 54.71,
+      "lon": 20.51,
+      "from": 1791,
+      "to": 1791,
+      "note": "زيارة كانط"
+    },
+    {
+      "name": "يينا",
+      "country": "DE",
+      "lat": 50.93,
+      "lon": 11.59,
+      "from": 1794,
+      "to": 1799,
+      "note": "أستاذيته"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1799,
+      "to": 1814,
+      "note": "الجامعة ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "kant",
+      "type": "met",
+      "note": "زار كانط في كونيغسبرغ سنة 1791، فأعانه كانط على نشر كتابه الأول.",
+      "source": {
+        "name": "Wikipedia — Johann Gottlieb Fichte",
+        "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Fichte"
+      }
+    },
+    {
+      "to": "schelling",
+      "type": "influenced",
+      "note": "بدأ شيلنغ فيلسوفاً على طريقة فيشته في يينا، ثم افترق عنه بفلسفة الطبيعة.",
+      "source": {
+        "name": "Wikipedia — Friedrich Wilhelm Joseph Schelling",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling"
+      }
+    },
+    {
+      "to": "hegel",
+      "type": "influenced",
+      "note": "انطلق هيغل في أول كتبه من المقارنة بين فلسفتي فيشته وشيلنغ.",
+      "source": {
+        "name": "Wikipedia — Johann Gottlieb Fichte",
+        "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Fichte"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Johann Gottlieb Fichte",
+      "url": "https://plato.stanford.edu/entries/johann-fichte/"
+    },
+    {
+      "name": "Wikipedia — Johann Gottlieb Fichte",
+      "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Fichte"
+    }
+  ]
+}

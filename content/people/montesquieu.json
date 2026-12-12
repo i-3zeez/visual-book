@@ -1,0 +1,137 @@
+{
+  "slug": "montesquieu",
+  "name": "مونتسكيو",
+  "fullName": "شارل لوي دي سيكوندا، بارون مونتسكيو",
+  "nameLatin": "Montesquieu",
+  "wikidata": "Q15975",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "فيلسوف",
+    "قاضٍ",
+    "كاتب"
+  ],
+  "country": "FR",
+  "countries": [
+    "GB",
+    "IT"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1689,
+    "date": "1689-01-18",
+    "place": {
+      "name": "لا بريد",
+      "country": "FR",
+      "lat": 44.68,
+      "lon": -0.53
+    }
+  },
+  "died": {
+    "year": 1755,
+    "date": "1755-02-10",
+    "place": {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35
+    }
+  },
+  "schools": [
+    "enlightenment"
+  ],
+  "summary": "فيلسوف وقاضٍ فرنسي، صاحب «روح الشرائع» ونظرية الفصل بين السلطات.",
+  "portrait": {
+    "commons": "Charles Montesquieu.jpg",
+    "alt": "صورة مونتسكيو"
+  },
+  "bio": {
+    "early": [
+      "وُلد في قصر لا بريد قرب بوردو، ودرس القانون، وورث عن عمّه رئاسة محكمة بوردو ولقب البارون مونتسكيو."
+    ],
+    "life": [
+      "نشر «الرسائل الفارسية» (1721) على لسان رحّالتين فارسيين يصفان مجتمع باريس، فاشتهر بها.",
+      "باع منصبه القضائي وسافر في أوروبا (1728–1731) فأقام في إنجلترا قرابة سنتين ودرس نظام حكمها.",
+      "أمضى قرابة عشرين سنة في تأليف «روح الشرائع» (1748)، فبحث فيه أثر المناخ والعادات في القوانين، ودعا إلى الفصل بين السلطات التشريعية والتنفيذية والقضائية."
+    ],
+    "death": [
+      "توفي في باريس في 10 فبراير 1755 وقد ضعف بصره."
+    ],
+    "distinction": [
+      "الفصل بين السلطات.",
+      "«روح الشرائع»: القوانين وصلتها بطبائع الأمم.",
+      "النقد الاجتماعي في «الرسائل الفارسية»."
+    ]
+  },
+  "works": [
+    {
+      "title": "الرسائل الفارسية",
+      "titleOriginal": "Lettres persanes",
+      "year": 1721,
+      "kind": "رواية رسائلية"
+    },
+    {
+      "title": "تأمّلات في أسباب عظمة الرومان وانحطاطهم",
+      "titleOriginal": "Considérations sur les causes de la grandeur des Romains et de leur décadence",
+      "year": 1734,
+      "kind": "تاريخ"
+    },
+    {
+      "title": "روح الشرائع",
+      "titleOriginal": "De l'esprit des lois",
+      "year": 1748,
+      "kind": "فكر سياسي"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "لا بريد",
+      "country": "FR",
+      "lat": 44.68,
+      "lon": -0.53,
+      "from": 1689,
+      "note": "مولده"
+    },
+    {
+      "name": "بوردو",
+      "country": "FR",
+      "lat": 44.84,
+      "lon": -0.58,
+      "from": 1714,
+      "to": 1726,
+      "note": "المحكمة"
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1729,
+      "to": 1731,
+      "note": "دراسة نظام الحكم الإنجليزي"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "to": 1755,
+      "note": "وفاته"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Montesquieu"
+    },
+    {
+      "name": "Wikipedia — Montesquieu",
+      "url": "https://en.wikipedia.org/wiki/Montesquieu"
+    },
+    {
+      "name": "Wikipedia — Separation of powers",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_powers"
+    }
+  ]
+}

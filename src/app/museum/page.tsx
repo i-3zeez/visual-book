@@ -3,7 +3,8 @@ import Link from "next/link";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
-import { getAllPeople, getAllSchools, schoolHref, type Person } from "@/lib/people";
+import { getAllPeople, getAllSchools, type Person } from "@/lib/people";
+import { SchoolCards, isPhilosophySchool } from "@/components/people/SchoolCards";
 import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
 import { HALLS } from "@/lib/museum-halls";
@@ -18,6 +19,8 @@ export const metadata: Metadata = {
 export default async function MuseumPage() {
   const people = await getAllPeople();
   const schools = await getAllSchools();
+  const philSchools = schools.filter(isPhilosophySchool);
+  const artSchools = schools.filter((s) => !isPhilosophySchool(s));
   const used = new Set<string>();
   // كل علَم في مجلس واحد: أوّل مجلس يطابق مجاله الأساسي
   const hallOf = (p: Person) => HALLS.find((h) => h.fields.includes(p.fields[0]))?.id;
@@ -43,7 +46,8 @@ export default async function MuseumPage() {
         <LiveFilter placeholder="ابحث باسم علَم أو مدرسة أو عصر…" label="بحث في المتحف" />
         <nav className="pp-toc pp-toc-center pp-majlis-nav" aria-label="المجالس">
           {HALLS.filter((h) => people.some((p) => hallOf(p) === h.id)).map((h) => <a key={h.id} href={`#${h.id}`}>{h.name}</a>)}
-          {!!schools.length && <a href="#schools">المدارس الأدبية والفنية</a>}
+          {!!artSchools.length && <a href="#schools">المدارس الأدبية والفنية</a>}
+          {!!philSchools.length && <a href="#philosophy-schools">مدارس الفلسفة</a>}
         </nav>
 
         {HALLS.map((h) => {
@@ -63,18 +67,16 @@ export default async function MuseumPage() {
           );
         })}
 
-        {!!schools.length && (
+        {!!artSchools.length && (
           <section id="schools" className="pp-hall">
             <div className="pp-hall-head"><h2>المدارس الأدبية والفنية</h2><span>الحركات التي جمعت المُبدعين</span></div>
-            <div className="pp-schools">
-              {schools.map((s) => (
-                <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school">
-                  <strong>{s.name}</strong>
-                  <span>{s.period.label ?? `${s.period.from}${s.period.to ? `–${s.period.to}` : ""}`}</span>
-                  <p>{s.summary}</p>
-                </Link>
-              ))}
-            </div>
+            <SchoolCards schools={artSchools} />
+          </section>
+        )}
+        {!!philSchools.length && (
+          <section id="philosophy-schools" className="pp-hall">
+            <div className="pp-hall-head"><h2>مدارس الفلسفة والفِكر</h2><span>المذاهب التي جمعت الفلاسفة والمتكلّمين</span></div>
+            <SchoolCards schools={philSchools} />
           </section>
         )}
       </main>

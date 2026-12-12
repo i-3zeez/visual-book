@@ -1,0 +1,173 @@
+{
+  "slug": "jean-jacques-rousseau",
+  "name": "جان جاك روسو",
+  "nameLatin": "Jean-Jacques Rousseau",
+  "wikidata": "Q6527",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "فيلسوف",
+    "كاتب",
+    "موسيقي"
+  ],
+  "country": "FR",
+  "countries": [
+    "CH",
+    "GB"
+  ],
+  "era": "عصر التنوير",
+  "born": {
+    "year": 1712,
+    "date": "1712-06-28",
+    "place": {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.15
+    }
+  },
+  "died": {
+    "year": 1778,
+    "date": "1778-07-02",
+    "place": {
+      "name": "إرمنونفيل",
+      "country": "FR",
+      "lat": 49.13,
+      "lon": 2.69
+    }
+  },
+  "schools": [
+    "enlightenment"
+  ],
+  "summary": "فيلسوف وكاتب من جنيف، صاحب «العقد الاجتماعي» و«إميل»، أثّر في الفكر السياسي والتربية.",
+  "portrait": {
+    "commons": "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg",
+    "alt": "صورة جان جاك روسو"
+  },
+  "bio": {
+    "early": [
+      "وُلد في جنيف وماتت أمّه بعد ولادته بأيام، فربّاه أبوه الساعاتي وعلّمه القراءة في الروايات وكتب بلوتارخ، ثم خرج من المدينة في السادسة عشرة يتنقّل في سافوا وفرنسا."
+    ],
+    "life": [
+      "علّم نفسه الموسيقى والفلسفة، وجاء باريس سنة 1742 بطريقة جديدة لكتابة النوتة، وكتب مقالات الموسيقى في «الموسوعة» ولحّن أوبرا «عرّاف القرية» (1752).",
+      "فاز بجائزة أكاديمية ديجون عن «خطاب في العلوم والفنون» (1750)، ثم كتب «خطاب في أصل التفاوت بين الناس» (1755).",
+      "نشر سنة 1762 «العقد الاجتماعي» و«إميل أو في التربية»، فمُنع الكتابان وطُلب للمحاكمة، فهرب من فرنسا.",
+      "استضافه هيوم في إنجلترا سنة 1766، ثم انقلبت الصداقة خصومة، فعاد إلى فرنسا وكتب «الاعترافات»."
+    ],
+    "death": [
+      "توفي في إرمنونفيل شمال باريس في 2 يوليو 1778."
+    ],
+    "distinction": [
+      "«العقد الاجتماعي»: السيادة للإرادة العامة.",
+      "«إميل»: التربية على الطبيعة.",
+      "أثره في الرومانسية."
+    ]
+  },
+  "works": [
+    {
+      "title": "خطاب في العلوم والفنون",
+      "titleOriginal": "Discours sur les sciences et les arts",
+      "year": 1750,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "عرّاف القرية",
+      "titleOriginal": "Le Devin du village",
+      "year": 1752,
+      "kind": "أوبرا"
+    },
+    {
+      "title": "خطاب في أصل التفاوت بين الناس",
+      "titleOriginal": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+      "year": 1755,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "العقد الاجتماعي",
+      "titleOriginal": "Du contrat social",
+      "year": 1762,
+      "kind": "فكر سياسي"
+    },
+    {
+      "title": "إميل أو في التربية",
+      "titleOriginal": "Émile, ou De l'éducation",
+      "year": 1762,
+      "kind": "تربية"
+    },
+    {
+      "title": "الاعترافات",
+      "titleOriginal": "Les Confessions",
+      "year": 1782,
+      "kind": "سيرة ذاتية",
+      "note": "نُشرت بعد وفاته"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "جنيف",
+      "country": "CH",
+      "lat": 46.2,
+      "lon": 6.15,
+      "from": 1712,
+      "to": 1728,
+      "note": "مولده"
+    },
+    {
+      "name": "باريس",
+      "country": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "from": 1742,
+      "to": 1756
+    },
+    {
+      "name": "لندن",
+      "country": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "from": 1766,
+      "to": 1767,
+      "note": "ضيافة هيوم"
+    },
+    {
+      "name": "إرمنونفيل",
+      "country": "FR",
+      "lat": 49.13,
+      "lon": 2.69,
+      "from": 1778,
+      "to": 1778,
+      "note": "وفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hume",
+      "type": "rival",
+      "note": "استضافه هيوم في إنجلترا سنة 1766، ثم اتّهمه روسو بالتآمر عليه فصارت خصومتهما حديث أوروبا.",
+      "source": {
+        "name": "Wikipedia — Jean-Jacques Rousseau",
+        "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+      }
+    },
+    {
+      "to": "kant",
+      "type": "influenced",
+      "note": "قرأ كانط «إميل» فشغله عن نزهته اليومية، وكانت صورة روسو الوحيدة المعلّقة في بيته.",
+      "source": {
+        "name": "Wikipedia — Immanuel Kant",
+        "url": "https://en.wikipedia.org/wiki/Immanuel_Kant"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Jean-Jacques Rousseau"
+    },
+    {
+      "name": "Wikipedia — Jean-Jacques Rousseau",
+      "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+    }
+  ]
+}

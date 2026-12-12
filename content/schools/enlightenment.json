@@ -1,0 +1,44 @@
+{
+  "slug": "enlightenment",
+  "name": "التنوير",
+  "nameLatin": "Age of Enlightenment",
+  "fields": [
+    "philosophy",
+    "literature",
+    "science"
+  ],
+  "period": {
+    "from": 1680,
+    "to": 1800,
+    "label": "نحو 1680–1800"
+  },
+  "countries": [
+    "FR",
+    "GB",
+    "DE",
+    "CH",
+    "US"
+  ],
+  "summary": "حركة فكرية أوروبية في القرن الثامن عشر، قدّمت العقل والعلم، ودعت إلى الحرية والتسامح ووضع أسس الحكم والقانون.",
+  "description": [
+    "انطلقت بعد ثورة نيوتن في العلم، فأراد مفكّروها أن يطبّقوا العقل على المجتمع والسياسة والاقتصاد كما طُبّق على الطبيعة.",
+    "كتب لوك في الحكم والتسامح، ومونتسكيو في الفصل بين السلطات، وروسو في «العقد الاجتماعي»، وآدم سميث في «ثروة الأمم»، ودعت ماري وولستونكرافت إلى تعليم المرأة.",
+    "وسأل كانط سنة 1784: ما التنوير؟ فأجاب: «جُرْأَةُ الإِنْسَانِ عَلَى اسْتِعْمَالِ عَقْلِهِ بِنَفْسِهِ»."
+  ],
+  "traits": [
+    "الثقة بالعقل والعلم",
+    "الحقوق والحريات",
+    "الفصل بين السلطات",
+    "التعليم والموسوعات"
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Enlightenment",
+      "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+      "name": "Wikipedia — Age of Enlightenment",
+      "url": "https://en.wikipedia.org/wiki/Age_of_Enlightenment"
+    }
+  ]
+}

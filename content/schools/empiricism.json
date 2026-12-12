@@ -1,0 +1,39 @@
+{
+  "slug": "empiricism",
+  "name": "التجريبية",
+  "nameLatin": "Empiricism",
+  "fields": [
+    "philosophy"
+  ],
+  "period": {
+    "from": 1620,
+    "to": 1776,
+    "label": "القرن السابع عشر – الثامن عشر"
+  },
+  "countries": [
+    "GB",
+    "IE"
+  ],
+  "summary": "مذهب بريطاني يرى أن المعرفة كلّها تأتي من التجربة والحواس، وأن العقل يولد صفحة بيضاء.",
+  "description": [
+    "مهّد لها فرانسيس بيكون حين دعا في «الأورغانون الجديد» (1620) إلى الملاحظة والتجربة بدل التسليم بأقوال القدماء.",
+    "وقال جون لوك إن العقل يولد «صَفْحَةً بَيْضَاءَ» تكتب عليها التجربة، ثم ذهب باركلي إلى أن وجود الأشياء هو إدراكها، وبلغ بها هيوم نهايتها فنقد فكرة السببية نفسها.",
+    "وكانت في جدل طويل مع العقلانية حتى جمع كانط بين المذهبين في «نقد العقل المحض»."
+  ],
+  "traits": [
+    "التجربة أصل المعرفة",
+    "العقل صفحة بيضاء",
+    "نقد الأفكار المجرّدة",
+    "الملاحظة والاستقراء"
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Rationalism vs. Empiricism",
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+    },
+    {
+      "name": "Wikipedia — British empiricism",
+      "url": "https://en.wikipedia.org/wiki/British_empiricism"
+    }
+  ]
+}

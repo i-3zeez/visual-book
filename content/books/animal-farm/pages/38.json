@@ -15,10 +15,10 @@
     "mood": "إعجاب وقلق"
   },
   "image": {
-    "src": "/books/animal-farm/images/38.svg",
-    "alt": "بوكسر يصعد المنحدر بوصة بوصة، وعرقه يلبّد جنبيه، وكلوفر تحذّره.",
-    "status": "placeholder",
-    "prompt": "A carthorse toiling up a quarry slope inch by inch, sides matted with sweat, hooves clawing, a mare watching anxiously",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Towne_-_Old_Billy%2C_a_Draught_Horse%2C_Aged_62_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Charles Towne - Old Billy, a Draught Horse, Aged 62 - Google Art Project.jpg",
+    "alt": "بوكسر في المنحدر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

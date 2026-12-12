@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/270.svg",
-    "alt": "سفح جبل المقطم في الصباح، وحشد من الشرطة.",
-    "status": "placeholder",
-    "prompt": "Mokattam hills at morning, policemen gathered",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saudi_Arabian_missile_corvette_Tabuk_(618)_underway_during_Operation_Desert_Shield.jpg?width=1280",
+    "commons": "Saudi Arabian missile corvette Tabuk (618) underway during Operation Desert Shield.jpg",
+    "alt": "قتيلة الجوع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

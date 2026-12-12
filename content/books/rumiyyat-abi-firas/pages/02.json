@@ -13,10 +13,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/rumiyyat-abi-firas/images/02.svg",
-    "alt": "فارس عربي أسير يجلس ليلاً عند نافذة حصن بيزنطي على البحر، يكتم دمعه وينظر إلى النجوم.",
-    "status": "placeholder",
-    "prompt": "A captive Arab knight-poet sitting at night by the window of a Byzantine fortress over the sea, holding back tears",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Aston_Barker_Constantinople_painting_Istanbul_Naval_Museum_2024.jpg?width=1280",
+    "commons": "Henry Aston Barker Constantinople painting Istanbul Naval Museum 2024.jpg",
+    "alt": "عصيّ الدمع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

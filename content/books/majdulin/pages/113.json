@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/113.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman_by_the_window_odo.jpg?width=1280",
+    "commons": "Woman by the window odo.jpg",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

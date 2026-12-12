@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/inferno-4/images/001.svg",
-    "alt": "سدّان حجريان يمتدّان عبر رمل ملتهب تحت دخان جدول.",
-    "status": "placeholder",
-    "prompt": "Two stone embankments stretching across burning sand under the steam of a stream",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thames_Embankment_postcard.jpg?width=1280",
+    "commons": "Thames Embankment postcard.jpg",
+    "alt": "الحافّتان الحجريتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

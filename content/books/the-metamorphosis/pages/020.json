@@ -17,10 +17,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/020.svg",
-    "alt": "باب ينفتح ببطء، والوكيل يتراجع نحو السلّم ويده على فمه، والأم ساقطة على الأرض، والأب يقبض يده.",
-    "status": "placeholder",
-    "prompt": "Bedroom door slowly opening, horrified manager backing toward the staircase hand over mouth, mother collapsing, father clenching his fist, dramatic light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Somov_open-door-gardenFXD.jpg?width=1280",
+    "commons": "Somov open-door-gardenFXD.jpg",
+    "alt": "الباب ينفتح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/pindar-odes/images/002.svg",
-    "alt": "ميدان سباق قديم بين أشجار الزيتون ونهر ألفيوس.",
-    "status": "placeholder",
-    "prompt": "Ancient Olympia stadium among olive trees by the river Alpheus, golden afternoon light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alpheus_and_Arethusa%2C_by_Jean_Restout_the_Younger_(1720).jpg?width=1280",
+    "commons": "Alpheus and Arethusa, by Jean Restout the Younger (1720).jpg",
+    "alt": "ميدان أولمبيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

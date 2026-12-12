@@ -15,10 +15,10 @@
     "mood": "سخرية"
   },
   "image": {
-    "src": "/books/captains-daughter/images/084.svg",
-    "alt": "سافيليتش العجوز يقدّم ورقته إلى بوغاتشوف على فرسه البيضاء أمام الجموع.",
-    "status": "placeholder",
-    "prompt": "Old servant handing a paper list to Pugachev on a white horse before a crowd",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catherine_II_by_P.E.Falconet_(1773%2C_Hillwood_Museum).jpg?width=1280",
+    "commons": "Catherine II by P.E.Falconet (1773, Hillwood Museum).jpg",
+    "alt": "قائمة سافيليتش",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

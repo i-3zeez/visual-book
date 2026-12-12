@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/odyssey-1/images/005.svg",
-    "alt": "جزيرة صخرية في بحر أزرق داكن وبيت كبير على التلّ.",
-    "status": "placeholder",
-    "prompt": "A rocky Greek island in a wine-dark sea with a large ancient house on the hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggiolo_Greek_Islands_and_the_Aegean_Sea.jpg?width=1280",
+    "commons": "Maggiolo Greek Islands and the Aegean Sea.jpg",
+    "alt": "إيثاكا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

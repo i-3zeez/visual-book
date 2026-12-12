@@ -15,10 +15,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/captains-daughter/images/004.svg",
-    "alt": "بيت ريفي خشبي في أملاك سيمبيرسك، والفتى بيوتر يطيّر طائرة ورقية والعجوز سافيليتش يراقبه من العتبة.",
-    "status": "placeholder",
-    "prompt": "Wooden manor house in Simbirsk countryside, a boy flying a paper kite, old servant watching from the porch",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Ostrovsky_by_Vasily_Perov.jpg?width=1280",
+    "commons": "Alexander Ostrovsky by Vasily Perov.jpg",
+    "alt": "طفولة في الريف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

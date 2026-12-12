@@ -12,10 +12,10 @@
     "mood": "مشورة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/108.svg",
-    "alt": "طيور الكراكي مجتمعة في سهل تريد أن تملّك عليها البومة، والغراب يعترض.",
-    "status": "placeholder",
-    "prompt": "A gathering of cranes in a field debating, an owl sitting apart, a crow interrupting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/J%C3%B3zef_Che%C5%82mo%C5%84ski_-_Cranes_-_MNK_II-a-793_-_National_Museum_Krak%C3%B3w.jpg?width=1280",
+    "commons": "Józef Chełmoński - Cranes - MNK II-a-793 - National Museum Kraków.jpg",
+    "alt": "الكراكي تختار ملكاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

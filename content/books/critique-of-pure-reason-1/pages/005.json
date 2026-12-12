@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-1/images/005.svg",
-    "alt": "الشمس في المركز والكواكب تدور حولها في سماء صافية.",
-    "status": "placeholder",
-    "prompt": "The sun at the centre with planets orbiting in a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlas-coelestis-harmonia-macrocosmica-facsimile-edition-05.jpg?width=1280",
+    "commons": "Atlas-coelestis-harmonia-macrocosmica-facsimile-edition-05.jpg",
+    "alt": "ثورة كوبرنيكوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

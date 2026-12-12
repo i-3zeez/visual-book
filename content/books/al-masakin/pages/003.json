@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/al-masakin/images/003.svg",
-    "alt": "كتاب مفتوح تحت سراج على حصير.",
-    "status": "placeholder",
-    "prompt": "An open book under an oil lamp on a straw mat",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pastime_in_Ancient_Egypt_MET_DP861781.jpg?width=1280",
+    "commons": "Pastime in Ancient Egypt MET DP861781.jpg",
+    "alt": "صفحة من الحكمة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

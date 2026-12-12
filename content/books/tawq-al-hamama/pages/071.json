@@ -14,10 +14,10 @@
     "mood": "فراق"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/071.svg",
-    "alt": "قافلة تبتعد على الطريق، ومحبّ واقف على أثرها يودّع.",
-    "status": "placeholder",
-    "prompt": "A caravan departing along a road, a lone figure standing and watching it leave, dust in the evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Excavaciones_en_Medina_Azahara_-_L%C3%A1mina_25.jpg?width=1280",
+    "commons": "Excavaciones en Medina Azahara - Lámina 25.jpg",
+    "alt": "البين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

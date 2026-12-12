@@ -14,10 +14,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/108.svg",
-    "alt": "فرسان سيف الدولة يعبرون الدروب إلى بلاد الروم.",
-    "status": "placeholder",
-    "prompt": "Hamdanid cavalry crossing mountain passes toward Byzantine lands, dust and banners",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid_Skylitzes_folio_26v_(Michael_II).jpg?width=1280",
+    "commons": "Madrid Skylitzes folio 26v (Michael II).jpg",
+    "alt": "ميادين الروم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

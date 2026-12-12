@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/a-hunger-artist/images/006.svg",
-    "alt": "لوحة صغيرة باهتة عليها رقم قديم معلّقة على قفص.",
-    "status": "placeholder",
-    "prompt": "A small faded number board hanging on a cage",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2_chickens_inside_the_cage_1_is_up_the_cage.jpg?width=1280",
+    "commons": "2 chickens inside the cage 1 is up the cage.jpg",
+    "alt": "لوحة الأرقام",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

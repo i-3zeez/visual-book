@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/120.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Tragedy_(1898-1900).jpg?width=1280",
+    "commons": "Edvard Munch - Tragedy (1898-1900).jpg",
+    "alt": "الكارثة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

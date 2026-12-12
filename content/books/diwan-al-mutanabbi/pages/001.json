@@ -14,10 +14,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/001.svg",
-    "alt": "فتى من الكوفة على ناقته في بادية السماوة، والنجوم فوق الكثبان.",
-    "status": "placeholder",
-    "prompt": "Young Arab poet on a camel in the Samawa desert under stars, 10th century",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_of_Derby%2C_Cottage_on_Fire_at_Night.JPG?width=1280",
+    "commons": "Wright of Derby, Cottage on Fire at Night.JPG",
+    "alt": "الصبا في البادية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "innocence"]
+  "moods": [
+    "ambition",
+    "innocence"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/009.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tissot_Garden_Bench.jpg?width=1280",
+    "commons": "Tissot Garden Bench.jpg",
+    "alt": "الرسالة الأولى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

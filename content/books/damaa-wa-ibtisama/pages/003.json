@@ -14,10 +14,10 @@
     "mood": "شوق، خلاص"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/03.svg",
-    "alt": "ضفة نهر تظلّلها أشجار الجوز والصفصاف ساعة الغروب، وفتى قروي جاثٍ عند الينبوع حانياً رأسه، وصبية بثوب أميري تخرج من بين الصفصاف وتضع يدها على رأسه.",
-    "status": "placeholder",
-    "prompt": "Sunset on a quiet riverbank shaded by walnut and willow trees, a young peasant in a simple undyed linen tunic kneeling by a stone spring with his head bowed, a young noblewoman in a long pale silk gown with a thin gold necklace stepping out from behind the willow curtain and resting her hand on his head, golden light withdrawing from the field like a veil",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebanon_Shops%2C_Mount_Lebanon%2C_2026-08-17.jpg?width=1280",
+    "commons": "Lebanon Shops, Mount Lebanon, 2026-08-17.jpg",
+    "alt": "الفتى وابنة الأمير عند الينبوع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -4569,5 +4569,7 @@
       ]
     ]
   },
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

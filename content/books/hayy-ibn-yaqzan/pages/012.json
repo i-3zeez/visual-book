@@ -15,10 +15,10 @@
     "mood": "تساؤل"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/012.svg",
-    "alt": "حيّ يتأمّل جسد أمّه الظبية بحثاً عن موضع العلّة الخفيّة التي عطّلت حياتها، والصورة رمزية لا تشريحية.",
-    "status": "placeholder",
-    "prompt": "A boy contemplating the body of a gazelle under trees, symbolic manuscript style, no gore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_Cliff_looking_over_Mt._Desert_Island%2C_Maine_(67572).jpg?width=1280",
+    "commons": "Beach Cliff looking over Mt. Desert Island, Maine (67572).jpg",
+    "alt": "البحث عن العلّة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "perplexity"]
+  "moods": [
+    "ambition",
+    "perplexity"
+  ]
 }

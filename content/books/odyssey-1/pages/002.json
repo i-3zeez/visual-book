@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/odyssey-1/images/002.svg",
-    "alt": "جزيرة صخرية في بحر أزرق داكن وبيت كبير على التلّ.",
-    "status": "placeholder",
-    "prompt": "A rocky Greek island in a wine-dark sea with a large ancient house on the hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Olympus%2CGreece1.jpg?width=1280",
+    "commons": "Mount Olympus,Greece1.jpg",
+    "alt": "إيثاكا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

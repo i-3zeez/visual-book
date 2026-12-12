@@ -16,10 +16,10 @@
     "mood": "توجّس"
   },
   "image": {
-    "src": "/books/captains-daughter/images/013.svg",
-    "alt": "خان سهبيّ فقير يضيئه شعاع شمعة، والدليل الغريب بلحية سوداء يجلس على رفّ الموقد.",
-    "status": "placeholder",
-    "prompt": "Poor steppe inn lit by a single candle, black-bearded stranger sitting on the stove ledge, rough timber walls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_with_cows_by_M.K._Klodt_(1878%2C_Russian_museum).jpg?width=1280",
+    "commons": "Landscape with cows by M.K. Klodt (1878, Russian museum).jpg",
+    "alt": "في الخان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

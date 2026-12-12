@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/017.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeneas_Fleeing_Troy_with_Anchises%2C_Creusa%2C_and_Ascanias_(Aeneid%2C_Book_II)_MET_ES5305.jpg?width=1280",
+    "commons": "Aeneas Fleeing Troy with Anchises, Creusa, and Ascanias (Aeneid, Book II) MET ES5305.jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

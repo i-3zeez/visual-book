@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/235.svg",
-    "alt": "جبال وأنهار وبلاد بعيدة كما يتخيّلها جغرافيّو العصور الوسطى.",
-    "status": "placeholder",
-    "prompt": "fantastical medieval geography, mountains rivers and distant cities, map-like",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Medina_2008-01-01_002.JPG?width=1280",
+    "commons": "Medina 2008-01-01 002.JPG",
+    "alt": "عجائب الأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

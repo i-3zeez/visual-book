@@ -14,10 +14,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/100.svg",
-    "alt": "قبر عليه غصن آس في مقبرة أندلسية، رمزاً لمن قتلهم الحب.",
-    "status": "placeholder",
-    "prompt": "A grave with a sprig of myrtle in an Andalusian cemetery, cypress trees, dusk, solemn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtle_E._Johnson_newspaper_portrait.jpg?width=1280",
+    "commons": "Myrtle E. Johnson newspaper portrait.jpg",
+    "alt": "الموت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

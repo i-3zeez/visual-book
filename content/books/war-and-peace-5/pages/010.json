@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/war-and-peace-5/images/010.svg",
-    "alt": "مائدة عشاء طويلة بالشموع في بيت أرستقراطيّ.",
-    "status": "placeholder",
-    "prompt": "Long candlelit dinner table in an aristocratic Russian house, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_banquet_hall_in_King_Sahla_Sellases_palace.jpg?width=1280",
+    "commons": "The banquet hall in King Sahla Sellases palace.jpg",
+    "alt": "سهرة يوم الاسم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

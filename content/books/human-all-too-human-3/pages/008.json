@@ -12,10 +12,10 @@
     "mood": "صبر"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/008.svg",
-    "alt": "طاولة نجّار عليها أدوات وقطع خشب صغيرة متقنة.",
-    "status": "placeholder",
-    "prompt": "A carpenter's bench with tools and small finely made wooden pieces",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Woodworking_tools_-_16-17c_-_Museum_of_Moscow.jpg?width=1280",
+    "commons": "Woodworking tools - 16-17c - Museum of Moscow.jpg",
+    "alt": "ورشة الصانع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

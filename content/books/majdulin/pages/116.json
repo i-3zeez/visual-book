@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/116.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Parkes_Bonington_-_The_Use_of_Tears_-_03.740_-_Museum_of_Fine_Arts.jpg?width=1280",
+    "commons": "Richard Parkes Bonington - The Use of Tears - 03.740 - Museum of Fine Arts.jpg",
+    "alt": "الدموع الأخيرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

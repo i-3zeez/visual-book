@@ -12,10 +12,10 @@
     "mood": "حب"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/052.svg",
-    "alt": "السعادة امرأة نورانية في بيت بسيط على ضفّة جدول، تنتظر حبيبها.",
-    "status": "placeholder",
-    "prompt": "A luminous woman waiting by a simple house on a stream bank",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Constable_(1776-1837)_-_The_Mill_Stream%2C_Willy_Lott's_House_-_R.1941-72_-_Colchester_and_Ipswich_Museums_Service.jpg?width=1280",
+    "commons": "John Constable (1776-1837) - The Mill Stream, Willy Lott's House - R.1941-72 - Colchester and Ipswich Museums Service.jpg",
+    "alt": "أغنية السعادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

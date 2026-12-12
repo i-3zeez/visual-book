@@ -15,10 +15,10 @@
     "mood": "فضول"
   },
   "image": {
-    "src": "/books/animal-farm/images/81.svg",
-    "alt": "المزارعون يزورون المزرعة ويعجبون بها، وفي المساء تزحف الحيوانات إلى نافذة غرفة الطعام.",
-    "status": "placeholder",
-    "prompt": "Animals creeping through a farmhouse garden at night to peer through a lit dining-room window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tusnelda_Sanders_painting_of_farm_Animals._Cagnes_sur_mer_.1960s.jpg?width=1280",
+    "commons": "Tusnelda Sanders painting of farm Animals. Cagnes sur mer .1960s.jpg",
+    "alt": "الوفد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

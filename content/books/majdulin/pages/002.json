@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/majdulin/images/002.svg",
-    "alt": "فتاة تكتب رسالة على مقعد تحت أشجار الزيزفون في الربيع.",
-    "status": "placeholder",
-    "prompt": "A young woman writing a letter on a bench under blooming linden trees",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Buildings_and_Linden_Trees_in_Rijswijk_MET_DP800111.jpg?width=1280",
+    "commons": "View of Buildings and Linden Trees in Rijswijk MET DP800111.jpg",
+    "alt": "تحت ظلال الزيزفون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

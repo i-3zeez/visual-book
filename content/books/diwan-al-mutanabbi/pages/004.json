@@ -14,10 +14,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/004.svg",
-    "alt": "فتى من الكوفة على ناقته في بادية السماوة، والنجوم فوق الكثبان.",
-    "status": "placeholder",
-    "prompt": "Young Arab poet on a camel in the Samawa desert under stars, 10th century",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_life_in_Trans-Jordan._A_young_white_camel_LOC_matpc.15664.jpg?width=1280",
+    "commons": "Bedouin life in Trans-Jordan. A young white camel LOC matpc.15664.jpg",
+    "alt": "الصبا في البادية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

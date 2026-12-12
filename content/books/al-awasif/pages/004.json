@@ -12,10 +12,10 @@
     "mood": "سكينة، وحي"
   },
   "image": {
-    "src": "/books/al-awasif/images/004.svg",
-    "alt": "ليل لبناني عميق يلفّ الوادي بعباءة من النجوم، وشاعر يسهر وحيداً على صخرة.",
-    "status": "placeholder",
-    "prompt": "Deep night over a Lebanese valley wrapped in a mantle of stars, a lone poet on a rock, dreamy watercolor in deep blues",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kahlil_Gibran_with_Book_MET_DP114605.jpg?width=1280",
+    "commons": "Kahlil Gibran with Book MET DP114605.jpg",
+    "alt": "أيها الليل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

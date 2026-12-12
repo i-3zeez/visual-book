@@ -12,10 +12,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/inferno-6/images/008.svg",
-    "alt": "ريف أبيض بالصقيع صباحاً وراعٍ يسوق شياهه.",
-    "status": "placeholder",
-    "prompt": "Countryside white with morning frost, a shepherd driving his sheep, late winter, medieval Italy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Shepherd_and_a_Rider_on_a_Country_Lane_Auguste-Xavier_Leprince.jpg?width=1280",
+    "commons": "A Shepherd and a Rider on a Country Lane Auguste-Xavier Leprince.jpg",
+    "alt": "الصقيع في الريف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-6/images/005.svg",
-    "alt": "ملح منثور على مائدة خشبية بجانب كأس.",
-    "status": "placeholder",
-    "prompt": "Spilled salt on a wooden table beside a glass",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salt_cellar_Athens_Louvre_ED524.jpg?width=1280",
+    "commons": "Salt cellar Athens Louvre ED524.jpg",
+    "alt": "الملح المنثور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

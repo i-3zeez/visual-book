@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/odyssey-2/images/002.svg",
-    "alt": "سفينة سوداء تبحر ليلاً من مرفأ صخري وشراعها الأبيض منتفخ بالريح.",
-    "status": "placeholder",
-    "prompt": "A black ancient Greek ship sailing at night from a rocky harbor, white sail filled with wind, moonlit sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Greece_Marble_Votive_Relief_of_a_Funerary_Banquet_(1).jpg?width=1280",
+    "commons": "Ancient Greece Marble Votive Relief of a Funerary Banquet (1).jpg",
+    "alt": "مرفأ إيثاكا ليلاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

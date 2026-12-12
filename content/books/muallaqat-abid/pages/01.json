@@ -15,10 +15,10 @@
     "mood": "فقد"
   },
   "image": {
-    "src": "/books/muallaqat-abid/images/01.svg",
-    "alt": "أقفر ملحوب من أهله والقطبيات والذنوب، وتبدّلت الديار وحوشاً، وكل من حلّها محروب: إما قتيل وإما هالك، والشيب شين لمن يشيب.",
-    "status": "placeholder",
-    "prompt": "A string of empty desert places with names fading like old ink, wild animals walking where tents stood, a grey old poet looking on",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_ruins_in_an_Arizona_desert_-_DPLA_-_b11bf726e9431f75d843651c167700e4.jpg?width=1280",
+    "commons": "Indian ruins in an Arizona desert - DPLA - b11bf726e9431f75d843651c167700e4.jpg",
+    "alt": "أقفر من أهله ملحوب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

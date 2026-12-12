@@ -12,10 +12,10 @@
     "mood": "عمران"
   },
   "image": {
-    "src": "/books/muqaddima-ibn-khaldun/images/480.svg",
-    "alt": "مدينة مغربية مسوّرة بمآذنها وأسواقها المزدحمة.",
-    "status": "placeholder",
-    "prompt": "Walled North African medina with minarets and busy souks",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Masjidul-HaramAerealView.jpg?width=1280",
+    "commons": "Masjidul-HaramAerealView.jpg",
+    "alt": "المساجد والبيوت العظيمة في العالم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

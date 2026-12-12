@@ -13,10 +13,10 @@
     "mood": "رؤيا، احتجاج"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/08.svg",
-    "alt": "قفص محكم الصنع على ضفة جدول بلوري وسط حقل أخضر، في زاويته عصفور ميت وجرنان: جفّ ماء أحدهما ونفدت حبوب الآخر، وقد بدأ القفص يتحوّل إلى هيكل إنسان شفاف في صدره قلب جريح.",
-    "status": "placeholder",
-    "prompt": "In the middle of a green field beside a crystal-clear stream, a finely crafted birdcage on the grass, inside it a small dead sparrow, an empty dry water trough and an empty seed trough, the cage bars subtly transforming into the translucent ribcage of a ghostly human figure in whose chest a wounded crimson heart glows, symbolist visionary atmosphere, a narrator standing still at a distance",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elk_Meadow_stream_1.JPG?width=1280",
+    "commons": "Elk Meadow stream 1.JPG",
+    "alt": "القفص والقلب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -1462,5 +1462,7 @@
       ]
     ]
   },
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

@@ -14,10 +14,10 @@
     "mood": "حرية"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/215.svg",
-    "alt": "ركب الشاعر يقطع الصحراء من مصر إلى الكوفة.",
-    "status": "placeholder",
-    "prompt": "Caravan crossing the desert from Egypt to Kufa, moonlight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Camel_caravan_in_the_Amatlich_erg%2C_Mauritania_(49211220036).jpg?width=1280",
+    "commons": "Camel caravan in the Amatlich erg, Mauritania (49211220036).jpg",
+    "alt": "الرحيل إلى العراق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

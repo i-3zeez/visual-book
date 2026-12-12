@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/076.svg",
-    "alt": "عامل بسيط يعمل بإتقان في ورشة قاهرية قديمة.",
-    "status": "placeholder",
-    "prompt": "A humble craftsman working diligently in an old Cairo workshop",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Terracotta_head_of_a_veiled_woman_MET_DP101913.jpg?width=1280",
+    "commons": "Terracotta head of a veiled woman MET DP101913.jpg",
+    "alt": "الشرف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

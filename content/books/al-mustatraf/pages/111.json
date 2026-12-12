@@ -12,10 +12,10 @@
     "mood": "كرم"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/111.svg",
-    "alt": "خيمة عربية في الصحراء ونار القِرى موقدة لاستقبال الضيوف ليلاً.",
-    "status": "placeholder",
-    "prompt": "bedouin tent at night with hospitality fire, guests approaching on camels",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Emir_Saud's_visit_to_Emir_Abdullah_in_Amman%2C_Transjordan._Mounted_Bedouins_collecting_for_the_feast_LOC_matpc.20032.jpg?width=1280",
+    "commons": "Prince Emir Saud's visit to Emir Abdullah in Amman, Transjordan. Mounted Bedouins collecting for the feast LOC matpc.20032.jpg",
+    "alt": "الجود والكرم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

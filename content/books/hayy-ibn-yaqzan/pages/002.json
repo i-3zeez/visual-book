@@ -12,10 +12,10 @@
     "mood": "تأمّل علمي"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/02.svg",
-    "alt": "رؤية فلكية: شمس عظيمة مضيئة وأرض كروية نصفها في النور ونصفها في الظل، يتوهّج حزام الاستواء فيها برفق، ومرآة نحاسية مقعّرة تجمع خيط الضوء حتى يشتعل.",
-    "status": "placeholder",
-    "prompt": "A scholar's celestial vision on dark parchment: a great luminous sun and a smaller spherical earth half in light and half in shadow, its equatorial band glowing softly, fine armillary rings and astrolabe lines in gold, and in the foreground a concave bronze mirror focusing a single thread of sunlight into a small flame",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Native_Americans_hunting_on_Mount_Desert_Island_(1622).jpg?width=1280",
+    "commons": "Native Americans hunting on Mount Desert Island (1622).jpg",
+    "alt": "الشمس والأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

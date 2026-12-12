@@ -14,10 +14,10 @@
     "mood": "مفاجأة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/119.svg",
-    "alt": "ضباط هوسار حول مائدة في بيت مضاء، والرائد زورين يلتفت مدهوشاً.",
-    "status": "placeholder",
-    "prompt": "Hussar officers around a table in a lit house, a major turning in surprise",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_de_Toulouse-Lautrec%2C_Hussars%2C_1878%2C_NGA_89687.jpg?width=1280",
+    "commons": "Henri de Toulouse-Lautrec, Hussars, 1878, NGA 89687.jpg",
+    "alt": "زورين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

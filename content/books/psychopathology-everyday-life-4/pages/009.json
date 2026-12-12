@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-4/images/009.svg",
-    "alt": "قاعة محكمة خشبية قديمة خالية.",
-    "status": "placeholder",
-    "prompt": "An empty old wooden courtroom",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Courtroom_sketch_of_Dieudonn%C3%A9_by_Delaroche.jpg?width=1280",
+    "commons": "Courtroom sketch of Dieudonné by Delaroche.jpg",
+    "alt": "قاعة المحكمة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

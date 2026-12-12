@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-2/images/028.svg",
-    "alt": "سهل تحت عاصفة رعدية ومطر غزير.",
-    "status": "placeholder",
-    "prompt": "A plain under a thunderstorm and heavy rain",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_after_a_Storm_Rousseau.jpg?width=1280",
+    "commons": "Landscape after a Storm Rousseau.jpg",
+    "alt": "عاصفة بلا ذنب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/098.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_hands_a_letter_to_a_woman_in_a_hall%2C_by_Pieter_de_Hooch.jpg?width=1280",
+    "commons": "Man hands a letter to a woman in a hall, by Pieter de Hooch.jpg",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

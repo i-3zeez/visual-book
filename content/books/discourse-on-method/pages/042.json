@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/042.svg",
-    "alt": "مدينة هولندية بقنواتها وطواحينها تحت سماء غائمة.",
-    "status": "placeholder",
-    "prompt": "A Dutch town with canals and windmills under a cloudy sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andries_Vermeulen_-_A_Dutch_canal_landscape.jpg?width=1280",
+    "commons": "Andries Vermeulen - A Dutch canal landscape.jpg",
+    "alt": "لماذا أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

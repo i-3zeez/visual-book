@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-4/images/003.svg",
-    "alt": "فرجار ومسطرة وأشكال هندسية مرسومة على ورق قديم.",
-    "status": "placeholder",
-    "prompt": "A compass, ruler and geometric figures drawn on old paper",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Furrier's_Lorenz_in_K%C3%B6nigsberg_(Kaliningrad).jpg?width=1280",
+    "commons": "Furrier's Lorenz in Königsberg (Kaliningrad).jpg",
+    "alt": "الهندسة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

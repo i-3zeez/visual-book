@@ -17,10 +17,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/066.svg",
-    "alt": "الفتاة تعزف الكمان أمام نوتة، وضوء دافئ، وظلّ ينسلّ من باب مفتوح نحو الموسيقى.",
-    "status": "placeholder",
-    "prompt": "Young woman playing the violin by a music stand in warm lamplight, three lodgers bored by the window, a dark shape creeping from a doorway toward the music",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Violin_Player_by_Gerard_van_Honthorst_Mauritshuis_1107.jpg?width=1280",
+    "commons": "The Violin Player by Gerard van Honthorst Mauritshuis 1107.jpg",
+    "alt": "عزف الكمان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -14,10 +14,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/110.svg",
-    "alt": "فرسان سيف الدولة يعبرون الدروب إلى بلاد الروم.",
-    "status": "placeholder",
-    "prompt": "Hamdanid cavalry crossing mountain passes toward Byzantine lands, dust and banners",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beldibi_-_Taurus_mountains.jpg?width=1280",
+    "commons": "Beldibi - Taurus mountains.jpg",
+    "alt": "ميادين الروم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

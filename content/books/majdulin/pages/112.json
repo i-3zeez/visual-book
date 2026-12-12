@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/112.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Young_Girl_Writing_a_Love_Letter'_by_Pietro_Antonio_Rotari%2C_Norton_Simon_Museum.JPG?width=1280",
+    "commons": "'Young Girl Writing a Love Letter' by Pietro Antonio Rotari, Norton Simon Museum.JPG",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

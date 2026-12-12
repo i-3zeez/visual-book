@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/003.svg",
-    "alt": "سماء ليلية مرصّعة بالنجوم فوق أرض بعيدة مظلمة.",
-    "status": "placeholder",
-    "prompt": "A star-filled night sky above a distant dark land",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Starry_sky_from_Tekapo.jpg?width=1280",
+    "commons": "Starry sky from Tekapo.jpg",
+    "alt": "قبّة النجوم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

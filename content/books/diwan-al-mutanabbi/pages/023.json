@@ -14,10 +14,10 @@
     "mood": "فخر"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/023.svg",
-    "alt": "مجلس أمير في الشام والشاعر واقف ينشد مدحه.",
-    "status": "placeholder",
-    "prompt": "Levantine emir's majlis, poet standing reciting before seated nobles, carpets and lamps",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Impression%2C_soleil_levant%2C_1872_BW.jpg?width=1280",
+    "commons": "Claude Monet, Impression, soleil levant, 1872 BW.jpg",
+    "alt": "مجالس الشام",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

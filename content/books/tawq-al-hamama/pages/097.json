@@ -14,10 +14,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/097.svg",
-    "alt": "قبر عليه غصن آس في مقبرة أندلسية، رمزاً لمن قتلهم الحب.",
-    "status": "placeholder",
-    "prompt": "A grave with a sprig of myrtle in an Andalusian cemetery, cypress trees, dusk, solemn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Minnie_Myrtle_Miller.jpg?width=1280",
+    "commons": "Minnie Myrtle Miller.jpg",
+    "alt": "الموت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

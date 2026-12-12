@@ -16,10 +16,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/captains-daughter/images/053.svg",
-    "alt": "القائد ميرونوف يقرأ رسالة الجنرال السرّية في غرفة الاجتماع، والضباط حوله.",
-    "status": "placeholder",
-    "prompt": "Old captain reading a secret letter to officers gathered in a wooden room, candlelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Robert_Kummer_-_Schneelandschaft_mit_Troika-Pferdeschlitten.jpg?width=1280",
+    "commons": "Carl Robert Kummer - Schneelandschaft mit Troika-Pferdeschlitten.jpg",
+    "alt": "أخبار الفتنة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

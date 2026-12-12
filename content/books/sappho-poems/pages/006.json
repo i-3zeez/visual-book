@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/sappho-poems/images/006.svg",
-    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
-    "status": "placeholder",
-    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Farewell_Europe!.jpg?width=1280",
+    "commons": "Farewell Europe!.jpg",
+    "alt": "الوداع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

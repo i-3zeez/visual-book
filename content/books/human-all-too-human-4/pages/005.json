@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-4/images/005.svg",
-    "alt": "بحر واسع يحجب الضباب شاطئه المقابل.",
-    "status": "placeholder",
-    "prompt": "A wide sea whose far shore is hidden by fog",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Toorop_-_Misty_Sea_-_SK-C-1726_-_Rijksmuseum.jpg?width=1280",
+    "commons": "Jan Toorop - Misty Sea - SK-C-1726 - Rijksmuseum.jpg",
+    "alt": "بحر وضباب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

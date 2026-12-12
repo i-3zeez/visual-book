@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/war-and-peace-8/images/007.svg",
-    "alt": "سماء رمادية عالية تزحف عليها السحب فوق ساحة معركة صامتة.",
-    "status": "placeholder",
-    "prompt": "Vast high grey sky with slowly drifting clouds seen from the ground of a silent battlefield",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wheat_Stack_under_a_Cloudy_Sky_-_Vincent_Van_Gogh.jpg?width=1280",
+    "commons": "Wheat Stack under a Cloudy Sky - Vincent Van Gogh.jpg",
+    "alt": "السماء العالية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

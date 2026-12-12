@@ -16,10 +16,10 @@
     "mood": "جدل، سخرية"
   },
   "image": {
-    "src": "/books/animal-farm/images/09.svg",
-    "alt": "اجتماعات ليلية سرّية تشرح الحيوانية، ومولي تسأل عن السكّر، وموسى الغراب يحدّث عن جبل الحلوى خلف الغيوم.",
-    "status": "placeholder",
-    "prompt": "Secret night meeting in the barn, a white pig lecturing, a white mare in ribbons asking a question, and above a black raven on a beam pointing his beak toward a painted vision of a candy mountain beyond clouds",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/White_domestic_pig_resting_in_a_wooden_pigsty_in_Kanungu_District%2C_Uganda.jpg?width=1280",
+    "commons": "White domestic pig resting in a wooden pigsty in Kanungu District, Uganda.jpg",
+    "alt": "الحيوانية وجبل الحلوى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

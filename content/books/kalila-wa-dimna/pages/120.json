@@ -12,10 +12,10 @@
     "mood": "صبر ومكيدة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/120.svg",
-    "alt": "ثعبان أسود هرم يحمل ملك الضفادع على ظهره في الغدير.",
-    "status": "placeholder",
-    "prompt": "An old black snake carrying a frog king on its back across a pond",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frog%2C_snake_head%2C_and_anatomical_parts_(Charleston%2C_South_Carolina%2C_1853).jpg?width=1280",
+    "commons": "Frog, snake head, and anatomical parts (Charleston, South Carolina, 1853).jpg",
+    "alt": "الأسود وملك الضفادع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

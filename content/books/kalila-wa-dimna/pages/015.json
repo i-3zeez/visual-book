@@ -14,10 +14,10 @@
     "mood": "ظلم، صبر"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/015.svg",
-    "alt": "بيدبا في ظلمة السجن، وضوء القمر يتسلّل إليه من كوّة عالية.",
-    "status": "placeholder",
-    "prompt": "An old philosopher sitting calmly in a dark stone prison cell, moonlight falling from a high window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Muzaffarid_prisoners_in_the_Timurid_capture_of_Isfahan_in_1387_(16th_century_miniature).jpg?width=1280",
+    "commons": "Muzaffarid prisoners in the Timurid capture of Isfahan in 1387 (16th century miniature).jpg",
+    "alt": "سجن الفيلسوف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

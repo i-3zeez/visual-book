@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/majdulin/images/127.svg",
-    "alt": "قبر تحت شجرة زيزفون عند الغروب، وعليه أزهار.",
-    "status": "placeholder",
-    "prompt": "A grave under a linden tree at sunset, with flowers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grave_with_funeral_flowers_(1294598).jpg?width=1280",
+    "commons": "Grave with funeral flowers (1294598).jpg",
+    "alt": "المقبرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

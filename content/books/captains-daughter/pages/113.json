@@ -14,10 +14,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/captains-daughter/images/113.svg",
-    "alt": "ماشا جالسة على الأرض في ثوب قروي ممزّق، وأمامها إبريق ماء وكسرة خبز.",
-    "status": "placeholder",
-    "prompt": "Young woman sitting on the floor in torn peasant dress, water jug and bread before her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Wright_of_Derby_-_The_Prisoner_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Joseph Wright of Derby - The Prisoner - Google Art Project.jpg",
+    "alt": "ماشا السجينة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

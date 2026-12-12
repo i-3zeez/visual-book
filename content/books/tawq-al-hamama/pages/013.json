@@ -14,10 +14,10 @@
     "mood": "رهافة"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/013.svg",
-    "alt": "مجلس في صحن دار قرطبية: فتى لا يرفع عينه عن موضع الحبيب، يدور معه كما تدور الحرباء مع الشمس.",
-    "status": "placeholder",
-    "prompt": "Andalusian courtyard gathering, a young man gazing intently across the court, figures in silhouette behind a latticed screen, fountain, Hadith Bayad wa Riyad manuscript style",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Patio_de_los_Leones%2C_Alhambra_MET_APS6421.jpg?width=1280",
+    "commons": "Patio de los Leones, Alhambra MET APS6421.jpg",
+    "alt": "علامات الحب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

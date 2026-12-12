@@ -12,10 +12,10 @@
     "mood": "مجد"
   },
   "image": {
-    "src": "/books/the-prince-2/images/024.svg",
-    "alt": "موكب أمير يدخل مدينة إيطالية بين الأعلام والجموع.",
-    "status": "placeholder",
-    "prompt": "A prince's procession entering an Italian city among banners and crowds",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington's_Triumphal_Entry_into_New_York_MET_ap54.90.177.jpg?width=1280",
+    "commons": "Washington's Triumphal Entry into New York MET ap54.90.177.jpg",
+    "alt": "السمعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

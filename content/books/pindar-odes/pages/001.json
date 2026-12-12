@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/pindar-odes/images/001.svg",
-    "alt": "ميدان سباق قديم بين أشجار الزيتون ونهر ألفيوس.",
-    "status": "placeholder",
-    "prompt": "Ancient Olympia stadium among olive trees by the river Alpheus, golden afternoon light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antikes_Olympia_Stadion.JPG?width=1280",
+    "commons": "Antikes Olympia Stadion.JPG",
+    "alt": "ميدان أولمبيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

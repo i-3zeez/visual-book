@@ -14,10 +14,10 @@
     "mood": "تشبّه"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/066.svg",
-    "alt": "حيّ يطوف بساحل الجزيرة ويدور على نفسه متشبّهاً بحركة الأفلاك.",
-    "status": "placeholder",
-    "prompt": "A solitary figure walking along the curved shore of an island at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Evening_walk_along_Heart_Lake_north_beach_(2)_(51352969691).jpg?width=1280",
+    "commons": "Evening walk along Heart Lake north beach (2) (51352969691).jpg",
+    "alt": "الطواف بالساحل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

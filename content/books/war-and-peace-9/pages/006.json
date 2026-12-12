@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/war-and-peace-9/images/006.svg",
-    "alt": "مطبخ كبير تُعدّ فيه أطباق المأدبة وأصص الزهر.",
-    "status": "placeholder",
-    "prompt": "A grand kitchen preparing a banquet, pots of flowers, Moscow 1806",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Kitchen_Doorway.webp?width=1280",
+    "commons": "The Kitchen Doorway.webp",
+    "alt": "مأدبة النادي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

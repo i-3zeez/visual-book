@@ -15,10 +15,10 @@
     "mood": "ترقّب، سرّ، ليل"
   },
   "image": {
-    "src": "/books/muallaqat-imri-al-qays/images/04.svg",
-    "alt": "منتصف الليل والثريّا معترضة في السماء كوشاح مفصّل بالجواهر. الشاعر يتسلّل بين الحرّاس إلى خباء منيع، ثم يخرج بها تمشي خلفه وتجرّ ذيل مرطها المخطّط على أثرهما لتمحو الأثر، نحو بطن خبت ذي حقاف.",
-    "status": "placeholder",
-    "prompt": "Moonless midnight over a sleeping tribal camp of dark tents; the Pleiades cluster glows like a jewelled sash across the sky; a cloaked man and a veiled woman walk away from the tents into rippled sand hollows, her long patterned striped wrap trailing behind and erasing their footprints; distant guards by a dying fire; secretive, tender, discreet",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pleiades_large.jpg?width=1280",
+    "commons": "Pleiades large.jpg",
+    "alt": "بيضة الخدر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -560,5 +560,7 @@
       ]
     ]
   },
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

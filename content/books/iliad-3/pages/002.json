@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/iliad-3/images/002.svg",
-    "alt": "أبراج سور حجري قديم تطلّ على سهل واسع وجيشين متقابلين في البعيد.",
-    "status": "placeholder",
-    "prompt": "Ancient stone walls and towers of Troy overlooking a wide plain with two distant armies facing each other, golden evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_van_Lint_-_Shepherds_and_resting_soldiers_in_front_of_an_ancient_city_gate.jpg?width=1280",
+    "commons": "Giacomo van Lint - Shepherds and resting soldiers in front of an ancient city gate.jpg",
+    "alt": "سور طروادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/004.svg",
-    "alt": "خطّا جنود متقابلان في حقل على مسافة قريبة.",
-    "status": "placeholder",
-    "prompt": "Two lines of soldiers facing each other across a field at close range, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Painting_by_Albrecht_Adam_depicting_the_Battle_of_Borodino_on_September_7%2C_1812.jpg?width=1280",
+    "commons": "Painting by Albrecht Adam depicting the Battle of Borodino on September 7, 1812.jpg",
+    "alt": "الخطّان المتقابلان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -15,10 +15,10 @@
     "mood": "غضب"
   },
   "image": {
-    "src": "/books/animal-farm/images/57.svg",
-    "alt": "الشائعات عن قسوة فريدريك على حيواناته تُغلي الدماء، وسكويلر ينصح بالثقة بنابليون.",
-    "status": "placeholder",
-    "prompt": "Dark rumours visualised: a hard farmer with whip, cocks fighting with blades, animals clamouring angrily",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonymous%2C_Japanese_-_Cockfight_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Anonymous, Japanese - Cockfight - Google Art Project.jpg",
+    "alt": "قسوة فريدريك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

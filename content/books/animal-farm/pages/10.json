@@ -17,10 +17,10 @@
     "mood": "انحدار، إهمال"
   },
   "image": {
-    "src": "/books/animal-farm/images/10.svg",
-    "alt": "بوكسر وكلوفر يقودان الإنشاد، وجونز يذبل في كرسيه بالمطبخ يشرب ويطعم الغراب خبزاً مبلولاً بالجعة، والمزرعة تُهمل.",
-    "status": "placeholder",
-    "prompt": "A neglected English farm kitchen, a slumped farmer in a Windsor chair with newspapers and beer, feeding crusts to a tame raven, through the window weedy fields and sagging roofs",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Farmhouse_Kitchen%2C_France%2C_22nd_January_1916_Art.IWMART1625015.jpg?width=1280",
+    "commons": "A Farmhouse Kitchen, France, 22nd January 1916 Art.IWMART1625015.jpg",
+    "alt": "جونز في كرسيه",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

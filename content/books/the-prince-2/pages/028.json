@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/the-prince-2/images/028.svg",
-    "alt": "مدينة إيطالية تحت سماء عاصفة، وجنود أجانب على أسوارها.",
-    "status": "placeholder",
-    "prompt": "An Italian city under a stormy sky, foreign soldiers on its walls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sack_of_Rome_of_1527_by_Johannes_Lingelbach_17th_century.jpg?width=1280",
+    "commons": "Sack of Rome of 1527 by Johannes Lingelbach 17th century.jpg",
+    "alt": "ضياع الدول",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

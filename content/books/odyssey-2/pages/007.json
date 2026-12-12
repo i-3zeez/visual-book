@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/odyssey-2/images/007.svg",
-    "alt": "سفينة سوداء تبحر ليلاً من مرفأ صخري وشراعها الأبيض منتفخ بالريح.",
-    "status": "placeholder",
-    "prompt": "A black ancient Greek ship sailing at night from a rocky harbor, white sail filled with wind, moonlit sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zanzibar._View_along_the_harbour_from_roof_of_ancient_palace%3B_Sultan's_ship_at_anchor_LOC_matpc.17674.jpg?width=1280",
+    "commons": "Zanzibar. View along the harbour from roof of ancient palace; Sultan's ship at anchor LOC matpc.17674.jpg",
+    "alt": "مرفأ إيثاكا ليلاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

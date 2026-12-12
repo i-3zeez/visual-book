@@ -16,10 +16,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/078.svg",
-    "alt": "عربة ترام يغمرها شمس الربيع الدافئة تخرج إلى الريف، والأسرة الثلاثة جالسون، والابنة تنهض وتمدّ قامتها.",
-    "status": "placeholder",
-    "prompt": "Sunlit tram car heading out into green spring countryside, three family members seated, the daughter standing up in warm sunshine",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Horse-drawn_tram_in_Prague%2C_1875.jpg?width=1280",
+    "commons": "Horse-drawn tram in Prague, 1875.jpg",
+    "alt": "نزهة الربيع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

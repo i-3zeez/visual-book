@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/093.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Happiness_in_the_desert_-_CARL_HAAG.jpg?width=1280",
+    "commons": "Happiness in the desert - CARL HAAG.jpg",
+    "alt": "السعادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

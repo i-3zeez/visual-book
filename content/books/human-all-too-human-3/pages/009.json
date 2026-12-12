@@ -12,10 +12,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/009.svg",
-    "alt": "خيمة قائد عسكريّ ليلاً عليها خرائط ومصباح.",
-    "status": "placeholder",
-    "prompt": "A commander's tent at night with maps and a lamp",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/R_bivouac_napoleon.jpg?width=1280",
+    "commons": "R bivouac napoleon.jpg",
+    "alt": "نجم نابليون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

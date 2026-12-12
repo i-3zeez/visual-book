@@ -12,10 +12,10 @@
     "mood": "صخب"
   },
   "image": {
-    "src": "/books/al-shair/images/013.svg",
-    "alt": "مسرح قديم في باريس يغصّ بالجمهور، وفارس يقفز إلى الخشبة.",
-    "status": "placeholder",
-    "prompt": "A crowded old Paris theater, a cavalier leaping onto the stage",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile-Hoeterickx-Paris-La-Place-du-Theatre-Francais-en-1882.jpg?width=1280",
+    "commons": "Emile-Hoeterickx-Paris-La-Place-du-Theatre-Francais-en-1882.jpg",
+    "alt": "حانة بوروجونيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

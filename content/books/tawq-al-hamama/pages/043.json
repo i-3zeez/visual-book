@@ -14,10 +14,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/043.svg",
-    "alt": "صديقان يتمشيان في حديقة، أحدهما يحمل عن الآخر همّه ويكتم سرّه.",
-    "status": "placeholder",
-    "prompt": "Two loyal friends walking in an Andalusian garden with cypress and myrtle, one with a hand on the other's shoulder",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_garden_of_the_Generalife_-_DPLA_-_1b4f1d68bd8633e80962458494b79e27.jpg?width=1280",
+    "commons": "The garden of the Generalife - DPLA - 1b4f1d68bd8633e80962458494b79e27.jpg",
+    "alt": "المساعد من الإخوان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

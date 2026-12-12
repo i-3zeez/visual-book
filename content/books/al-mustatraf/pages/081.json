@@ -12,10 +12,10 @@
     "mood": "دعابة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/081.svg",
-    "alt": "مجلس أمير فيه رجل بدوي يجيب بحضور بديهة والحاضرون مبتسمون.",
-    "status": "placeholder",
-    "prompt": "emir's majlis, bedouin man giving a witty reply, courtiers smiling",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Chass%C3%A9riau_-_Battle_of_Arab_Horsemen_-_1942.190_-_Fogg_Museum.jpg?width=1280",
+    "commons": "Théodore Chassériau - Battle of Arab Horsemen - 1942.190 - Fogg Museum.jpg",
+    "alt": "الأجوبة المسكتة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

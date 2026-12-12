@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/021.svg",
-    "alt": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
-    "status": "placeholder",
-    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cedars_of_Lebanon_Hospital_Hollywood%2C_CA.jpg?width=1280",
+    "commons": "Cedars of Lebanon Hospital Hollywood, CA.jpg",
+    "alt": "أيام لبنان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

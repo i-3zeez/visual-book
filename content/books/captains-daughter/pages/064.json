@@ -15,10 +15,10 @@
     "mood": "هول"
   },
   "image": {
-    "src": "/books/captains-daughter/images/064.svg",
-    "alt": "فرسان المتمرّدين يندفعون عبر السهب نحو سياج القلعة، والمدفع يدوّي.",
-    "status": "placeholder",
-    "prompt": "Rebel horsemen charging across the steppe toward a log palisade, cannon smoke",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shishkin_Ivan_The_Forest_of_Countess_Mordvinova_1891.jpg?width=1280",
+    "commons": "Shishkin Ivan The Forest of Countess Mordvinova 1891.jpg",
+    "alt": "الهجوم على القلعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

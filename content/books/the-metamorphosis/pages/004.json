@@ -14,10 +14,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/004.svg",
-    "alt": "منبّه نحاسي على خزانة خشبية يشير إلى السادسة والنصف، وضوء الصباح يزداد.",
-    "status": "placeholder",
-    "prompt": "Brass alarm clock on a wooden chest showing half past six, morning light growing, anxious stillness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alarm_clocks%2C_powdered_milk%2C_and_toothpaste_in_a_drug_store_display_window%2C_Washington%2C_D.C._LCCN96521525.jpg?width=1280",
+    "commons": "Alarm clocks, powdered milk, and toothpaste in a drug store display window, Washington, D.C. LCCN96521525.jpg",
+    "alt": "المنبّه على الخزانة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

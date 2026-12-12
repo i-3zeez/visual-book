@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/092.svg",
-    "alt": "الجرذ زيرك يقرض حبال الشبكة عن الحمام، والمطوّقة تأبى أن يبدأ بها.",
-    "status": "placeholder",
-    "prompt": "A mouse gnawing a net to free trapped doves at the foot of a tree",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pigeons_trapped_in_the_net%2C_they_fly_off_while_still_in_the_net%2C_then_rat_gnawing_through_the_net._Ibn_al-Muqaffa%CA%BF%2C_Kal%C4%ABla_wa-Dimna%3B_Egypt_or_Syria%2C_ca._1300%E2%80%9310._BSB_Cod._arab._616%2C_fols._76r%2C_76v_and_77v_respectively.jpg?width=1280",
+    "commons": "Pigeons trapped in the net, they fly off while still in the net, then rat gnawing through the net. Ibn al-Muqaffaʿ, Kalīla wa-Dimna; Egypt or Syria, ca. 1300–10. BSB Cod. arab. 616, fols. 76r, 76v and 77v respectively.jpg",
+    "alt": "زيرك يقرض الشبكة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

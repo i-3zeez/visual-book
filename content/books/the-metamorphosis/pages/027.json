@@ -14,10 +14,10 @@
     "mood": "وحدة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/027.svg",
-    "alt": "غرفة مظلمة يتسلل إليها ضوء مصباح الشارع، وصحن حليب عند الباب.",
-    "status": "placeholder",
-    "prompt": "Dark room at dusk, light of a street lamp on the ceiling, a bowl of milk with bread near the door",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Milk_Bowl_MET_195451.jpg?width=1280",
+    "commons": "Milk Bowl MET 195451.jpg",
+    "alt": "غسق في الغرفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

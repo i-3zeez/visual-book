@@ -14,10 +14,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/107.svg",
-    "alt": "فرسان سيف الدولة يعبرون الدروب إلى بلاد الروم.",
-    "status": "placeholder",
-    "prompt": "Hamdanid cavalry crossing mountain passes toward Byzantine lands, dust and banners",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Egypt_Arabian_Horse_and_Sais%2C_Cairo.jpg?width=1280",
+    "commons": "Egypt Arabian Horse and Sais, Cairo.jpg",
+    "alt": "ميادين الروم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

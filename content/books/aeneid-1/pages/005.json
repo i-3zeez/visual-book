@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/aeneid-1/images/005.svg",
-    "alt": "سفن قديمة تتقاذفها أمواج عاتية تحت سماء سوداء يشقّها البرق.",
-    "status": "placeholder",
-    "prompt": "Ancient ships tossed by huge waves under a black sky split by lightning, dramatic seascape",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Calvert_(1799-1883)_-_In_the_Aegean_Sea_-_WA1937.71_-_Ashmolean_Museum.jpg?width=1280",
+    "commons": "Edward Calvert (1799-1883) - In the Aegean Sea - WA1937.71 - Ashmolean Museum.jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

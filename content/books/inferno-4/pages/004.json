@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-4/images/004.svg",
-    "alt": "شلّال يهدر نازلاً من جرف شديد الانحدار في الظلام.",
-    "status": "placeholder",
-    "prompt": "A roaring waterfall plunging down a steep cliff in darkness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_cliffs_and_waterfall_(32881779893).jpg?width=1280",
+    "commons": "Sea cliffs and waterfall (32881779893).jpg",
+    "alt": "الشلّال",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

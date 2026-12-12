@@ -12,10 +12,10 @@
     "mood": "صفاء"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/023.svg",
-    "alt": "مدينة صغيرة بسقوف حمراء وجسر، ونهر الدانوب وغابات صنوبر تحت المطر والشمس.",
-    "status": "placeholder",
-    "prompt": "A small town with red roofs and a bridge, the Danube and pine forests under rain and sun",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Enns-neu.jpg?width=1280",
+    "commons": "Enns-neu.jpg",
+    "alt": "فوق الإنس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

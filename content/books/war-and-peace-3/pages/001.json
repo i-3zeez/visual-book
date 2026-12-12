@@ -12,10 +12,10 @@
     "mood": "عناء"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/001.svg",
-    "alt": "جيش يتراجع على ضفّة الدانوب في الخريف، وجبال بعيدة.",
-    "status": "placeholder",
-    "prompt": "An army retreating along the Danube bank in autumn, distant mountains, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_of_Danube_near_Regensburg%2C_Albrecht_Altdorfer%2C_W.A.F._30%2C_Alte_Pinakothek_Munich.jpg?width=1280",
+    "commons": "Landscape of Danube near Regensburg, Albrecht Altdorfer, W.A.F. 30, Alte Pinakothek Munich.jpg",
+    "alt": "التراجع على الدانوب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

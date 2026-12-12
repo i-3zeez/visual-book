@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/101.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Wilson%2C_Solitude%2C_c._1762-1770%2C_NGA_61395.jpg?width=1280",
+    "commons": "Richard Wilson, Solitude, c. 1762-1770, NGA 61395.jpg",
+    "alt": "الوحدة النفسية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

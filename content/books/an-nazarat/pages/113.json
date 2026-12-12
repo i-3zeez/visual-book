@@ -12,10 +12,10 @@
     "mood": "همّة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/113.svg",
-    "alt": "شاب يتسلّق جبلاً نحو قمّة مضيئة.",
-    "status": "placeholder",
-    "prompt": "A young man climbing a mountain toward a luminous summit",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_an_unknown_scientist_-_DPLA_-_fcb3927f61faa1b5a1d5985071bf69bb.jpg?width=1280",
+    "commons": "Portrait of an unknown scientist - DPLA - fcb3927f61faa1b5a1d5985071bf69bb.jpg",
+    "alt": "النبوغ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/al-mustajad-1/images/013.svg",
-    "alt": "شاعر بدويّ يمشي في الصحراء نحو خباء بعيد.",
-    "status": "placeholder",
-    "prompt": "A Bedouin poet walking in the desert toward a distant tent",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_tent_(15561690130).jpg?width=1280",
+    "commons": "Desert tent (15561690130).jpg",
+    "alt": "الحطيئة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

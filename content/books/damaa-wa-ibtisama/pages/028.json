@@ -12,10 +12,10 @@
     "mood": "خيبة"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/028.svg",
-    "alt": "قلب على هيئة مسافر يقف حائراً أمام باب قصر فخم فارغ.",
-    "status": "placeholder",
-    "prompt": "A small traveler standing bewildered before the gates of an empty luxurious mansion",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne_North_(1830-1890)_-_'Gate_of_the_Palace._Oodipore._Janr._1879'_-_WD3258_-_British_Library.jpg?width=1280",
+    "commons": "Marianne North (1830-1890) - 'Gate of the Palace. Oodipore. Janr. 1879' - WD3258 - British Library.jpg",
+    "alt": "بيت السعادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

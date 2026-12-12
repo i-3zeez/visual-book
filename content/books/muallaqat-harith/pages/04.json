@@ -15,10 +15,10 @@
     "mood": "ثبات"
   },
   "image": {
-    "src": "/books/muallaqat-harith/images/04.svg",
-    "alt": "قومه كالجبل المكفهرّ على الحوادث لا تنال منه الدهور، ثم يتوجّه إلى الملك المقسط: أيّما خطّة أردتم فأدّوها إلينا.",
-    "status": "placeholder",
-    "prompt": "A massive dark mountain standing firm against storm clouds, a small group of tribesmen at its foot, symbolic steadfastness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Storm_clouds_over_Cutoff_Mountain_(47995450777).jpg?width=1280",
+    "commons": "Storm clouds over Cutoff Mountain (47995450777).jpg",
+    "alt": "مكفهرّ على الحوادث",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride", "patience"]
+  "moods": [
+    "pride",
+    "patience"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/history-for-life/images/001.svg",
-    "alt": "مكتب أستاذ في بازل تحت ضوء شمعة، وعليه كتب يونانية قديمة.",
-    "status": "placeholder",
-    "prompt": "A professor's desk in Basel by candlelight with old Greek books",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Erdbeben_Basel_Jauslin.JPG?width=1280",
+    "commons": "Erdbeben Basel Jauslin.JPG",
+    "alt": "تمهيد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

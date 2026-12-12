@@ -16,10 +16,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/captains-daughter/images/054.svg",
-    "alt": "القائد ميرونوف يقرأ رسالة الجنرال السرّية في غرفة الاجتماع، والضباط حوله.",
-    "status": "placeholder",
-    "prompt": "Old captain reading a secret letter to officers gathered in a wooden room, candlelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Ivanovich_Shishkin_-_Polesie_Landscape%2C_1884.jpg?width=1280",
+    "commons": "Ivan Ivanovich Shishkin - Polesie Landscape, 1884.jpg",
+    "alt": "أخبار الفتنة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

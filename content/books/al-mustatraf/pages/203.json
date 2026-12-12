@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/203.svg",
-    "alt": "فرسان عرب على خيولهم في سهل واسع وراياتهم تخفق.",
-    "status": "placeholder",
-    "prompt": "Arab knights on horseback on a wide plain, banners fluttering, dust",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/African_Lion_(40307117333).jpg?width=1280",
+    "commons": "African Lion (40307117333).jpg",
+    "alt": "أخبار الشجعان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

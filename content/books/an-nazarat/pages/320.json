@@ -12,10 +12,10 @@
     "mood": "أدب"
   },
   "image": {
-    "src": "/books/an-nazarat/images/320.svg",
-    "alt": "ميزان بين كلمة ومعنى مزخرفين.",
-    "status": "placeholder",
-    "prompt": "A scale weighing an ornate word and its meaning, symbolic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt_Albert_Sunrise_on_the_Matterhorn.jpg?width=1280",
+    "commons": "Bierstadt Albert Sunrise on the Matterhorn.jpg",
+    "alt": "اللفظ والمعنى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

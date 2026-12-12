@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/028.svg",
-    "alt": "سرب خيّالة ينتظر عند نهر ومرتفع بعيد عليه جنود زرق.",
-    "status": "placeholder",
-    "prompt": "A cavalry squadron waiting by a river, distant blue-coated troops on a far ridge",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_cavalry_attack_at_Baskadiklar.jpg?width=1280",
+    "commons": "Russian cavalry attack at Baskadiklar.jpg",
+    "alt": "الخطّ الفاصل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

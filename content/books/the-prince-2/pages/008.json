@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/the-prince-2/images/008.svg",
-    "alt": "مكتب دبلوماسي على ضوء شمعة، وكتب وخرائط مفتوحة.",
-    "status": "placeholder",
-    "prompt": "A diplomat's study by candlelight with open books and maps",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?width=1280",
+    "commons": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+    "alt": "ما هو كائن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

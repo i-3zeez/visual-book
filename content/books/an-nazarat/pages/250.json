@@ -12,10 +12,10 @@
     "mood": "أدب"
   },
   "image": {
-    "src": "/books/an-nazarat/images/250.svg",
-    "alt": "رسائل أدبية مختومة على منضدة.",
-    "status": "placeholder",
-    "prompt": "Sealed literary letters on a writing table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Kennington_-_Reading_the_Letter_(1885).jpg?width=1280",
+    "commons": "Thomas Kennington - Reading the Letter (1885).jpg",
+    "alt": "الرسائل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

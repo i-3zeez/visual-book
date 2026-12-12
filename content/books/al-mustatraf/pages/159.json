@@ -12,10 +12,10 @@
     "mood": "وقار"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/159.svg",
-    "alt": "أمير يعفو عن رجل جاثٍ أمامه في إيوان قصر.",
-    "status": "placeholder",
-    "prompt": "emir pardoning a kneeling man in a palace iwan, calm gesture",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Vilhelm_Meyer_-_Forgiveness.jpg?width=1280",
+    "commons": "Carl Vilhelm Meyer - Forgiveness.jpg",
+    "alt": "الحلم والعفو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

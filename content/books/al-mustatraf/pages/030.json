@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/030.svg",
-    "alt": "حديقة دار قاهرية فيها فسقية ماء ولوح مكتوب عليه حكمة.",
-    "status": "placeholder",
-    "prompt": "Cairene courtyard garden with fountain and inscribed tablet, dusk light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Egypt._Cairo._Zoological_Gardens._Hippopotami_LOC_matpc.17940.jpg?width=1280",
+    "commons": "Egypt. Cairo. Zoological Gardens. Hippopotami LOC matpc.17940.jpg",
+    "alt": "الآداب والحكم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

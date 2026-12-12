@@ -14,10 +14,10 @@
     "mood": "لهفة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/095.svg",
-    "alt": "بيوتر على فرسه في السهب يقرأ ورقة مطويّة، والقوزاقي يبتعد عدواً.",
-    "status": "placeholder",
-    "prompt": "Young officer on horseback reading a folded note in the snowy steppe, a Cossack galloping away",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_townscape_in_winter_with_carriages%2C_riders_and_townsfolk.jpg?width=1280",
+    "commons": "A townscape in winter with carriages, riders and townsfolk.jpg",
+    "alt": "رسالة ماشا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

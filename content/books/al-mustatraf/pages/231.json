@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/231.svg",
-    "alt": "قافلة تغادر عند الفجر، ومودّع يلوّح من بعيد.",
-    "status": "placeholder",
-    "prompt": "caravan departing at dawn, a figure waving farewell, long shadows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Camel_Caravan_at_Rest_by_Mariano_de_Franceschi.jpg?width=1280",
+    "commons": "Camel Caravan at Rest by Mariano de Franceschi.jpg",
+    "alt": "الأسفار والوداع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

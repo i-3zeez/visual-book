@@ -15,10 +15,10 @@
     "mood": "جدل، طموح"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/04.svg",
-    "alt": "عند طرف الأجمة في الغسق، كليلة جالس بوقار ودمنة متحفّز يتكلم بعينين لامعتين، وخلفهما ظلال بلاط الأسد.",
-    "status": "placeholder",
-    "prompt": "Edge of a reed-and-tamarisk thicket at dusk, two jackals in conversation: a lean golden-grey jackal sitting upright with calm half-closed eyes, and a russet-red jackal with notched left ear leaning forward eagerly, lamp-like glow from the lion's court behind, long shadows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackal_MET_23.6.6_01.jpg?width=1280",
+    "commons": "Jackal MET 23.6.6 01.jpg",
+    "alt": "حوار ابنَي آوى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.05,
@@ -1785,5 +1785,7 @@
       ]
     ]
   },
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

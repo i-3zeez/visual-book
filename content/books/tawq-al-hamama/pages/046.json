@@ -14,10 +14,10 @@
     "mood": "توجّس"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/046.svg",
-    "alt": "رقيب يجلس في رواق القصر يرصد كل داخل وخارج.",
-    "status": "placeholder",
-    "prompt": "A watchful guardian seated in a palace arcade observing passers, Andalusian arches, long shadows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Excavaciones_en_Medina_Azahara_-_L%C3%A1mina_27.jpg?width=1280",
+    "commons": "Excavaciones en Medina Azahara - Lámina 27.jpg",
+    "alt": "الرقيب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

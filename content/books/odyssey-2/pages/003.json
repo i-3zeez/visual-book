@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/odyssey-2/images/003.svg",
-    "alt": "سفينة سوداء تبحر ليلاً من مرفأ صخري وشراعها الأبيض منتفخ بالريح.",
-    "status": "placeholder",
-    "prompt": "A black ancient Greek ship sailing at night from a rocky harbor, white sail filled with wind, moonlit sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Greece_Weaving_Loom_%26_Weights_(27965109953).jpg?width=1280",
+    "commons": "Ancient Greece Weaving Loom & Weights (27965109953).jpg",
+    "alt": "مرفأ إيثاكا ليلاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

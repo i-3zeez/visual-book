@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-1/images/003.svg",
-    "alt": "الشمس في المركز والكواكب تدور حولها في سماء صافية.",
-    "status": "placeholder",
-    "prompt": "The sun at the centre with planets orbiting in a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Armillary_sphere_with_astronomical_clock.jpg?width=1280",
+    "commons": "Armillary sphere with astronomical clock.jpg",
+    "alt": "ثورة كوبرنيكوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

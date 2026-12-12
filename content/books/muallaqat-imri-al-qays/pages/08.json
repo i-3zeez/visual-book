@@ -15,10 +15,10 @@
     "mood": "قوة، اندفاع، فخر"
   },
   "image": {
-    "src": "/books/muallaqat-imri-al-qays/images/08.svg",
-    "alt": "قبل أن تغادر الطير أوكارها يخرج الشاعر على فرسه الكميت: قصير الشعر عظيم الخلق، مكرّ مفرّ مقبل مدبر معاً كجلمود صخر حطّه السيل من علٍ، له أيطلا ظبي وساقا نعامة وإرخاء ذئب وتقريب ثعلب.",
-    "status": "placeholder",
-    "prompt": "First light over a gravel plain, birds still in their nests on a lone acacia; a powerful bay-chestnut stallion with dark mane and tail at full gallop, muscles rippling like a boulder hurled down a slope by a flood, the poet low on its back; a rock tumbling from a cliff echoes the horse's motion; dust trails, heroic and kinetic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Horse_Workouts_at_dawn..JPG?width=1280",
+    "commons": "Horse Workouts at dawn..JPG",
+    "alt": "قيد الأوابد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -682,5 +682,7 @@
       ]
     ]
   },
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

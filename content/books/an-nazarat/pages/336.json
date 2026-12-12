@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/an-nazarat/images/336.svg",
-    "alt": "مدينة قديمة وحديثة متجاورتان.",
-    "status": "placeholder",
-    "prompt": "Old and modern cityscapes side by side",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Egypt_Limestone_Bas-Relief_(28348895291).jpg?width=1280",
+    "commons": "Ancient Egypt Limestone Bas-Relief (28348895291).jpg",
+    "alt": "الماضي والحاضر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

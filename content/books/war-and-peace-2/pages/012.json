@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/012.svg",
-    "alt": "خريطة كبيرة مبسوطة على طاولة في مكتب عسكريّ بشموع.",
-    "status": "placeholder",
-    "prompt": "A large map spread on a table in a candle-lit military study, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hlavacek_%E2%80%93_Danube_Landscape_near_Vienna.jpg?width=1280",
+    "commons": "Hlavacek – Danube Landscape near Vienna.jpg",
+    "alt": "الخريطة المبسوطة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

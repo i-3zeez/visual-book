@@ -12,10 +12,10 @@
     "mood": "وداع"
   },
   "image": {
-    "src": "/books/al-shair/images/106.svg",
-    "alt": "حديقة دير في الخريف، وأوراق تتساقط على رجل جريح يقرأ رسالة.",
-    "status": "placeholder",
-    "prompt": "A convent garden in autumn, leaves falling on a wounded man reading a letter",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Mather_-_Autumn_in_the_Fitzroy_Gardens.jpg?width=1280",
+    "commons": "John Mather - Autumn in the Fitzroy Gardens.jpg",
+    "alt": "بعد خمسة عشر عاماً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

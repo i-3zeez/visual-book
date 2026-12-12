@@ -12,10 +12,10 @@
     "mood": "نذير"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/002.svg",
-    "alt": "ثلاث ساحرات على أرض موحشة تحت البرق.",
-    "status": "placeholder",
-    "prompt": "Three witches on a bleak heath under lightning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Pinkham_Ryder_-_Macbeth_and_the_Witches_-_y1957-8_-_Princeton_University_Art_Museum.jpg?width=1280",
+    "commons": "Albert Pinkham Ryder - Macbeth and the Witches - y1957-8 - Princeton University Art Museum.jpg",
+    "alt": "الساحرات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

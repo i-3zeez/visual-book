@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-2/images/005.svg",
-    "alt": "زورق صغير يشقّ ماءً موحلاً مظلماً.",
-    "status": "placeholder",
-    "prompt": "A small boat cutting through dark muddy water",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_in_Tuscany_(18729682089).jpg?width=1280",
+    "commons": "Landscape in Tuscany (18729682089).jpg",
+    "alt": "زورق فليغياس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/petrarch-canzoniere/images/001.svg",
-    "alt": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
-    "status": "placeholder",
-    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Robert-Fontaine_de_Vaucluse.jpg?width=1280",
+    "commons": "Hubert Robert-Fontaine de Vaucluse.jpg",
+    "alt": "وادي فوكلوز",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

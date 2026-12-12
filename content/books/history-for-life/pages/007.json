@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/history-for-life/images/007.svg",
-    "alt": "قطيع يرعى في مرج جبلي أخضر تحت سماء صافية.",
-    "status": "placeholder",
-    "prompt": "A herd grazing on a green alpine meadow under a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/AlbertBierstadt-Bernese_Alps_1859.jpg?width=1280",
+    "commons": "AlbertBierstadt-Bernese Alps 1859.jpg",
+    "alt": "القطيع والنسيان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

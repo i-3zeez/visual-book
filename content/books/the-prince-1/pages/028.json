@@ -12,10 +12,10 @@
     "mood": "صبر"
   },
   "image": {
-    "src": "/books/the-prince-1/images/028.svg",
-    "alt": "مدينة ألمانية بأسوار وخنادق وأبراج.",
-    "status": "placeholder",
-    "prompt": "A German town with walls, moats and towers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/RothenburgWallAWMJR.JPG?width=1280",
+    "commons": "RothenburgWallAWMJR.JPG",
+    "alt": "المدينة الحصينة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

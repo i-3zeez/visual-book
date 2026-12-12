@@ -12,10 +12,10 @@
     "mood": "ثرثرة وهلاك"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/068.svg",
-    "alt": "بطّتان تطيران بسلحفاة معلّقة بعود في فمها فوق قرية.",
-    "status": "placeholder",
-    "prompt": "Two ducks flying carrying a tortoise holding a stick in its mouth over a village",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalila_wa_Dimna_MET_DP300738.jpg?width=1280",
+    "commons": "Kalila wa Dimna MET DP300738.jpg",
+    "alt": "السلحفاة والبطّتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

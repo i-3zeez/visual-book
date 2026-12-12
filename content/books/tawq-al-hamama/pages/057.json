@@ -14,10 +14,10 @@
     "mood": "حياء"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/057.svg",
-    "alt": "من نافذة دار متقابلة يدٌ ملفوفة في كمّها تلوّح بالتحية عبر شارع ضيّق.",
-    "status": "placeholder",
-    "prompt": "From a window across a narrow street, a hand wrapped in a long sleeve waving a greeting, Andalusian houses",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_of_the_Gate_of_the_Chain%2C_a_narrow_picturesque_street%2C_with_projecting_lattice-work_windows_of_many_kinds_(NYPL_b10607452-80282).jpg?width=1280",
+    "commons": "Street of the Gate of the Chain, a narrow picturesque street, with projecting lattice-work windows of many kinds (NYPL b10607452-80282).jpg",
+    "alt": "التحية من خلف الكمّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

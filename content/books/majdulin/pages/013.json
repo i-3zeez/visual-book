@@ -12,10 +12,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/majdulin/images/013.svg",
-    "alt": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
-    "status": "placeholder",
-    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Vermeer_-_Girl_Reading_a_Letter_at_an_Open_Window_-_WGA24614.jpg?width=1280",
+    "commons": "Johannes Vermeer - Girl Reading a Letter at an Open Window - WGA24614.jpg",
+    "alt": "من سوزان إلى ماجدولين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

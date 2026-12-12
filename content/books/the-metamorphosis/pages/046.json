@@ -15,10 +15,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/046.svg",
-    "alt": "المرأتان تسحبان خزانة ثقيلة، والغرفة تتعرّى من أثاثها، وصورة السيدة بالفراء على الجدار.",
-    "status": "placeholder",
-    "prompt": "Mother and daughter dragging a heavy chest of drawers out of a room, bare walls, framed picture of lady in furs remaining",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_View_of_Prague_Castle_from_the_Powder_Bridge_1850.jpg?width=1280",
+    "commons": "A View of Prague Castle from the Powder Bridge 1850.jpg",
+    "alt": "إفراغ الغرفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

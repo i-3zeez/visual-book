@@ -15,10 +15,10 @@
     "mood": "فخر بالآباء"
   },
   "image": {
-    "src": "/books/muallaqat-amr-ibn-kulthum/images/07.svg",
-    "alt": "ورثوا مجد علقمة ابن سيف ومهلهل وكليب، ونحن غداة أوقدت في خزازى رفدنا فوق رفد الرافدينا.",
-    "status": "placeholder",
-    "prompt": "A great beacon fire blazing on Mount Khazaza at night, warriors gathered below, ancestral banners, sparks rising into the stars",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Philog%C3%A8ne_Tschaggeny_-_An_Arabian_in_the_desert.jpg?width=1280",
+    "commons": "Charles-Philogène Tschaggeny - An Arabian in the desert.jpg",
+    "alt": "ميراث المجد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

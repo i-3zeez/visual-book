@@ -14,10 +14,10 @@
     "mood": "قوّة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/023.svg",
-    "alt": "حيّ يروّض فرساً برّياً في سهل واسع من الجزيرة، ويتّخذ من الريش والجلود لباساً.",
-    "status": "placeholder",
-    "prompt": "A young man taming a wild horse on an open island plain at golden hour",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_art_of_taming_and_educating_the_horse_(Page_735)_BHL21388689.jpg?width=1280",
+    "commons": "The art of taming and educating the horse (Page 735) BHL21388689.jpg",
+    "alt": "ترويض الخيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

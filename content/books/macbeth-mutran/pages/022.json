@@ -12,10 +12,10 @@
     "mood": "غموض"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/022.svg",
-    "alt": "قدر يغلي في كهف، وأطياف تتصاعد من البخار.",
-    "status": "placeholder",
-    "prompt": "A cauldron boiling in a cave, apparitions rising from the steam",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Parkes_Bonington_(1802-1828)_-_Castle_on_a_Scottish_Loch_-_1-10_-_Perth_Art_Gallery.jpg?width=1280",
+    "commons": "Richard Parkes Bonington (1802-1828) - Castle on a Scottish Loch - 1-10 - Perth Art Gallery.jpg",
+    "alt": "الكهف والنبوءة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

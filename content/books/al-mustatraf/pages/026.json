@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/026.svg",
-    "alt": "حديقة دار قاهرية فيها فسقية ماء ولوح مكتوب عليه حكمة.",
-    "status": "placeholder",
-    "prompt": "Cairene courtyard garden with fountain and inscribed tablet, dusk light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_Stage_Design%2C_Loggia_with_Fountain_in_an_Oriental_Palace%2C_1828_(CH_18359229).jpg?width=1280",
+    "commons": "Drawing, Stage Design, Loggia with Fountain in an Oriental Palace, 1828 (CH 18359229).jpg",
+    "alt": "الآداب والحكم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

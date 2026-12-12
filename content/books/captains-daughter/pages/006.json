@@ -15,10 +15,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/captains-daughter/images/006.svg",
-    "alt": "بيت ريفي خشبي في أملاك سيمبيرسك، والفتى بيوتر يطيّر طائرة ورقية والعجوز سافيليتش يراقبه من العتبة.",
-    "status": "placeholder",
-    "prompt": "Wooden manor house in Simbirsk countryside, a boy flying a paper kite, old servant watching from the porch",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolai_Bogdanov-Belsky_Russian_village_1933.jpg?width=1280",
+    "commons": "Nikolai Bogdanov-Belsky Russian village 1933.jpg",
+    "alt": "طفولة في الريف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

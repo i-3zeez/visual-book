@@ -12,10 +12,10 @@
     "mood": "تحوّل، حب"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/016.svg",
-    "alt": "صديقان في شارع بيروتي قديم مساءً، أحدهما تغيّرت ملامحه بنور الحب.",
-    "status": "placeholder",
-    "prompt": "Two friends meeting in an old Beirut street at dusk, one transformed and serene",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beirut._Street_leading_to_Ras_Beirut_LOC_matpc.05226.jpg?width=1280",
+    "commons": "Beirut. Street leading to Ras Beirut LOC matpc.05226.jpg",
+    "alt": "حكاية صديق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

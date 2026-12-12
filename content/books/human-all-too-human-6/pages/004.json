@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-6/images/004.svg",
-    "alt": "نافذة سجن صغيرة يدخل منها ضوء.",
-    "status": "placeholder",
-    "prompt": "A small prison window with light streaming in",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_a_window_-_old_prison_-_Aljube%2C_Lisbon.jpg?width=1280",
+    "commons": "View from a window - old prison - Aljube, Lisbon.jpg",
+    "alt": "السجين والنافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

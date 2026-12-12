@@ -12,10 +12,10 @@
     "mood": "رقّة، حزن"
   },
   "image": {
-    "src": "/books/an-nazarat/images/274.svg",
-    "alt": "طفلة صغيرة في سريرها الأبيض كأنها نائمة، وزهور حولها.",
-    "status": "placeholder",
-    "prompt": "A little girl in a white bed as if asleep, flowers around her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Caf%C3%A9_la_Nuit_-_19th_Century_Watercolor%2C_Cafe_at_Night_Landscape_by_H_Duhem%2C_c.1920.jpg?width=1280",
+    "commons": "Le Café la Nuit - 19th Century Watercolor, Cafe at Night Landscape by H Duhem, c.1920.jpg",
+    "alt": "إيفون الصغيرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["innocence"]
+  "moods": [
+    "innocence"
+  ]
 }

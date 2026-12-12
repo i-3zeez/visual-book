@@ -16,10 +16,10 @@
     "mood": "تعب"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/057.svg",
-    "alt": "الأب نائم في كرسيه بزيّه الملطّخ، والأم تخيط تحت المصباح، والأخت تدرس الاختزال.",
-    "status": "placeholder",
-    "prompt": "Father asleep in an armchair in a stained uniform, mother sewing under a lamp, sister studying at the table, weary household",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roseland_Cottage_(Bowen_Cottage)_-_interior_view.jpg?width=1280",
+    "commons": "Roseland Cottage (Bowen Cottage) - interior view.jpg",
+    "alt": "نوم الأب في الزيّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "اندفاع"
   },
   "image": {
-    "src": "/books/war-and-peace-8/images/009.svg",
-    "alt": "دخان البنادق والمدافع يتكوّر على منحدرات التلال ولمعان الحراب.",
-    "status": "placeholder",
-    "prompt": "Musket and cannon smoke rolling over hill slopes with glints of bayonets, morning 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_bataille_d'Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard)_(cropped%2C_1to1_portrait).jpg?width=1280",
+    "commons": "La bataille d'Austerlitz. 2 decembre 1805 (François Gérard) (cropped, 1to1 portrait).jpg",
+    "alt": "دخان المنحدرات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

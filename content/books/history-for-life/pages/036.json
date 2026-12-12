@@ -12,10 +12,10 @@
     "mood": "حياة"
   },
   "image": {
-    "src": "/books/history-for-life/images/036.svg",
-    "alt": "بلّوطة صغيرة على أرض الغابة، وسنديانة عظيمة خلفها.",
-    "status": "placeholder",
-    "prompt": "A small acorn on the forest floor with a mighty oak behind it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Acorns_of_Kindred_Spirit_Hybrid_Oak.jpg?width=1280",
+    "commons": "Acorns of Kindred Spirit Hybrid Oak.jpg",
+    "alt": "السنديانة والبلّوطة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/010.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Trojans_hauling_the_Wooden_Horse_into_Troy_MET_DP845310_ff.jpg?width=1280",
+    "commons": "The Trojans hauling the Wooden Horse into Troy MET DP845310 ff.jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

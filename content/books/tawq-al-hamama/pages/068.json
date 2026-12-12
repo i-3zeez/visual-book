@@ -14,10 +14,10 @@
     "mood": "ثبات"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/068.svg",
-    "alt": "محبّ وفيّ يحفظ العهد في غياب صاحبه، يسقي نبتة على نافذة كل ليلة.",
-    "status": "placeholder",
-    "prompt": "A man watering a potted plant at a moonlit window each night, symbolic of faithfulness, Andalusian house",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zanzibar._Sunset_scene_framed_by_a_palace_window_of_Moorish_character_LOC_matpc.17673.jpg?width=1280",
+    "commons": "Zanzibar. Sunset scene framed by a palace window of Moorish character LOC matpc.17673.jpg",
+    "alt": "الوفاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

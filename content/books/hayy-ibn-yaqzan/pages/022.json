@@ -14,10 +14,10 @@
     "mood": "قوّة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/022.svg",
-    "alt": "حيّ يروّض فرساً برّياً في سهل واسع من الجزيرة، ويتّخذ من الريش والجلود لباساً.",
-    "status": "placeholder",
-    "prompt": "A young man taming a wild horse on an open island plain at golden hour",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Frederick_Herring_I_(1795-1865)_-_Wild_Horses_-_274_-_Southampton_City_Art_Gallery.jpg?width=1280",
+    "commons": "John Frederick Herring I (1795-1865) - Wild Horses - 274 - Southampton City Art Gallery.jpg",
+    "alt": "ترويض الخيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

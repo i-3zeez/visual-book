@@ -15,10 +15,10 @@
     "mood": "تملّق وخوف"
   },
   "image": {
-    "src": "/books/animal-farm/images/56.svg",
-    "alt": "قصيدة مينيموس تُكتب على الحظيرة وتعلوها صورة نابليون، ومؤامرات تُكتشف ويُعيَّن متذوّق للطعام.",
-    "status": "placeholder",
-    "prompt": "A painted profile portrait of a boar in white paint over a poem on a barn wall; four dogs guarding a bed at night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/This_Little_Pig_Went_to_Market_by_Lilly_Martin_Spencer%2C_1857%2C_oil_on_cut_arched_board_-_New_Britain_Museum_of_American_Art_-_DSC09337.JPG?width=1280",
+    "commons": "This Little Pig Went to Market by Lilly Martin Spencer, 1857, oil on cut arched board - New Britain Museum of American Art - DSC09337.JPG",
+    "alt": "القصيدة على الجدار",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

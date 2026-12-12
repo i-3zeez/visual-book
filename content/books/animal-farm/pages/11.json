@@ -15,10 +15,10 @@
     "mood": "انفجار، نصر"
   },
   "image": {
-    "src": "/books/animal-farm/images/11.svg",
-    "alt": "الحيوانات الجائعة تكسر باب المخزن، وحين يدخل جونز ورجاله بالسياط تنقضّ عليهم فيفرّون إلى الطريق.",
-    "status": "placeholder",
-    "prompt": "Hungry farm animals bursting out of a store-shed, men with whips being butted and kicked, then five men fleeing down a cart-track toward the road at dusk with animals chasing them triumphantly",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_Zuccarelli_(1702-1788)_-_Landscape_with_Rustics_and_Farm_Animals_-_OL00140_-_Bangor_University.jpg?width=1280",
+    "commons": "Francesco Zuccarelli (1702-1788) - Landscape with Rustics and Farm Animals - OL00140 - Bangor University.jpg",
+    "alt": "الثورة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -37,5 +37,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom", "revolt"]
+  "moods": [
+    "freedom",
+    "revolt"
+  ]
 }

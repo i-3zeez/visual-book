@@ -15,10 +15,10 @@
     "mood": "نشوة، ثم فزع"
   },
   "image": {
-    "src": "/books/animal-farm/images/07.svg",
-    "alt": "الحيوانات كلها تنشد الأغنية بأصواتها المختلفة، فيستيقظ جونز ويطلق النار في الظلام، وينفضّ الاجتماع.",
-    "status": "placeholder",
-    "prompt": "The whole barn singing in unison, cows lowing, horses whinnying, ducks quacking, then a flash of a shotgun fired from a farmhouse window into the dark yard, pellets striking the barn wall",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cows_in_the_barn_on_the_meadows_and_fields_of_Laaghalerveen%3B_the_Netherlands%2C_May_2012.jpg?width=1280",
+    "commons": "Cows in the barn on the meadows and fields of Laaghalerveen; the Netherlands, May 2012.jpg",
+    "alt": "وحوش إنجلترا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -365,5 +365,8 @@
       "note": "أغنيتان شعبيتان معروفتان؛ والنشيد مترجم شعراً بتصرّف في الوزن والقافية مع الحفاظ على معاني كل بيت."
     }
   ],
-  "moods": ["freedom", "revolt"]
+  "moods": [
+    "freedom",
+    "revolt"
+  ]
 }

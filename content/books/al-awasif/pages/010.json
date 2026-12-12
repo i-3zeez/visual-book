@@ -12,10 +12,10 @@
     "mood": "نقد، إصلاح"
   },
   "image": {
-    "src": "/books/al-awasif/images/010.svg",
-    "alt": "طبيب يقف بمبضع لامع أمام مريض يرفض الدواء، رمزاً للشرق الذي يخاف الجراحة.",
-    "status": "placeholder",
-    "prompt": "A physician holding a shining scalpel beside a sleeping patient who refuses treatment, symbolic sepia painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr_Charles_Nathan%2C_surgeon_(5570762546).jpg?width=1280",
+    "commons": "Dr Charles Nathan, surgeon (5570762546).jpg",
+    "alt": "المخدّرات والمباضع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

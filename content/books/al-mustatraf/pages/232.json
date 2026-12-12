@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/232.svg",
-    "alt": "جبال وأنهار وبلاد بعيدة كما يتخيّلها جغرافيّو العصور الوسطى.",
-    "status": "placeholder",
-    "prompt": "fantastical medieval geography, mountains rivers and distant cities, map-like",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Stuart_Smith_(1813-1814-1869)_-_Mountain_Landscape_-_18002.073_-_Stirling_Smith_Museum_and_Art_Gallery.jpg?width=1280",
+    "commons": "Thomas Stuart Smith (1813-1814-1869) - Mountain Landscape - 18002.073 - Stirling Smith Museum and Art Gallery.jpg",
+    "alt": "عجائب الأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

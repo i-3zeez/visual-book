@@ -12,10 +12,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/al-masakin/images/101.svg",
-    "alt": "دخان بعيد في الأفق، وفي المقدّمة قرية مصرية تنتظر أخبار الحرب.",
-    "status": "placeholder",
-    "prompt": "Distant smoke on the horizon, an Egyptian village in the foreground awaiting war news",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Officers_of_World_War_I_by_John_Singer_Sargent.jpg?width=1280",
+    "commons": "General Officers of World War I by John Singer Sargent.jpg",
+    "alt": "الحرب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

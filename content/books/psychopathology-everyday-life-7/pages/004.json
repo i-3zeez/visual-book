@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-7/images/004.svg",
-    "alt": "مائدة فطور صغيرة عند نافذة فندق، ومعطف صوفيّ ثقيل على ظهر كرسيّ.",
-    "status": "placeholder",
-    "prompt": "A small breakfast table by a hotel window, a heavy wool coat draped over a chair",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel_Breakfast_Box_(Taipei%2C_Taiwan).jpg?width=1280",
+    "commons": "Hotel Breakfast Box (Taipei, Taiwan).jpg",
+    "alt": "المعطف على الكرسيّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

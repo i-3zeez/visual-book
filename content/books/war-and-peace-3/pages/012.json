@@ -12,10 +12,10 @@
     "mood": "هيبة"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/012.svg",
-    "alt": "قاعة قصر نمساويّ فخمة بنوافذ عالية.",
-    "status": "placeholder",
-    "prompt": "A grand Austrian palace hall with tall windows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sch%C3%B6nbrunn_Palace%2C_Vienna_-_Rudolf_von_Alt.jpg?width=1280",
+    "commons": "Schönbrunn Palace, Vienna - Rudolf von Alt.jpg",
+    "alt": "في القصر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

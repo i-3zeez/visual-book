@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/inferno-5/images/005.svg",
-    "alt": "موكب طويل من ظلال يمشي ببطء في وادٍ مستدير معتم.",
-    "status": "placeholder",
-    "prompt": "A long procession of shadows walking slowly in a dim round valley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Unknown_artist_-_Rocky_Landscape_-_824048_-_National_Trust.jpg?width=1280",
+    "commons": "Unknown artist - Rocky Landscape - 824048 - National Trust.jpg",
+    "alt": "المواكب الصامتة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

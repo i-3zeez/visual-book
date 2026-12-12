@@ -12,10 +12,10 @@
     "mood": "رقّة"
   },
   "image": {
-    "src": "/books/al-masakin/images/111.svg",
-    "alt": "وردة بيضاء في حديقة بيت قديم، وضوء ناعم.",
-    "status": "placeholder",
-    "prompt": "A white rose in the garden of an old house, soft light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Pissarro_-_A_Rose_Garden_-_1978.15.2_-_Yale_University_Art_Gallery.jpg?width=1280",
+    "commons": "Camille Pissarro - A Rose Garden - 1978.15.2 - Yale University Art Gallery.jpg",
+    "alt": "الجمال والحب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

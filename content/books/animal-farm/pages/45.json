@@ -15,10 +15,10 @@
     "mood": "خداع"
   },
   "image": {
-    "src": "/books/animal-farm/images/45.svg",
-    "alt": "صناديق المخزن تُملأ بالرمل ويُغطّى بالحَبّ ليخدع ويمبر.",
-    "status": "placeholder",
-    "prompt": "Grain bins in a store-shed filled with sand topped with a thin layer of grain, a man glancing at them satisfied",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grain_bins.jpg?width=1280",
+    "commons": "Grain bins.jpg",
+    "alt": "صناديق الرمل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

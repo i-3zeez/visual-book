@@ -12,10 +12,10 @@
     "mood": "عظمة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/037.svg",
-    "alt": "رسم رمزي للأفلاك المحيطة بالأرض كما في مخطوطات علم الهيئة.",
-    "status": "placeholder",
-    "prompt": "Medieval cosmological diagram of concentric celestial spheres, gold on deep blue",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_Tortoise%22%2C_Folio_from_an_%60Aja'ib_al-Makhluqat_(Wonders_of_Creation)_of_Qazwini_MET_136888.jpg?width=1280",
+    "commons": "\"The Tortoise\", Folio from an `Aja'ib al-Makhluqat (Wonders of Creation) of Qazwini MET 136888.jpg",
+    "alt": "الأفلاك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

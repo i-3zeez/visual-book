@@ -15,10 +15,10 @@
     "mood": "مقابلة، صدق"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/07.svg",
-    "alt": "حديقة يغمرها ضوء القمر، والراوي جالس في ظل شجرة لا يُرى، وأمامه عاشقان: فتى غني يشير نحو قصر مضاء يعد حبيبته بالذهب، وفي الطرف الآخر فتى وفتاة من أكواخ الفلاحين يتعانقان عناق وداع.",
-    "status": "placeholder",
-    "prompt": "A moonlit garden with a silver moon above, stars scattered like coins on a deep blue carpet, the narrator a robed silhouette half-hidden in the shadow of a large tree, on the left a richly dressed young man gesturing toward a lit palace while a young woman listens without smiling, on the right in humble field clothes a young peasant couple embracing in farewell near distant cottages, flowers trampled on the path between them",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa_Over_the_Moon_Rose_garden.jpg?width=1280",
+    "commons": "Rosa Over the Moon Rose garden.jpg",
+    "alt": "حبّان تحت القمر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -2917,5 +2917,7 @@
       ]
     ]
   },
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

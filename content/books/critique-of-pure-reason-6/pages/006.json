@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-6/images/006.svg",
-    "alt": "بيت حجريّ بسيط في كونيغسبرغ.",
-    "status": "placeholder",
-    "prompt": "A simple stone house in old Königsberg",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Historical_images_of_K%C3%B6nigsberg_100.jpg?width=1280",
+    "commons": "Historical images of Königsberg 100.jpg",
+    "alt": "البيت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

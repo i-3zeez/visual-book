@@ -15,10 +15,10 @@
     "mood": "ريبة خفيّة"
   },
   "image": {
-    "src": "/books/animal-farm/images/15.svg",
-    "alt": "الخنازير تحلب الأبقار في خمسة دلاء، ونابليون يقف أمام الدلاء ويرسل الجميع إلى الحصاد، وفي المساء يكون اللبن قد اختفى.",
-    "status": "placeholder",
-    "prompt": "Five buckets of frothing milk in a farmyard, a large Berkshire boar planting himself in front of them, animals trooping off toward a golden hayfield",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacob_Gielens%2C_Milk_Bucket%2C_1939%2C_NGA_21208.jpg?width=1280",
+    "commons": "Jacob Gielens, Milk Bucket, 1939, NGA 21208.jpg",
+    "alt": "اللبن المختفي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

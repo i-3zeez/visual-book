@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-6/images/007.svg",
-    "alt": "سطح بركة يتجمّد في صباح شتويّ.",
-    "status": "placeholder",
-    "prompt": "A pond surface freezing on a winter morning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Oberauroff%2C_fish_pond_frozen_with_reflections.jpg?width=1280",
+    "commons": "Oberauroff, fish pond frozen with reflections.jpg",
+    "alt": "تجمّد الماء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/history-for-life/images/019.svg",
-    "alt": "شارع ألماني رمادي مزدحم بالمارّة في القرن التاسع عشر.",
-    "status": "placeholder",
-    "prompt": "A grey crowded German street in the 19th century",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%2C_Alte_Nationalgalerie%2C_Max_Liebermann%2C_G%C3%A4nserupferinnen.JPG?width=1280",
+    "commons": "Berlin, Alte Nationalgalerie, Max Liebermann, Gänserupferinnen.JPG",
+    "alt": "الباطن والظاهر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

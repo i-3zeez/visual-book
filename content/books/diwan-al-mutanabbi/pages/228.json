@@ -14,10 +14,10 @@
     "mood": "وداع"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/228.svg",
-    "alt": "بلاط عضد الدولة في شيراز، وقصيدة الوداع الأخيرة.",
-    "status": "placeholder",
-    "prompt": "Buyid court at Shiraz, poet's farewell recitation, Persian garden arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hushang_kills_the_Black_Div_Shahnama_Shiraz_1441_fol_11r.jpg?width=1280",
+    "commons": "Hushang kills the Black Div Shahnama Shiraz 1441 fol 11r.jpg",
+    "alt": "عند عضد الدولة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

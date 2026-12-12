@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/shakespeare-sonnets/images/001.svg",
-    "alt": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
-    "status": "placeholder",
-    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/House_of_the_Democrat%2C_summer%2C_Rose_Valley%2C_PA.jpg?width=1280",
+    "commons": "House of the Democrat, summer, Rose Valley, PA.jpg",
+    "alt": "صيف إنجليزي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "كتمان، صداقة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/026.svg",
-    "alt": "برزويه يحادث صديقه الهندي في سوق مدينة هندية، ويكتم عنه حاجته.",
-    "status": "placeholder",
-    "prompt": "A Persian traveler talking with an Indian friend in a busy ancient Indian market street",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Indian_Bazaar%2C_under_the_Banyan_Tree%2C_Labasa%2C_Fiji_(9626514598).jpg?width=1280",
+    "commons": "An Indian Bazaar, under the Banyan Tree, Labasa, Fiji (9626514598).jpg",
+    "alt": "برزويه والصديق الهندي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "friendship"]
+  "moods": [
+    "ambition",
+    "friendship"
+  ]
 }

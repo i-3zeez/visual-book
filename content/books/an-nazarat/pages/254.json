@@ -12,10 +12,10 @@
     "mood": "حِكَم"
   },
   "image": {
-    "src": "/books/an-nazarat/images/254.svg",
-    "alt": "قصاصات من الحِكَم القصيرة متناثرة على المكتب.",
-    "status": "placeholder",
-    "prompt": "Scraps of short aphorisms scattered on a desk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Chass%C3%A9riau_-_Battle_of_Arab_Horsemen_-_1942.190_-_Fogg_Museum.jpg?width=1280",
+    "commons": "Théodore Chassériau - Battle of Arab Horsemen - 1942.190 - Fogg Museum.jpg",
+    "alt": "الكلمات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

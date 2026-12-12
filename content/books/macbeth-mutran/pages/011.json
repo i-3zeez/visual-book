@@ -12,10 +12,10 @@
     "mood": "رعب"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/011.svg",
-    "alt": "خنجر معلّق في الهواء في ممرّ مظلم.",
-    "status": "placeholder",
-    "prompt": "A dagger floating in the air in a dark corridor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady_Macbeth_(Shakespeare%2C_Macbeth%2C_Act_1%2C_Scene_5)_MET_DP859570.jpg?width=1280",
+    "commons": "Lady Macbeth (Shakespeare, Macbeth, Act 1, Scene 5) MET DP859570.jpg",
+    "alt": "الخنجر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

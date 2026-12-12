@@ -14,10 +14,10 @@
     "mood": "سخرية، حكمة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/09.svg",
-    "alt": "ثعلب نحيل أمام طبل ضخم معلّق على شجرة تحرّك الريح أغصانها، والطبل مشقوق أجوف.",
-    "status": "placeholder",
-    "prompt": "Windy grove, a large ornate drum hanging from a twisted tree branch, branches striking it in the wind, a slim desert fox standing before the torn hollow drum looking disappointed, ochre dust in the air, miniature-style stylized leaves",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fox_In_The_Snow_-_Courbet_(1860).JPG?width=1280",
+    "commons": "Fox In The Snow - Courbet (1860).JPG",
+    "alt": "الثعلب والطبل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

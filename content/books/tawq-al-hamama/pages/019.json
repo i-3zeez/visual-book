@@ -14,10 +14,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/019.svg",
-    "alt": "نظرة عابرة من خلف مشربية في سوق قرطبة تقع في قلب فتى فلا تبرحه.",
-    "status": "placeholder",
-    "prompt": "A fleeting glance through a wooden lattice window above a Cordoba market street, a young man stopping still, veiled silhouette behind the lattice",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mashrabiya_Screen_MET_DP155281.jpg?width=1280",
+    "commons": "Mashrabiya Screen MET DP155281.jpg",
+    "alt": "نظرة واحدة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

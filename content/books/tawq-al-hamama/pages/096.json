@@ -14,10 +14,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/096.svg",
-    "alt": "قبر عليه غصن آس في مقبرة أندلسية، رمزاً لمن قتلهم الحب.",
-    "status": "placeholder",
-    "prompt": "A grave with a sprig of myrtle in an Andalusian cemetery, cypress trees, dusk, solemn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtle_Hazard%2C_in_her_USCG_uniform%2C_in_the_1910s_-a.jpg?width=1280",
+    "commons": "Myrtle Hazard, in her USCG uniform, in the 1910s -a.jpg",
+    "alt": "الموت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

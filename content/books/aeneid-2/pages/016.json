@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/016.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Burning_of_the_City_Hall_New_York_MET_DP-19960-001.jpg?width=1280",
+    "commons": "Burning of the City Hall New York MET DP-19960-001.jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

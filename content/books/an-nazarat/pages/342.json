@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/an-nazarat/images/342.svg",
-    "alt": "القاهرة تحت سماء رمادية بعد حادثة كبرى.",
-    "status": "placeholder",
-    "prompt": "Cairo under a grey sky after a great tragedy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Top_of_Atmosphere.jpg?width=1280",
+    "commons": "Top of Atmosphere.jpg",
+    "alt": "الأجواء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

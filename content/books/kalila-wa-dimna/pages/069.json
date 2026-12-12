@@ -12,10 +12,10 @@
     "mood": "ثرثرة وهلاك"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/069.svg",
-    "alt": "بطّتان تطيران بسلحفاة معلّقة بعود في فمها فوق قرية.",
-    "status": "placeholder",
-    "prompt": "Two ducks flying carrying a tortoise holding a stick in its mouth over a village",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Kalila_and_Dimna_Discussing_Dimna's_Plans_to_Become_a_Confidante_of_the_Lion%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_sf1981-373-27b.jpg?width=1280",
+    "commons": "\"Kalila and Dimna Discussing Dimna's Plans to Become a Confidante of the Lion\", Folio from a Kalila wa Dimna MET sf1981-373-27b.jpg",
+    "alt": "السلحفاة والبطّتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

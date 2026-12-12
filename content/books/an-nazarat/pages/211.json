@@ -12,10 +12,10 @@
     "mood": "فنّ"
   },
   "image": {
-    "src": "/books/an-nazarat/images/211.svg",
-    "alt": "رسالة قارئ يسأل الكاتب لماذا ترك نظم الشعر.",
-    "status": "placeholder",
-    "prompt": "A letter asking a writer why he stopped writing poetry, quill and ink",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Spitzweg_-_Der_arme_Poet_(Neue_Pinakothek).jpg?width=1280",
+    "commons": "Carl Spitzweg - Der arme Poet (Neue Pinakothek).jpg",
+    "alt": "الشعر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

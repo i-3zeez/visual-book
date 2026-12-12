@@ -12,10 +12,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/majdulin/images/004.svg",
-    "alt": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
-    "status": "placeholder",
-    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Coupe_attique_%C3%A0_figures_rouges_avec_d%C3%A9cor_central_d'%C3%89os_tenant_le_cadravre_de_son_fils_Memnon_-_Douris_%3B_potier_Kalliad%C3%A8s_-_Mus%C3%A9e_du_Louvre_AGER_MNB_1698_%3B_G_115.jpg?width=1280",
+    "commons": "Coupe attique à figures rouges avec décor central d'Éos tenant le cadravre de son fils Memnon - Douris ; potier Kalliadès - Musée du Louvre AGER MNB 1698 ; G 115.jpg",
+    "alt": "خواطر استيفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

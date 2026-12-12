@@ -12,10 +12,10 @@
     "mood": "نظام"
   },
   "image": {
-    "src": "/books/war-and-peace-1/images/079.svg",
-    "alt": "ضيعة ريفية روسية في الخريف، وبيت كبير وأشجار عارية.",
-    "status": "placeholder",
-    "prompt": "A Russian country estate in autumn, a large manor house and bare trees",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_diff%C3%A9rents_uniformes_militaires_de_l'empereur_de_Russie_-_Military_uniforms_worn_by_Russian_tsar_Nicholas_II_-_illustration_in_Le_Petit_Journal_Sep_20_1896_Emperor_guard_cossack_hussar_Unsigned_artwork_No_copyright_MeisterDrucke_B.jpg?width=1280",
+    "commons": "Les différents uniformes militaires de l'empereur de Russie - Military uniforms worn by Russian tsar Nicholas II - illustration in Le Petit Journal Sep 20 1896 Emperor guard cossack hussar Unsigned artwork No copyright MeisterDrucke B.jpg",
+    "alt": "الجبال الجرداء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

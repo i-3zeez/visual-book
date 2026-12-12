@@ -14,10 +14,10 @@
     "mood": "رتابة"
   },
   "image": {
-    "src": "/books/animal-farm/images/77.svg",
-    "alt": "الحيوانات جائعة تنام على القشّ، وتحاول أن تتذكّر هل كانت الحال أسوأ أم أحسن.",
-    "status": "placeholder",
-    "prompt": "Tired animals in fields in winter cold and summer flies, an old donkey looking on",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Julian_Onderdonk_(1882-1922)_-_Winter_on_the_Farm_-_1977.606_-_McLean_Museum_and_Art_Gallery.jpg?width=1280",
+    "commons": "Julian Onderdonk (1882-1922) - Winter on the Farm - 1977.606 - McLean Museum and Art Gallery.jpg",
+    "alt": "الحياة كما كانت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

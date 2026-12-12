@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/war-and-peace-6/images/003.svg",
-    "alt": "علبة نشوق صغيرة عليها صورة مصغّرة، ورسالة مفتوحة على مقعد مخمليّ.",
-    "status": "placeholder",
-    "prompt": "Small snuffbox with a painted miniature portrait and an open letter on a velvet armchair, candlelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Snuffbox_with_miniature_of_Alexander_I_of_Russia_MET_38950.jpg?width=1280",
+    "commons": "Snuffbox with miniature of Alexander I of Russia MET 38950.jpg",
+    "alt": "علبة الصورة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

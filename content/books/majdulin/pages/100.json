@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/100.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_R%C3%A9my_Mignot_Solitude.jpg?width=1280",
+    "commons": "Louis Rémy Mignot Solitude.jpg",
+    "alt": "الوحدة النفسية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

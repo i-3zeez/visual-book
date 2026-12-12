@@ -15,10 +15,10 @@
     "mood": "رقة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/044.svg",
-    "alt": "ماشا وبيوتر في حديقة القائد الصغيرة عند الغروب، وبينهما مسافة الحياء.",
-    "status": "placeholder",
-    "prompt": "Young couple standing apart in a small fortress garden at dusk, modest 18th-century dress",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wassily_Kandinsky_-_D%C3%A4mmerung_im_englischen_Garten%2C_M%C3%BCnchen_(Dusk_in_English_Garden%2C_M%C3%BCnich)_(c.1901).jpg?width=1280",
+    "commons": "Wassily Kandinsky - Dämmerung im englischen Garten, München (Dusk in English Garden, Münich) (c.1901).jpg",
+    "alt": "الحبّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

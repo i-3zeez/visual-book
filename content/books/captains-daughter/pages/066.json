@@ -15,10 +15,10 @@
     "mood": "هول"
   },
   "image": {
-    "src": "/books/captains-daughter/images/066.svg",
-    "alt": "فرسان المتمرّدين يندفعون عبر السهب نحو سياج القلعة، والمدفع يدوّي.",
-    "status": "placeholder",
-    "prompt": "Rebel horsemen charging across the steppe toward a log palisade, cannon smoke",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catherine_II_after_Lampi_(18th_c.%2C_priv.coll).jpg?width=1280",
+    "commons": "Catherine II after Lampi (18th c., priv.coll).jpg",
+    "alt": "الهجوم على القلعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

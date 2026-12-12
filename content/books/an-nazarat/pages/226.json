@@ -12,10 +12,10 @@
     "mood": "خيال"
   },
   "image": {
-    "src": "/books/an-nazarat/images/226.svg",
-    "alt": "قارئ يسيح في روض متخيّل يخرج من صفحات كتاب مفتوح.",
-    "status": "placeholder",
-    "prompt": "A reader wandering in an imagined garden emerging from an open book",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%98%8E_%E4%BB%BF%E9%99%B3%E6%B7%B3_%E9%9B%9C%E8%8A%B1%E5%9C%96_%E5%86%8A-Garden_Flowers_MET_DP161158.jpg?width=1280",
+    "commons": "明 仿陳淳 雜花圖 冊-Garden Flowers MET DP161158.jpg",
+    "alt": "سياحة في كتاب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

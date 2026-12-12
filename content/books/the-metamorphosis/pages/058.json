@@ -16,10 +16,10 @@
     "mood": "تعب"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/058.svg",
-    "alt": "الأب نائم في كرسيه بزيّه الملطّخ، والأم تخيط تحت المصباح، والأخت تدرس الاختزال.",
-    "status": "placeholder",
-    "prompt": "Father asleep in an armchair in a stained uniform, mother sewing under a lamp, sister studying at the table, weary household",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Riedel%2C_Wilhelm_-_Na_rece_(1865)_(Veletr%C5%BEn%C3%AD_pal%C3%A1c%2C_Prague).jpg?width=1280",
+    "commons": "Riedel, Wilhelm - Na rece (1865) (Veletržní palác, Prague).jpg",
+    "alt": "نوم الأب في الزيّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "رحمة"
   },
   "image": {
-    "src": "/books/al-masakin/images/016.svg",
-    "alt": "يد تمسك قلماً فوق ورقة، وعلى الطاولة رغيف خبز.",
-    "status": "placeholder",
-    "prompt": "A hand holding a pen over paper, a loaf of bread on the table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Firmin_Baes_Peasant_carrying_two_loafs_of_bread_1897.jpg?width=1280",
+    "commons": "Firmin Baes Peasant carrying two loafs of bread 1897.jpg",
+    "alt": "غرض الكتاب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "تعب"
   },
   "image": {
-    "src": "/books/caucasian-prisoner/images/012.svg",
-    "alt": "رجلان يشقّان غابة كثيفة ليلاً، أحدهما يحمل الآخر.",
-    "status": "placeholder",
-    "prompt": "Two men making their way through a dense forest at night, one carrying the other",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Le_Roux_-_A_moonlit_night_in_the_forest.jpg?width=1280",
+    "commons": "Charles Le Roux - A moonlit night in the forest.jpg",
+    "alt": "الهرب الأول",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

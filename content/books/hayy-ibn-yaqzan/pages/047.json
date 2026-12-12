@@ -14,10 +14,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/047.svg",
-    "alt": "حيّ جالس في مغارته مغمض العينين، وضوء خافت يغمره.",
-    "status": "placeholder",
-    "prompt": "A man sitting in meditation inside a cave, soft light falling on him",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_Avaiki_Cave_in_golden_light_of_sunset%2C_with_person_for_scale.jpg?width=1280",
+    "commons": "Inside Avaiki Cave in golden light of sunset, with person for scale.jpg",
+    "alt": "حقيقة الذات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

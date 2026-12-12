@@ -15,10 +15,10 @@
     "mood": "انقلاب العالم"
   },
   "image": {
-    "src": "/books/animal-farm/images/79.svg",
-    "alt": "سكويلر يمشي على قائمتيه، ثم رتل الخنازير، ثم نابليون منتصباً وفي ظلفه سوط.",
-    "status": "placeholder",
-    "prompt": "A line of pigs walking upright on hind legs across a farmyard, a boar majestically upright holding a whip in his trotter, animals huddled in horror",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_boar_hunt.jpg?width=1280",
+    "commons": "The boar hunt.jpg",
+    "alt": "على قائمتين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

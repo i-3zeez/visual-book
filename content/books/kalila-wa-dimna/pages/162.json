@@ -12,10 +12,10 @@
     "mood": "تقليد"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/162.svg",
-    "alt": "ناسك يكرم ضيفه بالتمر، والضيف يريد أن يتعلّم لسانه العبراني.",
-    "status": "placeholder",
-    "prompt": "A hermit offering dates to a guest in a simple room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ripe_and_dry_dates_fruit_bunches.jpg?width=1280",
+    "commons": "Ripe and dry dates fruit bunches.jpg",
+    "alt": "الناسك والضيف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

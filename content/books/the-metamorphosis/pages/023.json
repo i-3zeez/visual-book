@@ -17,10 +17,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/023.svg",
-    "alt": "باب ينفتح ببطء، والوكيل يتراجع نحو السلّم ويده على فمه، والأم ساقطة على الأرض، والأب يقبض يده.",
-    "status": "placeholder",
-    "prompt": "Bedroom door slowly opening, horrified manager backing toward the staircase hand over mouth, mother collapsing, father clenching his fist, dramatic light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hall%2C_Ingle_and_Staircase_at_%22Garth_House%22%2C_Edgbaston.jpg?width=1280",
+    "commons": "The Hall, Ingle and Staircase at \"Garth House\", Edgbaston.jpg",
+    "alt": "الباب ينفتح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

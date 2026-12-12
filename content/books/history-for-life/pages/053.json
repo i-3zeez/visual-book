@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/053.svg",
-    "alt": "سفينة تقترب من ساحل أخضر بعد بحر مظلم.",
-    "status": "placeholder",
-    "prompt": "A ship approaching a green shore after a dark sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Painting_Shipping_off_the_Coast_detail.jpg?width=1280",
+    "commons": "Painting Shipping off the Coast detail.jpg",
+    "alt": "يابسة!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

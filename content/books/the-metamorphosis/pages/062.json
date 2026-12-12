@@ -14,10 +14,10 @@
     "mood": "إهمال"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/062.svg",
-    "alt": "غرفة مغبرّة تكدّس فيها أثاث فائض وصناديق، والخادمة العجوز بقبعتها تطلّ من الباب.",
-    "status": "placeholder",
-    "prompt": "Dusty neglected room cluttered with surplus furniture and boxes, old charwoman in a bonnet peering in at the doorway",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton%C3%ADn_Slav%C3%AD%C4%8Dek_-_Prague%2C_from_Letna.jpg?width=1280",
+    "commons": "Antonín Slavíček - Prague, from Letna.jpg",
+    "alt": "غرفة مهملة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

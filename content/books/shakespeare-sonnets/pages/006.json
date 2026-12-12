@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/shakespeare-sonnets/images/006.svg",
-    "alt": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
-    "status": "placeholder",
-    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Clement_Drew_-_Ship_in_a_storm_off_a_lighthouse.jpg?width=1280",
+    "commons": "Clement Drew - Ship in a storm off a lighthouse.jpg",
+    "alt": "لا عائق لاقتران العقول الصادقة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

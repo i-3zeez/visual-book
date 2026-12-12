@@ -12,10 +12,10 @@
     "mood": "وقار"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/158.svg",
-    "alt": "أمير يعفو عن رجل جاثٍ أمامه في إيوان قصر.",
-    "status": "placeholder",
-    "prompt": "emir pardoning a kneeling man in a palace iwan, calm gesture",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing_%22Kneeling_Man%22_by_Otto_Burian.jpg?width=1280",
+    "commons": "Drawing \"Kneeling Man\" by Otto Burian.jpg",
+    "alt": "الحلم والعفو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

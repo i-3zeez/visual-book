@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/a-hunger-artist/images/005.svg",
-    "alt": "خيمة سيرك كبيرة وممرّ ضيّق إلى الإسطبلات.",
-    "status": "placeholder",
-    "prompt": "A big circus tent and a narrow passage to the stables",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Weber_Bros_Dunedin_circus_main_tent%2C_22_May_2026.jpg?width=1280",
+    "commons": "Weber Bros Dunedin circus main tent, 22 May 2026.jpg",
+    "alt": "قرب الإسطبلات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

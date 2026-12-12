@@ -16,10 +16,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/011.svg",
-    "alt": "عربة صغيرة تائهة في عاصفة ثلجية بيضاء تبتلع السهب، وظلّ رجل غريب يقف على الثلج.",
-    "status": "placeholder",
-    "prompt": "Small sledge lost in a white blizzard on the steppe, dark figure of a stranger standing in the snow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleksey_Savrasov_-_Le_retour_des_corbeaux.jpg?width=1280",
+    "commons": "Aleksey Savrasov - Le retour des corbeaux.jpg",
+    "alt": "العاصفة في السهب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

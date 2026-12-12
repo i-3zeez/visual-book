@@ -12,10 +12,10 @@
     "mood": "اعتراف، صدق"
   },
   "image": {
-    "src": "/books/an-nazarat/images/003.svg",
-    "alt": "المنفلوطي في مكتبته بالقاهرة يحدّث قارئه عن طريقته في الكتابة، وأوراقه متناثرة حوله.",
-    "status": "placeholder",
-    "prompt": "An Egyptian writer of 1910 in a fez at his book-lined study desk, papers scattered, warm lamplight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirror_case_with_nightingale_and_rose%2C_Iran%2C_19th_century%2C_at_the_National_Museum_of_Scotland.JPG?width=1280",
+    "commons": "Mirror case with nightingale and rose, Iran, 19th century, at the National Museum of Scotland.JPG",
+    "alt": "كيف أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

@@ -14,10 +14,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/006.svg",
-    "alt": "منبّه نحاسي على خزانة خشبية يشير إلى السادسة والنصف، وضوء الصباح يزداد.",
-    "status": "placeholder",
-    "prompt": "Brass alarm clock on a wooden chest showing half past six, morning light growing, anxious stillness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Biarritz_-_Cloche_d'alarme_-_MHNT_PHa_912_B022.jpg?width=1280",
+    "commons": "Biarritz - Cloche d'alarme - MHNT PHa 912 B022.jpg",
+    "alt": "المنبّه على الخزانة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "زوال"
   },
   "image": {
-    "src": "/books/an-nazarat/images/124.svg",
-    "alt": "قصر مهجور كان مأهولاً بالأمراء، والريح تعصف في أبهائه.",
-    "status": "placeholder",
-    "prompt": "A deserted palace once full of nobles, wind sweeping its halls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Allegory_of_the_Liberal_Arts_(Astronomy)_MET_DP811636.jpg?width=1280",
+    "commons": "Allegory of the Liberal Arts (Astronomy) MET DP811636.jpg",
+    "alt": "دورة الفلك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

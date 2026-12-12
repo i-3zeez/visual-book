@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/184.svg",
-    "alt": "فارس يعود عند الغروب إلى خيمة وعد أن يرجع إليها، والقبيلة تنتظر.",
-    "status": "placeholder",
-    "prompt": "rider returning at sunset to a camp to keep his promise, tribe waiting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Delacroix_-_Arab_Rider%2C_ca._1854.jpg?width=1280",
+    "commons": "Delacroix - Arab Rider, ca. 1854.jpg",
+    "alt": "الوفاء بالعهد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "سخرية"
   },
   "image": {
-    "src": "/books/an-nazarat/images/300.svg",
-    "alt": "وجيه مصري في صالون فخم يتحدث بغرور.",
-    "status": "placeholder",
-    "prompt": "An Egyptian notable in a lavish salon speaking pompously",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Assembl%C3%A9e_des_notables_(1787).jpg?width=1280",
+    "commons": "Assemblée des notables (1787).jpg",
+    "alt": "الوجهاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

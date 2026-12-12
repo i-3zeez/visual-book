@@ -12,10 +12,10 @@
     "mood": "وقار"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/157.svg",
-    "alt": "أمير يعفو عن رجل جاثٍ أمامه في إيوان قصر.",
-    "status": "placeholder",
-    "prompt": "emir pardoning a kneeling man in a palace iwan, calm gesture",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kneeling_man_carrying_lamp_with_both_hands%2C_3rd_century_BC_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi%2C_Vietnam_-_DSC04731.JPG?width=1280",
+    "commons": "Kneeling man carrying lamp with both hands, 3rd century BC - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04731.JPG",
+    "alt": "الحلم والعفو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

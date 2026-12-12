@@ -12,10 +12,10 @@
     "mood": "رقّة"
   },
   "image": {
-    "src": "/books/al-masakin/images/109.svg",
-    "alt": "وردة بيضاء في حديقة بيت قديم، وضوء ناعم.",
-    "status": "placeholder",
-    "prompt": "A white rose in the garden of an old house, soft light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Klee_Rose_Garden.jpg?width=1280",
+    "commons": "Paul Klee Rose Garden.jpg",
+    "alt": "الجمال والحب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

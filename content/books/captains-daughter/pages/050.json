@@ -14,10 +14,10 @@
     "mood": "خيبة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/050.svg",
-    "alt": "رسالة من الأب يرفض فيها الزواج، مفتوحة على مائدة خشبية بجانب شمعة.",
-    "status": "placeholder",
-    "prompt": "Opened letter on a wooden table beside a candle, wax seal broken, dim room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_girl_reading_a_letter_-_Vincenzo_Gemito.jpg?width=1280",
+    "commons": "A girl reading a letter - Vincenzo Gemito.jpg",
+    "alt": "رسالة الأب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/white-nights/images/028.svg",
-    "alt": "مطر على بطرسبرغ، ومقعد فارغ على الرصيف.",
-    "status": "placeholder",
-    "prompt": "Rain over Saint Petersburg, an empty bench on the embankment",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Rain_MET_ap92.16.jpg?width=1280",
+    "commons": "The Rain MET ap92.16.jpg",
+    "alt": "الليلة الثالثة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

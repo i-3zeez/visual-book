@@ -15,10 +15,10 @@
     "mood": "سخرية"
   },
   "image": {
-    "src": "/books/captains-daughter/images/083.svg",
-    "alt": "سافيليتش العجوز يقدّم ورقته إلى بوغاتشوف على فرسه البيضاء أمام الجموع.",
-    "status": "placeholder",
-    "prompt": "Old servant handing a paper list to Pugachev on a white horse before a crowd",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizaveta_with_Black_Servant_by_L.C.Pfandzelt_after_Grooth_(1757%2C_Russian_museum).jpg?width=1280",
+    "commons": "Elizaveta with Black Servant by L.C.Pfandzelt after Grooth (1757, Russian museum).jpg",
+    "alt": "قائمة سافيليتش",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

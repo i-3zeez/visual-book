@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/099.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Furniture_plaque_carved_in_relief_with_a_%E2%80%9Cwoman_at_the_window%E2%80%9D_MET_DP110611.jpg?width=1280",
+    "commons": "Furniture plaque carved in relief with a “woman at the window” MET DP110611.jpg",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

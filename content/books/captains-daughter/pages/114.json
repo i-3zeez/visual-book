@@ -14,10 +14,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/captains-daughter/images/114.svg",
-    "alt": "ماشا جالسة على الأرض في ثوب قروي ممزّق، وأمامها إبريق ماء وكسرة خبز.",
-    "status": "placeholder",
-    "prompt": "Young woman sitting on the floor in torn peasant dress, water jug and bread before her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gromalia_prisoner_of_war_camp.jpg?width=1280",
+    "commons": "Gromalia prisoner of war camp.jpg",
+    "alt": "ماشا السجينة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

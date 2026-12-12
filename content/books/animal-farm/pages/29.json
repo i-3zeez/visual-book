@@ -15,10 +15,10 @@
     "mood": "انقسام"
   },
   "image": {
-    "src": "/books/animal-farm/images/29.svg",
-    "alt": "الأرض كالحديد، وسنوبول ونابليون يختلفان في كلّ شيء، والأغنام تقاطع خطب سنوبول.",
-    "status": "placeholder",
-    "prompt": "Frozen iron-hard winter farm; inside the barn two pigs debating before divided animals, sheep interrupting with bleating",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Farm_in_Winter%2C_by_Marjorie_Acker_Phillips.jpg?width=1280",
+    "commons": "Farm in Winter, by Marjorie Acker Phillips.jpg",
+    "alt": "الشتاء والخلاف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

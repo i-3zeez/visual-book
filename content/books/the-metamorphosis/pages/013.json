@@ -16,10 +16,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/013.svg",
-    "alt": "بهو شقة قديم، ووكيل الشركة بمعطف رسمي يقف أمام الباب المغلق، والأب والأم خلفه قلقين.",
-    "status": "placeholder",
-    "prompt": "Old apartment hallway, company manager in formal coat standing before a locked bedroom door, worried elderly parents behind him",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Another_interior_hallway%2C_Maryland_Hall_for_the_Creative_Arts.jpg?width=1280",
+    "commons": "Another interior hallway, Maryland Hall for the Creative Arts.jpg",
+    "alt": "الوكيل في البهو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

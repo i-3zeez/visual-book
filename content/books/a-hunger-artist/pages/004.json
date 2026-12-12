@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/a-hunger-artist/images/004.svg",
-    "alt": "صور فوتوغرافية قديمة معروضة للبيع على طاولة.",
-    "status": "placeholder",
-    "prompt": "Old photographs laid out for sale on a table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecil_Beaton_Photographs-_Political_and_Military_Personalities%3B_Durri_Shehvar%2C_Princess_IB783.jpg?width=1280",
+    "commons": "Cecil Beaton Photographs- Political and Military Personalities; Durri Shehvar, Princess IB783.jpg",
+    "alt": "الصور الفوتوغرافية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

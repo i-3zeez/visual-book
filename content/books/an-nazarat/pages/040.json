@@ -18,10 +18,10 @@
     "anxiety"
   ],
   "image": {
-    "src": "/books/an-nazarat/images/06.svg",
-    "alt": "رجل حزين يجلس عند نافذة في ليل ملبّد، وفي السماء برق خاطف يشقّ الظلمة كأنه نجم زاهر لحظةً ثم يزول.",
-    "status": "placeholder",
-    "prompt": "A sorrowful man sitting by an open wooden window at night with his head resting on his hand, in the dark clouded sky a single brilliant flash of lightning that for one instant looks like a bright star before vanishing, the room dim, a quiet consoling atmosphere",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lightning3.jpg?width=1280",
+    "commons": "Lightning3.jpg",
+    "alt": "البرق الخاطف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,

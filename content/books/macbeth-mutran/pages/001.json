@@ -12,10 +12,10 @@
     "mood": "تمهيد"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/001.svg",
-    "alt": "قاعة قلعة اسكتلندية بها عرش خالٍ ودروع معلّقة.",
-    "status": "placeholder",
-    "prompt": "A Scottish castle hall with an empty throne and hanging shields",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Moore_-_Glamis_Castle_-_B1975.3.725_-_Yale_Center_for_British_Art.jpg?width=1280",
+    "commons": "James Moore - Glamis Castle - B1975.3.725 - Yale Center for British Art.jpg",
+    "alt": "أشخاص الرواية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

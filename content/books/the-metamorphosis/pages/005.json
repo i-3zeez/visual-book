@@ -14,10 +14,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/005.svg",
-    "alt": "منبّه نحاسي على خزانة خشبية يشير إلى السادسة والنصف، وضوء الصباح يزداد.",
-    "status": "placeholder",
-    "prompt": "Brass alarm clock on a wooden chest showing half past six, morning light growing, anxious stillness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis_Picabia%2C_1919%2C_R%C3%A9veil_Matin_(Alarm_Clock)%2C_ink_on_paper%2C_31.8_x_23_cm%2C_Tate%2C_London.jpg?width=1280",
+    "commons": "Francis Picabia, 1919, Réveil Matin (Alarm Clock), ink on paper, 31.8 x 23 cm, Tate, London.jpg",
+    "alt": "المنبّه على الخزانة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

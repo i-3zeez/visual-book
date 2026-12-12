@@ -14,10 +14,10 @@
     "mood": "حرية"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/216.svg",
-    "alt": "ركب الشاعر يقطع الصحراء من مصر إلى الكوفة.",
-    "status": "placeholder",
-    "prompt": "Caravan crossing the desert from Egypt to Kufa, moonlight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinai-Desert-Cobra.jpg?width=1280",
+    "commons": "Sinai-Desert-Cobra.jpg",
+    "alt": "الرحيل إلى العراق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

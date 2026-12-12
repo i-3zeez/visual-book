@@ -12,10 +12,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/majdulin/images/021.svg",
-    "alt": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
-    "status": "placeholder",
-    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Young_Woman_Through_A_Window.jpg?width=1280",
+    "commons": "Young Woman Through A Window.jpg",
+    "alt": "من ماجدولين إلى استيفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -14,10 +14,10 @@
     "mood": "سهر"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/014.svg",
-    "alt": "محبّ ساهر على سطح داره يرعى النجوم حتى الفجر، والقمر فوق مآذن قرطبة.",
-    "status": "placeholder",
-    "prompt": "A sleepless young man on an Andalusian rooftop at night watching the stars, crescent moon over Cordoba minarets",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andalusia%2C_State_Road_vicinity_(Bensalem_Township)%2C_Andalusia_(Bucks_County%2C_Pennsylvania).jpg?width=1280",
+    "commons": "Andalusia, State Road vicinity (Bensalem Township), Andalusia (Bucks County, Pennsylvania).jpg",
+    "alt": "السهر ورعي النجوم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

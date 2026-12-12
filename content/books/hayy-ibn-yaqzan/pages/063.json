@@ -14,10 +14,10 @@
     "mood": "تشبّه"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/063.svg",
-    "alt": "حيّ يطوف بساحل الجزيرة ويدور على نفسه متشبّهاً بحركة الأفلاك.",
-    "status": "placeholder",
-    "prompt": "A solitary figure walking along the curved shore of an island at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bierstadt_Albert_Sunset_on_the_Coast.jpg?width=1280",
+    "commons": "Bierstadt Albert Sunset on the Coast.jpg",
+    "alt": "الطواف بالساحل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

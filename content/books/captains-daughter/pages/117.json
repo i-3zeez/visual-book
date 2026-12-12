@@ -14,10 +14,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/captains-daughter/images/117.svg",
-    "alt": "ماشا جالسة على الأرض في ثوب قروي ممزّق، وأمامها إبريق ماء وكسرة خبز.",
-    "status": "placeholder",
-    "prompt": "Young woman sitting on the floor in torn peasant dress, water jug and bread before her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_prisoner%22_-_from_the_water-color_painting_by_H.F._Farny_LCCN2003675413.jpg?width=1280",
+    "commons": "\"The prisoner\" - from the water-color painting by H.F. Farny LCCN2003675413.jpg",
+    "alt": "ماشا السجينة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

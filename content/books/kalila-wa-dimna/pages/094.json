@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/094.svg",
-    "alt": "الجرذ زيرك يقرض حبال الشبكة عن الحمام، والمطوّقة تأبى أن يبدأ بها.",
-    "status": "placeholder",
-    "prompt": "A mouse gnawing a net to free trapped doves at the foot of a tree",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Folio_from_a_Kalila_wa_Dimna_MET_DP300744.jpg?width=1280",
+    "commons": "Folio from a Kalila wa Dimna MET DP300744.jpg",
+    "alt": "زيرك يقرض الشبكة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

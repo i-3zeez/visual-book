@@ -14,10 +14,10 @@
     "mood": "طيش"
   },
   "image": {
-    "src": "/books/captains-daughter/images/010.svg",
-    "alt": "حجرة بلياردو في خان بمدينة سيمبيرسك، وضابط فرسان طويل بغليون يعلّم الفتى اللعب.",
-    "status": "placeholder",
-    "prompt": "18th-century tavern billiard room, tall hussar officer with a pipe teaching a youth, candlelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Billiard_Room_MET_DP-415-001.jpg?width=1280",
+    "commons": "The Billiard Room MET DP-415-001.jpg",
+    "alt": "حجرة البلياردو في سيمبيرسك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

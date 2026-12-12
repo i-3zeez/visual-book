@@ -15,10 +15,10 @@
     "mood": "سمر، فخر"
   },
   "image": {
-    "src": "/books/muallaqat-labid/images/07.svg",
-    "alt": "يقول لنوار: ألم تعلمي أني وصّال لحبال الودّ جذّامها؟ كم من ليلة طلقة سهرتها، وغداة ريح باردة دفعت بردها.",
-    "status": "placeholder",
-    "prompt": "A lively night gathering in a tent with lamps and music, a cold windy dawn outside where the north wind holds the reins; contrasts of warmth and cold",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trans-Jordan_types._Bedouin_music._A_Negro_minstrel._(Performing_for_guests)_LOC_matpc.22010.jpg?width=1280",
+    "commons": "Trans-Jordan types. Bedouin music. A Negro minstrel. (Performing for guests) LOC matpc.22010.jpg",
+    "alt": "ليالي السمر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-3/images/001.svg",
-    "alt": "طاولة في مقهى فيينيّ قديم عليها مجلّة مصوّرة مفتوحة وفنجان قهوة.",
-    "status": "placeholder",
-    "prompt": "An open illustrated magazine and a coffee cup on a table in an old Viennese café",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vault_Caf%C3%A9_Central_Vienna_Wien.jpg?width=1280",
+    "commons": "Vault Café Central Vienna Wien.jpg",
+    "alt": "مجلّة في المقهى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

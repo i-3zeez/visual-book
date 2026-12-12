@@ -12,10 +12,10 @@
     "mood": "برد"
   },
   "image": {
-    "src": "/books/inferno-8/images/008.svg",
-    "alt": "بحيرة متجمّدة كالزجاج في ظلمة باردة.",
-    "status": "placeholder",
-    "prompt": "A frozen lake like glass in cold darkness, icy, desolate, no people",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frozen_Lake._Gustaf_Fj%C3%A6stad.jpg?width=1280",
+    "commons": "Frozen Lake. Gustaf Fjæstad.jpg",
+    "alt": "بحيرة الجليد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

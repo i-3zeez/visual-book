@@ -12,10 +12,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-prince-1/images/018.svg",
-    "alt": "فارس بثياب سوداء على حصان في ساحة مدينة إيطالية.",
-    "status": "placeholder",
-    "prompt": "A knight in black on horseback in an Italian town square",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritratto_di_Cesare_Borgia_xilografia.jpg?width=1280",
+    "commons": "Ritratto di Cesare Borgia xilografia.jpg",
+    "alt": "الدوق فالنتينو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

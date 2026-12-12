@@ -14,10 +14,10 @@
     "mood": "ألم"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/055.svg",
-    "alt": "غرفة مظلمة، وتفاحة حمراء على الأرض، والباب إلى غرفة الجلوس مفتوح قليلاً في المساء.",
-    "status": "placeholder",
-    "prompt": "Dark room, a single red apple on the floorboards, door to the lit living room left ajar in the evening",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Ranson_-_Apple_Tree_with_Red_Fruit_-_98.248_-_Museum_of_Fine_Arts.jpg?width=1280",
+    "commons": "Paul Ranson - Apple Tree with Red Fruit - 98.248 - Museum of Fine Arts.jpg",
+    "alt": "التفاحة والجرح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

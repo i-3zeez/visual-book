@@ -12,10 +12,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/majdulin/images/022.svg",
-    "alt": "شاب فقير في غرفة علوية يعزف على قيثارته قرب نافذة.",
-    "status": "placeholder",
-    "prompt": "A poor young man in an attic room playing a lute by the window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Three_women_reading_a_letter._The_news_(unknown_date)%2C_by_Domenico_Induno.jpg?width=1280",
+    "commons": "Three women reading a letter. The news (unknown date), by Domenico Induno.jpg",
+    "alt": "الخبر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -15,10 +15,10 @@
     "mood": "فخر، سمر"
   },
   "image": {
-    "src": "/books/muallaqat-tarafa/images/05.svg",
-    "alt": "إذا قال القوم: من فتى؟ ظنّ الشاعر أنه المعنيّ. يحضر حلقة القوم ومجالسهم، وندامى بيض كالنجوم ومغنّية ترجّع صوتها.",
-    "status": "placeholder",
-    "prompt": "A circle of young men around a campfire under starry sky, one standing to answer a call, a veiled singer seated apart with a frame drum, warm firelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Worms_-_Bedouin_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Berthe Worms - Bedouin - Google Art Project.jpg",
+    "alt": "من فتى؟",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

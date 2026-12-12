@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/inferno-5/images/003.svg",
-    "alt": "صخر رماديّ مثقوب بفتحات مستديرة يتصاعد منها لهب خفيف.",
-    "status": "placeholder",
-    "prompt": "Gray rock pierced with round holes from which faint flames rise",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcanic_rock.jpg?width=1280",
+    "commons": "Volcanic rock.jpg",
+    "alt": "الثقوب المشتعلة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

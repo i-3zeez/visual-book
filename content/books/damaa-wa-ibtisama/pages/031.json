@@ -12,10 +12,10 @@
     "mood": "كتمان"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/031.svg",
-    "alt": "صبيّة في قصر فخم ليلاً تسند رأسها بيدها قرب منضدة عاجية.",
-    "status": "placeholder",
-    "prompt": "A young woman in a grand palace room at night resting her head on her hand by an ivory table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cedars_of_Lebanon%2C_Cedrus_Libani_Barr._Oldest_of_cedars_of_Lebanon._LOC_matpc.02139.jpg?width=1280",
+    "commons": "The cedars of Lebanon, Cedrus Libani Barr. Oldest of cedars of Lebanon. LOC matpc.02139.jpg",
+    "alt": "مخبآت الصدور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

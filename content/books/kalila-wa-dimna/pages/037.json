@@ -12,10 +12,10 @@
     "mood": "حيلة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/037.svg",
-    "alt": "خابيتان في بيت تاجر، إحداهما حنطة والأخرى ذهب، ولصّ يعبث بهما في الظلام.",
-    "status": "placeholder",
-    "prompt": "Two large earthen storage jars in a dim storeroom, one with grain",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Storage_jars%2C_Karababa_castle%2C_Chalkida%2C_Greece.jpg?width=1280",
+    "commons": "Storage jars, Karababa castle, Chalkida, Greece.jpg",
+    "alt": "الخابيتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "أُنس"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/100.svg",
-    "alt": "صديقان يتسامران في قاعة بيت بمشربيّة ومخادّ وأباريق.",
-    "status": "placeholder",
-    "prompt": "two friends conversing in a qa'a with mashrabiya screens, cushions and ewers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Horace_Vernet-Arab_Tale_Teller_1833.jpg?width=1280",
+    "commons": "Horace Vernet-Arab Tale Teller 1833.jpg",
+    "alt": "الصحبة والمودة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

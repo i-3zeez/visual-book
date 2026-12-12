@@ -12,10 +12,10 @@
     "mood": "عزاء"
   },
   "image": {
-    "src": "/books/al-tibb-al-ruhani/images/026.svg",
-    "alt": "رجل يخرج من بيت مظلم إلى فجر رحب.",
-    "status": "placeholder",
-    "prompt": "A man stepping out of a dark house into a wide dawn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Smith_(1714-1776)_-_Dawn_Landscape_-_8165_-_Government_Art_Collection.jpg?width=1280",
+    "commons": "George Smith (1714-1776) - Dawn Landscape - 8165 - Government Art Collection.jpg",
+    "alt": "دفع الغمّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

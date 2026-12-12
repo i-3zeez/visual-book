@@ -12,10 +12,10 @@
     "mood": "يقين"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/022.svg",
-    "alt": "شمعة تضيء وجه رجل يتأمّل في عتمة غرفة.",
-    "status": "placeholder",
-    "prompt": "A candle lighting the face of a man in deep thought in a dark room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes_-_digitally_modified_derivative.jpg?width=1280",
+    "commons": "Frans Hals, Portrait of René Descartes - digitally modified derivative.jpg",
+    "alt": "أنا أفكّر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

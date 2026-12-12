@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/war-and-peace-7/images/002.svg",
-    "alt": "تروس ساعة برج قديمة كبيرة تدور في الظلّ.",
-    "status": "placeholder",
-    "prompt": "Interior of an old tower clock, large brass gears and wheels turning in shadow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_von_Wright_-_Landscape_in_Morning_Fog_-_A_I_60_-_Finnish_National_Gallery.jpg?width=1280",
+    "commons": "Ferdinand von Wright - Landscape in Morning Fog - A I 60 - Finnish National Gallery.jpg",
+    "alt": "ساعة البرج",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

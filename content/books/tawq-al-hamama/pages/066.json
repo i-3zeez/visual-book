@@ -14,10 +14,10 @@
     "mood": "ثبات"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/066.svg",
-    "alt": "محبّ وفيّ يحفظ العهد في غياب صاحبه، يسقي نبتة على نافذة كل ليلة.",
-    "status": "placeholder",
-    "prompt": "A man watering a potted plant at a moonlit window each night, symbolic of faithfulness, Andalusian house",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Ci%C4%85gli%C5%84ski_-_Granada_-_MNK_II-b-358_-_National_Museum_Krak%C3%B3w.jpg?width=1280",
+    "commons": "Jan Ciągliński - Granada - MNK II-b-358 - National Museum Kraków.jpg",
+    "alt": "الوفاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

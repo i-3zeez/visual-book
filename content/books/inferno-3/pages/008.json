@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/inferno-3/images/008.svg",
-    "alt": "تمثال عملاق رأسه ذهب وصدره فضّة داخل جبل، تقطر من شقوقه دموع.",
-    "status": "placeholder",
-    "prompt": "A giant statue inside a mountain, golden head, silver chest, bronze and iron body, tears dripping from cracks",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_mansion_in_Florence_(13th_century)_(26969229030).jpg?width=1280",
+    "commons": "Medieval mansion in Florence (13th century) (26969229030).jpg",
+    "alt": "شيخ كريت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

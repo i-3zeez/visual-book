@@ -12,10 +12,10 @@
     "mood": "عجلة وندم"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/156.svg",
-    "alt": "حمامتان وعشّ ملآن بالحنطة والشعير، والحبّ يجفّ فينقص.",
-    "status": "placeholder",
-    "prompt": "Two doves beside a nest filled with wheat and barley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Lepage_-_Flowers_in_a_Vase_with_Two_Doves_-_2016.23.M_-_Dallas_Museum_of_Art.jpg?width=1280",
+    "commons": "François Lepage - Flowers in a Vase with Two Doves - 2016.23.M - Dallas Museum of Art.jpg",
+    "alt": "الحمامتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

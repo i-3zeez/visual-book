@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/history-for-life/images/003.svg",
-    "alt": "قطيع يرعى في مرج جبلي أخضر تحت سماء صافية.",
-    "status": "placeholder",
-    "prompt": "A herd grazing on a green alpine meadow under a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_The_Alps_from_Visp.jpg?width=1280",
+    "commons": "Albert Bierstadt - The Alps from Visp.jpg",
+    "alt": "القطيع والنسيان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

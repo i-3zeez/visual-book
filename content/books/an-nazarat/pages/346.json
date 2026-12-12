@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/an-nazarat/images/346.svg",
-    "alt": "القاهرة تحت سماء رمادية بعد حادثة كبرى.",
-    "status": "placeholder",
-    "prompt": "Cairo under a grey sky after a great tragedy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/STS-130_exhaust_cloud_engulfs_Launch_Pad_39A.jpg?width=1280",
+    "commons": "STS-130 exhaust cloud engulfs Launch Pad 39A.jpg",
+    "alt": "الأجواء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

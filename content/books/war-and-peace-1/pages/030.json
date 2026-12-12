@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/war-and-peace-1/images/030.svg",
-    "alt": "بيت نبيل في موسكو تتوافد إليه العربات في يوم عيد.",
-    "status": "placeholder",
-    "prompt": "A noble house in Moscow with carriages arriving on a festive day",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna_Davia_Bernucci_by_Dmitry_Levitzky_03.jpg?width=1280",
+    "commons": "Anna Davia Bernucci by Dmitry Levitzky 03.jpg",
+    "alt": "عيد الاسم في موسكو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

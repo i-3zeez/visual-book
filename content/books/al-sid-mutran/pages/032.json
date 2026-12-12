@@ -12,10 +12,10 @@
     "mood": "حسم"
   },
   "image": {
-    "src": "/books/al-sid-mutran/images/032.svg",
-    "alt": "ملك على عرشه يقضي بين فارس وفتاة.",
-    "status": "placeholder",
-    "prompt": "A king on his throne judging between a knight and a young woman",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Cid_Campeador_lanceando_otro_toro_(NYPL_b14923841-1109417).jpg?width=1280",
+    "commons": "El Cid Campeador lanceando otro toro (NYPL b14923841-1109417).jpg",
+    "alt": "حكم الملك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

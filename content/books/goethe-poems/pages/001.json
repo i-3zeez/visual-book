@@ -12,10 +12,10 @@
     "mood": "سكون"
   },
   "image": {
-    "src": "/books/goethe-poems/images/001.svg",
-    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
-    "status": "placeholder",
-    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Blick_vom_Kickelhahn_20160513_152902.jpg?width=1280",
+    "commons": "Blick vom Kickelhahn 20160513 152902.jpg",
+    "alt": "قمم الليل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

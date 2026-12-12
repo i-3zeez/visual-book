@@ -15,10 +15,10 @@
     "mood": "مهزلة"
   },
   "image": {
-    "src": "/books/animal-farm/images/63.svg",
-    "alt": "جنازة مهيبة وأوسمة، ثم صندوق ويسكي وغناء، ونابليون يحتضر ويحرّم الخمر.",
-    "status": "placeholder",
-    "prompt": "A boar in a bowler hat galloping round a moonlit farmyard; next morning a pig walking dejectedly with drooping tail",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bowler_hat_on_person.jpg?width=1280",
+    "commons": "Bowler hat on person.jpg",
+    "alt": "الويسكي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

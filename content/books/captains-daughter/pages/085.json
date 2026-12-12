@@ -15,10 +15,10 @@
     "mood": "سخرية"
   },
   "image": {
-    "src": "/books/captains-daughter/images/085.svg",
-    "alt": "سافيليتش العجوز يقدّم ورقته إلى بوغاتشوف على فرسه البيضاء أمام الجموع.",
-    "status": "placeholder",
-    "prompt": "Old servant handing a paper list to Pugachev on a white horse before a crowd",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Troika_by_an_inn).jpg?width=1280",
+    "commons": "Troika by an inn).jpg",
+    "alt": "قائمة سافيليتش",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

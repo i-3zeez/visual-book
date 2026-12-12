@@ -12,10 +12,10 @@
     "mood": "خيال"
   },
   "image": {
-    "src": "/books/an-nazarat/images/227.svg",
-    "alt": "قارئ يسيح في روض متخيّل يخرج من صفحات كتاب مفتوح.",
-    "status": "placeholder",
-    "prompt": "A reader wandering in an imagined garden emerging from an open book",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Francesco_Cipper_-_Peasant_Repast_with_a_Young_Beggar_-_WGA4944.jpg?width=1280",
+    "commons": "Giacomo Francesco Cipper - Peasant Repast with a Young Beggar - WGA4944.jpg",
+    "alt": "سياحة في كتاب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

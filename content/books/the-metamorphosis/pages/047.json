@@ -15,10 +15,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/047.svg",
-    "alt": "المرأتان تسحبان خزانة ثقيلة، والغرفة تتعرّى من أثاثها، وصورة السيدة بالفراء على الجدار.",
-    "status": "placeholder",
-    "prompt": "Mother and daughter dragging a heavy chest of drawers out of a room, bare walls, framed picture of lady in furs remaining",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicholas_Condy_(1793-1857)_-_Interior%2C_Girl_Spinning_-_PLYMG.1900.75.60_-_The_Box.jpg?width=1280",
+    "commons": "Nicholas Condy (1793-1857) - Interior, Girl Spinning - PLYMG.1900.75.60 - The Box.jpg",
+    "alt": "إفراغ الغرفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

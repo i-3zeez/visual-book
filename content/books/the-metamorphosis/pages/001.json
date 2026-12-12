@@ -14,10 +14,10 @@
     "mood": "ذهول"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/001.svg",
-    "alt": "غرفة صغيرة في شقة براغية عند الفجر، والغطاء منزلق عن سرير يغطيه ظلّ داكن غريب، ولوحة سيدة بالفراء معلّقة على الجدار.",
-    "status": "placeholder",
-    "prompt": "Small bourgeois bedroom in early 1900s Prague at grey dawn, rumpled bed with a dark mysterious shadowy shape under the blanket, framed picture of a lady in furs on the wall",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Corden_the_Younger_(1819-1900)_-_The_Queen's_Bedroom%2C_Windsor_Castle_-_RCIN_402498_-_Royal_Collection.jpg?width=1280",
+    "commons": "William Corden the Younger (1819-1900) - The Queen's Bedroom, Windsor Castle - RCIN 402498 - Royal Collection.jpg",
+    "alt": "صباح التحوّل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

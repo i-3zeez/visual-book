@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/al-masakin/images/080.svg",
-    "alt": "لؤلؤة بيضاء على صخر عند البحر، والموج يقترب منها.",
-    "status": "placeholder",
-    "prompt": "A white pearl on a rock by the sea, waves approaching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rocks_by_the_Sea%2C_Newport_MET_227916.jpg?width=1280",
+    "commons": "Rocks by the Sea, Newport MET 227916.jpg",
+    "alt": "سحق اللؤلؤة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

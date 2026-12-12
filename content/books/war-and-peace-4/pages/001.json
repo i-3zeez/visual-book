@@ -12,10 +12,10 @@
     "mood": "انتظار"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/001.svg",
-    "alt": "معسكر جنود بخيام وأكواخ أغصان ونيران طبخ في يوم خريفيّ.",
-    "status": "placeholder",
-    "prompt": "A soldiers' camp with tents, branch huts and cooking fires on an autumn day, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Artillery_battery_of_Captain_Tushin_at_the_Battle_of_Sch%C3%B6ngrabern.jpg?width=1280",
+    "commons": "Artillery battery of Captain Tushin at the Battle of Schöngrabern.jpg",
+    "alt": "معسكر غرونت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

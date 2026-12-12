@@ -14,10 +14,10 @@
     "mood": "كآبة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/126.svg",
-    "alt": "مدينة قازان وقد احترقت، جدران مسودّة بلا سقوف.",
-    "status": "placeholder",
-    "prompt": "Burned city of Kazan, blackened roofless walls, grey sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazan_Kremlin_(Brening).jpg?width=1280",
+    "commons": "Kazan Kremlin (Brening).jpg",
+    "alt": "قازان المحترقة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

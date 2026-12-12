@@ -12,10 +12,10 @@
     "mood": "حرّية"
   },
   "image": {
-    "src": "/books/human-all-too-human-2/images/032.svg",
-    "alt": "فراشة تخرج من شرنقتها في حديقة يغمرها الضوء.",
-    "status": "placeholder",
-    "prompt": "A butterfly emerging from its cocoon in a sunlit garden",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cocoon_of_a_butterfly.jpg?width=1280",
+    "commons": "The cocoon of a butterfly.jpg",
+    "alt": "الفراشة والنور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

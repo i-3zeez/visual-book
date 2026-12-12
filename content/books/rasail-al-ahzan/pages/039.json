@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/039.svg",
-    "alt": "جبال لبنان وأرزها تحت سماء الليل والنجوم.",
-    "status": "placeholder",
-    "prompt": "Lebanese mountains and cedars under a starry night sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desert_sunset_scenic.jpg?width=1280",
+    "commons": "Desert sunset scenic.jpg",
+    "alt": "الرسالة العاشرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

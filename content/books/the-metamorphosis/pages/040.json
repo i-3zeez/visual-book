@@ -14,10 +14,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/040.svg",
-    "alt": "كرسي مدفوع إلى النافذة، ومستشفى رمادي في الضفة الأخرى من الشارع يذوب في ضباب الليل.",
-    "status": "placeholder",
-    "prompt": "Armchair pushed against a window at night, grey hospital building across the street dissolving into mist, melancholy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantao_ocellatus_on_night_window_glass.jpg?width=1280",
+    "commons": "Cantao ocellatus on night window glass.jpg",
+    "alt": "عند النافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

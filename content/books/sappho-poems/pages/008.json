@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/sappho-poems/images/008.svg",
-    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
-    "status": "placeholder",
-    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/November_1908_election_returns%2C_Evening_Star_Building.jpg?width=1280",
+    "commons": "November 1908 election returns, Evening Star Building.jpg",
+    "alt": "نجمة المساء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/human-all-too-human-1/images/021.svg",
-    "alt": "سماء ليلية مرصّعة بالنجوم فوق جبال هادئة.",
-    "status": "placeholder",
-    "prompt": "A starry night sky above calm mountains",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshige_Travellers_on_a_Mountain_path_at_night.jpg?width=1280",
+    "commons": "Hiroshige Travellers on a Mountain path at night.jpg",
+    "alt": "التحليق الحرّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

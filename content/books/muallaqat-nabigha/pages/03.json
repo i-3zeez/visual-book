@@ -15,10 +15,10 @@
     "mood": "مدح، هيبة"
   },
   "image": {
-    "src": "/books/muallaqat-nabigha/images/03.svg",
-    "alt": "تبلغه ناقته النعمان، فلا يرى في الناس من يشبهه إلا سليمان إذ قال له الإله: قم في البرية فاحددها عن الفند.",
-    "status": "placeholder",
-    "prompt": "The grand Lakhmid palace of Hira at morning, a king on a carpeted throne receiving a traveler, columns and gilded arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Kitab_al-sami_fil-asami_%2C_dictionnaire_arabe_expliqu%C3%A9_en_persan%2C_par_Aboul-Nasr_(Aboul-Fadhl)_Ahmad_ibn_Mohammad_al-Ma%C3%AFdani_al-Na%C3%AFsabouri%2C_suivi_(folio_132_recto)_du_divan_de_Nabigha_Dhobyani._-_btv1b100308603_(022_of_167).jpg?width=1280",
+    "commons": "Le Kitab al-sami fil-asami , dictionnaire arabe expliqué en persan, par Aboul-Nasr (Aboul-Fadhl) Ahmad ibn Mohammad al-Maïdani al-Naïsabouri, suivi (folio 132 recto) du divan de Nabigha Dhobyani. - btv1b100308603 (022 of 167).jpg",
+    "alt": "النعمان وسليمان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

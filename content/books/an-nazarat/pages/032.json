@@ -12,10 +12,10 @@
     "mood": "بحث، خيبة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/032.svg",
-    "alt": "فتى يجوب شوارع القاهرة القديمة بحثاً عن الفضيلة فلا يجدها إلا في الكتب.",
-    "status": "placeholder",
-    "prompt": "A young man wandering old Cairo streets at dusk searching, carrying a book",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/-Bazaar%2C_Rug_Merchants-_MET_DP71186.jpg?width=1280",
+    "commons": "-Bazaar, Rug Merchants- MET DP71186.jpg",
+    "alt": "أين الفضيلة؟",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

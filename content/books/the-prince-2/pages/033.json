@@ -12,10 +12,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/the-prince-2/images/033.svg",
-    "alt": "خريطة قديمة لإيطاليا وفجر يطلع على جبال الأبنين.",
-    "status": "placeholder",
-    "prompt": "An old map of Italy and dawn rising over the Apennine mountains",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Hols%C3%B8e_-_En_landsby_i_Apenninerne.jpg?width=1280",
+    "commons": "Carl Holsøe - En landsby i Apenninerne.jpg",
+    "alt": "نداء إيطاليا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

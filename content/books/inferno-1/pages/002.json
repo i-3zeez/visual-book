@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/inferno-1/images/002.svg",
-    "alt": "طيف شاعر روماني بإكليل الغار عند سفح تلّ مشمس.",
-    "status": "placeholder",
-    "prompt": "The shade of a Roman poet with a laurel wreath at the foot of a sunlit hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Dark_Spruce_Forest_(1).jpg?width=1280",
+    "commons": "Edvard Munch - Dark Spruce Forest (1).jpg",
+    "alt": "لقاء فيرجيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

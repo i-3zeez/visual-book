@@ -12,10 +12,10 @@
     "mood": "حيرة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/053.svg",
-    "alt": "كاتب يقرأ رسالة سائل يشكو أن الكذب أنفع في الدنيا من الصدق.",
-    "status": "placeholder",
-    "prompt": "A writer at his desk reading a troubled letter by lamplight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodleian_Libraries%2C_Mirror_of_truth_exhibiting_a_variety_of_biographical_anecdotes_and_moral_essays%2C_calculated_to_inspire_a_love_of_virtue_and_ahborrence_of_vice.jpg?width=1280",
+    "commons": "Bodleian Libraries, Mirror of truth exhibiting a variety of biographical anecdotes and moral essays, calculated to inspire a love of virtue and ahborrence of vice.jpg",
+    "alt": "الصدق والكذب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

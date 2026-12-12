@@ -12,10 +12,10 @@
     "mood": "نذير، رهبة"
   },
   "image": {
-    "src": "/books/muallaqat-zuhayr/images/05.svg",
-    "alt": "وما الحرب إلا ما علمتم وذقتم: متى بعثتموها بعثتموها ذميمة، تضرى فتضطرم، وتعرككم عرك الرحى بثفالها، وتلقح كشافاً ثم تنتج توأماً من غلمان الشؤم كأحمر عاد، وتُغلّ لكم ما لا تغلّه قرى العراق من قفيز ودرهم.",
-    "status": "placeholder",
-    "prompt": "Allegorical painting: a colossal millstone of dark rock grinding over a burning plain under a blood-red sky, its turning stirring sparks and dust; ghostly ranks of warriors dissolving into smoke; a scorched field in which no grain grows; symbolic, ominous, no gore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andernach_Millstone%2C_South_Street%2C_Farnham%2C_Surrey.jpg?width=1280",
+    "commons": "Andernach Millstone, South Street, Farnham, Surrey.jpg",
+    "alt": "رحى الحرب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -390,5 +390,7 @@
       ]
     ]
   },
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

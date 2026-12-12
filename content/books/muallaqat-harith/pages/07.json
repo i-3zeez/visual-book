@@ -15,10 +15,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/muallaqat-harith/images/07.svg",
-    "alt": "فكّوا غلّ امرئ القيس بعد طول حبسه، وأقادوا ربّ غسّان، وولدوا عمرو ابن أمّ أناس.",
-    "status": "placeholder",
-    "prompt": "A royal prisoner's chains being struck off in a palace courtyard, guards stepping aside, golden light through arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_Chains_lobby_card.jpg?width=1280",
+    "commons": "Broken Chains lobby card.jpg",
+    "alt": "فككنا غلّ امرئ القيس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

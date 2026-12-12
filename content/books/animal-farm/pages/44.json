@@ -15,10 +15,10 @@
     "mood": "جوع وصبر"
   },
   "image": {
-    "src": "/books/animal-farm/images/44.svg",
-    "alt": "الحيوانات تعيد البناء في الثلج والجوع، والبطاطس تفسد في أكوامها.",
-    "status": "placeholder",
-    "prompt": "Snow and sleet over a quarry, animals hauling stone in bitter cold, frosted potato clamps",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Helsby_Quarry_in_winter.jpg?width=1280",
+    "commons": "Helsby Quarry in winter.jpg",
+    "alt": "الشتاء القارس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

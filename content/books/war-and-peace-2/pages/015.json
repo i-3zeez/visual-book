@@ -12,10 +12,10 @@
     "mood": "مرح"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/015.svg",
-    "alt": "قرية ألمانية صغيرة في الصباح وحصان عند درجة بيت ريفيّ.",
-    "status": "placeholder",
-    "prompt": "A small German village in the morning, a horse at the steps of a farmhouse",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/German_School%2C_19th_century_-_Village_in_a_Valley_beneath_Mountains_-_RCIN_404172_-_Royal_Collection.jpg?width=1280",
+    "commons": "German School, 19th century - Village in a Valley beneath Mountains - RCIN 404172 - Royal Collection.jpg",
+    "alt": "صباح في زالتسينيك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

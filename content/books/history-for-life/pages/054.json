@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/054.svg",
-    "alt": "سفينة تقترب من ساحل أخضر بعد بحر مظلم.",
-    "status": "placeholder",
-    "prompt": "A ship approaching a green shore after a dark sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Brooking_-_Ship_wrecked_on_a_rocky_coast_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Charles Brooking - Ship wrecked on a rocky coast - Google Art Project.jpg",
+    "alt": "يابسة!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

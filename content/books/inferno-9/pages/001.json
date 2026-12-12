@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/inferno-9/images/001.svg",
-    "alt": "برج حجريّ قديم في مدينة إيطالية تحت سماء رمادية، بابه موصد.",
-    "status": "placeholder",
-    "prompt": "An old medieval stone tower in Pisa under a grey sky, its door shut, no people",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_in_Tuscany_(18729682089).jpg?width=1280",
+    "commons": "Landscape in Tuscany (18729682089).jpg",
+    "alt": "برج الجوع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

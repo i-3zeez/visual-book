@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/holderlin-poems/images/001.svg",
-    "alt": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
-    "status": "placeholder",
-    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tender_Neckar_(A66).JPG?width=1280",
+    "commons": "Tender Neckar (A66).JPG",
+    "alt": "نهر النيكر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

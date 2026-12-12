@@ -14,10 +14,10 @@
     "mood": "خلوة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/052.svg",
-    "alt": "حيّ في خلوة طويلة داخل مغارته، لا يأكل إلا قليلاً.",
-    "status": "placeholder",
-    "prompt": "A hermit in a cave mouth looking out at the sea at dawn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Coast_Scenic_Byway_-_Oregon_-_The_Pacific_Ocean_and_Entrance_to_Sea_Lion_Caves_-_NARA_-_7720950.jpg?width=1280",
+    "commons": "Pacific Coast Scenic Byway - Oregon - The Pacific Ocean and Entrance to Sea Lion Caves - NARA - 7720950.jpg",
+    "alt": "الخلوة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

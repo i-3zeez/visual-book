@@ -12,10 +12,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-4/images/006.svg",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kant_gemaelde_1.jpg?width=1280",
+    "commons": "Kant gemaelde 1.jpg",
     "alt": "الانتقال إلى الاستنباط المتعالي",
-    "status": "placeholder",
-    "prompt": "",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "سكون"
   },
   "image": {
-    "src": "/books/goethe-poems/images/003.svg",
-    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
-    "status": "placeholder",
-    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Schwind_Der_Erlk%C3%B6nig.jpg?width=1280",
+    "commons": "Schwind Der Erlkönig.jpg",
+    "alt": "ملك الغاب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

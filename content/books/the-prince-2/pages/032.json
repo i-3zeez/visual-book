@@ -12,10 +12,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/the-prince-2/images/032.svg",
-    "alt": "خريطة قديمة لإيطاليا وفجر يطلع على جبال الأبنين.",
-    "status": "placeholder",
-    "prompt": "An old map of Italy and dawn rising over the Apennine mountains",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Goat_herds_in_the_Apennines_(1864)%2C_by_William_Linnell.jpg?width=1280",
+    "commons": "Goat herds in the Apennines (1864), by William Linnell.jpg",
+    "alt": "نداء إيطاليا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

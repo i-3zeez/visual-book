@@ -12,10 +12,10 @@
     "mood": "إحسان"
   },
   "image": {
-    "src": "/books/an-nazarat/images/094.svg",
-    "alt": "محسن يضع الصدقة في يد فقير مستحقّ في زقاق قديم.",
-    "status": "placeholder",
-    "prompt": "A benefactor quietly giving alms to a poor man in an old alley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dutch_School%2C_17th_century_-_Poor_Parents_and_Rich_Children_-_RCIN_402638_-_Royal_Collection.jpg?width=1280",
+    "commons": "Dutch School, 17th century - Poor Parents and Rich Children - RCIN 402638 - Royal Collection.jpg",
+    "alt": "في سبيل الإحسان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

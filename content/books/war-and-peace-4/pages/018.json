@@ -12,10 +12,10 @@
     "mood": "اندفاع"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/018.svg",
-    "alt": "شجرة منفردة في حقل حصيد وخيّالة يعدون نحو الأفق.",
-    "status": "placeholder",
-    "prompt": "A lone tree in a stubble field and cavalry galloping toward the horizon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_von_Hess_(2)Plundering_Cossacks.JPG?width=1280",
+    "commons": "Peter von Hess (2)Plundering Cossacks.JPG",
+    "alt": "الشجرة المنفردة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

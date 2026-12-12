@@ -14,10 +14,10 @@
     "mood": "توجّس"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/045.svg",
-    "alt": "رقيب يجلس في رواق القصر يرصد كل داخل وخارج.",
-    "status": "placeholder",
-    "prompt": "A watchful guardian seated in a palace arcade observing passers, Andalusian arches, long shadows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joaqu%C3%ADn_Dom%C3%ADnguez_B%C3%A9cquer_The_Seville_Fair.jpg?width=1280",
+    "commons": "Joaquín Domínguez Bécquer The Seville Fair.jpg",
+    "alt": "الرقيب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

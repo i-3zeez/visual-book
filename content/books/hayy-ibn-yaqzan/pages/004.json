@@ -15,10 +15,10 @@
     "mood": "حنان، نجاة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/04.svg",
-    "alt": "في أجمة ملتفّة الشجر خلف كثبان الرمل، تابوت مكسور الألواح نصفه في الرمل، وظبية فقدت صغيرها تنحني عليه وقد طار لوحه، فتلوح يد الطفل الصغيرة.",
-    "status": "placeholder",
-    "prompt": "Inside a dense, shaded grove behind wind-piled sand dunes, a weathered wooden ark half buried in sand with one plank sprung loose, a sand-coloured gazelle doe bending over it, the infant's small hand reaching up toward her muzzle, dappled green light through tangled branches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle_(Nanger_granti)%2C_Tsavo_East_National_Park%2C_Ken%C3%BDa.jpg?width=1280",
+    "commons": "Gazelle (Nanger granti), Tsavo East National Park, Kenýa.jpg",
+    "alt": "الظبية والتابوت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.05,
@@ -1656,5 +1656,7 @@
       ]
     ]
   },
-  "moods": ["tenderness"]
+  "moods": [
+    "tenderness"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "قيد، تأمّل"
   },
   "image": {
-    "src": "/books/al-awasif/images/001.svg",
-    "alt": "موكب طويل من البشر مقيّدين بسلاسل ذهبية يسيرون خلف بعضهم عبر العصور، من الخادم إلى الملك.",
-    "status": "placeholder",
-    "prompt": "An endless procession of figures through the ages chained by thin golden chains, each leading the next, Gibran-style symbolic watercolor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bike_chain.jpg?width=1280",
+    "commons": "Bike chain.jpg",
+    "alt": "العبودية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

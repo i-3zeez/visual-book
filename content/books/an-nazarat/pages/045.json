@@ -13,10 +13,10 @@
     "mood": "حرية، رأفة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/08.svg",
-    "alt": "يد تفتح باب قفص فتنطلق منه الطيور فوق نهر وأشجار، وعلى الضفة حمار متعب يستريح في الظل، وفي الأفق شمس هادئة.",
-    "status": "placeholder",
-    "prompt": "A man's hand opening the small door of a wooden birdcage hanging from a tree by a river, a flock of small birds bursting out and flying over the water and the palm trees into a vast golden sky, on the riverbank a tired donkey resting in the shade unburdened, serene morning light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Pat%2C_the_Independent_Beggar_MET_ap04.29.3.jpg?width=1280",
+    "commons": "Old Pat, the Independent Beggar MET ap04.29.3.jpg",
+    "alt": "أطلقوا الطيور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -3141,5 +3141,7 @@
       ]
     ]
   },
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/204.svg",
-    "alt": "فرسان عرب على خيولهم في سهل واسع وراياتهم تخفق.",
-    "status": "placeholder",
-    "prompt": "Arab knights on horseback on a wide plain, banners fluttering, dust",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Three_Arab_Horsemen_at_an_Encampment_MET_DP860294.jpg?width=1280",
+    "commons": "Three Arab Horsemen at an Encampment MET DP860294.jpg",
+    "alt": "أخبار الشجعان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

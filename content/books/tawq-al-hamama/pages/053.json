@@ -14,10 +14,10 @@
     "mood": "صفاء"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/053.svg",
-    "alt": "بستان أندلسي في الربيع، ماؤه يجري في قنوات بين الورد والآس، رمزاً لصفاء الوصل.",
-    "status": "placeholder",
-    "prompt": "Andalusian garden in spring with water channels, roses and myrtle, two empty cushions facing each other under a pavilion, serene",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtle_Beach_-_School_Building.jpg?width=1280",
+    "commons": "Myrtle Beach - School Building.jpg",
+    "alt": "الوصل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

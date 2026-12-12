@@ -15,10 +15,10 @@
     "mood": "غضب هادئ"
   },
   "image": {
-    "src": "/books/animal-farm/images/04.svg",
-    "alt": "ميجر يخاطب الأبقار والدجاج وكلوفر: الأرض الخصبة تكفي الجميع، لكن الإنسان يأخذ اللبن والبيض والأمهار.",
-    "status": "placeholder",
-    "prompt": "Dreamlike split composition: fertile golden English fields and orchards on one side, on the other a human hand carrying away milk churns, egg baskets and a young foal on a halter, the old boar's silhouette in foreground",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Guthrie_-_In_the_Orchard%2C_1885-86.jpg?width=1280",
+    "commons": "James Guthrie - In the Orchard, 1885-86.jpg",
+    "alt": "أرض خصبة وأيدٍ سارقة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

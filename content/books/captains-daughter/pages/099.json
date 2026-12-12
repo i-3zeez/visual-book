@@ -15,10 +15,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/captains-daughter/images/099.svg",
-    "alt": "فارسان يخرجان من بوابة المدينة عند الغسق نحو السهب.",
-    "status": "placeholder",
-    "prompt": "Two riders leaving a city gate at dusk toward the steppe",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_street_scene_by_a_Roman_city_gate%2C_Johannes_Lingelbach.jpeg?width=1280",
+    "commons": "A street scene by a Roman city gate, Johannes Lingelbach.jpeg",
+    "alt": "الخروج من أورنبورغ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

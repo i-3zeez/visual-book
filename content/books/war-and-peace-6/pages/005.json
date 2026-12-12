@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/war-and-peace-6/images/005.svg",
-    "alt": "خيام عسكرية مرتّبة في سهل مورافيا، وخيل مربوطة، ودخان نيران الطبخ.",
-    "status": "placeholder",
-    "prompt": "Orderly military camp of the Russian guard on a Moravian plain, 1805, tethered horses, smoke from cooking fires",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1805_Napoleon_at_Austerlitz_-_E._Meissonier_1878._LCCN2006678631.jpg?width=1280",
+    "commons": "1805 Napoleon at Austerlitz - E. Meissonier 1878. LCCN2006678631.jpg",
+    "alt": "معسكر الحرس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

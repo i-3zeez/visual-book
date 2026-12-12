@@ -12,10 +12,10 @@
     "mood": "مرح"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/017.svg",
-    "alt": "قرية ألمانية صغيرة في الصباح وحصان عند درجة بيت ريفيّ.",
-    "status": "placeholder",
-    "prompt": "A small German village in the morning, a horse at the steps of a farmhouse",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Brueghel_d._%C3%84._-_Landungsplatz_-_4891_-_Bavarian_State_Painting_Collections.jpg?width=1280",
+    "commons": "Jan Brueghel d. Ä. - Landungsplatz - 4891 - Bavarian State Painting Collections.jpg",
+    "alt": "صباح في زالتسينيك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

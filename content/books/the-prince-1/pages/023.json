@@ -12,10 +12,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-prince-1/images/023.svg",
-    "alt": "قاعة مأدبة مضاءة بالشموع، وأبواب مواربة في الظلّ.",
-    "status": "placeholder",
-    "prompt": "A candle-lit banquet hall with half-open doors in shadow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/BASSEN%2C_Bartholomeus_van%2C_Renaissance_Interior_with_Banqueters%2C_1618-20.jpg?width=1280",
+    "commons": "BASSEN, Bartholomeus van, Renaissance Interior with Banqueters, 1618-20.jpg",
+    "alt": "المأدبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

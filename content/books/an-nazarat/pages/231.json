@@ -12,10 +12,10 @@
     "mood": "شكوى"
   },
   "image": {
-    "src": "/books/an-nazarat/images/231.svg",
-    "alt": "موظّف يكتب رسالة إلى الصحيفة تحت ضوء خافت.",
-    "status": "placeholder",
-    "prompt": "A clerk writing a letter to a newspaper under dim light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CBC_journalists_in_Montreal.jpg?width=1280",
+    "commons": "CBC journalists in Montreal.jpg",
+    "alt": "الصحافة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

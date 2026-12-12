@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/002.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_fresco_depicting_the_arrival_of_the_Trojan_horse_before_the_gates_of_Troy_found_in_the_House_of_Cipius_Pamphilus_Felix_(Pompeii_VII_6%2C38).jpg?width=1280",
+    "commons": "Roman fresco depicting the arrival of the Trojan horse before the gates of Troy found in the House of Cipius Pamphilus Felix (Pompeii VII 6,38).jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

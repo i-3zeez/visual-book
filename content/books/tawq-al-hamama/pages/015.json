@@ -14,10 +14,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/015.svg",
-    "alt": "ابن حزم وصاحبه أبو بكر ابن إسحاق يتوادعان عند باب من أبواب قرطبة، ودمعة لا تكاد تجري.",
-    "status": "placeholder",
-    "prompt": "Two friends bidding farewell at a horseshoe-arched city gate of Cordoba, restrained emotion, morning light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Telescopio_A._Clark_C%C3%B3rdoba_Durchmusterung.jpg?width=1280",
+    "commons": "Telescopio A. Clark Córdoba Durchmusterung.jpg",
+    "alt": "وداع أبي بكر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["tenderness"]
+  "moods": [
+    "tenderness"
+  ]
 }

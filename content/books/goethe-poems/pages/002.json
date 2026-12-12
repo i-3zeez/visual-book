@@ -12,10 +12,10 @@
     "mood": "سكون"
   },
   "image": {
-    "src": "/books/goethe-poems/images/002.svg",
-    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
-    "status": "placeholder",
-    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilmenau_Goethe_Passage_2026.jpg?width=1280",
+    "commons": "Ilmenau Goethe Passage 2026.jpg",
+    "alt": "أغنية الجوّال الليلية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -14,10 +14,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/039.svg",
-    "alt": "كرسي مدفوع إلى النافذة، ومستشفى رمادي في الضفة الأخرى من الشارع يذوب في ضباب الليل.",
-    "status": "placeholder",
-    "prompt": "Armchair pushed against a window at night, grey hospital building across the street dissolving into mist, melancholy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Van_den_Berghe_-_Window_in_the_Night.jpg?width=1280",
+    "commons": "Frits Van den Berghe - Window in the Night.jpg",
+    "alt": "عند النافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

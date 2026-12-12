@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/012.svg",
-    "alt": "شجرة سنديان عتيقة بجذور ضخمة قرب سور مدينة قديمة.",
-    "status": "placeholder",
-    "prompt": "An ancient oak with huge roots beside the wall of an old town",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Meindert_Hobbema_-_The_old_oak%2C_1662_Fd100313.jpg?width=1280",
+    "commons": "Meindert Hobbema - The old oak, 1662 Fd100313.jpg",
+    "alt": "الشجرة وجذورها",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

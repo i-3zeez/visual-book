@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/123.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Young_Woman_Reading_MET_DP143178.jpg?width=1280",
+    "commons": "A Young Woman Reading MET DP143178.jpg",
+    "alt": "من ماجدولين إلى استيفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

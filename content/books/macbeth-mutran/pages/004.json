@@ -12,10 +12,10 @@
     "mood": "نذير"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/004.svg",
-    "alt": "ثلاث ساحرات على أرض موحشة تحت البرق.",
-    "status": "placeholder",
-    "prompt": "Three witches on a bleak heath under lightning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Constable_-_London%2C_from_Hampstead_Heath_in_a_storm%2C_1888%2C0215.55.jpg?width=1280",
+    "commons": "Constable - London, from Hampstead Heath in a storm, 1888,0215.55.jpg",
+    "alt": "الساحرات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -14,10 +14,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/109.svg",
-    "alt": "فرسان سيف الدولة يعبرون الدروب إلى بلاد الروم.",
-    "status": "placeholder",
-    "prompt": "Hamdanid cavalry crossing mountain passes toward Byzantine lands, dust and banners",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Shen_Zhou_-_Clouds_over_the_River_before_Rain_-_1961.224_-_Art_Institute_of_Chicago.jpg?width=1280",
+    "commons": "Shen Zhou - Clouds over the River before Rain - 1961.224 - Art Institute of Chicago.jpg",
+    "alt": "ميادين الروم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

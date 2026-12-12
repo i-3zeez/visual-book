@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/blake-songs/images/004.svg",
-    "alt": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
-    "status": "placeholder",
-    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dame_Louisa_Aldrich-Blake_-_Tavistock_Square%2C_London_-_DSC00299.jpg?width=1280",
+    "commons": "Dame Louisa Aldrich-Blake - Tavistock Square, London - DSC00299.jpg",
+    "alt": "لندن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -15,10 +15,10 @@
     "mood": "تساؤل"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/015.svg",
-    "alt": "حيّ يتأمّل جسد أمّه الظبية بحثاً عن موضع العلّة الخفيّة التي عطّلت حياتها، والصورة رمزية لا تشريحية.",
-    "status": "placeholder",
-    "prompt": "A boy contemplating the body of a gazelle under trees, symbolic manuscript style, no gore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Giles_(1801-1870)_-_Island_of_Handa%2C_West_Coast_of_Sutherland_-_FWAF-RF203_-_The_Fleming_Collection.jpg?width=1280",
+    "commons": "James Giles (1801-1870) - Island of Handa, West Coast of Sutherland - FWAF-RF203 - The Fleming Collection.jpg",
+    "alt": "البحث عن العلّة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

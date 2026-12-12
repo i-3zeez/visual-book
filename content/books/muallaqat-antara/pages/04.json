@@ -15,10 +15,10 @@
     "mood": "سُرى"
   },
   "image": {
-    "src": "/books/muallaqat-antara/images/04.svg",
-    "alt": "هل تبلغه دارها ناقة شدنية؟ يشبّهها بظليم تأوي إليه صغار النعام، ويصف عرقها ينبع كالكحيل من خلف أذنها.",
-    "status": "placeholder",
-    "prompt": "A strong camel striding at dusk followed by a male ostrich and its young, long shadows across the dunes, determined motion",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_ostrich_herd.jpg?width=1280",
+    "commons": "Common ostrich herd.jpg",
+    "alt": "الناقة والظليم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

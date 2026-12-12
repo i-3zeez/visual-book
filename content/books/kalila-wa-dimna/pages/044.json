@@ -16,10 +16,10 @@
     "mood": "طموح، تحذير"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/05.svg",
-    "alt": "دمنة واقفاً على صخرة يتطلّع نحو مجلس الأسد البعيد، وكليلة خلفه ينظر إليه بقلق.",
-    "status": "placeholder",
-    "prompt": "A russet-red jackal standing on a low rock gazing toward a distant shaded clearing where a great lion reclines, a golden-grey jackal behind him watching with concern, evening light raking across the reeds, sense of ambition",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_Attack_on_the_Camel_by_the_Lion%2C_Crow%2C_Wolf%2C_and_Jackal%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_DP300742.jpg?width=1280",
+    "commons": "\"The Attack on the Camel by the Lion, Crow, Wolf, and Jackal\", Folio from a Kalila wa Dimna MET DP300742.jpg",
+    "alt": "عزم دمنة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.14,
@@ -1772,5 +1772,7 @@
       ]
     ]
   },
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

@@ -14,10 +14,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/072.svg",
-    "alt": "غرفة مظلمة، وضوء الفجر الأول خلف النافذة، والمفتاح يدور في الباب المغلق.",
-    "status": "placeholder",
-    "prompt": "Dark room, first light of dawn faintly appearing behind the window, key turned in a locked door, quiet stillness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_d'Honfleur_(1886)_Georges_Seurat_(Veletr%C5%BEn%C3%AD_pal%C3%A1c%2C_Prague).jpg?width=1280",
+    "commons": "Port d'Honfleur (1886) Georges Seurat (Veletržní palác, Prague).jpg",
+    "alt": "العودة الأخيرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

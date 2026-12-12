@@ -15,10 +15,10 @@
     "mood": "تحدٍّ"
   },
   "image": {
-    "src": "/books/muallaqat-amr-ibn-kulthum/images/03.svg",
-    "alt": "يخاطب الملك عمرو ابن هند: أنظرنا نخبرك اليقين، بأنّا نورد الرايات بيضاً ونصدرهن حمراً قد روينا.",
-    "status": "placeholder",
-    "prompt": "A Lakhmid royal court tent in Hira, a defiant chief standing before a seated king, white banners held high outside; tense, dignified",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mysore_and_Bengal_Lancers_with_Bikanir_Camel_Corps_in_the_Sinai_Desert_1915_IWM_Q15568.jpg?width=1280",
+    "commons": "Mysore and Bengal Lancers with Bikanir Camel Corps in the Sinai Desert 1915 IWM Q15568.jpg",
+    "alt": "أبا هند فلا تعجل علينا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

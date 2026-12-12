@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/033.svg",
-    "alt": "مدينة جميلة في الربيع تهتزّ بزلزال، وأزهار في المقدّمة.",
-    "status": "placeholder",
-    "prompt": "A beautiful spring city shaken by an earthquake, blossoms in the foreground",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph_of_the_ruins_of_the_jail_of_Lower_Dharamshala_taken_in_the_aftermath_of_the_1905_Kangra_earthquake_(1).jpg?width=1280",
+    "commons": "Photograph of the ruins of the jail of Lower Dharamshala taken in the aftermath of the 1905 Kangra earthquake (1).jpg",
+    "alt": "القوة العمياء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride", "revolt"]
+  "moods": [
+    "pride",
+    "revolt"
+  ]
 }

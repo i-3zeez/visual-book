@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/inferno-7/images/005.svg",
-    "alt": "لسان لهب طويل يتمايل في خندق مظلم.",
-    "status": "placeholder",
-    "prompt": "A tall tongue of flame swaying in a dark ditch, gloomy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Erich_Wichman_-_The_Flame_I_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Erich Wichman - The Flame I - Google Art Project.jpg",
+    "alt": "الشعلة المتكلّمة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

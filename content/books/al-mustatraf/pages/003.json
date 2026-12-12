@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/003.svg",
-    "alt": "حكيم يتأمّل في رقّ مفتوح على ضوء قنديل في مكتبة مملوكية.",
-    "status": "placeholder",
-    "prompt": "Mamluk scholar contemplating an open manuscript by a brass lamp, library alcove",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Katsushika_Isai_-_Winter_Farming_Scene%2C_(verso)_Autumn_Farming_Scene_-_2000.210_-_Metropolitan_Museum_of_Art.jpg?width=1280",
+    "commons": "Katsushika Isai - Winter Farming Scene, (verso) Autumn Farming Scene - 2000.210 - Metropolitan Museum of Art.jpg",
+    "alt": "العقل والذكاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

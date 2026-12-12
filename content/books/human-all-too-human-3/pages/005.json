@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/005.svg",
-    "alt": "مزمار خشبيّ على مقعد في ساحة قرية خالية.",
-    "status": "placeholder",
-    "prompt": "A wooden pipe on a bench in an empty village square",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Shepherd_Converse%2C_The_Pipe_of_Desire%2C_1910.jpg?width=1280",
+    "commons": "Frederick Shepherd Converse, The Pipe of Desire, 1910.jpg",
+    "alt": "المزمار الوحيد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

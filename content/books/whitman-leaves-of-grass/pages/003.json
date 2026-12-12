@@ -12,10 +12,10 @@
     "mood": "رثاء"
   },
   "image": {
-    "src": "/books/whitman-leaves-of-grass/images/003.svg",
-    "alt": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
-    "status": "placeholder",
-    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Whitman_-_George_Collins_Cox.jpg?width=1280",
+    "commons": "Walt Whitman - George Collins Cox.jpg",
+    "alt": "يا قائدي! يا قائدي!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

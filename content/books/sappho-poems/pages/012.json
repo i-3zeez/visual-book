@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/sappho-poems/images/012.svg",
-    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
-    "status": "placeholder",
-    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Museum_-_Midnight_Moon_-_Elliott_Daingerfield_-_overall.jpg?width=1280",
+    "commons": "Brooklyn Museum - Midnight Moon - Elliott Daingerfield - overall.jpg",
+    "alt": "منتصف الليل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

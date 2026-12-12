@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/war-and-peace-9/images/007.svg",
-    "alt": "مطبخ كبير تُعدّ فيه أطباق المأدبة وأصص الزهر.",
-    "status": "placeholder",
-    "prompt": "A grand kitchen preparing a banquet, pots of flowers, Moscow 1806",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav_Wentzel_-_Kitchen_Interior_-_NG.M.02364_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1280",
+    "commons": "Gustav Wentzel - Kitchen Interior - NG.M.02364 - National Museum of Art, Architecture and Design.jpg",
+    "alt": "مأدبة النادي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "دهاء"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/055.svg",
-    "alt": "أرنب صغير يقود الأسد إلى بئر ليرى فيها صورته فيظنّها أسداً آخر.",
-    "status": "placeholder",
-    "prompt": "A small hare leading a great lion to a well, the lion glaring at his reflection",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
+    "alt": "الأسد والأرنب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

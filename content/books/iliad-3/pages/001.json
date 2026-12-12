@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/iliad-3/images/001.svg",
-    "alt": "أبراج سور حجري قديم تطلّ على سهل واسع وجيشين متقابلين في البعيد.",
-    "status": "placeholder",
-    "prompt": "Ancient stone walls and towers of Troy overlooking a wide plain with two distant armies facing each other, golden evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Museum_-_Mountains_with_Mist_-_Auguste-Fran%C3%A7ois_Bonheur.jpg?width=1280",
+    "commons": "Brooklyn Museum - Mountains with Mist - Auguste-François Bonheur.jpg",
+    "alt": "سور طروادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

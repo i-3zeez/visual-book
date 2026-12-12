@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/human-all-too-human-1/images/003.svg",
-    "alt": "شرفة تطلّ على خليج مشمس في الربيع.",
-    "status": "placeholder",
-    "prompt": "A terrace overlooking a sunny bay in spring",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Bay_of_Naples_MET_DT1878.jpg?width=1280",
+    "commons": "The Bay of Naples MET DT1878.jpg",
+    "alt": "النقاهة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

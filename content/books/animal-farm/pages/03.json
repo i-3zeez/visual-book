@@ -17,10 +17,10 @@
     "mood": "حنان، ثم جدّية"
   },
   "image": {
-    "src": "/books/animal-farm/images/03.svg",
-    "alt": "كلوفر تحيط صغار البطّ بقائمتها الأمامية، ومولي تدخل متدلّلة بأشرطتها الحمراء، والقطّة تندسّ بين الحصانين، ثم يبدأ ميجر خطبته.",
-    "status": "placeholder",
-    "prompt": "Close view in lantern light: a motherly bay mare curling her great foreleg around a brood of sleeping ducklings in straw, a white mare with red ribbons in her mane mincing in, a tabby cat squeezing between the horses, the old boar beginning to speak",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Towne_(1763-1840)_-_Mare_and_Foal_-_WAG_7642_-_Walker_Art_Gallery.jpg?width=1280",
+    "commons": "Charles Towne (1763-1840) - Mare and Foal - WAG 7642 - Walker Art Gallery.jpg",
+    "alt": "سور كلوفر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -381,5 +381,7 @@
       "note": "اسم الغراب في الأصل Moses، وهو موسى بالعربية."
     }
   ],
-  "moods": ["innocence"]
+  "moods": [
+    "innocence"
+  ]
 }

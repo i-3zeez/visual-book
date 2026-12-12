@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/the-prince-1/images/014.svg",
-    "alt": "رامٍ يرفع قوسه نحو السماء ليصيب هدفاً بعيداً.",
-    "status": "placeholder",
-    "prompt": "An archer raising his bow high to strike a distant target",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_John_Evelyn_of_Wotton_(1743-1827)_(by_Sir_Martin_Archer_Shee).jpg?width=1280",
+    "commons": "Portrait of John Evelyn of Wotton (1743-1827) (by Sir Martin Archer Shee).jpg",
+    "alt": "الرامي الحصيف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

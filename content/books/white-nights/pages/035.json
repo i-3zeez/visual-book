@@ -12,10 +12,10 @@
     "mood": "أمل وفقد"
   },
   "image": {
-    "src": "/books/white-nights/images/035.svg",
-    "alt": "شابّ وفتاة تحت سماء صافية وغيمة صفراء تمرّ بالقمر، ورجل يقترب من بعيد.",
-    "status": "placeholder",
-    "prompt": "Two young people under a clear night sky, a yellow cloud passing the moon, a man approaching from afar",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Konstantinovich_Aivazovsky_-_Passing_Ship_on_a_Moonlit_Night.jpg?width=1280",
+    "commons": "Ivan Konstantinovich Aivazovsky - Passing Ship on a Moonlit Night.jpg",
+    "alt": "الليلة الرابعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

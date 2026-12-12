@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/014.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Gennys_Fanshawe%2C_Ruined_tower_on_the_site_of_the_old_town_of_Panama%2C_destroyed_by_Morgan_the_Buccaneer_in_1670%2C_March_1850.jpg?width=1280",
+    "commons": "Edward Gennys Fanshawe, Ruined tower on the site of the old town of Panama, destroyed by Morgan the Buccaneer in 1670, March 1850.jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

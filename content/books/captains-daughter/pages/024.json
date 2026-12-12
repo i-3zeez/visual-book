@@ -14,10 +14,10 @@
     "mood": "هدوء ريفي"
   },
   "image": {
-    "src": "/books/captains-daughter/images/024.svg",
-    "alt": "قرية محاطة بسياج من الأوتاد، فيها مدفع قديم وطاحونة هواء وأكواخ مغطّاة بالثلج.",
-    "status": "placeholder",
-    "prompt": "Small frontier fortress village with a log palisade, an old cast-iron cannon, windmill and snowy huts",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Caroline_palisades_FOCA1562.jpg?width=1280",
+    "commons": "Fort Caroline palisades FOCA1562.jpg",
+    "alt": "قلعة بيلوغورسك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

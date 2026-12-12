@@ -15,10 +15,10 @@
     "mood": "كرم"
   },
   "image": {
-    "src": "/books/muallaqat-nabigha/images/05.svg",
-    "alt": "الواهب المائة الأبكار، والجواري الساحبات ذيول المروط، والخيل تمزع في أعنّتها كالطير تنجو من الشؤبوب.",
-    "status": "placeholder",
-    "prompt": "A royal procession of gifts in bright daylight: a hundred young camels, swift horses running like birds fleeing a rain squall",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procession_in_India_with_camels_and_elephants_(unknown_date).jpg?width=1280",
+    "commons": "Procession in India with camels and elephants (unknown date).jpg",
+    "alt": "عطايا الملك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

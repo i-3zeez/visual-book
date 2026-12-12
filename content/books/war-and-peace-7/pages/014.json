@@ -12,10 +12,10 @@
     "mood": "مهابة"
   },
   "image": {
-    "src": "/books/war-and-peace-7/images/014.svg",
-    "alt": "شمس قرمزية تطلع فوق بحر من الضباب تبرز منه التلال.",
-    "status": "placeholder",
-    "prompt": "Crimson sun rising over a sea of fog with hills emerging, Austerlitz dawn 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Bellows_-_Sea_in_Fog_(1913).jpg?width=1280",
+    "commons": "George Bellows - Sea in Fog (1913).jpg",
+    "alt": "بحر الضباب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "يقين"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/023.svg",
-    "alt": "شمعة تضيء وجه رجل يتأمّل في عتمة غرفة.",
-    "status": "placeholder",
-    "prompt": "A candle lighting the face of a man in deep thought in a dark room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SA_22659-Ren%C3%A9_Descartes_(1595-1650).jpg?width=1280",
+    "commons": "SA 22659-René Descartes (1595-1650).jpg",
+    "alt": "أنا أفكّر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

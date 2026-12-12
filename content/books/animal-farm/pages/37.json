@@ -15,10 +15,10 @@
     "mood": "كدح ملحمي"
   },
   "image": {
-    "src": "/books/animal-farm/images/37.svg",
-    "alt": "الحيوانات تجرّ الصخور الهائلة بالحبال إلى أعلى المقلع وتلقيها لتتكسّر.",
-    "status": "placeholder",
-    "prompt": "Limestone quarry, animals hauling a huge boulder on ropes up the slope, a giant carthorse straining, the boulder toppling over the edge",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Limestone_quarry_landscape.jpg?width=1280",
+    "commons": "Limestone quarry landscape.jpg",
+    "alt": "المقلع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

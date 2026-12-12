@@ -12,10 +12,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/al-sid-mutran/images/024.svg",
-    "alt": "سفن تقترب من شاطئ في ضوء القمر، وفرسان يكمنون على الصخور.",
-    "status": "placeholder",
-    "prompt": "Ships approaching a moonlit shore, knights waiting among the rocks",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ship_moored_at_the_Redpath_sugar_refinery_-b.jpg?width=1280",
+    "commons": "A ship moored at the Redpath sugar refinery -b.jpg",
+    "alt": "ليلة الميناء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

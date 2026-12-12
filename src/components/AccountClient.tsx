@@ -482,14 +482,14 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
               </label>
             </div>
             <div className="acs-field acs-wide">
-              <span>لقبك</span>
+              <span>شارتك</span>
               <TitlePicker id={draft.title_id} plain={draft.title_plain} onChange={(id, plain) => setDraft({ ...draft, title_id: id, title_plain: plain })} />
             </div>
           </div>
           <p className="acs-hint">
             {draft.hide_birthdate || !draft.birthdate
               ? "لن يظهر ميلادك لأحد."
-              : <>في يوم ميلادك يظهر اسمك ولقبك «{titleLabel(draft.title_id)}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
+              : <>في يوم ميلادك يظهر اسمك وشارتك «{titleLabel(draft.title_id)}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
           </p>
           {profileError && <p className="vs-error" role="alert">{profileError}</p>}
           <div className="acs-actions">

@@ -17,17 +17,26 @@ export const titleLabel = (id?: string | null) => (TITLES.find((t) => t.id === i
 /** اللقب بلونه (أو بلون النص إن اختار «بلا تلوين») */
 export function MemberTitle({ id, plain, className = "" }: { id?: string | null; plain?: boolean | null; className?: string }) {
   const t = isTitleId(id) ? id : DEFAULT_TITLE;
-  return <span className={`mt mt-${t}${plain ? " mt-plain" : ""}${className ? ` ${className}` : ""}`}>{titleLabel(t)}</span>;
+  return <span className={`mt ${titleColor(t, plain)}${className ? ` ${className}` : ""}`}>{titleLabel(t)}</span>;
 }
+
+/** صنف لون اللقب (أو «بلا تلوين») لتلوين اللقب واسم العضو معاً */
+export function titleColor(id?: string | null, plain?: boolean | null) {
+  return plain ? "mt-plain" : `mt-${isTitleId(id) ? id : DEFAULT_TITLE}`;
+}
+/** صنف اسم العضو بلون لقبه */
+export const nameColor = (id?: string | null, plain?: boolean | null) => `mt-name ${titleColor(id, plain)}`;
 
 /** اختيار اللقب: لكل لقب مربّع بلونه ومربّع أسود «بلا تلوين» */
 export function TitlePicker({ id, plain, onChange }: { id?: string | null; plain?: boolean | null; onChange: (id: TitleId, plain: boolean) => void }) {
   const cur = isTitleId(id) ? id : DEFAULT_TITLE;
   return (
-    <div className="tp" role="radiogroup" aria-label="لقبك">
+    <div className="tp" role="radiogroup" aria-label="شارتك">
       {TITLES.map((t) => (
         <div key={t.id} className="tp-row" data-on={cur === t.id || undefined}>
-          <MemberTitle id={t.id} plain={cur === t.id && !!plain} className="tp-label" />
+          <button type="button" className="tp-label-btn" aria-label={`اختر شارة ${t.label}`} onClick={() => onChange(t.id, false)}>
+            <MemberTitle id={t.id} plain={cur === t.id && !!plain} className="tp-label" />
+          </button>
           <button type="button" role="radio" aria-checked={cur === t.id && !plain} className={`tp-sw tp-sw-${t.id}`}
             title={`${t.label} ملوّناً: ${t.color}`} aria-label={`${t.label} ملوّناً (${t.color})`} onClick={() => onChange(t.id, false)} />
           <button type="button" role="radio" aria-checked={cur === t.id && !!plain} className="tp-sw tp-sw-plain"

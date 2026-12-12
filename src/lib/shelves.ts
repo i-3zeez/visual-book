@@ -101,3 +101,6 @@ export function visitorShelf(kind: "reflection" | "art" | "poem") {
   }
   return { href: "/", name: "المكتبة" };
 }
+
+/** رفوف لا تلاحق فيها أزرار الأقسام الفرعية القارئ عند النزول (طلب المالك 12 ديسمبر)؛ «ترتيب حسب» تبقى لاصقة */
+export const STATIC_TABS: ReadonlySet<string> = new Set(["books", "poetry", "reflections"]);

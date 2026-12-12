@@ -467,3 +467,5 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw > .pp-chips .pp-chip { display: inline-flex; align-items: center; gap: 0.45rem; }
 .nw > .pp-chips .pp-chip .nw-dot { width: 0.62rem; height: 0.62rem; }
 .nw > .pp-chips .pp-chip[aria-pressed="true"] .nw-dot { box-shadow: 0 0 0 2px #fffaf0; }
+.pp-toc.pp-toc-static { position: static; }
+.pp-crumbs + .pp-intro { padding-top: 0.3rem; }

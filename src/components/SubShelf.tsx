@@ -2,7 +2,7 @@ import Link from "next/link";
 import "@/app/people.css";
 import { getAllBooks } from "@/lib/books";
 import { getAllArtworks } from "@/lib/art";
-import { SHELVES, booksInSub, subHref, type ShelfDef, type SubShelf } from "@/lib/shelves";
+import { SHELVES, STATIC_TABS, booksInSub, subHref, type ShelfDef, type SubShelf } from "@/lib/shelves";
 import { DayPanel } from "./DayPanel";
 import { arabicNumber } from "@/lib/text";
 import { ShelfGrid } from "./Shelf";
@@ -77,17 +77,25 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
   );
   const carousel = true;
   const toc = (shelf.subs?.length ?? 0) > 1 && (
-    <nav className="pp-toc pp-toc-center" aria-label={`أقسام ${shelf.name}`}>
+    <nav className={`pp-toc pp-toc-center${STATIC_TABS.has(shelf.id) ? " pp-toc-static" : ""}`} aria-label={`أقسام ${shelf.name}`}>
       {shelf.subs!.map((sub) => <a key={sub.id} href={`#sub-${sub.id}`}>{sub.name}</a>)}
     </nav>
   );
   return (
     <div className={carousel ? "subshelf-panels subshelf-carousel" : "subshelf-panels"}>
       {carousel ? (
-        <div className="subshelf-sticky">
-          {toc}
-          <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
-        </div>
+        // الكتب: أزرار الأقسام لا تلاحق القارئ عند النزول (طلب المالك 12 ديسمبر)، و«ترتيب حسب» وحدها لاصقة
+        STATIC_TABS.has(shelf.id) ? (
+          <>
+            {toc}
+            <div className="subshelf-sticky"><ShelfSortBar className="sort-bar-center" shelf={shelf.id} /></div>
+          </>
+        ) : (
+          <div className="subshelf-sticky">
+            {toc}
+            <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
+          </div>
+        )
       ) : toc}
       {shelf.subs?.map((sub, i) => (
         <section key={sub.id} className="subshelf-panel" aria-labelledby={`sub-${sub.id}`}>

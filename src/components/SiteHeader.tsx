@@ -1,7 +1,7 @@
 import { IntentLink as Link } from "./IntentLink";
 import { ViewTransition, type ReactElement } from "react";
 import { ThemeToggle } from "./ThemeToggle";
-import { LogoMark } from "./Logo";
+import { LogoMark, LogoRays } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
 import { SiteNav } from "./SiteNav";
 import { SiteSearch } from "./SiteSearch";
@@ -59,7 +59,7 @@ export function SiteHeader() {
       <header className="site-header">
         <div className="container">
           <Link href="/" className="brand" aria-label="منصّة مَرقوم — المكتبة">
-            <LogoMark />
+            <span className="brand-logo"><LogoRays /><LogoMark /></span>
             <span className="brand-mark">مَرقوم</span>
             <span className="brand-sub">MARQOM</span>
           </Link>

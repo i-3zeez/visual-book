@@ -8,7 +8,7 @@ import { ShelfGrid } from "@/components/Shelf";
 import { groupParts } from "@/lib/book-parts";
 import { ShelfBrowser } from "@/components/SubShelf";
 import { SHELVES, subHref } from "@/lib/shelves";
-import { LogoMark } from "@/components/Logo";
+import { HeroLogoFx } from "@/components/HeroLogoFx";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { Rail, RailMore } from "@/components/Rail";
@@ -42,7 +42,7 @@ export default async function LibraryPage() {
       <SiteHeader />
       <main className="container">
         <section className="hero home-hero">
-          <LogoMark size={56} />
+          <HeroLogoFx />
           <h1>مَرقوم</h1>
           <div className="hero-tag">إرثُ الثقافة وفَضاءُ المَعرفة.</div>
           <p className="home-lead">موسوعة ثقافية تجمع كنوز العلم والأدب والفنون<br />لتَفتَح آفاقاً لاكتشاف الحضارات والإبداع الإنساني عبر العصور في تجربةٍ رَقَميّة مُتَفَرِّدة</p>

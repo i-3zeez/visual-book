@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LiveFilter } from "@/components/LiveFilter";
+import { MaqamatSection, MusicTerms } from "@/components/MusicGlossary";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, schoolHref, getAllSchools } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import "../people.css";
+import "../music.css";
 
 export const metadata: Metadata = {
   title: "الموسيقى — أعلام الموسيقى الكلاسيكية",
@@ -37,6 +39,8 @@ export default async function MusicPage() {
         <LiveFilter placeholder="ابحث باسم موسيقار أو عصر…" label="بحث في الموسيقى" />
         <nav className="pp-toc pp-toc-center" aria-label="العصور">
           {PERIODS.filter((p) => composers.some((c) => p.test(c.born?.year ?? 0))).map((p) => <a key={p.id} href={`#${p.id}`}>{p.name}</a>)}
+          <a href="#terms">المصطلحات</a>
+          <a href="#maqamat">المقامات العربية</a>
         </nav>
         {PERIODS.map((period) => {
           const list = composers.filter((c) => period.test(c.born?.year ?? 0));
@@ -57,6 +61,8 @@ export default async function MusicPage() {
             <div className="pp-schools">{schools.map((s) => <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school"><strong>{s.name}</strong><span>{s.period.label ?? s.period.from}</span><p>{s.summary}</p></Link>)}</div>
           </section>
         )}
+        <MusicTerms />
+        <MaqamatSection />
       </main>
       <SiteFooter />
     </>

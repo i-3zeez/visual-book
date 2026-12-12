@@ -238,7 +238,9 @@ function SignIn() {
       {sentTo ? (
         <form className="acc-form" onSubmit={verifyCode} noValidate>
           <p className="acc-sent" role="status">
-            أرسلنا رابط الدخول إلى <bdi dir="ltr">{sentTo}</bdi>. افتح الرسالة واضغط الرابط، أو اكتب الرمز الذي فيها هنا:
+            أرسلنا رابط الدخول إلى <bdi dir="ltr">{sentTo}</bdi>.
+            <br />
+            افتح علبة الوارد أو مجلّد البريد الغير هام ثمّ اضغط على الرابط أو اكتب الرمز الذي فيها هنا:
           </p>
           <input
             className="acc-code" inputMode="numeric" autoComplete="one-time-code" dir="ltr" maxLength={10}

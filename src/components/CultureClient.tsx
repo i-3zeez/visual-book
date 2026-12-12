@@ -175,7 +175,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
               </ul>
             ) : <Empty>حين تُتمّ كتاباً اضغط «أتممت قراءته» في صفحته، أو يُضاف وحده حين تضع الفاصل على آخر صفحة.</Empty>}
 
-            <h3 className="acc-sub">كتب أرغب في قراءتها</h3>
+            <h3 className="acc-sub">قائمة رَغَباتي من الكتب</h3>
             {want.length ? (
               <ul className="acc-tiles">
                 {want.map((b) => (

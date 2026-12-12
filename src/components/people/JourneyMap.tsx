@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import type { Person } from "@/lib/people-types";
 import { arabicNumber } from "@/lib/text";
 import { toArabicDigits } from "@/lib/digits";
@@ -56,14 +57,25 @@ export function JourneyMap({ journeys, name, arabDigits }: { journeys: NonNullab
     boxes.push({ x0, x1, y });
     return { x, y, right };
   });
-  const path = pts.map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(2)} ${p.y.toFixed(2)}`).join("");
+  // كل مرحلة منحنى مستقلّ ينحني يمين اتجاه السير، فالذهاب والعودة بين مدينتين لا يتراكبان
+  // (كان تراكبهما مع حركة الخط المتقطّع في اتجاهين متعاكسين يُظهر الخط مرتعشاً)
+  const legs = pts.slice(1).map((q, i) => {
+    const a = pts[i], dx = q.x - a.x, dy = q.y - a.y, len = Math.hypot(dx, dy);
+    if (len < u * 0.5) return null;
+    const bend = Math.min(len * 0.18, u * 8);
+    const mx = (a.x + q.x) / 2 - (dy / len) * bend, my = (a.y + q.y) / 2 + (dx / len) * bend;
+    return `M${a.x.toFixed(2)} ${a.y.toFixed(2)}Q${mx.toFixed(2)} ${my.toFixed(2)} ${q.x.toFixed(2)} ${q.y.toFixed(2)}`;
+  }).filter(Boolean) as string[];
+  const dash = u * 2;
 
   return (
     <figure className="pp-map">
       <svg viewBox={`${minX.toFixed(2)} ${minY.toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`} role="img" aria-label={`خريطة رحلات ${name}`}>
         <rect x={minX} y={minY} width={w} height={h} className="pp-map-sea" />
         <use href="/maps/world-land.svg#land" className="pp-map-land" />
-        <path d={path} className="pp-map-route" style={{ strokeWidth: u * 0.35, strokeDasharray: `${u * 1.2} ${u * 0.8}` }} />
+        {legs.map((d, i) => (
+          <path key={i} d={d} className="pp-map-route" style={{ strokeWidth: u * 0.35, strokeDasharray: `${u * 1.2} ${u * 0.8}`, "--dash": `${dash.toFixed(3)}px` } as CSSProperties} />
+        ))}
         <defs>
           {unique.map((q, k) => q.img && (
             <clipPath key={k} id={`pp-thumb-${k}`}><circle cx={q.x} cy={q.y - tGap - tr} r={tr} /></clipPath>

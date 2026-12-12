@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { ExploreSwitch } from "@/components/ExploreSwitch";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { TimeAtlas } from "@/components/atlas/TimeAtlas";
 import { countryNames, getAtlasEvents, getAtlasPeople, getEras } from "@/lib/atlas";
@@ -23,10 +23,7 @@ export default async function AtlasPage() {
           <p className="atlas-kicker">استكشف</p>
           <h1>الأطلس الزمني للثقافة</h1>
           <p className="lead">{linkPeople("هل تعلم أن بيتهوفن وغوته تقابلا، وأن دوستويفسكي وُلد في العام الذي مات فيه نابليون؟ اختر حقبة أو سنة أو مبدعاً، وانظر مَن كان يعاصر مَن، وما الذي كان يجري في العالم من حولهم.", { linker: await getPersonLinker() })}</p>
-          <div className="atlas-links">
-            <Link href="/map" className="btn">الخريطة الثقافية: أعلام كل بلد</Link>
-            <Link href="/network" className="btn">شبكة العلاقات: من أثّر في من؟</Link>
-          </div>
+          <ExploreSwitch current="/atlas" />
         </header>
         <TimeAtlas people={people} events={await getAtlasEvents()} eras={getEras()} countryNames={countryNames()} />
       </main>

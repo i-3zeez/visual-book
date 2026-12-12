@@ -8,7 +8,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { BookCover } from "@/components/BookCover";
-import { ArtGallery } from "@/components/Art";
+import { BookCard } from "@/components/Shelf";
+import { Rail } from "@/components/Rail";
+import { groupParts } from "@/lib/book-parts";
+import { ArtCard, ArtGallery } from "@/components/Art";
 import { PersonCard, PersonPortrait } from "@/components/people/PersonCard";
 import { JourneyMap } from "@/components/people/JourneyMap";
 import { EgoNetwork } from "@/components/people/EgoNetwork";
@@ -130,6 +133,10 @@ export default async function PersonPage({ params }: Props) {
   };
   const myBooks = works.flatMap((w) => (w.ref?.type === "book" ? books.filter((b) => b.slug === w.ref!.slug) : []));
   const myArt = works.flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
+  // «أعماله في مَرقوم»: الكتب ثم القصائد ثم اللوحات ثم المقطوعات المسموعة
+  const grouped = groupParts(myBooks);
+  const musicWorks = works.map((w, i) => ({ w, i })).filter(({ w }) => !!(w.audio || w.moreAudio?.length));
+  const onsiteCount = grouped.length + myArt.length + musicWorks.length;
   const inspiredArt = (p.inspiredWorks ?? []).flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
   const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0], country: x.country }]));
   // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
@@ -153,6 +160,7 @@ export default async function PersonPage({ params }: Props) {
     ["distinction", G("ما تميّز به", "ما تميّزت به")],
     ...(science.length ? [["science", "في أقسام العلوم"]] : []),
     ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
+    ...(onsiteCount ? [["onsite", G("أعماله في مَرقوم", "أعمالها في مَرقوم")]] : []),
     ["sources", "المصادر"],
   ] as const;
 
@@ -233,7 +241,7 @@ export default async function PersonPage({ params }: Props) {
                 const at = w.ref ? where(w.ref) : null;
                 const href = at?.href;
                 return (
-                  <li key={i}>
+                  <li key={i} id={w.audio || w.moreAudio?.length ? `work-${i}` : undefined}>
                     <span className="pp-work-year">{w.date ?? (w.year !== undefined ? D(w.year) : "")}</span>
                     <span className="pp-work-main">
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
@@ -353,6 +361,27 @@ export default async function PersonPage({ params }: Props) {
             <section className="section">
               <h2>{G("عاصروه", "عاصروها")}</h2>
               <div className="pp-grid pp-grid-sm">{contemporaries.map((x) => <PersonCard key={x.slug} p={toCard(x)} />)}</div>
+            </section>
+          )}
+
+          {!!onsiteCount && (
+            <section id="onsite" className="section">
+              <h2>{G("أعماله في مَرقوم", "أعمالها في مَرقوم")}</h2>
+              <Rail label={`أعمال ${p.name} في مَرقوم`} className="rail-4 pp-onsite-rail">
+                <div className="rail-track">
+                  {[...grouped].sort((a, b) => Number(a.shelf === "poetry") - Number(b.shelf === "poetry")).map((b) => <BookCard key={b.slug} book={b} />)}
+                  {myArt.map((a) => <ArtCard key={a.slug} art={a} />)}
+                  {musicWorks.map(({ w, i }) => (
+                    <article key={`m${i}`} className="pp-music-card">
+                      <a href={`#work-${i}`} className="pp-music-face" aria-label={`مقطوعة ${w.title}`}>
+                        <span className="pp-music-icon" aria-hidden>♪</span>
+                      </a>
+                      <h3><a href={`#work-${i}`}>{w.title}</a></h3>
+                      <div className="meta">{[w.kind && w.kind !== "مقطوعة" ? w.kind : "مقطوعة", w.date ?? (w.year !== undefined ? D(w.year) : "")].filter(Boolean).join(" · ")}</div>
+                    </article>
+                  ))}
+                </div>
+              </Rail>
             </section>
           )}
 

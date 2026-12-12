@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { isOwnerId } from "@/lib/owners";
 import { authEnabled, callbackUrl, getSupabase, SOCIAL, useSession } from "@/lib/auth";
 import {
   listHighlights, removeHighlights, type Highlight,
@@ -34,7 +35,7 @@ export function AccountClient({ books }: { books: AccountBook[] }) {
   }
   if (!ready) return <p className="acc-muted acc-center" aria-live="polite">لحظة…</p>;
   if (session && returnTo()) return <p className="acc-muted acc-center" aria-live="polite">لحظات…</p>;
-  return session ? <Dashboard books={books} email={session.user.email ?? ""} /> : <SignIn />;
+  return session ? <Dashboard books={books} email={session.user.email ?? ""} owner={isOwnerId(session.user.id)} /> : <SignIn />;
 }
 
 /**
@@ -232,7 +233,7 @@ function SignIn() {
 
 const STATUS_LABEL: Record<MyEntry["status"], string> = { pending: "قيد المراجعة", approved: "منشورة", rejected: "لم تُقبل" };
 
-function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
+function Dashboard({ books, email, owner }: { books: AccountBook[]; email: string; owner: boolean }) {
   const bySlug = new Map(books.map((b) => [b.slug, b]));
   const [profile, setProfile] = useState<Profile | null>(null);
   const [draft, setDraft] = useState<Profile>({ display_name: "", bio: "", avatar_url: null });
@@ -321,7 +322,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
 
   async function onDelete(e: React.FormEvent) {
     e.preventDefault();
-    if (confirmDelete.trim() !== "احذف") return setDeleteError("اكتب كلمة «احذف» للتأكيد.");
+    if (confirmDelete.trim().replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا") !== "احذف") return setDeleteError("اكتب كلمة «احذف» للتأكيد.");
     setDeleting(true);
     setDeleteError(null);
     try {
@@ -359,6 +360,7 @@ function Dashboard({ books, email }: { books: AccountBook[]; email: string }) {
         <form className="acc-form" onSubmit={onSave} noValidate>
           <h1 id="acc-h">حسابي</h1>
           <p className="acc-muted acc-small" dir="ltr">{email}</p>
+          {owner && <p className="acc-small"><Link href="/admin">لوحة المراجعة (صاحب الموقع)</Link></p>}
           <label className="vs-field">
             <span className="vs-label">اسم العرض</span>
             <input

@@ -158,8 +158,13 @@ export async function removeHighlights(ids: string[]) {
 export async function deleteAccount(token: string) {
   const { sb, id } = await uid();
   await sb.storage.from("avatars").remove([`${id}/avatar.webp`]).catch(() => undefined);
-  const res = await fetch("/api/me", { method: "DELETE", headers: { Authorization: `Bearer ${token}` } });
-  if (!res.ok) throw new Error("contributions");
+  // حذف المشاركات من مخزن الموقع: محاولة لا تمنع حذف الحساب إن تعطّلت دالّة الموقع أو أبطأت
+  try {
+    const res = await fetch("/api/me", { method: "DELETE", headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(12000) });
+    if (!res.ok) console.warn("[account] contributions delete failed", res.status);
+  } catch (e) {
+    console.warn("[account] contributions delete failed", e);
+  }
   const { error } = await sb.rpc("delete_own_account");
   if (error) throw error;
   await sb.auth.signOut({ scope: "local" });

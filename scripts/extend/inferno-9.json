@@ -1,0 +1,79 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cave",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "برج الجوع",
+    "kind": "city",
+    "mood": "أسى",
+    "description": "برج حجريّ قديم في مدينة إيطالية تحت سماء رمادية، بابه موصد.",
+    "prompt": "An old medieval stone tower in Pisa under a grey sky, its door shut, no people",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "جبل بيزا",
+    "kind": "field",
+    "mood": "حزن",
+    "description": "تلال جرداء بين بيزا ولوقّا عند الفجر.",
+    "prompt": "Bare hills between Pisa and Lucca at dawn, cold light, no people",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "فلمّا بلغنا اليوم الرابع"
+   },
+   {
+    "title": "دموع الجليد",
+    "kind": "cave",
+    "mood": "رهبة",
+    "description": "سطح جليد أزرق صلب في ظلمة عميقة تهبّ عليه ريح باردة.",
+    "prompt": "A hard blue frozen lake surface in deep darkness with cold wind, no people",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "ومضينا إلى أبعد"
+   }
+  ],
+  "1": [
+   {
+    "title": "طاحون في الضباب",
+    "kind": "night",
+    "mood": "رهبة",
+    "description": "طاحون هوائيّ يُرى من بعيد في ضباب ليليّ كثيف.",
+    "prompt": "A distant windmill seen through thick night fog, eerie, no people",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "السرداب الخفيّ",
+    "kind": "cave",
+    "mood": "خلاص",
+    "description": "سرداب صخريّ ضيّق يجري فيه جدول صغير نحو فتحة مستديرة.",
+    "prompt": "A narrow natural rock tunnel with a small stream flowing toward a round opening, faint light",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "قال المعلّم: «قم على قدميك"
+   },
+   {
+    "title": "النجوم من جديد",
+    "kind": "night",
+    "mood": "أمل",
+    "description": "سماء ليلية مرصّعة بالنجوم تُرى من فتحة كهف.",
+    "prompt": "A starry night sky seen from the round mouth of a cave, hopeful",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "فدخلنا، الدليل وأنا"
+   }
+  ]
+ }
+}

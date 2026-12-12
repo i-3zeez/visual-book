@@ -427,7 +427,7 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
     setDeleteError(null);
     try {
       await deleteAccount(await getToken());
-      location.assign("/");
+      location.replace("/");
     } catch (err) {
       setDeleting(false);
       dialogRef.current?.close();

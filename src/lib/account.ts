@@ -1,6 +1,6 @@
 "use client";
 
-import { getSupabase, saveMe, SUPABASE_URL } from "./auth";
+import { forgetSession, getSupabase, saveMe, SUPABASE_URL } from "./auth";
 import { getProgress, writeProgress, type MarkColor } from "./preferences";
 
 /** بيانات العضو في Supabase: الملف الشخصي والمفضّلة وموضع القراءة. كل جدول محميّ بحيث لا يرى العضو إلا صفوفه. */
@@ -235,7 +235,13 @@ export async function deleteAccount(token: string) {
   } catch (e) {
     console.warn("[account] contributions delete failed", e);
   }
-  const { error } = await sb.rpc("delete_own_account");
+  const { error } = await withTimeout(sb.rpc("delete_own_account"), 20000);
   if (error) throw error;
-  await sb.auth.signOut({ scope: "local" });
+  // الحساب حُذف: الخروج قد يعلق (المكتبة تحاول تجديد جلسة لمستخدم لم يعد موجوداً)، فنمسح الجلسة من الجهاز بأنفسنا
+  await withTimeout(sb.auth.signOut({ scope: "local" }), 3000).catch(() => undefined);
+  forgetSession();
+}
+
+function withTimeout<T>(p: PromiseLike<T>, ms: number): Promise<T> {
+  return Promise.race([Promise.resolve(p), new Promise<T>((_, rej) => setTimeout(() => rej(new TypeError("timeout")), ms))]);
 }

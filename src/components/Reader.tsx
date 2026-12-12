@@ -132,10 +132,19 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           <span className="brand-mark">مَرقوم</span>
         </Link>
         <SiteNav />
-        <Link href={`/books/${slug}`} className="title" title="صفحة الكتاب">
-          <strong>{bookTitle}</strong>
-          <span>صفحة {arabicNumber(index + 1)} من {arabicNumber(total)}</span>
-        </Link>
+        {/* اسم الكتاب بين سهمَي التنقّل: الأيمن للسابقة (من الصفحة الثانية) والأيسر للتالية (حتى آخر صفحة) */}
+        <div className="title-nav">
+          {prevId
+            ? <Link href={href(prevId)} className="icon-btn bar-arrow" aria-label="الصفحة السابقة" title="الصفحة السابقة"><PrevIcon /></Link>
+            : <span className="icon-btn bar-arrow is-empty" aria-hidden />}
+          <Link href={`/books/${slug}`} className="title" title="صفحة الكتاب">
+            <strong>{bookTitle}</strong>
+            <span>صفحة {arabicNumber(index + 1)} من {arabicNumber(total)}</span>
+          </Link>
+          {nextId
+            ? <Link href={href(nextId)} className="icon-btn bar-arrow" aria-label="الصفحة التالية" title="الصفحة التالية"><NextIcon /></Link>
+            : <span className="icon-btn bar-arrow is-empty" aria-hidden />}
+        </div>
         <div className="tools">
           <button className="icon-btn hide-sm" aria-pressed={prefs.showImages} onClick={() => update({ showImages: !prefs.showImages })}
             aria-label={prefs.showImages ? "إخفاء اللوحات" : "إظهار اللوحات"} title="اللوحات"><ImageIcon /></button>

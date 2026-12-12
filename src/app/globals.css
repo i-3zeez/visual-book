@@ -301,7 +301,33 @@ button { font: inherit; color: inherit; }
 .reader-bar .site-nav { flex: none; margin-inline-start: 0.5rem; }
 .reader-bar a.title { color: var(--ink); text-decoration: none; transition: color 0.2s; }
 .reader-bar a.title:hover, .reader-bar a.title:focus-visible { color: var(--accent); }
-@media (min-width: 1181px) { .reader-bar .title { flex: 1 1 auto; text-align: end; padding-inline-end: 1.25rem; } }
+/* اسم الكتاب بين سهمَي الصفحة السابقة (يمينه) والتالية (يساره) */
+.reader-bar .title-nav { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 0.35rem; }
+.reader-bar .title-nav .title { flex: 0 1 auto; }
+.reader-bar .bar-arrow {
+  flex: none; width: 36px; height: 36px; color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.reader-bar .bar-arrow svg { width: 18px; height: 18px; }
+.reader-bar .bar-arrow:hover, .reader-bar .bar-arrow:focus-visible { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.reader-bar .bar-arrow.is-empty { visibility: hidden; }
+@media (min-width: 1181px) {
+  .reader-bar .title-nav { justify-content: flex-end; padding-inline-end: 1.25rem; }
+  .reader-bar .title-nav .title { text-align: center; }
+}
+@media (max-width: 560px) {
+  .reader-bar .title-nav { gap: 0.1rem; }
+  .reader-bar .bar-arrow { width: 28px; height: 28px; }
+  .reader-bar .bar-arrow svg { width: 15px; height: 15px; }
+  .reader-bar .title-nav .title { min-width: 5.4rem; }
+  .reader-bar .title-nav .title strong { font-size: 0.95rem; }
+  .reader-bar .title-nav .title span { display: block; white-space: nowrap; font-size: 0.7rem; }
+}
+@media (max-width: 380px) {
+  .reader-bar { gap: 0.15rem; }
+  .reader-bar .tools .icon-btn { width: 38px; }
+  .reader-bar .title-nav .title { min-width: 5rem; }
+}
 
 .reader-main {
   flex: 1; display: grid; gap: clamp(1.5rem, 4vw, 4rem);

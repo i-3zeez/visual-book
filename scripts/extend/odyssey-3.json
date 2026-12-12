@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "شاطئ بيلوس",
+    "kind": "shore",
+    "mood": "سكينة",
+    "description": "شاطئ رملي عند الفجر وسفينة راسية وتلال خضراء خلفها.",
+    "prompt": "A sandy Greek shore at dawn with a beached ancient ship and green hills behind, calm sea",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

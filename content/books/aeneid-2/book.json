@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "aeneid-2",
+  "title": "الإنيادة",
+  "subtitle": "الجزء الثاني: النشيد الثاني، سقوط طروادة",
+  "author": "فيرجيل",
+  "authorDates": "70–19 ق.م",
+  "language": "ar",
+  "era": "روما، نحو 19 ق.م",
+  "year": -19,
+  "category": "شعر ملحمي",
+  "description": "يحكي إينياس لديدو ليلة سقوط طروادة: الحصان الخشبي، وخديعة سينون، وموت لاوكون، ومقتل بريام، وخروجه حاملاً أباه على كتفيه. بترجمة خاصة بمَرقوم عن الأصل اللاتيني.",
+  "longDescription": [
+    "النشيد الثاني أشهر أناشيد الإنيادة، وفيه أكمل رواية لقصّة الحصان الخشبي، ومنه العبارة السائرة «أخاف الإغريق ولو جاؤوا بالهدايا».",
+    "وفيه صورة إينياس يحمل أباه الشيخ على كتفيه ويمسك بيد ابنه الصغير خارجاً من المدينة المحترقة، وقد صارت رمزاً للبرّ بالوالدين في فنون أوروبا وآدابها."
+  ],
+  "cover": {
+    "src": "/books/aeneid-2/cover.svg",
+    "alt": "غلاف الإنيادة",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a1e2a",
+  "tags": [
+    "شعر",
+    "ملحمة",
+    "أدب لاتيني",
+    "فيرجيل",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "loss",
+    "loyalty",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Aeneis (الإنيادة)، النشيد الثاني، النص اللاتيني (طبعة J. B. Greenough، 1900) كما في مستودع PerseusDL/canonical-latinLit على GitHub",
+    "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة نثرية كاملة للنشيد الثاني (804 أبيات)، وحذفنا ملاحظة تحريرية إنجليزية مقحمة في ملف المصدر. والآلهة من معتقد الرومان الوثني، فأبقينا أسماءها لأنّها نسيج الحكاية، وأضفنا «في أساطيرهم» و«في زعمهم» و«على عادة قومه» في مواضع كثيرة، وقدّمنا الكتاب بتنبيه. وخفّفنا: كوروبوس «المتّقد بحبّ مجنون لكاسّاندرا» صار «جاء خاطباً كاسّاندرا»؛ والأمّهات «يعانقن الأبواب ويقبّلنها» صار «يتشبّثن بالأبواب ويعانقنها»؛ وسجود أنخيسيس «للنجم المقدّس» صار «رفع بصره إلى ذلك النجم ودعا على عادة قومه»؛ ودعاؤه لجوبيتر «كما ندعوك»؛ و«الشراب» بدل الخمر في «المدينة الغارقة في النوم والخمر»؛ ووصف تجلّي فينوس «في الحكاية» و«في أساطيرهم».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/aeneid-2/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 19,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -19,
+    "authorDeathNote": "21 سبتمبر 19 ق.م، برينديزي",
+    "firstPublicationYear": 1469,
+    "firstPublicationNote": "أوّل طبعة مطبوعة: روما، 1469",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع PerseusDL/canonical-latinLit (طبعة Greenough 1900، رُقمنت بترخيص CC BY-SA)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "PerseusDL: phi0690.phi003 الإنيادة، النشيد 2",
+        "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الثلاثة» بعد عرض الترجمات وسجل التخفيفات."
+      }
+    ]
+  }
+}

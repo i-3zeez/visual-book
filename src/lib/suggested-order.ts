@@ -40,6 +40,11 @@ const ART_EASY_FIRST = [
   "fish-magic", "open-window-collioure", "yellow-red-blue", "senecio", "suprematist-composition", "goldfish-matisse",
   "several-circles", "la-splendeur-semblable", "lady-in-a-green-jacket", "ten-largest-no-7", "castle-and-sun",
   "portrait-of-picasso", "fighting-forms", "painterly-architectonic",
+  // دفعة 12 ديسمبر الثانية
+  "cafe-terrace-at-night", "two-men-contemplating-the-moon", "ejiri-suruga", "garden-at-sainte-adresse", "snap-the-whip",
+  "the-geographer", "grand-canyon-of-the-yellowstone", "irises-korin", "rooster-and-sunflowers", "twilight-in-the-wilderness",
+  "wheatfield-with-crows", "the-sun-munch", "sewing-the-sail", "snow-storm-steam-boat", "mont-sainte-victoire",
+  "rain-in-an-oak-forest", "red-sunset-on-the-dnieper", "attersee-klimt",
 ];
 
 const rankOf = (list: string[]) => {

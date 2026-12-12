@@ -732,6 +732,13 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 .shelf-subs { display: flex; gap: 0.5rem; flex-wrap: wrap; flex-basis: 100%; }
 .shelf-subs a { font-size: 0.92rem; color: var(--muted); padding: 0.15rem 0.75rem; border: 1px solid var(--line); border-radius: 999px; }
 .shelf-subs a:hover { color: var(--accent); border-color: var(--accent); }
+/* أقسام الكتب في الرئيسية: الاسم ووصفه كما في القائمة المنسدلة */
+.shelf-subs-desc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+@media (max-width: 720px) { .shelf-subs-desc { grid-template-columns: 1fr; } }
+.shelf-subs-desc a { display: grid; gap: 0.1rem; padding: 0.55rem 0.9rem; border-radius: var(--radius-sm); text-align: start; }
+.shelf-subs-desc .n { font-size: 1.05rem; color: var(--ink); }
+.shelf-subs-desc .d { font-size: 0.82rem; color: var(--muted); }
+.shelf-subs-desc a:hover .n { color: var(--accent); }
 
 /* الواجهة: زخرفة خفيفة خلف العنوان */
 .hero { position: relative; isolation: isolate; padding: 4rem 0 2rem; }

@@ -145,7 +145,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-cover-mast {
   font-family: var(--font-display); color: var(--gold-soft, #e8cf96); line-height: 1;
-  font-size: clamp(3rem, 7vw, 4.6rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+  font-size: clamp(2.3rem, 5vw, 3.3rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
 }
 .mag-cover-meta {
   display: grid; gap: 0.1rem; text-align: left; font-size: 0.9rem; line-height: 1.6; padding-top: 0.6rem;
@@ -155,13 +155,13 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-cover-bottom { position: absolute; inset: auto 0 0; padding: 0 1.6rem 1.5rem; }
 .mag-cover-bottom strong {
   display: block; font-family: var(--font-display); font-weight: 400; color: #fff7e6;
-  font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.35; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem); line-height: 1.4; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }
 .mag-cover-bottom ul { list-style: none; margin: 0.7rem 0 0; padding: 0.7rem 0 0; display: grid; gap: 0.15rem; border-top: 1px solid rgba(232, 207, 150, 0.4); }
 .mag-cover-bottom li { font-size: 1rem; line-height: 1.6; color: #eadfc8; }
 .mag-cover-bottom li::before { content: "✦ "; color: var(--gold, #c9a45c); font-size: 0.75em; }
 .mag-cover-small .mag-cover-top { padding: 0.9rem 1rem 0; }
-.mag-cover-small .mag-cover-mast { font-size: 2.2rem; }
+.mag-cover-small .mag-cover-mast { font-size: 1.8rem; }
 .mag-cover-small .mag-cover-meta { font-size: 0.72rem; }
 .mag-cover-small .mag-cover-bottom { padding: 0 1rem 1rem; }
 .mag-cover-small .mag-cover-bottom strong { font-size: 1.15rem; }
@@ -246,18 +246,50 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   padding: 2.6rem 4.2rem;
   --mag-margin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='80' viewBox='-30 -40 60 80'%3E%3Cg stroke='%23c9a45c' stroke-width='1'%3E%3Cpath d='M-4 -40 V-20 M4 -40 V-20 M-4 20 V40 M4 20 V40'/%3E%3C/g%3E%3Cg fill='none' stroke='%23c9a45c' stroke-width='1'%3E%3Crect x='-14' y='-14' width='28' height='28'/%3E%3Crect x='-14' y='-14' width='28' height='28' transform='rotate%2845%29'/%3E%3Ccircle r='7.5'/%3E%3C/g%3E%3Cpath d='M0 -4 L3 0 L0 4 L-3 0Z' fill='%23c9a45c'/%3E%3C/svg%3E");
 }
-.mag-layout > article::after {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+/* الحاشيتان عنصران حقيقيان (MagSides) ليكون لهما تأثير عند التأشير */
+.mag-layout > article { --sw: 44px; --sh: 58px; --msw: 20px; --msh: 26px; --so: 0.45; --si: 10px; --mag-gold: #c9a45c; }
+[data-theme="dark"] .mag-layout > article { --mag-gold: #f1d68f; }
+.mag-side {
+  position: absolute; top: 0; bottom: 0; width: var(--sw); z-index: -1;
   /* بلون الكحلي (لون التمييز، ويصير ذهبياً في الوضع الداكن) عبر قناع، كما طلب أبو سعود */
-  background: var(--accent);
-  -webkit-mask: var(--mag-margin) 10px 0 / 44px 58px repeat-y, var(--mag-margin) calc(100% - 10px) 0 / 44px 58px repeat-y;
-  mask: var(--mag-margin) 10px 0 / 44px 58px repeat-y, var(--mag-margin) calc(100% - 10px) 0 / 44px 58px repeat-y;
-  opacity: 0.45;
+  background: var(--accent); opacity: var(--so);
+  -webkit-mask: var(--mag-margin) center 0 / var(--sw) var(--sh) repeat-y;
+  mask: var(--mag-margin) center 0 / var(--sw) var(--sh) repeat-y;
+  transition: opacity 0.3s, filter 0.3s, transform 0.3s, background-color 0.3s;
 }
+.mag-side-r { right: var(--si); }
+.mag-side-l { left: var(--si); }
+.mag-layout > article[data-side] { --si: 18px; }
 @media (max-width: 860px) {
-  .mag-layout > article { padding: 1.4rem 1.8rem; }
-  .mag-layout > article::after { -webkit-mask-size: 20px 26px; mask-size: 20px 26px; -webkit-mask-position: 3px 0, calc(100% - 3px) 0; mask-position: 3px 0, calc(100% - 3px) 0; }
+  .mag-layout > article { padding: 1.4rem 1.8rem; --sw: var(--msw); --sh: var(--msh); --si: 3px; }
+  .mag-layout > article[data-side] { --si: 5px; }
 }
+.mag-side-pick { position: fixed; z-index: 60; bottom: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow); border: 1px solid var(--line, rgba(0,0,0,.12)); }
+.mag-side-pick a { min-width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 999px; font-size: 0.9rem; color: var(--ink); text-decoration: none; }
+.mag-side-pick a[aria-current] { background: var(--accent); color: var(--surface); }
+
+/* معاينة ١٠ حواشٍ بديلة (?side=1…10) حتى يختار أبو سعود؛ لكلٍّ تأثير عند التأشير */
+.mag-layout > article[data-side="1"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2720%27%20height%3D%2740%27%20viewBox%3D%270%200%2020%2040%27%3E%3Cpath%20d%3D%27M6%200V40M14%200V40%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.2%27%2F%3E%3C%2Fsvg%3E"); --sw: 20px; --sh: 40px; --msw: 20px; --msh: 40px; --so: 0.55; }
+.mag-layout > article[data-side="2"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2740%27%20viewBox%3D%270%200%2024%2040%27%3E%3Cpath%20d%3D%27M12%202L22%2020L12%2038L2%2020Z%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.2%27%2F%3E%3Cpath%20d%3D%27M12%2014L15%2020L12%2026L9%2020Z%27%20fill%3D%27%23000%27%2F%3E%3Cpath%20d%3D%27M12%2038V40M12%200V2%27%20stroke%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 24px; --sh: 40px; --msw: 14px; --msh: 24px; --so: 0.55; }
+.mag-layout > article[data-side="3"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2748%27%20viewBox%3D%270%200%2024%2048%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M4%200C4%2012%2020%2012%2020%2024S4%2036%204%2048%27%2F%3E%3Cpath%20d%3D%27M20%200C20%2012%204%2012%204%2024S20%2036%2020%2048%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%2712%27%20r%3D%271.6%27%20fill%3D%27%23000%27%2F%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%2736%27%20r%3D%271.6%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 24px; --sh: 48px; --msw: 14px; --msh: 28px; --so: 0.55; }
+.mag-layout > article[data-side="4"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2720%27%20height%3D%2730%27%20viewBox%3D%270%200%2020%2030%27%3E%3Cpath%20d%3D%27M10%200V30%27%20stroke%3D%27%23000%27%20stroke-width%3D%27.8%27%2F%3E%3Ccircle%20cx%3D%2710%27%20cy%3D%2715%27%20r%3D%274%27%20fill%3D%27%23000%27%2F%3E%3Ccircle%20cx%3D%2710%27%20cy%3D%270%27%20r%3D%271.8%27%20fill%3D%27%23000%27%2F%3E%3Ccircle%20cx%3D%2710%27%20cy%3D%2730%27%20r%3D%271.8%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 20px; --sh: 30px; --msw: 12px; --msh: 18px; --so: 0.5; }
+.mag-layout > article[data-side="5"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2740%27%20height%3D%2780%27%20viewBox%3D%270%200%2040%2080%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.2%27%3E%3Cpath%20d%3D%27M20%200C34%2010%2034%2030%2020%2040S6%2070%2020%2080%27%2F%3E%3Cpath%20d%3D%27M27%2020c6-4%209-1%207%204s-7%204-7-4z%27%2F%3E%3Cpath%20d%3D%27M13%2060c-6-4-9-1-7%204s7%204%207-4z%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M28%2020c5-3%207%200%205%203s-5%202-5-3z%27%20fill%3D%27%23000%27%2F%3E%3Cpath%20d%3D%27M12%2060c-5-3-7%200-5%203s5%202%205-3z%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 40px; --sh: 80px; --msw: 20px; --msh: 40px; --so: 0.55; }
+.mag-layout > article[data-side="6"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2790%27%20viewBox%3D%27-15%20-45%2030%2090%27%3E%3Cpath%20d%3D%27M0%20-45V-11M0%2011V45%27%20stroke%3D%27%23000%27%20stroke-width%3D%271%27%2F%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.1%27%3E%3Crect%20x%3D%27-7%27%20y%3D%27-7%27%20width%3D%2714%27%20height%3D%2714%27%2F%3E%3Crect%20x%3D%27-7%27%20y%3D%27-7%27%20width%3D%2714%27%20height%3D%2714%27%20transform%3D%27rotate%2845%29%27%2F%3E%3C%2Fg%3E%3Ccircle%20r%3D%272%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 30px; --sh: 90px; --msw: 18px; --msh: 54px; --so: 0.6; }
+.mag-layout > article[data-side="7"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2736%27%20height%3D%2736%27%20viewBox%3D%270%200%2036%2036%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M0%200L36%2036M36%200L0%2036%27%2F%3E%3Cpath%20d%3D%27M0%2018L18%200L36%2018L18%2036Z%27%2F%3E%3Cpath%20d%3D%27M1%200V36M35%200V36%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 36px; --sh: 36px; --msw: 20px; --msh: 20px; --so: 0.45; }
+.mag-layout > article[data-side="8"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2750%27%20viewBox%3D%270%200%2030%2050%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.2%27%3E%3Cpath%20d%3D%27M5%2050V22Q5%206%2015%202Q25%206%2025%2022V50%27%2F%3E%3Cpath%20d%3D%27M10%2050V25Q10%2014%2015%2011Q20%2014%2020%2025V50%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); --sw: 30px; --sh: 50px; --msw: 16px; --msh: 27px; --so: 0.5; }
+.mag-layout > article[data-side="9"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2724%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M3%204L12%2012L21%204M3%2014L12%2022L21%2014%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); --sw: 24px; --sh: 24px; --msw: 14px; --msh: 14px; --so: 0.5; }
+.mag-layout > article[data-side="10"] { --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2730%27%20height%3D%2752%27%20viewBox%3D%270%200%2030%2052%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271.1%27%3E%3Cpath%20d%3D%27M15%201L28%209V25L15%2033L2%2025V9Z%27%2F%3E%3Cpath%20d%3D%27M15%2033V52M15%200V1%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M15%2011L21%2017L15%2023L9%2017Z%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E"); --sw: 30px; --sh: 52px; --msw: 16px; --msh: 28px; --so: 0.55; }
+.mag-layout > article[data-side="1"] .mag-side:is(:hover,:active), .mag-layout > article[data-side="7"] .mag-side:is(:hover,:active) { opacity: 1; background: var(--mag-gold); filter: drop-shadow(0 0 5px var(--mag-gold)); }
+.mag-layout > article[data-side="2"] .mag-side:is(:hover,:active), .mag-layout > article[data-side="3"] .mag-side:is(:hover,:active), .mag-layout > article[data-side="10"] .mag-side:is(:hover,:active) { opacity: 0.95; background: var(--mag-gold); animation: mag-side-flow 1.4s linear infinite; }
+.mag-layout > article[data-side="9"] .mag-side:is(:hover,:active) { opacity: 0.95; background: var(--mag-gold); animation: mag-side-flow 1.2s linear infinite reverse; }
+.mag-layout > article[data-side="4"] .mag-side:is(:hover,:active), .mag-layout > article[data-side="6"] .mag-side:is(:hover,:active) { opacity: 1; background: linear-gradient(180deg, var(--accent) 0 35%, var(--mag-gold) 45%, #fff8e6 50%, var(--mag-gold) 55%, var(--accent) 65% 100%) 0 0 / 100% 300%; animation: mag-side-shine 1.8s linear infinite; }
+.mag-layout > article[data-side="5"] .mag-side:is(:hover,:active) { opacity: 1; background: var(--mag-gold); transform: scaleX(1.25); filter: drop-shadow(0 0 4px var(--mag-gold)); }
+.mag-layout > article[data-side="8"] .mag-side:is(:hover,:active) { opacity: 1; background: linear-gradient(0deg, var(--mag-gold), #fff3d0 50%, var(--accent)) 0 0 / 100% 200%; animation: mag-side-rise 2.2s ease-in-out infinite alternate; }
+@keyframes mag-side-flow { to { -webkit-mask-position: center var(--sh); mask-position: center var(--sh); } }
+@keyframes mag-side-shine { from { background-position: 0 100%; } to { background-position: 0 0; } }
+@keyframes mag-side-rise { from { background-position: 0 0; } to { background-position: 0 100%; } }
+@media (max-width: 860px) { .mag-layout > article[data-side] { --sw: var(--msw); --sh: var(--msh); } }
+@media (prefers-reduced-motion: reduce) { .mag-side { animation: none !important; } }
 .mag-body { font-size: calc(1.14rem * var(--font-scale)); line-height: 2.1; color: var(--ink-soft); }
 .mag-body p { margin: 0 0 1.3rem; }
 .mag-body .mag-lead-para { font-size: 1.18em; color: var(--ink); line-height: 2; }

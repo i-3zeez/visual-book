@@ -119,3 +119,9 @@ export const getMoodPools = cache(async (): Promise<MoodPools> => {
   }
   return pools;
 });
+
+/** الأمزجة التي لها اقتراحات في ثلاث خانات على الأقل (تُعرض أزرارها في الرئيسية) */
+export const getMoodEligible = cache(async (): Promise<MoodId[]> => {
+  const pools = await getMoodPools();
+  return MOODS.map((m) => m.id).filter((id) => Object.values(pools[id]).filter((l) => l.length > 0).length >= 3);
+});

@@ -1,7 +1,7 @@
 "use client";
 
 import { IntentLink as Link } from "./IntentLink";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
@@ -46,6 +46,21 @@ export function SiteNav() {
   useDismiss(sheet, closeAll, sheetRef);
   // الانتقال إلى صفحة أخرى يغلق القوائم
   useEffect(closeAll, [pathname]);
+  // فتح قائمة نيّةُ زيارة: نجلب مسبقاً صفحات الروابط الظاهرة فيها فقط (لا كل الروابط عند التحميل)،
+  // فتنفتح الصفحة فور الضغط بدل انتظارها بعده
+  const router = useRouter();
+  useEffect(() => {
+    const root = sheet ? sheetRef.current : open ? navRef.current : null;
+    if (!root) return;
+    const sel = open ? "[data-open] a[href]" : ".nav-sheet > nav > a[href]";
+    const t = window.setTimeout(() => {
+      for (const a of root.querySelectorAll<HTMLAnchorElement>(sel)) {
+        const href = a.getAttribute("href");
+        if (href?.startsWith("/") && href !== pathname) router.prefetch(href);
+      }
+    }, 60);
+    return () => window.clearTimeout(t);
+  }, [open, sheet, pathname, router]);
   // لوح الجوال مفتوح: الصفحة خلفه لا تتحرّك مع السحب، ويتمرّر اللوح وحده
   useEffect(() => {
     if (!sheet) return;

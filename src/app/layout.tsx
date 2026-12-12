@@ -15,6 +15,7 @@ import { CoverTitleFit } from "@/components/CoverTitleFit";
 import { ReadingSync } from "@/components/ReadingSync";
 import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
+import { NavProgress } from "@/components/NavProgress";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SameLinkReload />
         <TocSpy />
         <TouchFx />
+        <NavProgress />
       </body>
     </html>
   );

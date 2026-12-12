@@ -21,7 +21,7 @@ import { MagazineCover } from "@/components/MagazineCover";
 import { ShelfSortBar } from "@/components/ShelfSort";
 import { MoodPicker } from "@/components/MoodPicker";
 import { DailyDua } from "@/components/DailyDua";
-import { getMoodPools } from "@/lib/mood-picks";
+import { getMoodEligible } from "@/lib/mood-picks";
 
 /** عدد المواد في كل شريط من أشرطة الرئيسية (طلب أبو سعود: ٨ موحّدة) */
 const HOME_ITEMS = 8;
@@ -36,7 +36,7 @@ export default async function LibraryPage() {
   const weekly = Array.from({ length: 9 }, (_, k) => ({ week: thisWeek + k, book: bySlug.get(bookOfWeek(thisWeek + k)) }))
     .filter((w): w is { week: number; book: NonNullable<typeof w.book> } => !!w.book);
   const issue = (await getIssues())[0];
-  const moodPools = await getMoodPools();
+  const moodEligible = await getMoodEligible();
   return (
     <>
       <SiteHeader />
@@ -55,7 +55,7 @@ export default async function LibraryPage() {
 
         <ShelfBrowser home>
 
-        <MoodPicker pools={moodPools} />
+        <MoodPicker eligible={moodEligible} />
 
         {weekly.length > 0 && (
           <WeekPick items={weekly.map(({ week, book: featured }) => ({

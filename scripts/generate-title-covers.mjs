@@ -442,7 +442,17 @@ ${waves(90, 4, -170, 170, 10, 50, 3)}
   "whitman-leaves-of-grass": { bg: ["#0c140a", "#2a3a1a", "#8a9a5a"], frame: "ring", art: `
 ${[-120, -80, -40, 0, 40, 80, 120].map((x, k) => `<path d="M${x},160 C${x + (k % 2 ? 20 : -20)},60 ${x + (k % 2 ? -10 : 10)},-40 ${x + (k % 2 ? 30 : -30)},${-120 + (k % 3) * 20}" stroke-width="${5 - (k % 2)}"/>`).join("")}
 ${star(0, -150, 22)}${sky([[-140, -160, 7], [130, -170, 6], [-70, -175, 5], [80, -120, 5]])}` },
+  // سفينة في عاصفة تحت برق، وأسوار قرطاجة على الأفق: الإنيادة
+  "aeneid-1": { bg: ["#140810", "#3e1a26", "#a0706a"], frame: "ring", art: `
+<path d="M-170,-10 L-170,-40 L-150,-40 L-150,-28 L-138,-28 L-138,-40 L-118,-40 L-118,-10 Z M-100,-10 L-100,-55 L-82,-55 L-82,-42 L-70,-42 L-70,-55 L-52,-55 L-52,-10 Z" fill="${INK}" stroke-width="3" opacity=".8"/>
+<path d="M-110,80 L110,80 L85,118 L-85,118 Z" fill="${INK}" stroke-width="5"/>
+<line x1="10" y1="80" x2="-10" y2="-110" stroke-width="5"/>
+<path d="M-80,-95 L70,-105 C62,-50 64,-10 80,40 L-70,48 C-78,-10 -76,-50 -80,-95 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
+<path d="M120,-170 L95,-105 L120,-105 L90,-30" stroke-width="6" fill="none"/>
+${waves(132, 3, -170, 170, 8, 40, 3)}` },
 };
+BOOKS["iliad-2"] = BOOKS["iliad-1"];
+BOOKS["odyssey-2"] = BOOKS["odyssey-1"];
 
 function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {
   const ring = `<circle cx="${CX}" cy="${CY}" r="215" stroke="url(#fg)" stroke-width="2" fill="none"/>

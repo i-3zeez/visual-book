@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "odyssey-2",
+  "title": "الأوديسة",
+  "subtitle": "الجزء الثاني: النشيد الثاني، مجلس إيثاكا ورحيل تيليماخوس",
+  "author": "هوميروس",
+  "authorDates": "القرن الثامن ق.م تقريباً",
+  "language": "ar",
+  "era": "بلاد الإغريق، نحو القرن الثامن ق.م",
+  "year": -725,
+  "category": "شعر ملحمي",
+  "description": "يجمع تيليماخوس أهل إيثاكا ويشكو إليهم الخطّاب الذين يبدّدون بيت أبيه، فيسخرون منه، فيعدّ سفينة سرّاً ويبحر ليلاً يطلب خبر أبيه. بترجمة نثرية خاصة بمَرقوم عن الأصل الإغريقي.",
+  "longDescription": [
+    "في النشيد الثاني يقف الفتى تيليماخوس أوّل مرّة في مجلس قومه، ويواجه الخطّاب، ويروي أنتينوس حيلة بينيلوبي في نسج الكفن ونقضه ليلاً، وهي من أشهر صور الوفاء والصبر في الأدب.",
+    "ثمّ تعينه أثينا، في أساطيرهم، في صورة مينتور، فتجهّز له سفينة ورجالاً، وتعدّ له المربّية يوريكليا الزاد، ويبحر في الليل."
+  ],
+  "cover": {
+    "src": "/books/odyssey-2/cover.svg",
+    "alt": "غلاف الأوديسة",
+    "overlayTitle": true
+  },
+  "accentColor": "#163a5a",
+  "tags": [
+    "شعر",
+    "ملحمة",
+    "أدب إغريقي",
+    "هوميروس",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "loyalty",
+    "hope",
+    "patience"
+  ],
+  "source": {
+    "name": "Ὀδύσσεια (الأوديسة)، النشيد الثاني، النص الإغريقي (طبعة A. T. Murray، 1919) كما في مستودع PerseusDL/canonical-greekLit على GitHub",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة نثرية كاملة للنشيد الثاني (434 بيتاً). والآلهة في النصّ من أساطير الإغريق الوثنية، فأبقينا أسماءها لأنّها نسيج الحكاية، وأضفنا في مواضع كثيرة «في أساطيرهم» أو «في معتقدهم»، وقدّمنا الكتاب بتنبيه يبيّن ذلك. وخفّفنا: الخمر في البيت والسفينة صارت «الشراب» و«الزاد»؛ وربّات الانتقام صرن «ربّات الانتقام الرهيبات، في أساطيرهم»؛ وصقرا زيوس «كما يروون»؛ ودعاء تيليماخوس «كما يدعو قومه»؛ وسكب الخمر للآلهة في ختام النشيد صار «قدّموا القرابين على عادة قومهم لآلهتهم في أساطيرهم».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/odyssey-2/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathNote": "غير معروفة؛ عاش نحو القرن الثامن ق.م",
+    "firstPublicationYear": 1488,
+    "firstPublicationNote": "أوّل طبعة مطبوعة: فلورنسا، 1488، مع الإلياذة",
+    "termBasis": "publication",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع PerseusDL/canonical-greekLit (طبعة Murray 1919، رُقمنت بترخيص CC BY-SA)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "PerseusDL: tlg0012.tlg002 الأوديسة، النشيد 2",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

@@ -197,6 +197,13 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
    حتى لا يُقصّ أول زر حين يضيق الشريط على الجوال ويصير قابلاً للتمرير */
 .pp-toc > a:first-of-type { margin-inline-start: auto; }
 .pp-toc > a:last-of-type { margin-inline-end: auto; }
+/* على الجوال لا يتّسع الشريط لكل الأزرار: تلتفّ في سطرين أو ثلاثة في الوسط بدل التمرير الجانبي
+   الذي يبدأ من اليمين (طلب أبو سعود 11 ديسمبر)، بأزرار أصغر قليلاً حتى لا يطول الشريط اللاصق */
+@media (max-width: 860px) {
+  .pp-toc { flex-wrap: wrap; justify-content: center; overflow-x: visible; mask-image: none; gap: 0.3rem; padding: 0.5rem 0; }
+  .pp-toc > a { margin-inline: 0 !important; }
+  .pp-toc a { padding: 0.25rem 0.7rem; font-size: 0.85rem; }
+}
 .pp-body .section { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
 .pp-body .section h2::before { content: "✦ "; font-size: 0.75em; opacity: 0.8; }
 

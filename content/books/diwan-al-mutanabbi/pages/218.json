@@ -14,10 +14,10 @@
     "mood": "حرية"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/218.svg",
-    "alt": "ركب الشاعر يقطع الصحراء من مصر إلى الكوفة.",
-    "status": "placeholder",
-    "prompt": "Caravan crossing the desert from Egypt to Kufa, moonlight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_proud_camel_in_the_desert_of_Sinai_Peninsula.jpg?width=1280",
+    "commons": "A proud camel in the desert of Sinai Peninsula.jpg",
+    "alt": "الرحيل إلى العراق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

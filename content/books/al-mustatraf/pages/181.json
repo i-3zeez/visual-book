@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/181.svg",
-    "alt": "فارس يعود عند الغروب إلى خيمة وعد أن يرجع إليها، والقبيلة تنتظر.",
-    "status": "placeholder",
-    "prompt": "rider returning at sunset to a camp to keep his promise, tribe waiting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'In_Cairo'_by_Ernest_Wadsworth_Longfellow.jpg?width=1280",
+    "commons": "'In Cairo' by Ernest Wadsworth Longfellow.jpg",
+    "alt": "الوفاء بالعهد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

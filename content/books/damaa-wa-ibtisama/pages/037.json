@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/037.svg",
-    "alt": "فتى في بيت منفرد يتأمّل النجوم من النافذة ثم رسم صبيّة بين يديه.",
-    "status": "placeholder",
-    "prompt": "A young man by a window at night looking at stars, holding a portrait of a girl",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Silhouette_of_a_Young_Man_Before_an_Open_Window%2C_Facing_Right_Met_DP887319.jpg?width=1280",
+    "commons": "Silhouette of a Young Man Before an Open Window, Facing Right Met DP887319.jpg",
+    "alt": "حديث الحب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

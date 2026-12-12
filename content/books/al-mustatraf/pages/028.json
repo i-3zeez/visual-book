@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/028.svg",
-    "alt": "حديقة دار قاهرية فيها فسقية ماء ولوح مكتوب عليه حكمة.",
-    "status": "placeholder",
-    "prompt": "Cairene courtyard garden with fountain and inscribed tablet, dusk light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leaning_on_sword%2C_T_E_Lawrence_and_the_Arab_Revolt_1916_-_1918_Q58807_(cropped).jpg?width=1280",
+    "commons": "Leaning on sword, T E Lawrence and the Arab Revolt 1916 - 1918 Q58807 (cropped).jpg",
+    "alt": "الآداب والحكم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

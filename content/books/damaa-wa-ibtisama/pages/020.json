@@ -14,10 +14,10 @@
     "mood": "مأساة، كرامة"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/10.svg",
-    "alt": "مشهد منقسم: إلى اليمين صرح غني تتلألأ نوافذه بالأنوار الكهربائية وتقف عربات الخيول ببابه، وإلى اليسار كوخ حقير تضيئه مسرجة صفراء، ورجل يحمل معولاً على كتفه يخرج مع الفجر نحو الحقل بينما القصر نائم.",
-    "status": "placeholder",
-    "prompt": "A divided composition at first light: on the right a grand mansion whose tall windows still glow with electric light after a night of dancing, carriages and tired horses at its gate, on the left a humble stone hut with a faint yellow oil lamp in its doorway where a wife and children wave, a laborer in rough work clothes carrying a heavy hoe on his shoulder walking out toward the fields as the sun rises behind the mountain",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thatched_Cottage_in_Berneval.jpg?width=1280",
+    "commons": "Thatched Cottage in Berneval.jpg",
+    "alt": "الكوخ والقصر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -1625,5 +1625,7 @@
       ]
     ]
   },
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

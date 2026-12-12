@@ -12,10 +12,10 @@
     "mood": "عتاب"
   },
   "image": {
-    "src": "/books/an-nazarat/images/181.svg",
-    "alt": "موظّف متكبّر في بلدة ريفية يتعالى على الناس.",
-    "status": "placeholder",
-    "prompt": "A proud official in a provincial town looking down on people",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Ceruti_-_Beggar_Resting_-_WGA4661.jpg?width=1280",
+    "commons": "Giacomo Ceruti - Beggar Resting - WGA4661.jpg",
+    "alt": "الكبرياء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

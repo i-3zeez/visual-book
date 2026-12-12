@@ -12,10 +12,10 @@
     "mood": "إجلال"
   },
   "image": {
-    "src": "/books/an-nazarat/images/060.svg",
-    "alt": "قافلة صغيرة تسير ليلاً في صحراء الحجاز تحت النجوم، بلا تصوير لأشخاص بعينهم.",
-    "status": "placeholder",
-    "prompt": "A small caravan crossing the Arabian desert at night under stars, distant, no identifiable figures",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moon_night_Winter.jpg?width=1280",
+    "commons": "Kuindzhi Moon night Winter.jpg",
+    "alt": "عبرة الهجرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

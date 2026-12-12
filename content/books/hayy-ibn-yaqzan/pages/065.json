@@ -14,10 +14,10 @@
     "mood": "تشبّه"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/065.svg",
-    "alt": "حيّ يطوف بساحل الجزيرة ويدور على نفسه متشبّهاً بحركة الأفلاك.",
-    "status": "placeholder",
-    "prompt": "A solitary figure walking along the curved shore of an island at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_(1817-1878)_-_Sunset_on_the_Sea_Coast_-_BURGM-paoil131_-_Towneley_Park.jpg?width=1280",
+    "commons": "Charles-François Daubigny (1817-1878) - Sunset on the Sea Coast - BURGM-paoil131 - Towneley Park.jpg",
+    "alt": "الطواف بالساحل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

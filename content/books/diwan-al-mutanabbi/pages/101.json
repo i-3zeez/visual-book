@@ -14,10 +14,10 @@
     "mood": "مجد"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/101.svg",
-    "alt": "قصر سيف الدولة في حلب، والشاعر ينشد بين يدي الأمير.",
-    "status": "placeholder",
-    "prompt": "Hamdanid court at Aleppo, poet reciting before Sayf al-Dawla, banners and arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Nicholl_-_Nicholl-K07776_-_Sunrise%2C_near_the_Cape_-_1844.jpg?width=1280",
+    "commons": "Andrew Nicholl - Nicholl-K07776 - Sunrise, near the Cape - 1844.jpg",
+    "alt": "بلاط سيف الدولة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

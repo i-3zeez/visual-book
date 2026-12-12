@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/014.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_garden_(c.1874)%2C_by_Giuseppe_De_Nittis.jpg?width=1280",
+    "commons": "Old garden (c.1874), by Giuseppe De Nittis.jpg",
+    "alt": "الرسالة الثانية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

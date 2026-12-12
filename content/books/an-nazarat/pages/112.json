@@ -12,10 +12,10 @@
     "mood": "همّة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/112.svg",
-    "alt": "شاب يتسلّق جبلاً نحو قمّة مضيئة.",
-    "status": "placeholder",
-    "prompt": "A young man climbing a mountain toward a luminous summit",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuscript_Leaves_from_an_Arabic_Manuscript_MET_sf21-148-6s1.jpg?width=1280",
+    "commons": "Manuscript Leaves from an Arabic Manuscript MET sf21-148-6s1.jpg",
+    "alt": "النبوغ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

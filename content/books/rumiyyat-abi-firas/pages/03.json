@@ -13,10 +13,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/rumiyyat-abi-firas/images/03.svg",
-    "alt": "ابنة عمّ الفارس تقف بعيداً في حيّ عربي، والفارس يتذكّر مواقفه في الحرب.",
-    "status": "placeholder",
-    "prompt": "Memory of an Arab encampment at dusk, a veiled young woman standing at a tent, a knight on horseback in the distance",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wagner_Bedouin_Camp.jpg?width=1280",
+    "commons": "Wagner Bedouin Camp.jpg",
+    "alt": "فلا تنكريني",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

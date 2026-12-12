@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/093.svg",
-    "alt": "الجرذ زيرك يقرض حبال الشبكة عن الحمام، والمطوّقة تأبى أن يبدأ بها.",
-    "status": "placeholder",
-    "prompt": "A mouse gnawing a net to free trapped doves at the foot of a tree",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_Mouse_Gnaws_the_Net_Imprisoning_the_Doves%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_sf1981-373-56b.jpg?width=1280",
+    "commons": "\"The Mouse Gnaws the Net Imprisoning the Doves\", Folio from a Kalila wa Dimna MET sf1981-373-56b.jpg",
+    "alt": "زيرك يقرض الشبكة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

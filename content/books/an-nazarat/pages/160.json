@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/an-nazarat/images/160.svg",
-    "alt": "زوج يجلس إلى جانب زوجته المريضة في غرفة متواضعة.",
-    "status": "placeholder",
-    "prompt": "A husband sitting faithfully beside his ill wife",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%98%8E_%E7%8E%8B%E4%B8%8A%E5%AE%AE_%E5%BF%A0%E5%AD%9D%E5%9C%96_%E5%8D%B7-Paragons_of_Loyalty_and_Filial_Piety_MET_DP204868_CRD.jpg?width=1280",
+    "commons": "明 王上宮 忠孝圖 卷-Paragons of Loyalty and Filial Piety MET DP204868 CRD.jpg",
+    "alt": "الوفاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

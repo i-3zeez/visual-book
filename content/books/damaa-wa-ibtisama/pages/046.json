@@ -12,10 +12,10 @@
     "mood": "فقد"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/046.svg",
-    "alt": "فرسان عائدون من المعركة ليلاً يحملون جثمان فتى، وحبيبته تنتظر عند غابة الأرز.",
-    "status": "placeholder",
-    "prompt": "Horsemen returning at night carrying a fallen young man, a woman waiting by a cedar forest",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Thomas_Alken_-_The_Night_Riders_of_Nacton%2C_Whoop%5E_and_Away%5E_The_large_field_near_Biles_Corner_-_B1995.23.7_-_Yale_Center_for_British_Art.jpg?width=1280",
+    "commons": "Henry Thomas Alken - The Night Riders of Nacton, Whoop^ and Away^ The large field near Biles Corner - B1995.23.7 - Yale Center for British Art.jpg",
+    "alt": "رجوع الحبيب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

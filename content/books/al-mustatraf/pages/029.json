@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/029.svg",
-    "alt": "حديقة دار قاهرية فيها فسقية ماء ولوح مكتوب عليه حكمة.",
-    "status": "placeholder",
-    "prompt": "Cairene courtyard garden with fountain and inscribed tablet, dusk light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Couple_walking_in_a_Cairo_garden_Egypt.jpg?width=1280",
+    "commons": "Couple walking in a Cairo garden Egypt.jpg",
+    "alt": "الآداب والحكم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

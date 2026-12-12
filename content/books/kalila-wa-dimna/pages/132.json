@@ -12,10 +12,10 @@
     "mood": "حذر"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/132.svg",
-    "alt": "سنّور عالق في شبكة صيّاد تحت شجرة، وجرذ يتردّد في إنقاذه وابن عرس وبوم يتربّصان.",
-    "status": "placeholder",
-    "prompt": "A cat caught in a hunter's net under a great tree, a mouse hesitating nearby, a weasel and an owl lurking",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Cat_and_the_Mouse_LCCN2005679910.jpg?width=1280",
+    "commons": "The Cat and the Mouse LCCN2005679910.jpg",
+    "alt": "الجرذ والسنّور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

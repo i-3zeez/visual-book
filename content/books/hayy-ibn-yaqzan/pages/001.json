@@ -12,10 +12,10 @@
     "mood": "دهشة، أسطورة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/01.svg",
-    "alt": "جزيرة خضراء من جزائر الهند تحت خط الاستواء، يطوّقها زبد البحر وتعلوها شمس ليّنة الضوء، وفي غاباتها شجرة أسطورية تلمع ثمارها كالقناديل.",
-    "status": "placeholder",
-    "prompt": "Aerial view at soft golden hour of a lush equatorial island in the Indian Ocean ringed by pale surf, mist drifting over forested hills, the sun high yet gentle, deep in the forest one legendary tree whose fruits glimmer faintly like lanterns, a sense of a mythical, temperate paradise",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_North_Coast_of_Devon%2C_Lundy_Island_in_the_Distance_MET_DP114134.jpg?width=1280",
+    "commons": "On the North Coast of Devon, Lundy Island in the Distance MET DP114134.jpg",
+    "alt": "جزيرة تحت خط الاستواء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,

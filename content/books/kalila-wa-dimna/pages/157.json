@@ -12,10 +12,10 @@
     "mood": "عجلة وندم"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/157.svg",
-    "alt": "حمامتان وعشّ ملآن بالحنطة والشعير، والحبّ يجفّ فينقص.",
-    "status": "placeholder",
-    "prompt": "Two doves beside a nest filled with wheat and barley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_dove_in_its_nest.JPG?width=1280",
+    "commons": "A dove in its nest.JPG",
+    "alt": "الحمامتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

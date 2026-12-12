@@ -14,10 +14,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/042.svg",
-    "alt": "صديقان يتمشيان في حديقة، أحدهما يحمل عن الآخر همّه ويكتم سرّه.",
-    "status": "placeholder",
-    "prompt": "Two loyal friends walking in an Andalusian garden with cypress and myrtle, one with a hand on the other's shoulder",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra_Garden_2007.JPG?width=1280",
+    "commons": "Alhambra Garden 2007.JPG",
+    "alt": "المساعد من الإخوان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

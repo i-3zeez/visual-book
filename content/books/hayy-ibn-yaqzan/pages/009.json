@@ -15,10 +15,10 @@
     "mood": "حيرة، إدراك الذات"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/09.svg",
-    "alt": "الفتى في نحو السابعة يقف عارياً بين الوحوش ذوات القرون والأنياب، يتأمّل أترابه من صغار الظباء وقد نبتت قرونها، وقد شدّ على وسطه حزاماً من الخوص علّق به أوراقاً عريضة.",
-    "status": "placeholder",
-    "prompt": "A lean sun-browned boy of about seven, long unkempt black hair, standing at the edge of a clearing wearing only a girdle of palm fibre hung with broad green leaves, studying young gazelles whose first horns have sprouted, a wild boar and a buck with antlers nearby, his expression thoughtful and troubled",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_North_Coast_of_Devon%2C_Lundy_Island_in_the_Distance_MET_DP108220.jpg?width=1280",
+    "commons": "On the North Coast of Devon, Lundy Island in the Distance MET DP108220.jpg",
+    "alt": "عريٌ بين الوحوش",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.05,
@@ -1642,5 +1642,7 @@
       ]
     ]
   },
-  "moods": ["innocence"]
+  "moods": [
+    "innocence"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/193.svg",
-    "alt": "فقراء في صحراء محرقة يقاسون الجوع والعطش.",
-    "status": "placeholder",
-    "prompt": "Poor people suffering in a scorching desert",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comtesse_de_Mercy-Argenteau_by_Repin.jpg?width=1280",
+    "commons": "Comtesse de Mercy-Argenteau by Repin.jpg",
+    "alt": "وا رحمتاه!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

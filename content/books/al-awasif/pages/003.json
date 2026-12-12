@@ -12,10 +12,10 @@
     "mood": "أسر، كبرياء"
   },
   "image": {
-    "src": "/books/al-awasif/images/003.svg",
-    "alt": "أسد مهيب خلف قضبان حديقة الحيوان، ورجل يقف أمامه متأمّلاً كأنه يرى نفسه.",
-    "status": "placeholder",
-    "prompt": "A majestic lion behind iron bars in a zoo, a man standing before it in contemplation as if seeing himself, sepia symbolist painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain_lion_cage_(26496020854).jpg?width=1280",
+    "commons": "Mountain lion cage (26496020854).jpg",
+    "alt": "الملك السجين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

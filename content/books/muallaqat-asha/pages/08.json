@@ -15,10 +15,10 @@
     "mood": "فخر"
   },
   "image": {
-    "src": "/books/muallaqat-asha/images/08.svg",
-    "alt": "سائل بني أسد عنّا، إنا نقاتلهم حتى نقتلهم، نحن الفوارس يوم الحنو ضاحية، قالوا الطراد فقلنا تلك عادتنا.",
-    "status": "placeholder",
-    "prompt": "Horsemen of Bakr gathered on a sandy plain at sunset with long lances, banners in the wind, calm confidence before battle",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wagner_Bedouin_Camp.jpg?width=1280",
+    "commons": "Wagner Bedouin Camp.jpg",
+    "alt": "نحن الفوارس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

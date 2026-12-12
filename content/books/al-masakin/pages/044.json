@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/al-masakin/images/044.svg",
-    "alt": "امرأة فقيرة ملتحفة بالسواد تحمل طفلها على باب مسجد.",
-    "status": "placeholder",
-    "prompt": "A poor woman wrapped in black carrying her child at a mosque door",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Woman_MET_DT212007.jpg?width=1280",
+    "commons": "Egyptian Woman MET DT212007.jpg",
+    "alt": "مسكينة! مسكينة!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

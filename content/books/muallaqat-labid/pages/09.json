@@ -15,10 +15,10 @@
     "mood": "كرم"
   },
   "image": {
-    "src": "/books/muallaqat-labid/images/09.svg",
-    "alt": "في مجلس كثير الغرباء يحسم الخصومة بالحق، وفي الشتاء القارس ينحر الجزور ويطعم الضيف والجار والأرامل والأيتام.",
-    "status": "placeholder",
-    "prompt": "A great tent assembly of strangers in debate, and outside in winter wind a feast shared with guests, widows and orphans, generous warm firelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wagner_Bedouin_Camp.jpg?width=1280",
+    "commons": "Wagner Bedouin Camp.jpg",
+    "alt": "المجالس والكرم في الشتاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

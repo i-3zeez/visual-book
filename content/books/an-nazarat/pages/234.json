@@ -12,10 +12,10 @@
     "mood": "موقف"
   },
   "image": {
-    "src": "/books/an-nazarat/images/234.svg",
-    "alt": "ميدان قاهري يعتزم المصريون نصب تمثال فيه.",
-    "status": "placeholder",
-    "prompt": "A Cairo square where a statue is about to be erected",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_the_Nile%2C_Whitcombe2.jpg?width=1280",
+    "commons": "Battle of the Nile, Whitcombe2.jpg",
+    "alt": "التماثيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

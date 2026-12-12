@@ -14,10 +14,10 @@
     "mood": "افتتان، جمال"
   },
   "image": {
-    "src": "/books/muallaqat-imri-al-qays/images/05.svg",
-    "alt": "في ضوء الفجر الأول يتأمّل الشاعر محبوبته: بيضاء ضامرة الكشح، ترائبها صقيلة كالمرآة، عنقها كعنق الريم، وشعرها الأسود الكثيف يتدلّى كقنو النخلة وغدائره مرفوعة إلى أعلى. تشيح بوجهها وتتّقي بنظرة ظبية مطفل. تُرسم كأيقونة جمال بعيدة، لا كجسد.",
-    "status": "placeholder",
-    "prompt": "Portrait-like stylised composition in first dawn light: a young Arabian woman shown from the shoulders up in profile, very long thick black hair braided upward and falling like a cluster of date-palm fronds, a polished bronze mirror beside her catching the light, a white antelope with fawn watching from the edge of the frame; modest, iconic, manuscript-portrait elegance, fully clothed",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_woman_LCCN2001695617.jpg?width=1280",
+    "commons": "Bedouin woman LCCN2001695617.jpg",
+    "alt": "صورة المحبوبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.05,
@@ -577,5 +577,7 @@
       ]
     ]
   },
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

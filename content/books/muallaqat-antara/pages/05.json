@@ -15,10 +15,10 @@
     "mood": "خُلق، كرم"
   },
   "image": {
-    "src": "/books/muallaqat-antara/images/05.svg",
-    "alt": "يقول لعبلة: أثني عليّ بما علمت، فإني سمح المخالطة ما لم أُظلم. وإذا صحا فلا يقصّر عن ندى، وكما علمتِ شمائلي وتكرّمي.",
-    "status": "placeholder",
-    "prompt": "A knight speaking calmly in a lamp-lit tent to a veiled woman behind a curtain, his spear leaning by the entrance, warm golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Worms_-_Bedouin_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Berthe Worms - Bedouin - Google Art Project.jpg",
+    "alt": "أثني عليّ بما علمت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

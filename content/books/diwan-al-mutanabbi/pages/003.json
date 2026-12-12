@@ -14,10 +14,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/003.svg",
-    "alt": "فتى من الكوفة على ناقته في بادية السماوة، والنجوم فوق الكثبان.",
-    "status": "placeholder",
-    "prompt": "Young Arab poet on a camel in the Samawa desert under stars, 10th century",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_wedding_series._Bedouin_boy_tending_flock_LOC_matpc.01354.jpg?width=1280",
+    "commons": "Bedouin wedding series. Bedouin boy tending flock LOC matpc.01354.jpg",
+    "alt": "الصبا في البادية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "innocence"]
+  "moods": [
+    "ambition",
+    "innocence"
+  ]
 }

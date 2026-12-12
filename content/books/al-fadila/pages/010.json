@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/al-fadila/images/010.svg",
-    "alt": "جزيرة خضراء تحت سماء صافية، وأمواج تتكسّر على الصخور.",
-    "status": "placeholder",
-    "prompt": "A green tropical island under clear sky, waves breaking on rocks",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Rousseau_-_In_a_Tropical_Forest._Struggle_between_Tiger_and_Bull.jpg?width=1280",
+    "commons": "Henri Rousseau - In a Tropical Forest. Struggle between Tiger and Bull.jpg",
+    "alt": "الحياة الطبيعية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

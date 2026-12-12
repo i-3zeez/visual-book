@@ -14,10 +14,10 @@
     "mood": "انكشاف"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/035.svg",
-    "alt": "سرّ ينتشر في المدينة كما تنتشر حمائم من سطح إلى سطح.",
-    "status": "placeholder",
-    "prompt": "Doves scattering from rooftop to rooftop over a whitewashed Andalusian town, symbolic of a secret spreading",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jardin_alcazar_cordoue.jpg?width=1280",
+    "commons": "Jardin alcazar cordoue.jpg",
+    "alt": "الإذاعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

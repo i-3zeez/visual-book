@@ -12,10 +12,10 @@
     "mood": "حِكَم"
   },
   "image": {
-    "src": "/books/an-nazarat/images/253.svg",
-    "alt": "قصاصات من الحِكَم القصيرة متناثرة على المكتب.",
-    "status": "placeholder",
-    "prompt": "Scraps of short aphorisms scattered on a desk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%2C_1897%2C_by_Henry_Ossawa_Tanner.jpg?width=1280",
+    "commons": "Cairo, 1897, by Henry Ossawa Tanner.jpg",
+    "alt": "الكلمات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "رهبة، نظام"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/06.svg",
-    "alt": "لوحة رمزية على طراز المخطوطات التشريحية: ثلاث قرارات مضيئة تتصل بمسالك دقيقة، تحيط بها قوى خاضعة كأطياف ساجدة، والنور يفيض من الأولى إلى الأخريين.",
-    "status": "placeholder",
-    "prompt": "Symbolic composition in the manner of a medieval Arabic anatomical manuscript: three luminous chambers of air linked by fine channels, the first glowing brightest, faint bowing spirit-like figures of light around them, gold linework on deep umber, no human body depicted",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Desertisland.jpg?width=1280",
+    "commons": "Desertisland.jpg",
+    "alt": "القرارات الثلاث",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

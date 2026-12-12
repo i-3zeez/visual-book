@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/al-masakin/images/087.svg",
-    "alt": "لؤلؤة بيضاء على صخر عند البحر، والموج يقترب منها.",
-    "status": "placeholder",
-    "prompt": "A white pearl on a rock by the sea, waves approaching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henryk_Grombecki_(1883-1933)_Normandy_Seascape%2C_painting_of_1927%2C_repr.XXV.jpg?width=1280",
+    "commons": "Henryk Grombecki (1883-1933) Normandy Seascape, painting of 1927, repr.XXV.jpg",
+    "alt": "سحق اللؤلؤة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

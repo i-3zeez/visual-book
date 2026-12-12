@@ -15,10 +15,10 @@
     "mood": "حنين، مطر"
   },
   "image": {
-    "src": "/books/muallaqat-labid/images/01.svg",
-    "alt": "ديار منى قد عفت، وغسلتها أمطار الربيع حتى عادت كأنها كتاب تجدّد السيول متونه، والظباء والنعام ترعى حيث كان الحيّ.",
-    "status": "placeholder",
-    "prompt": "Rain-washed ruins of an old encampment in a green spring valley, gazelles and ostriches grazing among faint traces, low grey clouds and silver rain",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gazelle_Valley_small_lake.jpg?width=1280",
+    "commons": "Gazelle Valley small lake.jpg",
+    "alt": "عفت الديار",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -15,10 +15,10 @@
     "mood": "فخر، كرم"
   },
   "image": {
-    "src": "/books/muallaqat-tarafa/images/09.svg",
-    "alt": "هو الرجل الضَّرب، رفيقه سيف لا ينثني، ويعقر الناقة الكريمة لضيوفه في ليلة باردة، فيظلّ الإماء يشوين لحمها.",
-    "status": "placeholder",
-    "prompt": "A gleaming sword held aloft beside a tent at night, cooking fires and guests gathering in winter cold, generous hospitality, warm amber glow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/02023_Sword_found_in_Opoka.jpg?width=1280",
+    "commons": "02023 Sword found in Opoka.jpg",
+    "alt": "السيف والكرم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

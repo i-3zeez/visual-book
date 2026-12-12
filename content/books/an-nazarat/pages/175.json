@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/an-nazarat/images/175.svg",
-    "alt": "قافلة الحياة تقف عند منزل جديد في فجر أول السنة.",
-    "status": "placeholder",
-    "prompt": "A caravan pausing at a new station at the dawn of a new year",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_New_Year_Fireworks.jpg?width=1280",
+    "commons": "Bratislava New Year Fireworks.jpg",
+    "alt": "العام الجديد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

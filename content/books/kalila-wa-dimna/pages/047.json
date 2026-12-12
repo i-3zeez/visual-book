@@ -15,10 +15,10 @@
     "mood": "ريبة، خوف مكتوم"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/08.svg",
-    "alt": "ليلاً، الأسد ودمنة في خلوة، وصوت خوار بعيد يشقّ السكون؛ الأسد ينتفض وعيناه تتسعان.",
-    "status": "placeholder",
-    "prompt": "Night in the thicket under a thin crescent moon, the aging lion startled mid-conversation, ears turned, eyes widened, the russet jackal watching him intently, faint sound ripples suggested by swaying reeds, cold blue moonlight with warm ember glow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gigiri_Lion_Villa_2_at_night.jpg?width=1280",
+    "commons": "Gigiri Lion Villa 2 at night.jpg",
+    "alt": "الخوار يهزّ الأسد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.15,
@@ -1816,5 +1816,7 @@
       ]
     ]
   },
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

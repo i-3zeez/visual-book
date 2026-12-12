@@ -14,10 +14,10 @@
     "mood": "صدق، اعتدال"
   },
   "image": {
-    "src": "/books/an-nazarat/images/09.svg",
-    "alt": "مجلس هادئ يجلس فيه صديقان متقابلان، وبينهما مرآة كبيرة قديمة تعكس وجه أحدهما بصدق، وعلى الجدار ميزان نحاسي معتدل الكفّتين.",
-    "status": "placeholder",
-    "prompt": "A calm traditional Cairo sitting room with carpets and cushions, two friends sitting face to face in conversation, between them a large old mirror in a carved wooden frame reflecting one man's face honestly, on the wall behind a brass balance scale perfectly level, soft afternoon light through a mashrabiya screen",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose_Garden_by_Ivan_Fedorovich_Choults%C3%A9%2C_c._1920.jpg?width=1280",
+    "commons": "Rose Garden by Ivan Fedorovich Choultsé, c. 1920.jpg",
+    "alt": "الصديق المرآة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -1562,5 +1562,7 @@
       ]
     ]
   },
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

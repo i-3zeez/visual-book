@@ -15,10 +15,10 @@
     "mood": "ملحمة"
   },
   "image": {
-    "src": "/books/muallaqat-antara/images/08.svg",
-    "alt": "حفظ وصاة عمّه في حومة الحرب، والقوم يدعون: عنتر! والرماح كأنها حبال بئر في صدر الأدهم، حتى ازورّ الفرس وشكا إليه بعبرة وتحمحم.",
-    "status": "placeholder",
-    "prompt": "A black stallion in the thick of a symbolic battle at sunset, lances like well ropes around him, his rider leaning to comfort him; the horse's eye wet with a tear",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Th%C3%A9odore_Chass%C3%A9riau_-_Battle_of_Arab_Horsemen_Around_a_Standard_-_2003.40.FA_-_Dallas_Museum_of_Art.jpg?width=1280",
+    "commons": "Théodore Chassériau - Battle of Arab Horsemen Around a Standard - 2003.40.FA - Dallas Museum of Art.jpg",
+    "alt": "يدعون عنتر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

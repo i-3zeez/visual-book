@@ -12,10 +12,10 @@
     "mood": "حيلة ونصح"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/172.svg",
-    "alt": "حمامة على رأس نخلة طويلة، وثعلب يهدّدها من أسفل، ومالك الحزين ينصحها.",
-    "status": "placeholder",
-    "prompt": "A dove atop a tall palm tree, a fox threatening below, a heron advising her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Snyders_-_Fable_of_the_Fox_and_the_Heron.jpg?width=1280",
+    "commons": "Frans Snyders - Fable of the Fox and the Heron.jpg",
+    "alt": "الحمامة والثعلب ومالك الحزين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

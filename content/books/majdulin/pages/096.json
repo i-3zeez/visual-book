@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/096.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirck_Hals_-_Woman_Tearing_a_Letter_-_WGA11046.jpg?width=1280",
+    "commons": "Dirck Hals - Woman Tearing a Letter - WGA11046.jpg",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

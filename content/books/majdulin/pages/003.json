@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/majdulin/images/003.svg",
-    "alt": "فتاة تكتب رسالة على مقعد تحت أشجار الزيزفون في الربيع.",
-    "status": "placeholder",
-    "prompt": "A young woman writing a letter on a bench under blooming linden trees",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg?width=1280",
+    "commons": "Gerard ter Borch - Woman Writing a Letter - 797 - Mauritshuis.jpg",
+    "alt": "من إدوار إلى استيفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

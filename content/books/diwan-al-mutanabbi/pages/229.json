@@ -14,10 +14,10 @@
     "mood": "وداع"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/229.svg",
-    "alt": "بلاط عضد الدولة في شيراز، وقصيدة الوداع الأخيرة.",
-    "status": "placeholder",
-    "prompt": "Buyid court at Shiraz, poet's farewell recitation, Persian garden arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_MET_DP232470.jpg?width=1280",
+    "commons": "Sunrise MET DP232470.jpg",
+    "alt": "عند عضد الدولة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

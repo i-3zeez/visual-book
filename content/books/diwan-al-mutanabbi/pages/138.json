@@ -14,10 +14,10 @@
     "mood": "عتاب"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/138.svg",
-    "alt": "الشاعر في مجلس الأمير يعاتبه، والحسّاد في الصفوف.",
-    "status": "placeholder",
-    "prompt": "Poet reproaching the emir in a crowded court, envious courtiers watching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Court_Envy_(detail).jpg?width=1280",
+    "commons": "Le Court Envy (detail).jpg",
+    "alt": "واحرّ قلباه",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride", "loss"]
+  "moods": [
+    "pride",
+    "loss"
+  ]
 }

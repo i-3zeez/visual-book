@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/muqaddima-ibn-khaldun/images/100.svg",
-    "alt": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
-    "status": "placeholder",
-    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_Rocky_Mountain_Landscape_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Albert Bierstadt - Rocky Mountain Landscape - Google Art Project.jpg",
+    "alt": "تفصيل الكلام على هذه الجغرافيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

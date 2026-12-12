@@ -14,10 +14,10 @@
     "mood": "نسيان"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/089.svg",
-    "alt": "ماء الوادي الكبير يجري هادئاً تحت القنطرة، رمزاً لسلوّ يأتي مع الزمن.",
-    "status": "placeholder",
-    "prompt": "The Guadalquivir flowing calmly under the Roman bridge of Cordoba at morning, serene",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Excavaciones_en_Medina_Azahara_-_L%C3%A1mina_05.jpg?width=1280",
+    "commons": "Excavaciones en Medina Azahara - Lámina 05.jpg",
+    "alt": "السلو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "قلق، حكمة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/146.svg",
-    "alt": "الملك بلاذ مضطرب من رؤيا الليل، والبراهمة يفسّرونها بالمكر، والوزير إيلاذ يرقب.",
-    "status": "placeholder",
-    "prompt": "An Indian king troubled by a dream at night, Brahmin interpreters whispering, a loyal vizier watching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahmins_of_Bengal.jpg?width=1280",
+    "commons": "Brahmins of Bengal.jpg",
+    "alt": "رؤيا الملك بلاذ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety", "perplexity"]
+  "moods": [
+    "anxiety",
+    "perplexity"
+  ]
 }

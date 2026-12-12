@@ -14,10 +14,10 @@
     "mood": "عتاب"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/139.svg",
-    "alt": "الشاعر في مجلس الأمير يعاتبه، والحسّاد في الصفوف.",
-    "status": "placeholder",
-    "prompt": "Poet reproaching the emir in a crowded court, envious courtiers watching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Repast_of_the_Lion_MET_DT50.jpg?width=1280",
+    "commons": "The Repast of the Lion MET DT50.jpg",
+    "alt": "واحرّ قلباه",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

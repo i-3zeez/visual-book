@@ -15,10 +15,10 @@
     "mood": "تساؤل"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/013.svg",
-    "alt": "حيّ يتأمّل جسد أمّه الظبية بحثاً عن موضع العلّة الخفيّة التي عطّلت حياتها، والصورة رمزية لا تشريحية.",
-    "status": "placeholder",
-    "prompt": "A boy contemplating the body of a gazelle under trees, symbolic manuscript style, no gore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Constable_-_Coast_scene_near_Osmington%2C_with_Portland_Island_in_the_distance%2C_791-1888.jpg?width=1280",
+    "commons": "Constable - Coast scene near Osmington, with Portland Island in the distance, 791-1888.jpg",
+    "alt": "البحث عن العلّة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -37,5 +37,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "perplexity"]
+  "moods": [
+    "ambition",
+    "perplexity"
+  ]
 }

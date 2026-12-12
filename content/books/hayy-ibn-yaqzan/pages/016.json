@@ -14,10 +14,10 @@
     "mood": "عبرة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/016.svg",
-    "alt": "غراب يواري صاحبه الميت في التراب، وحيّ يرقبه ثم يحفر قبراً لأمّه الظبية.",
-    "status": "placeholder",
-    "prompt": "A raven burying another raven in the earth at dusk while a boy watches and learns",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Anchorage_White_Raven.jpg?width=1280",
+    "commons": "Anchorage White Raven.jpg",
+    "alt": "الغرابان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

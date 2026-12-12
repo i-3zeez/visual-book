@@ -12,10 +12,10 @@
     "mood": "موت ورحمة"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/034.svg",
-    "alt": "طيف الموت يهبط ليلاً على مدينة نائمة ويستقرّ فوق أعلى مئذنة فيها.",
-    "status": "placeholder",
-    "prompt": "A shadowy angel of death descending at night upon a sleeping old city with minarets",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dogs_choosing_their_sleeping_quarters_for_the_night_-_Constantinople_LCCN2004672931.jpg?width=1280",
+    "commons": "Dogs choosing their sleeping quarters for the night - Constantinople LCCN2004672931.jpg",
+    "alt": "منيتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss", "anxiety"]
+  "moods": [
+    "loss",
+    "anxiety"
+  ]
 }

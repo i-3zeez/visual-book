@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/an-nazarat/images/205.svg",
-    "alt": "قبر صديق فاضل تحت شجرة، وزهور ذابلة.",
-    "status": "placeholder",
-    "prompt": "A friend's grave under a tree with wilted flowers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Fran%C3%A7ois_Daubigny_(1817-1878)_-_Landscape_Sketch%2C_Night_-_A1.241_-_The_Hepworth_Wakefield.jpg?width=1280",
+    "commons": "Charles-François Daubigny (1817-1878) - Landscape Sketch, Night - A1.241 - The Hepworth Wakefield.jpg",
+    "alt": "الرثاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

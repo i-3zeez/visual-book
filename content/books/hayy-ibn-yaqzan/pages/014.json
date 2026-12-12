@@ -15,10 +15,10 @@
     "mood": "تساؤل"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/014.svg",
-    "alt": "حيّ يتأمّل جسد أمّه الظبية بحثاً عن موضع العلّة الخفيّة التي عطّلت حياتها، والصورة رمزية لا تشريحية.",
-    "status": "placeholder",
-    "prompt": "A boy contemplating the body of a gazelle under trees, symbolic manuscript style, no gore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-ISRO_Radar_Satellite_Captures_First_Image_of_Mount_Desert_Island_(PIA26616).jpeg?width=1280",
+    "commons": "NASA-ISRO Radar Satellite Captures First Image of Mount Desert Island (PIA26616).jpeg",
+    "alt": "البحث عن العلّة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

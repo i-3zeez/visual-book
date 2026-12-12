@@ -15,10 +15,10 @@
     "mood": "إيمان، حكمة"
   },
   "image": {
-    "src": "/books/muallaqat-abid/images/04.svg",
-    "alt": "والله ليس له شريك، علّام ما أخفت القلوب. ثم حكم: ساعد بأرض إذا كنت بها، قد يوصل النازح النائي وقد يُقطع القريب.",
-    "status": "placeholder",
-    "prompt": "First light of dawn spreading over a silent desert, a single traveler greeting strangers at a well, soft gold rising behind the dunes",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dawn_in_the_Desert_(26720322270).jpg?width=1280",
+    "commons": "Dawn in the Desert (26720322270).jpg",
+    "alt": "والله ليس له شريك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

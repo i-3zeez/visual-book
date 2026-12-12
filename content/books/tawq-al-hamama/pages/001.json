@@ -14,10 +14,10 @@
     "mood": "مودّة، استهلال"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/001.svg",
-    "alt": "ابن حزم في داره بشاطبة يفضّ كتاباً جاءه من صديقه في المريّة، والقنديل يضيء الرقّ على مكتب خشبي منقوش.",
-    "status": "placeholder",
-    "prompt": "A young Andalusian scholar in a white turban at a carved wooden desk in Xativa, unfolding a letter by lamplight, horseshoe arch window, Andalusian manuscript painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mapa_Almer%C3%ADa_1771_Carlos_Masdeu.jpg?width=1280",
+    "commons": "Mapa Almería 1771 Carlos Masdeu.jpg",
+    "alt": "كتاب من المريّة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

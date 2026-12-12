@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/008.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg?width=1280",
+    "commons": "WLA metmuseum Camille Monet on a Garden Bench by Claude Monet.jpg",
+    "alt": "الرسالة الأولى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

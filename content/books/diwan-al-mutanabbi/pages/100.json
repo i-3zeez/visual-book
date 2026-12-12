@@ -14,10 +14,10 @@
     "mood": "مجد"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/100.svg",
-    "alt": "قصر سيف الدولة في حلب، والشاعر ينشد بين يدي الأمير.",
-    "status": "placeholder",
-    "prompt": "Hamdanid court at Aleppo, poet reciting before Sayf al-Dawla, banners and arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Png_Hamdanid-flag.jpg?width=1280",
+    "commons": "Png Hamdanid-flag.jpg",
+    "alt": "بلاط سيف الدولة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

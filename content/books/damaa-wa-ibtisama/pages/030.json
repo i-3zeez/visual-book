@@ -12,10 +12,10 @@
     "mood": "حب"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/030.svg",
-    "alt": "حوريّة على عرش من الغيوم فوق وادي النيل ليلاً، ونجوم كثيرة.",
-    "status": "placeholder",
-    "prompt": "A nymph seated on a throne of clouds above the Nile valley at night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Nile_River_Valley_and_Delta.jpg?width=1280",
+    "commons": "The Nile River Valley and Delta.jpg",
+    "alt": "اللقاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

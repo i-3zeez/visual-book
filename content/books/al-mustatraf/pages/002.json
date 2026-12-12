@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/002.svg",
-    "alt": "حكيم يتأمّل في رقّ مفتوح على ضوء قنديل في مكتبة مملوكية.",
-    "status": "placeholder",
-    "prompt": "Mamluk scholar contemplating an open manuscript by a brass lamp, library alcove",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Binding_from_the_Mamluk_Qur'an_manuscript_(TIEM_508).jpg?width=1280",
+    "commons": "Binding from the Mamluk Qur'an manuscript (TIEM 508).jpg",
+    "alt": "العقل والذكاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

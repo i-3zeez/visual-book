@@ -12,10 +12,10 @@
     "mood": "ذكرى"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/020.svg",
-    "alt": "شجرة تين خضراء في قرية لبنانية وفراشة ملوّنة.",
-    "status": "placeholder",
-    "prompt": "A green fig tree in a Lebanese village, a colourful butterfly",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_ferry_LADY_EDELINE_at_Fig_Tree_Wharf.jpg?width=1280",
+    "commons": "Sydney ferry LADY EDELINE at Fig Tree Wharf.jpg",
+    "alt": "شجرة التين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

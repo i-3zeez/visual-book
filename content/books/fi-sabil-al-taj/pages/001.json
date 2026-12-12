@@ -12,10 +12,10 @@
     "mood": "وطنية"
   },
   "image": {
-    "src": "/books/fi-sabil-al-taj/images/001.svg",
-    "alt": "رسالة مختومة على مكتب، وعلم يرفرف من النافذة.",
-    "status": "placeholder",
-    "prompt": "A sealed letter on a desk, a flag waving outside the window",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_L._Loper%2C_Letter_Seal%2C_c._1936%2C_NGA_25479.jpg?width=1280",
+    "commons": "Edward L. Loper, Letter Seal, c. 1936, NGA 25479.jpg",
+    "alt": "الإهداء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

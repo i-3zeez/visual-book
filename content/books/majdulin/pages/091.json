@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/091.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_West_-_The_Cave_of_Despair_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Benjamin West - The Cave of Despair - Google Art Project.jpg",
+    "alt": "اليأس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

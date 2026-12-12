@@ -12,10 +12,10 @@
     "mood": "موقف"
   },
   "image": {
-    "src": "/books/an-nazarat/images/238.svg",
-    "alt": "ميدان قاهري يعتزم المصريون نصب تمثال فيه.",
-    "status": "placeholder",
-    "prompt": "A Cairo square where a statue is about to be erected",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Polenov_over_old_cairo_1882.jpg?width=1280",
+    "commons": "Polenov over old cairo 1882.jpg",
+    "alt": "التماثيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

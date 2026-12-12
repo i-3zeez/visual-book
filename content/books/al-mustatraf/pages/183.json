@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/183.svg",
-    "alt": "فارس يعود عند الغروب إلى خيمة وعد أن يرجع إليها، والقبيلة تنتظر.",
-    "status": "placeholder",
-    "prompt": "rider returning at sunset to a camp to keep his promise, tribe waiting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_wedding_series._Sunset_over_Bedouin_camp_in_Moab_LOC_matpc.01344.jpg?width=1280",
+    "commons": "Bedouin wedding series. Sunset over Bedouin camp in Moab LOC matpc.01344.jpg",
+    "alt": "الوفاء بالعهد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

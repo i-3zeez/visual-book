@@ -15,10 +15,10 @@
     "mood": "عتاب، رقّة، كبرياء"
   },
   "image": {
-    "src": "/books/muallaqat-imri-al-qays/images/03.svg",
-    "alt": "على ظهر كثيب أحمر عند العصر تقف فاطمة متمنّعة وقد آلت يميناً، والشاعر أدنى منها يخاطبها: أفاطم مهلاً بعض هذا التدلل. بينهما مسافة خطوتين وظلّان طويلان، وفي الأفق الخيام.",
-    "status": "placeholder",
-    "prompt": "Late-afternoon crest of a tall red sand dune; a proud young woman in a deep green robe and dark veil stands turned half away, one hand raised in refusal; the poet prince stands two steps below her, cloak stirred by wind, pleading; long shadows, distant black goat-hair tents on the horizon; restrained, emotional, theatrical composition",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sand_dunes_red_dune_sand.jpg?width=1280",
+    "commons": "Sand dunes red dune sand.jpg",
+    "alt": "عتاب فاطمة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.02,
@@ -420,5 +420,7 @@
       ]
     ]
   },
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

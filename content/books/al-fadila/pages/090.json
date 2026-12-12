@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/al-fadila/images/090.svg",
-    "alt": "سفينة تتحطم والناس على الشاطئ يصرخون.",
-    "status": "placeholder",
-    "prompt": "A ship wrecking while people scream on the shore",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro_Magnasco_-_Shipwreck_-_42.491_-_Museum_of_Fine_Arts.jpg?width=1280",
+    "commons": "Alessandro Magnasco - Shipwreck - 42.491 - Museum of Fine Arts.jpg",
+    "alt": "الكارثة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

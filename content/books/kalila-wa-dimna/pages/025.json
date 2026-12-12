@@ -12,10 +12,10 @@
     "mood": "كتمان، صداقة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/025.svg",
-    "alt": "برزويه يحادث صديقه الهندي في سوق مدينة هندية، ويكتم عنه حاجته.",
-    "status": "placeholder",
-    "prompt": "A Persian traveler talking with an Indian friend in a busy ancient Indian market street",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Burzuyeh_is_Summoned_by_Nushirvan_on_his_Return_from_India%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_DP300740.jpg?width=1280",
+    "commons": "\"Burzuyeh is Summoned by Nushirvan on his Return from India\", Folio from a Kalila wa Dimna MET DP300740.jpg",
+    "alt": "برزويه والصديق الهندي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition", "friendship"]
+  "moods": [
+    "ambition",
+    "friendship"
+  ]
 }

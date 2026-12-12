@@ -12,10 +12,10 @@
     "mood": "دهاء"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/110.svg",
-    "alt": "أرنب على رابية يحدّث ملك الفيلة عن القمر، وصورة القمر ترتجف في العين.",
-    "status": "placeholder",
-    "prompt": "A hare on a rise addressing an elephant king beside a spring reflecting the full moon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Island_by_Landsat_8.jpeg?width=1280",
+    "commons": "Elephant Island by Landsat 8.jpeg",
+    "alt": "الأرنب وعين القمر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "عظمة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/045.svg",
-    "alt": "رسم رمزي للأفلاك المحيطة بالأرض كما في مخطوطات علم الهيئة.",
-    "status": "placeholder",
-    "prompt": "Medieval cosmological diagram of concentric celestial spheres, gold on deep blue",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Geocentric_armillary_sphere-MHS_1344-IMG_3733-black.jpg?width=1280",
+    "commons": "Geocentric armillary sphere-MHS 1344-IMG 3733-black.jpg",
+    "alt": "الأفلاك",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "أُنس"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/096.svg",
-    "alt": "غراب وجرذ وسلحفاة وظبي يجتمعون على عين ماء في عزلة.",
-    "status": "placeholder",
-    "prompt": "A crow, a mouse, a tortoise and a gazelle gathered as friends by a spring",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/%22The_Gazelle_Becomes_Friends_with_the_Crow%2C_the_Mouse%2C_and_the_Tortoise%22%2C_Folio_from_a_Kalila_wa_Dimna_MET_DP300755.jpg?width=1280",
+    "commons": "\"The Gazelle Becomes Friends with the Crow, the Mouse, and the Tortoise\", Folio from a Kalila wa Dimna MET DP300755.jpg",
+    "alt": "الأصدقاء الأربعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty", "friendship"]
+  "moods": [
+    "loyalty",
+    "friendship"
+  ]
 }

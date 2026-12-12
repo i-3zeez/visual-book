@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/005.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fern_on_a_wooden_bench_before_a_stone_wall%2C_Portland_Japanese_Garden.jpg?width=1280",
+    "commons": "Fern on a wooden bench before a stone wall, Portland Japanese Garden.jpg",
+    "alt": "الذكرى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

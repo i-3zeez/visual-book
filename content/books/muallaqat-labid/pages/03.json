@@ -15,10 +15,10 @@
     "mood": "فراق، عزم"
   },
   "image": {
-    "src": "/books/muallaqat-labid/images/03.svg",
-    "alt": "يتذكّر نوار وقد نأت إلى ديار بعيدة، ثم يعزم: اقطع وصل من تقطّع، وامضِ على ناقة أنحلتها الأسفار.",
-    "status": "placeholder",
-    "prompt": "A thin travel-worn she-camel crossing rocky highlands, the rider looking back once toward distant mountains, wind and dust",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_camel_with_its_rider_playing_kettle_drums..jpg?width=1280",
+    "commons": "A camel with its rider playing kettle drums..jpg",
+    "alt": "نوار والناقة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

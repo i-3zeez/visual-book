@@ -12,10 +12,10 @@
     "mood": "رعب"
   },
   "image": {
-    "src": "/books/al-fadila/images/087.svg",
-    "alt": "سفينة تصارع عاصفة هوجاء قرب الشاطئ.",
-    "status": "placeholder",
-    "prompt": "A ship fighting a violent storm near the coast",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chester_Harding_-_Ship_in_Storm_-_66.236_-_Detroit_Institute_of_Arts.jpg?width=1280",
+    "commons": "Chester Harding - Ship in Storm - 66.236 - Detroit Institute of Arts.jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

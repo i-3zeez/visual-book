@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/majnun-layla/images/008.svg",
-    "alt": "قافلة تمرّ بين نجد ويثرب، وشابّ نحيل يحدّق في الأفق.",
-    "status": "placeholder",
-    "prompt": "A caravan crossing between Najd and Yathrib, a thin young man gazing at the horizon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian_Caravan%2C_Jerusalem_exhibit_(1904_World's_Fair).jpg?width=1280",
+    "commons": "Arabian Caravan, Jerusalem exhibit (1904 World's Fair).jpg",
+    "alt": "طريق القوافل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

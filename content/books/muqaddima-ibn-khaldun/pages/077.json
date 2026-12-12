@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/muqaddima-ibn-khaldun/images/077.svg",
-    "alt": "خريطة الأقاليم السبعة على رقّ قديم تحت سماء مرصّعة بالنجوم.",
-    "status": "placeholder",
-    "prompt": "Medieval Arabic world map of the seven climes on parchment under a starry sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Konstantin_Makovsky_%E2%80%93_Street_Scene_in_Cairo_(1872-1875).jpg?width=1280",
+    "commons": "Konstantin Makovsky – Street Scene in Cairo (1872-1875).jpg",
+    "alt": "تفصيل الكلام على هذه الجغرافيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

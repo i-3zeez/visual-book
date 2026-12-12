@@ -14,10 +14,10 @@
     "mood": "خلوة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/051.svg",
-    "alt": "حيّ في خلوة طويلة داخل مغارته، لا يأكل إلا قليلاً.",
-    "status": "placeholder",
-    "prompt": "A hermit in a cave mouth looking out at the sea at dawn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fig_18_Hermit's_cave.jpg?width=1280",
+    "commons": "Fig 18 Hermit's cave.jpg",
+    "alt": "الخلوة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

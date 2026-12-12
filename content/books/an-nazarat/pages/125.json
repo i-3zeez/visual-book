@@ -12,10 +12,10 @@
     "mood": "فكر"
   },
   "image": {
-    "src": "/books/an-nazarat/images/125.svg",
-    "alt": "فيلسوف وفلاح يتحاوران تحت شجرة، والحكمة واحدة.",
-    "status": "placeholder",
-    "prompt": "A philosopher and a peasant talking under a tree",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Emile_Wauters_-_Scholar_at_the_table.jpg?width=1280",
+    "commons": "Emile Wauters - Scholar at the table.jpg",
+    "alt": "العلماء والجهلاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

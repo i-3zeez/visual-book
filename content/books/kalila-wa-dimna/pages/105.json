@@ -12,10 +12,10 @@
     "mood": "خوف، مشورة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/105.svg",
-    "alt": "ملك الغربان يستشير وزراءه الخمسة بعد غارة البوم في الليل على شجرة الدوح.",
-    "status": "placeholder",
-    "prompt": "A council of crows on a great tree at night after an owl raid, feathers scattered",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_crows_attack_the_owls%2C_Kalila_and_Dimna%2C_F.1422.jpg?width=1280",
+    "commons": "The crows attack the owls, Kalila and Dimna, F.1422.jpg",
+    "alt": "مجلس الغربان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

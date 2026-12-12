@@ -14,10 +14,10 @@
     "mood": "عتاب"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/140.svg",
-    "alt": "الشاعر في مجلس الأمير يعاتبه، والحسّاد في الصفوف.",
-    "status": "placeholder",
-    "prompt": "Poet reproaching the emir in a crowded court, envious courtiers watching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Poet_reciting_at_independence_in_nanton.jpg?width=1280",
+    "commons": "Poet reciting at independence in nanton.jpg",
+    "alt": "واحرّ قلباه",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/an-nazarat/images/204.svg",
-    "alt": "قبر صديق فاضل تحت شجرة، وزهور ذابلة.",
-    "status": "placeholder",
-    "prompt": "A friend's grave under a tree with wilted flowers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tashelhit_manuscript_IV_in_Arabic_script_page_27.jpg?width=1280",
+    "commons": "Tashelhit manuscript IV in Arabic script page 27.jpg",
+    "alt": "الرثاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

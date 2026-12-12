@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/an-nazarat/images/344.svg",
-    "alt": "القاهرة تحت سماء رمادية بعد حادثة كبرى.",
-    "status": "placeholder",
-    "prompt": "Cairo under a grey sky after a great tragedy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Beach_at_Scheveningen_in_calm_weather_(F2).jpg?width=1280",
+    "commons": "Vincent van Gogh - Beach at Scheveningen in calm weather (F2).jpg",
+    "alt": "الأجواء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

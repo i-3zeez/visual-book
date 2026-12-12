@@ -12,10 +12,10 @@
     "mood": "أدب"
   },
   "image": {
-    "src": "/books/an-nazarat/images/249.svg",
-    "alt": "رسائل أدبية مختومة على منضدة.",
-    "status": "placeholder",
-    "prompt": "Sealed literary letters on a writing table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Walker_(1840-1875)_(attributed_to)_-_Old_Letters_-_WAG_350_-_Walker_Art_Gallery.jpg?width=1280",
+    "commons": "Frederick Walker (1840-1875) (attributed to) - Old Letters - WAG 350 - Walker Art Gallery.jpg",
+    "alt": "الرسائل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "صخب"
   },
   "image": {
-    "src": "/books/al-shair/images/020.svg",
-    "alt": "مسرح قديم في باريس يغصّ بالجمهور، وفارس يقفز إلى الخشبة.",
-    "status": "placeholder",
-    "prompt": "A crowded old Paris theater, a cavalier leaping onto the stage",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_de_l'H%C3%B4tel_de_Bourgogne%2C_20_rue_Etienne-Marcel%2C_2%C3%A8me_arrondissement%2C_Paris._D.8021(279).jpg?width=1280",
+    "commons": "Tour de l'Hôtel de Bourgogne, 20 rue Etienne-Marcel, 2ème arrondissement, Paris. D.8021(279).jpg",
+    "alt": "حانة بوروجونيا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

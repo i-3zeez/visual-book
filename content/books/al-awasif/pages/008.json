@@ -12,10 +12,10 @@
     "mood": "رجاء بعد يأس"
   },
   "image": {
-    "src": "/books/al-awasif/images/008.svg",
-    "alt": "قلب يتكلّم في الظلام، ثم سفينة ملوّنة بألوان الشفق تبحر نحو الصباح.",
-    "status": "placeholder",
-    "prompt": "A small ship painted in sunset colors sailing out of darkness toward dawn, a glowing heart in the sky, symbolist watercolor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ships_at_Sunset_by_Mauritz_Frederick_Hendrick_de_Haas.jpg?width=1280",
+    "commons": "Ships at Sunset by Mauritz Frederick Hendrick de Haas.jpg",
+    "alt": "بين ليل وصباح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

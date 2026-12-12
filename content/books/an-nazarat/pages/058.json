@@ -12,10 +12,10 @@
     "mood": "حرية"
   },
   "image": {
-    "src": "/books/an-nazarat/images/058.svg",
-    "alt": "هرّة تموء عند النافذة فجراً، والكاتب يفتح لها الباب.",
-    "status": "placeholder",
-    "prompt": "At dawn a cat meowing by a window, a man opening the door to let her out",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Birds_painting.jpg?width=1280",
+    "commons": "Birds painting.jpg",
+    "alt": "الحرية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

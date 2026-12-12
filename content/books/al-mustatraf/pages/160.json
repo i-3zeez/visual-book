@@ -12,10 +12,10 @@
     "mood": "وقار"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/160.svg",
-    "alt": "أمير يعفو عن رجل جاثٍ أمامه في إيوان قصر.",
-    "status": "placeholder",
-    "prompt": "emir pardoning a kneeling man in a palace iwan, calm gesture",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Kneeling_man_praying-E_4690-IMG_2189-white.jpg?width=1280",
+    "commons": "Kneeling man praying-E 4690-IMG 2189-white.jpg",
+    "alt": "الحلم والعفو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

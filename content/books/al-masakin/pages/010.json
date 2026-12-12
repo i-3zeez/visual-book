@@ -12,10 +12,10 @@
     "mood": "شفقة"
   },
   "image": {
-    "src": "/books/al-masakin/images/010.svg",
-    "alt": "زقاق ضيّق في طنطا، وأطفال حفاة عند باب بيت طيني.",
-    "status": "placeholder",
-    "prompt": "A narrow alley in Tanta, barefoot children by a mud-brick doorway",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Village_Luxor_Flickr.jpg?width=1280",
+    "commons": "Egyptian Village Luxor Flickr.jpg",
+    "alt": "مقدّمة الطبعة الأولى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

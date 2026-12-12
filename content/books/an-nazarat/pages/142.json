@@ -12,10 +12,10 @@
     "mood": "نقد"
   },
   "image": {
-    "src": "/books/an-nazarat/images/142.svg",
-    "alt": "كتاب تاريخ بعنوان مذهّب برّاق وأوراق باهتة.",
-    "status": "placeholder",
-    "prompt": "A history book with a gilded flashy title and faded dull pages",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Frederick_Lewis_The_street_and_mosque_al_Ghouri_in_Cairo.JPG?width=1280",
+    "commons": "John Frederick Lewis The street and mosque al Ghouri in Cairo.JPG",
+    "alt": "خداع العناوين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

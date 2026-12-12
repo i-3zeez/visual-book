@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/195.svg",
-    "alt": "مجاهدون في صحراء برقة يتأهّبون للدفاع عن الثغور.",
-    "status": "placeholder",
-    "prompt": "Defenders in the Libyan desert preparing to resist invaders, 1911",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Save_Freedom_of_Speech_-_Buy_War_Bonds_-_DPLA_-_526ed9d0bea4d734b46b34957cf9031f.jpg?width=1280",
+    "commons": "Save Freedom of Speech - Buy War Bonds - DPLA - 526ed9d0bea4d734b46b34957cf9031f.jpg",
+    "alt": "خطبة الحرب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

@@ -14,10 +14,10 @@
     "mood": "رهافة"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/012.svg",
-    "alt": "مجلس في صحن دار قرطبية: فتى لا يرفع عينه عن موضع الحبيب، يدور معه كما تدور الحرباء مع الشمس.",
-    "status": "placeholder",
-    "prompt": "Andalusian courtyard gathering, a young man gazing intently across the court, figures in silhouette behind a latticed screen, fountain, Hadith Bayad wa Riyad manuscript style",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/-Courtyard_of_the_Lions%2C_Alhambra%2C_Granada-_MET_DP366396.jpg?width=1280",
+    "commons": "-Courtyard of the Lions, Alhambra, Granada- MET DP366396.jpg",
+    "alt": "علامات الحب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

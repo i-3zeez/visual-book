@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/an-nazarat/images/078.svg",
-    "alt": "مسافر يعود إلى بيروت بعد غياب فيبحث عن بيت حبيبته القديمة.",
-    "status": "placeholder",
-    "prompt": "A traveler returning to old Beirut looking for his former beloved's house",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ethol_in_the_Rose_Garden%2C_Giverny%2C_France_by_Edmund_W._Greacen%2C.jpg?width=1280",
+    "commons": "Ethol in the Rose Garden, Giverny, France by Edmund W. Greacen,.jpg",
+    "alt": "الحب والزواج",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

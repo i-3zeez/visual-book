@@ -12,10 +12,10 @@
     "mood": "وداع"
   },
   "image": {
-    "src": "/books/an-nazarat/images/185.svg",
-    "alt": "شيخ مسافر في ثلوج روسيا يغادر بيته إلى عزلته.",
-    "status": "placeholder",
-    "prompt": "An old bearded man leaving his house into the Russian snow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Leo_Tolstoy_1897%2C_black_and_white%2C_37767u.jpg?width=1280",
+    "commons": "Leo Tolstoy 1897, black and white, 37767u.jpg",
+    "alt": "إلى تولستوي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

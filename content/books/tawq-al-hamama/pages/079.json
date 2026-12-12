@@ -14,10 +14,10 @@
     "mood": "رضا"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/079.svg",
-    "alt": "محبّ يقنع بأثر من محبوبه: تراب موطئه، أو زيارة طيف في المنام.",
-    "status": "placeholder",
-    "prompt": "A man holding a handful of earth reverently in a garden at dawn, symbolic contentment",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lodi_Garden_-_dawn_3_Sep_2010-5.JPG?width=1280",
+    "commons": "Lodi Garden - dawn 3 Sep 2010-5.JPG",
+    "alt": "القنوع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

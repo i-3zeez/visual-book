@@ -12,10 +12,10 @@
     "mood": "تمهيد"
   },
   "image": {
-    "src": "/books/al-shair/images/004.svg",
-    "alt": "فارس نحيل بأنف طويل وقبعة بريشة يقف في شارع باريسي قديم.",
-    "status": "placeholder",
-    "prompt": "A lean cavalier with a long nose and plumed hat in an old Paris street",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Paris_street_in_the_15th_century_(cut%2C_the_furrier).jpg?width=1280",
+    "commons": "A Paris street in the 15th century (cut, the furrier).jpg",
+    "alt": "أشخاص الرواية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

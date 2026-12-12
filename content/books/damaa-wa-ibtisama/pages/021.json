@@ -12,10 +12,10 @@
     "mood": "تناقض"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/021.svg",
-    "alt": "أمير على شرفة قصره يبشّر الجموع بمولود، وفي كوخ بعيد أمّ فقيرة تحتضن رضيعها.",
-    "status": "placeholder",
-    "prompt": "A prince announcing a royal birth from a palace balcony, while in a distant hut a poor mother holds her baby",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hearne_-_The_Poor_House%2C_Hadley%2C_Hertfordshire_-_B1975.3.847_-_Yale_Center_for_British_Art.jpg?width=1280",
+    "commons": "Thomas Hearne - The Poor House, Hadley, Hertfordshire - B1975.3.847 - Yale Center for British Art.jpg",
+    "alt": "طفلان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["tenderness", "innocence"]
+  "moods": [
+    "tenderness",
+    "innocence"
+  ]
 }

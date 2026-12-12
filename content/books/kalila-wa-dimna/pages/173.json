@@ -12,10 +12,10 @@
     "mood": "حيلة ونصح"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/173.svg",
-    "alt": "حمامة على رأس نخلة طويلة، وثعلب يهدّدها من أسفل، ومالك الحزين ينصحها.",
-    "status": "placeholder",
-    "prompt": "A dove atop a tall palm tree, a fox threatening below, a heron advising her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fox_With_Two_Herons_MET_270303.jpg?width=1280",
+    "commons": "Fox With Two Herons MET 270303.jpg",
+    "alt": "الحمامة والثعلب ومالك الحزين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

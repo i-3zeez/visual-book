@@ -14,10 +14,10 @@
     "mood": "مجد"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/102.svg",
-    "alt": "قصر سيف الدولة في حلب، والشاعر ينشد بين يدي الأمير.",
-    "status": "placeholder",
-    "prompt": "Hamdanid court at Aleppo, poet reciting before Sayf al-Dawla, banners and arches",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arabian_knight_on_horseback.jpg?width=1280",
+    "commons": "Arabian knight on horseback.jpg",
+    "alt": "بلاط سيف الدولة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "رجاء بعد يأس"
   },
   "image": {
-    "src": "/books/al-awasif/images/006.svg",
-    "alt": "قلب يتكلّم في الظلام، ثم سفينة ملوّنة بألوان الشفق تبحر نحو الصباح.",
-    "status": "placeholder",
-    "prompt": "A small ship painted in sunset colors sailing out of darkness toward dawn, a glowing heart in the sky, symbolist watercolor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Johan_Jacob_Bennetter_-_Ship_in_Sunset_-_NG.M.00654_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1280",
+    "commons": "Johan Jacob Bennetter - Ship in Sunset - NG.M.00654 - National Museum of Art, Architecture and Design.jpg",
+    "alt": "بين ليل وصباح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

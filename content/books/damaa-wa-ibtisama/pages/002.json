@@ -14,10 +14,10 @@
     "mood": "حنان، أفول"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/02.svg",
-    "alt": "رجل وامرأة شاخا معاً يجلسان متقاربين أمام موقد يخبو في ليلة شتاء، وسراج زيت يوشك أن ينطفئ، ومن النافذة مدينة مكسوّة بالثلج، وعلى الجدار ظلال باهتة لربيع وصيف وخريف مضت.",
-    "status": "placeholder",
-    "prompt": "An aging man and woman sitting close together before a dying hearth on a winter night, an oil lamp nearly out beside her, through a small window a town buried under snow, on the plaster wall faint ghost-like murals of a blossoming spring orchard, a golden harvest and falling autumn leaves, intimate and tender, faces softly lit by embers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/An_Old_Couple_Making_Caudle_by_Jan_Steen_Mauritshuis_920.jpg?width=1280",
+    "commons": "An Old Couple Making Caudle by Jan Steen Mauritshuis 920.jpg",
+    "alt": "فصول الحب الأربعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -2587,5 +2587,7 @@
       ]
     ]
   },
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

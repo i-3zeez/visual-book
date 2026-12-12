@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/092.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Duncan_Happiness_ca_1900.jpg?width=1280",
+    "commons": "John Duncan Happiness ca 1900.jpg",
+    "alt": "السعادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

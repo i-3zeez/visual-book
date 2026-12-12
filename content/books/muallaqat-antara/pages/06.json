@@ -15,10 +15,10 @@
     "mood": "فروسية"
   },
   "image": {
-    "src": "/books/muallaqat-antara/images/06.svg",
-    "alt": "هلّا سألت الخيل يا ابنة مالك؟ يخبرك من شهد الوقيعة أنه يغشى الوغى ويعفّ عند المغنم.",
-    "status": "placeholder",
-    "prompt": "A black stallion and its dark-skinned rider charging through a symbolic storm of dust and spears, then turning away from piled spoils; noble restraint",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_stallion_filly_dust_jacket_6.jpg?width=1280",
+    "commons": "Black stallion filly dust jacket 6.jpg",
+    "alt": "هلّا سألت الخيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

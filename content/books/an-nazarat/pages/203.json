@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/an-nazarat/images/203.svg",
-    "alt": "قبر صديق فاضل تحت شجرة، وزهور ذابلة.",
-    "status": "placeholder",
-    "prompt": "A friend's grave under a tree with wilted flowers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Leighton_(1830-1896)_-_An_Elegy_-_WAG_897_-_Walker_Art_Gallery.jpg?width=1280",
+    "commons": "Frederic Leighton (1830-1896) - An Elegy - WAG 897 - Walker Art Gallery.jpg",
+    "alt": "الرثاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/194.svg",
-    "alt": "فقراء في صحراء محرقة يقاسون الجوع والعطش.",
-    "status": "placeholder",
-    "prompt": "Poor people suffering in a scorching desert",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Spitzweg_-_The_Poor_Poet_-_with_frame.jpg?width=1280",
+    "commons": "Spitzweg - The Poor Poet - with frame.jpg",
+    "alt": "وا رحمتاه!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

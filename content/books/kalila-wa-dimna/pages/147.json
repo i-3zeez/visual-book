@@ -12,10 +12,10 @@
     "mood": "قلق، حكمة"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/147.svg",
-    "alt": "الملك بلاذ مضطرب من رؤيا الليل، والبراهمة يفسّرونها بالمكر، والوزير إيلاذ يرقب.",
-    "status": "placeholder",
-    "prompt": "An Indian king troubled by a dream at night, Brahmin interpreters whispering, a loyal vizier watching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdullah_Khan_Uzbek_(identified_in_gold_ink)%2C_Governor_of_Mandu_under_Akbar_in_1562%2C_enthroned_at_his_court._Indian_miniature_circa_1600.jpg?width=1280",
+    "commons": "Abdullah Khan Uzbek (identified in gold ink), Governor of Mandu under Akbar in 1562, enthroned at his court. Indian miniature circa 1600.jpg",
+    "alt": "رؤيا الملك بلاذ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

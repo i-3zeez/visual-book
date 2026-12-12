@@ -12,10 +12,10 @@
     "mood": "لحظة حب"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/035.svg",
-    "alt": "عاشقان على تلّة عند الغروب، والزمن رمل ينساب حولهما.",
-    "status": "placeholder",
-    "prompt": "Two lovers on a hill at sunset, sand of time drifting around them",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canoeing_at_Sunset_by_Edward_Hill.jpg?width=1280",
+    "commons": "Canoeing at Sunset by Edward Hill.jpg",
+    "alt": "على ملعب الدهر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

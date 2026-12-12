@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/al-masakin/images/085.svg",
-    "alt": "لؤلؤة بيضاء على صخر عند البحر، والموج يقترب منها.",
-    "status": "placeholder",
-    "prompt": "A white pearl on a rock by the sea, waves approaching",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rocks_and_Sea_by_Alfred_Thompson_Bricher%2C_1890s.jpg?width=1280",
+    "commons": "Rocks and Sea by Alfred Thompson Bricher, 1890s.jpg",
+    "alt": "سحق اللؤلؤة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

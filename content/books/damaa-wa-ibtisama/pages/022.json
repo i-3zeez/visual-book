@@ -12,10 +12,10 @@
     "mood": "نقد، غيرة على الشعر"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/022.svg",
-    "alt": "ريشة وقرطاس ودواة على منضدة، وأوزان الشعر تتطاير كخيوط ذهبية.",
-    "status": "placeholder",
-    "prompt": "A quill, inkwell and parchment on a desk, golden threads of poetic meters floating",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_cedars_of_Lebanon%2C_Cedrus_Libani_Barr._Cedars_of_Lebanon._LOC_matpc.02135.jpg?width=1280",
+    "commons": "The cedars of Lebanon, Cedrus Libani Barr. Cedars of Lebanon. LOC matpc.02135.jpg",
+    "alt": "شعراء المهجر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

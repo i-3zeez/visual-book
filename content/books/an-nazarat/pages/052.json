@@ -12,10 +12,10 @@
     "mood": "حيرة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/052.svg",
-    "alt": "كاتب يقرأ رسالة سائل يشكو أن الكذب أنفع في الدنيا من الصدق.",
-    "status": "placeholder",
-    "prompt": "A writer at his desk reading a troubled letter by lamplight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CARRACCI%2C_Annibale_-_An_allegory_of_Truth_and_Time_(1584-5).JPG?width=1280",
+    "commons": "CARRACCI, Annibale - An allegory of Truth and Time (1584-5).JPG",
+    "alt": "الصدق والكذب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

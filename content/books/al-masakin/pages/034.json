@@ -12,10 +12,10 @@
     "mood": "فقر، صبر"
   },
   "image": {
-    "src": "/books/al-masakin/images/034.svg",
-    "alt": "أسرة فقيرة تتقاسم رغيفاً واحداً في غرفة خالية.",
-    "status": "placeholder",
-    "prompt": "A poor family sharing one loaf in a bare room, warm light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gavarni%2C_The_Poor_Family_(Une_famille_pauvre)%2C_1843-1848%2C_NGA_7331.jpg?width=1280",
+    "commons": "Paul Gavarni, The Poor Family (Une famille pauvre), 1843-1848, NGA 7331.jpg",
+    "alt": "الفقر والفقير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

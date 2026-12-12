@@ -12,10 +12,10 @@
     "mood": "ظفر"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/027.svg",
-    "alt": "قافلة برزويه عائدة إلى فارس عبر الصحراء تحمل الكتاب.",
-    "status": "placeholder",
-    "prompt": "A caravan crossing a desert at sunset toward Persia, carrying precious books",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ippolito_Caffi_-_A_caravan_in_the_desert_in_a_Simoom.jpg?width=1280",
+    "commons": "Ippolito Caffi - A caravan in the desert in a Simoom.jpg",
+    "alt": "العودة إلى فارس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

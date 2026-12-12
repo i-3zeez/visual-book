@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/233.svg",
-    "alt": "جبال وأنهار وبلاد بعيدة كما يتخيّلها جغرافيّو العصور الوسطى.",
-    "status": "placeholder",
-    "prompt": "fantastical medieval geography, mountains rivers and distant cities, map-like",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains%2C_Mt._Rosalie_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Albert Bierstadt - A Storm in the Rocky Mountains, Mt. Rosalie - Google Art Project.jpg",
+    "alt": "عجائب الأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

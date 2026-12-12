@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/majnun-layla/images/009.svg",
-    "alt": "قافلة تمرّ بين نجد ويثرب، وشابّ نحيل يحدّق في الأفق.",
-    "status": "placeholder",
-    "prompt": "A caravan crossing between Najd and Yathrib, a thin young man gazing at the horizon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Arab_Caravan'_by_Adolf_Schreyer%2C_Dayton_Art_Institute.JPG?width=1280",
+    "commons": "'Arab Caravan' by Adolf Schreyer, Dayton Art Institute.JPG",
+    "alt": "طريق القوافل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

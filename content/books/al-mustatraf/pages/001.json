@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/001.svg",
-    "alt": "حكيم يتأمّل في رقّ مفتوح على ضوء قنديل في مكتبة مملوكية.",
-    "status": "placeholder",
-    "prompt": "Mamluk scholar contemplating an open manuscript by a brass lamp, library alcove",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_between_Iskandar_and_Khaqan_(folio_205a)._1465%2C_Baghdad_(British_Library%2C_IO_Islamic_138).jpg?width=1280",
+    "commons": "Battle between Iskandar and Khaqan (folio 205a). 1465, Baghdad (British Library, IO Islamic 138).jpg",
+    "alt": "العقل والذكاء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

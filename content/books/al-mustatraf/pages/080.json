@@ -12,10 +12,10 @@
     "mood": "دعابة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/080.svg",
-    "alt": "مجلس أمير فيه رجل بدوي يجيب بحضور بديهة والحاضرون مبتسمون.",
-    "status": "placeholder",
-    "prompt": "emir's majlis, bedouin man giving a witty reply, courtiers smiling",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Emir_Saud's_visit_to_Emir_Abdullah_in_Amman._A_Bedouin_cavalcade_with_Emir_Saud_%26_Abdullah_approaching_reception_tent_LOC_matpc.04107.jpg?width=1280",
+    "commons": "Emir Saud's visit to Emir Abdullah in Amman. A Bedouin cavalcade with Emir Saud & Abdullah approaching reception tent LOC matpc.04107.jpg",
+    "alt": "الأجوبة المسكتة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

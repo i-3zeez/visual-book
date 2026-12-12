@@ -12,10 +12,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/al-tibb-al-ruhani/images/035.svg",
-    "alt": "سلّم طويل إلى قصر عالٍ، وعليه رجال يتدافعون.",
-    "status": "placeholder",
-    "prompt": "A long staircase up to a high palace, men jostling on it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_main_staircase_at_the_Royal_Palace_of_Brussels.jpg?width=1280",
+    "commons": "The main staircase at the Royal Palace of Brussels.jpg",
+    "alt": "الرتب والمنازل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/al-tibb-al-ruhani/images/025.svg",
-    "alt": "شاب حزين في حديقة يحدّق في وردة ذابلة.",
-    "status": "placeholder",
-    "prompt": "A melancholic young man in a garden gazing at a wilting rose",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_thinking_on_Recife.jpg?width=1280",
+    "commons": "Man thinking on Recife.jpg",
+    "alt": "الفصل الحادي عشر في دفع الفضل الضار من الفكر والهم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

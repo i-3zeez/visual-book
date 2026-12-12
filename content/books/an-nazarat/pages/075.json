@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/075.svg",
-    "alt": "عامل بسيط يعمل بإتقان في ورشة قاهرية قديمة.",
-    "status": "placeholder",
-    "prompt": "A humble craftsman working diligently in an old Cairo workshop",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Veronese_-_Honour_-_WGA24947.jpg?width=1280",
+    "commons": "Paolo Veronese - Honour - WGA24947.jpg",
+    "alt": "الشرف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

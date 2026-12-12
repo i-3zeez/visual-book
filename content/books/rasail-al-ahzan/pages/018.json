@@ -12,10 +12,10 @@
     "mood": "ذكرى"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/018.svg",
-    "alt": "شجرة تين خضراء في قرية لبنانية وفراشة ملوّنة.",
-    "status": "placeholder",
-    "prompt": "A green fig tree in a Lebanese village, a colourful butterfly",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Henshaw_family_on_Fig_Tree_bridge.jpg?width=1280",
+    "commons": "Henshaw family on Fig Tree bridge.jpg",
+    "alt": "شجرة التين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

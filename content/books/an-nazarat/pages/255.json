@@ -12,10 +12,10 @@
     "mood": "حِكَم"
   },
   "image": {
-    "src": "/books/an-nazarat/images/255.svg",
-    "alt": "قصاصات من الحِكَم القصيرة متناثرة على المكتب.",
-    "status": "placeholder",
-    "prompt": "Scraps of short aphorisms scattered on a desk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tashelhit_manuscript_II_in_Arabic_script_page_14.jpg?width=1280",
+    "commons": "Tashelhit manuscript II in Arabic script page 14.jpg",
+    "alt": "الكلمات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

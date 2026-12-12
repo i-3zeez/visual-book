@@ -15,10 +15,10 @@
     "mood": "بهاء، حركة، رحيل"
   },
   "image": {
-    "src": "/books/muallaqat-zuhayr/images/02.svg",
-    "alt": "يسأل الشاعر خليله: هل ترى من ظعائن؟ قافلة نساء على الإبل فوق العلياء، هوادجهن مجلّلة بأنماط كريمة وكِلل حمراء الحواشي كلون الدم، يعبرن السوبان مع الفجر ويقصدن وادي الرسّ قصد اليد للفم، وفتات الصوف الأحمر يتساقط في كل منزل كحبّ الفنا، حتى يردن ماءً أزرق الجمام فيضعن عصيّ المقيم.",
-    "status": "placeholder",
-    "prompt": "Dawn caravan of camels carrying curtained howdahs draped in rich patterned textiles with deep red borders, moving along a high ridge and down into a valley toward a blue spring; tufts of red wool fall on the sand like scattered red berries; two men watch from a rise in the foreground, one pointing; elegant, ceremonial, wide panorama",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Berthe_Worms_-_Bedouin_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Berthe Worms - Bedouin - Google Art Project.jpg",
+    "alt": "الظعائن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -679,5 +679,7 @@
       ]
     ]
   },
-  "moods": ["tenderness"]
+  "moods": [
+    "tenderness"
+  ]
 }

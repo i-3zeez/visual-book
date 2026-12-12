@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/206.svg",
-    "alt": "فرسان عرب على خيولهم في سهل واسع وراياتهم تخفق.",
-    "status": "placeholder",
-    "prompt": "Arab knights on horseback on a wide plain, banners fluttering, dust",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Folio_190._Timur's_forces_attacking_the_White_Fortress_near_Shiraz_in_1393._Zafarnama%2C_1533_(British_Library%2C_I.O._Islamic_137).jpg?width=1280",
+    "commons": "Folio 190. Timur's forces attacking the White Fortress near Shiraz in 1393. Zafarnama, 1533 (British Library, I.O. Islamic 137).jpg",
+    "alt": "أخبار الشجعان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

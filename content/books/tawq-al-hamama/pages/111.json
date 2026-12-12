@@ -14,10 +14,10 @@
     "mood": "تحذير"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/111.svg",
-    "alt": "مدينة أندلسية ليلاً وأبواب موصدة، وحكايات تُروى عن عواقب الهوى.",
-    "status": "placeholder",
-    "prompt": "An Andalusian city at night with closed doors and a single lit window, sober mood",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ventana_mud%C3%A9jar_palacio_pedro_IV_de_la_Aljafer%C3%ADa.jpg?width=1280",
+    "commons": "Ventana mudéjar palacio pedro IV de la Aljafería.jpg",
+    "alt": "قصص العبرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

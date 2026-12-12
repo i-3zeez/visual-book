@@ -15,10 +15,10 @@
     "mood": "جمال، صفاء"
   },
   "image": {
-    "src": "/books/muallaqat-antara/images/03.svg",
-    "alt": "يصف ثغرها وطيب ريحها كروضة لم تُرعَ، جادت عليها السحائب، والذباب يغرّد فيها كالشارب المترنّم، وهو يبيت على ظهر فرسه.",
-    "status": "placeholder",
-    "prompt": "An untouched meadow after rain, glistening wildflowers, a gentle cloud overhead, bees humming over blossoms, a knight resting on his saddle at the meadow's edge",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/West_Desert_Wildflower_Bloom_(27407018704).jpg?width=1280",
+    "commons": "West Desert Wildflower Bloom (27407018704).jpg",
+    "alt": "الروضة الأنف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

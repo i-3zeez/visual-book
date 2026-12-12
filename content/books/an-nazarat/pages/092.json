@@ -12,10 +12,10 @@
     "mood": "إحسان"
   },
   "image": {
-    "src": "/books/an-nazarat/images/092.svg",
-    "alt": "محسن يضع الصدقة في يد فقير مستحقّ في زقاق قديم.",
-    "status": "placeholder",
-    "prompt": "A benefactor quietly giving alms to a poor man in an old alley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charity_MET_SF_69.283.jpg?width=1280",
+    "commons": "Charity MET SF 69.283.jpg",
+    "alt": "في سبيل الإحسان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

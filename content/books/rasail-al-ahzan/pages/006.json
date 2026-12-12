@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/006.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cholla_Cactus_Garden_at_Sunset_(50010867961).jpg?width=1280",
+    "commons": "Cholla Cactus Garden at Sunset (50010867961).jpg",
+    "alt": "الذكرى",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

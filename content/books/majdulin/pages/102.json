@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/102.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Linden_Tree_Replacement_-_moving_trees_(16875871135).jpg?width=1280",
+    "commons": "Linden Tree Replacement - moving trees (16875871135).jpg",
+    "alt": "من سوزان إلى ماجدولين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

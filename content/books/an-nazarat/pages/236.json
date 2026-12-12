@@ -12,10 +12,10 @@
     "mood": "موقف"
   },
   "image": {
-    "src": "/books/an-nazarat/images/236.svg",
-    "alt": "ميدان قاهري يعتزم المصريون نصب تمثال فيه.",
-    "status": "placeholder",
-    "prompt": "A Cairo square where a statue is about to be erected",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Nezib%2C_Ibrahim_Pasha.jpg?width=1280",
+    "commons": "Battle of Nezib, Ibrahim Pasha.jpg",
+    "alt": "التماثيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

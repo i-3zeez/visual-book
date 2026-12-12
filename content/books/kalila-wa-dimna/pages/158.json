@@ -12,10 +12,10 @@
     "mood": "عجلة وندم"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/158.svg",
-    "alt": "حمامتان وعشّ ملآن بالحنطة والشعير، والحبّ يجفّ فينقص.",
-    "status": "placeholder",
-    "prompt": "Two doves beside a nest filled with wheat and barley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Ceruti_-_Still_life_with_a_turkey%2C_two_doves_and_a_lemon_together_with_some_onions_and_garlic.jpg?width=1280",
+    "commons": "Giacomo Ceruti - Still life with a turkey, two doves and a lemon together with some onions and garlic.jpg",
+    "alt": "الحمامتان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

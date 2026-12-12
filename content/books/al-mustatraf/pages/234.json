@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/234.svg",
-    "alt": "جبال وأنهار وبلاد بعيدة كما يتخيّلها جغرافيّو العصور الوسطى.",
-    "status": "placeholder",
-    "prompt": "fantastical medieval geography, mountains rivers and distant cities, map-like",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_the_ancient_buildings_belonging_to_Harvard_College%2C_Cambridge%2C_Mass_(NYPL_b12349145-422857).jpg?width=1280",
+    "commons": "View of the ancient buildings belonging to Harvard College, Cambridge, Mass (NYPL b12349145-422857).jpg",
+    "alt": "عجائب الأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

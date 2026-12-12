@@ -12,10 +12,10 @@
     "mood": "موقف"
   },
   "image": {
-    "src": "/books/an-nazarat/images/235.svg",
-    "alt": "ميدان قاهري يعتزم المصريون نصب تمثال فيه.",
-    "status": "placeholder",
-    "prompt": "A Cairo square where a statue is about to be erected",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Edward_Dixon_HMS_Majestic_Battle_of_the_Nile_(cropped).jpg?width=1280",
+    "commons": "Charles Edward Dixon HMS Majestic Battle of the Nile (cropped).jpg",
+    "alt": "التماثيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

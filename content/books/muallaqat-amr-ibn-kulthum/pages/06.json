@@ -15,10 +15,10 @@
     "mood": "إباء"
   },
   "image": {
-    "src": "/books/muallaqat-amr-ibn-kulthum/images/06.svg",
-    "alt": "البيت الأشهر في الإباء: ألا لا يجهلن أحد علينا. ثم يسأل الملك: بأيّ مشيئة تطيع بنا الوشاة؟ إن قناتنا أعيت من قبلك أن تلين.",
-    "status": "placeholder",
-    "prompt": "A tall unbending spear planted before a royal tent, its shaft refusing to bend in the craftsman's clamp, the king's guards watching; symbolic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedouin_Tent_MET_216881.jpg?width=1280",
+    "commons": "Bedouin Tent MET 216881.jpg",
+    "alt": "ألا لا يجهلن أحد علينا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

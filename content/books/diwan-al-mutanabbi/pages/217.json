@@ -14,10 +14,10 @@
     "mood": "حرية"
   },
   "image": {
-    "src": "/books/diwan-al-mutanabbi/images/217.svg",
-    "alt": "ركب الشاعر يقطع الصحراء من مصر إلى الكوفة.",
-    "status": "placeholder",
-    "prompt": "Caravan crossing the desert from Egypt to Kufa, moonlight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_(RT)_in_blue_at_night_-_Mizner_Park%2C_Boca_Raton.jpg?width=1280",
+    "commons": "Dodge Grand Caravan (RT) in blue at night - Mizner Park, Boca Raton.jpg",
+    "alt": "الرحيل إلى العراق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/225.svg",
-    "alt": "قافلة تغادر عند الفجر، ومودّع يلوّح من بعيد.",
-    "status": "placeholder",
-    "prompt": "caravan departing at dawn, a figure waving farewell, long shadows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Cayley_Robinson_(1862-1927)_-_The_Farewell_-_LEAMG_%2C_A431.1954_-_Royal_Pump_Rooms.jpg?width=1280",
+    "commons": "Frederick Cayley Robinson (1862-1927) - The Farewell - LEAMG , A431.1954 - Royal Pump Rooms.jpg",
+    "alt": "الأسفار والوداع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["exile"]
+  "moods": [
+    "exile"
+  ]
 }

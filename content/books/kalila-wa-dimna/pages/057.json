@@ -12,10 +12,10 @@
     "mood": "حزم وعجز"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/057.svg",
-    "alt": "ثلاث سمكات في غدير، وصيّادان على الضفّة يتواعدان.",
-    "status": "placeholder",
-    "prompt": "Three fish in a clear pond while two fishermen approach the bank with nets",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Kaneohe_Bay_Fish_Ponds'_by_D._Howard_Hitchcock%2C_c._1925%2C_oil_on_canvas%2C_Hawaii_State_Art_Museum.JPG?width=1280",
+    "commons": "'Kaneohe Bay Fish Ponds' by D. Howard Hitchcock, c. 1925, oil on canvas, Hawaii State Art Museum.JPG",
+    "alt": "السمكات الثلاث",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

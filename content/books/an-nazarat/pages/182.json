@@ -12,10 +12,10 @@
     "mood": "عتاب"
   },
   "image": {
-    "src": "/books/an-nazarat/images/182.svg",
-    "alt": "موظّف متكبّر في بلدة ريفية يتعالى على الناس.",
-    "status": "placeholder",
-    "prompt": "A proud official in a provincial town looking down on people",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Ceruti_-_Old_beggar_and_a_porter_on_a_square.jpg?width=1280",
+    "commons": "Giacomo Ceruti - Old beggar and a porter on a square.jpg",
+    "alt": "الكبرياء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["pride"]
+  "moods": [
+    "pride"
+  ]
 }

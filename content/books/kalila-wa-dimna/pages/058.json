@@ -12,10 +12,10 @@
     "mood": "حزم وعجز"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/058.svg",
-    "alt": "ثلاث سمكات في غدير، وصيّادان على الضفّة يتواعدان.",
-    "status": "placeholder",
-    "prompt": "Three fish in a clear pond while two fishermen approach the bank with nets",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/House_of_Faberg%C3%A9_(Russian%2C_1842-1918)_-_Set_of_Three_Fish_in_Original_Box_-_2009.30_-_Cleveland_Museum_of_Art.jpg?width=1280",
+    "commons": "House of Fabergé (Russian, 1842-1918) - Set of Three Fish in Original Box - 2009.30 - Cleveland Museum of Art.jpg",
+    "alt": "السمكات الثلاث",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wisdom"]
+  "moods": [
+    "wisdom"
+  ]
 }

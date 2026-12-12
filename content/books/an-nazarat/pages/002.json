@@ -12,10 +12,10 @@
     "mood": "اعتراف، صدق"
   },
   "image": {
-    "src": "/books/an-nazarat/images/002.svg",
-    "alt": "المنفلوطي في مكتبته بالقاهرة يحدّث قارئه عن طريقته في الكتابة، وأوراقه متناثرة حوله.",
-    "status": "placeholder",
-    "prompt": "An Egyptian writer of 1910 in a fez at his book-lined study desk, papers scattered, warm lamplight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grigorij_Ivanovich_Kapustin_-_Moonlit_Night_Over_a_Coastal_Landscape.jpg?width=1280",
+    "commons": "Grigorij Ivanovich Kapustin - Moonlit Night Over a Coastal Landscape.jpg",
+    "alt": "كيف أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

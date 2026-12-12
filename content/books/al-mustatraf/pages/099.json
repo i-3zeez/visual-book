@@ -12,10 +12,10 @@
     "mood": "أُنس"
   },
   "image": {
-    "src": "/books/al-mustatraf/images/099.svg",
-    "alt": "صديقان يتسامران في قاعة بيت بمشربيّة ومخادّ وأباريق.",
-    "status": "placeholder",
-    "prompt": "two friends conversing in a qa'a with mashrabiya screens, cushions and ewers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pier_Francesco_Mola_-_Oriental_Warrior_-_WGA16087.jpg?width=1280",
+    "commons": "Pier Francesco Mola - Oriental Warrior - WGA16087.jpg",
+    "alt": "الصحبة والمودة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

@@ -15,10 +15,10 @@
     "mood": "مطر، دهشة"
   },
   "image": {
-    "src": "/books/muallaqat-asha/images/06.svg",
-    "alt": "بات يرقب عارضاً كأن البرق في حافاته شعل، يقول للصحب: شيموا! فيسقي الأودية واحداً بعد واحد حتى يحمل الماء روض القطا.",
-    "status": "placeholder",
-    "prompt": "A massive rain cloud at night lit by lightning like torches along its edges, valleys filling with streams one after another, watchers on a hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lightning_Storm_over_T%C3%BCrkiye_(153092).jpg?width=1280",
+    "commons": "Lightning Storm over Türkiye (153092).jpg",
+    "alt": "العارض والسيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "إحسان"
   },
   "image": {
-    "src": "/books/an-nazarat/images/093.svg",
-    "alt": "محسن يضع الصدقة في يد فقير مستحقّ في زقاق قديم.",
-    "status": "placeholder",
-    "prompt": "A benefactor quietly giving alms to a poor man in an old alley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_beggar_on_crutches_asking_for_alms_PK-1916-P-1.jpg?width=1280",
+    "commons": "A beggar on crutches asking for alms PK-1916-P-1.jpg",
+    "alt": "في سبيل الإحسان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["generosity"]
+  "moods": [
+    "generosity"
+  ]
 }

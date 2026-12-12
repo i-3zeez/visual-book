@@ -15,10 +15,10 @@
     "mood": "مأساة، ندم"
   },
   "image": {
-    "src": "/books/kalila-wa-dimna/images/072.svg",
-    "alt": "الأسد يثب على الثور شتربة عند الغروب، وكليلة ودمنة يرقبان من بعيد.",
-    "status": "placeholder",
-    "prompt": "A lion leaping at a bull at sunset in a grassy clearing, two jackals watching from afar",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_attacking_a_Bull_Mohammad_Nemat_Zadeh.jpg?width=1280",
+    "commons": "Lion attacking a Bull Mohammad Nemat Zadeh.jpg",
+    "alt": "مصرع الثور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -14,10 +14,10 @@
     "mood": "خيانة"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/069.svg",
-    "alt": "سحب سود تطفئ قنديلاً على سطح دار، رمزاً للغدر.",
-    "status": "placeholder",
-    "prompt": "Dark storm clouds over an Andalusian rooftop, a lamp blown out by wind, symbolic of betrayal",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Konstantinovich_Aivazovsky_-_Gathering_Storm%2C_1899.jpg?width=1280",
+    "commons": "Ivan Konstantinovich Aivazovsky - Gathering Storm, 1899.jpg",
+    "alt": "الغدر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

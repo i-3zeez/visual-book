@@ -14,10 +14,10 @@
     "mood": "تفكّر"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/033.svg",
-    "alt": "حيّ على صخرة عند الساحل يتأمّل الحجر والماء والنبات والحيوان من حوله.",
-    "status": "placeholder",
-    "prompt": "A solitary young man on a coastal rock contemplating stones, water, plants and birds",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Rockbound_Coast%2C_Ogunquit'_by_Edward_Potthast.jpg?width=1280",
+    "commons": "'Rockbound Coast, Ogunquit' by Edward Potthast.jpg",
+    "alt": "تأمّل الأجسام",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

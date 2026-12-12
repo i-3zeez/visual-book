@@ -14,10 +14,10 @@
     "mood": "تشبّه"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/062.svg",
-    "alt": "حيّ يطوف بساحل الجزيرة ويدور على نفسه متشبّهاً بحركة الأفلاك.",
-    "status": "placeholder",
-    "prompt": "A solitary figure walking along the curved shore of an island at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_walk_on_the_beach_(52635332126).jpg?width=1280",
+    "commons": "Sunset walk on the beach (52635332126).jpg",
+    "alt": "الطواف بالساحل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

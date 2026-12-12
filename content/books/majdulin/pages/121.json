@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/121.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tragedy_at_Sea_by_George_Inness.jpg?width=1280",
+    "commons": "Tragedy at Sea by George Inness.jpg",
+    "alt": "الكارثة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

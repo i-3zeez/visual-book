@@ -12,10 +12,10 @@
     "mood": "بحث، خيبة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/034.svg",
-    "alt": "فتى يجوب شوارع القاهرة القديمة بحثاً عن الفضيلة فلا يجدها إلا في الكتب.",
-    "status": "placeholder",
-    "prompt": "A young man wandering old Cairo streets at dusk searching, carrying a book",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustration_for_%22L'oiseau_de_Fue%22_-Tsarevich_Ivan_with_Tsarevna_Elena_the_Fair_on_the_Grey_Wolf-_MET_DP804782.jpg?width=1280",
+    "commons": "Illustration for \"L'oiseau de Fue\" -Tsarevich Ivan with Tsarevna Elena the Fair on the Grey Wolf- MET DP804782.jpg",
+    "alt": "أين الفضيلة؟",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["perplexity"]
+  "moods": [
+    "perplexity"
+  ]
 }

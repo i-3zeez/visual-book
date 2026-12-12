@@ -12,10 +12,10 @@
     "mood": "بطولة"
   },
   "image": {
-    "src": "/books/al-sid-mutran/images/021.svg",
-    "alt": "سفن تقترب من شاطئ في ضوء القمر، وفرسان يكمنون على الصخور.",
-    "status": "placeholder",
-    "prompt": "Ships approaching a moonlit shore, knights waiting among the rocks",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_%22Roscommon%22_moored_at_Port_Alma.jpg?width=1280",
+    "commons": "Ship \"Roscommon\" moored at Port Alma.jpg",
+    "alt": "ليلة الميناء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

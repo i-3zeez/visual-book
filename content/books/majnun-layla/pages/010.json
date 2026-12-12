@@ -12,10 +12,10 @@
     "mood": "شوق"
   },
   "image": {
-    "src": "/books/majnun-layla/images/010.svg",
-    "alt": "قافلة تمرّ بين نجد ويثرب، وشابّ نحيل يحدّق في الأفق.",
-    "status": "placeholder",
-    "prompt": "A caravan crossing between Najd and Yathrib, a thin young man gazing at the horizon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9r%C3%B4me_-_An_Arab_Caravan_outside_a_Fortified_Town%2C_Egypt.jpg?width=1280",
+    "commons": "Gérôme - An Arab Caravan outside a Fortified Town, Egypt.jpg",
+    "alt": "طريق القوافل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/107.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Woman_at_the_Window-_Initial_Conception_for_the_painting%2C_%22Sunday%22_MET_MM2354.jpg?width=1280",
+    "commons": "Woman at the Window- Initial Conception for the painting, \"Sunday\" MET MM2354.jpg",
+    "alt": "من ماجدولين إلى سوزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

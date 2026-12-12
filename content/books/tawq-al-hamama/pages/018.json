@@ -14,10 +14,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/tawq-al-hamama/images/018.svg",
-    "alt": "نظرة عابرة من خلف مشربية في سوق قرطبة تقع في قلب فتى فلا تبرحه.",
-    "status": "placeholder",
-    "prompt": "A fleeting glance through a wooden lattice window above a Cordoba market street, a young man stopping still, veiled silhouette behind the lattice",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_lattice_window_in_Dunedin_Chinese_Garden.jpg?width=1280",
+    "commons": "Chinese lattice window in Dunedin Chinese Garden.jpg",
+    "alt": "نظرة واحدة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["love"]
+  "moods": [
+    "love"
+  ]
 }

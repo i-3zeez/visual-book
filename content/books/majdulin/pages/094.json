@@ -12,10 +12,10 @@
     "mood": "اضطراب"
   },
   "image": {
-    "src": "/books/majdulin/images/094.svg",
-    "alt": "رجل يهيم في ليل عاصف.",
-    "status": "placeholder",
-    "prompt": "A man wandering in a stormy night",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Calm_Lake_Matheson_with_mist_at_sunrise.jpg?width=1280",
+    "commons": "Calm Lake Matheson with mist at sunrise.jpg",
+    "alt": "الهدوء",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

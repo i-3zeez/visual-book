@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/an-nazarat/images/072.svg",
-    "alt": "غرفة مظلمة يخلو فيها صديق الكاتب بأحزانه.",
-    "status": "placeholder",
-    "prompt": "A darkened room where a man sits alone with his grief",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Terracotta_head_of_a_veiled_woman_MET_DP100597.jpg?width=1280",
+    "commons": "Terracotta head of a veiled woman MET DP100597.jpg",
+    "alt": "غرفة الأحزان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

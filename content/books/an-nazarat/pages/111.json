@@ -12,10 +12,10 @@
     "mood": "همّة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/111.svg",
-    "alt": "شاب يتسلّق جبلاً نحو قمّة مضيئة.",
-    "status": "placeholder",
-    "prompt": "A young man climbing a mountain toward a luminous summit",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fliegender_Genius_1_Ludwigshafen.jpg?width=1280",
+    "commons": "Fliegender Genius 1 Ludwigshafen.jpg",
+    "alt": "النبوغ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

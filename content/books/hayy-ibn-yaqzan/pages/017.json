@@ -14,10 +14,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/hayy-ibn-yaqzan/images/017.svg",
-    "alt": "نار تشتعل في أجمة قصب من احتكاك الأغصان، وحيّ يقترب منها مبهوراً بضوئها ودفئها.",
-    "status": "placeholder",
-    "prompt": "A wild boy approaching a fire flaring in a reed thicket at night, awe and wonder, warm light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Reed_Prescribed_Fire_2019_(48039211533).jpg?width=1280",
+    "commons": "Reed Prescribed Fire 2019 (48039211533).jpg",
+    "alt": "اكتشاف النار",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

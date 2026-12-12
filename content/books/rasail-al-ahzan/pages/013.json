@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/rasail-al-ahzan/images/013.svg",
-    "alt": "مقعد حجري في حديقة خالية عند الغروب.",
-    "status": "placeholder",
-    "prompt": "A stone bench in an empty garden at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Stevens_-_Pleasant_Letter_-_WGA21789.jpg?width=1280",
+    "commons": "Alfred Stevens - Pleasant Letter - WGA21789.jpg",
+    "alt": "الرسالة الثانية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

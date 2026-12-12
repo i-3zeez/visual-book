@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/an-nazarat/images/196.svg",
-    "alt": "مجاهدون في صحراء برقة يتأهّبون للدفاع عن الثغور.",
-    "status": "placeholder",
-    "prompt": "Defenders in the Libyan desert preparing to resist invaders, 1911",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tripoli%2C_group_of_Arabs_imprisoned_after_the_revolt_(Italo-Turkish_war%2C_1911).jpg?width=1280",
+    "commons": "Tripoli, group of Arabs imprisoned after the revolt (Italo-Turkish war, 1911).jpg",
+    "alt": "خطبة الحرب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -34,5 +34,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

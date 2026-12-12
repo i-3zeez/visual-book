@@ -14,10 +14,10 @@
     "mood": "حزن، إدانة"
   },
   "image": {
-    "src": "/books/damaa-wa-ibtisama/images/06.svg",
-    "alt": "قاع بحر أزرق عميق بين المرجان واللؤلؤ، وجثة جندي شاب ساكنة، وحولها بنات البحر بشعور ذهبية طويلة وأثواب من ضوء الماء، تقرأ إحداهن رسالة وُجدت قرب قلبه.",
-    "status": "placeholder",
-    "prompt": "The deep blue sea floor among red coral and scattered pearls, the still body of a young soldier in a torn uniform lying peacefully, around him four sea maidens with very long flowing golden hair veiling their bodies and gowns of rippling light, one of them reading a folded letter found near his heart, shafts of pale light descending from far above, solemn and sorrowful",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorful_underwater_landscape_of_a_coral_reef.jpg?width=1280",
+    "commons": "Colorful underwater landscape of a coral reef.jpg",
+    "alt": "في أعماق البحر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -2505,5 +2505,7 @@
       ]
     ]
   },
-  "moods": ["wonder"]
+  "moods": [
+    "wonder"
+  ]
 }

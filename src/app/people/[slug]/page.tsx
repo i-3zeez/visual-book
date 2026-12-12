@@ -1,3 +1,4 @@
+import { networkHref } from "@/lib/network-eras";
 import type { Metadata } from "next";
 import { digitsFor, isArabPerson, localizeDigits } from "@/lib/digits";
 import { Flag } from "@/components/Flag";
@@ -330,7 +331,7 @@ export default async function PersonPage({ params }: Props) {
                   ))}
                 </ul>
               </div>
-              <p className="pp-more"><Link href={`/network#${p.slug}`} className="btn">الشبكة الثقافية كاملة ←</Link></p>
+              <p className="pp-more"><Link href={networkHref(p)} className="btn">الشبكة الثقافية كاملة ←</Link></p>
             </section>
           )}
 

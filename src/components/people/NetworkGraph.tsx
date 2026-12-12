@@ -27,13 +27,15 @@ const clampVB = (v: VB): VB => {
   const m = w * 0.35;
   return { w, x: Math.min(1000 - w + m, Math.max(-m, v.x)), y: Math.min(1000 - w + m, Math.max(-m, v.y)) };
 };
+/** علَم من عصر آخر تربطه علاقة بأحد أعلام هذا العصر (يظهر في اللوحة فقط) */
+export interface OutNode { id: string; name: string; country?: string; role?: string; era: number }
 export interface NetEdge { from: string; to: string; type: RelationType; note: string; source: { name: string; url?: string } }
 
 /**
  * شبكة العلاقات الثقافية كاملة: التمرير على اسم يضيء علاقاته، والضغط يفتح لوحة
  * بعلاقاته موثّقة بمصادرها، ومنها إلى سيرته.
  */
-export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges: NetEdge[]; fields: PersonField[] }) {
+export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: { nodes: NetNode[]; edges: NetEdge[]; fields: PersonField[]; outside?: OutNode[]; eras?: { title: string; href: string }[] }) {
   const [hover, setHover] = useState<string | null>(null);
   const [sel, setSel] = useState<string | null>(null);
   const [field, setField] = useState<PersonField | "all">("all");
@@ -46,6 +48,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
   const anim = useRef(0);
   const dragged = useRef(false);
   const byId = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
+  const outById = useMemo(() => new Map(outside.map((n) => [n.id, n])), [outside]);
   const byName = useMemo(() => new Map(nodes.map((n) => [n.name, n.id])), [nodes]);
 
   // عرض اللوحة الفعلي: يحدّد حجم الأسماء والدوائر على الشاشة
@@ -172,7 +175,7 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
       <div className="pp-chips" role="group" aria-label="المجال">
         <button type="button" className="pp-chip" aria-pressed={field === "all"} onClick={() => setField("all")}>الكل</button>
         {fields.map((f) => (
-          <button key={f} type="button" className="pp-chip" data-field={f} aria-pressed={field === f} onClick={() => setField(f)}>{FIELD_LABELS[f]}</button>
+          <button key={f} type="button" className="pp-chip" data-field={f} aria-pressed={field === f} onClick={() => setField(f)}><span className="nw-dot" aria-hidden />{FIELD_LABELS[f]}</button>
         ))}
       </div>
       <div className="nw-tools">
@@ -258,12 +261,20 @@ export function NetworkGraph({ nodes, edges, fields }: { nodes: NetNode[]; edges
               <ul className="nw-rel-list">
                 {selEdges.map((e, i) => {
                   const out = e.from === sel;
-                  const other = byId.get(out ? e.to : e.from)!;
+                  const oid = out ? e.to : e.from;
+                  const other = byId.get(oid);
+                  const far = other ? null : outById.get(oid);
+                  if (!other && !far) return null;
+                  const role = other ? other.roles[0] : far!.role;
                   return (
                     <li key={i}>
                       <span className="pp-rel-label" data-type={e.type}>{relationLabel(e.type, out, selNode.female)}</span>{" "}
-                      <button type="button" className="nw-link" onClick={() => select(other.id)}>{other.name}</button><Flag code={other.country} />
-                      {other.roles[0] && <span className="nw-role">{other.roles[0]}</span>}
+                      {other
+                        ? <button type="button" className="nw-link" onClick={() => select(other.id)}>{other.name}</button>
+                        : <Link href={`${eras[far!.era]?.href ?? "/network"}#${far!.id}`} className="nw-link">{far!.name}</Link>}
+                      <Flag code={(other ?? far)!.country} />
+                      {role && <span className="nw-role">{role}</span>}
+                      {far && eras[far.era] && <span className="nw-far">من شبكة {eras[far.era].title}</span>}
                       <p>{e.note}</p>
                       <small>المصدر: {e.source.url ? <a href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.name}</a> : e.source.name}</small>
                     </li>

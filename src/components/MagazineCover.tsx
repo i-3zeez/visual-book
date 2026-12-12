@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { issueHref, magImageUrl, type Issue } from "@/lib/magazine";
 import { arabicNumber } from "@/lib/text";
-import { MagAutoOpen } from "@/components/MagAutoOpen";
 import "@/app/art.css";
 import "@/app/magazine.css";
 
@@ -42,7 +41,7 @@ export function MagazineCover({ issue, size = "large", link = true, eager }: {
   );
   const cls = `mag-cover mag-cover-${size}`;
   const pic = magImageUrl(issue.cover, 420);
-  // الغلاف الرابط مجلّةٌ تنفتح على صفحتين عند المرور (وعلى الجوال حين تظهر في الشاشة):
+  // الغلاف الرابط مجلّةٌ تنفتح على صفحتين عند المرور (وعلى الجوال: لمسة تفتحها وأخرى تطويها، TouchFx):
   // الغلاف ينقلب على كعبه الأيمن (كالمجلّة العربية) فيصير باطنه الصفحة اليمنى، ثم تتقلّب الأوراق
   // واحدة بعد الأخرى من اليسار إلى اليمين. والمشهد كله يصغر ويتوسّط مكان الغلاف حتى يتّسع للصفحتين.
   const page = (i: number, side: "front" | "back") => (
@@ -55,7 +54,7 @@ export function MagazineCover({ issue, size = "large", link = true, eager }: {
     </span>
   );
   return link ? (
-    <Link href={issueHref(issue.slug)} className={`mag-book mag-book-${size}`} aria-label={`العدد ${issue.number}: ${issue.title}`}>
+    <Link href={issueHref(issue.slug)} className={`mag-book mag-book-${size}`} data-touch-fx="hold" aria-label={`العدد ${issue.number}: ${issue.title}`}>
       <span className="mag-spread" style={{ "--pic": `url("${pic}")` } as React.CSSProperties}>
         {/* الصفحة الأخيرة الثابتة على اليسار بعد أن تتقلّب الأوراق كلها */}
         <span className="mag-leaf mag-leaf-base" aria-hidden style={{ "--i": FLIPS } as React.CSSProperties}>{page(FLIPS, "front")}</span>
@@ -76,7 +75,6 @@ export function MagazineCover({ issue, size = "large", link = true, eager }: {
           </span>
         </span>
       </span>
-      <MagAutoOpen />
     </Link>
   ) : (
     <div className={cls}>{inner}</div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { getSupabase, saveMe, SUPABASE_URL } from "./auth";
-import { getProgress, writeProgress } from "./preferences";
+import { getProgress, writeProgress, type MarkColor } from "./preferences";
 
 /** بيانات العضو في Supabase: الملف الشخصي والمفضّلة وموضع القراءة. كل جدول محميّ بحيث لا يرى العضو إلا صفوفه. */
 
@@ -78,34 +78,80 @@ export async function setFavorite(slug: string, on: boolean, kind = "book") {
 }
 
 // ——— موضع القراءة: الأحدث يغلب، في الاتجاهين ———
-interface ReadingRow { book: string; page_id: string; seconds: number; updated_at: string }
+interface ReadingRow { book: string; page_id: string; seconds: number; updated_at: string; color?: MarkColor | null }
+
+/** يرفع صفوف القراءة؛ وإن لم يُضَف عمود اللون في القاعدة بعدُ يرفعها بدونه */
+async function upsertReading(rows: Record<string, unknown>[]) {
+  const { sb } = await uid();
+  const { error } = await sb.from("reading").upsert(rows);
+  if (error && /color/.test(error.message)) {
+    await sb.from("reading").upsert(rows.map(({ color: _c, ...r }) => r)); // eslint-disable-line @typescript-eslint/no-unused-vars
+  }
+}
 
 export async function pushProgress(slug: string) {
   const p = getProgress(slug);
   if (!p) return;
+  const { id } = await uid();
+  await upsertReading([{
+    user_id: id, book: slug, page_id: p.pageId, seconds: p.time, updated_at: new Date(p.updatedAt).toISOString(), color: p.color ?? null,
+  }]);
+}
+
+/** إزالة الفاصل: يُحذف موضع القراءة من الحساب */
+export async function deleteProgress(slug: string) {
   const { sb, id } = await uid();
-  await sb.from("reading").upsert({
-    user_id: id, book: slug, page_id: p.pageId, seconds: p.time, updated_at: new Date(p.updatedAt).toISOString(),
-  });
+  await sb.from("reading").delete().eq("user_id", id).eq("book", slug);
 }
 
 /** يجلب مواضع القراءة من الحساب ويدمجها مع الجهاز، ويرفع ما كان أحدث على الجهاز. يعيد قائمة الكتب المقروءة. */
 export async function syncReading(localSlugs: string[]): Promise<string[]> {
   const { sb, id } = await uid();
-  const { data } = await sb.from("reading").select("book,page_id,seconds,updated_at").eq("user_id", id);
-  const remote = new Map((data as ReadingRow[] | null ?? []).map((r) => [r.book, r]));
-  const up: object[] = [];
+  const withColor = await sb.from("reading").select("book,page_id,seconds,updated_at,color").eq("user_id", id);
+  const data: ReadingRow[] | null = withColor.error
+    ? ((await sb.from("reading").select("book,page_id,seconds,updated_at").eq("user_id", id)).data as ReadingRow[] | null)
+    : (withColor.data as ReadingRow[] | null);
+  const remote = new Map((data ?? []).map((r) => [r.book, r]));
+  const up: Record<string, unknown>[] = [];
   for (const slug of new Set([...localSlugs, ...remote.keys()])) {
     const local = getProgress(slug);
     const r = remote.get(slug);
     const rTime = r ? Date.parse(r.updated_at) : 0;
-    if (r && (!local || rTime > local.updatedAt)) writeProgress(slug, { pageId: r.page_id, time: r.seconds, updatedAt: rTime });
+    if (r && (!local || rTime > local.updatedAt)) writeProgress(slug, { pageId: r.page_id, time: r.seconds, updatedAt: rTime, color: r.color ?? null });
     else if (local && (!r || local.updatedAt > rTime)) {
-      up.push({ user_id: id, book: slug, page_id: local.pageId, seconds: local.time, updated_at: new Date(local.updatedAt).toISOString() });
+      up.push({ user_id: id, book: slug, page_id: local.pageId, seconds: local.time, updated_at: new Date(local.updatedAt).toISOString(), color: local.color ?? null });
     }
   }
-  if (up.length) await sb.from("reading").upsert(up);
+  if (up.length) await upsertReading(up);
   return [...new Set([...localSlugs, ...remote.keys()])];
+}
+
+// ——— الاقتباسات المظلَّلة ———
+export interface Highlight { id: string; book: string; page_id: string; start_at: number; end_at: number; color: MarkColor; quote: string; created_at?: string }
+
+export async function listHighlights(book?: string, pageId?: string): Promise<Highlight[]> {
+  const { sb, id } = await uid();
+  let q = sb.from("highlights").select("id,book,page_id,start_at,end_at,color,quote,created_at").eq("user_id", id);
+  if (book) q = q.eq("book", book);
+  if (pageId) q = q.eq("page_id", pageId);
+  const { data, error } = await q.order("created_at", { ascending: false }).limit(500);
+  if (error) throw error;
+  return (data ?? []) as Highlight[];
+}
+
+export async function addHighlight(h: Omit<Highlight, "id" | "created_at">): Promise<Highlight> {
+  const { sb, id } = await uid();
+  const { data, error } = await sb.from("highlights").insert({ ...h, quote: h.quote.slice(0, 3000), user_id: id })
+    .select("id,book,page_id,start_at,end_at,color,quote,created_at").single();
+  if (error) throw error;
+  return data as Highlight;
+}
+
+export async function removeHighlights(ids: string[]) {
+  if (!ids.length) return;
+  const { sb, id } = await uid();
+  const { error } = await sb.from("highlights").delete().eq("user_id", id).in("id", ids);
+  if (error) throw error;
 }
 
 /** حذف الحساب: الصورة، ثم مشاركاته في مَرقوم، ثم المُستَخدِم نفسه (وتُحذف جداوله معه) */

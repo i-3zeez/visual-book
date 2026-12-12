@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sappho-poems",
+  "number": 10,
+  "chapter": "الشذرة ٤٧ و١٣٠: الحبّ",
+  "text": "هزّ الحبُّ قلبي\nكما تنقضّ الريح في الجبل على شجر البلّوط.\n\nومن جديد يهزّني الحبُّ الذي يُرخي الأوصال،\nذلك الكائن الحلو المرّ، الذي لا حيلة معه، الزاحف خفيةً.",
+  "scene": {
+    "title": "الحبّ",
+    "description": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "characters": [],
+    "setting": "moon",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/sappho-poems/images/010.svg",
+    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "status": "placeholder",
+    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

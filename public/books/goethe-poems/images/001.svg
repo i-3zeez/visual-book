@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#293251"/><stop offset="1" stop-color="#cea382"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ffe2b0" stop-opacity=".5"/><stop offset="1" stop-color="#ffe2b0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lampglow"><stop offset="0" stop-color="#f2c46b" stop-opacity=".55"/><stop offset="1" stop-color="#f2c46b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="841"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .12 0"/></filter>
+</defs>
+<rect width="1500" height="1000" fill="url(#sky)"/>
+<circle cx="530" cy="313" r="260" fill="url(#glow)"/><circle cx="530" cy="313" r="56" fill="#ffe2b0" opacity=".93"/><path d="M0,1000 L0,620 L170,376 L300,614 L464,368 L600,619 L749,329 L900,609 L1072,233 L1200,543 L1381,279 L1500,598 L1500,1000 Z" fill="#6d594c"/><path d="M0,1000 L0,760 L118,529 L214,718 L346,590 L429,756 L562,610 L643,731 L780,561 L857,746 L999,604 L1071,719 L1208,525 L1286,733 L1372,575 L1500,760 L1500,1000 Z" fill="#4d3f38"/><path d="M0,1000 L0,916.2 L25,914.4 L50,909.9 L75,902.8 L100,893.7 L125,883.4 L150,872.8 L175,862.9 L200,854.9 L225,849.1 L250,846.0 L275,845.4 L300,846.8 L325,849.5 L350,852.7 L375,855.5 L400,857.3 L425,857.8 L450,857.1 L475,855.5 L500,853.8 L525,852.6 L550,853.0 L575,855.3 L600,860.1 L625,867.2 L650,876.2 L675,886.4 L700,896.8 L725,906.2 L750,913.9 L775,919.1 L800,921.5 L825,921.1 L850,918.4 L875,914.0 L900,909.0 L925,904.2 L950,900.2 L975,897.6 L1000,896.4 L1025,896.3 L1050,896.7 L1075,896.9 L1100,896.1 L1125,893.6 L1150,889.1 L1175,882.4 L1200,874.1 L1225,864.7 L1250,855.1 L1275,846.5 L1300,839.6 L1325,835.4 L1350,834.1 L1375,835.7 L1400,839.8 L1425,845.8 L1450,852.6 L1475,859.4 L1500,865.3 L1500,1000 Z" fill="#2b2523"/>
+<rect width="1500" height="1000" filter="url(#grain)"/>
+<rect width="1500" height="1000" fill="url(#vig)"/>
+</svg>

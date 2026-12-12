@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ميدان أولمبيا",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "ميدان سباق قديم بين أشجار الزيتون ونهر ألفيوس.",
+    "prompt": "Ancient Olympia stadium among olive trees by the river Alpheus, golden afternoon light",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إلى أريستومينيس الإيجيني، الفائز في المصارعة",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "ميدان سباق قديم بين أشجار الزيتون ونهر ألفيوس.",
+    "prompt": "Ancient Olympia stadium among olive trees by the river Alpheus, golden afternoon light",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "holderlin-poems",
+  "number": 2,
+  "chapter": "نصف العمر",
+  "text": "بالكمّثرى الصفراء\nوبالورد البرّي مملوءةً\nتتدلّى الأرض في البحيرة،\nأيّتها البجعات الوديعة،\nوأنتنّ منتشياتٌ بالمودّة\nتغمسن رؤوسكنّ\nفي الماء الصافي الرزين.\n\nويلي، من أين آخذ، حين\nيأتي الشتاء، الأزهار، ومن أين\nضوء الشمس\nوظلال الأرض؟\nالجدران قائمة\nخرساء باردة، وفي الريح\nتصطكّ الرايات.",
+  "scene": {
+    "title": "نصف العمر",
+    "description": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "characters": [],
+    "setting": "river",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/holderlin-poems/images/002.svg",
+    "alt": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "status": "placeholder",
+    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

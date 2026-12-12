@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "العصر الذهبي",
+    "kind": "garden",
+    "mood": "صفاء",
+    "description": "بستان خصب بلا أسوار وأنهار صافية تحت شمس ربيع.",
+    "prompt": "An idyllic golden-age landscape with fruit trees, streams and spring sunlight, no buildings",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إيكاروس",
+    "kind": "sea",
+    "mood": "أسى",
+    "description": "جناحان من ريش وشمع فوق بحر إيجة تحت شمس حارقة.",
+    "prompt": "Feathered wings above the Aegean sea under a blazing sun, scattered feathers on the waves",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الكوخ الفقير",
+    "kind": "room",
+    "mood": "دفء",
+    "description": "كوخ ريفيّ صغير بسقف من القشّ ومائدة بسيطة عند الموقد.",
+    "prompt": "A tiny thatched country cottage interior with a simple table by the hearth, warm firelight",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

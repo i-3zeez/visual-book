@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petrarch-canzoniere",
+  "number": 5,
+  "chapter": "السوناتة ١٣٤: لا أجد سلاماً",
+  "text": "لا أجد سلاماً، ولا سلاح لي للحرب؛\nأخاف وأرجو، وأحترق وأنا جليد؛\nأطير فوق السماء، وأرقد على الأرض؛\nلا أقبض على شيء، وأعانق الدنيا كلّها.\n\nمن يحبسني في سجنه لا يفتح لي ولا يغلق،\nولا يمسكني له ولا يحلّ القيد؛\nوالحبّ لا يقتلني ولا يفكّ عنّي الأغلال،\nولا يريدني حيّاً، ولا يخرجني من ورطتي.\n\nأرى بلا عينين، وليس لي لسان وأصرخ؛\nأشتهي الهلاك وأطلب النجدة؛\nوأكره نفسي وأحبّ غيري.\n\nأتغذّى بالألم، وأضحك باكياً؛\nوالموت والحياة سواء في كراهتي:\nفي هذه الحال أنا، يا سيّدتي، من أجلك.",
+  "scene": {
+    "title": "لا أجد سلاماً",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "characters": [],
+    "setting": "river",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/petrarch-canzoniere/images/005.svg",
+    "alt": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "status": "placeholder",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

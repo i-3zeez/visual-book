@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petrarch-canzoniere",
+  "number": 6,
+  "chapter": "السوناتة ٣١٠: يعود النسيم",
+  "text": "يعود نسيم الغرب فيعيد الطقس الجميل،\nوالأزهارَ والعشب، أسرته الحلوة،\nوزقزقةَ السنونو، ونواحَ العندليب،\nوالربيعَ الأبيض القرمزي.\n\nتضحك المروج، وتصفو السماء،\nوتبتهج الأفلاك بما ترى،\nويمتلئ الهواء والماء والأرض بالحبّ،\nوكلّ حيوان يعود إلى الحبّ من جديد.\n\nأمّا أنا، واحسرتاه، فتعود إليّ أثقلُ\nالزفرات، تنتزعها من عمق قلبي\nتلك التي حملت معها إلى السماء مفاتيحه؛\n\nفغناءُ العصافير، وإزهارُ السفوح،\nوأفعالُ الحسناوات العفيفات اللطيفة،\nكلّها صحراء، ووحوش ضارية متوحّشة.",
+  "scene": {
+    "title": "يعود النسيم",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "characters": [],
+    "setting": "river",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/petrarch-canzoniere/images/006.svg",
+    "alt": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "status": "placeholder",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

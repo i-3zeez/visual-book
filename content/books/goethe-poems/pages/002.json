@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "goethe-poems",
+  "number": 2,
+  "chapter": "أغنية الجوّال الليلية (٢)",
+  "text": "فوق القمم كلّها\nسكون،\nوفي ذرى الأشجار كلّها\nلا تكاد تحسّ\nنفَساً؛\nوالطيور الصغيرة صامتة في الغابة.\nانتظر فحسب، عمّا قليل\nتستريح أنت أيضاً.",
+  "scene": {
+    "title": "أغنية الجوّال الليلية (٢)",
+    "description": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": "سكون"
+  },
+  "image": {
+    "src": "/books/goethe-poems/images/002.svg",
+    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
+    "status": "placeholder",
+    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

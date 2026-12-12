@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "blake-songs",
+  "title": "من «أغاني البراءة والتجربة»",
+  "subtitle": "أربع قصائد",
+  "author": "وليم بليك",
+  "authorDates": "1757–1827م",
+  "language": "ar",
+  "era": "لندن، 1789–1794",
+  "year": 1794,
+  "category": "شعر غنائي",
+  "description": "«أيّها النمر المتوهّج في غابات الليل»: أربع قصائد من ديوان بليك الذي رسمه ونقشه بيده، بين عين الطفل البريئة وعين من عرف قسوة المدينة. بترجمة خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "جمع بليك «أغاني البراءة» (1789) و«أغاني التجربة» (1794) في ديوان واحد، يقابل فيه القصيدة بضدّها، فصار من أعمدة الرومانسية الإنجليزية.",
+    "اخترنا منه مقدّمة «البراءة»، وقصيدة «النمر» أشهر قصائد الإنجليزية، و«المدرة والحصاة» في معنيين للحبّ، و«لندن» في بؤس المدينة."
+  ],
+  "cover": {
+    "src": "/books/blake-songs/cover.svg",
+    "alt": "غلاف من «أغاني البراءة والتجربة»",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2a0a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إنجليزي",
+    "بليك",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Songs of Innocence and Songs of Experience، النص الإنجليزي (مشروع غوتنبرغ رقم 1934) كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Songs-of-Innocence-and-Songs-of-Experience_1934/blob/master/1934.txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (بليك ت 1827)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد الأربع. وخفّفنا في «لندن»: «كلّ كنيسة تسودّ» صارت «كلّ جدار يسودّ»، و«لعنة البغيّ الشابّة» صارت «لعنة الفتاة البائسة الضائعة». وفي «النمر» نقلنا أسئلة الشاعر عن خلق النمر بمعناها، فجعلنا «أيّ يد رهيبة وأيّ قدم رهيبة» «أيّ قدرة رهيبة صاغت يديك وقدميك المرهوبتين»، و«أتبسّم حين رأى صنعه؟» «أكان راضياً عن صنعه حين رآه؟».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/blake-songs/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1827,
+    "authorDeathNote": "12 أغسطس 1827، لندن",
+    "firstPublicationYear": 1794,
+    "firstPublicationNote": "لندن، طبعة بليك المنقوشة بيده، 1789 و1794",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع GITenberg على GitHub (نسخة مشروع غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (بليك ت 1827)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "GITenberg: Songs-of-Innocence-and-Songs-of-Experience_1934",
+        "url": "https://github.com/GITenberg/Songs-of-Innocence-and-Songs-of-Experience_1934/blob/master/1934.txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (بليك ت 1827)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» بعد عرض الترجمات وسجل التخفيفات."
+      }
+    ]
+  }
+}

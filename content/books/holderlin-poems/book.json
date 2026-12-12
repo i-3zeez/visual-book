@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "holderlin-poems",
+  "title": "من قصائد هولدرلن",
+  "subtitle": "ثلاث قصائد",
+  "author": "فريدريش هولدرلن",
+  "authorDates": "1770–1843م",
+  "language": "ar",
+  "era": "ألمانيا، 1798–1812",
+  "year": 1804,
+  "category": "شعر غنائي",
+  "description": "«شاعر الشعراء» كما سمّاه هايدغر: ثلاث قصائد قصيرة في قدر الإنسان، ونصف العمر، وخطوط الحياة. بترجمة خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "كان هولدرلن رفيق هيغل وشيلنغ في معهد توبنغن، وحنّ في شعره إلى بلاد الإغريق القديمة، ثمّ اعتلّ عقله فعاش نصف عمره الأخير في برج على نهر النيكر.",
+    "«أغنية القدر» من روايته «هيبيريون»، و«نصف العمر» من أشهر قصائد الألمانية، و«خطوط الحياة» كتبها في برجه."
+  ],
+  "cover": {
+    "src": "/books/holderlin-poems/cover.svg",
+    "alt": "غلاف من قصائد هولدرلن",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a5a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب ألماني",
+    "هولدرلن",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "قصائد هولدرلن، النص الألماني كما في مستودعي gastrovec/poetry-colors وalhuber1502/RPPA على GitHub",
+    "url": "https://github.com/gastrovec/poetry-colors/blob/master/poems/friedrich-holderlin-279/friedrich-h-262_138",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (هولدرلن ت 1843)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد الثلاث. وأضفنا «في أساطيرهم» عند ذكر أهل السماء في «أغنية القدر» لأنّه يعني آلهة الإغريق، وخفّفنا في «نصف العمر» «ثملةً بالقُبَل» فصارت «منتشيةً بالمودّة»، وفي «خطوط الحياة» نقلنا «قد يتمّه هناك إله» «قد يتمّه هناك ربٌّ».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/holderlin-poems/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1843,
+    "authorDeathNote": "7 يونيو 1843، توبنغن",
+    "firstPublicationYear": 1826,
+    "firstPublicationNote": "جمع أصدقاؤه قصائده في طبعة شتوتغارت، 1826؛ ونُشرت قبل ذلك متفرّقة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودعا gastrovec/poetry-colors وalhuber1502/RPPA على GitHub (نصوص القصائد المجرّدة)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (هولدرلن ت 1843)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "gastrovec/poetry-colors: Hyperions Schicksalslied؛ alhuber1502/RPPA: Hälfte des Lebens",
+        "url": "https://github.com/gastrovec/poetry-colors/blob/master/poems/friedrich-holderlin-279/friedrich-h-262_138",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (هولدرلن ت 1843)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» بعد عرض الترجمات وسجل التخفيفات."
+      }
+    ]
+  }
+}

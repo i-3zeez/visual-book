@@ -95,11 +95,23 @@ export default async function LibraryPage() {
           <div key={s.id} id={s.id} className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
-              <p>{s.description}</p>
+              {/* الكتب: أقسامها بأوصافها نفسها في القائمة المنسدلة (طلب المالك 12 ديسمبر)؛ وبقيّة الرفوف وصفها هو وصف القائمة */}
+              {s.id !== "books" && <p>{s.description}</p>}
               {"subs" in s && (
-                <nav className="shelf-subs" aria-label={`أقسام ${s.name}`}>
-                  {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
-                </nav>
+                s.id === "books" ? (
+                  <nav className="shelf-subs shelf-subs-desc" aria-label={`أقسام ${s.name}`}>
+                    {s.subs.map((sub) => (
+                      <Link key={sub.id} href={subHref(s.id, sub.id)}>
+                        <span className="n">{sub.name}</span>
+                        <span className="d">{sub.description}</span>
+                      </Link>
+                    ))}
+                  </nav>
+                ) : (
+                  <nav className="shelf-subs" aria-label={`أقسام ${s.name}`}>
+                    {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
+                  </nav>
+                )
               )}
               <ShelfSortBar className="sort-bar-inline" shelf={s.id} />
             </div>

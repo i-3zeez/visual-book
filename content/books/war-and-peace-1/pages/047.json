@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/war-and-peace-1/images/047.svg",
-    "alt": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
-    "status": "placeholder",
-    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fall_Day_in_the_Lefortovo_Palace_Garden_in_Moscow_(Junge%2C_1892).jpg?width=1280",
+    "commons": "Fall Day in the Lefortovo Palace Garden in Moscow (Junge, 1892).jpg",
+    "alt": "بيت الكونت المحتضر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -15,10 +15,10 @@
     "mood": "فخر"
   },
   "image": {
-    "src": "/books/animal-farm/images/58.svg",
-    "alt": "الطاحونة الثانية تكتمل في موعدها، والحيوانات تطوف حولها فخورة، ونابليون يسمّيها باسمه.",
-    "status": "placeholder",
-    "prompt": "A completed thick-walled stone windmill on a knoll in autumn light, animals gambolling around it, a boar with dogs and a cockerel inspecting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_the_Windmill_stone_tower_-_low_angle_view_-_Prescott_Ontario.jpg?width=1280",
+    "commons": "Battle of the Windmill stone tower - low angle view - Prescott Ontario.jpg",
+    "alt": "طاحونة نابليون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

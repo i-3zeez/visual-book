@@ -12,10 +12,10 @@
     "mood": "رثاء"
   },
   "image": {
-    "src": "/books/whitman-leaves-of-grass/images/001.svg",
-    "alt": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
-    "status": "placeholder",
-    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_in_New_York_Harbor_MET_ap1973.323.4.jpg?width=1280",
+    "commons": "Ship in New York Harbor MET ap1973.323.4.jpg",
+    "alt": "السفينة في المرفأ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

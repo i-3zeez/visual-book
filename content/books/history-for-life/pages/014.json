@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/014.svg",
-    "alt": "شجرة سنديان عتيقة بجذور ضخمة قرب سور مدينة قديمة.",
-    "status": "placeholder",
-    "prompt": "An ancient oak with huge roots beside the wall of an old town",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_Dupr%C3%A9%2C_The_Old_Oak%2C_c._1870%2C_NGA_35089.jpg?width=1280",
+    "commons": "Jules Dupré, The Old Oak, c. 1870, NGA 35089.jpg",
+    "alt": "الشجرة وجذورها",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

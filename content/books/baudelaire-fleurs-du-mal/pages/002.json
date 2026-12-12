@@ -12,10 +12,10 @@
     "mood": "غربة"
   },
   "image": {
-    "src": "/books/baudelaire-fleurs-du-mal/images/002.svg",
-    "alt": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
-    "status": "placeholder",
-    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charles_Baudelaire%2C_Full_Face%2C_after_a_photograph_by_Nadar_MET_DP815237.jpg?width=1280",
+    "commons": "Portrait of Charles Baudelaire, Full Face, after a photograph by Nadar MET DP815237.jpg",
+    "alt": "السموّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

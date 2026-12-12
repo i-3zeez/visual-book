@@ -14,10 +14,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/071.svg",
-    "alt": "مشنقة سوداء في ساحة القلعة تحت سماء ملبّدة، والجموع متكتّلة (دون تصوير المشنوقين).",
-    "status": "placeholder",
-    "prompt": "Dark gallows in a fortress square under a heavy sky, a crowd in silhouette, no bodies shown",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Troika_Lobby.jpg?width=1280",
+    "commons": "Troika Lobby.jpg",
+    "alt": "المشنقة في الساحة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

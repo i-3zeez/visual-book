@@ -12,10 +12,10 @@
     "mood": "صفاء"
   },
   "image": {
-    "src": "/books/metamorphoses-1/images/001.svg",
-    "alt": "بستان خصب بلا أسوار وأنهار صافية تحت شمس ربيع.",
-    "status": "placeholder",
-    "prompt": "An idyllic golden-age landscape with fruit trees, streams and spring sunlight, no buildings",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arcadian_Landscape_by_John_Martin%2C_Museum_of_the_Shenandoah_Valley.jpg?width=1280",
+    "commons": "Arcadian Landscape by John Martin, Museum of the Shenandoah Valley.jpg",
+    "alt": "العصر الذهبي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "حماسة"
   },
   "image": {
-    "src": "/books/war-and-peace-6/images/006.svg",
-    "alt": "خيام عسكرية مرتّبة في سهل مورافيا، وخيل مربوطة، ودخان نيران الطبخ.",
-    "status": "placeholder",
-    "prompt": "Orderly military camp of the Russian guard on a Moravian plain, 1805, tethered horses, smoke from cooking fires",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/La_bataille_d'Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard)_(cropped%2C_1to1_portrait).jpg?width=1280",
+    "commons": "La bataille d'Austerlitz. 2 decembre 1805 (François Gérard) (cropped, 1to1 portrait).jpg",
+    "alt": "معسكر الحرس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

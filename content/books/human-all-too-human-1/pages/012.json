@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/human-all-too-human-1/images/012.svg",
-    "alt": "سماء ليلية مرصّعة بالنجوم فوق جبال هادئة.",
-    "status": "placeholder",
-    "prompt": "A starry night sky above calm mountains",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NPS_Night_Sky_(49623124378).jpg?width=1280",
+    "commons": "NPS Night Sky (49623124378).jpg",
+    "alt": "التحليق الحرّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -16,10 +16,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/029.svg",
-    "alt": "شقّ ضوء من باب غرفة الجلوس حيث مصباح الغاز، وصمت بعد أمسيات كان الأب يقرأ فيها الجريدة بصوت عالٍ.",
-    "status": "placeholder",
-    "prompt": "Thin line of warm gaslight under a living room door, silent apartment in evening",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cafe_Continental_-_Strassenschlacht_Prag.jpg?width=1280",
+    "commons": "Cafe Continental - Strassenschlacht Prag.jpg",
+    "alt": "ضوء الغاز في غرفة الجلوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

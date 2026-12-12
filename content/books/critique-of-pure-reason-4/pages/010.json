@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-4/images/010.svg",
-    "alt": "سماء نجوم فوق أسطح كونيغسبرغ القديمة.",
-    "status": "placeholder",
-    "prompt": "A starry sky above the rooftops of old Königsberg",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6nigsberg%2C_Kneiphof_Town_Hall_2.jpg?width=1280",
+    "commons": "Königsberg, Kneiphof Town Hall 2.jpg",
+    "alt": "النقطة العليا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

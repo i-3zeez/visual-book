@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/aeneid-1/images/017.svg",
-    "alt": "سفن قديمة تتقاذفها أمواج عاتية تحت سماء سوداء يشقّها البرق.",
-    "status": "placeholder",
-    "prompt": "Ancient ships tossed by huge waves under a black sky split by lightning, dramatic seascape",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Lorrain_-_Seaport_with_the_Embarkation_of_the_Queen_of_Sheba_-_WGA05002.jpg?width=1280",
+    "commons": "Claude Lorrain - Seaport with the Embarkation of the Queen of Sheba - WGA05002.jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

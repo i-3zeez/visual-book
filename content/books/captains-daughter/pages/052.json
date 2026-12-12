@@ -16,10 +16,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/captains-daughter/images/052.svg",
-    "alt": "القائد ميرونوف يقرأ رسالة الجنرال السرّية في غرفة الاجتماع، والضباط حوله.",
-    "status": "placeholder",
-    "prompt": "Old captain reading a secret letter to officers gathered in a wooden room, candlelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Branches._A_Study_by_Ivan_Shishkin_(1880s-90s).jpg?width=1280",
+    "commons": "Branches. A Study by Ivan Shishkin (1880s-90s).jpg",
+    "alt": "أخبار الفتنة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

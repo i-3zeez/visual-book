@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/electrodynamics-moving-bodies-1/images/002.svg",
-    "alt": "ساعتان متباعدتان وشعاع ضوء يذهب ويعود بينهما.",
-    "status": "placeholder",
-    "prompt": "Two distant clocks with a beam of light travelling between them",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/LaCenterra_Clock_Tower_Side_View_2024.jpg?width=1280",
+    "commons": "LaCenterra Clock Tower Side View 2024.jpg",
+    "alt": "ساعتان وشعاع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

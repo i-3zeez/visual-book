@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-5/images/003.svg",
-    "alt": "قاعة أوركسترا كبيرة خالية بمقاعد مخملية.",
-    "status": "placeholder",
-    "prompt": "A large empty orchestra hall with velvet seats",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien_Musikverein_2009.JPG?width=1280",
+    "commons": "Wien Musikverein 2009.JPG",
+    "alt": "آذان العقل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

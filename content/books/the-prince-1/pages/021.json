@@ -12,10 +12,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-prince-1/images/021.svg",
-    "alt": "قاعة مأدبة مضاءة بالشموع، وأبواب مواربة في الظلّ.",
-    "status": "placeholder",
-    "prompt": "A candle-lit banquet hall with half-open doors in shadow",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirck_Hals_-_Banquet_Scene_in_a_Renaissance_Hall_-_WGA11035.jpg?width=1280",
+    "commons": "Dirck Hals - Banquet Scene in a Renaissance Hall - WGA11035.jpg",
+    "alt": "المأدبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

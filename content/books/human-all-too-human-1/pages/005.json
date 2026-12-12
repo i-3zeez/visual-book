@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/human-all-too-human-1/images/005.svg",
-    "alt": "شرفة تطلّ على خليج مشمس في الربيع.",
-    "status": "placeholder",
-    "prompt": "A terrace overlooking a sunny bay in spring",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Jones_(1742-1803)_-_The_Bay_of_Naples_-_NMW_A_87_-_National_Museum_Cardiff.jpg?width=1280",
+    "commons": "Thomas Jones (1742-1803) - The Bay of Naples - NMW A 87 - National Museum Cardiff.jpg",
+    "alt": "النقاهة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

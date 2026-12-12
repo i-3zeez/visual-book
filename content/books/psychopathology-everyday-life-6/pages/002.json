@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-6/images/002.svg",
-    "alt": "درج حجريّ لولبيّ في عمارة قديمة.",
-    "status": "placeholder",
-    "prompt": "A stone spiral staircase in an old Vienna apartment building",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The-Spiral-Staircase_(cropped).jpg?width=1280",
+    "commons": "The-Spiral-Staircase (cropped).jpg",
+    "alt": "الدرج",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

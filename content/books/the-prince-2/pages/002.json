@@ -12,10 +12,10 @@
     "mood": "حرب"
   },
   "image": {
-    "src": "/books/the-prince-2/images/002.svg",
-    "alt": "معسكر جند مرتزقة في ريف إيطاليا، خيام وفرسان مدرّعون بلا راية.",
-    "status": "placeholder",
-    "prompt": "A Renaissance mercenary camp in the Italian countryside, tents and armoured horsemen",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonello_da_Messina_-_Portrait_of_a_Man_(Il_Condottiere)_-_WGA0745.jpg?width=1280",
+    "commons": "Antonello da Messina - Portrait of a Man (Il Condottiere) - WGA0745.jpg",
+    "alt": "جنود مأجورون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

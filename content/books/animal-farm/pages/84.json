@@ -14,10 +14,10 @@
     "mood": "الخاتمة"
   },
   "image": {
-    "src": "/books/animal-farm/images/84.svg",
-    "alt": "شجار على آسَين، والحيوانات في الخارج تنظر من الخنزير إلى الإنسان فلا تميّز أيّهما أيّهما.",
-    "status": "placeholder",
-    "prompt": "Through a window at night, men and pigs shouting at each other across a card table, their faces blurring into one another, animals outside looking from one to the other",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Powell_-_Farmhouse_with_Figures_at_Door_and_Window_-_B1975.4.1710_-_Yale_Center_for_British_Art.jpg?width=1280",
+    "commons": "Joseph Powell - Farmhouse with Figures at Door and Window - B1975.4.1710 - Yale Center for British Art.jpg",
+    "alt": "من الخنزير إلى الإنسان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -15,10 +15,10 @@
     "mood": "زهو"
   },
   "image": {
-    "src": "/books/animal-farm/images/59.svg",
-    "alt": "نابليون يبيع الخشب لفريدريك ويعرض الأوراق النقدية على طبق خزفي، وبوكسر يتشمّمها.",
-    "status": "placeholder",
-    "prompt": "A smiling boar wearing medals reclining on straw beside banknotes piled on a china dish, a carthorse sniffing the notes",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg?width=1280",
+    "commons": "Rosa Bonheur, The Horse Fair, 1852–55.jpg",
+    "alt": "الأوراق النقدية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

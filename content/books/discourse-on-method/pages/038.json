@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/038.svg",
-    "alt": "مدينة هولندية بقنواتها وطواحينها تحت سماء غائمة.",
-    "status": "placeholder",
-    "prompt": "A Dutch town with canals and windmills under a cloudy sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%2C_A_View_on_the_Overtoom%2C_Oil_on_panel_painting_by_Jacobus_Storck.jpg?width=1280",
+    "commons": "Amsterdam, A View on the Overtoom, Oil on panel painting by Jacobus Storck.jpg",
+    "alt": "لماذا أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

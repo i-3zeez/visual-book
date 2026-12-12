@@ -12,10 +12,10 @@
     "mood": "وحدة، حلم"
   },
   "image": {
-    "src": "/books/white-nights/images/006.svg",
-    "alt": "شابّ يمشي وحده على رصيف قناة في بطرسبرغ، وفتاة تتكئ على الحاجز في ضوء الليل الأبيض.",
-    "status": "placeholder",
-    "prompt": "A lonely young man walking along a Petersburg canal embankment at white night, a young woman leaning on the railing",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/VIEW_OF_THE_NEVA_FROM_THE_TROITSKY_BRIDGE.jpg?width=1280",
+    "commons": "VIEW OF THE NEVA FROM THE TROITSKY BRIDGE.jpg",
+    "alt": "الحالم على ضفة القناة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

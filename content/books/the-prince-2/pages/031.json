@@ -12,10 +12,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/the-prince-2/images/031.svg",
-    "alt": "خريطة قديمة لإيطاليا وفجر يطلع على جبال الأبنين.",
-    "status": "placeholder",
-    "prompt": "An old map of Italy and dawn rising over the Apennine mountains",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Darley_Boit_-_Afternoon_in_the_Apennines_-_27.1327_-_Museum_of_Fine_Arts.jpg?width=1280",
+    "commons": "Edward Darley Boit - Afternoon in the Apennines - 27.1327 - Museum of Fine Arts.jpg",
+    "alt": "نداء إيطاليا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "حيرة"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-4/images/003.svg",
-    "alt": "واجهة محلّ قديم في فيينا تعرض صناديق حديدية صغيرة.",
-    "status": "placeholder",
-    "prompt": "An old Vienna shop window displaying small iron strongboxes",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Iron_Strongbox.jpg?width=1280",
+    "commons": "Iron Strongbox.jpg",
+    "alt": "واجهة الصناديق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

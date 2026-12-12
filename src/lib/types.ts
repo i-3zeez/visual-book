@@ -117,6 +117,8 @@ export interface Page {
   image?: {
     src: string;
     alt: string;
+    /** اسم الملف في ويكيميديا كومنز إن كانت الصورة من هناك (src عندها رابط Special:FilePath) */
+    commons?: string;
     status?: AssetStatus;
     prompt?: string;
     motion?: { from: MotionPoint; to: MotionPoint; origin?: string };

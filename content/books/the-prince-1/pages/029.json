@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/the-prince-1/images/029.svg",
-    "alt": "منظر روما القديمة عند الفجر.",
-    "status": "placeholder",
-    "prompt": "View of old Rome at dawn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre_Henri_de_Valenciennes_(French%2C_1750%E2%80%931819)_-_View_of_Rome_-_1970.55_-_Cleveland_Museum_of_Art.jpg?width=1280",
+    "commons": "Pierre Henri de Valenciennes (French, 1750–1819) - View of Rome - 1970.55 - Cleveland Museum of Art.jpg",
+    "alt": "روما",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

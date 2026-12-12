@@ -15,10 +15,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/captains-daughter/images/087.svg",
-    "alt": "ماشا مريضة فاقدة الوعي في سرير بيت القسّ، وبيوتر واقف عند رأسها.",
-    "status": "placeholder",
-    "prompt": "Pale feverish girl unconscious in bed, young officer standing silently at the bedside",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc_-_The_Artist's_Father_on_His_Sick_Bed_II%2C_1906-07%2C_Hoberg%2C_Jansen_54.jpg?width=1280",
+    "commons": "Marc - The Artist's Father on His Sick Bed II, 1906-07, Hoberg, Jansen 54.jpg",
+    "alt": "وداع ماشا المريضة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["tenderness"]
+  "moods": [
+    "tenderness"
+  ]
 }

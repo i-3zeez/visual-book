@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/013.svg",
-    "alt": "شجرة سنديان عتيقة بجذور ضخمة قرب سور مدينة قديمة.",
-    "status": "placeholder",
-    "prompt": "An ancient oak with huge roots beside the wall of an old town",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Old_Oak_Tree%2C_River_Loire).webp?width=1280",
+    "commons": "The Old Oak Tree, River Loire).webp",
+    "alt": "الشجرة وجذورها",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

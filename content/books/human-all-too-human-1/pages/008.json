@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/human-all-too-human-1/images/008.svg",
-    "alt": "شرفة تطلّ على خليج مشمس في الربيع.",
-    "status": "placeholder",
-    "prompt": "A terrace overlooking a sunny bay in spring",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude-Joseph_Vernet_-_Bay_of_Naples.jpg?width=1280",
+    "commons": "Claude-Joseph Vernet - Bay of Naples.jpg",
+    "alt": "النقاهة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

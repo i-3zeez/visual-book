@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/odyssey-3/images/001.svg",
-    "alt": "شاطئ رملي عند الفجر وسفينة راسية وتلال خضراء خلفها.",
-    "status": "placeholder",
-    "prompt": "A sandy Greek shore at dawn with a beached ancient ship and green hills behind, calm sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Navarin_bay.jpg?width=1280",
+    "commons": "Navarin bay.jpg",
+    "alt": "شاطئ بيلوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

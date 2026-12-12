@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/human-all-too-human-2/images/017.svg",
-    "alt": "جرّة فخّارية قديمة مغلقة على حافّة نافذة عند الفجر.",
-    "status": "placeholder",
-    "prompt": "An ancient closed clay jar on a window sill at dawn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1885A1621_Greek_Amphora_or_Stamnos.jpg?width=1280",
+    "commons": "1885A1621 Greek Amphora or Stamnos.jpg",
+    "alt": "جرّة الأمل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

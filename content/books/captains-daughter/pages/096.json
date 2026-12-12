@@ -14,10 +14,10 @@
     "mood": "لهفة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/096.svg",
-    "alt": "بيوتر على فرسه في السهب يقرأ ورقة مطويّة، والقوزاقي يبتعد عدواً.",
-    "status": "placeholder",
-    "prompt": "Young officer on horseback reading a folded note in the snowy steppe, a Cossack galloping away",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/At-the-cirque-fernando-rider-on-a-white-horse-1888.jpg?width=1280",
+    "commons": "At-the-cirque-fernando-rider-on-a-white-horse-1888.jpg",
+    "alt": "رسالة ماشا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

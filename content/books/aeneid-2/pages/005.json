@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/005.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trireme_of_Napoleon_III_under_construction%2C_side_view_(cropped).jpg?width=1280",
+    "commons": "Trireme of Napoleon III under construction, side view (cropped).jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

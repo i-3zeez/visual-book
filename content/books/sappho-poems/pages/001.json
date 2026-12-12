@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/sappho-poems/images/001.svg",
-    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
-    "status": "placeholder",
-    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hjalmar_Munsterhjelm_-_Moonlight_over_the_Sea.jpg?width=1280",
+    "commons": "Hjalmar Munsterhjelm - Moonlight over the Sea.jpg",
+    "alt": "ليل لسبوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

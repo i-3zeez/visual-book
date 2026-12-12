@@ -12,10 +12,10 @@
     "mood": "هلع"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/020.svg",
-    "alt": "مأدبة ملكية، والملك يرتجف أمام كرسي خالٍ.",
-    "status": "placeholder",
-    "prompt": "A royal banquet, the king trembling before an empty chair",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Romney_-_The_Banquet_Scene-_%22Macbeth%22_-_Google_Art_Project.jpg?width=1280",
+    "commons": "George Romney - The Banquet Scene- \"Macbeth\" - Google Art Project.jpg",
+    "alt": "المأدبة والطيف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

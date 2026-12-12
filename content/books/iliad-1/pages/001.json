@@ -12,10 +12,10 @@
     "mood": "غضب"
   },
   "image": {
-    "src": "/books/iliad-1/images/001.svg",
-    "alt": "سفن سوداء مسحوبة على شاطئ طروادة وخيام المعسكر.",
-    "status": "placeholder",
-    "prompt": "Ancient Greek black ships drawn up on the beach before Troy, tents of the camp, dramatic sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet%2C_Seascape_-_Storm.JPG?width=1280",
+    "commons": "Claude Monet, Seascape - Storm.JPG",
+    "alt": "معسكر الإغريق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

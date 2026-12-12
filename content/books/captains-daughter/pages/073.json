@@ -14,10 +14,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/captains-daughter/images/073.svg",
-    "alt": "غرفة ماشا وقد قلبها اللصوص، وقنديل صغير ما زال يشتعل، وبالاشكا تخرج من وراء الخزانة.",
-    "status": "placeholder",
-    "prompt": "Ransacked girl's room, broken wardrobe, small oil lamp still burning, maid emerging from behind",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Paolo_Panini_Ruines_avec_pr%C3%A9dicateur.jpg?width=1280",
+    "commons": "Giovanni Paolo Panini Ruines avec prédicateur.jpg",
+    "alt": "الغرفة المنهوبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

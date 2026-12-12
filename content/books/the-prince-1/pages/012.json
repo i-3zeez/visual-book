@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/the-prince-1/images/012.svg",
-    "alt": "رامٍ يرفع قوسه نحو السماء ليصيب هدفاً بعيداً.",
-    "status": "placeholder",
-    "prompt": "An archer raising his bow high to strike a distant target",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Archer_Shee_(1810%E2%80%931899)%2C_the_Artist's_Son_MET_DP169500.jpg?width=1280",
+    "commons": "William Archer Shee (1810–1899), the Artist's Son MET DP169500.jpg",
+    "alt": "الرامي الحصيف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-2/images/002.svg",
-    "alt": "فضاء ليليّ رحب تتوزّع فيه النجوم في عمق لا ينتهي.",
-    "status": "placeholder",
-    "prompt": "A vast night space with stars scattered in endless depth",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Milky_Way_IR_Spitzer.jpg?width=1280",
+    "commons": "Milky Way IR Spitzer.jpg",
+    "alt": "المكان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

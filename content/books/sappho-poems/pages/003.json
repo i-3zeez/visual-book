@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/sappho-poems/images/003.svg",
-    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
-    "status": "placeholder",
-    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Zucchi_(1726-1796)_-_Hector_and_Andromache_-_960077.4_-_National_Trust.jpg?width=1280",
+    "commons": "Antonio Zucchi (1726-1796) - Hector and Andromache - 960077.4 - National Trust.jpg",
+    "alt": "عرس هكتور وأندروماخي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

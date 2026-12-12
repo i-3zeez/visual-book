@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/the-prince-2/images/009.svg",
-    "alt": "خزانة قصر بصناديق مغلقة وميزان ذهبي.",
-    "status": "placeholder",
-    "prompt": "A palace treasury with closed chests and a golden balance",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_School_-_William_Sargent_(1786%E2%80%931863)%2C_Secretary_to_the_Treasury_-_6035_-_Government_Art_Collection.jpg?width=1280",
+    "commons": "British School - William Sargent (1786–1863), Secretary to the Treasury - 6035 - Government Art Collection.jpg",
+    "alt": "خزانة الأمير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

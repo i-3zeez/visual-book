@@ -12,10 +12,10 @@
     "mood": "حذر"
   },
   "image": {
-    "src": "/books/the-prince-2/images/021.svg",
-    "alt": "قلعة حجرية على تلّ في توسكانا، وأسوار عالية.",
-    "status": "placeholder",
-    "prompt": "A stone fortress on a Tuscan hill with high walls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlo_Montani_-_Rocca_di_Papa.jpg?width=1280",
+    "commons": "Carlo Montani - Rocca di Papa.jpg",
+    "alt": "القلاع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

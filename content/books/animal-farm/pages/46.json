@@ -14,10 +14,10 @@
     "mood": "مقاومة وقسوة"
   },
   "image": {
-    "src": "/books/animal-farm/images/46.svg",
-    "alt": "الدجاجات تبيض من العوارض فيتحطّم البيض، ونابليون يقطع عنها الطعام حتى تستسلم.",
-    "status": "placeholder",
-    "prompt": "Black Minorca pullets perched on rafters dropping eggs that smash on the floor below, dogs guarding grain bins",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hens_-_Morning_in_the_Polders_-_1925-J_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg?width=1280",
+    "commons": "Frans Hens - Morning in the Polders - 1925-J - Museum of Fine Arts Ghent (MSK).jpg",
+    "alt": "تمرّد الدجاجات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["revolt"]
+  "moods": [
+    "revolt"
+  ]
 }

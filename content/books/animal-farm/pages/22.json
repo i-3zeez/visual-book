@@ -15,10 +15,10 @@
     "mood": "نذير"
   },
   "image": {
-    "src": "/books/animal-farm/images/22.svg",
-    "alt": "المبدأ الجديد يُكتب على الجدار، والأغنام تثغو به ساعات، ونابليون يأخذ الجراء التسعة إلى العلّية.",
-    "status": "placeholder",
-    "prompt": "Sheep in a field bleating together, a slogan painted large on the barn wall; a large boar carrying puppies up a ladder into a dark loft",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Jones_(1836-1902)_-_Sheep_-_P24-76_-_The_New_Art_Gallery_Walsall.jpg?width=1280",
+    "commons": "Charles Jones (1836-1902) - Sheep - P24-76 - The New Art Gallery Walsall.jpg",
+    "alt": "أربع قوائم خير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

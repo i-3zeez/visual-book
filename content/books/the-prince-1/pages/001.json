@@ -12,10 +12,10 @@
     "mood": "وفاء"
   },
   "image": {
-    "src": "/books/the-prince-1/images/001.svg",
-    "alt": "قاعة في قصر مديتشي، ورجل ينحني ليقدّم مخطوطة صغيرة.",
-    "status": "placeholder",
-    "prompt": "A hall in the Medici palace, a man bowing to present a small manuscript",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Cappella_dei_magi%2C_corteo_con_lorenzo%2C_piero_e_giovanni_de'_medici.jpg?width=1280",
+    "commons": "Cappella dei magi, corteo con lorenzo, piero e giovanni de' medici.jpg",
+    "alt": "هدية إلى لورنزو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -14,10 +14,10 @@
     "mood": "ألم"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/056.svg",
-    "alt": "غرفة مظلمة، وتفاحة حمراء على الأرض، والباب إلى غرفة الجلوس مفتوح قليلاً في المساء.",
-    "status": "placeholder",
-    "prompt": "Dark room, a single red apple on the floorboards, door to the lit living room left ajar in the evening",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Still_Life_with_Knife.jpg?width=1280",
+    "commons": "Apple Still Life with Knife.jpg",
+    "alt": "التفاحة والجرح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

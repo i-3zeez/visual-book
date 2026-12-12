@@ -14,10 +14,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/animal-farm/images/17.svg",
-    "alt": "صيف يمضي بدقّة الساعة، والحيوانات تدرس الحَبّ بأقدامها، وبوكسر يعمل قبل الجميع بنصف ساعة.",
-    "status": "placeholder",
-    "prompt": "Dawn on the farm, a cockerel crowing beside a giant carthorse already at work hauling, animals treading out corn in the old style and blowing away chaff",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Boel_-_Cockerel_and_hens.jpg?width=1280",
+    "commons": "Pieter Boel - Cockerel and hens.jpg",
+    "alt": "سأعمل بجدّ أكثر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["patience"]
+  "moods": [
+    "patience"
+  ]
 }

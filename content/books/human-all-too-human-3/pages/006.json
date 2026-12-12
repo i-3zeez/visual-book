@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/006.svg",
-    "alt": "خشبة مسرح قديم فارغة تحت ضوء واحد.",
-    "status": "placeholder",
-    "prompt": "An empty old theater stage under a single light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_Sketch_for_Decoration%2C_Interior_of_Theater%2C_early_19th_century_(CH_18358505).jpg?width=1280",
+    "commons": "Drawing, Sketch for Decoration, Interior of Theater, early 19th century (CH 18358505).jpg",
+    "alt": "مسرح بلا ممثّلين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

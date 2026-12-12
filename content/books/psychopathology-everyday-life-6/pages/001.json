@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-6/images/001.svg",
-    "alt": "باب بيت فيينيّ قديم بجرس نحاسيّ.",
-    "status": "placeholder",
-    "prompt": "An old Viennese apartment door with a brass bell",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Franz_Jauner_(Vienna_1832-1900_Vienna)%2C_Theater_Director_and_Actor_in_Vienna_MET_DP804167.jpg?width=1280",
+    "commons": "Portrait of Franz Jauner (Vienna 1832-1900 Vienna), Theater Director and Actor in Vienna MET DP804167.jpg",
+    "alt": "الباب والجرس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -15,10 +15,10 @@
     "mood": "عبقرية واحتقار"
   },
   "image": {
-    "src": "/books/animal-farm/images/30.svg",
-    "alt": "سنوبول يرسم بالطباشير خطط الطاحونة على أرضية سقيفة الحاضنات، ونابليون يتأمّلها ثم يبول عليها.",
-    "status": "placeholder",
-    "prompt": "A pig with chalk between his trotter knuckles drawing complex windmill plans across a wooden shed floor; a big boar lifting his leg over the drawings",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Callow_-_Windmill_-_B1975.3.1112_-_Yale_Center_for_British_Art.jpg?width=1280",
+    "commons": "William Callow - Windmill - B1975.3.1112 - Yale Center for British Art.jpg",
+    "alt": "رسوم الطاحونة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["ambition"]
+  "moods": [
+    "ambition"
+  ]
 }

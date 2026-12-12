@@ -12,10 +12,10 @@
     "mood": "أمل"
   },
   "image": {
-    "src": "/books/caucasian-prisoner/images/011.svg",
-    "alt": "رجل يقف على قمة جبل وينظر إلى السهل البعيد والنهر.",
-    "status": "placeholder",
-    "prompt": "A man standing on a mountain top looking at the distant plain and river",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mikhail_lermontov.jpg?width=1280",
+    "commons": "Mikhail lermontov.jpg",
+    "alt": "الجبل والطريق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

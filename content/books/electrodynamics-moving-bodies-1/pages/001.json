@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/electrodynamics-moving-bodies-1/images/001.svg",
-    "alt": "الأرض تسبح في الفضاء وأشعّة الشمس تمرّ بها.",
-    "status": "placeholder",
-    "prompt": "The Earth drifting in space with sunlight passing",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/First_photograph_of_Earth_from_space_24_October_1946.jpg?width=1280",
+    "commons": "First photograph of Earth from space 24 October 1946.jpg",
+    "alt": "لا سكون مطلق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

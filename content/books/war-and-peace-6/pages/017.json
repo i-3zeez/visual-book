@@ -12,10 +12,10 @@
     "mood": "طموح"
   },
   "image": {
-    "src": "/books/war-and-peace-6/images/017.svg",
-    "alt": "ممرّ قصر مضاء بالشموع، وأبواب عالية مذهّبة.",
-    "status": "placeholder",
-    "prompt": "Candlelit corridor of a palace in Olmütz with tall gilded doors, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Olomouc-Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD.JPG?width=1280",
+    "commons": "Olomouc-Horní náměstí.JPG",
+    "alt": "قصر أولموتس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "سكينة"
   },
   "image": {
-    "src": "/books/history-for-life/images/002.svg",
-    "alt": "قطيع يرعى في مرج جبلي أخضر تحت سماء صافية.",
-    "status": "placeholder",
-    "prompt": "A herd grazing on a green alpine meadow under a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Nietzsche%2C_Circa_1875.jpg?width=1280",
+    "commons": "Friedrich Nietzsche, Circa 1875.jpg",
+    "alt": "القطيع والنسيان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

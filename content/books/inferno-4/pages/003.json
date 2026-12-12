@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-4/images/003.svg",
-    "alt": "شلّال يهدر نازلاً من جرف شديد الانحدار في الظلام.",
-    "status": "placeholder",
-    "prompt": "A roaring waterfall plunging down a steep cliff in darkness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan_Fisher_(d.1809)_-_Landscape_with_a_Waterfall_between_Cliffs_with_Peasants_Netting_Fish_in_the_Foreground_-_227670_-_National_Trust.jpg?width=1280",
+    "commons": "Jonathan Fisher (d.1809) - Landscape with a Waterfall between Cliffs with Peasants Netting Fish in the Foreground - 227670 - National Trust.jpg",
+    "alt": "الشلّال",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/008.svg",
-    "alt": "قائد في عباءة على حصان أبيض في ضوء مساء غائم.",
-    "status": "placeholder",
-    "prompt": "A commander in a felt cloak on a white horse in cloudy evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyotr_Bagration_by_Henry_Dawe_-_Hermitage.jpg?width=1280",
+    "commons": "Pyotr Bagration by Henry Dawe - Hermitage.jpg",
+    "alt": "الفارس على الحصان الأبيض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

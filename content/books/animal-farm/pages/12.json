@@ -15,10 +15,10 @@
     "mood": "فرح جامح"
   },
   "image": {
-    "src": "/books/animal-farm/images/12.svg",
-    "alt": "الحيوانات تلقي الألجمة والسكاكين في البئر والسياط في النار، ثم تصعد الربوة فجراً لتتأمّل مزرعتها.",
-    "status": "placeholder",
-    "prompt": "Whips, halters and ribbons burning in a rubbish fire in a farmyard as animals caper with joy; a horse tossing his straw hat into the flames; next dawn animals on a knoll gazing at their farm in clear light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1985_-_Dutch_old_farm_with_empty_fields_acrylic_painting_on_paper_by_Dutch_artist_Fons_Heijnsbroek.jpg?width=1280",
+    "commons": "1985 - Dutch old farm with empty fields acrylic painting on paper by Dutch artist Fons Heijnsbroek.jpg",
+    "alt": "حرق السياط",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -37,5 +37,8 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["joy", "freedom"]
+  "moods": [
+    "joy",
+    "freedom"
+  ]
 }

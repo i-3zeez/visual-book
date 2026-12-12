@@ -16,10 +16,10 @@
     "mood": "رعب"
   },
   "image": {
-    "src": "/books/animal-farm/images/50.svg",
-    "alt": "نابليون بوسامَيه، والكلاب تجرّ أربعة خنازير، وثلاثة منها تنقضّ على بوكسر فيثبّت أحدها تحت حافره.",
-    "status": "placeholder",
-    "prompt": "A boar wearing medals in a farmyard, dogs dragging squealing pigs by the ears, a carthorse pinning a dog under his hoof",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_von_Herkomer_(1849-1914)_-_Farmyard_-_245_-_Southampton_City_Art_Gallery.jpg?width=1280",
+    "commons": "Hubert von Herkomer (1849-1914) - Farmyard - 245 - Southampton City Art Gallery.jpg",
+    "alt": "الاعترافات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-4/images/005.svg",
-    "alt": "وحش بوجه رجل وديع وجسد أفعى مزيّن بالعقد والدوائر وذيل عقرب، على حافّة هاوية.",
-    "status": "placeholder",
-    "prompt": "A monster with a gentle man's face, a serpent body decorated with knots and circles and a scorpion tail, at the edge of an abyss",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Dark_Spruce_Forest_-_453.jpg?width=1280",
+    "commons": "Edvard Munch - Dark Spruce Forest - 453.jpg",
+    "alt": "وحش الخداع",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

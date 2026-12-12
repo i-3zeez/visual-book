@@ -12,10 +12,10 @@
     "mood": "دفء"
   },
   "image": {
-    "src": "/books/metamorphoses-1/images/003.svg",
-    "alt": "كوخ ريفيّ صغير بسقف من القشّ ومائدة بسيطة عند الموقد.",
-    "status": "placeholder",
-    "prompt": "A tiny thatched country cottage interior with a simple table by the hearth, warm firelight",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'By_the_cottage_gate'%2C_watercolor_painting_by_Helen_Allingham.jpg?width=1280",
+    "commons": "'By the cottage gate', watercolor painting by Helen Allingham.jpg",
+    "alt": "الكوخ الفقير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

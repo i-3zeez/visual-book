@@ -16,10 +16,10 @@
     "mood": "ملحمة"
   },
   "image": {
-    "src": "/books/animal-farm/images/26.svg",
-    "alt": "الإوزّ والحمام يناوشان، ثم كمين حظيرة الأبقار، وبوكسر ينتصب كالفحل، وجونز يُقذف في الروث.",
-    "status": "placeholder",
-    "prompt": "Chaotic farmyard battle: a carthorse rearing with iron-shod hooves, a pig charging a farmer into a dung heap, geese pecking men's calves, pigeons overhead",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bourgeois%2C_Sir_Peter_Francis_-_Sea_Shore_with_Rearing_Horse_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Bourgeois, Sir Peter Francis - Sea Shore with Rearing Horse - Google Art Project.jpg",
+    "alt": "معركة حظيرة الأبقار",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

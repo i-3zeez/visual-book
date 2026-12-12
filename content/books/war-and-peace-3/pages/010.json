@@ -12,10 +12,10 @@
     "mood": "هيبة"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/010.svg",
-    "alt": "قاعة قصر نمساويّ فخمة بنوافذ عالية.",
-    "status": "placeholder",
-    "prompt": "A grand Austrian palace hall with tall windows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Rieger_-_In_the_park_of_Sch%C3%B6nbrunn_Palace.jpg?width=1280",
+    "commons": "August Rieger - In the park of Schönbrunn Palace.jpg",
+    "alt": "في القصر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

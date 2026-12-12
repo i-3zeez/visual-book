@@ -15,10 +15,10 @@
     "mood": "طقس قاتم"
   },
   "image": {
-    "src": "/books/animal-farm/images/35.svg",
-    "alt": "الحيوانات تمرّ بخشوع أمام جمجمة ميجر على جذع عند السارية، ونابليون يعلن بناء الطاحونة.",
-    "status": "placeholder",
-    "prompt": "A boar's clean skull on a stump at the foot of a flagstaff beside a gun, animals filing past reverently on a Sunday morning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Figure_372._Wild_Boar._Figure_373._Skull_of_Hog._Figure_374._Skull_of_Babirusa_-_DPLA_-_9e9bc643d7833dc25762754c7e31f9c0.jpg?width=1280",
+    "commons": "Figure 372. Wild Boar. Figure 373. Skull of Hog. Figure 374. Skull of Babirusa - DPLA - 9e9bc643d7833dc25762754c7e31f9c0.jpg",
+    "alt": "جمجمة ميجر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,

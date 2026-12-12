@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/the-prince-2/images/007.svg",
-    "alt": "أمير على جواده في رحلة صيد يتأمّل التلال والأودية.",
-    "status": "placeholder",
-    "prompt": "A Renaissance prince on horseback during a hunt surveying hills and valleys",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Condottiero_-_D._Dossi.jpg?width=1280",
+    "commons": "Condottiero - D. Dossi.jpg",
+    "alt": "الصيد ومعرفة الأرض",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

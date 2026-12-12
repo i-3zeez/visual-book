@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/wordsworth-poems/images/002.svg",
-    "alt": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
-    "status": "placeholder",
-    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Wordsworth_at_28_by_William_Shuter2.jpg?width=1280",
+    "commons": "William Wordsworth at 28 by William Shuter2.jpg",
+    "alt": "الحاصدة الوحيدة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

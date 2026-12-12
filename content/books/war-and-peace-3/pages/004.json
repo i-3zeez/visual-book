@@ -12,10 +12,10 @@
     "mood": "برود"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/004.svg",
-    "alt": "مكتب وزير بشمعتين وأوراق كثيرة على طاولة كبيرة.",
-    "status": "placeholder",
-    "prompt": "A minister's study with two candles and piles of papers on a large table",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Entr%C3%A9e_des_Francaise_dans_Vienne_le_13_Novembre_1805.jpg?width=1280",
+    "commons": "Entrée des Francaise dans Vienne le 13 Novembre 1805.jpg",
+    "alt": "مكتب الوزير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

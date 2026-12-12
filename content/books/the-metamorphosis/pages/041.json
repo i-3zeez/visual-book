@@ -14,10 +14,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/041.svg",
-    "alt": "كرسي مدفوع إلى النافذة، ومستشفى رمادي في الضفة الأخرى من الشارع يذوب في ضباب الليل.",
-    "status": "placeholder",
-    "prompt": "Armchair pushed against a window at night, grey hospital building across the street dissolving into mist, melancholy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Glyphodes_bivitralis_on_night_window.jpg?width=1280",
+    "commons": "Glyphodes bivitralis on night window.jpg",
+    "alt": "عند النافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

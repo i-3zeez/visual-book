@@ -15,10 +15,10 @@
     "mood": "تهديد"
   },
   "image": {
-    "src": "/books/animal-farm/images/49.svg",
-    "alt": "سكويلر يصوّر نابليون بطلاً للمعركة، وبوكسر يقبل إذا قالها نابليون، وسكويلر يرمقه بنظرة قبيحة.",
-    "status": "placeholder",
-    "prompt": "A fat pig casting an ugly look with little twinkling eyes at a large trusting carthorse",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fat_Pig.jpg?width=1280",
+    "commons": "Fat Pig.jpg",
+    "alt": "نظرة قبيحة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

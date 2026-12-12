@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/wordsworth-poems/images/001.svg",
-    "alt": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
-    "status": "placeholder",
-    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Daffodils_by_the_Duddon_-_The_English_Lakes_-_A._Heaton_Cooper.jpg?width=1280",
+    "commons": "Daffodils by the Duddon - The English Lakes - A. Heaton Cooper.jpg",
+    "alt": "بحيرة النرجس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

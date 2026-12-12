@@ -15,10 +15,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/051.svg",
-    "alt": "الأم مغمى عليها على الأريكة، والأخت تبحث بين القوارير عن دواء، وقارورة مكسورة.",
-    "status": "placeholder",
-    "prompt": "Mother fainted on a sofa, sister searching among medicine bottles, a broken vial on the floor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%2C_Design_for_a_Sitting_Room_with_Sofa%2C_Two_Chairs%2C_and_Table%2C_1919_(CH_18684895).jpg?width=1280",
+    "commons": "Drawing, Design for a Sitting Room with Sofa, Two Chairs, and Table, 1919 (CH 18684895).jpg",
+    "alt": "إغماءة الأم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

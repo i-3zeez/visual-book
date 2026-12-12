@@ -16,10 +16,10 @@
     "mood": "رهبة، فضول"
   },
   "image": {
-    "src": "/books/animal-farm/images/13.svg",
-    "alt": "الحيوانات تدخل البيت على أطراف أظلافها، ومولي تتأمّل نفسها بشريط أزرق أمام المرآة، ويُتّخذ قرار بأن يكون البيت متحفاً.",
-    "status": "placeholder",
-    "prompt": "Animals tiptoeing in single file through a Victorian farmhouse with feather beds, mirrors, horsehair sofa and a lithograph of a queen over the mantel; a white mare holding a blue ribbon to her shoulder before a looking-glass",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Farmhouse_Interior'_by_Bernt_Gr%C3%B8nvold%2C_Bergen_Kunstmuseum.JPG?width=1280",
+    "commons": "'Farmhouse Interior' by Bernt Grønvold, Bergen Kunstmuseum.JPG",
+    "alt": "داخل البيت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/043.svg",
-    "alt": "مدينة هولندية بقنواتها وطواحينها تحت سماء غائمة.",
-    "status": "placeholder",
-    "prompt": "A Dutch town with canals and windmills under a cloudy sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dutch_Windmill_(9811704496).jpg?width=1280",
+    "commons": "Dutch Windmill (9811704496).jpg",
+    "alt": "لماذا أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

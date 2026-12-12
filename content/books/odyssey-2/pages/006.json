@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/odyssey-2/images/006.svg",
-    "alt": "سفينة سوداء تبحر ليلاً من مرفأ صخري وشراعها الأبيض منتفخ بالريح.",
-    "status": "placeholder",
-    "prompt": "A black ancient Greek ship sailing at night from a rocky harbor, white sail filled with wind, moonlit sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresco_of_the_Lady_of_Mycenae%2C_from_the_Acropolis_of_Mycenae%2C_13th_Cent._BC.jpg?width=1280",
+    "commons": "Fresco of the Lady of Mycenae, from the Acropolis of Mycenae, 13th Cent. BC.jpg",
+    "alt": "مرفأ إيثاكا ليلاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

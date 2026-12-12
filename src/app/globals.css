@@ -353,9 +353,6 @@ button { font: inherit; color: inherit; }
   to { transform: translate(var(--kb-x1), var(--kb-y1)) scale(var(--kb-s1)); }
 }
 @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
-.scene figcaption { margin-top: 0.9rem; display: flex; gap: 0.6rem; align-items: baseline; justify-content: space-between; }
-.scene figcaption strong { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--accent); }
-.scene figcaption p { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.8; }
 
 /* النص */
 .page-text { max-width: var(--measure); margin-inline: auto; width: 100%; }
@@ -437,7 +434,6 @@ button { font: inherit; color: inherit; }
   :root { --header-h: 56px; }
   .reader-bar .tools .hide-sm { display: none; }
   .player .placeholder-flag { display: none; }
-  .scene figcaption p { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -805,8 +801,6 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
   .prose { font-size: 1.05rem; }
 }
 
-/* القارئ: شارة «لوحة مؤقتة» لا تنكسر على سطرين */
-.scene figcaption .badge { white-space: nowrap; flex: none; }
 
 /* التذييل */
 .site-footer { text-align: start; padding: 2.8rem 0 2.2rem; background: color-mix(in srgb, var(--surface-2) 45%, transparent); }

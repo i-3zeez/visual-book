@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/inferno-6/images/002.svg",
-    "alt": "دار صناعة سفن في البندقية شتاءً، قدور قار تغلي وسفن على اليابسة.",
-    "status": "placeholder",
-    "prompt": "Venetian Arsenal shipyard in winter, cauldrons of pitch boiling, ships hauled ashore, medieval",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Canaletto_(1697-1768)_(school_of)_-_Venice%2C_The_Arsenale_-_FA.2359_-_Victoria_Gallery_%5E_Museum.jpg?width=1280",
+    "commons": "Canaletto (1697-1768) (school of) - Venice, The Arsenale - FA.2359 - Victoria Gallery ^ Museum.jpg",
+    "alt": "دار صناعة السفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

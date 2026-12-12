@@ -14,10 +14,10 @@
     "mood": "امتياز"
   },
   "image": {
-    "src": "/books/animal-farm/images/67.svg",
-    "alt": "واحد وثلاثون خنّوصاً، وأشرطة خضراء على الأذناب، ورائحة الشعير المطبوخ تعني جعة للخنازير.",
-    "status": "placeholder",
-    "prompt": "Piebald piglets in a farmhouse garden; a warm scent drifting from a small brew-house, hungry animals sniffing the air",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pig_and_piglets_-_Lost_Gardens_of_Heligan_-_Cornwall%2C_England_-_DSC02764.jpg?width=1280",
+    "commons": "Pig and piglets - Lost Gardens of Heligan - Cornwall, England - DSC02764.jpg",
+    "alt": "رائحة الشعير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

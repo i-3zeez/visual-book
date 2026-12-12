@@ -16,10 +16,10 @@
     "mood": "توجّس"
   },
   "image": {
-    "src": "/books/captains-daughter/images/017.svg",
-    "alt": "خان سهبيّ فقير يضيئه شعاع شمعة، والدليل الغريب بلحية سوداء يجلس على رفّ الموقد.",
-    "status": "placeholder",
-    "prompt": "Poor steppe inn lit by a single candle, black-bearded stranger sitting on the stove ledge, rough timber walls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Ivanovich_Shishkin_-_Lumbering%2C_1867.jpg?width=1280",
+    "commons": "Ivan Ivanovich Shishkin - Lumbering, 1867.jpg",
+    "alt": "في الخان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

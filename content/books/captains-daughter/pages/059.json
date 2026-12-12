@@ -14,10 +14,10 @@
     "mood": "قسوة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/059.svg",
-    "alt": "أسير باشكيري مشوّه يُقاد إلى فناء القلعة.",
-    "status": "placeholder",
-    "prompt": "A captured Bashkir prisoner led into a fortress yard, guards with muskets",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Allan%2C_David_-_Bashkirs_-_1814.jpg?width=1280",
+    "commons": "Allan, David - Bashkirs - 1814.jpg",
+    "alt": "الأسير الباشكيري",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

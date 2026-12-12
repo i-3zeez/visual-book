@@ -12,10 +12,10 @@
     "mood": "ضيق"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-4/images/002.svg",
-    "alt": "مائدة طعام طويلة في نُزُل صيفيّ جبليّ عليها أطباق وأكواب.",
-    "status": "placeholder",
-    "prompt": "A long dining table in a mountain summer hotel with plates and glasses, empty chairs",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel_Champlain_(in_the_Adirondack_Mountains%2C_N.Y.)._Dining_Room_LCCN2005686770.jpg?width=1280",
+    "commons": "Hotel Champlain (in the Adirondack Mountains, N.Y.). Dining Room LCCN2005686770.jpg",
+    "alt": "مائدة النُّزُل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

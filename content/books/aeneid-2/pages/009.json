@@ -12,10 +12,10 @@
     "mood": "فاجعة"
   },
   "image": {
-    "src": "/books/aeneid-2/images/009.svg",
-    "alt": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
-    "status": "placeholder",
-    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edward_Calvert_(1799-1883)_-_In_the_Aegean_Sea_-_WA1937.71_-_Ashmolean_Museum.jpg?width=1280",
+    "commons": "Edward Calvert (1799-1883) - In the Aegean Sea - WA1937.71 - Ashmolean Museum.jpg",
+    "alt": "طروادة تحترق",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/inferno-3/images/002.svg",
-    "alt": "صخور متكسّرة في دائرة على حافّة هاوية مظلمة، وقبر حجريّ كبير.",
-    "status": "placeholder",
-    "prompt": "Broken rocks in a circle at the edge of a dark abyss, a large stone tomb",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Haughton_(1865-1924)_-_The_Edge_of_the_Cliff%2C_Newlyn_-_LEAMG_%2C_A202.1927_-_Royal_Pump_Rooms.jpg?width=1280",
+    "commons": "Benjamin Haughton (1865-1924) - The Edge of the Cliff, Newlyn - LEAMG , A202.1927 - Royal Pump Rooms.jpg",
+    "alt": "على حافّة الجرف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "عبرة"
   },
   "image": {
-    "src": "/books/the-prince-2/images/016.svg",
-    "alt": "أطلال روما القديمة والكولوسيوم عند الغروب.",
-    "status": "placeholder",
-    "prompt": "Ruins of ancient Rome and the Colosseum at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Lorrain_-_Capriccio_with_ruins_of_the_Roman_Forum_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Claude Lorrain - Capriccio with ruins of the Roman Forum - Google Art Project.jpg",
+    "alt": "الأباطرة الرومان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

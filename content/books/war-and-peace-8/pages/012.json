@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/war-and-peace-8/images/012.svg",
-    "alt": "شجرة تفّاح وحيدة قرب بستان محفور حوله خندق في آخر النهار.",
-    "status": "placeholder",
-    "prompt": "A lone apple tree beside a ditched kitchen garden in an empty field at late afternoon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Haughton_(1865-1924)_-_Apple_Tree_-_1973-249_-_Portsmouth_Museums_and_Visitor_Services.jpg?width=1280",
+    "commons": "Benjamin Haughton (1865-1924) - Apple Tree - 1973-249 - Portsmouth Museums and Visitor Services.jpg",
+    "alt": "شجرة التفّاح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

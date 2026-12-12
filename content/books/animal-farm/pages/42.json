@@ -14,10 +14,10 @@
     "mood": "صدمة"
   },
   "image": {
-    "src": "/books/animal-farm/images/42.svg",
-    "alt": "الخريف والطاحونة نصف مكتملة، ثم عاصفة نوفمبر تهزّ المباني، وفي الصباح الطاحونة أطلال.",
-    "status": "placeholder",
-    "prompt": "Half-built stone windmill under a harvest moon with a carthorse working alone; then a November gale and dawn revealing the windmill in ruins",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/British_School_-_A_Windmill_by_Moonlight_by_Water_-_1401195_-_National_Trust.jpg?width=1280",
+    "commons": "British School - A Windmill by Moonlight by Water - 1401195 - National Trust.jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

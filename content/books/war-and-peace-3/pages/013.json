@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/013.svg",
-    "alt": "جسر طويل على الدانوب وعليه جنود ومدافع صامتة.",
-    "status": "placeholder",
-    "prompt": "A long bridge over the Danube with soldiers and silent cannons",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/August_von_Pettenkofen_-_Kaiser_Franz_Joseph_an_der_Taborbr%C3%BCcke%2C_1862.jpg?width=1280",
+    "commons": "August von Pettenkofen - Kaiser Franz Joseph an der Taborbrücke, 1862.jpg",
+    "alt": "جسر تابور",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

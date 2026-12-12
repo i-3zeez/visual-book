@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/odyssey-1/images/004.svg",
-    "alt": "جزيرة صخرية في بحر أزرق داكن وبيت كبير على التلّ.",
-    "status": "placeholder",
-    "prompt": "A rocky Greek island in a wine-dark sea with a large ancient house on the hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancient_Egypt_Duck_Head_Wood_End_of_Lyre_(28331654911).jpg?width=1280",
+    "commons": "Ancient Egypt Duck Head Wood End of Lyre (28331654911).jpg",
+    "alt": "إيثاكا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

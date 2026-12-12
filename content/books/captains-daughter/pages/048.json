@@ -14,10 +14,10 @@
     "mood": "خيبة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/048.svg",
-    "alt": "رسالة من الأب يرفض فيها الزواج، مفتوحة على مائدة خشبية بجانب شمعة.",
-    "status": "placeholder",
-    "prompt": "Opened letter on a wooden table beside a candle, wax seal broken, dim room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Haigh_Wood_(1856-1927)_-_Reading_the_Letter_-_NMW_A_5218_-_National_Museum_Cardiff.jpg?width=1280",
+    "commons": "Charles Haigh Wood (1856-1927) - Reading the Letter - NMW A 5218 - National Museum Cardiff.jpg",
+    "alt": "رسالة الأب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/shakespeare-sonnets/images/002.svg",
-    "alt": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
-    "status": "placeholder",
-    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Shakespeare_by_John_Taylor%2C_edited.jpg?width=1280",
+    "commons": "William Shakespeare by John Taylor, edited.jpg",
+    "alt": "حين أكون منبوذاً من الحظّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

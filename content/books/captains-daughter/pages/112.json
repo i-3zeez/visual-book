@@ -14,10 +14,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/captains-daughter/images/112.svg",
-    "alt": "ماشا جالسة على الأرض في ثوب قروي ممزّق، وأمامها إبريق ماء وكسرة خبز.",
-    "status": "placeholder",
-    "prompt": "Young woman sitting on the floor in torn peasant dress, water jug and bread before her",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1866_Jeff_Davies_Prisoner_Illus.jpg?width=1280",
+    "commons": "1866 Jeff Davies Prisoner Illus.jpg",
+    "alt": "ماشا السجينة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["freedom"]
+  "moods": [
+    "freedom"
+  ]
 }

@@ -14,10 +14,10 @@
     "mood": "لهفة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/097.svg",
-    "alt": "بيوتر على فرسه في السهب يقرأ ورقة مطويّة، والقوزاقي يبتعد عدواً.",
-    "status": "placeholder",
-    "prompt": "Young officer on horseback reading a folded note in the snowy steppe, a Cossack galloping away",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Shepherd_and_a_Rider_on_a_Country_Lane_Auguste-Xavier_Leprince.jpg?width=1280",
+    "commons": "A Shepherd and a Rider on a Country Lane Auguste-Xavier Leprince.jpg",
+    "alt": "رسالة ماشا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loyalty"]
+  "moods": [
+    "loyalty"
+  ]
 }

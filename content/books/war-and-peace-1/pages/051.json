@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/war-and-peace-1/images/051.svg",
-    "alt": "قصر كبير في موسكو ليلاً، ونوافذ مضاءة، وعربة تقف عند المدخل.",
-    "status": "placeholder",
-    "prompt": "A large Moscow mansion at night, lit windows, a carriage at the entrance",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian-Cossacks-on-March.jpg?width=1280",
+    "commons": "Russian-Cossacks-on-March.jpg",
+    "alt": "الفصل الخامس عشر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

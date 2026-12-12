@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/inferno-2/images/004.svg",
-    "alt": "أفلاك سماوية تدور حول نور بعيد.",
-    "status": "placeholder",
-    "prompt": "Celestial spheres turning around a distant light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CelestialSphere_P8260337.jpg?width=1280",
+    "commons": "CelestialSphere P8260337.jpg",
+    "alt": "عجلة الحظّ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "فخر"
   },
   "image": {
-    "src": "/books/inferno-5/images/002.svg",
-    "alt": "رجل مهيب بملامح ملكية يمشي في وادٍ صخريّ مظلم.",
-    "status": "placeholder",
-    "prompt": "A majestic man with royal bearing walking through a dark rocky valley",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Barker_(1769-1847)_-_A_Rocky_Landscape_-_732177_-_National_Trust.jpg?width=1280",
+    "commons": "Thomas Barker (1769-1847) - A Rocky Landscape - 732177 - National Trust.jpg",
+    "alt": "ياسون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

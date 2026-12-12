@@ -15,10 +15,10 @@
     "mood": "غرابة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/106.svg",
-    "alt": "كوخ فلاحي بجدران ملصقة بورق مذهّب، وبوغاتشوف في قفطان أحمر بين أعوانه.",
-    "status": "placeholder",
-    "prompt": "Peasant hut with gilded paper on walls, Pugachev in a red kaftan, two grim lieutenants",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Nikolayevich_Kramskoi_-_Portrait_of_Ivan_Ivanovich_Shishkin%2C_1880.jpg?width=1280",
+    "commons": "Ivan Nikolayevich Kramskoi - Portrait of Ivan Ivanovich Shishkin, 1880.jpg",
+    "alt": "القصر الكوخ",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

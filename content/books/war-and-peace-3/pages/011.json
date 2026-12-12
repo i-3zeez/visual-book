@@ -12,10 +12,10 @@
     "mood": "هيبة"
   },
   "image": {
-    "src": "/books/war-and-peace-3/images/011.svg",
-    "alt": "قاعة قصر نمساويّ فخمة بنوافذ عالية.",
-    "status": "placeholder",
-    "prompt": "A grand Austrian palace hall with tall windows",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Hoffelner_Hofburg_Schweizertor.jpg?width=1280",
+    "commons": "Franz Hoffelner Hofburg Schweizertor.jpg",
+    "alt": "في القصر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

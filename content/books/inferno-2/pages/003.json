@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/inferno-2/images/003.svg",
-    "alt": "صخور كبيرة تتدحرج في حلقة صخرية مظلمة.",
-    "status": "placeholder",
-    "prompt": "Huge boulders rolling in a dark rocky ring",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_formation_in_Fall_Canyon.jpg?width=1280",
+    "commons": "Rock formation in Fall Canyon.jpg",
+    "alt": "الأثقال المتدحرجة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

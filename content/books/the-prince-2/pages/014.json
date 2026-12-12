@@ -12,10 +12,10 @@
     "mood": "مكر"
   },
   "image": {
-    "src": "/books/the-prince-2/images/014.svg",
-    "alt": "ثعلب وأسد في غابة عند الغسق، بأسلوب لوحات عصر النهضة.",
-    "status": "placeholder",
-    "prompt": "A fox and a lion in a forest at dusk, Renaissance painting style",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wenceslas_Hollar_-_The_fox_and_the_lion.jpg?width=1280",
+    "commons": "Wenceslas Hollar - The fox and the lion.jpg",
+    "alt": "الثعلب والأسد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

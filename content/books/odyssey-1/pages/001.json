@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/odyssey-1/images/001.svg",
-    "alt": "جزيرة صخرية في بحر أزرق داكن وبيت كبير على التلّ.",
-    "status": "placeholder",
-    "prompt": "A rocky Greek island in a wine-dark sea with a large ancient house on the hill",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/William_H._Rau%2C_Bethlehem%2C_Calypso_Island%2C_c._1895%2C_NGA_165398.jpg?width=1280",
+    "commons": "William H. Rau, Bethlehem, Calypso Island, c. 1895, NGA 165398.jpg",
+    "alt": "إيثاكا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

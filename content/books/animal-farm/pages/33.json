@@ -16,10 +16,10 @@
     "mood": "رعب"
   },
   "image": {
-    "src": "/books/animal-farm/images/33.svg",
-    "alt": "تسعة كلاب ضخمة تطارد سنوبول عبر المرعى حتى ينسلّ من ثغرة في السياج، ثم تحيط بنابليون على المنصة.",
-    "status": "placeholder",
-    "prompt": "Nine huge dogs with brass-studded collars chasing a running pig across a long pasture toward a hedge, animals watching from the barn door",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mastiff_Pup.jpg?width=1280",
+    "commons": "Mastiff Pup.jpg",
+    "alt": "الكلاب التسعة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -38,5 +38,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["anxiety"]
+  "moods": [
+    "anxiety"
+  ]
 }

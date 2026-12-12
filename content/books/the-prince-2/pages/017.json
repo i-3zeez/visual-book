@@ -12,10 +12,10 @@
     "mood": "عبرة"
   },
   "image": {
-    "src": "/books/the-prince-2/images/017.svg",
-    "alt": "أطلال روما القديمة والكولوسيوم عند الغروب.",
-    "status": "placeholder",
-    "prompt": "Ruins of ancient Rome and the Colosseum at sunset",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_Museum_Painting_of_State_of_Excavation_in_1813_(48416261892).jpg?width=1280",
+    "commons": "Colosseum Museum Painting of State of Excavation in 1813 (48416261892).jpg",
+    "alt": "الأباطرة الرومان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

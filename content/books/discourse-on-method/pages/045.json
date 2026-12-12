@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/discourse-on-method/images/045.svg",
-    "alt": "مدينة هولندية بقنواتها وطواحينها تحت سماء غائمة.",
-    "status": "placeholder",
-    "prompt": "A Dutch town with canals and windmills under a cloudy sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_der_Heyden%2C_View_Down_a_Dutch_Canal%2C_c._1670%2C_NGA_135093.jpg?width=1280",
+    "commons": "Jan van der Heyden, View Down a Dutch Canal, c. 1670, NGA 135093.jpg",
+    "alt": "لماذا أكتب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

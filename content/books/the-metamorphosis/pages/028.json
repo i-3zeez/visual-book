@@ -16,10 +16,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/028.svg",
-    "alt": "شقّ ضوء من باب غرفة الجلوس حيث مصباح الغاز، وصمت بعد أمسيات كان الأب يقرأ فيها الجريدة بصوت عالٍ.",
-    "status": "placeholder",
-    "prompt": "Thin line of warm gaslight under a living room door, silent apartment in evening",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Elevation_of_a_paneled_interior_with_double_doors_and_gaslight_sconces_MET_DP811402.jpg?width=1280",
+    "commons": "Elevation of a paneled interior with double doors and gaslight sconces MET DP811402.jpg",
+    "alt": "ضوء الغاز في غرفة الجلوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -14,10 +14,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/captains-daughter/images/074.svg",
-    "alt": "غرفة ماشا وقد قلبها اللصوص، وقنديل صغير ما زال يشتعل، وبالاشكا تخرج من وراء الخزانة.",
-    "status": "placeholder",
-    "prompt": "Ransacked girl's room, broken wardrobe, small oil lamp still burning, maid emerging from behind",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Joseph_Fran%C3%A7ois_-_Marius_assis_sur_les_ruines_de_Carthage.jpg?width=1280",
+    "commons": "Pierre-Joseph François - Marius assis sur les ruines de Carthage.jpg",
+    "alt": "الغرفة المنهوبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

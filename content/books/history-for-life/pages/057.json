@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/057.svg",
-    "alt": "سفينة تقترب من ساحل أخضر بعد بحر مظلم.",
-    "status": "placeholder",
-    "prompt": "A ship approaching a green shore after a dark sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_off_the_Crimean_Coast_(Aivazovsky).jpg?width=1280",
+    "commons": "Ship off the Crimean Coast (Aivazovsky).jpg",
+    "alt": "يابسة!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

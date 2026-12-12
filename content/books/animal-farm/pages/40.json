@@ -15,10 +15,10 @@
     "mood": "ازدواجية"
   },
   "image": {
-    "src": "/books/animal-farm/images/40.svg",
-    "alt": "نابليون على أربع يملي أوامره على ويمبر الواقف على قدمين، والبشر يتجادلون في الحانات.",
-    "status": "placeholder",
-    "prompt": "A pig on all fours giving orders to a small man in a suit standing on two legs in a farmyard",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob_Smits_-_Portrait_of_a_Farmer_-_1914-HR_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg?width=1280",
+    "commons": "Jakob Smits - Portrait of a Farmer - 1914-HR - Museum of Fine Arts Ghent (MSK).jpg",
+    "alt": "ويمبر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

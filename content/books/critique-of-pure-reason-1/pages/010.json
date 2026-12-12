@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-1/images/010.svg",
-    "alt": "الشمس في المركز والكواكب تدور حولها في سماء صافية.",
-    "status": "placeholder",
-    "prompt": "The sun at the centre with planets orbiting in a clear sky",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dish_with_IHS_monogram%2C_armillary_sphere%2C_and_Portuguese_royal_arms_MET_DP349128.jpg?width=1280",
+    "commons": "Dish with IHS monogram, armillary sphere, and Portuguese royal arms MET DP349128.jpg",
+    "alt": "ثورة كوبرنيكوس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

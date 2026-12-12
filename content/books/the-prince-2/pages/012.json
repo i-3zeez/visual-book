@@ -12,10 +12,10 @@
     "mood": "مكر"
   },
   "image": {
-    "src": "/books/the-prince-2/images/012.svg",
-    "alt": "ثعلب وأسد في غابة عند الغسق، بأسلوب لوحات عصر النهضة.",
-    "status": "placeholder",
-    "prompt": "A fox and a lion in a forest at dusk, Renaissance painting style",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Common_foxes_in_the_snow.jpg?width=1280",
+    "commons": "Common foxes in the snow.jpg",
+    "alt": "الثعلب والأسد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

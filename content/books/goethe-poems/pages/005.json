@@ -12,10 +12,10 @@
     "mood": "سكون"
   },
   "image": {
-    "src": "/books/goethe-poems/images/005.svg",
-    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
-    "status": "placeholder",
-    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiny_wild_flower_with_white_petals_(original).jpg?width=1280",
+    "commons": "Tiny wild flower with white petals (original).jpg",
+    "alt": "وجدتُها",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

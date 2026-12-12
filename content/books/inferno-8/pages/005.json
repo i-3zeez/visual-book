@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-8/images/005.svg",
-    "alt": "أشكال كالأبراج العالية تلوح في ظلمة رمادية.",
-    "status": "placeholder",
-    "prompt": "Shapes like tall towers looming through grey murk, colossal silhouettes, no faces",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_Dark_Spruce_Forest_-_MM.M.00626_-_Munch_Museum.jpg?width=1280",
+    "commons": "Edvard Munch - Dark Spruce Forest - MM.M.00626 - Munch Museum.jpg",
+    "alt": "الأبراج في الضباب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

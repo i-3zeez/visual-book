@@ -12,10 +12,10 @@
     "mood": "عزم"
   },
   "image": {
-    "src": "/books/odyssey-2/images/008.svg",
-    "alt": "سفينة سوداء تبحر ليلاً من مرفأ صخري وشراعها الأبيض منتفخ بالريح.",
-    "status": "placeholder",
-    "prompt": "A black ancient Greek ship sailing at night from a rocky harbor, white sail filled with wind, moonlit sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Etruscan_-_Bucchero_Amphora_with_Figures_-_Walters_4899.jpg?width=1280",
+    "commons": "Etruscan - Bucchero Amphora with Figures - Walters 4899.jpg",
+    "alt": "مرفأ إيثاكا ليلاً",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

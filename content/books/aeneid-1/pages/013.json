@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/aeneid-1/images/013.svg",
-    "alt": "سفن قديمة تتقاذفها أمواج عاتية تحت سماء سوداء يشقّها البرق.",
-    "status": "placeholder",
-    "prompt": "Ancient ships tossed by huge waves under a black sky split by lightning, dramatic seascape",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Trireme_of_Napoleon_III_under_construction%2C_side_view_(cropped).jpg?width=1280",
+    "commons": "Trireme of Napoleon III under construction, side view (cropped).jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "أسى"
   },
   "image": {
-    "src": "/books/metamorphoses-1/images/002.svg",
-    "alt": "جناحان من ريش وشمع فوق بحر إيجة تحت شمس حارقة.",
-    "status": "placeholder",
-    "prompt": "Feathered wings above the Aegean sea under a blazing sun, scattered feathers on the waves",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_WGA03321.jpg?width=1280",
+    "commons": "Pieter Bruegel the Elder - Landscape with the Fall of Icarus - WGA03321.jpg",
+    "alt": "إيكاروس",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

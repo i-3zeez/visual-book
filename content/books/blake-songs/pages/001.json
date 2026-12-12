@@ -12,10 +12,10 @@
     "mood": "بهجة"
   },
   "image": {
-    "src": "/books/blake-songs/images/001.svg",
-    "alt": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
-    "status": "placeholder",
-    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Songs_of_Innocence-_Introduction_MET_DP816577.jpg?width=1280",
+    "commons": "Songs of Innocence- Introduction MET DP816577.jpg",
+    "alt": "وادي الراعي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

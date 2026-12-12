@@ -14,10 +14,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/042.svg",
-    "alt": "كرسي مدفوع إلى النافذة، ومستشفى رمادي في الضفة الأخرى من الشارع يذوب في ضباب الليل.",
-    "status": "placeholder",
-    "prompt": "Armchair pushed against a window at night, grey hospital building across the street dissolving into mist, melancholy",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Sloan%2C_%22Night_Windows%22_2013_20v1.jpg?width=1280",
+    "commons": "John Sloan, \"Night Windows\" 2013 20v1.jpg",
+    "alt": "عند النافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "حزن"
   },
   "image": {
-    "src": "/books/inferno-1/images/005.svg",
-    "alt": "زورق قديم على نهر قاتم وجموع على الضفّة.",
-    "status": "placeholder",
-    "prompt": "An old boat on a dark river with crowds on the bank",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Acheron_(ship%2C_2007)_%26_Acheron_II_(ship%2C_2008)_Noordzeekanaal.JPG?width=1280",
+    "commons": "Acheron (ship, 2007) & Acheron II (ship, 2008) Noordzeekanaal.JPG",
+    "alt": "نهر آخيرون",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

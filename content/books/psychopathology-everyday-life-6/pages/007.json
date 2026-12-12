@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-6/images/007.svg",
-    "alt": "حقل سباق خيل خالٍ في يوم غائم.",
-    "status": "placeholder",
-    "prompt": "An empty horse racing field on an overcast day",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Bodmer_-_Horse_Racing_of_the_Sioux_(Source).jpg?width=1280",
+    "commons": "Karl Bodmer - Horse Racing of the Sioux (Source).jpg",
+    "alt": "سباق الخيل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/war-and-peace-2/images/033.svg",
-    "alt": "الدانوب عند الغروب وجبال زرقاء بعيدة وغابات صنوبر في الضباب.",
-    "status": "placeholder",
-    "prompt": "The Danube at sunset, distant blue mountains and pine forests in mist",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Ensor_(1876)_Fort_Napoleon_001.jpg?width=1280",
+    "commons": "James Ensor (1876) Fort Napoleon 001.jpg",
+    "alt": "سماء الدانوب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

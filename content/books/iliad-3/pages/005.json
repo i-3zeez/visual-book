@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/iliad-3/images/005.svg",
-    "alt": "أبراج سور حجري قديم تطلّ على سهل واسع وجيشين متقابلين في البعيد.",
-    "status": "placeholder",
-    "prompt": "Ancient stone walls and towers of Troy overlooking a wide plain with two distant armies facing each other, golden evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_fresco_depicting_the_arrival_of_the_Trojan_horse_before_the_gates_of_Troy_found_in_the_House_of_Cipius_Pamphilus_Felix_(Pompeii_VII_6%2C38).jpg?width=1280",
+    "commons": "Roman fresco depicting the arrival of the Trojan horse before the gates of Troy found in the House of Cipius Pamphilus Felix (Pompeii VII 6,38).jpg",
+    "alt": "سور طروادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

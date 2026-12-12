@@ -16,10 +16,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/012.svg",
-    "alt": "بهو شقة قديم، ووكيل الشركة بمعطف رسمي يقف أمام الباب المغلق، والأب والأم خلفه قلقين.",
-    "status": "placeholder",
-    "prompt": "Old apartment hallway, company manager in formal coat standing before a locked bedroom door, worried elderly parents behind him",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_half_of_a_Hawaiian_businessman._LCCN2017658584.jpg?width=1280",
+    "commons": "Portrait half of a Hawaiian businessman. LCCN2017658584.jpg",
+    "alt": "الوكيل في البهو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

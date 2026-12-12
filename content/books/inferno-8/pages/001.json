@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/inferno-8/images/001.svg",
-    "alt": "خندق صخريّ مظلم يتصاعد منه بخار كثيف.",
-    "status": "placeholder",
-    "prompt": "A dark rocky ditch with heavy vapour rising, gloomy, no people",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Steam_Fumarole_Field_(11870662926).jpg?width=1280",
+    "commons": "Steam Fumarole Field (11870662926).jpg",
+    "alt": "الخندق الأخير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

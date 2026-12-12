@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/shakespeare-sonnets/images/005.svg",
-    "alt": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
-    "status": "placeholder",
-    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_Autumn_Trees_(1878).jpg?width=1280",
+    "commons": "Winslow Homer - Autumn Trees (1878).jpg",
+    "alt": "ذلك الفصل من العام",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/critique-of-pure-reason-6/images/002.svg",
-    "alt": "مرآة قديمة معتمة في غرفة هادئة.",
-    "status": "placeholder",
-    "prompt": "An old dim mirror in a quiet room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_mirror_(France).jpg?width=1280",
+    "commons": "Golden mirror (France).jpg",
+    "alt": "المرآة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-4/images/001.svg",
-    "alt": "بيانو كبير مفتوح في قاعة موسيقى خالية في القرن التاسع عشر.",
-    "status": "placeholder",
-    "prompt": "An open grand piano in an empty nineteenth-century concert hall",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Upright_Cabinet_Piano_MET_DT11863.jpg?width=1280",
+    "commons": "Upright Cabinet Piano MET DT11863.jpg",
+    "alt": "عازف البيانو",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

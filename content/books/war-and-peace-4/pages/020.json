@@ -12,10 +12,10 @@
     "mood": "اندفاع"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/020.svg",
-    "alt": "شجرة منفردة في حقل حصيد وخيّالة يعدون نحو الأفق.",
-    "status": "placeholder",
-    "prompt": "A lone tree in a stubble field and cavalry galloping toward the horizon",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Borodino_panorama_-_detail_03.jpg?width=1280",
+    "commons": "Battle of Borodino panorama - detail 03.jpg",
+    "alt": "الشجرة المنفردة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

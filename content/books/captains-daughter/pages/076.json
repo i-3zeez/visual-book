@@ -14,10 +14,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/captains-daughter/images/076.svg",
-    "alt": "غرفة ماشا وقد قلبها اللصوص، وقنديل صغير ما زال يشتعل، وبالاشكا تخرج من وراء الخزانة.",
-    "status": "placeholder",
-    "prompt": "Ransacked girl's room, broken wardrobe, small oil lamp still burning, maid emerging from behind",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_B%C3%B6cklin_-_Ruine_am_Meer_(1881).jpg?width=1280",
+    "commons": "Arnold Böcklin - Ruine am Meer (1881).jpg",
+    "alt": "الغرفة المنهوبة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

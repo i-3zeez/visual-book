@@ -12,10 +12,10 @@
     "mood": "خطر"
   },
   "image": {
-    "src": "/books/caucasian-prisoner/images/001.svg",
-    "alt": "قافلة تعبر وادياً جبلياً، وفارس روسي يطارده فرسان من أهل الجبل.",
-    "status": "placeholder",
-    "prompt": "A convoy crossing a mountain valley in the Caucasus, a Russian officer on horseback pursued by mountain riders",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aivazovsky_Ivan_Konstantinovich_-_Caucasus_mountains_from_the_sea_(1899).jpg?width=1280",
+    "commons": "Aivazovsky Ivan Konstantinovich - Caucasus mountains from the sea (1899).jpg",
+    "alt": "الطريق والأسر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

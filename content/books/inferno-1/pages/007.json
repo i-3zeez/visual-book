@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/inferno-1/images/007.svg",
-    "alt": "قلعة بسبعة أسوار في مرج أخضر مضيء وسط الظلام.",
-    "status": "placeholder",
-    "prompt": "A castle with seven walls in a bright green meadow amid darkness",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Unknown_artist_-_Rocky_Landscape_-_824048_-_National_Trust.jpg?width=1280",
+    "commons": "Unknown artist - Rocky Landscape - 824048 - National Trust.jpg",
+    "alt": "القلعة النبيلة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

@@ -12,10 +12,10 @@
     "mood": "حسم"
   },
   "image": {
-    "src": "/books/macbeth-mutran/images/029.svg",
-    "alt": "جنود يحملون أغصان الشجر ويتقدّمون نحو قلعة.",
-    "status": "placeholder",
-    "prompt": "Soldiers carrying tree branches advancing toward a castle",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Birnam_Wood_comes_to_Dunsinane._Illustration_for_Macbeth%2C_1912.jpg?width=1280",
+    "commons": "Birnam Wood comes to Dunsinane. Illustration for Macbeth, 1912.jpg",
+    "alt": "الغابة تزحف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

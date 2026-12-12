@@ -14,10 +14,10 @@
     "mood": "مفاجأة"
   },
   "image": {
-    "src": "/books/captains-daughter/images/120.svg",
-    "alt": "ضباط هوسار حول مائدة في بيت مضاء، والرائد زورين يلتفت مدهوشاً.",
-    "status": "placeholder",
-    "prompt": "Hussar officers around a table in a lit house, a major turning in surprise",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Heroic_Hungarian_Hussars_attack_in_Krasnik%2C_Poland_23._August_1914.jpg?width=1280",
+    "commons": "Heroic Hungarian Hussars attack in Krasnik, Poland 23. August 1914.jpg",
+    "alt": "زورين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["friendship"]
+  "moods": [
+    "friendship"
+  ]
 }

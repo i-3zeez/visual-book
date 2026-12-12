@@ -14,10 +14,10 @@
     "mood": "كآبة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/002.svg",
-    "alt": "نافذة مبتلّة بقطرات المطر تطلّ على شارع رمادي، وصوت المطر على حافّة الصفيح.",
-    "status": "placeholder",
-    "prompt": "Rain drops on a window pane, grey overcast street outside, gloomy morning light in a small room",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg?width=1280",
+    "commons": "Summer rain on window pane. - Flickr - Charos Pix.jpg",
+    "alt": "مطر على زجاج النافذة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

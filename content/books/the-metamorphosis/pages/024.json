@@ -17,10 +17,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/024.svg",
-    "alt": "باب ينفتح ببطء، والوكيل يتراجع نحو السلّم ويده على فمه، والأم ساقطة على الأرض، والأب يقبض يده.",
-    "status": "placeholder",
-    "prompt": "Bedroom door slowly opening, horrified manager backing toward the staircase hand over mouth, mother collapsing, father clenching his fist, dramatic light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/New_Place_Bristol_Staircase_Lutyens_Houses_and_Gardens_1913_Page225.jpg?width=1280",
+    "commons": "New Place Bristol Staircase Lutyens Houses and Gardens 1913 Page225.jpg",
+    "alt": "الباب ينفتح",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

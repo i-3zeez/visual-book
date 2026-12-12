@@ -12,10 +12,10 @@
     "mood": "دهشة"
   },
   "image": {
-    "src": "/books/inferno-6/images/003.svg",
-    "alt": "بطّة تغطس في ماء داكن وصقر يحوم فوقها.",
-    "status": "placeholder",
-    "prompt": "A duck diving into dark water as a falcon swoops above",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dutch_Artist_Falconry.JPG?width=1280",
+    "commons": "Dutch Artist Falconry.JPG",
+    "alt": "البطّة والصقر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

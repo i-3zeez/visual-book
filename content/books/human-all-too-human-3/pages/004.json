@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/004.svg",
-    "alt": "أوراق نوتة موسيقية مكتوبة بخطّ اليد ومشطوب بعضها، بجوار شمعة.",
-    "status": "placeholder",
-    "prompt": "Handwritten music sheets with crossed-out passages beside a candle",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_opus_101_manuscript_(part_1).jpg?width=1280",
+    "commons": "Beethoven opus 101 manuscript (part 1).jpg",
+    "alt": "دفاتر بيتهوفن",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

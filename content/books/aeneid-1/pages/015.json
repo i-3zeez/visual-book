@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/aeneid-1/images/015.svg",
-    "alt": "سفن قديمة تتقاذفها أمواج عاتية تحت سماء سوداء يشقّها البرق.",
-    "status": "placeholder",
-    "prompt": "Ancient ships tossed by huge waves under a black sky split by lightning, dramatic seascape",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Lorrain_-_Harbour_Scene_at_Sunset_-_WGA04987.jpg?width=1280",
+    "commons": "Claude Lorrain - Harbour Scene at Sunset - WGA04987.jpg",
+    "alt": "العاصفة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

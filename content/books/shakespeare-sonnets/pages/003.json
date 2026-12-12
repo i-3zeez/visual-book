@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/shakespeare-sonnets/images/003.svg",
-    "alt": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
-    "status": "placeholder",
-    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Reverie_MET_DP143204.jpg?width=1280",
+    "commons": "Reverie MET DP143204.jpg",
+    "alt": "حين أستدعي إلى مجالس الفكر الصامت",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

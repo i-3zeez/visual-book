@@ -12,10 +12,10 @@
     "mood": "حيرة"
   },
   "image": {
-    "src": "/books/war-and-peace-7/images/016.svg",
-    "alt": "أرتال جنود تسير في ضباب كثيف بين الشجيرات.",
-    "status": "placeholder",
-    "prompt": "Columns of soldiers marching in thick fog among bushes, 1805",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_Aivazovsky_-_Tempest_by_Sounion.jpg?width=1280",
+    "commons": "Ivan Aivazovsky - Tempest by Sounion.jpg",
+    "alt": "الأرتال في الضباب",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

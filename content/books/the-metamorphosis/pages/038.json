@@ -16,10 +16,10 @@
     "mood": "قلق"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/038.svg",
-    "alt": "الأب يفتح صندوقاً حديدياً صغيراً ويُخرج أوراقاً ودفاتر حسابات على مائدة، والأم والأخت تصغيان.",
-    "status": "placeholder",
-    "prompt": "Father opening a small iron strongbox at a table, papers and account books, mother and daughter listening under a lamp",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Strongbox%2C_15th_century_(CH_18338345-2).jpg?width=1280",
+    "commons": "Strongbox, 15th century (CH 18338345-2).jpg",
+    "alt": "حساب الأسرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

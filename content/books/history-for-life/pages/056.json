@@ -12,10 +12,10 @@
     "mood": "رجاء"
   },
   "image": {
-    "src": "/books/history-for-life/images/056.svg",
-    "alt": "سفينة تقترب من ساحل أخضر بعد بحر مظلم.",
-    "status": "placeholder",
-    "prompt": "A ship approaching a green shore after a dark sea",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Walters_-_The_clipper_ship_%E2%80%9EChallenge%E2%80%9C_arriving_off_the_coast_of_England.jpg?width=1280",
+    "commons": "Samuel Walters - The clipper ship „Challenge“ arriving off the coast of England.jpg",
+    "alt": "يابسة!",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

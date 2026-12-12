@@ -15,10 +15,10 @@
     "mood": "فزع"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/049.svg",
-    "alt": "الأم مغمى عليها على الأريكة، والأخت تبحث بين القوارير عن دواء، وقارورة مكسورة.",
-    "status": "placeholder",
-    "prompt": "Mother fainted on a sofa, sister searching among medicine bottles, a broken vial on the floor",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/PA_Schou%2C_Interi%C3%B8r_fra_en_stue%2C_hvor_en_ung_mand_ligger_hensl%C3%A6ngt_i_en_sofa_og_spiller_lut%2C_aften%2C_%2C_KMShm18%2C_Statens_Museum_for_Kunst.jpg?width=1280",
+    "commons": "PA Schou, Interiør fra en stue, hvor en ung mand ligger henslængt i en sofa og spiller lut, aften, , KMShm18, Statens Museum for Kunst.jpg",
+    "alt": "إغماءة الأم",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

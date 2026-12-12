@@ -16,10 +16,10 @@
     "mood": "توجّس"
   },
   "image": {
-    "src": "/books/captains-daughter/images/012.svg",
-    "alt": "خان سهبيّ فقير يضيئه شعاع شمعة، والدليل الغريب بلحية سوداء يجلس على رفّ الموقد.",
-    "status": "placeholder",
-    "prompt": "Poor steppe inn lit by a single candle, black-bearded stranger sitting on the stove ledge, rough timber walls",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Goodwin_Kilburne_A_meal_stop_at_a_coaching_inn.jpg?width=1280",
+    "commons": "George Goodwin Kilburne A meal stop at a coaching inn.jpg",
+    "alt": "في الخان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

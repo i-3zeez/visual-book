@@ -12,10 +12,10 @@
     "mood": "حنين"
   },
   "image": {
-    "src": "/books/inferno-5/images/006.svg",
-    "alt": "بحيرة جبلية صافية عند سفح جبال الألب ومراعٍ خضراء.",
-    "status": "placeholder",
-    "prompt": "A clear mountain lake at the foot of the Alps with green pastures",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washerwomen_on_Lake_Garda_(1888)%2C_by_Ettore_Tito.jpg?width=1280",
+    "commons": "Washerwomen on Lake Garda (1888), by Ettore Tito.jpg",
+    "alt": "بحيرة غاردا",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

@@ -12,10 +12,10 @@
     "mood": "أسر"
   },
   "image": {
-    "src": "/books/caucasian-prisoner/images/007.svg",
-    "alt": "قرية حجرية على سفح جبل، وأسير مقيّد يجلس في حظيرة.",
-    "status": "placeholder",
-    "prompt": "A stone mountain village on a slope, a shackled prisoner sitting in a barn",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/In_the_mountains_of_the_Caucasus.jpg?width=1280",
+    "commons": "In the mountains of the Caucasus.jpg",
+    "alt": "في القرية الجبلية",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

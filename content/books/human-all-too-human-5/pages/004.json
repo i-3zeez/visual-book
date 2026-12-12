@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/human-all-too-human-5/images/004.svg",
-    "alt": "أعمدة معبد إغريقيّ حجرية في ضوء العصر.",
-    "status": "placeholder",
-    "prompt": "Stone columns of a Greek temple in afternoon light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Doric_facade_columns_of_the_Neues_Museum.jpg?width=1280",
+    "commons": "Doric facade columns of the Neues Museum.jpg",
+    "alt": "أعمدة الحجر",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

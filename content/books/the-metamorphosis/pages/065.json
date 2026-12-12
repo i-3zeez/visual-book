@@ -14,10 +14,10 @@
     "mood": "غربة"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/065.svg",
-    "alt": "ثلاثة سادة ملتحون يجلسون إلى رأس المائدة ويتفحّصون الطعام، والأسرة واقفة في الخدمة.",
-    "status": "placeholder",
-    "prompt": "Three bearded gentlemen lodgers seated at the head of a dining table inspecting food, family standing aside serving",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dining_Table.JPG?width=1280",
+    "commons": "Dining Table.JPG",
+    "alt": "المستأجرون الثلاثة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

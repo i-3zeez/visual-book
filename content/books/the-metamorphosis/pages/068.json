@@ -17,10 +17,10 @@
     "mood": "شجن"
   },
   "image": {
-    "src": "/books/the-metamorphosis/images/068.svg",
-    "alt": "الفتاة تعزف الكمان أمام نوتة، وضوء دافئ، وظلّ ينسلّ من باب مفتوح نحو الموسيقى.",
-    "status": "placeholder",
-    "prompt": "Young woman playing the violin by a music stand in warm lamplight, three lodgers bored by the window, a dark shape creeping from a doorway toward the music",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Frans_Hals_-_The_Violin_Player%2C_in_Yerkes_collection_catalog.jpg?width=1280",
+    "commons": "Frans Hals - The Violin Player, in Yerkes collection catalog.jpg",
+    "alt": "عزف الكمان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

@@ -12,10 +12,10 @@
     "mood": "حكمة"
   },
   "image": {
-    "src": "/books/human-all-too-human-3/images/007.svg",
-    "alt": "مرسم فيه لوحات غير مكتملة وفرش وألوان.",
-    "status": "placeholder",
-    "prompt": "A painter's studio with unfinished canvases, brushes and paints",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Painter_in_his_Studio_by_Pietro_Longhi%2C_c._1741-44%2C_Getty_Center.JPG?width=1280",
+    "commons": "The Painter in his Studio by Pietro Longhi, c. 1741-44, Getty Center.JPG",
+    "alt": "ورشة الرسّام",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.06,

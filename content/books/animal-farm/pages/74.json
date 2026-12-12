@@ -14,10 +14,10 @@
     "mood": "كذب فاجر"
   },
   "image": {
-    "src": "/books/animal-farm/images/74.svg",
-    "alt": "سكويلر يمسح دمعة ويروي «كلمات بوكسر الأخيرة»، ويفسّر الكتابة على الشاحنة.",
-    "status": "placeholder",
-    "prompt": "A fat pig wiping away a tear with his trotter while addressing grieving animals",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pig_Market.jpg?width=1280",
+    "commons": "Pig Market.jpg",
+    "alt": "آخر الكلمات",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -36,5 +36,7 @@
     "pronunciations": []
   },
   "editorialNotes": [],
-  "moods": ["loss"]
+  "moods": [
+    "loss"
+  ]
 }

@@ -12,10 +12,10 @@
     "mood": "ترقّب"
   },
   "image": {
-    "src": "/books/iliad-3/images/004.svg",
-    "alt": "أبراج سور حجري قديم تطلّ على سهل واسع وجيشين متقابلين في البعيد.",
-    "status": "placeholder",
-    "prompt": "Ancient stone walls and towers of Troy overlooking a wide plain with two distant armies facing each other, golden evening light",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/City_Walls%2C_Tangier%2C_by_Henry_Ossawa_Tanner.jpg?width=1280",
+    "commons": "City Walls, Tangier, by Henry Ossawa Tanner.jpg",
+    "alt": "سور طروادة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

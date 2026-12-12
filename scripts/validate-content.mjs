@@ -59,6 +59,7 @@ for (const slug of await listBooks()) {
   const missing = (book.pages ?? []).filter((id) => !pageFiles.includes(id));
   if (missing.length) warnings.push(where(`صفحات مذكورة في book.json وملفاتها غير موجودة (ستُتجاهل): ${missing.join("، ")}`));
   if (!pageFiles.length) warnings.push(where("لا توجد صفحات بعد"));
+  const seenImages = new Map(); // لا تتكرّر صورة داخل الكتاب الواحد
   for (const id of pageFiles) {
     const at = (m) => where(`صفحة ${id}: ${m}`);
     let page;
@@ -66,7 +67,14 @@ for (const slug of await listBooks()) {
     catch (e) { errors.push(at(`ملف غير صالح (${e.message})`)); continue; }
     if (typeof page.text !== "string" || !page.text.trim()) errors.push(at("النص فارغ"));
     checkMoods(page.moods, at);
-    if (page.image?.src && !(await exists(publicPath(page.image.src)))) errors.push(at(`الصورة غير موجودة: ${page.image.src}`));
+    if (page.image?.src) {
+      if (seenImages.has(page.image.src)) errors.push(at(`الصورة مكرّرة (مستعملة في الصفحة ${seenImages.get(page.image.src)})`));
+      else seenImages.set(page.image.src, id);
+    }
+    // صور الصفحات من ويكيميديا كومنز (رابط خارجي) أو ملف داخل public
+    if (page.image?.src?.startsWith("https://")) {
+      if (!page.image.src.startsWith("https://commons.wikimedia.org/wiki/Special:FilePath/")) errors.push(at(`رابط الصورة يجب أن يكون من ويكيميديا كومنز: ${page.image.src}`));
+    } else if (page.image?.src && !(await exists(publicPath(page.image.src)))) errors.push(at(`الصورة غير موجودة: ${page.image.src}`));
     if (page.audio?.src && !(await exists(publicPath(page.audio.src)))) errors.push(at(`الصوت غير موجود: ${page.audio.src}`));
     const words = page.timing?.words ?? [];
     if (page.audio?.src && !words.length) warnings.push(at("لا يوجد توقيت للكلمات؛ لن يعمل التظليل المتزامن"));

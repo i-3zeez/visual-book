@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/inferno-3/images/001.svg",
-    "alt": "صخور متكسّرة في دائرة على حافّة هاوية مظلمة، وقبر حجريّ كبير.",
-    "status": "placeholder",
-    "prompt": "Broken rocks in a circle at the edge of a dark abyss, a large stone tomb",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/A_lion_sitting_on_the_edge_of_a_cliff.jpg?width=1280",
+    "commons": "A lion sitting on the edge of a cliff.jpg",
+    "alt": "على حافّة الجرف",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

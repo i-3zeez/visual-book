@@ -12,10 +12,10 @@
     "mood": "رهبة"
   },
   "image": {
-    "src": "/books/war-and-peace-4/images/012.svg",
-    "alt": "وادٍ مغطّى بدخان البارود وصفوف جنود رمادية.",
-    "status": "placeholder",
-    "prompt": "A valley covered in gunpowder smoke with grey ranks of soldiers",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Remington_-_Hussar%2C_Russian_Guard_Corps.JPG?width=1280",
+    "commons": "Remington - Hussar, Russian Guard Corps.JPG",
+    "alt": "الدخان في الوادي",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

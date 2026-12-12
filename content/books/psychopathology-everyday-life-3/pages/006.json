@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-3/images/006.svg",
-    "alt": "صكّ بريديّ قديم وقطع نقود نمساوية على مكتب.",
-    "status": "placeholder",
-    "prompt": "An old postal savings cheque and Austrian coins on a desk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/1010_Wien%2C_%C3%96sterreichische_Postsparkasse_2023-05-15.jpg?width=1280",
+    "commons": "1010 Wien, Österreichische Postsparkasse 2023-05-15.jpg",
+    "alt": "صكّ صندوق التوفير",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.03,

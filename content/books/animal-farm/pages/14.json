@@ -15,10 +15,10 @@
     "mood": "تأسيس، فخر"
   },
   "image": {
-    "src": "/books/animal-farm/images/14.svg",
-    "alt": "سنوبول يطمس «مزرعة مانور» على البوّابة ويكتب «مزرعة الحيوان»، ثم يخطّ الوصايا السبع على جدار الحظيرة.",
-    "status": "placeholder",
-    "prompt": "A white pig on a ladder painting large white letters on a tarred barn end wall while a small fat pig holds the paint pot; earlier a five-barred gate with a freshly painted name board",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Zoff_-_Barn_in_Stainz.jpg?width=1280",
+    "commons": "Alfred Zoff - Barn in Stainz.jpg",
+    "alt": "مزرعة الحيوان",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.12,
@@ -43,5 +43,7 @@
       "note": "في الأصل كُتبت كلمة friend خطأً freind؛ فاختيرت «صديك» لتؤدّي الخطأ الإملائي نفسه بالعربية."
     }
   ],
-  "moods": ["joy"]
+  "moods": [
+    "joy"
+  ]
 }

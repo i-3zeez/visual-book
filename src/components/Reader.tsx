@@ -144,15 +144,6 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={page.image.src} alt={page.image.alt} />
             </div>
-            {page.scene && (
-              <figcaption>
-                <div>
-                  <strong>{page.scene.title}</strong>
-                  <p>{page.scene.description}</p>
-                </div>
-                {page.image.status === "placeholder" && <span className="badge" title="ستُستبدل بلوحة نهائية">لوحة مؤقتة</span>}
-              </figcaption>
-            )}
           </figure>
         )}
 

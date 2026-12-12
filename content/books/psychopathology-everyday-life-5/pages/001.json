@@ -12,10 +12,10 @@
     "mood": "تأمّل"
   },
   "image": {
-    "src": "/books/psychopathology-everyday-life-5/images/001.svg",
-    "alt": "صندوق بريد قديم على رصيف شارع فيينيّ.",
-    "status": "placeholder",
-    "prompt": "An old mailbox on a Viennese street sidewalk",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund_Freud_Museum_Vienna%2C_Medical_bag_(2019).jpg?width=1280",
+    "commons": "Sigmund Freud Museum Vienna, Medical bag (2019).jpg",
+    "alt": "صندوق البريد",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

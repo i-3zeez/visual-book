@@ -46,9 +46,12 @@ export function PersonCard({ p }: { p: PersonCardData }) {
       <span className="pp-card-text">
         <span className="pp-card-name">{p.name}<Flag code={p.country} /></span>
         {p.epithet && <span className="pp-card-epithet">{p.epithet}</span>}
-        <span className="pp-card-meta">{p.roles.slice(0, 2).join("، ")} · {p.span}</span>
-        <span className="pp-card-tags">
-          {p.fields.slice(0, 2).map((f) => <span key={f} className="pp-tag" data-field={f}>{FIELD_LABELS[f]}</span>)}
+        <span className="pp-card-meta">{p.roles.slice(0, 2).join("، ")}</span>
+        <span className="pp-card-foot">
+          <span className="pp-card-span">{p.span}</span>
+          <span className="pp-card-tags">
+            {p.fields.slice(0, 2).map((f) => <span key={f} className="pp-tag" data-field={f}>{FIELD_LABELS[f]}</span>)}
+          </span>
         </span>
       </span>
     </Link>

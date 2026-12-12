@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "shore",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "سفن الإغريق",
+    "kind": "shore",
+    "mood": "عزم",
+    "description": "صفوف طويلة من السفن السوداء على الشاطئ وجيش يتدفّق في السهل.",
+    "prompt": "Long rows of ancient Greek black ships on a beach and an army pouring onto a plain, bronze glinting, epic sky",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

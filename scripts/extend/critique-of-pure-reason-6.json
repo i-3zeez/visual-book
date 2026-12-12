@@ -1,0 +1,113 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الخيال المنتج",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "ريشة ترسم خطّاً ودائرة على ورقة بيضاء.",
+    "prompt": "A quill drawing a line and a circle on white paper by candlelight",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "التأليف التصويريّ",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "أدوات هندسة نحاسية على مكتب خشبيّ قديم.",
+    "prompt": "Brass geometry instruments on an old wooden desk",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "غير أنّ التأليف التصويريّ"
+   }
+  ],
+  "1": [
+   {
+    "title": "المرآة",
+    "kind": "room",
+    "mood": "تأمّل",
+    "description": "مرآة قديمة معتمة في غرفة هادئة.",
+    "prompt": "An old dim mirror in a quiet room",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "خطّ الزمن",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "خطّ مستقيم مرسوم بالحبر يمتدّ على ورقة.",
+    "prompt": "A single straight ink line drawn across a sheet of paper",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وهذا ما ندركه في أنفسنا"
+   },
+   {
+    "title": "أنا أفكّر",
+    "kind": "night",
+    "mood": "تأمّل",
+    "description": "شمعة وحيدة في غرفة مظلمة.",
+    "prompt": "A single candle in a dark study",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "**§ 25**"
+   }
+  ],
+  "2": [
+   {
+    "title": "البيت",
+    "kind": "city",
+    "mood": "تأمّل",
+    "description": "بيت حجريّ بسيط في كونيغسبرغ.",
+    "prompt": "A simple stone house in old Königsberg",
+    "moods": [
+     "wisdom"
+    ]
+   },
+   {
+    "title": "تجمّد الماء",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "سطح بركة يتجمّد في صباح شتويّ.",
+    "prompt": "A pond surface freezing on a winter morning",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "وإذا أدركت (في مثال آخر)"
+   },
+   {
+    "title": "قوانين الطبيعة",
+    "kind": "cosmos",
+    "mood": "تأمّل",
+    "description": "سماء ليلية بنجوم منتظمة فوق أفق هادئ.",
+    "prompt": "An ordered starry night sky above a calm horizon",
+    "moods": [
+     "wonder"
+    ],
+    "anchor": "إنّ المقولات مفاهيم تفرض"
+   },
+   {
+    "title": "نتيجة الاستنباط",
+    "kind": "study",
+    "mood": "تأمّل",
+    "description": "كتاب مفتوح ومصباح زيتيّ على مكتب.",
+    "prompt": "An open book and an oil lamp on a desk",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "**§ 27."
+   }
+  ]
+ }
+}

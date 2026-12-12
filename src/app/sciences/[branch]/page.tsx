@@ -7,7 +7,8 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { BRANCHES, getBranch, getBranchEntries, getBranchInfo, scienceHref, yearText } from "@/lib/sciences";
+import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
+import { BranchCards } from "@/components/sciences/BranchCards";
 import { arabicNumber } from "@/lib/text";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
@@ -18,30 +19,67 @@ type Props = { params: Promise<{ branch: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return BRANCHES.map((b) => ({ branch: b.id }));
+  // صفحات الأقسام الخمسة وصفحات الفروع تشترك في المسار /sciences/<id>
+  return [...FIELDS.map((f) => ({ branch: f.id })), ...BRANCHES.map((b) => ({ branch: b.id }))];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const b = getBranch((await params).branch);
+  const id = (await params).branch;
+  const f = getField(id);
+  if (f) return { title: `${f.name} — العلوم`, description: f.intro };
+  const b = getBranch(id);
   return b ? { title: `${b.name} — العلوم`, description: b.intro } : {};
 }
 
+/** صفحة قسم من الأقسام الخمسة: وصفه ومقدّمته وبطاقات فروعه */
+async function FieldPage({ f }: { f: Field }) {
+  const linker = await getPersonLinker();
+  return (
+    <>
+      <SiteHeader />
+      <main className="container">
+        <nav className="pp-crumbs" aria-label="مسار التصفح">
+          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span><span>{f.name}</span>
+        </nav>
+        <section className="pp-intro">
+          <h1>{f.name}</h1>
+          <p className="sc-branch-tagline">{f.desc}</p>
+          <p>{linkPeople(f.intro, { linker })}</p>
+          <div className="ornament" aria-hidden>✦</div>
+        </section>
+        <nav className="sc-switch" aria-label="أقسام العلوم">
+          {FIELDS.map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === f.id ? "page" : undefined}>{x.name}</Link>)}
+        </nav>
+        <BranchCards field={f} />
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
+
 export default async function BranchPage({ params }: Props) {
-  const b = getBranch((await params).branch);
+  const id = (await params).branch;
+  const f = getField(id);
+  if (f) return <FieldPage f={f} />;
+  const b = getBranch(id);
   if (!b) notFound();
+  const field = fieldOf(b.id);
+  const natural = isNatural(b.id);
   const entries = await getBranchEntries(b.id);
   const info = await getBranchInfo(b.id);
   const linker = await getPersonLinker();
   const peopleMap = await getPeopleMap();
   // الأقسام الفرعية بترتيب المالك، وداخل كل قسم ترتيب زمني بحسب الاكتشاف
   const groups = b.kinds.map((k) => ({ k, list: entries.filter((e) => e.kind === k.id) })).filter((g) => g.list.length);
+  const topicsTitle = natural ? "القوانين والشروحات" : "المواد والشروحات";
   const scientists = info.scientists.map((s) => peopleMap.get(s)).filter((p) => !!p);
   return (
     <>
       <SiteHeader />
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span><span>{b.name}</span>
+          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span>
+          <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span><span>{b.name}</span>
         </nav>
         <section className="pp-intro">
           <h1>{b.name}</h1>
@@ -49,14 +87,14 @@ export default async function BranchPage({ params }: Props) {
           <p>{linkPeople(b.intro, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <nav className="sc-switch" aria-label="أقسام العلوم">
-          {BRANCHES.map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === b.id ? "page" : undefined}>{x.name}</Link>)}
+        <nav className="sc-switch" aria-label={`فروع ${field.name}`}>
+          {field.branches.map((id) => getBranch(id)!).map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === b.id ? "page" : undefined}>{x.name}</Link>)}
         </nav>
         <nav className="pp-toc pp-toc-center" aria-label="أقسام الصفحة">
           <span className="toc-title" aria-hidden>{b.name}</span>
           {!!info.history.length && <a href="#history">تاريخ التخصّص</a>}
-          {!!scientists.length && <a href="#scientists">أبرز العلماء</a>}
-          <a href="#topics">القوانين والشروحات</a>
+          {!!scientists.length && <a href="#scientists">{natural ? "أبرز العلماء" : "أبرز الأعلام"}</a>}
+          <a href="#topics">{topicsTitle}</a>
         </nav>
 
         {!!info.history.length && (
@@ -73,18 +111,18 @@ export default async function BranchPage({ params }: Props) {
 
         {!!scientists.length && (
           <section id="scientists" className="sc-scientists">
-            <h2 className="sc-part">أبرز العلماء</h2>
+            <h2 className="sc-part">{natural ? "أبرز العلماء" : "أبرز الأعلام"}</h2>
             <div className="pp-grid pp-grid-sm">{scientists.map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}</div>
           </section>
         )}
 
         <section id="topics">
-          <h2 className="sc-part">القوانين والشروحات</h2>
+          <h2 className="sc-part">{topicsTitle}</h2>
           <nav className="sc-kinds" aria-label={`أقسام ${b.name}`}>
             {groups.map(({ k, list }) => <a key={k.id} href={`#${k.id}`}>{k.name} <small>{arabicNumber(list.length)}</small></a>)}
           </nav>
           <LiveFilter placeholder={`ابحث في ${b.name}…`} label={`بحث في ${b.name}`} />
-          <p className="sc-order-note">مرتّبة في كل قسم من الأقدم اكتشافاً إلى الأحدث.</p>
+          <p className="sc-order-note">{natural ? "مرتّبة في كل قسم من الأقدم اكتشافاً إلى الأحدث." : "مرتّبة في كل قسم من الأقدم إلى الأحدث."}</p>
           {groups.map(({ k, list }) => (
             <section key={k.id} id={k.id} className="sc-kind">
               <h3 className="sc-kind-title">{k.name}</h3>

@@ -705,6 +705,8 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 /* وصف القسم بسطر واحد تحت اسمه في قائمة الجوال */
 .nav-sheet-desc { flex-basis: 100%; font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
 @media (max-width: 380px) { .nav-sheet-desc { font-size: 0.76rem; } }
+/* وصف طويل (أكثر من ٧٣ حرفاً) يصغر مع عرض الشاشة ليبقى سطراً واحداً */
+.nav-sheet-desc.is-long { font-size: min(0.82rem, 2.9vw); }
 .nav-sheet-subs a::before { content: "✦"; color: var(--gold, var(--accent)); font-size: 0.7em; }
 .nav-sheet-subs a[aria-current="page"] { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {

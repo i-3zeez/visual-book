@@ -5,7 +5,6 @@ import { NetworkGraph, type NetNode, type OutNode } from "@/components/people/Ne
 import { getAllPeople, getAllRelations, lifeSpan, type PersonField } from "@/lib/people";
 import { labelZooms, layoutNetwork, separateNodes } from "@/lib/network-layout";
 import { NETWORK_ERAS, eraIndexOf } from "@/lib/network-eras";
-import { arabicNumber } from "@/lib/text";
 import "@/app/people.css";
 
 const ORDER: PersonField[] = ["poetry", "literature", "philosophy", "science", "painting", "music"];
@@ -15,7 +14,6 @@ export async function NetworkEraPage({ era }: { era: number }) {
   const [people, all] = await Promise.all([getAllPeople(), getAllRelations()]);
   const eraOf = new Map(people.map((p) => [p.slug, eraIndexOf(p)]));
   const linked = new Set(all.flatMap((e) => [e.from, e.to]));
-  const counts = NETWORK_ERAS.map((_, i) => people.filter((p) => linked.has(p.slug) && eraOf.get(p.slug) === i).length);
   const list = people.filter((p) => linked.has(p.slug) && eraOf.get(p.slug) === era);
   const inEra = new Set(list.map((p) => p.slug));
   const edges = all.filter((e) => inEra.has(e.from) || inEra.has(e.to));
@@ -47,7 +45,7 @@ export async function NetworkEraPage({ era }: { era: number }) {
           {NETWORK_ERAS.map((e, i) => (
             <Link key={e.id} href={e.href} className="nw-era" aria-current={i === era ? "page" : undefined} prefetch={false}>
               <strong>{e.title}</strong>
-              <small>{e.range}، {arabicNumber(counts[i])} علَماً</small>
+              <small>{e.range}</small>
             </Link>
           ))}
         </nav>

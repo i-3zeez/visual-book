@@ -1073,7 +1073,7 @@ html, body { overflow-x: clip; }
 @media (max-width: 720px) { .rail.rail-4 { --rail-n: 2; --rail-gap: 1rem; } }
 .subshelf-carousel .rail .pp-grid.rail-track > *, .subshelf-carousel .rail .vs-notes.rail-track > * { height: 100%; }
 /* صفحة القسم («عرض الكل»): ٤ في كل صف بالمقاس نفسه، ثم ٣ ثم ٢ على الشاشات الأصغر */
-.subshelf-sticky .subshelf-nav { margin: 0; padding: 0.6rem 0 0.3rem; }
+.subshelf-sticky .subshelf-nav { margin: 0; padding: 0.35rem 0 0.2rem; }
 .subshelf-grid4 { margin-top: 1rem; }
 .subshelf-grid4 :is(.shelf, .art-gallery, .pp-grid, .vs-notes) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 900px) { .subshelf-grid4 :is(.shelf, .art-gallery, .pp-grid, .vs-notes) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -1694,7 +1694,7 @@ body:not(:has(.reader))::before {
 /* سهم «انتقل» صغير يظهر بجانب الاسم أو العنوان عند المرور عليه (طلب أبو سعود).
    السهم جزء من السطر (inline-block يتّسع من صفر)، فلا يطفو فوق شيء ولا يغطّي ما بجانبه. */
 :is(
-  .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+  .cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name, a.sc-dt-name,
   .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
   .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title,
   /* كل اسم علَم مربوط بصفحته في أي نصّ بالموقع (طلب أبو سعود 12 ديسمبر) */
@@ -1718,7 +1718,7 @@ body:not(:has(.reader))::before {
   pointer-events: none;
 }
 @media (hover: hover) {
-  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name, a.sc-dt-name,
       .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
       a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):hover::after,
   .pp-card:hover .pp-card-name::after,
@@ -1733,7 +1733,7 @@ body:not(:has(.reader))::before {
     transform: none;
   }
 }
-:is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+:is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name, a.sc-dt-name,
     .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
     a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):focus-visible::after,
 .pp-card:focus-visible .pp-card-name::after,
@@ -1744,7 +1744,7 @@ a:focus-visible > :is(.mag-toc-title, .mag-mini-title)::after {
   opacity: 1; transform: none;
 }
 @media (prefers-reduced-motion: reduce) {
-  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name,
+  :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name, a.sc-dt-name,
       .book-card h3 a, .art-card-text h3 a, .mood-card-title a, .shelf-title a,
       .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title)::after { transition: none; }
 }
@@ -1900,3 +1900,10 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 :is(a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):not(.otd-name, .pp-rel-name, .pp-work-title, .nw-panel-name, .cmap-group li > a:first-child)::after {
   position: absolute; inset-inline-end: -0.55em; top: -0.55em; width: auto; margin: 0; font-size: 0.7em;
 }
+
+/* الأشرطة اللاصقة أصغر حتى لا تغطّي المحتوى (طلب أبو سعود 12 ديسمبر) */
+.subshelf-sticky { padding-bottom: 0.3rem; }
+.subshelf-sticky .subshelf-nav a { padding: 0.25rem 0.9rem; font-size: 0.9rem; }
+.subshelf-sticky .sort-bar { font-size: 0.82rem; gap: 0.3rem 0.6rem; }
+.subshelf-sticky .sort-options { padding: 0.12rem; }
+.subshelf-sticky .sort-options button { padding: 0.12rem 0.75rem; min-height: 0; }

@@ -9,7 +9,6 @@ import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
 import { BranchCards } from "@/components/sciences/BranchCards";
-import { arabicNumber } from "@/lib/text";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
@@ -121,7 +120,7 @@ export default async function BranchPage({ params }: Props) {
         <section id="topics">
           <h2 className="sc-part">{topicsTitle}</h2>
           <nav className="sc-kinds" aria-label={`أقسام ${b.name}`}>
-            {groups.map(({ k, list }) => <a key={k.id} href={`#${k.id}`}>{k.name} <small>{arabicNumber(list.length)}</small></a>)}
+            {groups.map(({ k, list }) => <a key={k.id} href={`#${k.id}`}>{k.name}</a>)}
           </nav>
           <LiveFilter placeholder={`ابحث في ${b.name}…`} label={`بحث في ${b.name}`} />
           <p className="sc-order-note">{natural ? "مرتّبة في كل قسم من الأقدم اكتشافاً إلى الأحدث." : "مرتّبة في كل قسم من الأقدم إلى الأحدث."}</p>

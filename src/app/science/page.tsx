@@ -29,7 +29,6 @@ export default async function SciencePage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro">
-          <div className="eyebrow">المتحف الثقافي · مجلس العلوم</div>
           <h1>العلماء والمخترعون</h1>
           <p>{linkPeople("من الخوارزمي وابن الهيثم إلى نيوتن وكوري وأينشتاين: سير من غيّروا فهمنا للعالم وأدواتنا فيه. لكلٍّ منهم رحلاته على الخريطة، وصلاته بمن سبقه ومن جاء بعده.", { linker: await getPersonLinker() })}</p>
           <div className="pp-intro-links">

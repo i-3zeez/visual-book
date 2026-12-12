@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "السفينة في المرفأ",
+    "kind": "ship",
+    "mood": "رثاء",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين سمعتُ الفلكيّ العالم",
+    "kind": "ship",
+    "mood": "رثاء",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "يا قائدي! يا قائدي!",
+    "kind": "ship",
+    "mood": "رثاء",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "عنكبوت صامت صبور",
+    "kind": "ship",
+    "mood": "رثاء",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ما العشب؟",
+    "kind": "ship",
+    "mood": "رثاء",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

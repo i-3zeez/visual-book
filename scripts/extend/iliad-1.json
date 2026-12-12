@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "shore",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "معسكر الإغريق",
+    "kind": "shore",
+    "mood": "غضب",
+    "description": "سفن سوداء مسحوبة على شاطئ طروادة وخيام المعسكر.",
+    "prompt": "Ancient Greek black ships drawn up on the beach before Troy, tents of the camp, dramatic sky",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

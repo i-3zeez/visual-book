@@ -38,9 +38,14 @@ export default async function SubShelfPage({ params }: Props) {
         </section>
         <LiveFilter placeholder={`ابحث في ${sub.name}…`} label={`بحث في ${sub.name}`} />
         <ShelfBrowser current={shelf.id} currentSub={sub.id}>
-        <SubShelfNav shelf={shelf} current={sub.id} />
-        <ShelfSortBar shelf={shelf.id} />
-        <SubShelfContent shelf={shelf} sub={sub} />
+        {/* أزرار الأقسام و«ترتيب حسب» لاصقتان معاً، والعناصر شبكة ٤ في كل صف بمقاس واحد */}
+        <div className="subshelf-sticky">
+          <SubShelfNav shelf={shelf} current={sub.id} />
+          <ShelfSortBar className="sort-bar-center" shelf={shelf.id} />
+        </div>
+        <div className="subshelf-grid4">
+          <SubShelfContent shelf={shelf} sub={sub} />
+        </div>
         </ShelfBrowser>
       </main>
       <SiteFooter />

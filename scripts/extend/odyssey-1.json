@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إيثاكا",
+    "kind": "island",
+    "mood": "حنين",
+    "description": "جزيرة صخرية في بحر أزرق داكن وبيت كبير على التلّ.",
+    "prompt": "A rocky Greek island in a wine-dark sea with a large ancient house on the hill",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

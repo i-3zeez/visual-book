@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "blake-songs",
+  "number": 4,
+  "chapter": "لندن",
+  "text": "أهيم في كلّ شارع مُحتكَر،\nقرب مجرى التايمز المحتكَر،\nفأرى علامةً في كلّ وجه ألقاه،\nعلاماتِ ضعف، وعلاماتِ بؤس.\n\nفي كلّ صيحة من صيحات كلّ رجل،\nوفي كلّ صرخة خوف من كلّ طفل،\nفي كلّ صوت، وفي كلّ حظر،\nأسمع الأغلال التي صاغها العقل.\n\nوكيف أنّ صيحة منظّف المداخن\nتروّع كلّ جدار يسودّ،\nوكيف أنّ زفرة الجنديّ التعيس\nتسيل دماً على جدران القصور.\n\nوأكثر ما أسمع في شوارع منتصف الليل\nكيف أنّ لعنة الفتاة البائسة الضائعة\nتجفّف دمعة الوليد،\nوتصيب بالأوبئة موكب العرس فتجعله موكب جنازة.",
+  "scene": {
+    "title": "لندن",
+    "description": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "characters": [],
+    "setting": "field",
+    "mood": "بهجة"
+  },
+  "image": {
+    "src": "/books/blake-songs/images/004.svg",
+    "alt": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "status": "placeholder",
+    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

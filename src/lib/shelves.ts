@@ -45,13 +45,15 @@ export const SHELVES = [
     description: "روائع الشعر العربي بنصّها الكامل، وقصائد يكتبها أعضاء مَرقوم.",
     subs: [
       { id: "classics", name: "الشعر العربي", source: "books", description: "المعلّقات وعيون الشعر العربي القديم، بنصّها الكامل مضبوطاً بالشكل." },
+      // الشعر العالمي (طلب المالك 12 ديسمبر): ملاحم الإغريق وأشعار الغرب التي أسّست مدارس أو ألهمت الفلاسفة، بترجمة مَرقوم. section: "world" في book.json
+      { id: "world", name: "الشعر العالمي", source: "books", description: "ملاحم الإغريق وروائع الشعر الغربي التي أسّست مدارس وألهمت الفلاسفة والمفكّرين، بترجمة عربية خاصة بمَرقوم." },
       { id: "modern", name: "شعر الحَداثة", source: "poets", description: "بطاقات شعراء العصر الحديث: سيرهم وعناوين دواوينهم ومقتطفات قصيرة من أشعارهم، فقصائدهم ما زالت محفوظة الحقوق." },
       { id: "creators", name: "من أشعار أعضاء مَرقوم", source: "visitors", visitorKind: "poem", description: "قصائد كتبها أعضاء مَرقوم: فصيحاً وتفعيلةً ونبطياً، تُنشر بعد مراجعتها." },
     ],
   },
   {
     id: "reflections", name: "رفّ الخواطر", short: "الخواطر",
-    description: "نصوص قصيرة وتأمّلات ورسائل أدبية تُقرأ في جلسة واحدة، من أقلام الأدباء وأقلام الزوّار.",
+    description: "نصوص قصيرة وتَأَمُّلات ورسائلَ أدبية تُقرأ في جلسة واحدة.",
     subs: [
       { id: "classics", name: "خواطر الأدباء", source: "books", description: "تأمّلات ورسائل أدبية من أعلام النثر العربي الحديث، كجبران والمنفلوطي." },
       { id: "creators", name: "من أقلام أعضاء مَرقوم", source: "visitors", visitorKind: "reflection", description: "خواطر كتبها أعضاء مَرقوم بأقلامهم، تُنشر بعد مراجعتها." },
@@ -70,9 +72,13 @@ export const SHELVES = [
 export type ShelfId = (typeof SHELVES)[number]["id"];
 export const DEFAULT_SHELF: ShelfId = "books";
 
-/** أعمال الرفّ الفرعي من content/books: في رفّ الكتب بحسب الحقل section، وفي غيره كل أعمال الرفّ */
+/** أعمال الرفّ الفرعي من content/books: في رفّ الكتب بحسب الحقل section، وفي رفّ الشعر بحسبه أيضاً
+ *  (بلا section = «الشعر العربي»)، وفي غيرهما كل أعمال الرفّ */
 export function booksInSub<T extends { shelf: string; section?: string }>(books: readonly T[], shelfId: string, subId: string): T[] {
-  return books.filter((b) => b.shelf === shelfId && (shelfId !== "books" || b.section === subId));
+  return books.filter((b) => b.shelf === shelfId && (
+    shelfId === "books" ? b.section === subId
+    : shelfId === "poetry" ? (b.section ?? "classics") === subId
+    : true));
 }
 
 export function getShelf(id: string): ShelfDef | null {

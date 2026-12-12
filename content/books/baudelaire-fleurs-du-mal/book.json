@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "baudelaire-fleurs-du-mal",
+  "title": "من «أزهار الشرّ» لبودلير",
+  "subtitle": "ستّ قصائد",
+  "author": "شارل بودلير",
+  "authorDates": "1821–1867م",
+  "language": "ar",
+  "era": "باريس، 1857–1861",
+  "year": 1857,
+  "category": "شعر غنائي",
+  "description": "الديوان الذي أسّس الشعر الحديث والمدرسة الرمزية: ستّ قصائد مختارة ممّا سلم من الفحش والتجديف، منها «القطرس» و«التجاوب». بترجمة خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "نشر بودلير «أزهار الشرّ» سنة 1857 فحوكم عليه، ثمّ صار أساس الحداثة الشعرية في فرنسا، وتأثّر به رامبو ومالارميه وفاليري، وشعراء العربية الحديثة.",
+    "اخترنا «القطرس» في غربة الشاعر، و«السموّ»، و«التجاوب» بيان الرمزية، و«العدوّ» في الزمن، و«الناقوس المشروخ»، و«الخلوة»."
+  ],
+  "cover": {
+    "src": "/books/baudelaire-fleurs-du-mal/cover.svg",
+    "alt": "غلاف من «أزهار الشرّ» لبودلير",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a1a2a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب فرنسي",
+    "بودلير",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "sorrow",
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "Les Fleurs du Mal، النص الفرنسي (مشروع غوتنبرغ رقم 61565 و6099) كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/L-Oeuvre-Poetique-de-Charles-Baudelaire-Les-Fleurs-du-Mal_61565/blob/master/61565-0.txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (بودلير ت 1867)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد الستّ. واجتنبنا من الديوان كلّ قصيدة فيها فحش أو تجديف. وخفّفنا: «الطبيعة معبد» في «التجاوب» صارت «الطبيعة صرح»، و«كأنّه شراب إلهي» في «السموّ» صار «كأنّه شراب صافٍ علويّ»، و«الصيحة الدينية» للجرس في «الناقوس المشروخ» صارت «صيحته».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/baudelaire-fleurs-du-mal/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1867,
+    "authorDeathNote": "31 أغسطس 1867، باريس",
+    "firstPublicationYear": 1857,
+    "firstPublicationNote": "باريس، عند بوليه-مالاسيس، 1857؛ والطبعة الثانية 1861",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع GITenberg على GitHub (نسخة مشروع غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (بودلير ت 1867)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "GITenberg: Les-Fleurs-du-Mal 6099 و61565",
+        "url": "https://github.com/GITenberg/L-Oeuvre-Poetique-de-Charles-Baudelaire-Les-Fleurs-du-Mal_61565/blob/master/61565-0.txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (بودلير ت 1867)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» بعد عرض الترجمات وسجل التخفيفات."
+      }
+    ]
+  }
+}

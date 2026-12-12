@@ -36,7 +36,10 @@
     }
   },
   "summary": "موسيقار الأجيال الذي جدّد الأغنية العربية وأدخل إليها الآلات والقوالب الغربية.",
-  "portrait": {"commons": "Abdel wahab.jpg", "alt": "محمد عبد الوهاب"},
+  "portrait": {
+    "commons": "Abdel wahab.jpg",
+    "alt": "محمد عبد الوهاب"
+  },
   "bio": {
     "early": [
       "وُلد في حي باب الشعرية بالقاهرة، وكان أبوه مؤذّناً، فحفظ القرآن وتعلّق بالغناء صغيراً حتى هرب ليعمل مع الفرق المسرحية."
@@ -104,5 +107,8 @@
       "name": "Wikipedia — Mohammed Abdel Wahab",
       "url": "https://en.wikipedia.org/wiki/Mohammed_Abdel_Wahab"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

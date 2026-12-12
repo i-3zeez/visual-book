@@ -34,7 +34,11 @@
     }
   },
   "summary": "كبير مغنّي البلاط العباسي، نديم المهدي والرشيد، وأبو إسحاق الموصلي.",
-  "portrait": {"src": "/portraits/ibrahim-al-mawsili.svg", "alt": "رسم تخيّلي لإبراهيم الموصلي مع العود", "imagined": true},
+  "portrait": {
+    "src": "/portraits/ibrahim-al-mawsili.svg",
+    "alt": "رسم تخيّلي لإبراهيم الموصلي مع العود",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في الكوفة لأسرة فارسية الأصل، ونُسب إلى الموصل لأنه رحل إليها شاباً، ثم تعلّم الغناء في الريّ."
@@ -110,5 +114,8 @@
       "name": "Wikipedia — Ibrahim al-Mawsili",
       "url": "https://en.wikipedia.org/wiki/Ibrahim_al-Mawsili"
     }
+  ],
+  "schools": [
+    "abbasid-music"
   ]
 }

@@ -5,6 +5,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagazineCover } from "@/components/MagazineCover";
 import { articleHref, getIssueArticles, getIssues, issueHref } from "@/lib/magazine";
 import { arabicNumber } from "@/lib/text";
+import { MagIssuePicker } from "@/components/MagIssuePicker";
 
 export const metadata: Metadata = {
   title: "مجلّة مَرقوم الشهرية",
@@ -21,13 +22,19 @@ export default async function MagazinePage() {
       <SiteHeader />
       <main className="container">
         <section className="hero mag-hero">
-          <div className="eyebrow">تصدر أوّل كل شهر</div>
           <h1>مجلّة مَرقوم الشهرية</h1>
-          <p>فنون وأعلام ووقائع من حول العالم، منها الغريب ومنها الماتع، وتحقيقات تعود إلى مصادرها.</p>
+          <p>فنون وأعلام ووقائع من حول العالم، منها الغريب ومنها الماتع، تُصدَر في طَليعة كُلِّ شهر.</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 
         <LiveFilter placeholder="ابحث في مقالات المجلّة وأعدادها…" label="بحث في المجلّة" />
+        <MagIssuePicker
+          published={issues.map((i) => i.slug)}
+          earlier={issues.filter((i) => i.slug < "2027-01").map((i) => {
+            const [y, m] = i.slug.split("-").map(Number);
+            return { slug: i.slug, label: `عدد ${["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"][m - 1]} ${y}م` };
+          })}
+        />
         {latest ? (
           <section className="mag-latest" aria-label="العدد الجديد">
             <MagazineCover issue={latest} eager />

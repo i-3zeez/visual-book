@@ -7,7 +7,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
  * شريط أفقي في الرئيسية: يعرض عناصر الرفّ صفّاً واحداً يُمرَّر، بسهم يسار للتالي ويمين للسابق،
  * وفي آخره بطاقة «عرض الكل». العنصر المُمرَّر هو ما يحمل الصنف rail-track داخله.
  */
-export function Rail({ children, label }: { children: ReactNode; label: string }) {
+export function Rail({ children, label, className }: { children: ReactNode; label: string; className?: string }) {
   const wrap = useRef<HTMLDivElement>(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
@@ -16,7 +16,8 @@ export function Rail({ children, label }: { children: ReactNode; label: string }
 
   const update = useCallback(() => {
     const t = track();
-    if (!t) return;
+    // لا شريط (قسم فارغ): يُعطَّل السهمان
+    if (!t) { setAtStart(true); setAtEnd(true); return; }
     // في الاتجاه من اليمين لليسار تبدأ scrollLeft من الصفر وتنقص نحو السالب
     const x = Math.abs(t.scrollLeft);
     setAtStart(x < 4);
@@ -24,12 +25,22 @@ export function Rail({ children, label }: { children: ReactNode; label: string }
   }, []);
 
   useEffect(() => {
-    const t = track();
-    if (!t) return;
-    update();
-    t.addEventListener("scroll", update, { passive: true });
+    // الشريط قد يظهر بعد التحميل (مشاركات الأعضاء تُجلب في المتصفح)، فيُتابَع ظهوره
+    let t: HTMLElement | null = null;
+    const attach = () => {
+      const now = track();
+      if (now !== t) {
+        t?.removeEventListener("scroll", update);
+        t = now;
+        t?.addEventListener("scroll", update, { passive: true });
+      }
+      update();
+    };
+    attach();
+    const mo = new MutationObserver(attach);
+    if (wrap.current) mo.observe(wrap.current, { childList: true, subtree: true });
     window.addEventListener("resize", update);
-    return () => { t.removeEventListener("scroll", update); window.removeEventListener("resize", update); };
+    return () => { mo.disconnect(); t?.removeEventListener("scroll", update); window.removeEventListener("resize", update); };
   }, [update]);
 
   const go = (dir: 1 | -1) => {
@@ -44,7 +55,7 @@ export function Rail({ children, label }: { children: ReactNode; label: string }
   };
 
   return (
-    <div ref={wrap} className="rail" role="region" aria-label={label}>
+    <div ref={wrap} className={className ? `rail ${className}` : "rail"} role="region" aria-label={label}>
       <button type="button" className="rail-btn rail-prev" onClick={() => go(-1)} disabled={atStart} aria-label="السابق">→</button>
       {children}
       <button type="button" className="rail-btn rail-next" onClick={() => go(1)} disabled={atEnd} aria-label="التالي">←</button>

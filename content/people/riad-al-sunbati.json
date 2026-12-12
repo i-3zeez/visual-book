@@ -34,7 +34,10 @@
     }
   },
   "summary": "ملحّن القصيدة العربية الأكبر، لحّن لأم كلثوم «الأطلال» و«رباعيات الخيام» و«ولد الهدى».",
-  "portrait": {"commons": "Riad Sunbati.jpg", "alt": "رياض السنباطي"},
+  "portrait": {
+    "commons": "Riad Sunbati.jpg",
+    "alt": "رياض السنباطي"
+  },
   "bio": {
     "early": [
       "وُلد في فارسكور بدمياط لأب منشد في الموالد، فتعلّم العود منه وغنّى معه صبياً حتى لُقّب «بلبل المنصورة»."
@@ -112,5 +115,8 @@
       "name": "Wikipedia — Riad Al Sunbati",
       "url": "https://en.wikipedia.org/wiki/Riad_Al_Sunbati"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

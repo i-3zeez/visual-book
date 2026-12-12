@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القطرس",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "السموّ",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "التجاوب",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "العدوّ",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الناقوس المشروخ",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الخلوة",
+    "kind": "sea",
+    "mood": "غربة",
+    "description": "طائر قطرس أبيض يحلّق فوق سفينة شراعية في بحر عاصف.",
+    "prompt": "A white albatross soaring above a sailing ship on a stormy sea",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

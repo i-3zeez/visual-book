@@ -25,13 +25,12 @@ const PERIODS = [
 
 export default async function MusicPage() {
   const composers = await getAllPeople("music");
-  const schools = (await getAllSchools()).filter((s) => s.fields.includes("music"));
+  const schools = (await getAllSchools()).filter((s) => s.fields.includes("music")).sort((a, b) => a.period.from - b.period.from);
   return (
     <>
       <SiteHeader />
       <main className="container">
         <section className="pp-intro pp-intro-music">
-          <div className="eyebrow">المتحف الثقافي · مجلس الموسيقى</div>
           <h1>الموسيقى</h1>
           <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله.</p>
           <div className="ornament" aria-hidden>✦</div>
@@ -39,6 +38,7 @@ export default async function MusicPage() {
         <LiveFilter placeholder="ابحث باسم موسيقار أو عصر…" label="بحث في الموسيقى" />
         <nav className="pp-toc pp-toc-center" aria-label="العصور">
           {PERIODS.filter((p) => composers.some((c) => p.test(c.born?.year ?? 0))).map((p) => <a key={p.id} href={`#${p.id}`}>{p.name}</a>)}
+          {!!schools.length && <a href="#schools">المدارس والحركات</a>}
           <a href="#terms">المصطلحات</a>
           <a href="#maqamat">المقامات العربية</a>
         </nav>
@@ -56,7 +56,7 @@ export default async function MusicPage() {
           );
         })}
         {!!schools.length && (
-          <section className="pp-hall">
+          <section id="schools" className="pp-hall">
             <div className="pp-hall-head"><h2>المدارس والحركات</h2></div>
             <div className="pp-schools">{schools.map((s) => <Link key={s.slug} href={schoolHref(s.slug)} className="pp-school"><strong>{s.name}</strong><span>{s.period.label ?? s.period.from}</span><p>{s.summary}</p></Link>)}</div>
           </section>

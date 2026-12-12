@@ -87,7 +87,8 @@
     {
       "title": "السونيتات",
       "year": 1609,
-      "kind": "شعر"
+      "kind": "شعر",
+      "ref": { "type": "book", "slug": "shakespeare-sonnets" }
     }
   ],
   "journeys": [

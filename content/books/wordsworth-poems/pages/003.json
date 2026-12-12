@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wordsworth-poems",
+  "number": 3,
+  "chapter": "يثب قلبي",
+  "text": "يثب قلبي حين أبصر\nقوس قزح في السماء:\nكذلك كان حين بدأت حياتي؛\nوكذلك هو الآن وأنا رجل؛\nوليكن كذلك حين أشيخ،\nوإلّا فلأمت!\nالطفل أبو الرجل؛\nوإنّي لأتمنّى أن تكون أيّامي\nموصولاً بعضها ببعض بالوفاء الفطري.",
+  "scene": {
+    "title": "يثب قلبي",
+    "description": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "characters": [],
+    "setting": "river",
+    "mood": "بهجة"
+  },
+  "image": {
+    "src": "/books/wordsworth-poems/images/003.svg",
+    "alt": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "status": "placeholder",
+    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

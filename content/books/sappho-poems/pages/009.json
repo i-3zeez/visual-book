@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sappho-poems",
+  "number": 9,
+  "chapter": "الشذرة ١٠٥: التفّاحة العالية والسوسن المدوس",
+  "text": "كما تحمرّ التفّاحة الحلوة على أعلى الغصن،\nعاليةً على أعلى الأعالي، فنسيها قاطفو التفّاح؛\nلا، ما نسوها، ولكنّهم لم يقدروا أن يبلغوها.\n\nوكما يدوس الرعاةُ في الجبال زهرةَ السوسن\nبأقدامهم، فتسقط على الأرض زهرتُها الأرجوانية.",
+  "scene": {
+    "title": "التفّاحة العالية والسوسن المدوس",
+    "description": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "characters": [],
+    "setting": "moon",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/sappho-poems/images/009.svg",
+    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "status": "placeholder",
+    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

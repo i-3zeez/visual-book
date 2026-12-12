@@ -38,7 +38,10 @@
     }
   },
   "summary": "أعظم مطربي القرن التاسع عشر في مصر، جدّد الغناء بإدخال مقامات تركية وأسّس لمدرسة الطرب الحديث.",
-  "portrait": {"commons": "Abdu Al- Hamouly.jpg", "alt": "عبده الحامولي"},
+  "portrait": {
+    "commons": "Abdu Al- Hamouly.jpg",
+    "alt": "عبده الحامولي"
+  },
   "bio": {
     "early": [
       "وُلد في طنطا ونشأ فقيراً، فهرب من بيت أبيه صغيراً وتعلّم الغناء على المعلّم شعبان في القاهرة."
@@ -108,5 +111,8 @@
       "name": "Wikipedia — Abdu al-Hamuli",
       "url": "https://en.wikipedia.org/wiki/Abdu_al-Hamuli"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

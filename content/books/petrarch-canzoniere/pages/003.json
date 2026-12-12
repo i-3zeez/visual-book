@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petrarch-canzoniere",
+  "number": 3,
+  "chapter": "السوناتة ٦١: مباركٌ اليوم",
+  "text": "مباركٌ اليوم، والشهر، والعام،\nوالفصل، والوقت، والساعة، واللحظة،\nوالبلد الجميل، والمكان الذي أدركتني فيه\nعينان جميلتان قيّدتاني؛\n\nومباركٌ أوّل عذاب حلو\nذقته حين اقترنتُ بالحبّ،\nوالقوس، والسهام التي أصابتني،\nوالجراح التي تنفذ إلى قلبي.\n\nومباركةٌ الأصوات الكثيرة التي\nنثرتُها وأنا أنادي اسم حبيبتي،\nوالزفرات، والدموع، والشوق؛\n\nومباركةٌ كلّ الأوراق\nالتي أكسبها فيها الشهرة، ومباركٌ فكري،\nالذي هو لها وحدها، فلا شريك لها فيه.",
+  "scene": {
+    "title": "مباركٌ اليوم",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "characters": [],
+    "setting": "river",
+    "mood": "حنين"
+  },
+  "image": {
+    "src": "/books/petrarch-canzoniere/images/003.svg",
+    "alt": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "status": "placeholder",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

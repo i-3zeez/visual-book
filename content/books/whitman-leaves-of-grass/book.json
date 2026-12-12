@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "whitman-leaves-of-grass",
+  "title": "من «أوراق العشب» لويتمان",
+  "subtitle": "خمس قصائد",
+  "author": "والت ويتمان",
+  "authorDates": "1819–1892م",
+  "language": "ar",
+  "era": "الولايات المتحدة، 1855–1892",
+  "year": 1855,
+  "category": "شعر غنائي",
+  "description": "أبو الشعر الحرّ: خمس قصائد من ديوان ويتمان الذي احتفى بالإنسان العادي والعمل والطبيعة، منها «يا قائدي! يا قائدي!» و«ما العشب؟». بترجمة خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "نشر ويتمان «أوراق العشب» سنة 1855 بلا اسمه، وظلّ يزيده طوال حياته. وفيه ابتدع الشعر الحرّ الطويل السطر، فتأثّر به شعراء العالم، ومنهم أمين الريحاني وجبران من شعراء المهجر.",
+    "«يا قائدي!» رثاء للرئيس لينكولن بعد اغتياله سنة 1865، و«ما العشب؟» المقطع السادس من «أغنية نفسي»."
+  ],
+  "cover": {
+    "src": "/books/whitman-leaves-of-grass/cover.svg",
+    "alt": "غلاف من «أوراق العشب» لويتمان",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a1a",
+  "tags": [
+    "شعر",
+    "شعر حرّ",
+    "أدب أمريكي",
+    "ويتمان",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "hope",
+    "sorrow",
+    "wonder"
+  ],
+  "source": {
+    "name": "Leaves of Grass (طبعة 1891–1892)، النص الإنجليزي (مشروع غوتنبرغ رقم 1322) كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Leaves-of-Grass_1322/blob/master/1322.txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (ويتمان ت 1892)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد، إلّا مقطعاً واحداً من «ما العشب؟» حذفناه لأنّه يصف العشب بأنّه «منديل الربّ» ألقاه تذكاراً، وفي ذلك ما لا يليق. وخفّفنا: «أصغر برعم يدلّ على أنّه لا موت حقّاً» صار «أنّ الموت ليس فناءً»، و«الموت غير ما ظنّه أحد، وأسعد حظّاً» حذفنا منه «وأسعد حظّاً»، ولقب السود المهين (Cuff) صار «العامل الأسود».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/whitman-leaves-of-grass/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1892,
+    "authorDeathNote": "26 مارس 1892، كامدن، نيوجيرسي",
+    "firstPublicationYear": 1855,
+    "firstPublicationNote": "بروكلين، على نفقة ويتمان، 1855؛ والطبعة الأخيرة 1891–1892",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع GITenberg على GitHub (نسخة مشروع غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (ويتمان ت 1892)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "GITenberg: Leaves-of-Grass_1322",
+        "url": "https://github.com/GITenberg/Leaves-of-Grass_1322/blob/master/1322.txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (ويتمان ت 1892)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» بعد عرض الترجمات وسجل التخفيفات."
+      }
+    ]
+  }
+}

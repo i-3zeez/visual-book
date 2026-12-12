@@ -117,7 +117,7 @@ export default async function PersonPage({ params }: Props) {
     if (ref.type === "art") return { href: `/art/${ref.slug}`, verb: "شاهدها", section: getShelf("art")!.name };
     const b = books.find((x) => x.slug === ref.slug);
     const shelf = getShelf(b?.shelf ?? "books")!;
-    const sub = shelf.subs?.find((s) => s.source === "books" && (shelf.id !== "books" || s.id === b?.section));
+    const sub = shelf.subs?.find((s) => s.source === "books" && (shelf.id === "books" ? s.id === b?.section : shelf.id === "poetry" ? s.id === (b?.section ?? "classics") : true));
     const section = sub ? getSubShelf(shelf.id, sub.id)!.sub.name : shelf.name;
     return { href: `/books/${ref.slug}`, verb: b?.shelf === "poetry" ? "اقرأها" : "اقرأه", section };
   };

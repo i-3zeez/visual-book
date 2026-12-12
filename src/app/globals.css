@@ -2102,9 +2102,14 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
     transform: translateY(-2px);
     box-shadow: 0 10px 22px -12px var(--accent), 0 0 0 4px color-mix(in srgb, var(--accent) 8%, transparent);
   }
-  .header-end .search-btn:hover svg { animation: hdr-search 0.7s var(--ease); }
-  .header-end .theme-btn:hover svg { animation: hdr-theme 0.8s var(--ease); }
-  .header-end .music-toggle:hover svg { animation: hdr-music 0.7s var(--ease); }
+  /* العدسة تكبر، الهلال يمتلئ (ذهبي في الفاتح، كحلي في الداكن والبنّي)، والموسيقى يتبدّل خطّها المائل */
+  .header-end .search-btn:hover svg { transform: scale(1.28); }
+  .header-end .theme-btn:hover svg { transform: rotate(-14deg) scale(1.15); fill: currentColor; }
+  [data-theme="light"] .header-end .theme-btn:hover { color: #c9a45c; }
+  :is([data-theme="dark"], [data-theme="sepia"]) .header-end .theme-btn:hover { color: #2b4470; }
+  [data-theme="dark"] .header-end .theme-btn:hover { color: #3d5f9c; }
+  .header-end .music-toggle[data-state="off"]:hover .mus-slash { stroke-dashoffset: 1; }
+  .header-end .music-toggle:not([data-state="off"]):hover .mus-slash { stroke-dashoffset: 0; }
   .header-end .account-btn:hover :is(img, .account-initial, svg) { animation: hdr-account 0.6s var(--ease); }
   .header-end .account-btn:hover img { box-shadow: 0 0 0 2px var(--accent), 0 0 12px color-mix(in srgb, var(--accent) 60%, transparent); }
 }
@@ -2191,3 +2196,8 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 [data-theme="dark"] .mt-passionate { color: #6cc4ff; }
 .mt.mt-plain { color: var(--ink); }
 .acc-menu-name .mt { font-family: var(--font-body, inherit); font-size: 0.8rem; }
+
+/* خطّ الموسيقى المائل: يُرسم ويُمحى بحركة */
+.music-toggle .mus-slash { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.35s var(--ease); }
+.music-toggle[data-state="off"] .mus-slash { stroke-dashoffset: 0; }
+.header-end .icon-btn svg { transition: transform 0.3s var(--ease), fill 0.25s; }

@@ -142,6 +142,12 @@ export default async function PersonPage({ params }: Props) {
   // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
   const from = p.born?.year ?? (p.died ? p.died.year - 60 : 0), to = p.died?.year ?? from + 60;
   const contemporaries = all.filter((x) => x.slug !== p.slug && (x.born?.year ?? (x.died?.year ?? 0) - 60) <= to && (x.died?.year ?? (x.born ? x.born.year + 70 : 9999)) >= from).slice(0, 8);
+  // التنقّل السريع: السابق والتالي في مجلسه بترتيب المتحف (الأقدم أوّلاً)
+  const hall = hallOfField(p.fields[0]);
+  const hallList = hall ? all.filter((x) => hallOfField(x.fields[0])?.id === hall.id) : [];
+  const hallAt = hallList.findIndex((x) => x.slug === p.slug);
+  const prev = hallAt > 0 ? hallList[hallAt - 1] : undefined;
+  const next = hallAt >= 0 && hallAt < hallList.length - 1 ? hallList[hallAt + 1] : undefined;
   const isPainter = p.fields.includes("painting");
   const isMusician = p.fields.includes("music");
 
@@ -395,6 +401,22 @@ export default async function PersonPage({ params }: Props) {
             </ul>
             <p className="source-note">السيرة مكتوبة لمَرقوم بصياغة أصلية اعتماداً على المصادر المذكورة.</p>
           </section>
+
+          <nav className="pp-pager" aria-label="التنقّل بين الأعلام">
+            {prev ? (
+              <Link href={personHref(prev.slug)} className="pp-pager-link pp-pager-prev" data-touch-fx>
+                <small>→ السابق</small><strong>{prev.name}</strong>
+              </Link>
+            ) : <span />}
+            <Link href={hall ? `/museum#${hall.id}` : "/museum"} className="pp-pager-hall" data-touch-fx>
+              <small>العودة إلى</small><strong>{hall?.name ?? "المتحف الثقافي"}</strong>
+            </Link>
+            {next ? (
+              <Link href={personHref(next.slug)} className="pp-pager-link pp-pager-next" data-touch-fx>
+                <small>التالي ←</small><strong>{next.name}</strong>
+              </Link>
+            ) : <span />}
+          </nav>
         </div>
       </main>
       <SiteFooter />

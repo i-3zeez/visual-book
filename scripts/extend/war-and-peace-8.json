@@ -1,0 +1,126 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "رايات الكتائب",
+    "kind": "field",
+    "mood": "ترقّب",
+    "description": "رايات كتائب تمرّ فوق بحر من الضباب والشمس تطلع على اليمين.",
+    "prompt": "Battalion banners passing above a sea of fog at sunrise, Pratzen heights 1805",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الإمبراطوران",
+    "kind": "field",
+    "mood": "مهابة",
+    "description": "فرسان بأزياء زاهية يعدون على طريق ريفيّ بين صفوف الجنود.",
+    "prompt": "Brightly uniformed horsemen galloping along a country road between ranks of soldiers, 1805",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وفي تلك اللحظة سُمعت من بعيد"
+   }
+  ],
+  "1": [
+   {
+    "title": "البيت المهجور",
+    "kind": "field",
+    "mood": "رعب",
+    "description": "بيت حجريّ مهجور عند مفترق طريقين ينحدران في الضباب.",
+    "prompt": "Lonely abandoned stone house at a fork of two roads descending into fog, 1805",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "السماء العالية",
+    "kind": "storm",
+    "mood": "سكينة",
+    "description": "سماء رمادية عالية تزحف عليها السحب فوق ساحة معركة صامتة.",
+    "prompt": "Vast high grey sky with slowly drifting clouds seen from the ground of a silent battlefield",
+    "moods": [
+     "contemplation"
+    ],
+    "anchor": "وفكّر الأمير أندريه وهو يقبض"
+   }
+  ],
+  "2": [
+   {
+    "title": "دخان المنحدرات",
+    "kind": "field",
+    "mood": "اندفاع",
+    "description": "دخان البنادق والمدافع يتكوّر على منحدرات التلال ولمعان الحراب.",
+    "prompt": "Musket and cannon smoke rolling over hill slopes with glints of bayonets, morning 1805",
+    "moods": [
+     "wonder"
+    ]
+   },
+   {
+    "title": "الفارّون",
+    "kind": "field",
+    "mood": "حيرة",
+    "description": "طريق مزدحم بعربات وجنود متفرّقين تحت سماء رمادية.",
+    "prompt": "Crowded road with carts and scattered retreating soldiers under a grey sky, 1805",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "ولمّا جاوز روستوف الحرس"
+   }
+  ],
+  "3": [
+   {
+    "title": "شجرة التفّاح",
+    "kind": "field",
+    "mood": "أسى",
+    "description": "شجرة تفّاح وحيدة قرب بستان محفور حوله خندق في آخر النهار.",
+    "prompt": "A lone apple tree beside a ditched kitchen garden in an empty field at late afternoon",
+    "moods": [
+     "sorrow"
+    ]
+   },
+   {
+    "title": "سدّ أوغست",
+    "kind": "snow",
+    "mood": "فاجعة",
+    "description": "سدّ طاحونة ضيّق فوق بركة متجمّدة في الغسق والدخان.",
+    "prompt": "Narrow mill dam over a frozen pond at dusk with smoke, Moravia winter 1805",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وفي الساعة الخامسة مساءً"
+   }
+  ],
+  "4": [
+   {
+    "title": "تلّ براتسن",
+    "kind": "dusk",
+    "mood": "تأمّل",
+    "description": "تلّ في المساء وسارية راية مطروحة على العشب تحت سحب سابحة.",
+    "prompt": "A hill at evening, a fallen banner pole on the grass under drifting clouds and blue infinity",
+    "moods": [
+     "contemplation"
+    ]
+   },
+   {
+    "title": "النقّالة",
+    "kind": "night",
+    "mood": "حلم",
+    "description": "نقّالة تُحمل ليلاً على طريق ريفيّ والسماء فوقها.",
+    "prompt": "A stretcher carried along a country road at night under a wide sky",
+    "moods": [
+     "sorrow"
+    ],
+    "anchor": "وتحرّكت النقّالة"
+   }
+  ]
+ }
+}

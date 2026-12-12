@@ -1,0 +1,113 @@
+{
+ "schemaVersion": 1,
+ "slug": "human-all-too-human-6",
+ "title": "إنسانيّ، مفرط في إنسانيّته",
+ "subtitle": "الجزء السادس: العقل الحرّ ونشأة العبقريّ",
+ "author": "فريدريش نيتشه",
+ "authorDates": "1844–1900م",
+ "language": "ar",
+ "era": "سورنتو وبازل، 1878",
+ "year": 1878,
+ "category": "فلسفة",
+ "description": "الجزء السادس من كتاب نيتشه: بداية الفصل الخامس «علامات الثقافة العليا والدنيا» (224–237). كيف تتقدّم الشعوب بأفرادها الأضعف؟ ومن هو صاحب العقل الحرّ؟ وكيف ينشأ العبقريّ؟ ولماذا يشبّه الثقافات بأحزمة المناخ؟ بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+ "longDescription": [
+  "يبدأ نيتشه بـ«الارتقاء بالانحراف»: أنّ الجماعة المتماسكة تحتاج إلى أفراد مختلفين يطعّمونها بالجديد، ثمّ يقابل بين العقل الحرّ والعقول المقيّدة، ويتساءل كيف ينشأ العبقريّ.",
+  "ثمّ يتأمّل تناقض العبقريّ مع الدولة المثالية، ويشبّه عصور الثقافة بالمناطق المناخية، ويختم بالمقارنة بين النهضة الإيطالية وحركة الإصلاح."
+ ],
+ "cover": {
+  "src": "/books/human-all-too-human-6/cover.svg",
+  "alt": "غلاف إنسانيّ، مفرط في إنسانيّته، الجزء السادس",
+  "overlayTitle": true
+ },
+ "accentColor": "#2f3d4a",
+ "tags": [
+  "فلسفة",
+  "أدب ألماني",
+  "نيتشه",
+  "ترجمة مَرقوم",
+  "شذرات"
+ ],
+ "moods": [
+  "contemplation",
+  "wisdom",
+  "freedom"
+ ],
+ "source": {
+  "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+  "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+  "retrieved": "2026-12-11",
+  "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+  "fidelityNote": "ترجمة الشذرات 224–237 من الفصل الخامس («علامات الثقافة العليا والدنيا»)، عن الطبعة النقدية. وحُذف كاملاً ما يسيء إلى الدين: الشذرتان 226 («أصل الإيمان») و227 (الإيمان عند العقول المقيّدة) لأنّهما تجعلان الإيمان عادة بلا حجّة وتطعنان في الديانة؛ ومن 234 قوله إنّ الشعور الدينيّ «انقضى زمنه» وإنّ نمط الصالحين لا يكون إلّا مع قصور في العقل؛ ومن 235 كلامه عن المسيح عليه السلام؛ ومن 237 وصفه ضعف الحياة الدينية بأنّه ممّا «ينبغي أن يُفرح به». وخُفّف: في 225 «والآخرون الإيمان» صارت «والآخرون يكتفون بالتسليم»، و«الاعتقاد المشترك» في 224 بقي كما هو، و«الفلسفة الميتافيزيقية والدين» في 236 صارت «الفلسفة الميتافيزيقية». وأُضيفت عناوين فرعية للتقسيم.",
+  "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-6/translation/."
+ },
+ "status": "published",
+ "shelf": "books",
+ "pageCount": 6,
+ "pages": [
+  "001",
+  "002",
+  "003",
+  "004",
+  "005",
+  "006"
+ ],
+ "artDirection": {
+  "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+  "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+  "negativePrompt": "cartoon, nudity, gore, text, watermark",
+  "aspectRatio": "3:2",
+  "seedPolicy": "بذرة ثابتة لكل صفحة."
+ },
+ "characters": [],
+ "narration": {
+  "note": "لا إلقاء صوتي لهذا الكتاب."
+ },
+ "rights": {
+  "authorDeathYear": 1900,
+  "authorDeathNote": "25 أغسطس 1900، فايمار",
+  "firstPublicationYear": 1878,
+  "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+  "termBasis": "death",
+  "applicableTerm": 50,
+  "contributors": [
+   {
+    "role": "translator",
+    "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+    "rightsStatus": "own-work",
+    "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+   },
+   {
+    "role": "digital-edition",
+    "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+    "rightsStatus": "base-text-only",
+    "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+   }
+  ],
+  "licenseType": "public-domain",
+  "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+  "commercialUse": "allowed",
+  "classification": "yellow",
+  "documents": [
+   {
+    "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches Allzumenschliches I (نص ألماني، الفصل الخامس، الشذرات 224–237)",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "date": "2026-12-12"
+   }
+  ],
+  "reviews": [
+   {
+    "date": "2026-12-12",
+    "reviewer": "Claude (إعداد أولي)",
+    "decision": "note",
+    "note": "سجل أولي. الأصل ملك عام (نيتشه ت 1900)، والترجمة من عمل المنصة، مع حذف وتخفيف مذكورين في fidelityNote. بانتظار اعتماده."
+   },
+   {
+    "date": "2026-12-12",
+    "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+    "decision": "approved",
+    "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمده» بعد عرض سجل الحقوق والحذف."
+   }
+  ]
+ },
+ "section": "philosophy"
+}

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { authEnabled, getSupabase, useMe } from "@/lib/auth";
 import { UserIcon } from "./Icons";
+import { MemberTitle } from "@/lib/member-titles";
 
 /** أوّل حرف من اسم العرض: الصورة الافتراضية لكل عضو */
 export const initialOf = (name?: string | null) => (name || "؟").trim().charAt(0) || "؟";
@@ -61,7 +62,7 @@ export function AccountButton() {
         )}
       </button>
       <div className="acc-menu" role="menu" aria-label="حسابي">
-        {me.name && <div className="acc-menu-name">{me.name}<small>طالب العِلم</small></div>}
+        {me.name && <div className="acc-menu-name">{me.name}<MemberTitle id={me.title} plain={me.plain} /></div>}
         <Link role="menuitem" href="/account" aria-current={pathname === "/account" ? "page" : undefined}>
           <span className="nav-menu-name">الهوية الشخصية</span>
           <span className="nav-menu-desc">صورتك واسمك وبريدك وميلادك</span>

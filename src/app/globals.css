@@ -2177,3 +2177,17 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .card-progress .progress-track > span { border-radius: 3px; transition: width 0.6s var(--ease); }
 .card-progress-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; font-size: 0.8rem; color: var(--muted); }
 .card-progress-meta strong { color: var(--accent); font-size: 0.88rem; }
+
+/* ألقاب الأعضاء وألوانها (src/lib/member-titles.tsx): الفاتح والبنّي ثم الداكن */
+.mt { font-weight: 600; }
+.mt-scholar { color: var(--accent); }
+.mt-researcher { color: #0e8a9e; }
+.mt-contemplative { color: #6b7280; }
+.mt-connoisseur { color: #b02aa8; }
+.mt-passionate { color: #1d8fd1; }
+[data-theme="dark"] .mt-researcher { color: #3fd0e0; }
+[data-theme="dark"] .mt-contemplative { color: #a3a9b4; }
+[data-theme="dark"] .mt-connoisseur { color: #ec6be3; }
+[data-theme="dark"] .mt-passionate { color: #6cc4ff; }
+.mt.mt-plain { color: var(--ink); }
+.acc-menu-name .mt { font-family: var(--font-body, inherit); font-size: 0.8rem; }

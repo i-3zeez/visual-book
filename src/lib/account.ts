@@ -11,6 +11,9 @@ export interface Profile {
   birthdate?: string | null;
   hide_birthdate?: boolean;
   joined_at?: string | null;
+  /** اللقب (src/lib/member-titles.tsx) وهل يظهر «بلا تلوين» */
+  title_id?: string | null;
+  title_plain?: boolean | null;
 }
 export const PROFILE_LIMITS = { name: 60, bio: 300 } as const;
 
@@ -23,13 +26,10 @@ async function uid() {
 
 export async function loadProfile(): Promise<Profile> {
   const { sb, id } = await uid();
-  // الأعمدة الجديدة (الميلاد والانضمام) قد لا تكون أُضيفت في القاعدة بعدُ
-  const full = await sb.from("profiles").select("display_name,bio,avatar_url,birthdate,hide_birthdate,joined_at").eq("id", id).maybeSingle();
-  const data = full.error
-    ? (await sb.from("profiles").select("display_name,bio,avatar_url").eq("id", id).maybeSingle()).data
-    : full.data;
+  // كل الأعمدة الموجودة (الميلاد والانضمام واللقب قد لا تكون أُضيفت في القاعدة بعدُ)
+  const { data } = await sb.from("profiles").select("*").eq("id", id).maybeSingle();
   const p: Profile = (data as Profile | null) ?? { display_name: "", bio: "", avatar_url: null };
-  saveMe({ name: p.display_name, avatar: p.avatar_url });
+  saveMe({ name: p.display_name, avatar: p.avatar_url, title: p.title_id, plain: p.title_plain });
   return p;
 }
 
@@ -43,10 +43,16 @@ export async function saveProfile(p: Profile) {
     updated_at: new Date().toISOString(),
     ...(p.birthdate !== undefined ? { birthdate: p.birthdate || null } : {}),
     ...(p.hide_birthdate !== undefined ? { hide_birthdate: !!p.hide_birthdate } : {}),
+    ...(p.title_id ? { title_id: p.title_id, title_plain: !!p.title_plain } : {}),
   };
-  const { error } = await sb.from("profiles").upsert(row);
+  let { error } = await sb.from("profiles").upsert(row);
+  // قبل إضافة عمودَي اللقب في القاعدة: يُحفظ الباقي بدونهما
+  if (error && /title_/.test(error.message)) {
+    const { title_id: _t, title_plain: _p, ...rest } = row as typeof row & { title_id?: string; title_plain?: boolean }; // eslint-disable-line @typescript-eslint/no-unused-vars
+    ({ error } = await sb.from("profiles").upsert(rest));
+  }
   if (error) throw error;
-  saveMe({ name: row.display_name, avatar: row.avatar_url });
+  saveMe({ name: row.display_name, avatar: row.avatar_url, title: p.title_id, plain: p.title_plain });
   return { ...p, ...row } as Profile;
 }
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { authEnabled, callbackUrl, getSupabase, memberHref, NEXT_KEY, SOCIAL, useSession } from "@/lib/auth";
 import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, uploadAvatar, type Profile } from "@/lib/account";
-import { MEMBER_TITLE } from "@/lib/members-day";
+import { TitlePicker, titleLabel } from "@/lib/member-titles";
 import { initialOf } from "./AccountButton";
 import { BirthPicker } from "./BirthPicker";
 import { AccountShell } from "./AccountShell";
@@ -440,7 +440,8 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
   }
 
   const dirty = draft.display_name !== profile.display_name || draft.bio !== profile.bio
-    || (draft.birthdate ?? "") !== (profile.birthdate ?? "") || !!draft.hide_birthdate !== !!profile.hide_birthdate;
+    || (draft.birthdate ?? "") !== (profile.birthdate ?? "") || !!draft.hide_birthdate !== !!profile.hide_birthdate
+    || (draft.title_id ?? "scholar") !== (profile.title_id ?? "scholar") || !!draft.title_plain !== !!profile.title_plain;
 
   const avatarBtn = (
     <button type="button" className="acs-avatar acs-avatar-edit" onClick={() => fileRef.current?.click()} disabled={avatarBusy} aria-label="غيّر صورتك" title="غيّر صورتك">
@@ -480,16 +481,15 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
                 <span>أخفِ تاريخ ميلادي عن العرض</span>
               </label>
             </div>
-            <label className="acs-field acs-wide">
-              <span>نبذة عنك <i>اختياري</i></span>
-              <textarea rows={2} maxLength={PROFILE_LIMITS.bio} value={draft.bio}
-                onChange={(e) => setDraft({ ...draft, bio: e.target.value })} placeholder="سطران عنك وعن قراءاتك" />
-            </label>
+            <div className="acs-field acs-wide">
+              <span>لقبك</span>
+              <TitlePicker id={draft.title_id} plain={draft.title_plain} onChange={(id, plain) => setDraft({ ...draft, title_id: id, title_plain: plain })} />
+            </div>
           </div>
           <p className="acs-hint">
             {draft.hide_birthdate || !draft.birthdate
               ? "لن يظهر ميلادك لأحد."
-              : <>في يوم ميلادك يظهر اسمك ولقبك «{MEMBER_TITLE}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
+              : <>في يوم ميلادك يظهر اسمك ولقبك «{titleLabel(draft.title_id)}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
           </p>
           {profileError && <p className="vs-error" role="alert">{profileError}</p>}
           <div className="acs-actions">

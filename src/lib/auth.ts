@@ -91,7 +91,7 @@ export async function accessToken(): Promise<string | null> {
 }
 
 // ——— نسخة مختصرة من الملف الشخصي للترويسة (اسم وصورة) ———
-export interface Me { name: string; avatar: string | null }
+export interface Me { name: string; avatar: string | null; title?: string | null; plain?: boolean | null }
 const ME_KEY = "vb:me";
 const meListeners = new Set<() => void>();
 let meCache: { raw: string | null; value: Me | null } = { raw: null, value: null };

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "slug": "apology-of-socrates",
+  "title": "دفاع سقراط",
+  "subtitle": "محاورة",
+  "author": "أفلاطون",
+  "authorDates": "نحو 428–348 ق.م",
+  "year": -390,
+  "category": "فلسفة",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "سقراط في السبعين يقف أمام خمسمئة قاضٍ من أهل أثينا متّهماً بإفساد الشباب، فلا يتوسّل ولا يبكي، بل يمتحن متّهميه ويقول: الحياة التي لا امتحان فيها لا تستحقّ أن تُعاش. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "حوكم سقراط في أثينا سنة 399 ق.م، وكتب تلميذه أفلاطون، وقد حضر المحاكمة، هذه الخطبة على لسانه بعد سنوات قليلة، فصارت من أشهر نصوص الفلسفة.",
+    "النصّ كاملاً بأقسامه الثلاثة: الدفاع، ثم اقتراح العقوبة بعد الإدانة، ثم الكلمة الأخيرة بعد الحكم بالموت."
+  ],
+  "cover": {
+    "src": "/books/apology-of-socrates/cover.svg",
+    "alt": "غلاف دفاع سقراط: عمود يوناني تحت ضوء الصباح",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a5432",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "أفلاطون",
+    "سقراط",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "pride",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Ἀπολογία Σωκράτους — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL/canonical-greekLit، tlg0059.tlg002.perseus-grc2)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل اليوناني ملك عام (نحو 390 ق.م)؛ نص Perseus برخصة CC BY-SA وأُخذ للترجمة عنه وحده.",
+    "fidelityNote": "الترجمة كاملة على ترتيب الأصل. ونُبّه في أوّلها إلى أنّ الآلهة والعرّافة والهاتف من معتقدات أهل أثينا. وخُفّفت مواضع: «الإله» صاحب نبوءة دلفي صار «العرّافة» و«صاحب النبوءة، في معتقدهم»، و«أمر الإله» صار «ما أراه أمراً موكلاً إليّ»، و«الدايمونيون» تُرجم «الهاتف الباطنيّ»، وحُذفت الأقسام «بزيوس» و«بهيرا» و«بالكلب»، و«هبة الإله للمدينة» صارت «ما أُعطيتموه»، و«إلّا أن يرسل الإله غيري» صار «إلّا أن يرسل إليكم القدر غيري»، وأُضيف «في أساطيرهم» و«في معتقدهم» إلى وصف العالم الآخر وقضاته. وختمت بـ«لا يعلم ذلك أحد إلّا الله» لقوله πλὴν ἢ τῷ θεῷ. والعناوين الفرعية وتوزيع الحوار على المتكلّمين من وضع المنصّة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026. النص المترجم في content/books/apology-of-socrates/translation/."
+  },
+  "rights": {
+    "authorDeathYear": -348,
+    "authorDeathNote": "نحو 348 ق.م، أثينا",
+    "firstPublicationYear": -390,
+    "firstPublicationNote": "كتبها أفلاطون بعد محاكمة سقراط (399 ق.م) بسنوات قليلة",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص اليوناني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون في كل الدول، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Apology — النص اليوناني (Perseus)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg002/tlg0059.tlg002.perseus-grc2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (أفلاطون ت نحو 348 ق.م)، والترجمة من عمل المنصة. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الثمانية» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 21,
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات كلاسيكية لأثينا القديمة: أعمدة ورواق وساحة وأطلال وبحر وسجن حجري، بألوان دافئة هادئة.",
+    "promptPrefix": "Classical landscape painting, Greek and Roman ruins, columns, sea, ships, oil lamps, calm muted colours, no text",
+    "negativePrompt": "nudity, idols, temples rites, cartoon, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021"
+  ],
+  "section": "philosophy"
+}

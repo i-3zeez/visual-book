@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "enchiridion",
+  "title": "المختصر",
+  "subtitle": "حِكَم إبكتيتوس كما دوّنها أريانوس",
+  "author": "إبكتيتوس",
+  "authorDates": "نحو 50–135م",
+  "year": 125,
+  "category": "فلسفة",
+  "language": "ar",
+  "era": "الرواقية في العصر الروماني",
+  "description": "كتيّب صغير حمله القادة والجنود والحكماء قروناً: ما في يدك فاعتنِ به، وما ليس في يدك فدعه. خلاصة تعاليم إبكتيتوس العبد الذي صار معلّماً، بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "دوّن أريانوس النيقوميدي هذا المختصر من دروس أستاذه إبكتيتوس في نيكوبوليس، في مطلع القرن الثاني للميلاد، ليكون في متناول اليد كالخنجر الصغير، ومنه جاء اسمه «إنخيريديون».",
+    "الكتاب كاملاً عدا فصلين: التفريق بين ما في أيدينا وما ليس فيها، والرغبة والنفور، والمأدبة والممثّل، والحرّية والمنزلة، والواجبات بين الناس، وآداب السَّمت، وعلامات المتقدّم في الحكمة."
+  ],
+  "cover": {
+    "src": "/books/enchiridion/cover.svg",
+    "alt": "غلاف المختصر: لفافة صغيرة ومصباح زيت على حجر",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a5a3a",
+  "tags": [
+    "فلسفة",
+    "الرواقية",
+    "فلسفة يونانية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "serenity",
+    "patience"
+  ],
+  "source": {
+    "name": "Ἐγχειρίδιον — Epictetus، نص طبعة Schenkl (Teubner، لايبزيغ 1916) كما في مكتبة Perseus الرقمية (مستودع PerseusDL/canonical-greekLit، tlg0557.tlg002.perseus-grc2)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0557/tlg002/tlg0557.tlg002.perseus-grc2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل اليوناني ملك عام (نحو 125م)؛ نص Perseus برخصة CC BY-SA وأُخذ للترجمة عنه وحده.",
+    "fidelityNote": "الترجمة كاملة فصلاً بفصل (53 فصلاً) عدا الفصلين 31 و32 حُذفا كاملين لأنّ موضوعهما عبادة آلهة اليونان وقرابينها وسؤال العرّافين. وخُفّفت مواضع: في الفصل 3 «إن قبّلت ابنك أو امرأتك» صار «إن أحببت»؛ والخمر في 12 و29 و45 صار «الشراب»؛ و«ستكون نديماً للآلهة» في 15 صار «أهلاً لمجالسة الكرام… أهلاً لما وُصفوا به من السموّ»؛ و«أُقمت من الإله» في 22 صار «كأنّك أُقمت في هذا الموقف»؛ وحُذف القسم «بالآلهة» في 29؛ وجملة اللذّة قبل الزواج في 33 صارت «وصُن نفسك قبل الزواج ما استطعت»، وحُذفت عبارة المضاجعة في 40 وبعض أمور البدن من قائمة 41؛ وفي الفصل الأخير حُذف بيت كليانثيس في دعاء زيوس والقدَر وقول سقراط لكريتون «إن كان هذا ما تحبّه الآلهة»، وأُبقي بيت يوريبيدس («يعرف الأمور الإلهيّة» صار «يعرف حقائق الأمور») وقول سقراط في أنيتوس وميليتوس. والعناوين الفرعية من وضع المنصّة، وأرقام الفصول بين قوسين فيها.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026. النص المترجم في content/books/enchiridion/translation/."
+  },
+  "rights": {
+    "authorDeathYear": 135,
+    "authorDeathNote": "نحو 135م، نيكوبوليس في إبيروس",
+    "firstPublicationYear": 125,
+    "firstPublicationNote": "دوّنه أريانوس النيقوميدي من دروس إبكتيتوس في مطلع القرن الثاني للميلاد",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص اليوناني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون في كل الدول، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Enchiridion — النص اليوناني (Perseus)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0557/tlg002/tlg0557.tlg002.perseus-grc2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (إبكتيتوس ت نحو 135م)، والترجمة من عمل المنصة. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الثمانية» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 10,
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات كلاسيكية لمناظر يونانية ورومانية: أطلال وأعمدة وبحر وسفن ومصابيح زيت، بألوان هادئة.",
+    "promptPrefix": "Classical landscape painting, Greek and Roman ruins, columns, sea, ships, oil lamps, calm muted colours, no text",
+    "negativePrompt": "nudity, idols, temples rites, cartoon, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010"
+  ],
+  "section": "philosophy"
+}

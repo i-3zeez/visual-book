@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "psychopathology-everyday-life-8",
+  "title": "علم النفس المرضي للحياة اليومية",
+  "subtitle": "الجزء الثامن: الحتميّة والطِّيَرة",
+  "author": "سيغموند فرويد",
+  "authorDates": "1856–1939م",
+  "language": "ar",
+  "era": "فيينا، 1901–1904",
+  "year": 1901,
+  "category": "علم النفس",
+  "description": "لماذا يخطر لنا اسم بعينه أو عدد بعينه حين نظنّ أنّنا نختار عفواً؟ وما الفرق بين من يقرأ في أخطائه دوافعه الخفيّة ومن يقرأ في المصادفات نُذُر الغيب؟ مطلع الفصل الأخير من كتاب فرويد، بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "هذا الجزء الثامن هو مطلع الفصل العاشر والأخير من طبعة 1904: شروط الأداء الخاطئ، ثم البنود الثلاثة الأولى.",
+    "فيه تحليل اسم «دورا» والعدد 2467، والإرادة الحرّة والحتميّة النفسيّة، ثم المرتاب الذي يؤوّل كلّ حركة، والمتطيّر الذي يقرأ في المصادفة نذيراً، وينتهي بسهم «تِل» الثاني."
+  ],
+  "cover": {
+    "src": "/books/psychopathology-everyday-life-8/cover.svg",
+    "alt": "غلاف علم النفس المرضي للحياة اليومية، الجزء الثامن",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a1a",
+  "tags": [
+    "علم النفس",
+    "أدب ألماني",
+    "فرويد",
+    "ترجمة مَرقوم",
+    "الذاكرة"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "Zur Psychopathologie des Alltagslebens — Sigmund Freud، طبعة برلين 1904 (كارغر)، النص الألماني كما نشره مشروع غوتنبرغ (الكتاب 24429، عبر نسخة GITenberg على GitHub)",
+    "url": "https://www.gutenberg.org/ebooks/24429",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة مطلع الفصل العاشر («الحتميّة، والإيمان بالمصادفة والطِّيَرة، ووجهات نظر») من طبعة 1904، من أوّله إلى أبيات «تِل» في آخر البند الثالث، بلا حواشي المؤلّف. وحُذفت كاملةً، لمساسها بالدين، الفقرة التي يزعم فيها أنّ «جزءاً كبيراً من التصوّر الأسطوريّ للعالم، الممتدّ حتى أحدث الأديان، ليس إلّا علم نفس مُسقطاً على العالم الخارجيّ» وما يتّصل بها إلى قوله «كانت الطِّيَرة في تصوّر العصور والشعوب السابقة للعلم مسوَّغة متّسقة». وخُفّف: «حماني الله من ذلك» صار «لا قدّر الله»، و«نحن غير المؤمنين» صار «نحن الذين لا نؤمن بالطِّيَرة». والعناوين الفرعية من وضع المنصّة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/psychopathology-everyday-life-8/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "artDirection": {
+    "style": "صور فوتوغرافية ونقوش من مطلع القرن العشرين: مائدة نُزُل صيفيّ، وواجهات محلّات في فيينا القديمة، ومكتب مزدحم بالكتب، وشوارع باريس ليلاً. بنّي داكن وكريمي وذهبي.",
+    "promptPrefix": "early 20th-century sepia illustration, a Vienna street with a red mailbox, a doctor's desk with letters and proof sheets, a small shop, dark brown, cream and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1939,
+    "authorDeathNote": "23 سبتمبر 1939، لندن",
+    "firstPublicationYear": 1901,
+    "firstPublicationNote": "المجلّة الشهرية للطبّ النفسي والأعصاب، برلين، 1901 (مقالتان)، ثم كتاباً عند س. كارغر، برلين، 1904",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مشروع غوتنبرغ (الكتاب 24429، نسخة في مستودع على GitHub)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص فرويد وحده للترجمة عنه، دون رخصة غوتنبرغ ولا ملاحظات النسخ."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (فرويد ت 1939، انقضت السبعون سنة 2010)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مشروع غوتنبرغ 24429 (نسخة GITenberg على GitHub): Zur Psychopathologie des Alltagslebens، الفصل العاشر (المطلع والبنود I–III)",
+        "url": "https://github.com/GITenberg/Zur-Psychopathologie-des-Alltagslebens-ber-Vergessen-Versprechen-Vergreifen-Aberglaube-und-Ir__24429",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (فرويد ت 1939)، والترجمة من عمل المنصة، مع حذف وتخفيف مذكورين في fidelityNote. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الثمانية» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "section": "philosophy",
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ]
+}

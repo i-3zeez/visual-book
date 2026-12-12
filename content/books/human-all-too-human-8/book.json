@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "human-all-too-human-8",
+  "title": "إنسانيّ، مفرط في إنسانيّته",
+  "subtitle": "الجزء الثامن: طغاة الروح والعقل في المدرسة",
+  "author": "فريدريش نيتشه",
+  "authorDates": "1844–1900م",
+  "language": "ar",
+  "era": "سورنتو وبازل، 1878",
+  "year": 1878,
+  "category": "فلسفة",
+  "description": "فلاسفة الإغريق طغاة يصرع كلّ منهم من قبله بـ«حقيقته»، ثم هوميروس الذي جمع الإغريق وسطّحهم، والعقل في المدرسة، وفنّ القراءة وفنّ الاستنتاج. الجزء الثامن من كتاب نيتشه، بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "هذا الجزء الثامن هو الشذرات 261–271 من الفصل الخامس «علامات الثقافة العليا والدنيا».",
+    "وفيه أطول شذرات الفصل «طغاة الروح» عن فلاسفة ما قبل سقراط، ثم شذرات في الموهبة، وتعليم المدارس، وتعلّم اللغات الكثيرة، وفنّ القراءة الذي صنعه علماء النصوص."
+  ],
+  "cover": {
+    "src": "/books/human-all-too-human-8/cover.svg",
+    "alt": "غلاف إنسان مفرط في إنسانيته، الجزء الثامن",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f3d4a",
+  "tags": [
+    "فلسفة",
+    "أدب ألماني",
+    "نيتشه",
+    "ترجمة مَرقوم",
+    "شذرات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "freedom"
+  ],
+  "source": {
+    "name": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Band I) — Friedrich Nietzsche، النص الألماني من الطبعة النقدية الرقمية (eKGWB) كما في مستودع uva39/Nietzsche-KR-Translation على GitHub",
+    "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة الشذرات 261–271 من الفصل الخامس، عن الطبعة النقدية. وحُذف ما يسيء إلى الدين أو إلى الناس: في 262 «أو الكتاب المقدّس» من قوله «أن يتسلّط على الناس هوميروس أو الكتاب المقدّس أو العلم»؛ وفي 265 عبارة «مثلاً عن الدين» ممّا تصرف المدرسة النظر عنه، وحُذف آخرها كلّه: قول فون باير بتفوّق الأوروبيّين على الآسيويّين وأنّ آسيا «لا تفرّق بين الحقيقة والخيال»؛ وفي 271 «وعبادتها الدينيّة» من قائمة مناجم الاستنتاج الخاطئ. وخُفّف: «إنجيل السلحفاة» في 261 صار «مذهب السلحفاة»، و«شيطانه» في 264 صار «عبقريّته». ووقف الجزء قبل 272 لأنّ فيها حديثاً عن الخروج من الإيمان. وأُضيفت عناوين فرعية للتقسيم.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/human-all-too-human-8/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات أوروبية من القرن التاسع عشر: ساحل سورنتو وخليج نابولي، ومكتبة فيلسوف، وجبال الألب، وسماء ليلية مرصّعة بالنجوم. أزرق بحري ورمادي وذهبي باهت.",
+    "promptPrefix": "19th-century European painting, the coast of Sorrento and the Bay of Naples, a philosopher's study, the Alps, a starry night sky, sea blue, grey and pale gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1900,
+    "authorDeathNote": "25 أغسطس 1900، فايمار",
+    "firstPublicationYear": 1878,
+    "firstPublicationNote": "كيمنتس، عند إرنست شمايتسنر، 1878؛ والمقدّمة من الطبعة الجديدة، لايبزيغ، عند إ. ف. فريتش، 1886",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع uva39/Nietzsche-KR-Translation على GitHub (نص ألماني مجرّد من eKGWB)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص نيتشه وحده للترجمة عنه، دون تصويبات المحرّرين وحواشيهم."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ عقود (نيتشه ت 1900)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "مستودع uva39/Nietzsche-KR-Translation على GitHub: Menschliches Allzumenschliches I (نص ألماني، الفصل الخامس، الشذرات 261–271)",
+        "url": "https://github.com/uva39/Nietzsche-KR-Translation",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (نيتشه ت 1900)، والترجمة من عمل المنصة، مع حذف وتخفيف مذكورين في fidelityNote. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الثمانية» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "section": "philosophy"
+}

@@ -1,0 +1,76 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "المكتبة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "مكتبة قديمة بالكتب والمخطوطات في ضوء النهار.",
+        "prompt": "An old library with books and manuscripts in daylight",
+        "moods": [
+          "wisdom",
+          "contemplation"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "الشابّ والشيخ",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "ساعة رمليّة على طاولة خشبيّة.",
+        "prompt": "An hourglass on a wooden table",
+        "moods": [
+          "contemplation",
+          "patience"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "الجسر",
+        "kind": "nature",
+        "mood": "تأمّل",
+        "description": "جسر حجريّ قديم فوق نهر هادئ.",
+        "prompt": "An old stone bridge over a calm river",
+        "moods": [
+          "wisdom",
+          "contemplation"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "اللوح",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "أدوات هندسيّة قديمة على مكتب.",
+        "prompt": "Antique geometry instruments on a desk",
+        "moods": [
+          "wonder",
+          "wisdom"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "الخطّ والنقطة",
+        "kind": "study",
+        "mood": "تأمّل",
+        "description": "رسوم هندسيّة على ورق قديم.",
+        "prompt": "Geometric diagrams drawn on old paper",
+        "moods": [
+          "wonder",
+          "contemplation"
+        ]
+      }
+    ]
+  }
+}

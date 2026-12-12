@@ -9,16 +9,20 @@ import { getProgress, saveProgress } from "@/lib/preferences";
  * تشغيل أي مقطوعة يوقف غيرها. والموسيقى الخلفية تتوقف تلقائياً ما دام تسجيل يعمل
  * وتعود بعده (src/lib/music.ts يراقب أي عنصر صوت آخر في الصفحة).
  */
-export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
+export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }: {
   sources: { src: string; type?: string }[];
   /** مقدّمة منطوقة تُسمع مرة قبل المقطوعة */
   intro?: string;
   title: string;
   credit: string;
   creditHref?: string;
+  /** مشغّل صغير داخل سطر النص بجوار ذكر المقطوعة: تشغيل وشريط وصوت، والمصدر رمز صغير */
+  inline?: boolean;
 }) {
   const ref = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
+  /** المشغّل الصغير داخل السطر يبدأ زرّاً وحده، ويتّسع لشريطه وصوته بعد أول تشغيل */
+  const [opened, setOpened] = useState(false);
   const [progress, setProgress] = useState(0);
   const [failed, setFailed] = useState(false);
   const [duration, setDuration] = useState(0);
@@ -43,7 +47,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
     const a = ref.current;
     if (!a) return;
     const onPlay = () => {
-      setPlaying(true);
+      setPlaying(true); setOpened(true);
       document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { if (o !== a) o.pause(); });
     };
     const onPause = () => setPlaying(false);
@@ -146,7 +150,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
   const pct = `${(progress * 100).toFixed(1)}%`;
 
   return (
-    <span className="pp-player" data-playing={playing || undefined}>
+    <span className={inline ? "pp-player pp-player-inline" : "pp-player"} data-playing={playing || undefined} data-open={opened || undefined}>
       <button type="button" className="pp-player-btn" onClick={toggle} aria-label={`${playing ? "إيقاف" : "تشغيل"} ${title}`} disabled={failed}>
         {playing ? (
           <svg viewBox="0 0 24 24" aria-hidden><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
@@ -164,7 +168,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
         onChange={(e) => seekTo(Number(e.target.value) / 1000)}
         disabled={failed}
       />
-      <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : resumeAt ? fmt(resumeAt) : "0:00"}</span>
+      {!inline && <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : resumeAt ? fmt(resumeAt) : "0:00"}</span>}
       <span className="pp-player-vol">
         <button type="button" className="pp-player-mute" onClick={() => changeVolume(volume ? 0 : lastVol.current)} aria-label={volume ? "كتم الصوت" : "إعادة الصوت"}>
           <svg viewBox="0 0 24 24" aria-hidden>
@@ -180,7 +184,9 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro }: {
           aria-label="مستوى الصوت" onChange={(e) => changeVolume(Number(e.target.value) / 100)}
         />
       </span>
-      {creditHref
+      {inline
+        ? creditHref && <a className="pp-player-src" href={creditHref} target="_blank" rel="noopener noreferrer" title={`${title} · ${credit}`} aria-label={`مصدر التسجيل: ${credit}`}>{failed ? "تعذّر" : "ⓘ"}</a>
+        : creditHref
         ? <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز" : credit}</a>
         : <span className="pp-player-credit">{failed ? "تعذّر التشغيل" : credit}</span>}
       {intro && <audio ref={introRef} preload="none" src={intro} data-work-audio />}

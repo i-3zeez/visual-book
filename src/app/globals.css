@@ -304,6 +304,24 @@ button { font: inherit; color: inherit; }
 /* اسم الكتاب بين سهمَي الصفحة السابقة (يمينه) والتالية (يساره) */
 .reader-bar .title-nav { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 0.35rem; }
 .reader-bar .title-nav .title { flex: 0 1 auto; }
+/* نقش المجلّة الدقيق خلف اسم الكتاب (بلا صندوق): كحلي خافت، وعند التأشير كحلي مضيء (الفاتح والشبه داكن) أو ذهبي مضيء (الداكن) */
+.reader-bar .title-nav .title { position: relative; isolation: isolate; padding-inline: 1rem; }
+.reader-bar .title-nav .title::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: 50% -2.2rem auto; height: 62px; translate: 0 -50%;
+  background: var(--accent); opacity: 0.42;
+  --title-orn: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2714%27%20height%3D%2714%27%20viewBox%3D%270%200%2014%2014%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%27.8%27%3E%3Cpath%20d%3D%27M0%200l14%2014M14%200L0%2014M0%207l7-7%207%207-7%207z%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%277%27%20cy%3D%277%27%20r%3D%271.2%27%2F%3E%3C%2Fsvg%3E");
+  --title-fade: radial-gradient(closest-side, #000 55%, transparent);
+  --title-hole: radial-gradient(ellipse 34% 46% at center, rgba(0, 0, 0, 0.28) 40%, #000 100%);
+  -webkit-mask: var(--title-orn) center / 14px 14px, var(--title-fade), var(--title-hole); -webkit-mask-composite: source-in, source-in;
+  mask: var(--title-orn) center / 14px 14px, var(--title-fade), var(--title-hole); mask-composite: intersect;
+  transition: opacity 0.3s, filter 0.3s, background-color 0.3s;
+}
+.reader-bar .title-nav .title:is(:hover, :focus-visible)::before {
+  opacity: 1; filter: drop-shadow(0 0 4px color-mix(in srgb, var(--accent) 70%, transparent)) drop-shadow(0 0 9px color-mix(in srgb, var(--accent) 35%, transparent));
+}
+[data-theme="dark"] .reader-bar .title-nav .title:is(:hover, :focus-visible)::before { background: #f1d68f; filter: drop-shadow(0 0 5px #f1d68f); }
+@media (max-width: 560px) { .reader-bar .title-nav .title { padding-inline: 0; } .reader-bar .title-nav .title::before { inset-inline: -1.4rem; height: 54px; } }
 .reader-bar .bar-arrow {
   flex: none; width: 36px; height: 36px; color: var(--accent);
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);

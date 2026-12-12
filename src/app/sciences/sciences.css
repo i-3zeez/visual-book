@@ -147,8 +147,19 @@
 .sc-dt-table tbody th, .sc-dt-table td { text-align: start; vertical-align: top; padding: 0.7rem 1rem; border-top: 1px solid var(--line); font-weight: normal; }
 .sc-dt-table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 4%, transparent); }
 .sc-dt-table tbody tr:hover { background: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent); }
-.sc-dt-name { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 1px dashed currentColor; }
-.sc-dt-name:hover { color: var(--gold, var(--accent)); }
+/* اسم المرض بلا خط دائم؛ عند التأشير على الصف يُرسَم الخط المتقطّع من اليمين لليسار بنعومة (12 ديسمبر) */
+.sc-dt-table tbody tr { transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.sc-dt-name {
+  color: var(--accent); font-weight: 700; text-decoration: none; padding-bottom: 0.15em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  background: repeating-linear-gradient(to left, currentColor 0 6px, transparent 6px 10px) right bottom / 0% 1.5px no-repeat;
+  transition: background-size 0.65s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease;
+}
+.sc-dt-name:focus-visible, .sc-dt-row:active .sc-dt-name { background-size: 100% 1.5px; color: var(--gold, var(--accent)); }
+@media (hover: hover) {
+  .sc-dt-row:hover .sc-dt-name { background-size: 100% 1.5px; color: var(--gold, var(--accent)); }
+}
+@media (prefers-reduced-motion: reduce) { .sc-dt-name, .sc-dt-table tbody tr { transition: none; } }
 .sc-dt-by { display: block; }
 .sc-dt-unknown { display: block; color: var(--muted); font-style: italic; }
 .sc-dt-note { display: block; color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; line-height: 1.6; }

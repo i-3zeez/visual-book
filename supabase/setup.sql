@@ -170,10 +170,11 @@ returns json language sql stable security definer set search_path = '' as $$
     'avatar', p.avatar_url,
     'joined', p.joined_at,
     'birthday', case when p.hide_birthdate or p.birthdate is null then null else to_char(p.birthdate, 'MM-DD') end,
-    'likes', coalesce((
+    -- الأعلام والمواضيع تظهر للأعضاء المسجَّلين فقط (قراره 12 ديسمبر)
+    'likes', case when (select auth.uid()) is null then null else coalesce((
       select json_agg(json_build_object('kind', f.kind, 'slug', f.slug, 'title', f.title, 'section', f.section,
                                         'section_href', f.section_href, 'created_at', f.created_at) order by f.created_at desc)
-        from public.favorites f where f.user_id = p.id and f.kind in ('person', 'topic')), '[]'::json)
+        from public.favorites f where f.user_id = p.id and f.kind in ('person', 'topic')), '[]'::json) end
   )
   from public.profiles p where p.id = uid and p.display_name <> '';
 $$;

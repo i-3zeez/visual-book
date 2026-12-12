@@ -60,9 +60,9 @@ export const FIELDS: readonly Field[] = [
   {
     id: "natural",
     name: "العلوم الطبيعيّة",
-    desc: "الفَلَك، الفِيزياء، الكِيمياء، الأَحياء، والجيولوجيا.",
-    intro: "الكون والمادة والحياة والأرض: الفَلَك من النظام الشمسي إلى علم الكون، والفيزياء والكيمياء بقوانينهما وأمثلة محلولة، والأحياء من الحيوان والنبات إلى الخلية والوراثة، والجيولوجيا بصخورها وزلازلها ومحيطاتها، ومعها الطبّ وموسوعة الأمراض.",
-    branches: ["astronomy", "physics", "chemistry", "biology", "earth", "medicine"],
+    desc: "الفَلَك، الطِبّ، الفيزياء، الكيمياء، الأحياء، والجيولوجيا.",
+    intro: "الكون والإنسان والمادة والحياة والأرض: الفَلَك من النظام الشمسي إلى علم الكون، والطبّ وموسوعة الأمراض، والفيزياء والكيمياء بقوانينهما وأمثلة محلولة، والأحياء من الحيوان والنبات إلى الخلية والوراثة، والجيولوجيا بصخورها وزلازلها ومحيطاتها.",
+    branches: ["astronomy", "medicine", "physics", "chemistry", "biology", "earth"],
   },
 ];
 
@@ -442,6 +442,8 @@ export interface ScienceEntry {
   body: string[];
   /** فيمَ يُستخدَم القانون أو الفكرة (جمل قصيرة، طلب المالك 12 ديسمبر) */
   uses?: string[];
+  /** صورة حقيقية توضّح الاستعمال تظهر في قسم «فيمَ يُستخدَم» (طلب المالك 12 ديسمبر) */
+  usesImage?: ScienceImage;
   /** أقسام بعناوين بعد «عن المرض»/«عن الموضوع» (للأمراض: التاريخ والاكتشاف، العلاج والوقاية، المرض اليوم) */
   sections?: { title: string; paras: string[] }[];
   /** للأمراض: مكتشف المرض أو أول من وصفه وسنة ذلك (جدول المكتشفين). بلا by = غير معروف */
@@ -532,4 +534,50 @@ export const getScienceNames = cache(async () => {
     for (const n of [p.name, p.fullName]) if (n && !AMBIGUOUS.has(n) && n.split(" ").length <= 5 && !n.includes("،")) names.push(n);
   }
   return namesPattern(names);
+});
+
+const normName = (t: string) => t
+  .replace(/[ً-ٰٟـ]/g, "")
+  .replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
+  .replace(/(^|\s)ابن(?=\s)/g, "$1بن").replace(/[«»"()،,.]/g, " ").replace(/\s+/g, " ").trim();
+
+/**
+ * «مواد وكتب ذات صلة» في صفحة كل مادة (طلب المالك 12 ديسمبر): موادّ علمية تشاركها أعلامها
+ * (ثم من قسمها الفرعي)، وكتب الرفّ التي ألّفها أعلامها أو ذُكر عنوانها في نصّها.
+ */
+export const getRelated = cache(async (branch: string, slug: string) => {
+  const e = await getScienceEntry(branch, slug);
+  if (!e) return { topics: [] as ScienceEntry[], books: [] as { slug: string; title: string; author: string }[] };
+  const all = await getAllScienceEntries();
+  const mine = new Set(e.people ?? []);
+  const scored = all
+    .filter((x) => !(x.branch === e.branch && x.slug === e.slug))
+    .map((x) => ({ x, s: (x.people ?? []).filter((p) => mine.has(p)).length }))
+    .filter((r) => r.s > 0)
+    .sort((a, z) => z.s - a.s || discoveryYear(a.x) - discoveryYear(z.x));
+  const topics = scored.map((r) => r.x).slice(0, 6);
+  if (topics.length < 4) {
+    for (const x of all) {
+      if (topics.length >= 4) break;
+      if (x.branch === e.branch && x.kind === e.kind && x.slug !== e.slug && !topics.includes(x)) topics.push(x);
+    }
+  }
+  const { getAllBooks } = await import("./books");
+  const { getPeopleMap } = await import("./people");
+  const people = await getPeopleMap();
+  const names = [...mine].map((s) => people.get(s)?.name).filter((n): n is string => !!n).map(normName).filter((n) => n.length >= 4);
+  const strip = (t: string) => t.replace(/[\u064B-\u065F\u0670\u0640]/g, "");
+  const text = strip([e.summary, ...e.body, ...(e.uses ?? []), ...(e.sections ?? []).flatMap((s) => s.paras)].join(" "));
+  const seenTitle = new Set<string>();
+  const books = (await getAllBooks())
+    .filter((b) => {
+      const t = normName(b.title);
+      const hit = names.some((n) => normName(b.author).startsWith(n)) || text.includes(`«${strip(b.title)}»`);
+      if (!hit || seenTitle.has(t)) return false;
+      seenTitle.add(t);
+      return true;
+    })
+    .slice(0, 6)
+    .map((b) => ({ slug: b.slug, title: b.title, author: b.author }));
+  return { topics, books };
 });

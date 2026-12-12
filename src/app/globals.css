@@ -1857,3 +1857,34 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 :is(.rail, .subshelf-grid4) .art-card .meta { font-size: 0.82rem; }
 /* «ترتيب حسب» في الرئيسية: طرفه الأيسر على محاذاة آخر بطاقة في الشريط تحته (حاشية السهمين + حاشية الشريط) */
 @media (min-width: 761px) { .shelf-block .sort-bar-inline { margin-inline-end: calc(3.2rem + 10px); } }
+
+/* شعار الرئيسية: خريطة العالم باهتة خلفه عند التأشير (اختيار أبو سعود 12 ديسمبر) */
+.hero-logo-fx { position: relative; width: 56px; margin: 0 auto 0.6rem; }
+.hero-logo-fx .logo-mark { position: relative; z-index: 1; margin: 0; }
+.hero-logo-fx-layer {
+  position: absolute; left: 50%; top: 28px; width: 420px; height: 210px; z-index: 0; pointer-events: none;
+  color: var(--accent); opacity: 0; transform: translate(-50%, -50%) scale(0.85);
+  transition: opacity 0.6s var(--ease), transform 0.8s var(--ease);
+  -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+          mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+}
+.hero-logo-fx-map {
+  width: 100%; height: 100%; background: currentColor;
+  -webkit-mask: url(/maps/world-land.svg) no-repeat; mask: url(/maps/world-land.svg) no-repeat;
+  /* الخريطة بعرض ٣٦٠ وحدة؛ الجزيرة العربية (خط الطول ٤٥) في الوسط */
+  -webkit-mask-size: 1260px 630px; mask-size: 1260px 630px;
+  -webkit-mask-position: -578px -126px; mask-position: -578px -126px;
+}
+.hero-logo-fx:hover .hero-logo-fx-layer, .hero-logo-fx.is-on .hero-logo-fx-layer { opacity: 0.2; transform: translate(-50%, -50%) scale(1); }
+.hero-logo-fx:hover .logo-mark, .hero-logo-fx.is-on .logo-mark { transform: rotate(45deg); }
+
+/* شعار الترويسة: أشعّة ذهبية خلفه عند التأشير */
+.brand-logo { position: relative; display: inline-flex; }
+.brand-logo .logo-mark { position: relative; z-index: 1; }
+.logo-rays {
+  position: absolute; left: 50%; top: 50%; width: 110px; height: 110px; z-index: 0; pointer-events: none;
+  opacity: 0; transform: translate(-50%, -50%) scale(0.6) rotate(-20deg);
+  transition: opacity 0.5s var(--ease), transform 0.8s var(--ease);
+}
+.brand:hover .logo-rays, .brand:focus-visible .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
+@media (prefers-reduced-motion: reduce) { .hero-logo-fx-layer, .logo-rays { transition: none; } }

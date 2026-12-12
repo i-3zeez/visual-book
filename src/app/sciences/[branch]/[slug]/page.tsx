@@ -63,7 +63,7 @@ export default async function ScienceEntryPage({ params }: Props) {
   const linker = await getPersonLinker();
   /** سياق ربط لكل قسم: أول ذكر فقط */
   const L = (): LinkCtx => ({ linker, seen: new Set<string>() });
-  const lSum = L(), lBody = L(), lSym = L(), lEx = L(), lFacts = L();
+  const lSum = L(), lBody = L(), lSym = L(), lEx = L(), lFacts = L(), lUses = L();
   const people = (e.people ?? []).map((s) => peopleMap.get(s)).filter((p) => !!p);
   const siblings = (await getBranchEntries(b.id)).filter((x) => x.kind === e.kind);
   const at = siblings.findIndex((x) => x.slug === e.slug);
@@ -116,6 +116,13 @@ export default async function ScienceEntryPage({ params }: Props) {
                   ))}
                 </dl>
               )}
+            </section>
+          )}
+
+          {!!e.uses?.length && (
+            <section className="section" id="uses">
+              <h2>فيمَ يُستخدَم</h2>
+              <ul className="sc-uses">{e.uses.map((t, i) => <li key={i}><M names={names} L={lUses} text={t} /></li>)}</ul>
             </section>
           )}
 

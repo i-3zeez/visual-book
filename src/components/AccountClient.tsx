@@ -7,6 +7,7 @@ import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, u
 import { MEMBER_TITLE } from "@/lib/members-day";
 import { initialOf } from "./AccountButton";
 import { BirthPicker } from "./BirthPicker";
+import { AccountShell } from "./AccountShell";
 import { isOwnerId } from "@/lib/owners";
 
 export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string }
@@ -441,111 +442,115 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
   const dirty = draft.display_name !== profile.display_name || draft.bio !== profile.bio
     || (draft.birthdate ?? "") !== (profile.birthdate ?? "") || !!draft.hide_birthdate !== !!profile.hide_birthdate;
 
-  return (
-    <div className="acc-dash">
-      <nav className="pp-toc pp-toc-center acc-tabs" aria-label="حسابي">
-        <Link href="/account" aria-current="page">الهوية الشخصية</Link>
-        <Link href="/account/culture">الهوية الثقافية</Link>
-      </nav>
+  const avatarBtn = (
+    <button type="button" className="acs-avatar acs-avatar-edit" onClick={() => fileRef.current?.click()} disabled={avatarBusy} aria-label="غيّر صورتك" title="غيّر صورتك">
+      {draft.avatar_url ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={draft.avatar_url} alt="" referrerPolicy="no-referrer" />
+      ) : (
+        <span aria-hidden>{initialOf(draft.display_name)}</span>
+      )}
+      <i aria-hidden>{avatarBusy ? "…" : "✎"}</i>
+    </button>
+  );
 
-      <section className="acc-card acc-profile" aria-labelledby="acc-h">
-        <div className="acc-avatar-wrap">
-          <button type="button" className="acc-avatar" onClick={() => fileRef.current?.click()} disabled={avatarBusy} aria-label="غيّر صورتك">
-            {draft.avatar_url ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={draft.avatar_url} alt="" referrerPolicy="no-referrer" />
-            ) : (
-              <span aria-hidden>{initialOf(draft.display_name)}</span>
-            )}
-            <i>{avatarBusy ? "يُرفع…" : "غيّر الصورة"}</i>
-          </button>
+  const sections = [
+    {
+      id: "profile", title: "الملف",
+      node: (
+        <form className="acs-form" onSubmit={onSave} noValidate>
           <input ref={fileRef} type="file" accept="image/jpeg,image/png,image/webp" hidden onChange={onAvatar} />
-          {draft.avatar_url && <button type="button" className="acc-link acc-small" onClick={removeAvatar} disabled={avatarBusy}>أزِل الصورة</button>}
-          <span className="acc-title-badge">{MEMBER_TITLE}</span>
-        </div>
-        <form className="acc-form" onSubmit={onSave} noValidate>
-          <h1 id="acc-h">الهوية الشخصية</h1>
-          {profile.joined_at && <p className="acc-muted acc-small">انضممت إلى مَرقوم في {fmtDate(profile.joined_at)}</p>}
-          {isOwnerId(userId) && <p className="acc-small"><Link href="/admin">لوحة المراجعة (صاحب الموقع)</Link></p>}
-          <label className="vs-field">
-            <span className="vs-label">اسم العرض</span>
-            <input
-              maxLength={PROFILE_LIMITS.name} value={draft.display_name} autoComplete="nickname"
-              onChange={(e) => setDraft({ ...draft, display_name: e.target.value })}
-            />
-          </label>
-          <p className="acc-note">هذا الاسم هو الذي سيظهر أسفل مشاركاتك في مَرقوم</p>
-          <label className="vs-field">
-            <span className="vs-label">نبذة عنك <i>اختياري</i></span>
-            <textarea
-              rows={3} maxLength={PROFILE_LIMITS.bio} value={draft.bio}
-              onChange={(e) => setDraft({ ...draft, bio: e.target.value })} placeholder="سطران عنك وعن قراءاتك"
-            />
-          </label>
-          <div className="vs-field">
-            <span className="vs-label">تاريخ الميلاد <i>اختياري</i></span>
-            <BirthPicker label="تاريخ الميلاد" value={draft.birthdate ?? null} onChange={(v) => setDraft({ ...draft, birthdate: v })} />
+          <div className="acs-meta">
+            {profile.joined_at && <span>انضممت إلى مَرقوم في {fmtDate(profile.joined_at)}</span>}
+            <button type="button" className="acc-link" onClick={() => fileRef.current?.click()} disabled={avatarBusy}>{avatarBusy ? "تُرفع الصورة…" : "غيّر الصورة"}</button>
+            {draft.avatar_url && <button type="button" className="acc-link" onClick={removeAvatar} disabled={avatarBusy}>أزِل الصورة</button>}
           </div>
-          <label className="acc-check">
-            <input type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
-            <span>أخفِ تاريخ ميلادي عن العرض</span>
-          </label>
-          <p className="acc-muted acc-small">
+          <div className="acs-grid">
+            <label className="acs-field">
+              <span>اسم العرض</span>
+              <input maxLength={PROFILE_LIMITS.name} value={draft.display_name} autoComplete="nickname"
+                onChange={(e) => setDraft({ ...draft, display_name: e.target.value })} />
+              <small className="acs-hint">هذا الاسم هو الذي سيظهر أسفل مشاركاتك في مَرقوم</small>
+            </label>
+            <div className="acs-field">
+              <span>تاريخ الميلاد <i>اختياري</i></span>
+              <BirthPicker label="تاريخ الميلاد" value={draft.birthdate ?? null} onChange={(v) => setDraft({ ...draft, birthdate: v })} />
+              <label className="acc-check acs-check">
+                <input type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
+                <span>أخفِ تاريخ ميلادي عن العرض</span>
+              </label>
+            </div>
+            <label className="acs-field acs-wide">
+              <span>نبذة عنك <i>اختياري</i></span>
+              <textarea rows={2} maxLength={PROFILE_LIMITS.bio} value={draft.bio}
+                onChange={(e) => setDraft({ ...draft, bio: e.target.value })} placeholder="سطران عنك وعن قراءاتك" />
+            </label>
+          </div>
+          <p className="acs-hint">
             {draft.hide_birthdate || !draft.birthdate
               ? "لن يظهر ميلادك لأحد."
-              : <>في يوم ميلادك يظهر اسمك ولقبك «{MEMBER_TITLE}» في «في مثل هذا اليوم» (اليوم والشهر فقط، بلا سنة الميلاد).</>}
+              : <>في يوم ميلادك يظهر اسمك ولقبك «{MEMBER_TITLE}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
           </p>
           {profileError && <p className="vs-error" role="alert">{profileError}</p>}
-          <div className="vs-actions">
-            <button className="btn btn-primary" type="submit" disabled={!dirty || saving === "saving"}>
+          <div className="acs-actions">
+            <button className="btn btn-primary btn-sm" type="submit" disabled={!dirty || saving === "saving"}>
               {saving === "saving" ? "يُحفظ…" : saving === "saved" ? "حُفظ ✓" : "احفظ التغييرات"}
             </button>
-            <Link className="btn" href={memberHref(userId)}>صفحتي كما يراها الأعضاء</Link>
+            <Link className="btn btn-sm" href={memberHref(userId)}>صفحتي كما يراها الأعضاء</Link>
           </div>
         </form>
-      </section>
-
-      <section className="acc-card" aria-labelledby="acc-email">
-        <h2 id="acc-email">البريد الإلكتروني</h2>
-        <p className="acc-muted">بريدك الحالي: <bdi dir="ltr">{email}</bdi></p>
-        {emailChanged && <p className="acc-sent" role="status">تمّ تأكيد بريدك ✓</p>}
-        {emailState.sent ? (
-          <p className="acc-sent" role="status">
-            أرسلنا رابط تأكيد إلى <bdi dir="ltr">{emailState.sent}</bdi>. لن يتغيّر بريدك حتى تضغط الرابط في الرسالة (وقد يصلك تأكيد على بريدك الحالي أيضاً).
-          </p>
-        ) : (
-          <form className="acc-form acc-inline-form" onSubmit={onEmail} noValidate>
-            <label className="vs-field">
-              <span className="vs-label">البريد الجديد</span>
-              <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={newEmail} onChange={(e) => setNewEmail(e.target.value)} placeholder="name@example.com" />
-            </label>
-            {emailState.error && <p className="vs-error" role="alert">{emailState.error}</p>}
-            <button className="btn" type="submit" disabled={emailState.busy}>{emailState.busy ? "لحظات…" : "غيّر البريد"}</button>
-          </form>
-        )}
-      </section>
-
-      <div className="acc-card acc-actions">
-        <button className="btn" type="button" onClick={signOut}>تسجيل الخروج</button>
-      </div>
-
-      <details className="acc-card acc-danger">
-        <summary>حذف الحساب</summary>
-        <div className="acc-form">
-          <p>يُحذف حسابك وصورتك ومفضّلاتك وموضع قراءتك واقتباساتك، وكل مشاركاتك ومراجعاتك المرسلة من هذا الحساب، ولا يمكن التراجع.</p>
+      ),
+    },
+    {
+      id: "email", title: "البريد الإلكتروني",
+      node: (
+        <div className="acs-form">
+          <p className="acs-meta">بريدك الحالي: <bdi dir="ltr">{email}</bdi></p>
+          {emailChanged && <p className="acc-sent" role="status">تمّ تأكيد بريدك ✓</p>}
+          {emailState.sent ? (
+            <p className="acc-sent" role="status">
+              أرسلنا رابط تأكيد إلى <bdi dir="ltr">{emailState.sent}</bdi>. لن يتغيّر بريدك حتى تضغط الرابط في الرسالة (وقد يصلك تأكيد على بريدك الحالي أيضاً).
+            </p>
+          ) : (
+            <form className="acs-inline" onSubmit={onEmail} noValidate>
+              <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={newEmail} aria-label="البريد الجديد"
+                onChange={(e) => setNewEmail(e.target.value)} placeholder="البريد الجديد" />
+              <button className="btn btn-sm" type="submit" disabled={emailState.busy}>{emailState.busy ? "لحظات…" : "غيّر البريد"}</button>
+            </form>
+          )}
+          {emailState.error && <p className="vs-error" role="alert">{emailState.error}</p>}
+        </div>
+      ),
+    },
+    {
+      id: "account", title: "الحساب",
+      node: (
+        <div className="acs-form">
+          <div className="acs-actions">
+            <button className="btn btn-sm" type="button" onClick={signOut}>تسجيل الخروج</button>
+            {isOwnerId(userId) && <Link className="btn btn-sm" href="/admin">لوحة المراجعة</Link>}
+            <button className="btn btn-sm acc-delete" type="button" onClick={() => dialogRef.current?.showModal()}>حذف الحساب</button>
+          </div>
+          <p className="acs-hint">حذف الحساب يحذف صورتك ومفضّلاتك وموضع قراءتك واقتباساتك ومشاركاتك، ولا يمكن التراجع.</p>
           {deleteError && <p className="vs-error" role="alert">{deleteError}</p>}
-          <button className="btn acc-delete" type="button" onClick={() => dialogRef.current?.showModal()}>حذف الحساب</button>
         </div>
-      </details>
+      ),
+    },
+  ];
 
-      <dialog ref={dialogRef} className="acc-confirm" aria-labelledby="acc-confirm-h" onCancel={(e) => deleting && e.preventDefault()}>
-        <h2 id="acc-confirm-h">هل أنت متأكّد من رغبتك في حذف الحساب؟</h2>
-        <p>ستفقد تقدّمك في القراءة وجميع مُفَضّلاتك.</p>
-        <div className="acc-confirm-actions">
-          <button type="button" className="btn acc-confirm-ok" onClick={confirmDelete} disabled={deleting}>{deleting ? "يُحذف…" : "موافق"}</button>
-          <button type="button" className="btn acc-confirm-cancel" onClick={() => dialogRef.current?.close()} disabled={deleting} autoFocus>إلغاء طلب الحذف</button>
-        </div>
-      </dialog>
-    </div>
+  return (
+    <AccountShell
+      page="personal" profile={profile} sections={sections} avatar={avatarBtn}
+      after={
+        <dialog ref={dialogRef} className="acc-confirm" aria-labelledby="acc-confirm-h" onCancel={(e) => deleting && e.preventDefault()}>
+          <h2 id="acc-confirm-h">هل أنت متأكّد من رغبتك في حذف الحساب؟</h2>
+          <p>ستفقد تقدّمك في القراءة وجميع مُفَضّلاتك.</p>
+          <div className="acc-confirm-actions">
+            <button type="button" className="btn acc-confirm-ok" onClick={confirmDelete} disabled={deleting}>{deleting ? "يُحذف…" : "موافق"}</button>
+            <button type="button" className="btn acc-confirm-cancel" onClick={() => dialogRef.current?.close()} disabled={deleting} autoFocus>إلغاء طلب الحذف</button>
+          </div>
+        </dialog>
+      }
+    />
   );
 }

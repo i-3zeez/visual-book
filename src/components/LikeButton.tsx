@@ -31,7 +31,7 @@ export function LikeButton({ kind, slug, ...meta }: { kind: LikeKind; slug: stri
 
   if (!authEnabled) return null;
   const member = ready ? !!session : stored;
-  const label = on ? "أزِل الإعجاب" : kind === "person" ? "أُعجبت بهذا العلَم" : "أُعجبت بهذه المادّة";
+  const label = on ? "أزِل الإعجاب" : kind === "person" ? "أعجَبَني هذا العلَم" : "أعجَبَتني هذه المادّة";
 
   async function onClick() {
     if (!member) {
@@ -59,7 +59,7 @@ export function LikeButton({ kind, slug, ...meta }: { kind: LikeKind; slug: stri
           {burst > 0 && <span className="like-ring" aria-hidden />}
           {burst > 0 && <span className="like-sparks" aria-hidden>{Array.from({ length: 8 }, (_, i) => <i key={i} style={{ "--i": i } as React.CSSProperties} />)}</span>}
         </span>
-        <span className="like-text">{on ? "أُعجبت" : "إعجاب"}</span>
+        <span className="like-text">{on ? "أعجَبَني" : "إعجاب"}</span>
       </button>
       {nudge > 0 && <span className="rt-login-msg" role="status">{LOGIN_MSG}</span>}
     </span>

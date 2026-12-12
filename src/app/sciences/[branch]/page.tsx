@@ -5,9 +5,10 @@ import { LiveFilter } from "@/components/LiveFilter";
 import { DiseaseTable } from "@/components/DiseaseTable";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
-import { getPeopleMap } from "@/lib/people";
+import { getAllSchools, getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
+import { SchoolCards, isPhilosophySchool } from "@/components/people/SchoolCards";
 import { BranchCards } from "@/components/sciences/BranchCards";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 /** صفحة قسم من الأقسام الخمسة: وصفه ومقدّمته وبطاقات فروعه */
 async function FieldPage({ f }: { f: Field }) {
   const linker = await getPersonLinker();
+  const schools = f.id === "philosophy" ? (await getAllSchools()).filter(isPhilosophySchool) : [];
   return (
     <>
       <SiteHeader />
@@ -49,6 +51,12 @@ async function FieldPage({ f }: { f: Field }) {
           {FIELDS.map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === f.id ? "page" : undefined}>{x.name}</Link>)}
         </nav>
         <BranchCards field={f} />
+        {!!schools.length && (
+          <section id="schools" className="sc-field">
+            <h2 className="sc-part">مدارس الفلسفة</h2>
+            <SchoolCards schools={schools} />
+          </section>
+        )}
       </main>
       <SiteFooter />
     </>

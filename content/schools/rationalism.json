@@ -1,0 +1,40 @@
+{
+  "slug": "rationalism",
+  "name": "العقلانية",
+  "nameLatin": "Rationalism",
+  "fields": [
+    "philosophy"
+  ],
+  "period": {
+    "from": 1637,
+    "to": 1716,
+    "label": "القرن السابع عشر"
+  },
+  "countries": [
+    "FR",
+    "NL",
+    "DE"
+  ],
+  "summary": "مذهب يرى العقل مصدر المعرفة اليقينية، ويبني العلم على مبادئ واضحة يُستنبط منها كما في الرياضيات.",
+  "description": [
+    "بدأها ديكارت بكتابه «مقال عن المنهج» (1637)، فشكّ في كل شيء حتى وصل إلى يقين أوّل: «أَنَا أُفَكِّرُ إِذَنْ أَنَا مَوْجُودٌ»، ثم بنى عليه.",
+    "ورأى العقلانيون أن في العقل أفكاراً فطرية ومبادئ لا تأتي من الحواس، وأن طريقة الرياضيات في البرهان تصلح للفلسفة كلّها.",
+    "وكان لايبنتس آخر أعلامها الكبار، فقال بمبدأ «السَّبَبِ الكَافِي»، وجادل لوك في أصل المعرفة."
+  ],
+  "traits": [
+    "العقل مصدر اليقين",
+    "الأفكار الفطرية",
+    "المنهج الرياضي",
+    "الشكّ المنهجي"
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Rationalism vs. Empiricism",
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+    },
+    {
+      "name": "Wikipedia — Continental rationalism",
+      "url": "https://en.wikipedia.org/wiki/Continental_rationalism"
+    }
+  ]
+}

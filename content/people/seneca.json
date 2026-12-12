@@ -1,0 +1,143 @@
+{
+  "slug": "seneca",
+  "name": "سينيكا",
+  "fullName": "لوكيوس أنّايوس سينيكا",
+  "nameLatin": "Lucius Annaeus Seneca",
+  "wikidata": "Q2054",
+  "fields": [
+    "philosophy",
+    "literature"
+  ],
+  "roles": [
+    "فيلسوف",
+    "كاتب مسرحي",
+    "خطيب"
+  ],
+  "country": "IT",
+  "countries": [
+    "ES",
+    "FR"
+  ],
+  "era": "العصر الروماني",
+  "born": {
+    "year": -4,
+    "approx": true,
+    "label": "نحو 4 ق.م",
+    "place": {
+      "name": "قرطبة",
+      "country": "ES",
+      "lat": 37.88,
+      "lon": -4.78
+    }
+  },
+  "died": {
+    "year": 65,
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5
+    }
+  },
+  "schools": [
+    "stoicism"
+  ],
+  "summary": "فيلسوف روماني من أعلام الرواقية، وُلد في قرطبة، وكتب رسائل في الحكمة وتدبير النفس ما زالت تُقرأ.",
+  "bio": {
+    "early": [
+      "وُلد في قرطبة بالأندلس حين كانت ولاية رومانية، لأب خطيب معروف هو سينيكا الأكبر، وحُمل صغيراً إلى روما فتعلّم فيها البيان والفلسفة على معلّمين من الرواقيين."
+    ],
+    "life": [
+      "اشتهر خطيباً وكاتباً في روما، ثم نُفي إلى جزيرة كورسيكا سنة 41 وبقي فيها ثماني سنين كتب فيها رسائل في العزاء والصبر.",
+      "أُعيد سنة 49 ليكون معلّماً للفتى نيرون، فلما صار نيرون إمبراطوراً كان سينيكا من أقرب مستشاريه سنوات، ثم اعتزل البلاط وانصرف إلى الكتابة.",
+      "كتب في أواخر عمره «رسائل إلى لوكيليوس»، وهي أكثر من مئة رسالة في الصداقة والموت والزمن وضبط النفس، بلغة قريبة من القارئ."
+    ],
+    "death": [
+      "اتّهمه نيرون بالاشتراك في مؤامرة عليه، فأمره بالموت سنة 65، فمات في روما ثابتاً كما وصفه المؤرّخ تاكيتوس."
+    ],
+    "distinction": [
+      "الحكمة العملية: الفلسفة عنده علاج للنفس وتدبير لليوم.",
+      "الزمن: «في قِصَر الحياة» أن العمر يضيع لا أنه قصير.",
+      "المسرح: مآسيه أثّرت في مسرح عصر النهضة."
+    ]
+  },
+  "works": [
+    {
+      "title": "رسائل إلى لوكيليوس",
+      "titleOriginal": "Epistulae Morales ad Lucilium",
+      "date": "نحو 65",
+      "kind": "رسائل"
+    },
+    {
+      "title": "في قِصَر الحياة",
+      "titleOriginal": "De Brevitate Vitae",
+      "date": "نحو 49",
+      "kind": "فلسفة"
+    },
+    {
+      "title": "في الغضب",
+      "titleOriginal": "De Ira",
+      "kind": "فلسفة"
+    },
+    {
+      "title": "في طمأنينة النفس",
+      "titleOriginal": "De Tranquillitate Animi",
+      "kind": "فلسفة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "قرطبة",
+      "country": "ES",
+      "lat": 37.88,
+      "lon": -4.78,
+      "from": -4,
+      "note": "مولده"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "note": "نشأته وحياته ووفاته"
+    },
+    {
+      "name": "كورسيكا",
+      "country": "FR",
+      "lat": 42.15,
+      "lon": 9.1,
+      "from": 41,
+      "to": 49,
+      "note": "منفاه"
+    }
+  ],
+  "relations": [
+    {
+      "to": "montaigne",
+      "type": "influenced",
+      "note": "أكثر مونتين في «المقالات» من الاقتباس عن سينيكا والاحتجاج بحكمته.",
+      "source": {
+        "name": "Wikipedia — Michel de Montaigne",
+        "url": "https://en.wikipedia.org/wiki/Michel_de_Montaigne"
+      }
+    },
+    {
+      "to": "shakespeare",
+      "type": "influenced",
+      "note": "تأثّرت المأساة الإنجليزية في عصر شكسبير بمآسي سينيكا وبنائها.",
+      "source": {
+        "name": "Wikipedia — Seneca the Younger",
+        "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Encyclopaedia Britannica — Lucius Annaeus Seneca"
+    },
+    {
+      "name": "Wikipedia — Seneca the Younger",
+      "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+    }
+  ]
+}

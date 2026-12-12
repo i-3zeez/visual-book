@@ -36,6 +36,7 @@
       "lon": 0.21
     }
   },
+  "schools": ["empiricism", "enlightenment"],
   "summary": "فيلسوف إنجليزي، رائد التجريبية وفكرة «الصفحة البيضاء»، ومنظّر الحكم المقيّد والتسامح.",
   "portrait": {
     "commons": "Godfrey Kneller - Portrait of John Locke (Hermitage).jpg",
@@ -123,6 +124,7 @@
     }
   ],
   "relations": [
+    {"to": "montesquieu", "type": "influenced", "note": "أخذ مونتسكيو عن لوك فكرة تقييد السلطة، فطوّرها في «روح الشرائع» إلى الفصل بين السلطات.", "source": {"name": "Wikipedia — Separation of powers", "url": "https://en.wikipedia.org/wiki/Separation_of_powers"}},
     {
       "to": "newton",
       "type": "friend",

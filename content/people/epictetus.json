@@ -1,0 +1,123 @@
+{
+  "slug": "epictetus",
+  "name": "إبكتيتوس",
+  "nameLatin": "Epictetus",
+  "wikidata": "Q183144",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "GR",
+  "countries": [
+    "TR",
+    "IT"
+  ],
+  "era": "العصر الروماني",
+  "born": {
+    "year": 50,
+    "approx": true,
+    "label": "نحو 50م",
+    "place": {
+      "name": "هيرابوليس",
+      "country": "TR",
+      "lat": 37.93,
+      "lon": 29.13
+    }
+  },
+  "died": {
+    "year": 135,
+    "approx": true,
+    "label": "نحو 135م",
+    "place": {
+      "name": "نيكوبوليس",
+      "country": "GR",
+      "lat": 39.01,
+      "lon": 20.73
+    }
+  },
+  "schools": [
+    "stoicism"
+  ],
+  "summary": "فيلسوف رواقي وُلد عبداً ثم صار معلّماً، علّم أن حرية الإنسان في حكمه على الأشياء لا في الأشياء نفسها.",
+  "portrait": {
+    "commons": "Epicteti Enchiridion Latinis versibus adumbratum (Oxford 1715) frontispiece (cropped).jpg",
+    "alt": "صورة إبكتيتوس"
+  },
+  "bio": {
+    "early": [
+      "وُلد في هيرابوليس بآسيا الصغرى (قرب باموكالي في تركيا اليوم)، وعاش صباه عبداً في روما عند أحد رجال البلاط، فأذن له سيّده أن يدرس الفلسفة على الرواقي موسونيوس روفوس."
+    ],
+    "life": [
+      "نال حريّته بعد موت نيرون، وصار يعلّم الفلسفة في روما، حتى أخرج الإمبراطور دوميتيان الفلاسفة منها نحو سنة 93.",
+      "رحل إلى نيكوبوليس في غرب اليونان وأنشأ فيها مدرسة قصدها الطلّاب من أنحاء الإمبراطورية، وعاش فيها عيشة بسيطة.",
+      "لم يكتب شيئاً بيده، وإنما دوّن تلميذه أريانوس دروسه في «المحادثات»، ثم لخّص أصولها في «المختصر»."
+    ],
+    "death": [
+      "توفي في نيكوبوليس نحو سنة 135 بعد عمر طويل في التعليم."
+    ],
+    "distinction": [
+      "التمييز بين ما في أيدينا وما ليس في أيدينا.",
+      "الحرية الداخلية: لا يستعبد الإنسانَ إلا رأيُه.",
+      "أثّر في ماركوس أوريليوس وفي فلسفة الأخلاق بعده."
+    ]
+  },
+  "works": [
+    {
+      "title": "المحادثات",
+      "titleOriginal": "Discourses",
+      "kind": "دروس دوّنها أريانوس"
+    },
+    {
+      "title": "المختصر",
+      "titleOriginal": "Enchiridion",
+      "kind": "حِكَم دوّنها أريانوس"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "هيرابوليس",
+      "country": "TR",
+      "lat": 37.93,
+      "lon": 29.13,
+      "note": "مولده"
+    },
+    {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.9,
+      "lon": 12.5,
+      "note": "صباه ودرسه وتعليمه"
+    },
+    {
+      "name": "نيكوبوليس",
+      "country": "GR",
+      "lat": 39.01,
+      "lon": 20.73,
+      "from": 93,
+      "note": "مدرسته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "marcus-aurelius",
+      "type": "influenced",
+      "note": "ذكر ماركوس أوريليوس في «التأمّلات» أنه قرأ دروس إبكتيتوس، وشكر معلّمه الذي أعاره إيّاها.",
+      "source": {
+        "name": "Wikipedia — Epictetus",
+        "url": "https://en.wikipedia.org/wiki/Epictetus"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Epictetus",
+      "url": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+      "name": "Wikipedia — Epictetus",
+      "url": "https://en.wikipedia.org/wiki/Epictetus"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { fieldOf, isNatural, getAllScienceEntries, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
+import { fieldOf, isNatural, getAllScienceEntries, getRelated, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
 import { getPersonLinker } from "@/lib/person-links";
 import { isUnitUse, linkPeople, type LinkCtx } from "@/components/PeopleText";
 import "../../sciences.css";
@@ -71,6 +71,7 @@ export default async function ScienceEntryPage({ params }: Props) {
   const prev = siblings[at - 1];
   const next = siblings[at + 1];
   const year = yearText(e);
+  const related = await getRelated(b.id, e.slug);
   return (
     <>
       <SiteHeader />
@@ -125,6 +126,17 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="uses">
               <h2>فيمَ يُستخدَم</h2>
               <ul className="sc-uses">{e.uses.map((t, i) => <li key={i}><M names={names} L={lUses} text={t} /></li>)}</ul>
+              {e.usesImage && (
+                <figure className="sc-figure sc-uses-figure">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={commonsImage(e.usesImage.commons, 960)} alt={e.usesImage.caption} loading="lazy" />
+                  <figcaption>
+                    {e.usesImage.caption}
+                    {" · "}
+                    <a href={commonsPage(e.usesImage.commons)} target="_blank" rel="noopener noreferrer">{e.usesImage.credit ?? "ويكيميديا كومنز"}</a>
+                  </figcaption>
+                </figure>
+              )}
             </section>
           )}
 
@@ -159,6 +171,29 @@ export default async function ScienceEntryPage({ params }: Props) {
             <section className="section" id="people">
               <h2>{isNatural(b.id) ? (people.length > 1 ? "العلماء المرتبطون" : "العالِم المرتبط") : people.length > 1 ? "الأعلام المرتبطون" : "العلَم المرتبط"}</h2>
               <div className="pp-grid pp-grid-sm">{people.map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}</div>
+            </section>
+          )}
+
+          {(!!related.topics.length || !!related.books.length) && (
+            <section className="section" id="related">
+              <h2>مواد وكتب ذات صلة</h2>
+              {!!related.topics.length && (
+                <div className="sc-grid">
+                  {related.topics.map((x) => (
+                    <Link key={`${x.branch}/${x.slug}`} href={scienceHref(x)} className="sc-card">
+                      <span className="sc-card-kind">{getBranch(x.branch)?.name}</span>
+                      <strong className="sc-card-title">{x.title}</strong>
+                    </Link>
+                  ))}
+                </div>
+              )}
+              {!!related.books.length && (
+                <ul className="sc-related-books">
+                  {related.books.map((bk) => (
+                    <li key={bk.slug}><Link href={`/books/${bk.slug}`}>📖 {bk.title}</Link> <small>{bk.author}</small></li>
+                  ))}
+                </ul>
+              )}
             </section>
           )}
 

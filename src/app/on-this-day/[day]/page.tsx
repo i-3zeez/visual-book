@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { DayPicker, TodayBadge, YearsAgo } from "@/components/OnThisDay";
+import { MembersOnThisDay } from "@/components/MembersOnThisDay";
 import { getDay } from "@/lib/on-this-day";
 import { getPersonLinker, type PersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
@@ -119,6 +120,8 @@ export default async function OnThisDayPage({ params }: Props) {
             </section>
           );
         })}
+
+        <MembersOnThisDay day={day} />
 
         <p className="otd-sources">
           التواريخ بالتقويم الميلادي كما تُذكر عادةً، ومراجعتها مع صفحات الأيام في ويكيبيديا. تتجدّد هذه الصفحة كل يوم بتوقيت الرياض.

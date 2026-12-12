@@ -9,7 +9,7 @@ import { BookCover } from "@/components/BookCover";
 import { CurrentMarker, ReadActions } from "@/components/BookProgress";
 import { arabicNumber } from "@/lib/text";
 import { BookReviews } from "@/components/BookReviews";
-import { FavoriteButton } from "@/components/FavoriteButton";
+import { BookStatusButtons, FavoriteButton } from "@/components/FavoriteButton";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../account.css";
@@ -81,6 +81,7 @@ export default async function BookPage({ params }: Props) {
               </nav>
             </ReadActions>
             </StickyBar>
+            <BookStatusButtons slug={slug} />
           </div>
         </section>
 

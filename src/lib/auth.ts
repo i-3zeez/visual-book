@@ -132,3 +132,24 @@ export function requireMember(): boolean {
   location.replace("/account");
   return false;
 }
+
+/**
+ * استدعاء دالّة عامة في Supabase (مثل أعضاء «في مثل هذا اليوم» والهوية الثقافية العامة) دون تحميل المكتبة:
+ * طلب واحد خفيف بالمفتاح العام. يعيد null إن تعذّر (أو لم تُضَف الدالّة في القاعدة بعد).
+ */
+export async function rpcPublic<T>(fn: string, args: Record<string, unknown>): Promise<T | null> {
+  if (!authEnabled) return null;
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/${fn}`, {
+      method: "POST",
+      headers: { apikey: SUPABASE_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify(args),
+    });
+    return res.ok ? ((await res.json()) as T) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** رابط الهوية الثقافية العامة لعضو */
+export const memberHref = (id: string) => `/member?u=${id}`;

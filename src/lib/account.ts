@@ -5,7 +5,13 @@ import { getProgress, writeProgress, type MarkColor } from "./preferences";
 
 /** بيانات العضو في Supabase: الملف الشخصي والمفضّلة وموضع القراءة. كل جدول محميّ بحيث لا يرى العضو إلا صفوفه. */
 
-export interface Profile { display_name: string; bio: string; avatar_url: string | null }
+export interface Profile {
+  display_name: string; bio: string; avatar_url: string | null;
+  /** YYYY-MM-DD */
+  birthdate?: string | null;
+  hide_birthdate?: boolean;
+  joined_at?: string | null;
+}
 export const PROFILE_LIMITS = { name: 60, bio: 300 } as const;
 
 async function uid() {
@@ -17,8 +23,12 @@ async function uid() {
 
 export async function loadProfile(): Promise<Profile> {
   const { sb, id } = await uid();
-  const { data } = await sb.from("profiles").select("display_name,bio,avatar_url").eq("id", id).maybeSingle();
-  const p: Profile = data ?? { display_name: "", bio: "", avatar_url: null };
+  // الأعمدة الجديدة (الميلاد والانضمام) قد لا تكون أُضيفت في القاعدة بعدُ
+  const full = await sb.from("profiles").select("display_name,bio,avatar_url,birthdate,hide_birthdate,joined_at").eq("id", id).maybeSingle();
+  const data = full.error
+    ? (await sb.from("profiles").select("display_name,bio,avatar_url").eq("id", id).maybeSingle()).data
+    : full.data;
+  const p: Profile = (data as Profile | null) ?? { display_name: "", bio: "", avatar_url: null };
   saveMe({ name: p.display_name, avatar: p.avatar_url });
   return p;
 }
@@ -31,11 +41,20 @@ export async function saveProfile(p: Profile) {
     bio: p.bio.trim().slice(0, PROFILE_LIMITS.bio),
     avatar_url: p.avatar_url,
     updated_at: new Date().toISOString(),
+    ...(p.birthdate !== undefined ? { birthdate: p.birthdate || null } : {}),
+    ...(p.hide_birthdate !== undefined ? { hide_birthdate: !!p.hide_birthdate } : {}),
   };
   const { error } = await sb.from("profiles").upsert(row);
   if (error) throw error;
   saveMe({ name: row.display_name, avatar: row.avatar_url });
-  return row;
+  return { ...p, ...row } as Profile;
+}
+
+/** تغيير البريد: لا يتغيّر إلا بعد أن يضغط العضو رابط التأكيد الذي يصل إلى بريده الجديد */
+export async function changeEmail(email: string) {
+  const sb = await getSupabase();
+  const { error } = await sb.auth.updateUser({ email }, { emailRedirectTo: `${location.origin}/account` });
+  if (error) throw error;
 }
 
 /** تصغير الصورة في المتصفّح إلى مربّع ٢٥٦ بكسل WebP قبل رفعها */
@@ -74,6 +93,57 @@ export async function setFavorite(slug: string, on: boolean, kind = "book") {
     ? sb.from("favorites").upsert({ user_id: id, kind, slug })
     : sb.from("favorites").delete().eq("user_id", id).eq("kind", kind).eq("slug", slug);
   const { error } = await q;
+  if (error) throw error;
+}
+
+// ——— الإعجاب بالأعلام ومواد العلوم (أعلامي ومواضيعي المفضّلة) ———
+export type LikeKind = "person" | "topic";
+export interface LikeMeta { title: string; section: string; section_href: string }
+export interface Like extends LikeMeta { kind: LikeKind; slug: string; created_at: string }
+
+export async function isLiked(kind: LikeKind, slug: string): Promise<boolean> {
+  const { sb, id } = await uid();
+  const { data } = await sb.from("favorites").select("slug").eq("user_id", id).eq("kind", kind).eq("slug", slug).maybeSingle();
+  return !!data;
+}
+
+export async function setLike(kind: LikeKind, slug: string, on: boolean, meta: LikeMeta) {
+  const { sb, id } = await uid();
+  const { error } = on
+    ? await sb.from("favorites").upsert({ user_id: id, kind, slug, ...meta, created_at: new Date().toISOString() })
+    : await sb.from("favorites").delete().eq("user_id", id).eq("kind", kind).eq("slug", slug);
+  if (error) throw error;
+}
+
+export async function listLikes(): Promise<Like[]> {
+  const { sb, id } = await uid();
+  const { data, error } = await sb.from("favorites").select("kind,slug,title,section,section_href,created_at")
+    .eq("user_id", id).in("kind", ["person", "topic"]).order("created_at", { ascending: false });
+  if (error) throw error;
+  return (data ?? []) as Like[];
+}
+
+// ——— كتبي: «أرغب في قراءته» و«أتممت قراءته» ———
+export type BookStatus = "want" | "finished";
+
+export async function listBookStatus(): Promise<Map<string, BookStatus>> {
+  const { sb, id } = await uid();
+  const { data, error } = await sb.from("book_status").select("book,status").eq("user_id", id);
+  if (error) throw error;
+  return new Map((data ?? []).map((r) => [r.book as string, r.status as BookStatus]));
+}
+
+export async function getBookStatus(book: string): Promise<BookStatus | null> {
+  const { sb, id } = await uid();
+  const { data } = await sb.from("book_status").select("status").eq("user_id", id).eq("book", book).maybeSingle();
+  return (data?.status as BookStatus | undefined) ?? null;
+}
+
+export async function setBookStatus(book: string, status: BookStatus | null) {
+  const { sb, id } = await uid();
+  const { error } = status
+    ? await sb.from("book_status").upsert({ user_id: id, book, status, updated_at: new Date().toISOString() })
+    : await sb.from("book_status").delete().eq("user_id", id).eq("book", book);
   if (error) throw error;
 }
 

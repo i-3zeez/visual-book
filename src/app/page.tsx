@@ -2,7 +2,7 @@ import Link from "next/link";
 import { getAllBooks } from "@/lib/books";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { ReadActions } from "@/components/BookProgress";
+import { BookProgress, ReadActions } from "@/components/BookProgress";
 import { BookCover } from "@/components/BookCover";
 import { ShelfGrid } from "@/components/Shelf";
 import { groupParts } from "@/lib/book-parts";
@@ -71,6 +71,7 @@ export default async function LibraryPage() {
                   <div className="meta">{featured.author}{featured.subtitle ? ` · ${featured.subtitle}` : ""}</div>
                   <p>{featured.description}</p>
                   <ReadActions slug={featured.slug} pageIds={featured.pageIds} />
+                  <BookProgress slug={featured.slug} pageIds={featured.pageIds} />
                 </div>
               </section>
             ),

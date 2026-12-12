@@ -5,18 +5,24 @@ import Link from "next/link";
 import { useProgress } from "@/lib/preferences";
 import { arabicNumber } from "@/lib/text";
 
-/** شريط تقدّم القراءة على بطاقة الكتاب (يُقرأ من التخزين المحلي) */
+/** نسبة التقدّم حسب عدد الصفحات: الصفحة الحالية من أصل كل الصفحات */
+export function progressPct(idx: number, total: number) {
+  return Math.round(((idx + 1) / Math.max(1, total)) * 100);
+}
+
+/** شريط تقدّم القراءة أسفل بطاقة الكتاب أو القصيدة أو الخاطرة (يُقرأ من التخزين المحلي) */
 export function BookProgress({ slug, pageIds }: { slug: string; pageIds: string[] }) {
   const progress = useProgress(slug);
   if (!progress) return null;
   const idx = pageIds.indexOf(progress.pageId);
   if (idx < 0) return null;
-  const pct = ((idx + 1) / pageIds.length) * 100;
+  const pct = progressPct(idx, pageIds.length);
   return (
-    <div>
+    <div className="card-progress" aria-label={`قرأت ${arabicNumber(pct)}٪: صفحة ${arabicNumber(idx + 1)} من أصل ${arabicNumber(pageIds.length)}`}>
       <div className="progress-track" aria-hidden><span style={{ width: `${pct}%` }} /></div>
-      <div className="meta" style={{ fontSize: "0.85rem", marginTop: "0.3rem" }}>
-        وصلت إلى صفحة {arabicNumber(idx + 1)} من {arabicNumber(pageIds.length)}
+      <div className="card-progress-meta" aria-hidden>
+        <span>صفحة {arabicNumber(idx + 1)} من أصل {arabicNumber(pageIds.length)}</span>
+        <strong>{arabicNumber(pct)}٪</strong>
       </div>
     </div>
   );

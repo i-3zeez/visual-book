@@ -2046,3 +2046,92 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 }
 @media (prefers-reduced-motion: reduce) { .rt-shake, .rt-flag { animation: none; } }
 @media print { .rt-row, .rt-flag, .rt-quote-bar { display: none !important; } }
+
+/* ==========================================================================
+   أيقونات الترويسة (يسار): تأثير واضح عند التأشير، لكل أيقونة حركتها
+   ========================================================================== */
+.header-end .icon-btn { transition: background 0.3s var(--ease), border-color 0.3s var(--ease), color 0.25s, transform 0.3s var(--ease), box-shadow 0.35s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  .header-end .icon-btn:not(:disabled):hover,
+  .header-end .acc-menu-group[data-open] > .icon-btn {
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 11%, transparent);
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px -12px var(--accent), 0 0 0 4px color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+  .header-end .search-btn:hover svg { animation: hdr-search 0.7s var(--ease); }
+  .header-end .theme-btn:hover svg { animation: hdr-theme 0.8s var(--ease); }
+  .header-end .music-toggle:hover svg { animation: hdr-music 0.7s var(--ease); }
+  .header-end .account-btn:hover :is(img, .account-initial, svg) { animation: hdr-account 0.6s var(--ease); }
+  .header-end .account-btn:hover img { box-shadow: 0 0 0 2px var(--accent), 0 0 12px color-mix(in srgb, var(--accent) 60%, transparent); }
+}
+@keyframes hdr-search { 0% { transform: none; } 35% { transform: rotate(-18deg) scale(1.15); } 65% { transform: rotate(8deg) scale(1.12); } 100% { transform: scale(1.1); } }
+@keyframes hdr-theme { 0% { transform: none; } 60% { transform: rotate(-35deg) scale(1.15); } 100% { transform: rotate(-20deg) scale(1.1); } }
+@keyframes hdr-music { 0%, 100% { transform: scale(1.1); } 30% { transform: translateY(-3px) rotate(-8deg) scale(1.12); } 60% { transform: translateY(1px) rotate(6deg) scale(1.1); } }
+@keyframes hdr-account { 0% { transform: none; } 40% { transform: scale(1.18); } 100% { transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .header-end .icon-btn:hover svg, .header-end .account-btn:hover * { animation: none !important; } .header-end .icon-btn:hover { transform: none; } }
+
+/* قائمة أيقونة الشخصية: الهوية الشخصية والهوية الثقافية (بلا لمعة، مثل بقية القوائم المنسدلة) */
+.acc-menu-group { position: relative; }
+.acc-menu {
+  position: absolute; top: calc(100% + 0.7rem); left: 0; z-index: 40; min-width: 16rem; padding: 0.45rem;
+  display: grid; gap: 0.15rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  border-top: 2px solid var(--gold, var(--accent)); box-shadow: var(--shadow);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(0.98); transform-origin: top left;
+  transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s;
+}
+.acc-menu-group[data-open] .acc-menu { opacity: 1; visibility: visible; transform: none; transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s; }
+.acc-menu-name { padding: 0.5rem 0.9rem 0.6rem; border-bottom: 1px solid var(--line); margin-bottom: 0.2rem; font-family: var(--font-display); font-size: 1.1rem; display: grid; }
+.acc-menu-name small { font-family: var(--font-body, inherit); font-size: 0.78rem; color: var(--accent); }
+.acc-menu a, .acc-menu-out {
+  display: grid; gap: 0.05rem; padding: 0.6rem 0.9rem; border-radius: var(--radius-sm); color: var(--ink);
+  transition: background 0.2s, color 0.2s; text-align: start;
+}
+.acc-menu-out { border: 0; background: none; font: inherit; cursor: pointer; color: var(--muted); font-size: 0.92rem; border-top: 1px solid var(--line); border-radius: 0 0 var(--radius-sm) var(--radius-sm); }
+.acc-menu a:hover, .acc-menu a:focus-visible, .acc-menu-out:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
+.acc-menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+@media (max-width: 520px) { .acc-menu { position: fixed; top: 4.2rem; left: 0.75rem; right: auto; } }
+
+/* ==========================================================================
+   زرّ القلب (إعجاب) للأعلام ومواد العلوم: كحلي في الفاتح والبنّي، ذهبي في الداكن (--accent)
+   ========================================================================== */
+.like-gate { display: inline-flex; vertical-align: middle; }
+.like-btn {
+  display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.4rem 0.95rem 0.4rem 1.05rem; cursor: pointer;
+  border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background: var(--surface);
+  color: var(--ink); font: inherit; font-size: 0.95rem; transition: border-color 0.25s, background 0.25s, color 0.25s, transform 0.2s var(--ease);
+}
+.like-btn:hover { border-color: var(--accent); color: var(--accent); }
+.like-btn:active { transform: scale(0.96); }
+.like-btn.is-on { color: var(--accent); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.like-heart { position: relative; display: inline-grid; place-items: center; width: 24px; height: 24px; }
+.like-heart svg { width: 24px; height: 24px; fill: transparent; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; transition: fill 0.25s; overflow: visible; }
+.like-btn.is-on .like-heart svg { fill: var(--accent); stroke: var(--accent); }
+.like-heart[data-burst] svg { animation: like-pop 0.65s cubic-bezier(0.17, 0.89, 0.32, 1.49); }
+.like-ring {
+  position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--accent); pointer-events: none;
+  animation: like-ring 0.6s ease-out forwards;
+}
+.like-sparks { position: absolute; inset: 0; pointer-events: none; }
+.like-sparks i {
+  position: absolute; top: 50%; left: 50%; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: var(--accent);
+  transform: rotate(calc(var(--i) * 45deg)) translateY(0); opacity: 0;
+  animation: like-spark 0.7s ease-out forwards;
+}
+.like-sparks i:nth-child(even) { width: 4px; height: 4px; background: color-mix(in srgb, var(--accent) 65%, #fff); }
+@keyframes like-pop { 0% { transform: scale(0.6); } 40% { transform: scale(1.35); } 70% { transform: scale(0.92); } 100% { transform: scale(1); } }
+@keyframes like-ring { 0% { transform: scale(0.3); opacity: 0.9; border-width: 6px; } 100% { transform: scale(1.5); opacity: 0; border-width: 1px; } }
+@keyframes like-spark {
+  0% { opacity: 1; transform: rotate(calc(var(--i) * 45deg)) translateY(-6px) scale(1); }
+  100% { opacity: 0; transform: rotate(calc(var(--i) * 45deg)) translateY(-22px) scale(0.3); }
+}
+@media (prefers-reduced-motion: reduce) { .like-heart[data-burst] svg, .like-ring, .like-sparks i { animation: none; display: none; } .like-heart[data-burst] svg { display: block; } }
+.pp-like-row { margin-top: 0.9rem; }
+
+/* شريط التقدّم أسفل بطاقة الكتاب والقصيدة والخاطرة: نسبة مئوية و«صفحة كذا من أصل كذا» */
+.card-progress { margin-top: auto; display: grid; gap: 0.3rem; }
+.card-progress .progress-track { height: 5px; background: color-mix(in srgb, var(--accent) 14%, var(--line)); }
+.card-progress .progress-track > span { border-radius: 3px; transition: width 0.6s var(--ease); }
+.card-progress-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; font-size: 0.8rem; color: var(--muted); }
+.card-progress-meta strong { color: var(--accent); font-size: 0.88rem; }

@@ -10,10 +10,10 @@ import {
 import { getProgress, localProgressSlugs, type Progress } from "@/lib/preferences";
 import { KIND_LABEL, type MyEntry, type SubmissionKind } from "@/lib/submission-types";
 import { arabicNumber } from "@/lib/text";
-import { MEMBER_TITLE } from "@/lib/members-day";
 import { Stars } from "./BookReviews";
 import { progressPct } from "./BookProgress";
-import { fmtDate, fmtWhen, MemberAvatar, MemberGate, type AccountBook, type MemberCtx } from "./AccountClient";
+import { AccountShell } from "./AccountShell";
+import { fmtDate, fmtWhen, MemberGate, type AccountBook, type MemberCtx } from "./AccountClient";
 
 /** صفحة «الهوية الثقافية»: كتبي، اقتباساتي، أعلامي، مواضيعي المُفَضَّلة، مشاركاتي في مَرقوم */
 export function CultureClient({ books }: { books: AccountBook[] }) {
@@ -145,33 +145,11 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
     { kind: "art", title: "اللوحات الفنية" },
   ];
 
-  return (
-    <div className="acc-dash acc-culture">
-      <nav className="pp-toc pp-toc-center acc-tabs" aria-label="حسابي">
-        <Link href="/account">الهوية الشخصية</Link>
-        <Link href="/account/culture" aria-current="page">الهوية الثقافية</Link>
-      </nav>
-
-      <header className="acc-card acc-culture-head">
-        <MemberAvatar src={ctx.profile.avatar_url} name={ctx.profile.display_name} className="acc-avatar acc-avatar-sm" />
-        <div>
-          <h1>الهوية الثقافية</h1>
-          <p className="acc-culture-name">{ctx.profile.display_name} <span className="acc-title-badge">{MEMBER_TITLE}</span></p>
-          {ctx.profile.joined_at && <p className="acc-muted acc-small">في مَرقوم منذ {fmtDate(ctx.profile.joined_at)}</p>}
-        </div>
-      </header>
-
-      <nav className="pp-toc pp-toc-center" aria-label="أقسام الهوية الثقافية">
-        <a href="#my-books">كتبي</a>
-        <a href="#my-quotes">اقتباساتي</a>
-        <a href="#my-people">أعلامي</a>
-        <a href="#my-topics">مواضيعي المُفَضَّلة</a>
-        <a href="#my-works">مشاركاتي في مَرقوم</a>
-        <a href="#my-reviews">مراجعاتي</a>
-      </nav>
-
-      <section className="acc-card" id="my-books" aria-labelledby="h-books">
-        <h2 id="h-books">كتبي</h2>
+  const sections = [
+    {
+      id: "my-books", title: "كتبي", count: null,
+      node: (
+        <>
         {!loaded ? <p className="acc-muted">…</p> : (
           <>
             <h3 className="acc-sub">كتب أقرأها حاليًّا</h3>
@@ -222,10 +200,13 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
             )}
           </>
         )}
-      </section>
-
-      <section className="acc-card" id="my-quotes" aria-labelledby="h-quotes">
-        <h2 id="h-quotes">اقتباساتي</h2>
+        </>
+      ),
+    },
+    {
+      id: "my-quotes", title: "اقتباساتي", count: quotes?.length,
+      node: (
+        <>
         {quotes === null ? <p className="acc-muted">…</p> : quotes.length === 0 ? (
           <Empty>لا اقتباسات بعد. اضغط «اقتباس» أسفل أيّ صفحة في القارئ ثم حدّد ما أعجبك.</Empty>
         ) : (
@@ -253,24 +234,33 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
             </tbody>
           </table>
         )}
-      </section>
-
-      <section className="acc-card" id="my-people" aria-labelledby="h-people">
-        <h2 id="h-people">أعلامي</h2>
+        </>
+      ),
+    },
+    {
+      id: "my-people", title: "أعلامي", count: likes ? people.length : null,
+      node: (
+        <>
         {likes === null ? <p className="acc-muted">…</p> : people.length === 0 ? (
           <Empty>اضغط زرّ القلب في صفحة أيّ علَم في <Link href="/museum">المتحف الثقافي</Link> ليُضاف هنا.</Empty>
         ) : <LikesTable rows={people} head={["العلَم", "التخصّص"]} hrefOf={(l) => `/people/${l.slug}`} onRemove={unlike} />}
-      </section>
-
-      <section className="acc-card" id="my-topics" aria-labelledby="h-topics">
-        <h2 id="h-topics">مواضيعي المُفَضَّلة</h2>
+        </>
+      ),
+    },
+    {
+      id: "my-topics", title: "مواضيعي المُفَضَّلة", count: likes ? topics.length : null,
+      node: (
+        <>
         {likes === null ? <p className="acc-muted">…</p> : topics.length === 0 ? (
           <Empty>اضغط زرّ القلب في صفحة أيّ مادّة في <Link href="/sciences">العلوم</Link> لتُضاف هنا.</Empty>
         ) : <LikesTable rows={topics} head={["المادّة", "القسم"]} hrefOf={(l) => `/sciences/${l.slug}`} onRemove={unlike} />}
-      </section>
-
-      <section className="acc-card" id="my-works" aria-labelledby="h-works">
-        <h2 id="h-works">مشاركاتي في مَرقوم</h2>
+        </>
+      ),
+    },
+    {
+      id: "my-works", title: "مشاركاتي في مَرقوم", count: entries ? entries.filter((x) => x.kind !== "review").length : null,
+      node: (
+        <>
         {entries === null ? <p className="acc-muted">…</p> : GROUPS.map(({ kind, title }) => {
           const list = entries.filter((x) => x.kind === kind);
           return (
@@ -297,10 +287,13 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
             </div>
           );
         })}
-      </section>
-
-      <section className="acc-card" id="my-reviews" aria-labelledby="h-reviews">
-        <h2 id="h-reviews">مراجعاتي</h2>
+        </>
+      ),
+    },
+    {
+      id: "my-reviews", title: "مراجعاتي", count: entries ? reviews.length : null,
+      node: (
+        <>
         {entries === null ? <p className="acc-muted">…</p> : reviews.length === 0 ? (
           <Empty>لم تكتب مراجعة بعد. تجد قسم المراجعات أسفل صفحة كل كتاب.</Empty>
         ) : (
@@ -320,9 +313,12 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
             })}
           </ul>
         )}
-      </section>
-    </div>
-  );
+        </>
+      ),
+    },
+  ];
+
+  return <AccountShell page="culture" profile={ctx.profile} sections={sections} />;
 }
 
 /** جدول الإعجابات: الاسم (رابط) - القسم (رابط) - تاريخ الإضافة بالتاريخ والوقت */

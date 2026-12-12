@@ -88,3 +88,26 @@ create policy "avatar delete own" on storage.objects for delete to authenticated
 drop policy if exists "avatar select own" on storage.objects;
 create policy "avatar select own" on storage.objects for select to authenticated
   using (bucket_id = 'avatars' and (storage.foldername(name))[1] = (select auth.uid())::text);
+
+-- ——— فاصل القراءة (Sticky note) واقتباسات العضو (2026-12-12) ———
+-- لون الفاصل على موضع القراءة: blue / pink / yellow / green
+alter table public.reading add column if not exists color text
+  check (color is null or color in ('blue', 'pink', 'yellow', 'green'));
+
+-- الاقتباسات المظلَّلة: موضع النص داخل الصفحة (بالحروف) ولونه ونصّه
+create table if not exists public.highlights (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users (id) on delete cascade,
+  book text not null check (char_length(book) <= 120),
+  page_id text not null check (char_length(page_id) <= 40),
+  start_at int not null check (start_at >= 0),
+  end_at int not null check (end_at > start_at),
+  color text not null check (color in ('blue', 'pink', 'yellow', 'green')),
+  quote text not null check (char_length(quote) <= 3000),
+  created_at timestamptz not null default now()
+);
+create index if not exists highlights_user_book on public.highlights (user_id, book, page_id);
+alter table public.highlights enable row level security;
+drop policy if exists "own highlights" on public.highlights;
+create policy "own highlights" on public.highlights for all to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);

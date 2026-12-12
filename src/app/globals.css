@@ -297,6 +297,11 @@ button { font: inherit; color: inherit; }
 .reader-bar .title strong { display: block; font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .reader-bar .title span { font-size: 0.85rem; color: var(--muted); }
 .reader-bar .tools { display: flex; gap: 0.15rem; }
+/* شريط الأقسام نفسه داخل القارئ، واسم الكتاب (رابط لصفحته) يسار الشريط */
+.reader-bar .site-nav { flex: none; margin-inline-start: 0.5rem; }
+.reader-bar a.title { color: var(--ink); text-decoration: none; transition: color 0.2s; }
+.reader-bar a.title:hover, .reader-bar a.title:focus-visible { color: var(--accent); }
+@media (min-width: 1181px) { .reader-bar .title { flex: 1 1 auto; text-align: end; padding-inline-end: 1.25rem; } }
 
 .reader-main {
   flex: 1; display: grid; gap: clamp(1.5rem, 4vw, 4rem);
@@ -1900,3 +1905,97 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 :is(a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))):not(.otd-name, .pp-rel-name, .pp-work-title, .nw-panel-name, .cmap-group li > a:first-child)::after {
   position: absolute; inset-inline-end: -0.55em; top: -0.55em; width: auto; margin: 0; font-size: 0.7em;
 }
+
+/* ==========================================================================
+   القارئ: فاصل العضو (Sticky note) والاقتباس المظلَّل — ألوان الفسفوري
+   ========================================================================== */
+:root { --hl-blue: #4fd8ff; --hl-pink: #ff6ec7; --hl-yellow: #fff03a; --hl-green: #63f26f; }
+.hl-blue { --hl: var(--hl-blue); } .hl-pink { --hl: var(--hl-pink); }
+.hl-yellow { --hl: var(--hl-yellow); } .hl-green { --hl: var(--hl-green); }
+::highlight(vb-hl-blue) { background-color: color-mix(in srgb, var(--hl-blue) 62%, transparent); color: #10131c; }
+::highlight(vb-hl-pink) { background-color: color-mix(in srgb, var(--hl-pink) 55%, transparent); color: #10131c; }
+::highlight(vb-hl-yellow) { background-color: color-mix(in srgb, var(--hl-yellow) 70%, transparent); color: #10131c; }
+::highlight(vb-hl-green) { background-color: color-mix(in srgb, var(--hl-green) 58%, transparent); color: #10131c; }
+
+.page-text { position: relative; }
+.rt-row { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 0 auto 1.1rem; }
+.rt-item, .rt-gate { position: relative; display: inline-flex; }
+.rt-btn { display: inline-flex; align-items: center; gap: 0.45rem; }
+.rt-btn svg { width: 18px; height: 18px; flex: none; }
+.rt-btn.rt-on[class*="hl-"] svg { color: #10131c; background: var(--hl); border-radius: 4px; padding: 1px; }
+.rt-btn[aria-pressed="true"], .rt-btn.rt-on { border-color: var(--accent); color: var(--accent); }
+.rt-shake { animation: rt-shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+@keyframes rt-shake {
+  15%, 85% { transform: translateX(-2px); } 30%, 70% { transform: translateX(3px); }
+  45% { transform: translateX(-4px); } 60% { transform: translateX(4px); }
+}
+.rt-login-msg {
+  position: absolute; bottom: calc(100% + 0.5rem); left: 50%; transform: translateX(-50%); z-index: 5;
+  width: max-content; max-width: min(80vw, 20rem); padding: 0.35rem 0.7rem; border-radius: 8px;
+  background: var(--ink); color: var(--bg); font-size: 0.78rem; line-height: 1.6; box-shadow: var(--shadow);
+  animation: fadein 0.2s ease; pointer-events: none;
+}
+.rt-login-msg::after {
+  content: ""; position: absolute; top: 100%; left: 50%; margin-left: -5px;
+  border: 5px solid transparent; border-top-color: var(--ink);
+}
+.rt-pop {
+  position: absolute; bottom: calc(100% + 0.55rem); left: 50%; transform: translateX(-50%); z-index: 6;
+  display: grid; justify-items: center; gap: 0.5rem; padding: 0.7rem 0.9rem; width: max-content;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+  animation: fadein 0.18s ease;
+}
+.rt-pop-title { font-size: 0.82rem; color: var(--muted); }
+.rt-swatches { display: flex; gap: 0.55rem; }
+.rt-swatch {
+  width: 30px; height: 30px; border-radius: 7px 7px 12px 7px; cursor: pointer; background: var(--hl);
+  border: 1px solid rgba(0, 0, 0, 0.12); box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s var(--ease), box-shadow 0.2s;
+}
+.rt-swatch:hover, .rt-swatch:focus-visible { transform: translateY(-2px) rotate(-4deg); }
+.rt-swatch[aria-checked="true"] { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent); }
+.rt-link { background: none; border: 0; padding: 0; color: var(--accent); font: inherit; font-size: 0.85rem; cursor: pointer; border-bottom: 1px solid currentColor; }
+.rt-note { position: absolute; top: calc(100% + 0.3rem); left: 0; right: 0; margin: 0; font-size: 0.82rem; color: var(--accent); animation: fadein 0.2s ease; }
+
+/* الفاصل اللاصق أعلى الصفحة */
+.rt-flag {
+  position: absolute; top: -2.1rem; inset-inline-end: -0.4rem; z-index: 2;
+  padding: 0.85rem 0.8rem 0.95rem; min-width: 4.6rem; text-align: center;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--hl) 92%, #fff), var(--hl));
+  color: #10131c; font-size: 0.78rem; line-height: 1.3;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 22% 100%, 0 78%);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.22)); transform: rotate(4deg);
+  animation: rt-flag-in 0.45s var(--ease);
+}
+@keyframes rt-flag-in { from { opacity: 0; transform: rotate(4deg) translateY(-10px); } }
+.page-text:has(.rt-flag) { margin-top: 1.4rem; }
+
+/* وضع الاقتباس: كل ما حول نص الكتاب يُظلَّل */
+.reader.quoting::before {
+  content: ""; position: fixed; inset: 0; z-index: 45; background: rgba(8, 12, 22, 0.66);
+  animation: fadein 0.3s ease; pointer-events: none;
+}
+.reader.quoting .page-text {
+  z-index: 46; background: var(--surface); border-radius: 14px;
+  box-shadow: 0 0 0 clamp(0.75rem, 2vw, 1.5rem) var(--surface), 0 30px 80px -20px rgba(0, 0, 0, 0.6);
+}
+.reader.quoting .page-end, .reader.quoting .notes, .reader.quoting .rt-flag { opacity: 0.12; pointer-events: none; }
+.reader.quoting .page-arrow, .reader.quoting .reader-bar { pointer-events: none; }
+.reader.quoting .quote-zone { cursor: text; }
+.reader.quoting .quote-zone ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+.rt-quote-bar {
+  position: fixed; left: 50%; bottom: calc(1rem + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem;
+  max-width: calc(100vw - 1.5rem); padding: 0.6rem 0.9rem; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.55);
+  animation: fadein 0.25s ease;
+}
+.rt-quote-bar-note { padding: 0.45rem 1rem; }
+.rt-quote-hint { font-size: 0.85rem; color: var(--muted); }
+.rt-quote-note { font-size: 0.85rem; color: var(--accent); }
+@media (max-width: 520px) {
+  .rt-quote-bar { border-radius: 18px; gap: 0.5rem 0.75rem; }
+  .rt-quote-hint { flex-basis: 100%; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .rt-shake, .rt-flag { animation: none; } }
+@media print { .rt-row, .rt-flag, .rt-quote-bar { display: none !important; } }

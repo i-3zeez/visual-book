@@ -238,6 +238,26 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-hero-figure img { max-height: 78vh; object-fit: contain; background: var(--surface-2); box-shadow: var(--shadow); }
 
 .mag-layout { display: grid; grid-template-columns: minmax(0, 40rem) minmax(0, 18rem); gap: 3.5rem; justify-content: center; align-items: start; }
+
+/* حواشٍ مزخرفة داخل صندوق نص المقال (اختيار أبو سعود 12 ديسمبر): عمودان كحليّان من نجمة الشعار على جانبي النص من الداخل، كحواشي المخطوطات */
+.mag-layout > article {
+  position: relative; isolation: isolate;
+  background: var(--surface); border-radius: 16px;
+  padding: 2.6rem 4.2rem;
+  --mag-margin: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='80' viewBox='-30 -40 60 80'%3E%3Cg stroke='%23c9a45c' stroke-width='1'%3E%3Cpath d='M-4 -40 V-20 M4 -40 V-20 M-4 20 V40 M4 20 V40'/%3E%3C/g%3E%3Cg fill='none' stroke='%23c9a45c' stroke-width='1'%3E%3Crect x='-14' y='-14' width='28' height='28'/%3E%3Crect x='-14' y='-14' width='28' height='28' transform='rotate%2845%29'/%3E%3Ccircle r='7.5'/%3E%3C/g%3E%3Cpath d='M0 -4 L3 0 L0 4 L-3 0Z' fill='%23c9a45c'/%3E%3C/svg%3E");
+}
+.mag-layout > article::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit;
+  /* بلون الكحلي (لون التمييز، ويصير ذهبياً في الوضع الداكن) عبر قناع، كما طلب أبو سعود */
+  background: var(--accent);
+  -webkit-mask: var(--mag-margin) 10px 0 / 44px 58px repeat-y, var(--mag-margin) calc(100% - 10px) 0 / 44px 58px repeat-y;
+  mask: var(--mag-margin) 10px 0 / 44px 58px repeat-y, var(--mag-margin) calc(100% - 10px) 0 / 44px 58px repeat-y;
+  opacity: 0.45;
+}
+@media (max-width: 860px) {
+  .mag-layout > article { padding: 1.4rem 1.8rem; }
+  .mag-layout > article::after { -webkit-mask-size: 20px 26px; mask-size: 20px 26px; -webkit-mask-position: 3px 0, calc(100% - 3px) 0; mask-position: 3px 0, calc(100% - 3px) 0; }
+}
 .mag-body { font-size: calc(1.14rem * var(--font-scale)); line-height: 2.1; color: var(--ink-soft); }
 .mag-body p { margin: 0 0 1.3rem; }
 .mag-body .mag-lead-para { font-size: 1.18em; color: var(--ink); line-height: 2; }

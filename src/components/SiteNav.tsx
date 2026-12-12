@@ -4,10 +4,11 @@ import { IntentLink as Link } from "./IntentLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
-import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
+import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon } from "./Icons";
 
 const shelves = SHELVES as readonly ShelfDef[];
+/** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
 /** رفوف تُعرض داخل قوائم مجمّعة: «الأدب» (الشعر والخواطر) و«الفن» (الموسيقى واللوحات) */
 const GROUPED = new Set(["poetry", "reflections", "art"]);
 
@@ -49,13 +50,13 @@ export function SiteNav() {
 
   /** «الفن»: ينسدل منه الموسيقى واللوحات الفنية فقط، وفرعا اللوحات داخل صفحتها */
   const artLinks: ExploreLink[] = [
-    ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: "أعلام الموسيقى ومقطوعاتهم" })),
-    { href: "/shelves/art", name: "اللوحات الفنية", description: "لوحات فنية عالمية · من لوحات أعضاء مَرقوم" },
+    ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: MUSIC_DESC })),
+    { href: "/shelves/art", name: "اللوحات الفنية", description: shelves.find((s) => s.id === "art")!.description },
   ];
   /** «الأدب»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
   const proseLinks: ExploreLink[] = [
-    { href: "/shelves/poetry", name: "الشعر", description: "الشعر العربي · الشعر العالمي · شعر الحَداثة · من أشعار أعضاء مَرقوم" },
-    { href: "/shelves/reflections", name: "الخواطر", description: "خواطر الأدباء · من أقلام أعضاء مَرقوم" },
+    { href: "/shelves/poetry", name: "الشعر", description: shelves.find((s) => s.id === "poetry")!.description },
+    { href: "/shelves/reflections", name: "الخواطر", description: shelves.find((s) => s.id === "reflections")!.description },
   ];
   const artActive = MAIN_SECTIONS.some((m) => mainActive(m.match)) || active("art") || pathname.startsWith("/art/");
 
@@ -77,8 +78,8 @@ export function SiteNav() {
         {links.map((e) => (
           <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
             <span className="nav-menu-name">{e.name}</span>
-            {/* «أزل الأوصاف» (طلب المالك 11 ديسمبر): لا وصف تحت الأدب والفنون */}
-            {id !== "prose" && id !== "arts" && <span className="nav-menu-desc">{e.description}</span>}
+            {/* وصف بسطر واحد تحت كل قسم (نصوص المالك 12 ديسمبر) */}
+            <span className="nav-menu-desc">{e.description}</span>
           </Link>
         ))}
       </div>
@@ -100,6 +101,7 @@ export function SiteNav() {
           {links.map((e) => (
             <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
               {e.name}
+              {id !== "explore" && <span className="nav-sheet-desc">{e.description}</span>}
             </Link>
           ))}
         </div>
@@ -134,6 +136,7 @@ export function SiteNav() {
                     onClick={closeAll}
                   >
                     <span className="nav-menu-name">{sub.name}</span>
+                    <span className="nav-menu-desc">{sub.description}</span>
                   </Link>
                 ))}
               </div>
@@ -182,6 +185,7 @@ export function SiteNav() {
                         <Link key={sub.id} href={subHref(s.id, sub.id)} onClick={closeAll}
                           aria-current={pathname === subHref(s.id, sub.id) ? "page" : undefined}>
                           {sub.name}
+                          <span className="nav-sheet-desc">{sub.description}</span>
                         </Link>
                       ))}
                     </div>

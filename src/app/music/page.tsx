@@ -1,3 +1,4 @@
+import { MUSIC_DESC } from "@/lib/explore";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LiveFilter } from "@/components/LiveFilter";
@@ -32,7 +33,7 @@ export default async function MusicPage() {
       <main className="container">
         <section className="pp-intro pp-intro-music">
           <h1>الموسيقى</h1>
-          <p>أعلام الموسيقى الكلاسيكية: من فوغات باخ إلى سيمفونيات بيتهوفن وأحلام ديبوسي. لكلٍّ منهم سيرته وقائمة أعماله.</p>
+          <p>{MUSIC_DESC}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <LiveFilter placeholder="ابحث باسم موسيقار أو عصر…" label="بحث في الموسيقى" />

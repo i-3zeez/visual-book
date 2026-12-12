@@ -82,7 +82,7 @@
 
 /* زرّ المفضّلة في صفحة الكتاب */
 .fav-btn svg { width: 20px; height: 20px; }
-.fav-btn[aria-pressed="true"] { border-color: var(--gold, var(--accent)); color: var(--gold, var(--accent)); }
+.fav-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); } /* كحلي في الفاتح وشبه الداكن، ذهبي في الداكن */
 .fav-btn[aria-pressed="true"] svg { fill: currentColor; }
 .acc-code { font-size: 1.8rem !important; letter-spacing: 0.4em; text-align: center; }
 .acc-form textarea { min-height: 5rem; }

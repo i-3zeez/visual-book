@@ -3,7 +3,6 @@ import { linkPeople } from "@/components/PeopleText";
 import { SectionFilter } from "@/components/SectionFilter";
 import type { PersonLinker } from "@/lib/person-links";
 import { scienceHref, yearText, type ScienceEntry } from "@/lib/sciences";
-import { arabicNumber } from "@/lib/text";
 
 /** ترتيب تقريبي لسنوات الجدول النصية («منذ القدم»، «القرن 3 هـ»…) */
 function rank(d: NonNullable<ScienceEntry["discovery"]>): number {
@@ -18,22 +17,22 @@ function rank(d: NonNullable<ScienceEntry["discovery"]>): number {
 }
 
 /**
- * جدول مكتشفي الأمراض: اسم المرض (رابط لصفحته)، ومكتشفه أو أول من وصفه، وسنة ذلك.
+ * «أنواع الأمراض» (حلّ محلّ بطاقات الأمراض، طلب أبو سعود 12 ديسمبر): اسم المرض (رابط لصفحته)، ومكتشفه أو أول من وصفه، وسنة ذلك.
  * يُكتب «غير معروف» حيث عُرف المرض منذ القدم بلا مكتشف محدّد. طلب أبو سعود 12 ديسمبر 2026.
  */
-export function DiseaseTable({ entries, linker }: { entries: ScienceEntry[]; linker: PersonLinker | null }) {
+export function DiseaseTable({ entries, linker, title = "أنواع الأمراض" }: { entries: ScienceEntry[]; linker: PersonLinker | null; title?: string }) {
   const rows = entries
-    .filter((e) => e.discovery)
-    .map((e) => ({ e, d: e.discovery!, r: rank(e.discovery!) }))
+    .map((e) => {
+      // أي مرض بلا بيانات اكتشاف يظهر أيضاً بسنته في البطاقة ومكتشف «غير معروف»
+      const d = e.discovery ?? { year: e.year, yearLabel: e.yearLabel };
+      return { e, d, r: rank(d) };
+    })
     .sort((a, b) => a.r - b.r || a.e.title.localeCompare(b.e.title, "ar"));
   if (!rows.length) return null;
   return (
-    <section id="diseases-table" className="sc-kind sc-dt">
-      <h3 className="sc-kind-title">جدول مكتشفي الأمراض</h3>
-      <p className="sc-kind-desc">
-        {arabicNumber(rows.length)} مرضاً مع مكتشف كل مرض أو أول من وصفه، وسنة ذلك، من الأقدم إلى الأحدث. اضغط اسم المرض لتفتح صفحته.
-      </p>
-      <SectionFilter section="diseases-table" item=".sc-dt-row" placeholder="ابحث عن مرض أو مكتشف…" />
+    <section id="diseases" className="sc-kind sc-dt">
+      <h3 className="sc-kind-title">{title}</h3>
+      <SectionFilter section="diseases" item=".sc-dt-row" placeholder="ابحث عن مرض أو مكتشف…" />
       <div className="sc-dt-wrap">
         <table className="sc-dt-table">
           <thead>

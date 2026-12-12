@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
-import { SectionFilter } from "@/components/SectionFilter";
 import { DiseaseTable } from "@/components/DiseaseTable";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
@@ -71,6 +70,8 @@ export default async function BranchPage({ params }: Props) {
   const linker = await getPersonLinker();
   const peopleMap = await getPeopleMap();
   // الأقسام الفرعية بترتيب المالك، وداخل كل قسم ترتيب زمني بحسب الاكتشاف
+  // الطب: الأقسام القصيرة فهارس زمنية أنيقة بدل البطاقات، والأمراض جدول (طلب أبو سعود 12 ديسمبر)
+  const ledger = b.id === "medicine";
   const groups = b.kinds.map((k) => ({ k, list: entries.filter((e) => e.kind === k.id) })).filter((g) => g.list.length);
   const topicsTitle = natural ? "القوانين والشروحات" : "المواد والشروحات";
   const scientists = info.scientists.map((s) => peopleMap.get(s)).filter((p) => !!p);
@@ -121,15 +122,38 @@ export default async function BranchPage({ params }: Props) {
           <h2 className="sc-part">{topicsTitle}</h2>
           <nav className="sc-kinds" aria-label={`أقسام ${b.name}`}>
             {groups.map(({ k, list }) => <a key={k.id} href={`#${k.id}`}>{k.name} <small>{arabicNumber(list.length)}</small></a>)}
-            {groups.some((g) => g.k.id === "diseases") && <a href="#diseases-table">جدول مكتشفي الأمراض</a>}
           </nav>
           <LiveFilter placeholder={`ابحث في ${b.name}…`} label={`بحث في ${b.name}`} />
           <p className="sc-order-note">{natural ? "مرتّبة في كل قسم من الأقدم اكتشافاً إلى الأحدث." : "مرتّبة في كل قسم من الأقدم إلى الأحدث."}</p>
-          {groups.map(({ k, list }) => (
+          {ledger ? (
+            <>
+              <div className="sc-ledgers">
+                {groups.filter((g) => g.k.id !== "diseases").map(({ k, list }) => (
+                  <section key={k.id} id={k.id} className="sc-kind sc-ledger">
+                    <h3 className="sc-ledger-title">{k.name}</h3>
+                    <p className="sc-ledger-desc">{k.desc}</p>
+                    <ol className="sc-ledger-list">
+                      {list.map((e) => (
+                        <li key={e.slug}>
+                          <Link href={scienceHref(e)} className="sc-card sc-ledger-item">
+                            <span className="sc-ledger-year">{yearText(e)}</span>
+                            <span className="sc-ledger-body">
+                              <strong className="sc-card-title">{e.title}</strong>
+                              <span className="sc-card-sum">{e.summary.replace(/\[\[|\]\]/g, "")}</span>
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ol>
+                  </section>
+                ))}
+              </div>
+              {groups.filter((g) => g.k.id === "diseases").map(({ k, list }) => <DiseaseTable key={k.id} title={k.name} entries={list} linker={linker} />)}
+            </>
+          ) : groups.map(({ k, list }) => (
             <section key={k.id} id={k.id} className="sc-kind">
               <h3 className="sc-kind-title">{k.name}</h3>
               <p className="sc-kind-desc">{k.desc}</p>
-              {k.id === "diseases" && <SectionFilter section={k.id} placeholder="ابحث عن مرض…" />}
               <div className="sc-grid">
                 {list.map((e) => (
                   <Link key={e.slug} href={scienceHref(e)} className="sc-card">
@@ -142,7 +166,6 @@ export default async function BranchPage({ params }: Props) {
               </div>
             </section>
           ))}
-          {groups.some((g) => g.k.id === "diseases") && <DiseaseTable entries={entries.filter((e) => e.kind === "diseases")} linker={linker} />}
         </section>
       </main>
       <SiteFooter />

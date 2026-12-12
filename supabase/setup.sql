@@ -180,3 +180,49 @@ returns json language sql stable security definer set search_path = '' as $$
 $$;
 revoke all on function public.member_public(uuid) from public;
 grant execute on function public.member_public(uuid) to anon, authenticated;
+
+-- ——— لقب العضو (2026-12-12): يختاره بدل «نبذة عنك»، ملوّناً أو بلا تلوين ———
+alter table public.profiles add column if not exists title_id text not null default 'scholar'
+  check (title_id in ('scholar', 'researcher', 'contemplative', 'connoisseur', 'passionate'));
+alter table public.profiles add column if not exists title_plain boolean not null default false;
+
+drop function if exists public.members_on_day(int, int);
+create function public.members_on_day(m int, d int)
+returns table (id uuid, name text, avatar_url text, kind text, year int, title_id text, title_plain boolean)
+language sql stable security definer set search_path = '' as $$
+  (select p.id, p.display_name, p.avatar_url, 'join'::text,
+          extract(year from p.joined_at at time zone 'Asia/Riyadh')::int, p.title_id, p.title_plain
+     from public.profiles p
+    where p.display_name <> '' and p.joined_at is not null
+      and extract(month from p.joined_at at time zone 'Asia/Riyadh') = m
+      and extract(day from p.joined_at at time zone 'Asia/Riyadh') = d
+    order by p.joined_at limit 40)
+  union all
+  (select p.id, p.display_name, p.avatar_url, 'birth'::text, null::int, p.title_id, p.title_plain
+     from public.profiles p
+    where p.display_name <> '' and p.birthdate is not null and not p.hide_birthdate
+      and extract(month from p.birthdate) = m and extract(day from p.birthdate) = d
+    limit 40);
+$$;
+revoke all on function public.members_on_day(int, int) from public;
+grant execute on function public.members_on_day(int, int) to anon, authenticated;
+
+create or replace function public.member_public(uid uuid)
+returns json language sql stable security definer set search_path = '' as $$
+  select json_build_object(
+    'name', p.display_name,
+    'avatar', p.avatar_url,
+    'joined', p.joined_at,
+    'title', p.title_id,
+    'title_plain', p.title_plain,
+    'birthday', case when p.hide_birthdate or p.birthdate is null then null else to_char(p.birthdate, 'MM-DD') end,
+    -- الأعلام والمواضيع تظهر للأعضاء المسجَّلين فقط
+    'likes', case when (select auth.uid()) is null then null else coalesce((
+      select json_agg(json_build_object('kind', f.kind, 'slug', f.slug, 'title', f.title, 'section', f.section,
+                                        'section_href', f.section_href, 'created_at', f.created_at) order by f.created_at desc)
+        from public.favorites f where f.user_id = p.id and f.kind in ('person', 'topic')), '[]'::json) end
+  )
+  from public.profiles p where p.id = uid and p.display_name <> '';
+$$;
+revoke all on function public.member_public(uuid) from public;
+grant execute on function public.member_public(uuid) to anon, authenticated;

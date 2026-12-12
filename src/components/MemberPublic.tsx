@@ -4,12 +4,12 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { getSupabase, rpcPublic, useSession } from "@/lib/auth";
 import type { Like } from "@/lib/account";
-import { MEMBER_TITLE } from "@/lib/members-day";
+import { MemberTitle } from "@/lib/member-titles";
 import { dayLabel, type DayKey } from "@/lib/on-this-day-types";
 import { fmtDate, MemberAvatar } from "./AccountClient";
 import { LikesTable } from "./CultureClient";
 
-interface PublicMember { name: string; avatar: string | null; joined: string | null; birthday: string | null; likes: Like[] | null }
+interface PublicMember { name: string; avatar: string | null; joined: string | null; birthday: string | null; likes: Like[] | null; title?: string | null; title_plain?: boolean | null }
 
 const LOGIN_MSG = "الرجاء تسجيل دخولك لتَتَمَكَّنَ من استخدام هذه الميزة";
 
@@ -52,7 +52,7 @@ export function MemberPublic() {
         <div>
           <div className="eyebrow">الهوية الثقافية</div>
           <h1>{m.name}</h1>
-          <p className="acc-culture-name"><span className="acc-title-badge">{MEMBER_TITLE}</span></p>
+          <p className="acc-culture-name"><MemberTitle id={m.title} plain={m.title_plain} className="acc-title-badge" /></p>
           {m.joined && <p className="acc-muted acc-small">انضمّ إلى مَرقوم في {fmtDate(m.joined)}</p>}
           {m.birthday && <p className="acc-muted acc-small">ميلاده: {dayLabel(m.birthday as DayKey)}</p>}
           {mine && <p><Link href="/account/culture" className="btn">هويتي الثقافية كاملة</Link></p>}

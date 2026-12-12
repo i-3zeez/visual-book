@@ -355,3 +355,20 @@ span.acc-avatar { cursor: default; }
 .acs .acc-tiles { grid-template-columns: repeat(auto-fill, minmax(92px, 118px)); }
 .acs-field input[type="checkbox"] { width: 1.05rem; height: 1.05rem; padding: 0; flex: none; }
 .acs .btn-sm { white-space: nowrap; }
+
+/* اختيار اللقب: مربّع اللون ومربّع «بلا تلوين» */
+.tp { display: grid; gap: 0.35rem; }
+.tp-row { display: grid; grid-template-columns: 7.5rem auto auto 1fr; align-items: center; gap: 0.6rem; padding: 0.3rem 0.6rem; border-radius: 8px; border: 1px solid transparent; }
+.tp-row[data-on] { border-color: var(--line); background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.tp-label { font-size: 0.95rem; }
+.tp-sw { width: 1.4rem; height: 1.4rem; border-radius: 4px; border: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); padding: 0; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; }
+.tp-sw:hover { transform: scale(1.12); }
+.tp-sw[aria-checked="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
+.tp-sw-scholar { background: linear-gradient(135deg, #2b4470 50%, #c9a45c 50%); }
+.tp-sw-researcher { background: #0e8a9e; }
+.tp-sw-contemplative { background: #8a9099; }
+.tp-sw-connoisseur { background: #b02aa8; }
+.tp-sw-passionate { background: #38aef0; }
+.tp-sw-plain { background: #111; }
+.tp-plain-note { font-size: 0.78rem; color: var(--muted); }
+.tp { max-width: 380px; }

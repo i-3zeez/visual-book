@@ -59,7 +59,7 @@ export function BookStatusButtons({ slug }: { slug: string }) {
   return (
     <div className="book-status" role="group" aria-label="كتبي">
       <button type="button" className="btn book-status-btn" aria-pressed={status === "want"} disabled={status === undefined} onClick={() => pick("want")}>
-        {status === "want" ? "✓ في قائمة «أرغب في قراءتها»" : "أرغب في قراءته"}
+        {status === "want" ? "✓ في قائمة رَغَباتي" : "أرغب في قراءته"}
       </button>
       <button type="button" className="btn book-status-btn" aria-pressed={status === "finished"} disabled={status === undefined} onClick={() => pick("finished")}>
         {status === "finished" ? "✓ أتممت قراءته" : "أتممت قراءته"}

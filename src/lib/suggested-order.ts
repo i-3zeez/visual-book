@@ -29,12 +29,17 @@ const BOOKS_EASY_FIRST = [
 /** اللوحات: الأشهر والأقرب للعين أوّلاً، وبقيّتها بعدها من الأقدم */
 const ART_EASY_FIRST = [
   "mona-lisa", "great-wave", "sunflowers", "girl-with-a-pearl-earring", "the-scream", "impression-sunrise",
+  // التشكيلي والتجريدي والسريالي (12 ديسمبر): بين الأشهر حتى تظهر في أوّل الرفّ
+  "harmony-in-red", "mondrian-composition-ii", "twittering-machine", "composition-viii", "mama-papa-is-wounded", "red-eiffel-tower",
   "water-lilies-japanese-bridge", "wanderer-above-the-sea-of-fog", "the-bedroom", "night-watch", "las-meninas",
   "hunters-in-the-snow", "the-milkmaid", "almond-blossom", "irises", "woman-with-a-parasol", "poppy-field",
   "ninth-wave", "napoleon-crossing-the-alps", "the-gleaners", "hay-wain", "fighting-temeraire", "grande-jatte",
   "card-players", "morning-in-a-pine-forest", "wheatfield-with-cypresses", "the-blue-boy", "whistlers-mother",
   "lady-with-an-ermine", "maqamat-vienna-1334", "kalila-lion-and-bull", "elephant-clock", "khawarnaq-palace",
   "mehmed-smelling-a-rose", "the-tortoise-trainer", "durer-rhinoceros", "young-hare",
+  "fish-magic", "open-window-collioure", "yellow-red-blue", "senecio", "suprematist-composition", "goldfish-matisse",
+  "several-circles", "la-splendeur-semblable", "lady-in-a-green-jacket", "ten-largest-no-7", "castle-and-sun",
+  "portrait-of-picasso", "fighting-forms", "painterly-architectonic",
 ];
 
 const rankOf = (list: string[]) => {

@@ -105,7 +105,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
   try { art = await readJson(path.join(ART_DIR, f)); }
   catch (e) { errors.push(where(`ملف غير صالح (${e.message})`)); continue; }
   if (art.slug !== slug) errors.push(where(`slug (${art.slug}) لا يطابق اسم الملف`));
-  for (const k of ["title", "date", "year", "summary", "description"]) if (!art[k]) errors.push(where(`الحقل ${k} مفقود`));
+  for (const k of ["title", "genre", "date", "year", "summary", "description"]) if (!art[k]) errors.push(where(`الحقل ${k} مفقود`));
   if (!art.artist?.name) errors.push(where("اسم الرسّام مفقود"));
   if (art.artist?.person && !(await exists(path.join(path.dirname(BOOKS_DIR), "people", `${art.artist.person}.json`)))) errors.push(where(`صفحة الرسّام غير موجودة في الأعلام: ${art.artist.person}`));
   checkMoods(art.moods, where);

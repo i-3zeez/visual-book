@@ -30,7 +30,7 @@ export function ArtCard({ art }: { art: ArtworkSummary }) {
       </Link>
       <div className="art-card-text">
         <h3><Link href={`/art/${art.slug}`}>{art.title}</Link></h3>
-        <div className="meta">{art.artist.name} · {art.date}</div>
+        <div className="meta">{art.genre} · {art.artist.name} · {art.date}</div>
       </div>
     </article>
   );
@@ -45,7 +45,7 @@ export function ArtGallery({ artworks, label, limit, more, rail }: { artworks: A
         limit={limit}
         items={artworks.map((a) => ({
           id: a.slug,
-          keys: { year: a.year, category: a.movement, author: a.artist.name, title: a.title },
+          keys: { year: a.year, category: a.genre, author: a.artist.name, title: a.title },
           node: <ArtCard art={a} />,
         }))}
       />

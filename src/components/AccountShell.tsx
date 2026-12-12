@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState, type ReactNode } from "react";
 import type { Profile } from "@/lib/account";
-import { MemberTitle } from "@/lib/member-titles";
+import { MemberTitle, nameColor } from "@/lib/member-titles";
 import { initialOf } from "./AccountButton";
 
 export interface ShellSection { id: string; title: string; count?: number | null; node: ReactNode }
@@ -35,7 +35,7 @@ export function AccountShell({ page, profile, sections, avatar, after }: {
           </span>
         )}
         <div className="acs-who">
-          <h1>{profile.display_name}</h1>
+          <h1 className={nameColor(profile.title_id, profile.title_plain)}>{profile.display_name}</h1>
           <MemberTitle id={profile.title_id} plain={profile.title_plain} className="acs-title" />
         </div>
         <nav className="acs-switch" aria-label="حسابي">

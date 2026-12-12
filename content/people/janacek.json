@@ -73,7 +73,36 @@
     {
       "title": "سينفونيتا",
       "year": 1926,
-      "kind": "أوركسترا"
+      "kind": "أوركسترا",
+      "audio": {
+        "commons": "Janacek, Sinfonietta, 3rd movement.wav",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "مطلع الحركة الثالثة"
+      }
+    },
+    {
+      "title": "سوناتا الكمان",
+      "year": 1914,
+      "kind": "للكمان والبيانو",
+      "audio": {
+        "commons": "Janacek - violin sonata 2nd movement.ogg",
+        "performer": "كاترجينا هالبيخوفا (كمان)",
+        "license": "CC BY-SA 3.0",
+        "part": "الحركة الثانية «بالاد»"
+      }
+    },
+    {
+      "title": "سوناتا البيانو «1 أكتوبر 1905»",
+      "titleOriginal": "1. X. 1905",
+      "year": 1905,
+      "kind": "للبيانو",
+      "audio": {
+        "commons": "Janáček - Piano Sonata 1.X.1905, 1st Movement (Eric Xi Xin Liang).flac",
+        "performer": "إريك شي شين ليانغ (بيانو)",
+        "license": "CC BY 4.0",
+        "part": "الحركة الأولى"
+      }
     }
   ],
   "journeys": [

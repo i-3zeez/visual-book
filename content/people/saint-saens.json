@@ -80,7 +80,13 @@
     {
       "title": "سمفونية الأرغن",
       "year": 1886,
-      "kind": "سمفونية"
+      "kind": "سمفونية",
+      "audio": {
+        "commons": "Symphony No. 3 in C Minor - II. Maestoso - Stellar Brass - United States Air Force Academy Band.mp3",
+        "performer": "فرقة سلاح الجو الأمريكي (توزيع للنحاسيات)",
+        "license": "ملكية عامة",
+        "part": "الخاتمة"
+      }
     },
     {
       "title": "كرنفال الحيوانات",
@@ -96,6 +102,18 @@
       "title": "كونشرتو البيانو الخامس «المصري»",
       "year": 1896,
       "kind": "كونشرتو"
+    },
+    {
+      "title": "مقدّمة وروندو كابريتشيوزو",
+      "titleOriginal": "Introduction et Rondo capriccioso",
+      "year": 1863,
+      "kind": "للكمان والأوركسترا",
+      "note": "المصنّف 28",
+      "audio": {
+        "commons": "Camille Saint-Saens - introduction et rondo capriccioso, op. 28.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ترخيص حرّ"
+      }
     }
   ],
   "journeys": [

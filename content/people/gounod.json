@@ -64,12 +64,29 @@
     {
       "title": "فاوست",
       "year": 1859,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "PDP-CH - Orchestra of the Royal Opera House, Covent Garden - George W. Byng - Faust - Gounod - Hmv-c1462-5-0677.flac",
+        "performer": "أوركسترا دار الأوبرا الملكية بلندن (1927)",
+        "license": "ملكية عامة",
+        "part": "من موسيقى الباليه"
+      }
     },
     {
       "title": "روميو وجولييت",
       "year": 1867,
       "kind": "أوبرا"
+    },
+    {
+      "title": "المارش الجنائزي لدمية",
+      "titleOriginal": "Marche funèbre d'une marionnette",
+      "year": 1872,
+      "kind": "مقطوعة أوركسترالية",
+      "audio": {
+        "commons": "C. Gounod - Marche funèbre d'une marionnette.oga",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 3.0"
+      }
     }
   ],
   "journeys": [

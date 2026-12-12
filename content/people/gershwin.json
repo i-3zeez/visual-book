@@ -63,7 +63,12 @@
       "title": "سواني",
       "titleOriginal": "Swanee",
       "year": 1919,
-      "kind": "أغنية"
+      "kind": "أغنية",
+      "audio": {
+        "commons": "Al Jolson, George Gershwin, Irving Caesar, Swanee 1920.ogg",
+        "performer": "آل جولسون (1920)",
+        "license": "ملكية عامة"
+      }
     },
     {
       "title": "رابسودي باللون الأزرق",
@@ -87,6 +92,18 @@
       "titleOriginal": "Porgy and Bess",
       "year": 1935,
       "kind": "أوبرا"
+    },
+    {
+      "title": "ثلاث مقدّمات",
+      "titleOriginal": "Three Preludes",
+      "year": 1926,
+      "kind": "للبيانو",
+      "audio": {
+        "commons": "3 Preludes (Gershwin), No. 1.ogg",
+        "performer": "تسجيل حرّ (بيانو)",
+        "license": "CC BY 3.0",
+        "part": "المقدّمة الأولى"
+      }
     }
   ],
   "journeys": [

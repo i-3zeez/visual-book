@@ -84,7 +84,13 @@
     {
       "title": "روميو وجولييت",
       "year": 1839,
-      "kind": "سمفونية درامية"
+      "kind": "سمفونية درامية",
+      "audio": {
+        "commons": "Berlioz; Romeo And Juliet.17 orchestral Music 4.Love Scene Night The Capulet's Garden.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة",
+        "part": "مشهد الحبّ: الليل في حديقة آل كابوليت"
+      }
     },
     {
       "title": "رسالة في التوزيع",
@@ -94,7 +100,24 @@
     {
       "title": "الطرواديون",
       "year": 1858,
-      "kind": "أوبرا"
+      "kind": "أوبرا",
+      "audio": {
+        "commons": "Berlioz Beecham Royal Hunt And Storm.flac",
+        "performer": "توماس بيتشام (قائد)",
+        "license": "ملكية عامة",
+        "part": "«صيد ملكي وعاصفة» (مقطع)"
+      }
+    },
+    {
+      "title": "الكرنفال الروماني",
+      "titleOriginal": "Le Carnaval romain",
+      "year": 1844,
+      "kind": "افتتاحية موسيقية",
+      "audio": {
+        "commons": "Hector Berlioz - roman carnival overture, op. 9.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة"
+      }
     }
   ],
   "journeys": [

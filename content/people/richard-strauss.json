@@ -64,7 +64,13 @@
     {
       "title": "دون جوان",
       "year": 1889,
-      "kind": "قصيد سيمفوني"
+      "kind": "قصيد سيمفوني",
+      "audio": {
+        "commons": "Richard Strauss Don Juan excerpt.mp3",
+        "performer": "أوركسترا إذاعة فرانكفورت، قيادة دميتري كيتاينكو",
+        "license": "CC BY-SA 4.0",
+        "part": "مقطع"
+      }
     },
     {
       "title": "إلكترا",
@@ -80,6 +86,29 @@
       "title": "الأغاني الأربع الأخيرة",
       "year": 1948,
       "kind": "أغانٍ"
+    },
+    {
+      "title": "هكذا تكلّم زرادشت",
+      "titleOriginal": "Also sprach Zarathustra",
+      "year": 1896,
+      "kind": "قصيدة سيمفونية",
+      "audio": {
+        "commons": "Richard Strauss - Also Sprach Zarathustra.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY 3.0",
+        "part": "المطلع «شروق الشمس»"
+      }
+    },
+    {
+      "title": "مقالب تيل أويلنشبيغل المرحة",
+      "titleOriginal": "Till Eulenspiegels lustige Streiche",
+      "year": 1895,
+      "kind": "قصيدة سيمفونية",
+      "audio": {
+        "commons": "Till Eulenspiegel's Merry Pranks - United States Navy Band.opus",
+        "performer": "فرقة البحرية الأمريكية",
+        "license": "ملكية عامة"
+      }
     }
   ],
   "journeys": [

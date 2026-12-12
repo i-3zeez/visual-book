@@ -97,10 +97,42 @@
         "license": "CC BY-SA 3.0",
         "part": "«الابتهاج»"
       }
+    },
+    {
+      "title": "الكونشرتو غروسو، المصنّف 3",
+      "titleOriginal": "Concerti grossi, Op. 3",
+      "year": 1734,
+      "kind": "ستة كونشرتوات",
+      "audio": {
+        "commons": "Concerto Grosso in G major, HWV 314.mp3",
+        "performer": "أوركسترا لندن الباروكية",
+        "license": "ملكية عامة",
+        "part": "الكونشرتو الثالث"
+      }
+    },
+    {
+      "title": "متتاليات لوحة المفاتيح",
+      "titleOriginal": "Suites de pièces pour le clavecin",
+      "year": 1720,
+      "kind": "متتاليات للهاربسيكورد",
+      "audio": {
+        "commons": "Handel - Suite Vol.1 No. 2 in F major HWV 427 (Ivan Ilić).oga",
+        "performer": "إيفان إيليتش (بيانو)",
+        "license": "CC BY 3.0",
+        "part": "المتتالية الثانية"
+      }
     }
   ],
   "relations": [
-    {"to": "beethoven", "type": "influenced", "note": "عدّ بيتهوفن هندل أعظم المؤلّفين، وطلب مؤلّفاته وهو على فراش الموت.", "source": {"name": "Wikipedia — George Frideric Handel", "url": "https://en.wikipedia.org/wiki/George_Frideric_Handel"}}
+    {
+      "to": "beethoven",
+      "type": "influenced",
+      "note": "عدّ بيتهوفن هندل أعظم المؤلّفين، وطلب مؤلّفاته وهو على فراش الموت.",
+      "source": {
+        "name": "Wikipedia — George Frideric Handel",
+        "url": "https://en.wikipedia.org/wiki/George_Frideric_Handel"
+      }
+    }
   ],
   "journeys": [
     {

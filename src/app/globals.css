@@ -294,7 +294,7 @@ button { font: inherit; color: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .reader-bar .title { flex: 1; min-width: 0; text-align: center; line-height: 1.3; }
-.reader-bar .title strong { display: block; font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reader-bar .title strong { display: block; font-size: 1.05rem; white-space: nowrap; }
 .reader-bar .title span { font-size: 0.85rem; color: var(--muted); }
 .reader-bar .tools { display: flex; gap: 0.15rem; }
 /* شريط الأقسام نفسه داخل القارئ، واسم الكتاب (رابط لصفحته) يسار الشريط */
@@ -338,13 +338,16 @@ button { font: inherit; color: inherit; }
   .reader-bar .bar-arrow { width: 28px; height: 28px; }
   .reader-bar .bar-arrow svg { width: 15px; height: 15px; }
   .reader-bar .title-nav .title { min-width: 5.4rem; }
-  .reader-bar .title-nav .title strong { font-size: 0.95rem; }
+  .reader-bar .title-nav .title { line-height: 1.15; }
+  .reader-bar .title-nav .title strong { font-size: 0.85rem; white-space: normal; text-wrap: balance; }
   .reader-bar .title-nav .title span { display: block; white-space: nowrap; font-size: 0.7rem; }
 }
 @media (max-width: 380px) {
   .reader-bar { gap: 0.15rem; }
   .reader-bar .tools .icon-btn { width: 38px; }
   .reader-bar .title-nav .title { min-width: 5rem; }
+  .reader-bar .title-nav .title { line-height: 1.08; }
+  .reader-bar .title-nav .title strong { font-size: 0.8rem; }
 }
 
 .reader-main {

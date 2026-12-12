@@ -10,6 +10,7 @@ import { BackgroundMusic } from "@/components/BackgroundMusic";
 import { QuickNav } from "@/components/QuickNav";
 import { CursorGlow } from "@/components/CursorGlow";
 import { ScrollMemory } from "@/components/ScrollMemory";
+import { CoverTitleFit } from "@/components/CoverTitleFit";
 import { ReadingSync } from "@/components/ReadingSync";
 import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <QuickNav />
         <CursorGlow />
         <ScrollMemory />
+        <CoverTitleFit />
         <ReadingSync />
         <SameLinkReload />
         <TocSpy />

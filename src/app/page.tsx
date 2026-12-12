@@ -8,7 +8,7 @@ import { ShelfGrid } from "@/components/Shelf";
 import { groupParts } from "@/lib/book-parts";
 import { ShelfBrowser } from "@/components/SubShelf";
 import { SHELVES, subHref } from "@/lib/shelves";
-import { LogoMark } from "@/components/Logo";
+import { HeroLogoFx } from "@/components/HeroLogoFx";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { Rail, RailMore } from "@/components/Rail";
@@ -42,7 +42,7 @@ export default async function LibraryPage() {
       <SiteHeader />
       <main className="container">
         <section className="hero home-hero">
-          <LogoMark size={56} />
+          <HeroLogoFx />
           <h1>مَرقوم</h1>
           <div className="hero-tag">إرثُ الثقافة وفَضاءُ المَعرفة.</div>
           <p className="home-lead">موسوعة ثقافية تجمع كنوز العلم والأدب والفنون<br />لتَفتَح آفاقاً لاكتشاف الحضارات والإبداع الإنساني عبر العصور في تجربةٍ رَقَميّة مُتَفَرِّدة</p>
@@ -95,11 +95,23 @@ export default async function LibraryPage() {
           <div key={s.id} id={s.id} className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
-              <p>{s.description}</p>
+              {/* الكتب: أقسامها بأوصافها نفسها في القائمة المنسدلة (طلب المالك 12 ديسمبر)؛ وبقيّة الرفوف وصفها هو وصف القائمة */}
+              {s.id !== "books" && <p>{s.description}</p>}
               {"subs" in s && (
-                <nav className="shelf-subs" aria-label={`أقسام ${s.name}`}>
-                  {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
-                </nav>
+                s.id === "books" ? (
+                  <nav className="shelf-subs shelf-subs-desc" aria-label={`أقسام ${s.name}`}>
+                    {s.subs.map((sub) => (
+                      <Link key={sub.id} href={subHref(s.id, sub.id)}>
+                        <span className="n">{sub.name}</span>
+                        <span className="d">{sub.description}</span>
+                      </Link>
+                    ))}
+                  </nav>
+                ) : (
+                  <nav className="shelf-subs" aria-label={`أقسام ${s.name}`}>
+                    {s.subs.map((sub) => <Link key={sub.id} href={subHref(s.id, sub.id)}>{sub.name}</Link>)}
+                  </nav>
+                )
               )}
               <ShelfSortBar className="sort-bar-inline" shelf={s.id} />
             </div>

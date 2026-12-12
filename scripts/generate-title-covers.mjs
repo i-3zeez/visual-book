@@ -453,6 +453,9 @@ ${waves(132, 3, -170, 170, 8, 40, 3)}` },
 };
 BOOKS["iliad-2"] = BOOKS["iliad-1"];
 BOOKS["odyssey-2"] = BOOKS["odyssey-1"];
+BOOKS["iliad-3"] = BOOKS["iliad-1"];
+BOOKS["odyssey-3"] = BOOKS["odyssey-1"];
+BOOKS["aeneid-2"] = BOOKS["aeneid-1"];
 
 function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {
   const ring = `<circle cx="${CX}" cy="${CY}" r="215" stroke="url(#fg)" stroke-width="2" fill="none"/>

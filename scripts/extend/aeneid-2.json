@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "ruins",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "طروادة تحترق",
+    "kind": "ruins",
+    "mood": "فاجعة",
+    "description": "مدينة قديمة تحترق ليلاً وأسوارها تنهار ودخان كثيف تحت القمر.",
+    "prompt": "An ancient walled city burning at night, collapsing walls, thick smoke under the moon, dramatic",
+    "moods": [
+     "loss"
+    ]
+   }
+  ]
+ }
+}

@@ -460,7 +460,7 @@ button { font: inherit; color: inherit; }
   font-size: 5.6cqw; line-height: 1.3;
   background: linear-gradient(to top, rgba(8, 10, 18, 0.95) 0%, rgba(8, 10, 18, 0.9) 55%, rgba(8, 10, 18, 0.6) 78%, transparent 100%);
 }
-.cover-title .t { font-family: var(--font-display); font-size: 2.45em; line-height: 1.25; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 14px rgba(0, 0, 0, 0.7); }
+.cover-title .t { font-family: var(--font-display); font-size: calc(var(--fit, 1) * min(2.45em, 241cqw / var(--tl, 1))); white-space: nowrap; line-height: 1.25; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 14px rgba(0, 0, 0, 0.7); }
 .cover-title .a { font-size: 1.1em; color: #e6dcc6; letter-spacing: 0.02em; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9); }
 
 .featured {
@@ -667,7 +667,7 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
   color: var(--ink); transition: background 0.2s, color 0.2s;
 }
 .nav-menu-name { font-size: 1.08rem; }
-.nav-menu-desc { font-size: 0.82rem; color: var(--muted); }
+.nav-menu-desc { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
 .nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
 .nav-menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
 
@@ -701,6 +701,10 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
   padding: 0.75rem 1.2rem; min-height: 46px; display: flex; align-items: center; gap: 0.6rem;
   color: var(--ink-soft); font-size: 1.05rem; border-bottom: 1px dashed var(--line);
 }
+.nav-sheet-subs a:has(.nav-sheet-desc) { flex-wrap: wrap; row-gap: 0.15rem; }
+/* وصف القسم بسطر واحد تحت اسمه في قائمة الجوال */
+.nav-sheet-desc { flex-basis: 100%; font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
+@media (max-width: 380px) { .nav-sheet-desc { font-size: 0.76rem; } }
 .nav-sheet-subs a::before { content: "✦"; color: var(--gold, var(--accent)); font-size: 0.7em; }
 .nav-sheet-subs a[aria-current="page"] { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
@@ -726,6 +730,13 @@ html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out
 .shelf-subs { display: flex; gap: 0.5rem; flex-wrap: wrap; flex-basis: 100%; }
 .shelf-subs a { font-size: 0.92rem; color: var(--muted); padding: 0.15rem 0.75rem; border: 1px solid var(--line); border-radius: 999px; }
 .shelf-subs a:hover { color: var(--accent); border-color: var(--accent); }
+/* أقسام الكتب في الرئيسية: الاسم ووصفه كما في القائمة المنسدلة */
+.shelf-subs-desc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+@media (max-width: 720px) { .shelf-subs-desc { grid-template-columns: 1fr; } }
+.shelf-subs-desc a { display: grid; gap: 0.1rem; padding: 0.55rem 0.9rem; border-radius: var(--radius-sm); text-align: start; }
+.shelf-subs-desc .n { font-size: 1.05rem; color: var(--ink); }
+.shelf-subs-desc .d { font-size: 0.82rem; color: var(--muted); }
+.shelf-subs-desc a:hover .n { color: var(--accent); }
 
 /* الواجهة: زخرفة خفيفة خلف العنوان */
 .hero { position: relative; isolation: isolate; padding: 4rem 0 2rem; }
@@ -1853,3 +1864,34 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 :is(.rail, .subshelf-grid4) .art-card .meta { font-size: 0.82rem; }
 /* «ترتيب حسب» في الرئيسية: طرفه الأيسر على محاذاة آخر بطاقة في الشريط تحته (حاشية السهمين + حاشية الشريط) */
 @media (min-width: 761px) { .shelf-block .sort-bar-inline { margin-inline-end: calc(3.2rem + 10px); } }
+
+/* شعار الرئيسية: خريطة العالم باهتة خلفه عند التأشير (اختيار أبو سعود 12 ديسمبر) */
+.hero-logo-fx { position: relative; width: 56px; margin: 0 auto 0.6rem; }
+.hero-logo-fx .logo-mark { position: relative; z-index: 1; margin: 0; }
+.hero-logo-fx-layer {
+  position: absolute; left: 50%; top: 28px; width: 420px; height: 210px; z-index: 0; pointer-events: none;
+  color: var(--accent); opacity: 0; transform: translate(-50%, -50%) scale(0.85);
+  transition: opacity 0.6s var(--ease), transform 0.8s var(--ease);
+  -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+          mask-image: radial-gradient(closest-side, #000 45%, transparent 100%);
+}
+.hero-logo-fx-map {
+  width: 100%; height: 100%; background: currentColor;
+  -webkit-mask: url(/maps/world-land.svg) no-repeat; mask: url(/maps/world-land.svg) no-repeat;
+  /* الخريطة بعرض ٣٦٠ وحدة؛ الجزيرة العربية (خط الطول ٤٥) في الوسط */
+  -webkit-mask-size: 1260px 630px; mask-size: 1260px 630px;
+  -webkit-mask-position: -578px -126px; mask-position: -578px -126px;
+}
+.hero-logo-fx:hover .hero-logo-fx-layer, .hero-logo-fx.is-on .hero-logo-fx-layer { opacity: 0.2; transform: translate(-50%, -50%) scale(1); }
+.hero-logo-fx:hover .logo-mark, .hero-logo-fx.is-on .logo-mark { transform: rotate(45deg); }
+
+/* شعار الترويسة: أشعّة ذهبية خلفه عند التأشير */
+.brand-logo { position: relative; display: inline-flex; }
+.brand-logo .logo-mark { position: relative; z-index: 1; }
+.logo-rays {
+  position: absolute; left: 50%; top: 50%; width: 110px; height: 110px; z-index: 0; pointer-events: none;
+  opacity: 0; transform: translate(-50%, -50%) scale(0.6) rotate(-20deg);
+  transition: opacity 0.5s var(--ease), transform 0.8s var(--ease);
+}
+.brand:hover .logo-rays, .brand:focus-visible .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
+@media (prefers-reduced-motion: reduce) { .hero-logo-fx-layer, .logo-rays { transition: none; } }

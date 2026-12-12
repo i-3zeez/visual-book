@@ -70,6 +70,9 @@
 .sc-steps { margin: 0.6rem 0; padding-inline-start: 1.4rem; }
 .sc-steps li { margin: 0.25rem 0; }
 .sc-answer strong, .sc-problem strong { color: var(--accent); }
+.sc-uses { max-width: 44rem; margin: 0; padding-inline-start: 1.4rem; font-size: 1.08rem; line-height: 2; color: var(--ink-soft); }
+.sc-uses li { margin: 0.2rem 0; }
+.sc-uses li::marker { color: var(--gold, var(--accent)); }
 .sc-sources { padding-inline-start: 1.2rem; line-height: 2; color: var(--ink-soft); }
 .sc-note { color: var(--muted); font-size: 0.95rem; }
 .sc-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.5rem 0 3rem; }
@@ -130,3 +133,4 @@
 .sc-section-filter svg { width: 1.1rem; height: 1.1rem; color: var(--gold, var(--muted)); flex: none; }
 .sc-section-filter input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; color: var(--ink); outline: none; }
 .sc-section-count { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
+.sc-branch-tagline { font-size: 1.15rem; color: var(--accent); margin-bottom: 0.4rem; }

@@ -45,6 +45,7 @@ export default async function BranchPage({ params }: Props) {
         </nav>
         <section className="pp-intro">
           <h1>{b.name}</h1>
+          <p className="sc-branch-tagline">{b.tagline}</p>
           <p>{linkPeople(b.intro, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>

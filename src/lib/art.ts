@@ -1,4 +1,5 @@
 import "server-only";
+import { artEaseRank } from "./suggested-order";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
@@ -60,12 +61,12 @@ export const getArtwork = cache(async (slug: string): Promise<Artwork | null> =>
   }
 });
 
-/** كل اللوحات مرتبة زمنياً من الأقدم إلى الأحدث */
+/** كل اللوحات بالترتيب المقترَح: الأشهر أوّلاً (suggested-order.ts) ثم من الأقدم */
 export const getAllArtworks = cache(async (): Promise<Artwork[]> => {
   const all = await Promise.all((await getArtSlugs()).map(getArtwork));
   return all
     .filter((a): a is Artwork => !!a)
-    .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || a.year - b.year);
+    .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || artEaseRank(a.slug) - artEaseRank(b.slug) || a.year - b.year);
 });
 
 /** رابط صورة من ويكيميديا كومنز بالعرض المطلوب (بدون عرض = الملف الأصلي) */

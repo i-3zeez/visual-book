@@ -1,4 +1,5 @@
 import "server-only";
+import { bookEaseRank } from "./suggested-order";
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
@@ -106,7 +107,7 @@ export async function getAllBooks(): Promise<BookSummary[]> {
   return books
     .filter((b): b is Book => !!b)
     .filter((b) => b.status !== "hidden")
-    .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || a.slug.localeCompare(b.slug))
+    .sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || bookEaseRank(a.slug) - bookEaseRank(b.slug) || a.slug.localeCompare(b.slug, "en", { numeric: true }))
     .map((b) => ({
       slug: b.slug,
       title: b.title,

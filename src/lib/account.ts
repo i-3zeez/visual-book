@@ -45,7 +45,12 @@ export async function saveProfile(p: Profile) {
     ...(p.hide_birthdate !== undefined ? { hide_birthdate: !!p.hide_birthdate } : {}),
     ...(p.title_id ? { title_id: p.title_id, title_plain: !!p.title_plain } : {}),
   };
-  const { error } = await sb.from("profiles").upsert(row);
+  let { error } = await sb.from("profiles").upsert(row);
+  // قبل إضافة عمودَي اللقب في القاعدة: يُحفظ الباقي بدونهما
+  if (error && /title_/.test(error.message)) {
+    const { title_id: _t, title_plain: _p, ...rest } = row as typeof row & { title_id?: string; title_plain?: boolean }; // eslint-disable-line @typescript-eslint/no-unused-vars
+    ({ error } = await sb.from("profiles").upsert(rest));
+  }
   if (error) throw error;
   saveMe({ name: row.display_name, avatar: row.avatar_url, title: p.title_id, plain: p.title_plain });
   return { ...p, ...row } as Profile;

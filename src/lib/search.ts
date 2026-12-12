@@ -113,6 +113,51 @@ export function prepare(entries: SearchEntry[]): PreparedEntry[] {
   });
 }
 
+/** مسافة التحرير بين كلمتين (إدراج/حذف/استبدال)، تتوقّف مبكراً إذا تجاوزت الحدّ */
+function editDistance(a: string, b: string, max: number): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      rowMin = Math.min(rowMin, cur[j]);
+    }
+    if (rowMin > max) return max + 1;
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/** الأخطاء المسموحة في كلمة بطولها: لا شيء لأقل من ٤ أحرف، حرف لـ٤–٦، حرفان لما فوقها */
+const allowed = (len: number) => (len < 4 ? 0 : len < 7 ? 1 : 2);
+
+/**
+ * مطابقة قريبة (طلب أبو سعود 12 ديسمبر 2026): هل في النص كلمة تشبه الجزء المكتوب ولو بخطأ إملائي يسير؟
+ * تُقارن بأول الكلمة بطول المكتوب (فالكلمة قيد الكتابة تطابق) وبعد حذف «ال» وحروف العطف والجر.
+ */
+export function fuzzyHas(text: string, token: string): boolean {
+  const k = allowed(token.length);
+  if (!k) return false;
+  for (const word of text.split(" ")) {
+    // الكلمة كما هي، وبلا «ال» وحروف العطف والجر في أولها
+    for (const w of new Set([word, word.replace(/^(و|ف|ب|ل|ك)?(ال|لل)/, ""), word.replace(/^(و|ف)/, "")])) {
+      if (w.length < token.length - k) continue;
+      // أول الكلمة بأطوال قريبة من طول المكتوب (حرف زائد أو ناقص)
+      for (let len = token.length - k; len <= token.length + k; len++) {
+        if (len > 0 && len <= w.length && editDistance(w.slice(0, len), token, k) <= k) return true;
+      }
+    }
+  }
+  return false;
+}
+
+/** يطابق المكتوب حرفياً أو بقرب: كل كلمة من الاستعلام موجودة أو قريبة من كلمة في النص */
+export function matchesQuery(hay: string, tokens: string[]): boolean {
+  return tokens.every((t) => hay.includes(t) || fuzzyHas(hay, t));
+}
+
 export interface SearchHit {
   entry: SearchEntry;
   /** مدى الجزء المطابق في العنوان الأصلي [من، إلى) إن وُجد */
@@ -160,6 +205,9 @@ function scoreEntry(p: PreparedEntry, q: string, tokens: string[]): SearchHit | 
       const inRest = wordStart(p.rest, tok);
       if (inRest !== -1) { score += 40; continue; }
       if (p.rest.includes(tok)) { score += 15; continue; }
+      // نتائج شبيهة: خطأ إملائي يسير، أقل ترتيباً من المطابقة الحرفية
+      if (fuzzyHas(t, tok)) { score += 30; continue; }
+      if (fuzzyHas(p.rest, tok)) { score += 8; continue; }
       return null;
     }
     // نُبرز أول كلمة وُجدت في العنوان

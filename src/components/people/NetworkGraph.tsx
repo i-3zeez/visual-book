@@ -1,5 +1,7 @@
 "use client";
 
+import { matchesQuery, normalize } from "@/lib/search";
+
 import { Flag } from "@/components/Flag";
 import "@/app/people.css";
 import Link from "next/link";
@@ -50,6 +52,15 @@ export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: 
   const byId = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
   const outById = useMemo(() => new Map(outside.map((n) => [n.id, n])), [outside]);
   const byName = useMemo(() => new Map(nodes.map((n) => [n.name, n.id])), [nodes]);
+  const normNames = useMemo(() => nodes.map((n) => ({ n, t: normalize(`${n.name} ${n.roles.join(" ")}`) })), [nodes]);
+  const suggestions = useMemo(() => {
+    const nq = normalize(query);
+    if (!nq) return [];
+    const tokens = nq.split(" ").filter(Boolean);
+    const exact = normNames.filter((x) => tokens.every((t) => x.t.includes(t)));
+    const near = normNames.filter((x) => !exact.includes(x) && matchesQuery(x.t, tokens));
+    return [...exact, ...near].slice(0, 8).map((x) => x.n);
+  }, [query, normNames]);
 
   // عرض اللوحة الفعلي: يحدّد حجم الأسماء والدوائر على الشاشة
   useEffect(() => {
@@ -180,11 +191,19 @@ export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: 
       </div>
       <div className="nw-tools">
         <input
-          className="nw-search" type="search" list="nw-names" placeholder="ابحث عن علَم في الشبكة…" aria-label="ابحث عن علَم في الشبكة"
+          className="nw-search" type="search" placeholder="ابحث عن علَم في الشبكة…" aria-label="ابحث عن علَم في الشبكة"
           value={query}
           onChange={(e) => { setQuery(e.target.value); const id = byName.get(e.target.value.trim()); if (id) { select(id); setQuery(""); } }}
+          onKeyDown={(e) => { if (e.key === "Enter" && suggestions[0]) { select(suggestions[0].id); setQuery(""); } if (e.key === "Escape") setQuery(""); }}
         />
-        <datalist id="nw-names">{nodes.map((n) => <option key={n.id} value={n.name} />)}</datalist>
+        {/* اقتراحات تتقلّص مع كل حرف، ومعها الأسماء القريبة إملائياً */}
+        {!!suggestions.length && (
+          <ul className="nw-suggest" role="listbox" aria-label="أعلام مطابقة">
+            {suggestions.map((n) => (
+              <li key={n.id}><button type="button" onClick={() => { select(n.id); setQuery(""); }}>{n.name}</button></li>
+            ))}
+          </ul>
+        )}
       </div>
       <div className="nw-stage" data-focus={focus ? "" : undefined}>
         <div className="nw-canvas">

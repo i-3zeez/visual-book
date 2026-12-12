@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagazineCover } from "@/components/MagazineCover";
-import { articleHref, getIssue, getIssueArticles, getIssues, magImageUrl, readingMinutes } from "@/lib/magazine";
-import { arabicNumber, formatDuration } from "@/lib/text";
+import { articleHref, getIssue, getIssueArticles, getIssues, magImageUrl } from "@/lib/magazine";
+import { arabicNumber } from "@/lib/text";
 
 type Props = { params: Promise<{ issue: string }> };
 
@@ -64,7 +64,6 @@ export default async function IssuePage({ params }: Props) {
                     <span className="mag-section">{a.section}</span>
                     <span className="mag-toc-title">{a.title}</span>
                     <span className="mag-toc-dek">{a.dek}</span>
-                    <span className="mag-toc-meta">{formatDuration(readingMinutes(a) * 60)} قراءة</span>
                   </span>
                 </Link>
               </li>

@@ -4,7 +4,7 @@ import "@/app/search.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { KIND_LABELS, normalize, normalizeWithMap, search, type PreparedEntry, type SearchHit } from "@/lib/search";
+import { KIND_LABELS, matchesQuery, normalize, normalizeWithMap, search, type PreparedEntry, type SearchHit } from "@/lib/search";
 import { loadSearchIndex } from "@/lib/search-load";
 import { Flag } from "./Flag";
 import { Highlight } from "./SiteSearch";
@@ -14,10 +14,10 @@ import { CloseIcon, SearchIcon } from "./Icons";
 /** البطاقات التي تُصفّى في أي قسم: كتب، لوحات، أعلام، مدارس، مشاركات الزوّار، مقالات المجلة */
 const ITEMS = [
   ".book-card", ".art-card", ".pp-card", ".pp-school", ".vs-note-card", ".upcoming-card",
-  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item", ".sc-card",
+  ".mag-toc > li", ".mag-mini-toc > li", ".mag-archive-item", ".sc-card", ".mg-term",
 ].join(", ");
 /** الحاويات التي تختفي إن لم يبقَ فيها شيء مطابق */
-const GROUPS = [".shelf-block", ".pp-hall", ".subshelf-panel", ".section", ".mag-latest", ".mood", ".sc-kind"].join(", ");
+const GROUPS = [".shelf-block", ".pp-hall", ".subshelf-panel", ".section", ".mag-latest", ".mood", ".sc-kind", ".mg-group"].join(", ");
 /** عنوان البطاقة لإكمال الكلمة داخل الحقل */
 const TITLE = "h3, .pp-card-name, .pp-school strong, .mag-toc-title, .mag-mini-title, .upcoming-name, .vs-note-card h3, .sc-card-title";
 
@@ -73,7 +73,7 @@ export function LiveFilter({ placeholder = "ابحث في هذا القسم…",
       for (const el of items) {
         if (!el.dataset.filterText) el.dataset.filterText = normalize(el.textContent ?? "");
         const hay = el.dataset.filterText;
-        const ok = !tokens.length || tokens.every((t) => hay.includes(t));
+        const ok = !tokens.length || matchesQuery(hay, tokens);
         if (ok !== !el.hasAttribute("data-filtered-out")) el.toggleAttribute("data-filtered-out", !ok);
         if (ok) {
           shown++;

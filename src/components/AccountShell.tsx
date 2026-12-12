@@ -47,12 +47,13 @@ export function AccountShell({ page, profile, sections, avatar, after }: {
       <div className="acs-body">
         <nav className="acs-nav" aria-label="الأقسام">
           {sections.map((s) => (
-            <a
-              key={s.id} href={`#${s.id}`} aria-current={layout === "tabs" && tab === s.id ? "true" : undefined}
-              onClick={(e) => { if (layout === "tabs") { e.preventDefault(); setTab(s.id); history.replaceState(null, "", `#${s.id}`); } }}
+            // زرّ لا رابط: روابط المرساة (#) يلتقطها ScrollMemory فيمرّر بدل أن يبدّل التبويب
+            <button
+              type="button" key={s.id} aria-current={tab === s.id ? "true" : undefined}
+              onClick={() => { setTab(s.id); history.replaceState(history.state, "", `#${s.id}`); }}
             >
               {s.title}{s.count != null && <small>{s.count.toLocaleString("ar-SA")}</small>}
-            </a>
+            </button>
           ))}
         </nav>
         <div className="acs-main">

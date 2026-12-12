@@ -31,7 +31,7 @@ export const nameColor = (id?: string | null, plain?: boolean | null) => `mt-nam
 export function TitlePicker({ id, plain, onChange }: { id?: string | null; plain?: boolean | null; onChange: (id: TitleId, plain: boolean) => void }) {
   const cur = isTitleId(id) ? id : DEFAULT_TITLE;
   return (
-    <div className="tp" role="radiogroup" aria-label="شارتك">
+    <div className="tp" role="radiogroup" aria-label="شارَتك">
       {TITLES.map((t) => (
         <div key={t.id} className="tp-row" data-on={cur === t.id || undefined}>
           <button type="button" className="tp-label-btn" aria-label={`اختر شارة ${t.label}`} onClick={() => onChange(t.id, false)}>

@@ -469,3 +469,15 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .nw > .pp-chips .pp-chip[aria-pressed="true"] .nw-dot { box-shadow: 0 0 0 2px #fffaf0; }
 .pp-toc.pp-toc-static { position: static; }
 .pp-crumbs + .pp-intro { padding-top: 0.3rem; }
+
+/* مشغّل داخل السطر بجوار ذكر مقطوعة في النصوص الوصفية (المجلّة وسير الموسيقيين) */
+.pp-player.pp-player-inline { display: inline-flex; flex-wrap: nowrap; flex-basis: auto; gap: 0.35rem; margin: 0 0.3rem; padding: 0.1rem 0.45rem 0.1rem 0.25rem; vertical-align: middle; border-radius: 999px; background: color-mix(in srgb, var(--accent) 7%, transparent); line-height: 1; }
+.pp-player-inline .pp-player-btn { width: 1.7rem; height: 1.7rem; }
+.pp-player-inline .pp-player-btn svg { width: 0.8rem; height: 0.8rem; }
+.pp-player-inline .pp-player-seek { flex: none; width: 4.5rem; }
+.pp-player-inline .pp-player-volume { width: 3rem; }
+.pp-player-inline .pp-player-mute svg { width: 1rem; height: 1rem; }
+.pp-player-src { font-size: 0.75rem; color: var(--muted); text-decoration: none; }
+.pp-player-inline:not([data-open]) { padding: 0; background: none; }
+.pp-player-inline:not([data-open]) > :not(.pp-player-btn):not(audio) { display: none; }
+@media (max-width: 480px) { .pp-player-inline .pp-player-volume { width: 2.6rem; } .pp-player-inline .pp-player-seek { width: 3.4rem; } .pp-player-inline .pp-player-mute { width: 1.5rem; height: 1.5rem; } }

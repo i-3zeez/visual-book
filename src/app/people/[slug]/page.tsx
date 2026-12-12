@@ -25,6 +25,8 @@ import { workType } from "@/lib/work-type";
 import { getBranch, getScienceForPerson, scienceHref } from "@/lib/sciences";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople, type LinkCtx } from "@/components/PeopleText";
+import { withPlays } from "@/components/WorkMentions";
+import { personPlays, type WorkPlay } from "@/lib/work-plays";
 import "../../people.css";
 import "../../sciences/sciences.css";
 
@@ -57,9 +59,12 @@ const sameTitle = (a: string, b: string) => {
 };
 
 /** فقرات السيرة: أسماء الأعلام فيها روابط إلى صفحاتهم، أول ذكر فقط في كل قسم */
-const Paras = ({ items, L }: { items?: string[]; L: Omit<LinkCtx, "seen"> }) => {
+const Paras = ({ items, L, plays }: { items?: string[]; L: Omit<LinkCtx, "seen">; plays?: { list: WorkPlay[]; seen: Set<string> } }) => {
   const seen = new Set<string>();
-  return <div className="prose">{items?.map((t, i) => <p key={i}>{linkPeople(t, { ...L, seen })}</p>)}</div>;
+  return <div className="prose">{items?.map((t, i) => {
+    const nodes = linkPeople(t, { ...L, seen });
+    return <p key={i}>{plays ? withPlays(nodes, plays.list, plays.seen) : nodes}</p>;
+  })}</div>;
 };
 
 function Place({ d, D }: { d?: Person["born"]; D: (v: string | number) => string }) {
@@ -133,6 +138,8 @@ export default async function PersonPage({ params }: Props) {
 
   const G = g(p);
   const L = { linker: await getPersonLinker(), self: p.slug };
+  /** مقطوعات العلَم المسموعة: مشغّل صغير بعد أول ذكر لكل منها في السيرة */
+  const plays = { list: personPlays(p), seen: new Set<string>() };
   const T = (t: string) => linkPeople(t, L);
   const science = await getScienceForPerson(slug);
   const toc = [
@@ -190,8 +197,8 @@ export default async function PersonPage({ params }: Props) {
         </nav>
 
         <div className="pp-body">
-          <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} L={L} /></section>
-          <section id="life" className="section"><h2>{G("قصة حياته", "قصة حياتها")}</h2><Paras items={p.bio.life} L={L} /></section>
+          <section id="early" className="section"><h2>المولد والنشأة</h2><Paras items={p.bio.early} L={L} plays={plays} /></section>
+          <section id="life" className="section"><h2>{G("قصة حياته", "قصة حياتها")}</h2><Paras items={p.bio.life} L={L} plays={plays} /></section>
 
           <section id="works" className="section">
             <h2>{G("قائمة أعماله", "قائمة أعمالها")}</h2>
@@ -292,7 +299,7 @@ export default async function PersonPage({ params }: Props) {
             </section>
           )}
 
-          {!!p.bio.death?.length && <section id="death" className="section"><h2>{G("وفاته", "وفاتها")}</h2><Paras items={p.bio.death} L={L} /></section>}
+          {!!p.bio.death?.length && <section id="death" className="section"><h2>{G("وفاته", "وفاتها")}</h2><Paras items={p.bio.death} L={L} plays={plays} /></section>}
 
           <section id="distinction" className="section">
             <h2>{G("ما تميّز به", "ما تميّزت به")}</h2>

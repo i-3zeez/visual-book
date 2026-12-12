@@ -89,7 +89,37 @@
     {
       "title": "كونشرتو التشيلو",
       "year": 1919,
-      "kind": "كونشرتو"
+      "kind": "كونشرتو",
+      "audio": {
+        "commons": "Edward Elgar - cello concerto in e minor, op. 85 - iv. allegro.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ترخيص حرّ",
+        "part": "الحركة الرابعة"
+      }
+    },
+    {
+      "title": "سيرينادة للوتريات",
+      "titleOriginal": "Serenade for Strings",
+      "year": 1892,
+      "kind": "للأوركسترا الوترية",
+      "note": "المصنّف 20",
+      "audio": {
+        "commons": "Serenade for Strings -mvt-1- Elgar.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "ملكية عامة"
+      }
+    },
+    {
+      "title": "تحية الحب",
+      "titleOriginal": "Salut d'amour",
+      "year": 1888,
+      "kind": "مقطوعة للكمان والبيانو",
+      "note": "أهداها إلى خطيبته كارولين أليس",
+      "audio": {
+        "commons": "Edward Elgar - Salut d'amour, Op. 12 - Emanuel Salvador and Pau Casan (2011).ogg",
+        "performer": "إيمانويل سلفادور (كمان) وباو كاسان (بيانو)",
+        "license": "CC BY 3.0"
+      }
     }
   ],
   "journeys": [

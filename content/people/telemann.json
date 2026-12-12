@@ -35,7 +35,10 @@
     }
   },
   "summary": "أغزر مؤلّفي التاريخ، كتب آلاف الأعمال، وكان أشهر موسيقيي ألمانيا في عصره.",
-  "portrait": {"commons": "Telemann.jpg", "alt": "تيليمان"},
+  "portrait": {
+    "commons": "Telemann.jpg",
+    "alt": "تيليمان"
+  },
   "bio": {
     "early": [
       "وُلد في ماغدبورغ لأب قسّ، وعلّم نفسه الموسيقى صغيراً رغم معارضة أمه، ودرس القانون في لايبزيغ."
@@ -67,6 +70,31 @@
     {
       "title": "الكانتاتات السنوية",
       "kind": "موسيقى دينية"
+    },
+    {
+      "title": "كونشرتو الفيولا في صول الكبير",
+      "titleOriginal": "Bratschenkonzert G-Dur",
+      "date": "نحو 1720",
+      "kind": "كونشرتو",
+      "note": "أقدم كونشرتو معروف للفيولا",
+      "audio": {
+        "commons": "Telemann - Viola Concerto Gmaj - 2. Allegro.ogg",
+        "performer": "أوركسترا أدفنت للحجرة",
+        "license": "CC BY-SA 2.0",
+        "part": "الحركة الثانية"
+      }
+    },
+    {
+      "title": "السوناتات المنهجية",
+      "titleOriginal": "Sonates méthodiques",
+      "year": 1728,
+      "kind": "سوناتات للفلوت أو الكمان",
+      "audio": {
+        "commons": "Telemann - Methodical Sonatas - 1. Gmin.ogg",
+        "performer": "فيليكس سكوورونيك (فلوت)",
+        "license": "CC BY-SA 2.0",
+        "part": "السوناتا الأولى"
+      }
     }
   ],
   "journeys": [

@@ -65,17 +65,40 @@
       "title": "ألحان غجرية",
       "titleOriginal": "Zigeunerweisen",
       "year": 1878,
-      "kind": "كمان وأوركسترا"
+      "kind": "كمان وأوركسترا",
+      "audio": {
+        "commons": "Zigeunerweisen Féret.mp3",
+        "performer": "جان كلود فيريه (كمان)",
+        "license": "CC BY-SA 4.0"
+      }
     },
     {
       "title": "الرقصات الإسبانية",
       "year": 1878,
-      "kind": "كمان وبيانو"
+      "kind": "كمان وبيانو",
+      "audio": {
+        "commons": "Zapateado (1910).ogg",
+        "performer": "يان يوبيليك (كمان، 1910)",
+        "license": "ملكية عامة",
+        "part": "«ثاباتيادو»"
+      }
     },
     {
       "title": "فانتازيا كارمن",
       "year": 1883,
       "kind": "كمان وأوركسترا"
+    },
+    {
+      "title": "نافارا",
+      "titleOriginal": "Navarra",
+      "year": 1889,
+      "kind": "لكمانين والأوركسترا",
+      "note": "المصنّف 33",
+      "audio": {
+        "commons": "Sarasate - Navarra Op. 33.ogg",
+        "performer": "تسجيل حرّ",
+        "license": "CC BY-SA 2.0"
+      }
     }
   ],
   "journeys": [

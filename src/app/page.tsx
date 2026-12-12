@@ -12,6 +12,8 @@ import { LogoMark } from "@/components/Logo";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { Rail, RailMore } from "@/components/Rail";
+import { WeekPick } from "@/components/WeekPick";
+import { bookOfWeek, weekIndex } from "@/lib/book-of-week";
 import { arabicNumber } from "@/lib/text";
 import "@/app/on-this-day.css";
 import { getIssues, issueHref } from "@/lib/magazine";
@@ -28,7 +30,11 @@ export default async function LibraryPage() {
   const books = await getAllBooks();
   const artworks = await getAllArtworks();
   const hasWorks = (id: string) => books.some((b) => b.shelf === id) || (id === "art" && artworks.length > 0);
-  const featured = books[0];
+  // كتاب هذا الأسبوع والأسابيع الثمانية التالية (يختار المتصفح منها بلا إعادة بناء)
+  const bySlug = new Map(books.map((b) => [b.slug, b]));
+  const thisWeek = weekIndex();
+  const weekly = Array.from({ length: 9 }, (_, k) => ({ week: thisWeek + k, book: bySlug.get(bookOfWeek(thisWeek + k)) }))
+    .filter((w): w is { week: number; book: NonNullable<typeof w.book> } => !!w.book);
   const issue = (await getIssues())[0];
   const moodPools = await getMoodPools();
   return (
@@ -51,19 +57,24 @@ export default async function LibraryPage() {
 
         <MoodPicker pools={moodPools} />
 
-        {featured && (
-          <section className="featured" aria-label="كتاب مختار">
-            <Link href={`/books/${featured.slug}`} aria-label={featured.title}>
-              <BookCover book={featured} eager />
-            </Link>
-            <div>
-              <div className="eyebrow">مختارات المكتبة</div>
-              <h2><Link href={`/books/${featured.slug}`}>{featured.title}</Link></h2>
-              <div className="meta">{featured.author}{featured.subtitle ? ` · ${featured.subtitle}` : ""}</div>
-              <p>{featured.description}</p>
-              <ReadActions slug={featured.slug} pageIds={featured.pageIds} />
-            </div>
-          </section>
+        {weekly.length > 0 && (
+          <WeekPick items={weekly.map(({ week, book: featured }) => ({
+            week,
+            node: (
+              <section className="featured" aria-label="كتاب الأسبوع">
+                <Link href={`/books/${featured.slug}`} aria-label={featured.title}>
+                  <BookCover book={featured} eager />
+                </Link>
+                <div>
+                  <div className="eyebrow">كتاب الأسبوع</div>
+                  <h2><Link href={`/books/${featured.slug}`}>{featured.title}</Link></h2>
+                  <div className="meta">{featured.author}{featured.subtitle ? ` · ${featured.subtitle}` : ""}</div>
+                  <p>{featured.description}</p>
+                  <ReadActions slug={featured.slug} pageIds={featured.pageIds} />
+                </div>
+              </section>
+            ),
+          }))} />
         )}
 
         {issue && (

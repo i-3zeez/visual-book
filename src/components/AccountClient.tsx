@@ -462,35 +462,42 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
         <form className="acs-form" onSubmit={onSave} noValidate>
           <input ref={fileRef} type="file" accept="image/jpeg,image/png,image/webp" hidden onChange={onAvatar} />
           <div className="acs-meta">
-            {profile.joined_at && <span>انضممت إلى مَرقوم في {fmtDate(profile.joined_at)}</span>}
-            <button type="button" className="acc-link" onClick={() => fileRef.current?.click()} disabled={avatarBusy}>{avatarBusy ? "تُرفع الصورة…" : "غيّر الصورة"}</button>
+            {profile.joined_at && <span>انضممت إلى مَرقوم في {fmtWhen(profile.joined_at)}</span>}
+            {avatarBusy && <span>تُرفع الصورة…</span>}
             {draft.avatar_url && <button type="button" className="acc-link" onClick={removeAvatar} disabled={avatarBusy}>أزِل الصورة</button>}
           </div>
           <div className="acs-grid">
-            <label className="acs-field">
-              <span>اسم العرض</span>
-              <input maxLength={PROFILE_LIMITS.name} value={draft.display_name} autoComplete="nickname"
+            <div className="acs-field">
+              <div className="acs-label-row">
+                <label htmlFor="acs-name">اسم العرض</label>
+                {/* أيّ تعديل على الاسم (ولو مسافة) يُظهر «حفظ التغييرات» مقابل العنوان */}
+                {draft.display_name !== profile.display_name && (
+                  <button className="acs-save-mini" type="submit" disabled={saving === "saving"}>
+                    {saving === "saving" ? "يُحفظ…" : "حفظ التغييرات"}
+                  </button>
+                )}
+              </div>
+              <input id="acs-name" maxLength={PROFILE_LIMITS.name} value={draft.display_name} autoComplete="nickname"
                 onChange={(e) => setDraft({ ...draft, display_name: e.target.value })} />
               <small className="acs-hint">هذا الاسم هو الذي سيظهر أسفل مشاركاتك في مَرقوم</small>
-            </label>
+            </div>
             <div className="acs-field">
               <span>تاريخ الميلاد <i>اختياري</i></span>
               <BirthPicker label="تاريخ الميلاد" value={draft.birthdate ?? null} onChange={(v) => setDraft({ ...draft, birthdate: v })} />
               <label className="acc-check acs-check">
-                <input type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
+                <input className="acs-tick-input" type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
+                <svg className="acs-tick" viewBox="0 0 20 20" aria-hidden><rect x="1" y="1" width="18" height="18" rx="5" /><path d="M5.5 10.5l3 3 6-7" pathLength="1" /></svg>
                 <span>أخفِ تاريخ ميلادي عن العرض</span>
               </label>
             </div>
             <div className="acs-field acs-wide">
-              <span>شارتك</span>
+              <span>شارَتك</span>
               <TitlePicker id={draft.title_id} plain={draft.title_plain} onChange={(id, plain) => setDraft({ ...draft, title_id: id, title_plain: plain })} />
             </div>
           </div>
-          <p className="acs-hint">
-            {draft.hide_birthdate || !draft.birthdate
-              ? "لن يظهر ميلادك لأحد."
-              : <>في يوم ميلادك يظهر اسمك وشارتك «{titleLabel(draft.title_id)}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</>}
-          </p>
+          {!draft.hide_birthdate && !!draft.birthdate && (
+            <p className="acs-hint">في يوم ميلادك يظهر اسمك وشارَتك «{titleLabel(draft.title_id)}» في «في مثل هذا اليوم» (اليوم والشهر فقط).</p>
+          )}
           {profileError && <p className="vs-error" role="alert">{profileError}</p>}
           <div className="acs-actions">
             <button className="btn btn-primary btn-sm" type="submit" disabled={!dirty || saving === "saving"}>

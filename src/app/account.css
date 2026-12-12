@@ -282,12 +282,13 @@ span.acc-avatar { cursor: default; }
 @media (max-width: 560px) { .acs-switch { margin-inline-start: 0; width: 100%; } .acs-switch a { flex: 1; text-align: center; } }
 
 .acs-nav { display: flex; gap: 0.25rem; }
-.acs-nav a {
+.acs-nav button {
+  font: inherit; border: 0; background: none; cursor: pointer;
   display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; padding: 0.45rem 0.75rem; border-radius: 8px;
   color: var(--ink-soft, var(--ink)); text-decoration: none; font-size: 0.9rem; white-space: nowrap; transition: background 0.2s, color 0.2s;
 }
-.acs-nav a small { font-size: 0.75rem; color: var(--muted); }
-.acs-nav a:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
+.acs-nav button small { font-size: 0.75rem; color: var(--muted); }
+.acs-nav button:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
 .acs-sec { padding-block: 1.1rem; border-bottom: 1px solid var(--line); scroll-margin-top: 5.5rem; }
 .acs-sec:last-of-type { border-bottom: 0; }
 .acs-sec > h2 { margin: 0 0 0.7rem; font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; color: var(--accent); }
@@ -310,8 +311,8 @@ span.acc-avatar { cursor: default; }
   position: sticky; top: 3.9rem; z-index: 5; background: var(--bg); overflow-x: auto; scrollbar-width: none;
   border-bottom: 1px solid var(--line); margin-bottom: 0.4rem; gap: 0;
 }
-.acs-tabs .acs-nav a { border-radius: 0; padding: 0.7rem 0.9rem; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.acs-tabs .acs-nav a[aria-current] { color: var(--accent); border-bottom-color: var(--accent); background: none; }
+.acs-tabs .acs-nav button { border-radius: 0; padding: 0.7rem 0.9rem; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.acs-tabs .acs-nav button[aria-current] { color: var(--accent); border-bottom-color: var(--accent); background: none; }
 .acs-tabs .acs-sec { border-bottom: 0; }
 .acs-tabs .acs-sec > h2 { display: none; }
 
@@ -381,3 +382,31 @@ span.acc-avatar { cursor: default; }
   .tp-row:has(.tp-label-btn:hover) { border-color: var(--line); background: color-mix(in srgb, var(--ink) 6%, transparent); }
 }
 .tp-row[data-on] { background: color-mix(in srgb, var(--accent) 10%, transparent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+
+/* ——— 12 ديسمبر: زرّ الحفظ مقابل «اسم العرض»، علامة صح متحرّكة، مربّع «بلا تلوين» ——— */
+.acs-label-row { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; min-height: 1.9rem; }
+.acs-label-row > label { font-size: 0.85rem; font-weight: 600; }
+.acs-save-mini {
+  font: inherit; font-size: 0.8rem; padding: 0.25rem 0.75rem; border-radius: 6px; cursor: pointer;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--bg);
+  animation: acs-pop 0.25s ease-out;
+}
+.acs-save-mini:disabled { opacity: 0.6; cursor: wait; }
+@keyframes acs-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+
+.acs-check { position: relative; }
+.acs-check .acs-tick-input { position: absolute; opacity: 0; width: 1.2rem; height: 1.2rem; margin: 0; cursor: pointer; }
+.acs-tick { width: 1.2rem; height: 1.2rem; flex: none; overflow: visible; }
+.acs-tick rect { fill: transparent; stroke: color-mix(in srgb, var(--ink) 40%, transparent); stroke-width: 1.4; transition: fill 0.3s ease, stroke 0.3s ease; }
+.acs-tick path { fill: none; stroke: var(--bg); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.35s ease 0.08s; }
+.acs-tick-input:checked + .acs-tick rect { fill: var(--accent); stroke: var(--accent); }
+.acs-tick-input:checked + .acs-tick path { stroke-dashoffset: 0; }
+.acs-tick-input:focus-visible + .acs-tick rect { stroke: var(--accent); stroke-width: 2.4; }
+@media (prefers-reduced-motion: reduce) { .acs-tick rect, .acs-tick path { transition: none; } }
+
+/* «بلا تلوين»: مربّع فارغ يقطعه خطّ مائل، لا مربّع أسود */
+.tp-sw-plain {
+  background:
+    linear-gradient(to top left, transparent calc(50% - 1px), #c0392b calc(50% - 1px), #c0392b calc(50% + 1px), transparent calc(50% + 1px)),
+    var(--bg);
+}

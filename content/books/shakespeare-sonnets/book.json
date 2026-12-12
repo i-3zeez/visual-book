@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slug": "shakespeare-sonnets",
+  "title": "من سوناتات شكسبير",
+  "subtitle": "ستّ سوناتات",
+  "author": "وليم شكسبير",
+  "authorDates": "1564–1616م",
+  "language": "ar",
+  "era": "لندن، 1609",
+  "year": 1609,
+  "category": "شعر غنائي",
+  "description": "«أأشبّهك بيوم من أيّام الصيف؟»: ستّ من أشهر سوناتات شكسبير في الزمن والذكرى والحبّ الثابت والشعر الخالد. بترجمة خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "نُشرت سوناتات شكسبير مجموعةً سنة 1609، وهي مئة وأربع وخمسون قصيدة، أكثرها خطاب لصديق شابّ وبعضها لامرأة سمراء غامضة.",
+    "اخترنا منها السوناتات 18 و29 و30 و55 و73 و116، وهي أشهرها في الشعر الإنجليزي."
+  ],
+  "cover": {
+    "src": "/books/shakespeare-sonnets/cover.svg",
+    "alt": "غلاف من سوناتات شكسبير",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a4a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إنجليزي",
+    "شكسبير",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "contemplation",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "Shakespeare's Sonnets، النص الإنجليزي (مشروع غوتنبرغ رقم 1041) كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Shakespeare-s-Sonnets_1041/blob/master/1041.txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ قرون (شكسبير ت 1616)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للسوناتات الست بأسطرها الأربعة عشر. ولم نحتج إلى حذف، إلّا أنّ «الأروقة الكنسية العارية» (bare ruined choirs) في السوناتة 73 صارت «أروقة عارية خربة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/shakespeare-sonnets/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1616,
+    "authorDeathNote": "23 أبريل 1616، ستراتفورد أبون آفون",
+    "firstPublicationYear": 1609,
+    "firstPublicationNote": "لندن، عند توماس ثورب، 1609",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع GITenberg على GitHub (نسخة مشروع غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون (شكسبير ت 1616)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "GITenberg: Shakespeare-s-Sonnets_1041",
+        "url": "https://github.com/GITenberg/Shakespeare-s-Sonnets_1041/blob/master/1041.txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ قرون (شكسبير ت 1616)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

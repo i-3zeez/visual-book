@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "whitman-leaves-of-grass",
+  "number": 2,
+  "chapter": "حين سمعتُ الفلكيّ العالم",
+  "text": "حين سمعتُ الفلكيّ العالم،\nحين صُفّت أمامي البراهين والأرقام في أعمدة،\nحين عُرضت عليّ الخرائط والرسوم لأجمعها وأقسمها وأقيسها،\nحين جلست أسمع الفلكيّ يحاضر في قاعة المحاضرات وسط تصفيق كثير،\nما أسرع ما صرتُ، على غير تفسير، متعباً ضجراً،\nحتى نهضت وانسللت خارجاً، وهمت وحدي\nفي هواء الليل الرطب الغامض، ومن حين إلى حين\nرفعت بصري في صمت تامّ إلى النجوم.",
+  "scene": {
+    "title": "حين سمعتُ الفلكيّ العالم",
+    "description": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "characters": [],
+    "setting": "ship",
+    "mood": "رثاء"
+  },
+  "image": {
+    "src": "/books/whitman-leaves-of-grass/images/002.svg",
+    "alt": "سفينة شراعية ترسو في مرفأ وأجراس المدينة وجموع على الشاطئ.",
+    "status": "placeholder",
+    "prompt": "A sailing ship anchored in a harbor, crowds on the shore, dusk",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

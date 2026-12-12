@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sappho-poems",
+  "number": 5,
+  "chapter": "الشذرة ٥٥: إلى امرأة لا تحبّ الشعر",
+  "text": "ستموتين وترقدين، ولن يبقى لكِ ذِكر\nولا حنينٌ إليكِ من بعد، لأنّك لم تنالي نصيباً من ورود\nبييريا، أرضِ الشعر؛ بل ستطوفين خفيّةً في دار الموتى\nبين الأطياف الباهتة، وقد طرتِ بعيداً عن الناس.",
+  "scene": {
+    "title": "إلى امرأة لا تحبّ الشعر",
+    "description": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "characters": [],
+    "setting": "moon",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/sappho-poems/images/005.svg",
+    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "status": "placeholder",
+    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

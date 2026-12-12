@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "goethe-poems",
+  "number": 5,
+  "chapter": "وجدتُها",
+  "text": "مضيت في الغابة\nهكذا وحدي،\nولم يكن في نيّتي\nأن أطلب شيئاً.\n\nفرأيت في الظلّ\nزهرةً صغيرة،\nتتلألأ كالنجوم،\nجميلةً كالعيون.\n\nفأردت أن أقطفها،\nفقالت بلطف:\n«أأُقطَف\nلأذبل؟»\n\nفاقتلعتها\nبجذورها كلّها،\nوحملتها إلى الحديقة\nعند البيت الجميل.\n\nوغرستها من جديد\nفي مكان هادئ؛\nوها هي الآن تتفرّع أبداً\nوتزهر هكذا.",
+  "scene": {
+    "title": "وجدتُها",
+    "description": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": "سكون"
+  },
+  "image": {
+    "src": "/books/goethe-poems/images/005.svg",
+    "alt": "قمم جبال وغابة صنوبر تحت سماء ليلية ساكنة.",
+    "status": "placeholder",
+    "prompt": "Quiet mountain peaks and pine forest under a still night sky, Thuringia",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

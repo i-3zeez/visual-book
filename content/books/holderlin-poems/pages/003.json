@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "holderlin-poems",
+  "number": 3,
+  "chapter": "خطوط الحياة",
+  "text": "خطوط الحياة مختلفة\nكما تختلف الدروب، وكما تختلف حدود الجبال.\nوما نحن عليه هنا، قد يتمّه هناك ربٌّ\nبالانسجام، وبالجزاء الأبديّ والسلام.",
+  "scene": {
+    "title": "خطوط الحياة",
+    "description": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "characters": [],
+    "setting": "river",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/holderlin-poems/images/003.svg",
+    "alt": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "status": "placeholder",
+    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

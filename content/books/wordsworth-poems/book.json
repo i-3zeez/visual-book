@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "slug": "wordsworth-poems",
+  "title": "من قصائد وردزورث",
+  "subtitle": "أربع قصائد من «قصائد في مجلّدين»",
+  "author": "وليم وردزورث",
+  "authorDates": "1770–1850م",
+  "language": "ar",
+  "era": "منطقة البحيرات، إنجلترا، 1802–1807",
+  "year": 1807,
+  "category": "شعر غنائي",
+  "description": "«سرحتُ وحيداً كغيمة»: أربع قصائد لإمام الرومانسية الإنجليزية في الطبيعة والذكرى، منها أزهار النرجس والحاصدة الوحيدة وجسر وستمنستر. بترجمة خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "أسّس وردزورث مع كولريدج الحركة الرومانسية في الشعر الإنجليزي، وجعل الطبيعة معلّمة الإنسان، وتأثّر به الفلاسفة، ومنهم جون ستيوارت مِل الذي قال إنّ شعره أنقذه من أزمته النفسية.",
+    "القصائد هنا كما نُشرت أوّل مرّة في ديوانه «قصائد في مجلّدين» (1807)."
+  ],
+  "cover": {
+    "src": "/books/wordsworth-poems/cover.svg",
+    "alt": "غلاف من قصائد وردزورث",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a2a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إنجليزي",
+    "وردزورث",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "wonder"
+  ],
+  "source": {
+    "name": "Poems in Two Volumes (1807)، النص الإنجليزي (مشروع غوتنبرغ رقم 8774 و8824) كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Poems-in-Two-Volumes-Volume-2_8824/blob/master/8824.txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (وردزورث ت 1850)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد الأربع بنصّ طبعة 1807 (وقصيدة النرجس فيها ثلاثة مقاطع، وأضاف وردزورث رابعاً سنة 1815). ولم نحتج إلى حذف، إلّا أنّ «المعابد» (temples) في قصيدة جسر وستمنستر صارت «المباني العالية».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/wordsworth-poems/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1850,
+    "authorDeathNote": "23 أبريل 1850، رايدل ماونت، منطقة البحيرات",
+    "firstPublicationYear": 1807,
+    "firstPublicationNote": "لندن، عند لونغمان، 1807",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع GITenberg على GitHub (نسخة مشروع غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (وردزورث ت 1850)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "GITenberg: Poems-in-Two-Volumes 8774 و8824",
+        "url": "https://github.com/GITenberg/Poems-in-Two-Volumes-Volume-2_8824/blob/master/8824.txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (وردزورث ت 1850)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

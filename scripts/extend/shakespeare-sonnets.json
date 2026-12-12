@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "صيف إنجليزي",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين أكون منبوذاً من الحظّ",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حين أستدعي إلى مجالس الفكر الصامت",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "لا الرخام ولا التماثيل المذهّبة",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذلك الفصل من العام",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "لا عائق لاقتران العقول الصادقة",
+    "kind": "garden",
+    "mood": "تأمّل",
+    "description": "حديقة إنجليزية في الصيف وبراعم ورد تهزّها الريح.",
+    "prompt": "An English summer garden with rosebuds shaken by the wind, soft golden light",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

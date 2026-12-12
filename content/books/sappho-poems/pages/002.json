@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sappho-poems",
+  "number": 2,
+  "chapter": "الشذرة ٣٤: النجوم والقمر",
+  "text": "النجومُ حول القمر الجميل\nتحجب وجوهَها المضيئة\nحين يكتمل بدراً، فيسطع أشدَّ سطوعه\nعلى الأرض.",
+  "scene": {
+    "title": "النجوم والقمر",
+    "description": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "characters": [],
+    "setting": "moon",
+    "mood": "تأمّل"
+  },
+  "image": {
+    "src": "/books/sappho-poems/images/002.svg",
+    "alt": "قمر بدر فوق بحر هادئ وجزيرة إغريقية.",
+    "status": "placeholder",
+    "prompt": "Full moon over a calm Aegean sea and a Greek island, stars fading around it",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "sappho-poems",
+  "title": "من أشعار سافو",
+  "subtitle": "شذرات مختارة",
+  "author": "سافو",
+  "authorDates": "نحو 630–570 ق.م",
+  "language": "ar",
+  "era": "جزيرة لسبوس، القرن السادس ق.م",
+  "year": -600,
+  "category": "شعر غنائي",
+  "description": "سمّاها أفلاطون «ربّة الإلهام العاشرة»، ولم يبقَ من دواوينها التسعة إلّا شذرات: القمر والنجوم، والشيخوخة، والوداع، وعرس هكتور. بترجمة خاصة بمَرقوم عن الأصل الإغريقي.",
+  "longDescription": [
+    "سافو شاعرة من جزيرة لسبوس، عدّها القدماء أعظم شعراء الغناء، وابتُكر باسمها وزن «السافيّ». وقد ضاع شعرها إلّا ما نقله النحويون شواهد، أو ما وُجد في أوراق البردي في مصر.",
+    "اخترنا من شذراتها ما يصوّر الطبيعة والزمن والفراق والذكرى."
+  ],
+  "cover": {
+    "src": "/books/sappho-poems/cover.svg",
+    "alt": "غلاف من أشعار سافو",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a3a6a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إغريقي",
+    "سافو",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "sorrow",
+    "love"
+  ],
+  "source": {
+    "name": "شذرات سافو، النص الإغريقي (ترقيم Voigt/Lobel-Page) كما في ملف sappho.fragments.tess بمستودع tesserae/tesserae على GitHub",
+    "url": "https://github.com/tesserae/tesserae/blob/master/texts/grc/sappho.fragments.tess",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للشذرات المختارة كما هي في المصدر، بثلماتها المشار إليها بين معقوفين. واخترنا ما سلم من الغزل؛ فتركنا «النشيد إلى أفروديت» (الشذرة 1) لأنّه صلاة لإلهة الحبّ، والشذرة 31 لأنّها غزل حسّيّ. وخفّفنا: في الشذرة 16 صارت أنكتوريا «صديقتي الغائبة»؛ وفي الشذرة 94 صار «الحرم» «محفلاً»، وحذفنا بيتين مبتورين عن «الفراش الليّن» و«الشوق»؛ وفي الشذرة 44 أضفنا «على عادة قومهم» عند الهتاف لأبولّو؛ وربّات الإلهام صرن «في أساطيرهم».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/sappho-poems/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 12,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -570,
+    "authorDeathNote": "نحو 570 ق.م",
+    "firstPublicationYear": 1554,
+    "firstPublicationNote": "جمع هنري إتيان شذراتها في طبعته لشعراء الغناء الإغريق، باريس 1554؛ ونُشرت شذرات البردي في القرن العشرين",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع tesserae/tesserae على GitHub (نصّ الشذرات المجرّد)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "tesserae: sappho.fragments.tess",
+        "url": "https://github.com/tesserae/tesserae/blob/master/texts/grc/sappho.fragments.tess",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ أكثر من ألفين وخمسمئة سنة، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

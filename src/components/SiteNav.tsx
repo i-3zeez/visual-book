@@ -54,7 +54,7 @@ export function SiteNav() {
   ];
   /** «الأدب»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
   const proseLinks: ExploreLink[] = [
-    { href: "/shelves/poetry", name: "الشعر", description: "الشعر العربي · شعر الحَداثة · من أشعار أعضاء مَرقوم" },
+    { href: "/shelves/poetry", name: "الشعر", description: "الشعر العربي · الشعر العالمي · شعر الحَداثة · من أشعار أعضاء مَرقوم" },
     { href: "/shelves/reflections", name: "الخواطر", description: "خواطر الأدباء · من أقلام أعضاء مَرقوم" },
   ];
   const artActive = MAIN_SECTIONS.some((m) => mainActive(m.match)) || active("art") || pathname.startsWith("/art/");

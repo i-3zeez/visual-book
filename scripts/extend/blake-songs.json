@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "forest",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "وادي الراعي",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "النمر",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المَدَرة والحصاة",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "لندن",
+    "kind": "field",
+    "mood": "بهجة",
+    "description": "وادٍ أخضر وغيمة بيضاء وناي قصب على العشب.",
+    "prompt": "A green valley with a white cloud and a reed pipe lying on the grass, early morning",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

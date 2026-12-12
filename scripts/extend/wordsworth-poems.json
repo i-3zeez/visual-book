@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بحيرة النرجس",
+    "kind": "river",
+    "mood": "بهجة",
+    "description": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الحاصدة الوحيدة",
+    "kind": "river",
+    "mood": "بهجة",
+    "description": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "يثب قلبي",
+    "kind": "river",
+    "mood": "بهجة",
+    "description": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "نُظمت على جسر وستمنستر، ٣ سبتمبر ١٨٠٣",
+    "kind": "river",
+    "mood": "بهجة",
+    "description": "أزهار نرجس صفراء على ضفّة بحيرة تحت الأشجار.",
+    "prompt": "Golden daffodils dancing beside a lake beneath trees in the English Lake District",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

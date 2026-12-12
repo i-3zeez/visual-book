@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "وادي فوكلوز",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "وحيداً مستغرقاً في الفكر",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مباركٌ اليوم",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "كانت الضفائر الذهبية",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "لا أجد سلاماً",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "يعود النسيم",
+    "kind": "river",
+    "mood": "حنين",
+    "description": "نبع صافٍ بين صخور وأشجار في وادٍ بروفانسيّ.",
+    "prompt": "A clear spring among rocks and trees in a Provencal valley, Vaucluse, soft spring light",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

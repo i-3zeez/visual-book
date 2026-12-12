@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "goethe-poems",
+  "title": "من قصائد غوته",
+  "subtitle": "خمس قصائد",
+  "author": "يوهان فولفغانغ فون غوته",
+  "authorDates": "1749–1832م",
+  "language": "ar",
+  "era": "فايمار، 1776–1813",
+  "year": 1782,
+  "category": "شعر غنائي",
+  "description": "«فوق القمم كلّها سكون»: خمس من أشهر قصائد الألمانية، منها «ملك الغاب» و«أغنية مينيون». بترجمة خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "غوته أعظم شعراء الألمانية، وقصائده القصيرة صارت أغاني لحّنها شوبرت وشومان وبيتهوفن، وكان معجباً بالشعر العربي والفارسي.",
+    "اخترنا أغنيتي الجوّال الليليّتين، وقصيدة «ملك الغاب»، و«أغنية مينيون» من روايته «سنوات تعلّم فيلهلم مايستر»، و«وجدتُها»."
+  ],
+  "cover": {
+    "src": "/books/goethe-poems/cover.svg",
+    "alt": "غلاف من قصائد غوته",
+    "overlayTitle": true
+  },
+  "accentColor": "#1a2a4a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب ألماني",
+    "غوته",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "anxiety"
+  ],
+  "source": {
+    "name": "قصائد غوته، النص الألماني كما في مستودعي gastrovec/poetry-colors وalhuber1502/RPPA على GitHub",
+    "url": "https://github.com/gastrovec/poetry-colors/blob/master/poems/johann-wolfgang-von-goethe-205/johann-wolfgang-goethe-gedichte-3670_231",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام (غوته ت 1832)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للقصائد الخمس. وخفّفنا في «ملك الغاب» قوله للطفل «إنّي أحبّك، تفتنني صورتك» فصار «إنّي أريدك عندي، وقد أعجبتني صورتك».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/goethe-poems/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1832,
+    "authorDeathNote": "22 مارس 1832، فايمار",
+    "firstPublicationYear": 1815,
+    "firstPublicationNote": "جمعها غوته في مجموعة قصائده (شتوتغارت، عند كوتا، 1815)؛ ونُشرت قبل ذلك متفرّقة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودعا gastrovec/poetry-colors وalhuber1502/RPPA على GitHub (نصوص القصائد المجرّدة)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام (غوته ت 1832)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "gastrovec/poetry-colors: Erlkönig؛ alhuber1502/RPPA: Mignons Lied",
+        "url": "https://github.com/gastrovec/poetry-colors/blob/master/poems/johann-wolfgang-von-goethe-205/johann-wolfgang-goethe-gedichte-3670_231",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام (غوته ت 1832)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

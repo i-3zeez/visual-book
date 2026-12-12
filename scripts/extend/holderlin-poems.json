@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "نهر النيكر",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "نصف العمر",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "خطوط الحياة",
+    "kind": "river",
+    "mood": "تأمّل",
+    "description": "نهر هادئ وبرج أصفر على ضفّته في توبنغن.",
+    "prompt": "A calm river with a small yellow tower on its bank in Tubingen, autumn trees",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

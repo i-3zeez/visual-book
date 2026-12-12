@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slug": "petrarch-canzoniere",
+  "title": "من «الأغاني» لبترارك",
+  "subtitle": "ستّ سوناتات",
+  "author": "فرانشيسكو بترارك",
+  "authorDates": "1304–1374م",
+  "language": "ar",
+  "era": "إيطاليا وبروفانس، 1327–1374",
+  "year": 1374,
+  "category": "شعر غنائي",
+  "description": "أبو السوناتة الأوروبية: ستّ قصائد من ديوانه في لورا التي أحبّها ولم ينلها، من أوّل الديوان إلى ما بعد موتها. بترجمة خاصة بمَرقوم عن الأصل الإيطالي.",
+  "longDescription": [
+    "ديوان «الأغاني» أو «القصائد المتناثرة» ثلاثمئة وستّ وستّون قصيدة، رتّبها بترارك بنفسه، وصار نموذج الشعر الغنائي في أوروبا ثلاثة قرون.",
+    "اخترنا منه المطلع الذي يعتذر فيه عن «ضلال الشباب»، وقصيدة الوحدة، وقصيدة البركة، ووصف لورا، وقصيدة الأضداد، وعودة الربيع بعد موتها."
+  ],
+  "cover": {
+    "src": "/books/petrarch-canzoniere/cover.svg",
+    "alt": "غلاف من «الأغاني» لبترارك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a3a",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إيطالي",
+    "بترارك",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Rerum vulgarium fragmenta (الأغاني)، النص الإيطالي كما في ملف italian.utf8 بمستودع allengarvin/typeset على GitHub",
+    "url": "https://github.com/allengarvin/typeset/blob/master/doc/petrarca/italian.utf8",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ قرون (بترارك ت 1374)، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للسوناتات 1 و35 و61 و90 و134 و310، بمقاطعها الأربعة كما في الأصل. وهي غزل عفيف لم نحتج فيه إلى حذف، إلّا أنّ قوله في السوناتة 310 «ويبتهج جوبيتر برؤية ابنته» (أي كوكبي المشتري والزهرة) صار «وتبتهج الأفلاك بما ترى».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/petrarch-canzoniere/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1374,
+    "authorDeathNote": "19 يوليو 1374، أركوا",
+    "firstPublicationYear": 1470,
+    "firstPublicationNote": "أوّل طبعة مطبوعة: البندقية، عند فندلين من شباير، 1470",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع allengarvin/typeset على GitHub (نصّ الديوان الإيطالي المجرّد)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون (بترارك ت 1374)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "allengarvin/typeset: doc/petrarca/italian.utf8",
+        "url": "https://github.com/allengarvin/typeset/blob/master/doc/petrarca/italian.utf8",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ قرون (بترارك ت 1374)، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

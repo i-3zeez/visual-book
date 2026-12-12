@@ -364,6 +364,84 @@ ${Array.from({ length: 9 }, (_, k) => `<line x1="${-120 + k * 30}" y1="${k === 0
 <line x1="-140" y1="60" x2="-140" y2="-60" stroke-width="5"/><path d="M-154,-60 L-126,-60 L-130,-90 L-150,-90 Z" fill="url(#eg)" stroke="none"/><circle cx="-140" cy="-75" r="26" fill="#f4ecd0" stroke="none" opacity=".2"/>
 ${waves(115, 3, -170, 170, 6, 40, 2)}
 <path d="M-40,150 C-30,120 -15,115 -10,90 M-20,150 C-15,125 0,115 5,90" stroke-width="0"/>` },
+
+  // ——— الشعر العالمي (12 ديسمبر 2026) ———
+  // خوذة إغريقية ذات عُرف ورمحان متقاطعان: الإلياذة
+  "iliad-1": { bg: ["#1a0c06", "#4a2412", "#a06a3a"], frame: "ring", art: `
+<path d="M-170,150 L120,-150 M170,150 L-120,-150" stroke-width="5"/><path d="M120,-150 l12,-22 l4,26 Z M-120,-150 l-12,-22 l-4,26 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-70,110 C-80,20 -70,-60 0,-75 C70,-60 80,20 70,110 L35,110 L35,40 C35,20 15,10 0,10 C-15,10 -35,20 -35,40 L-35,110 Z" fill="${INK}" stroke-width="5"/>
+<path d="M0,-75 C-10,-120 30,-170 90,-160 C60,-140 40,-110 30,-70" fill="url(#eg)" stroke="none" opacity=".9"/>
+<path d="M-6,10 L-6,110 M6,10 L6,110" stroke-width="3"/>` },
+  // سفينة بشراع على الموج: الأوديسة
+  "odyssey-1": { bg: ["#06121e", "#143a5a", "#6a8aa0"], frame: "ring", art: `
+<path d="M-130,70 L130,70 L100,115 L-100,115 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-130,70 C-150,50 -160,40 -165,20" stroke-width="4"/><path d="M130,70 C150,40 150,20 140,0" stroke-width="4"/>
+<line x1="0" y1="70" x2="0" y2="-150" stroke-width="5"/>
+<path d="M-95,-130 L95,-130 C85,-60 85,-20 95,40 L-95,40 C-85,-20 -85,-60 -95,-130 Z" fill="url(#eg)" stroke="none" opacity=".9"/>
+${waves(130, 3, -170, 170, 8, 40, 3)}${sky([[-140, -160, 8], [140, -150, 6]])}` },
+  // قيثارة تحت هلال ونجوم: سافو
+  "sappho-poems": { bg: ["#140c22", "#3a2a54", "#8a6aa0"], frame: "ring", art: `
+${crescent(0, -130, 38, -20)}${sky([[-120, -150, 8], [110, -100, 6], [-80, -90, 5], [140, -170, 5]])}
+<path d="M-80,140 C-120,60 -110,-20 -70,-60 C-60,-30 -60,0 -50,20 M80,140 C120,60 110,-20 70,-60 C60,-30 60,0 50,20" stroke-width="7"/>
+<path d="M-80,140 L80,140" stroke-width="8"/><path d="M-60,-20 L60,-20" stroke-width="6"/>
+${[-36, -18, 0, 18, 36].map((x) => `<line x1="${x}" y1="-20" x2="${x}" y2="140" stroke-width="2"/>`).join("")}` },
+  // إكليل غار حول قطرة ماء: «أفضل الأشياء الماء» (بندار)
+  "pindar-odes": { bg: ["#160e04", "#4a3412", "#b08a40"], frame: "ring", art: `
+${Array.from({ length: 11 }, (_, k) => { const a = Math.PI * (0.65 + k * 0.07); return `<ellipse cx="${(Math.cos(a) * 120).toFixed(1)}" cy="${(Math.sin(a) * -120 + 10).toFixed(1)}" rx="9" ry="22" transform="rotate(${(a * 180 / Math.PI + 90).toFixed(0)} ${(Math.cos(a) * 120).toFixed(1)} ${(Math.sin(a) * -120 + 10).toFixed(1)})" fill="url(#eg)" stroke="none"/>`; }).join("")}
+${Array.from({ length: 11 }, (_, k) => { const a = Math.PI * (0.35 - k * 0.07); return `<ellipse cx="${(Math.cos(a) * 120).toFixed(1)}" cy="${(Math.sin(a) * -120 + 10).toFixed(1)}" rx="9" ry="22" transform="rotate(${(a * 180 / Math.PI + 90).toFixed(0)} ${(Math.cos(a) * 120).toFixed(1)} ${(Math.sin(a) * -120 + 10).toFixed(1)})" fill="url(#eg)" stroke="none"/>`; }).join("")}
+<path d="M-115,140 C-60,170 60,170 115,140" stroke-width="4"/>
+${drop(0, 20, 2.6, INK)}${drop(0, 20, 1.9)}` },
+  // جناحان من ريش تحت شمس: إيكاروس (التحوّلات)
+  "metamorphoses-1": { bg: ["#0e1a10", "#2e4a2a", "#a08a4a"], frame: "ring", art: `
+<circle cx="0" cy="-120" r="42" fill="url(#eg)" stroke="none"/>${Array.from({ length: 12 }, (_, k) => { const a = (k * Math.PI) / 6; return `<line x1="${(Math.cos(a) * 54).toFixed(1)}" y1="${(-120 + Math.sin(a) * 54).toFixed(1)}" x2="${(Math.cos(a) * 72).toFixed(1)}" y2="${(-120 + Math.sin(a) * 72).toFixed(1)}" stroke-width="3"/>`; }).join("")}
+${[-1, 1].map((d) => Array.from({ length: 6 }, (_, k) => `<path d="M${d * 10},40 C${d * (40 + k * 22)},${-10 - k * 8} ${d * (70 + k * 24)},${-20 - k * 6} ${d * (90 + k * 14)},${-k * 4 + 10} C${d * (70 + k * 16)},${30 + k * 4} ${d * 40},50 ${d * 10},40 Z" fill="${INK}" stroke-width="2.5"/>`).join("")).join("")}
+${waves(140, 2, -160, 160, 6, 40, 2.5)}` },
+  // غصن غار وقلب: لورا (بترارك)
+  "petrarch-canzoniere": { bg: ["#0a160e", "#1e3a2a", "#7a9a6a"], frame: "ring", art: `
+<path d="M-120,150 C-60,60 20,-40 110,-150" stroke-width="5"/>
+${Array.from({ length: 9 }, (_, k) => { const t = k / 8, x = -120 + t * 230, y = 150 - t * 300; return `<ellipse cx="${(x - 18).toFixed(0)}" cy="${(y - 8).toFixed(0)}" rx="10" ry="26" transform="rotate(-50 ${(x - 18).toFixed(0)} ${(y - 8).toFixed(0)})" fill="url(#eg)" stroke="none"/><ellipse cx="${(x + 16).toFixed(0)}" cy="${(y + 10).toFixed(0)}" rx="10" ry="26" transform="rotate(40 ${(x + 16).toFixed(0)} ${(y + 10).toFixed(0)})" fill="url(#eg)" stroke="none"/>`; }).join("")}
+${heart(70, 70, 1.3, INK)}${heart(70, 70, 0.95)}` },
+  // ريشة قلم ووردة: سوناتات شكسبير
+  "shakespeare-sonnets": { bg: ["#120a1a", "#32204a", "#8a6a8a"], frame: "ring", art: `
+<path d="M90,-160 C20,-120 -30,-40 -70,120 L-60,124 C-20,0 40,-90 100,-150 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-70,120 L-80,160" stroke-width="4"/>
+<circle cx="60" cy="80" r="44" fill="${INK}" stroke-width="4"/>
+<path d="M60,80 m-28,0 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M60,80 m-14,0 a14,14 0 1,1 28,0 a14,14 0 1,1 -28,0" stroke-width="3"/>
+<path d="M60,124 C60,150 50,165 40,175 M58,150 C75,140 90,145 98,150" stroke-width="4"/>` },
+  // لهب متوهّج في غابة الليل وعينان: «النمر» (بليك)
+  "blake-songs": { bg: ["#140804", "#3a1a0a", "#a0501a"], frame: "ring", art: `
+<path d="M0,-170 C40,-110 80,-60 70,10 C62,70 30,100 0,110 C-30,100 -62,70 -70,10 C-80,-60 -40,-110 0,-170 Z" fill="url(#eg)" stroke="none"/>
+<path d="M0,-90 C20,-50 34,-20 30,20 C26,50 14,64 0,70 C-14,64 -26,50 -30,20 C-34,-20 -20,-50 0,-90 Z" fill="${INK}" stroke="none"/>
+<path d="M-22,10 C-14,2 -6,2 -2,10 C-6,16 -14,16 -22,10 Z M22,10 C14,2 6,2 2,10 C6,16 14,16 22,10 Z" fill="url(#eg)" stroke="none"/>
+${[-150, -112, 112, 150].map((x) => `<path d="M${x},160 L${x - 22},150 L${x - 8},150 L${x - 20},118 L${x - 6},118 L${x - 16},86 L${x},56 L${x + 16},86 L${x + 6},118 L${x + 20},118 L${x + 8},150 L${x + 22},150 Z" fill="${INK}" stroke-width="2.5"/>`).join("")}
+${sky([[-130, -150, 7], [140, -130, 6]])}` },
+  // أزهار نرجس على ضفّة بحيرة: وردزورث
+  "wordsworth-poems": { bg: ["#0c1a12", "#2a4a34", "#9aa06a"], frame: "ring", art: `
+${[[-90, -40], [0, -80], [90, -30], [-40, 20], [50, 30]].map(([x, y]) => `<path d="M${x},${y + 30} C${x - 5},${y + 90} ${x + 5},${y + 120} ${x},150" stroke-width="3"/>
+${[0, 60, 120, 180, 240, 300].map((a) => `<ellipse cx="${x}" cy="${y - 22}" rx="9" ry="22" transform="rotate(${a} ${x} ${y})" fill="url(#eg)" stroke="none"/>`).join("")}<circle cx="${x}" cy="${y}" r="11" fill="${INK}" stroke-width="3"/>`).join("")}
+${waves(160, 2, -170, 170, 6, 40, 2.5)}` },
+  // قمم جبال وهلال: «فوق القمم كلّها سكون» (غوته)
+  "goethe-poems": { bg: ["#060a18", "#14204a", "#5a6a9a"], frame: "ring", art: `
+${crescent(80, -130, 34, 20)}${sky([[-120, -150, 8], [-40, -170, 5], [140, -60, 5], [-150, -80, 5]])}
+<path d="M-175,150 L-90,-20 L-40,60 L30,-70 L100,40 L130,0 L175,150 Z" fill="${INK}" stroke-width="5"/>
+<path d="M30,-70 L10,-30 L30,-40 L48,-28 Z M-90,-20 L-104,8 L-90,0 L-78,6 Z" fill="url(#eg)" stroke="none"/>
+${[-140, -110, 120, 150].map((x) => `<path d="M${x},150 L${x - 12},120 L${x - 4},122 L${x - 14},96 L${x},80 L${x + 14},96 L${x + 4},122 L${x + 12},120 Z" fill="url(#eg)" stroke="none" opacity=".8"/>`).join("")}` },
+  // بجعة على الماء: «نصف العمر» (هولدرلن)
+  "holderlin-poems": { bg: ["#0a1424", "#1e3450", "#7a8aa0"], frame: "ring", art: `
+<path d="M-110,70 C-110,20 -60,10 0,30 C50,0 110,10 130,50 C100,80 40,100 -30,100 C-80,100 -110,90 -110,70 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-70,40 C-80,-20 -60,-90 -20,-110 C10,-122 30,-100 20,-80 C14,-70 0,-72 -6,-80" stroke-width="10"/>
+<path d="M-6,-80 L-28,-70 L-8,-66" fill="url(#eg)" stroke="none"/>
+${waves(115, 3, -170, 170, 6, 40, 2.5)}${crescent(-120, -140, 26, -20)}` },
+  // قطرس فارد جناحيه فوق الموج: بودلير
+  "baudelaire-fleurs-du-mal": { bg: ["#0a0a14", "#22223a", "#6a6a8a"], frame: "ring", art: `
+<path d="M0,-20 C-40,-60 -110,-80 -175,-60 C-120,-40 -70,-20 -20,10 Z M0,-20 C40,-60 110,-80 175,-60 C120,-40 70,-20 20,10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-24,10 C-20,-14 20,-14 24,10 C20,24 -20,24 -24,10 Z" fill="url(#eg)" stroke="none"/><path d="M24,4 L52,0 L28,14 Z" fill="url(#eg)" stroke="none"/>
+${waves(90, 4, -170, 170, 10, 50, 3)}
+<path d="M-120,-150 C-100,-140 -90,-130 -95,-110" stroke-width="2"/>${sky([[110, -150, 7], [-140, -150, 5]])}` },
+  // ورقة عشب طويلة وسفينة في المرفأ: ويتمان
+  "whitman-leaves-of-grass": { bg: ["#0c140a", "#2a3a1a", "#8a9a5a"], frame: "ring", art: `
+${[-120, -80, -40, 0, 40, 80, 120].map((x, k) => `<path d="M${x},160 C${x + (k % 2 ? 20 : -20)},60 ${x + (k % 2 ? -10 : 10)},-40 ${x + (k % 2 ? 30 : -30)},${-120 + (k % 3) * 20}" stroke-width="${5 - (k % 2)}"/>`).join("")}
+${star(0, -150, 22)}${sky([[-140, -160, 7], [130, -170, 6], [-70, -175, 5], [80, -120, 5]])}` },
 };
 
 function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {

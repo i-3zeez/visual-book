@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "slug": "pindar-odes",
+  "title": "من أناشيد بندار",
+  "subtitle": "النشيد الأولمبي الأول والنشيد البيثي الثامن",
+  "author": "بندار",
+  "authorDates": "نحو 518–438 ق.م",
+  "language": "ar",
+  "era": "بلاد الإغريق، القرن الخامس ق.م",
+  "year": -476,
+  "category": "شعر غنائي",
+  "description": "أعظم شعراء المديح عند الإغريق: «أفضل الأشياء الماء»، و«الإنسان حُلم ظلّ». نشيدان كاملان في الفائزين بالألعاب الكبرى، بترجمة خاصة بمَرقوم عن الأصل الإغريقي.",
+  "longDescription": [
+    "كان بندار يكتب أناشيد النصر لتُنشَد في الاحتفال بالفائزين في ألعاب أولمبيا وبيثو وغيرهما، فيمزج المديح بالأسطورة وبالحكمة. وقد تأثّر به شعراء أوروبا، ونقل عنه نيتشه شعاره «كن من أنت».",
+    "النشيد الأولمبي الأول (476 ق.م) يمدح هيرون صاحب سيراكوسا، والنشيد البيثي الثامن (446 ق.م) آخر ما وصلنا من أناشيده المؤرّخة، وفيه بيته الشهير في قصر الحياة."
+  ],
+  "cover": {
+    "src": "/books/pindar-odes/cover.svg",
+    "alt": "غلاف من أناشيد بندار",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a4a14",
+  "tags": [
+    "شعر",
+    "شعر غنائي",
+    "أدب إغريقي",
+    "بندار",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "pride",
+    "wonder"
+  ],
+  "source": {
+    "name": "أناشيد بندار الأولمبية والبيثية، النص الإغريقي (طبعة Sandys، 1937) كما في مستودع PerseusDL/canonical-greekLit على GitHub",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0033/tlg001/tlg0033.tlg001.perseus-grc2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ أكثر من ألفين وأربعمئة سنة، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للنشيدين بلا اختصار. والآلهة في النصّ من أساطير الإغريق الوثنية، فأبقينا أسماءها لأنّها نسيج الحكاية، وأضفنا في مواضع كثيرة «في أساطيرهم» أو «في معتقدهم»، وقدّمنا الكتاب بتنبيه يبيّن ذلك. وخفّفنا في الأولمبي الأول: اختطاف بوسيدون لبيلوبس «وقد غلبه الهوى» صار اختطافاً بلا ذكر الهوى، وذهاب غانيميد «للغرض نفسه» صار «ليقوم على خدمة زيوس في المأدبة»، و«هدايا أفروديت الحبيبة» في دعاء بيلوبس صارت «إن كان لي عندك من مودّة»، و«العذراء شريكة الفراش» صارت «العذراء زوجة». وفي البيثي الثامن ترجمنا «الدايمون» بالقدر.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/pindar-odes/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -438,
+    "authorDeathNote": "نحو 438 ق.م، أرغوس",
+    "firstPublicationYear": 1513,
+    "firstPublicationNote": "أوّل طبعة مطبوعة: البندقية، عند ألدوس مانوتيوس، 1513",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع PerseusDL/canonical-greekLit (طبعة Sandys 1937، رُقمنت بترخيص CC BY-SA)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ أكثر من ألفين وأربعمئة سنة، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "PerseusDL: tlg0033.tlg001 (الأولمبية 1) وtlg0033.tlg002 (البيثية 8)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0033/tlg001/tlg0033.tlg001.perseus-grc2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ أكثر من ألفين وأربعمئة سنة، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

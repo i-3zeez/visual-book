@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "slug": "metamorphoses-1",
+  "title": "التحوّلات",
+  "subtitle": "الجزء الأول: العصور الأربعة، وإيكاروس، وفيليمون وباوكيس",
+  "author": "أوفيد",
+  "authorDates": "43 ق.م–17م",
+  "language": "ar",
+  "era": "روما، نحو 8م",
+  "year": 8,
+  "category": "شعر ملحمي",
+  "description": "ثلاث حكايات من ملحمة أوفيد التي استقى منها شعراء أوروبا ورسّاموها قروناً: العصر الذهبي الذي ضاع، وإيكاروس الذي طار قرب الشمس، والزوجان الفقيران الكريمان. بترجمة خاصة بمَرقوم عن الأصل اللاتيني.",
+  "longDescription": [
+    "«التحوّلات» ملحمة لاتينية في خمسة عشر كتاباً، كتبها أوفيد قبيل نفيه إلى شاطئ البحر الأسود، وجمع فيها نحو مئتين وخمسين أسطورة. ومنها أخذ دانتي وشكسبير وغوته، وعنها رسم روبنز وبرويغل وغيرهما.",
+    "في هذا الجزء: العصور الأربعة من الذهب إلى الحديد (الكتاب الأول)، وديدالوس وإيكاروس، وفيليمون وباوكيس في إكرام الضيف (الكتاب الثامن)."
+  ],
+  "cover": {
+    "src": "/books/metamorphoses-1/cover.svg",
+    "alt": "غلاف التحوّلات",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a4a2a",
+  "tags": [
+    "شعر",
+    "ملحمة",
+    "أدب لاتيني",
+    "أوفيد",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Metamorphoses (التحوّلات)، النص اللاتيني (طبعة Hugo Magnus، 1892) كما في مستودع PerseusDL/canonical-latinLit على GitHub",
+    "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+    "retrieved": "2026-12-12",
+    "license": "الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة.",
+    "fidelityNote": "ترجمة كاملة للمقاطع الثلاثة بأبياتها: 1:89–150، و8:183–235، و8:611–724 (والأبيات 652–654 لم ترد في الطبعة التي ترجمنا عنها لأنّ محقّقها عدّها مقحمة، فأشرنا إلى موضعها). والآلهة من معتقد الرومان الوثني، فأضفنا «في أساطيرهم» في مواضع. وخفّفنا: الخمر صارت «الشراب»؛ وتحوّل الكوخ إلى «معبد» صار «بناءً فخماً»، وطلب الزوجين أن يكونا «كاهنين» صار «خَدَمة هذا البيت»؛ وختام الراوي «ليكن من رعاهم الآلهة آلهة» صار «من أكرم ضيفه أكرمه الناس، ومن أحسن أُحسن إليه».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل، 2026. النص المترجم في content/books/metamorphoses-1/translation/."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "section": "world",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية حالمة بروح الشعر: طبيعة وبحار وأطلال قديمة، بلا أشخاص عراة ولا رموز دينية.",
+    "promptPrefix": "Classical romantic landscape painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark, crosses, churches",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 17,
+    "authorDeathNote": "نحو 17م، تومي على البحر الأسود (كونستانتسا اليوم)",
+    "firstPublicationYear": 1471,
+    "firstPublicationNote": "أوّل طبعة مطبوعة: بولونيا وروما، 1471",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع PerseusDL/canonical-latinLit (طبعة Magnus 1892، رُقمنت بترخيص CC BY-SA)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص الشاعر وحده للترجمة عنه، دون حواشٍ ولا مقدّمات."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "PerseusDL: phi0959.phi006 التحوّلات 1 و8",
+        "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0959/phi006/phi0959.phi006.perseus-lat2.xml",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام منذ ألفي سنة، والترجمة عمل المنصة. مع تخفيفات مذكورة في fidelityNote. بانتظار اعتماد صاحب المنصة."
+      }
+    ]
+  }
+}

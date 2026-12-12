@@ -39,12 +39,14 @@
     {
       "title": "الإلياذة",
       "titleOriginal": "Ἰλιάς",
-      "kind": "ملحمة"
+      "kind": "ملحمة",
+      "ref": { "type": "book", "slug": "iliad-1" }
     },
     {
       "title": "الأوديسة",
       "titleOriginal": "Ὀδύσσεια",
-      "kind": "ملحمة"
+      "kind": "ملحمة",
+      "ref": { "type": "book", "slug": "odyssey-1" }
     }
   ],
   "relations": [

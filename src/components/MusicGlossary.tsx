@@ -57,21 +57,24 @@ export async function MusicTerms() {
                 <article key={t.id} id={`term-${t.id}`} className="mg-term">
                   <h3>{t.term} <span className="latin">{t.latin}</span></h3>
                   <p className="mg-meaning">{t.meaning}</p>
-                  <p>{linkPeople(t.body, { linker, seen })}</p>
-                  <div className="mg-label">أمثلة مشهورة</div>
-                  <ul className="mg-examples">
-                    {t.examples.map((e, i) => <li key={i}>{linkPeople(e, { linker, seen })}</li>)}
-                  </ul>
-                  {!!t.plays.length && (
-                    <div className="mg-plays">
-                      {t.plays.map((p) => (
-                        <div key={p.key} className="mg-play">
-                          <div className="mg-play-title"><Link href={p.href} className="mg-play-who">{p.composer}</Link>: {p.title}</div>
-                          <WorkPlayer sources={p.sources} title={p.title} credit={p.credit} creditHref={p.creditHref} />
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  <details className="mg-fold">
+                    <summary>الشرح والأمثلة{t.plays.length ? " والتسجيلات" : ""}</summary>
+                    <p>{linkPeople(t.body, { linker, seen })}</p>
+                    <div className="mg-label">أمثلة مشهورة</div>
+                    <ul className="mg-examples">
+                      {t.examples.map((e, i) => <li key={i}>{linkPeople(e, { linker, seen })}</li>)}
+                    </ul>
+                    {!!t.plays.length && (
+                      <div className="mg-plays">
+                        {t.plays.map((p) => (
+                          <div key={p.key} className="mg-play">
+                            <div className="mg-play-title"><Link href={p.href} className="mg-play-who">{p.composer}</Link>: {p.title}</div>
+                            <WorkPlayer sources={p.sources} title={p.title} credit={p.credit} creditHref={p.creditHref} />
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </details>
                 </article>
               );
             })}
@@ -112,13 +115,16 @@ export async function MaqamatSection() {
                   </li>
                 ))}
               </ol>
-              <p><strong>البناء: </strong>{m.ajnas}</p>
-              <p><strong>الطابع: </strong>{m.character}</p>
-              <div className="mg-label">أمثلة مشهورة</div>
-              <ul className="mg-examples">
-                {m.examples.map((e, i) => <li key={i}>{linkPeople(e, { linker, seen })}</li>)}
-              </ul>
-              <a className="mg-more" href={m.source} target="_blank" rel="noopener noreferrer">المقام في «عالم المقامات»</a>
+              <details className="mg-fold">
+                <summary>البناء والطابع والأمثلة</summary>
+                <p><strong>البناء: </strong>{m.ajnas}</p>
+                <p><strong>الطابع: </strong>{m.character}</p>
+                <div className="mg-label">أمثلة مشهورة</div>
+                <ul className="mg-examples">
+                  {m.examples.map((e, i) => <li key={i}>{linkPeople(e, { linker, seen })}</li>)}
+                </ul>
+                <a className="mg-more" href={m.source} target="_blank" rel="noopener noreferrer">المقام في «عالم المقامات»</a>
+              </details>
             </article>
           );
         })}

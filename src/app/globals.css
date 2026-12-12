@@ -2244,3 +2244,68 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .music-toggle .mus-slash { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.35s var(--ease); }
 .music-toggle[data-state="off"] .mus-slash { stroke-dashoffset: 0; }
 .header-end .icon-btn svg { transition: transform 0.3s var(--ease), fill 0.25s; }
+
+/* البطاقات أفقية صغيرة (طلبه 12 ديسمبر): شبكة أعرض (٣ في الصف بالكمبيوتر، ١ بالجوال) بدل الأعمدة الضيقة الطويلة،
+   والتاريخ في سطر مستقل بجانب الوسوم فلا يتكسّر */
+.pp-grid.pp-grid, .pp-schools.pp-schools, .sc-grid.sc-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 0.8rem; }
+.pp-grid.pp-grid-sm { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.subshelf-grid4 .pp-grid.pp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .subshelf-grid4 .pp-grid.pp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .subshelf-grid4 .pp-grid.pp-grid { grid-template-columns: 1fr; } }
+.rail:has(.pp-grid) { --rail-n: 3; }
+@media (max-width: 1000px) { .rail:has(.pp-grid) { --rail-n: 2; } }
+@media (max-width: 680px) { .rail:has(.pp-grid) { --rail-n: 1; } }
+.pp-card.pp-card { align-items: center; padding-block: 0.55rem; }
+.pp-card .pp-portrait.pp-portrait { width: 52px; height: 52px; }
+.pp-card .pp-card-text { gap: 0; }
+.pp-card .pp-card-name { font-size: 1.15rem !important; line-height: 1.4; text-wrap: balance; }
+.pp-card .pp-card-epithet { font-size: 0.86rem; line-height: 1.45; }
+.pp-card .pp-card-meta { font-size: 0.82rem; line-height: 1.5; }
+.pp-card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.15rem 0.5rem; margin-top: 0.2rem; }
+.pp-card-span { color: var(--muted); font-size: 0.78rem; line-height: 1.5; text-wrap: balance; }
+.pp-card .pp-card-foot .pp-card-tags { margin-top: 0; flex-wrap: nowrap; }
+.pp-school.pp-school strong { font-size: 1.15rem; }
+.pp-school.pp-school span { font-size: 0.8rem; }
+.pp-school.pp-school p, .sc-card:not(.sc-ledger-item) .sc-card-sum.sc-card-sum { font-size: 0.88rem; line-height: 1.65; }
+.sc-card:not(.sc-ledger-item) .sc-card-title.sc-card-title { font-size: 1.12rem; }
+
+/* المصطلحات الموسيقية والمقامات العربية: بطاقات مدمجة بحاشية المجلّة يميناً، والشرح والأمثلة تنفتح بالضغط (طلبه 12 ديسمبر) */
+.mg-grid.mg-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 0.8rem; }
+.mg-term.mg-term {
+  position: relative; isolation: isolate; line-height: 1.75;
+  padding-block: 0.65rem; padding-inline: 2.15rem 0.9rem;
+  border: 1px solid var(--line); border-radius: 12px;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
+}
+.mg-term.mg-term::before, .mg-defs.mg-defs > div::before {
+  content: ""; position: absolute; top: 6px; bottom: 6px; right: 7px; width: 20px; z-index: 0; pointer-events: none;
+  background: var(--accent); opacity: 0.45;
+  -webkit-mask: var(--card-margin) center 0 / 20px 20px repeat-y; mask: var(--card-margin) center 0 / 20px 20px repeat-y;
+  transition: opacity 0.3s, filter 0.3s, background-color 0.3s;
+}
+.mg-term.mg-term h3 { font-size: 1.2rem; margin: 0 0 0.1rem; line-height: 1.45; }
+.mg-term .mg-meaning { font-weight: 400; font-size: 0.95rem; margin: 0.15rem 0 0; }
+.mg-term .mq-tonic { font-size: 0.8rem; }
+.mg-term .mq-scale { margin: 0.4rem 0 0.2rem; }
+.mg-term .mq-note { min-width: 2.2rem; padding: 0.1rem 0.35rem; font-size: 0.85rem; }
+.mg-term .mq-step { min-width: 1.3rem; font-size: 0.72rem; }
+.mg-fold { margin-top: 0.35rem; }
+.mg-fold > summary {
+  cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 0.35rem;
+  font-size: 0.85rem; color: var(--accent); border-bottom: 1px dashed currentColor; line-height: 1.6;
+}
+.mg-fold > summary::-webkit-details-marker { display: none; }
+.mg-fold > summary::after { content: "▾"; font-size: 0.8em; transition: transform 0.25s var(--ease); }
+.mg-fold[open] > summary::after { transform: rotate(180deg); }
+.mg-fold[open] > summary { margin-bottom: 0.3rem; }
+.mg-fold p, .mg-fold .mg-examples { font-size: 0.92rem; }
+.mg-defs.mg-defs > div { position: relative; isolation: isolate; padding-block: 0.6rem; padding-inline: 2.15rem 0.8rem; border-radius: 12px; transition: border-color 0.3s, box-shadow 0.3s; }
+.mg-defs.mg-defs dt { font-size: 1.1rem; }
+.mg-defs.mg-defs dd { font-size: 0.9rem; line-height: 1.7; }
+@media (hover: hover) and (pointer: fine) {
+  .mg-term.mg-term:hover, .mg-defs.mg-defs > div:hover { box-shadow: var(--shadow); border-color: var(--gold, #c9a45c); }
+  .mg-term.mg-term:hover::before, .mg-defs.mg-defs > div:hover::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+}
+@media (hover: none) {
+  .mg-term.mg-term:active::before, .mg-defs.mg-defs > div:active::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+}

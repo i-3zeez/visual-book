@@ -5,10 +5,10 @@
  */
 const BOOKS_EASY_FIRST = [
   // الروايات والمسرح
-  "animal-farm", "the-metamorphosis", "white-nights", "caucasian-prisoner", "majdulin", "al-fadila", "fi-sabil-al-taj",
+  "animal-farm", "the-metamorphosis", "a-hunger-artist", "white-nights", "caucasian-prisoner", "majdulin", "al-fadila", "fi-sabil-al-taj",
   "al-shair", "captains-daughter", "hayy-ibn-yaqzan", "al-sid-mutran", "macbeth-mutran", "war-and-peace", "inferno",
   // الأدب والحكمة
-  "kalila-wa-dimna", "al-bukhala", "al-mustatraf", "tawq-al-hamama", "al-adab-al-kabir", "al-sadaqa-wal-sadiq",
+  "kalila-wa-dimna", "al-bukhala", "al-mustajad", "al-mustatraf", "tawq-al-hamama", "al-adab-al-kabir", "al-sadaqa-wal-sadiq",
   // الفلسفة والفكر
   "the-prince", "discourse-on-method", "human-all-too-human", "al-tibb-al-ruhani", "psychopathology-everyday-life",
   "history-for-life", "electrodynamics-moving-bodies", "critique-of-pure-reason",
@@ -40,6 +40,11 @@ const ART_EASY_FIRST = [
   "fish-magic", "open-window-collioure", "yellow-red-blue", "senecio", "suprematist-composition", "goldfish-matisse",
   "several-circles", "la-splendeur-semblable", "lady-in-a-green-jacket", "ten-largest-no-7", "castle-and-sun",
   "portrait-of-picasso", "fighting-forms", "painterly-architectonic",
+  // دفعة 12 ديسمبر الثانية
+  "cafe-terrace-at-night", "two-men-contemplating-the-moon", "ejiri-suruga", "garden-at-sainte-adresse", "snap-the-whip",
+  "the-geographer", "grand-canyon-of-the-yellowstone", "irises-korin", "rooster-and-sunflowers", "twilight-in-the-wilderness",
+  "wheatfield-with-crows", "the-sun-munch", "sewing-the-sail", "snow-storm-steam-boat", "mont-sainte-victoire",
+  "rain-in-an-oak-forest", "red-sunset-on-the-dnieper", "attersee-klimt",
 ];
 
 const rankOf = (list: string[]) => {

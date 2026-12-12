@@ -84,7 +84,7 @@ export function SiteFooter() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <Link href="/" className="brand footer-logo" aria-label="منصّة مَرقوم">
-            <LogoMark size={26} />
+            <span className="brand-logo"><LogoRays /><LogoMark size={26} /></span>
             <span className="brand-mark">مَرقوم</span>
           </Link>
           <p className="footer-owner">تأسيس وإشراف: عبدالعزيز الدوسري (أبو سعود).</p>

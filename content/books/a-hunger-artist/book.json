@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "a-hunger-artist",
+  "title": "فنّان الجوع",
+  "subtitle": "قصّة",
+  "author": "فرانز كافكا",
+  "authorDates": "1883–1924",
+  "year": 1922,
+  "category": "قصّة",
+  "language": "ar",
+  "era": "أوروبا الوسطى، أوائل القرن العشرين",
+  "description": "في زمن كانت فيه المدن تتزاحم لرؤية فنّان يصوم أربعين يوماً في قفص، عاش رجل لم يرضَ يوماً عن فنّه، ثم انصرف عنه الناس إلى غيره. من آخر ما كتب كافكا وأحبّه إليه، بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "نشر كافكا هذه القصّة سنة 1922، ثم جعلها عنوان آخر مجموعة أعدّها للطبع وهو على فراش المرض، وصدرت بعد وفاته بأسابيع سنة 1924.",
+    "القصّة كاملة: أيّام المجد والحرّاس الليليّون، وطقس اليوم الأربعين، ثم انصراف الجمهور، والقفص في السيرك قرب الإسطبلات، والكلمات الأخيرة."
+  ],
+  "cover": {
+    "src": "/books/a-hunger-artist/cover.svg",
+    "alt": "غلاف فنّان الجوع: قفص صغير على القشّ تحت ضوء خافت",
+    "overlayTitle": true
+  },
+  "accentColor": "#6b4a3a",
+  "tags": [
+    "قصّة",
+    "أدب ألماني",
+    "كافكا",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "solitude",
+    "contemplation",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Ein Hungerkünstler — Franz Kafka، نص طبعة 1922 (مجلّة Die neue Rundschau، دار S. Fischer) كما في مستودع jwzhao99/kafka-online على GitHub، منقولاً عن ويكي مصدر الألمانية",
+    "url": "https://github.com/jwzhao99/kafka-online/blob/HEAD/Short%20Stories%20-%20DE/Ein_Hungerk%C3%BCnstler_(1922).txt",
+    "retrieved": "2026-12-12",
+    "license": "الأصل الألماني ملك عام في كل الدول (توفي كافكا سنة 1924، ونُشرت القصّة سنة 1922).",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، عن نصّ 1922. وخُفّف موضعان: مدير العروض يرفع ذراعيه «كأنّه يدعو السماء أن تنظر إلى صنيعها» صار «كأنّه يدعو الدنيا كلّها إلى أن تنظر»، و«بشفتين مزمومتين كأنّهما للقُبلة» صار «بشفتين مزمومتين». وتُرجم Hungern بالصيام لأنّه أقرب العربية إليه، وهو صيام عن الطعام للعرض لا عبادة. والعناوين الفرعية من وضع المنصّة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026. النص المترجم في content/books/a-hunger-artist/translation/."
+  },
+  "rights": {
+    "authorDeathYear": 1924,
+    "authorDeathNote": "3 يونيو 1924، كيرلينغ قرب فيينا",
+    "firstPublicationYear": 1922,
+    "firstPublicationNote": "مجلّة «Die neue Rundschau»، أكتوبر 1922، ثم في مجموعة «فنّان الجوع» عن دار دي شميده، برلين 1924",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مستودع jwzhao99/kafka-online على GitHub (عن ويكي مصدر الألمانية)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نص كافكا الألماني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ 1995 في دول قاعدة «الحياة + 70»، ومنذ 1975 في السعودية (الحياة + 50)، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Ein Hungerkünstler (1922) — نص الأصل الألماني",
+        "url": "https://github.com/jwzhao99/kafka-online/blob/HEAD/Short%20Stories%20-%20DE/Ein_Hungerk%C3%BCnstler_(1922).txt",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (كافكا ت 1924)، والترجمة من عمل المنصة. بانتظار اعتماده."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد السبعة» بعد عرض سجل الحقوق وسياسة الحذف والتخفيف."
+      }
+    ]
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 7,
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات تعبيرية من أوائل القرن العشرين بروح الرسم الأوروبي الوسطي: قفص صغير على القشّ، ومدرّج عروض، وسيرك متنقّل قرب الإسطبلات. ألوان خافتة: مغرة وبنّي ورماديّ مع ضوء مشاعل.",
+    "promptPrefix": "Early 20th-century expressionist painting, a small cage on straw, a show amphitheatre, a travelling circus near the stables, muted ochre, brown and grey, torchlight, no text",
+    "negativePrompt": "gore, emaciated body close-up, nudity, cartoon, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "section": "novels"
+}

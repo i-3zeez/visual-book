@@ -7,7 +7,9 @@
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s;
 }
 .sc-branch:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover, var(--shadow)); border-color: var(--gold, var(--accent)); }
-.sc-branch-icon { font-size: 2.6rem; line-height: 1; color: var(--gold, var(--accent)); }
+.sc-branch-icon { font-size: 2.6rem; line-height: 1; color: var(--gold, var(--accent)); font-variant-emoji: text; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", serif; }
+.sc-branch-svg { display: block; height: 1em; width: auto; }
+.sc-branch-svg-wide { height: 0.95em; }
 .sc-branch strong { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); }
 .sc-branch-tag { color: var(--ink-soft); }
 .sc-branch-subs { font-size: 0.85rem; color: var(--muted); line-height: 1.9; }
@@ -158,8 +160,11 @@
 /* ——— الأقسام الخمسة في صفحة العلوم (12 ديسمبر) ——— */
 .sc-field { scroll-margin-top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem)); }
 .sc-field .sc-part a { color: inherit; text-decoration: none; }
-.sc-field-desc { text-align: center; color: var(--ink-soft); margin: -0.4rem 0 0.4rem; }
 .sc-field .sc-branches { padding-bottom: 2.5rem; }
+.sc-uses-figure { margin-top: 1.2rem; }
+.sc-related-books { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.5rem; }
+.sc-related-books a { color: var(--accent); text-decoration: none; font-family: var(--font-display); font-size: 1.15rem; }
+.sc-related-books small { color: var(--muted); margin-inline-start: 0.4rem; }
 
 /* ——— الطب: الأقسام القصيرة فهارس زمنية بدل البطاقات (12 ديسمبر) ——— */
 .sc-ledgers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin: 0.4rem 0 1rem; }

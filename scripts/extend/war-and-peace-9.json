@@ -1,0 +1,104 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "study",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "العودة في الثلج",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "زحّافة تدخل شارعاً ثلجياً في موسكو ليلاً وأضواء البيوت تلمع.",
+        "prompt": "A sleigh entering a snowy Moscow street at night, lit windows, 1806",
+        "moods": [
+          "nostalgia",
+          "joy"
+        ]
+      },
+      {
+        "title": "البيت كما هو",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "قاعة بيت نبيل مضاءة بشمعة واحدة وثريّا مغطّاة.",
+        "prompt": "A noble Moscow house hall lit by a single candle, a covered chandelier",
+        "moods": [
+          "joy"
+        ],
+        "anchor": "وكان العجوز ميخايلو نائماً"
+      },
+      {
+        "title": "الراقصة الصغيرة",
+        "kind": "room",
+        "mood": "تأمّل",
+        "description": "غرفة درس قديمة فيها أريكة ووسائد وضوء الصباح.",
+        "prompt": "An old schoolroom with a sofa and cushions in morning light",
+        "moods": [
+          "joy",
+          "innocence"
+        ],
+        "anchor": "ثمّ لبس روستوف على عجل"
+      }
+    ],
+    "1": [
+      {
+        "title": "مأدبة النادي",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "مطبخ كبير تُعدّ فيه أطباق المأدبة وأصص الزهر.",
+        "prompt": "A grand kitchen preparing a banquet, pots of flowers, Moscow 1806",
+        "moods": [
+          "joy"
+        ]
+      },
+      {
+        "title": "موسكو بعد أوسترليتس",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "قاعة نادٍ فخمة يتهامس فيها الوجهاء.",
+        "prompt": "A grand Moscow club room where dignitaries whisper, 1806",
+        "moods": [
+          "contemplation"
+        ],
+        "anchor": "وفي اليوم التالي، الثالث من مارس"
+      }
+    ],
+    "2": [
+      {
+        "title": "الأمير باغراتيون",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "قاعة احتفال مزدحمة بالضيوف في بزّات رسمية.",
+        "prompt": "A crowded ceremonial hall full of guests in uniforms, 1806",
+        "moods": [
+          "pride"
+        ]
+      },
+      {
+        "title": "الطبق الفضّي",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "طبق فضّي كبير عليه ورقة أبيات مطبوعة.",
+        "prompt": "A large silver platter with a printed poem sheet",
+        "moods": [
+          "pride"
+        ],
+        "anchor": "ثمّ شقّ الكونت إيليا أندرييتش الجمع ثانية"
+      },
+      {
+        "title": "التحيّات",
+        "kind": "palace",
+        "mood": "تأمّل",
+        "description": "مائدة طويلة مزيّنة بالشموع والأزهار في قاعة كبرى.",
+        "prompt": "A long banquet table with candles and flowers in a great hall",
+        "moods": [
+          "joy"
+        ],
+        "anchor": "ولم تذهب أتعابه سدى"
+      }
+    ]
+  }
+}

@@ -51,7 +51,7 @@ export function BirthPicker({ value, onChange, label }: { value: string | null; 
     <div className="bp" ref={box}>
       <div className="bp-field-row">
         <button type="button" className="bp-field" aria-haspopup="dialog" aria-expanded={open} aria-label={label} onClick={() => (open ? setOpen(false) : openPicker())}>
-          <span className={shown ? "" : "bp-placeholder"}>{shown ?? "اختر يوم ميلادك"}</span>
+          <span className={shown ? "" : "bp-placeholder"}>{shown ?? "يوم ابتَهَجَت الدنيا بمَجيئك ..."}</span>
           <svg viewBox="0 0 24 24" aria-hidden><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>
         </button>
         {value && <button type="button" className="acc-link acc-small" onClick={() => onChange(null)}>امسح</button>}

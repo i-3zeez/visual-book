@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { UNIT_NAMES, type PersonLinker } from "@/lib/person-links";
+import { withWorkEn } from "@/lib/work-title";
 
 export interface LinkCtx {
   linker: PersonLinker | null;
@@ -12,6 +13,8 @@ export interface LinkCtx {
   nameClass?: string;
   /** تمييز الأسماء غير المربوطة أيضاً بالصنف nameClass (منطق العلوم) */
   extra?: RegExp | null;
+  /** خريطة عناوين بديلة لـlinker.workEn (صفحة العلَم: العامة + أعماله) */
+  workEn?: Map<string, string>;
 }
 
 const UNIT_CTX = /[0-9٠-٩]|وحد/;
@@ -23,6 +26,8 @@ export function linkPeople(text: string, ctx: LinkCtx): ReactNode[] {
   const { linker, self, nameClass } = ctx;
   if (!linker) return [text];
   const seen = ctx.seen ?? new Set<string>();
+  // الاسم الإنجليزي بعد ذكر المقطوعة (طلب أبو سعود 12 ديسمبر)
+  text = withWorkEn(text, ctx.workEn ?? linker.workEn, seen);
   const out: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(linker.re)) {

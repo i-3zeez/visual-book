@@ -6,6 +6,7 @@ import { commonsAudioSources } from "@/lib/commons-audio";
 import { MAQAMAT, MAQAM_SOURCES, STEP_LABEL, TERM_GROUPS, TERM_SOURCES, type TermPlay } from "@/lib/music-glossary";
 import { getPeopleMap } from "@/lib/people";
 import { getPersonLinker } from "@/lib/person-links";
+import { workTitle } from "@/lib/work-title";
 
 /** يجد التسجيل في أعمال العلَم؛ يُفشل البناء إن تغيّر العنوان أو حُذف التسجيل */
 async function resolvePlay(p: TermPlay) {
@@ -15,7 +16,7 @@ async function resolvePlay(p: TermPlay) {
   if (!person || !work || !au) throw new Error(`music-glossary: لا تسجيل لـ ${p.person} / ${p.work}`);
   return {
     key: `${p.person}:${p.work}`,
-    title: `${work.title}${au.part ? `: ${au.part}` : ""}`,
+    title: `${workTitle(work)}${au.part ? `: ${au.part}` : ""}`,
     composer: person.name,
     href: `/people/${person.slug}#works`,
     sources: au.src ? [{ src: au.src, type: "audio/mpeg" }] : commonsAudioSources(au.commons!),

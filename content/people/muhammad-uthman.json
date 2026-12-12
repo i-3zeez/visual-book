@@ -33,7 +33,11 @@
     }
   },
   "summary": "ملحّن «الأدوار» الذي وضع للغناء المصري قوالبه الكبرى في أواخر القرن التاسع عشر.",
-  "portrait": {"src": "/portraits/muhammad-uthman.svg", "alt": "رسم تخيّلي لمحمد عثمان بالطربوش والعود", "imagined": true},
+  "portrait": {
+    "src": "/portraits/muhammad-uthman.svg",
+    "alt": "رسم تخيّلي لمحمد عثمان بالطربوش والعود",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في القاهرة، وتعلّم الإنشاد والموشّحات صغيراً، وبدأ مغنّياً في التخت."
@@ -54,10 +58,12 @@
   "works": [
     {
       "title": "كادني الهوى",
+      "titleEn": "Kadni el-Hawa",
       "kind": "دور"
     },
     {
       "title": "قد ما أحبك زعلان منك",
+      "titleEn": "Ad Ma Ahebbak Za'lan Mennak",
       "kind": "دور"
     }
   ],

@@ -151,8 +151,6 @@ export async function rpcPublic<T>(fn: string, args: Record<string, unknown>): P
   }
 }
 
-/** رابط الهوية الثقافية العامة لعضو */
-export const memberHref = (id: string) => `/member?u=${id}`;
 
 /** يمسح جلسة الدخول ونسخة الملف الشخصي من الجهاز مباشرة (بعد حذف الحساب) */
 export function forgetSession() {

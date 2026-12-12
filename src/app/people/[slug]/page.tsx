@@ -34,6 +34,7 @@ import { withPlays } from "@/components/WorkMentions";
 import { personPlays, type WorkPlay } from "@/lib/work-plays";
 import "../../people.css";
 import "../../sciences/sciences.css";
+import { workKey, workTitle } from "@/lib/work-title";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -152,7 +153,9 @@ export default async function PersonPage({ params }: Props) {
   const isMusician = p.fields.includes("music");
 
   const G = g(p);
-  const L = { linker: await getPersonLinker(), self: p.slug };
+  const linker = await getPersonLinker();
+  const workEn = new Map([...(linker?.workEn ?? []), ...p.works.filter((w) => w.titleEn).map((w) => [workKey(w.title), w.titleEn!] as const)]);
+  const L = { linker, self: p.slug, workEn };
   /** مقطوعات العلَم المسموعة: مشغّل صغير بعد أول ذكر لكل منها في السيرة */
   const plays = { list: personPlays(p), seen: new Set<string>() };
   const T = (t: string) => linkPeople(t, L);
@@ -251,7 +254,7 @@ export default async function PersonPage({ params }: Props) {
                     <span className="pp-work-year">{w.date ?? (w.year !== undefined ? D(w.year) : "")}</span>
                     <span className="pp-work-main">
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
-                      {w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
+                      {w.titleEn ? <> · <span className="latin pp-work-en" dir="ltr">{w.titleEn}</span></> : w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
                       {(() => { const t = workType(w.kind, p.fields); return <span className="pp-work-type" data-type={t}>{t}</span>; })()}
                       {w.kind && w.kind !== workType(w.kind, p.fields) && <span className="pp-work-kind">{w.kind}</span>}
                       {at && <Link href={at.href} className="pp-work-onsite">{at.verb} في {at.section} ←</Link>}
@@ -261,7 +264,7 @@ export default async function PersonPage({ params }: Props) {
                           key={k}
                           sources={au.src ? [{ src: au.src, type: "audio/mpeg" }] : commonsAudioSources(au.commons!)}
                           intro={au.intro}
-                          title={au.part ? `${w.title}: ${au.part}` : w.title}
+                          title={au.part ? `${workTitle(w)}: ${au.part}` : workTitle(w)}
                           credit={[au.part, au.performer, au.license].filter(Boolean).join(" · ")}
                           creditHref={au.commons ? commonsPage(au.commons) : undefined}
                         />
@@ -353,7 +356,7 @@ export default async function PersonPage({ params }: Props) {
                     <li key={i}>
                       <span className="pp-rel-label" data-type={r.type}>{r.label}</span>{" "}
                       <Link href={personHref(r.person)} className="pp-rel-name">{peopleMap.get(r.person)?.name}</Link><Flag code={peopleMap.get(r.person)?.country} />
-                      <p>{arab ? D(r.note) : r.note}</p>
+                      <p>{linkPeople(arab ? D(r.note) : r.note, { ...L, seen: new Set([r.person]) })}</p>
                       <small>المصدر: {r.source.url ? <a href={r.source.url} target="_blank" rel="noopener noreferrer">{r.source.name}</a> : r.source.name}</small>
                     </li>
                   ))}
@@ -379,10 +382,10 @@ export default async function PersonPage({ params }: Props) {
                   {myArt.map((a) => <ArtCard key={a.slug} art={a} />)}
                   {musicWorks.map(({ w, i }) => (
                     <article key={`m${i}`} className="pp-music-card">
-                      <a href={`#work-${i}`} className="pp-music-face" aria-label={`مقطوعة ${w.title}`}>
+                      <a href={`#work-${i}`} className="pp-music-face" aria-label={`مقطوعة ${workTitle(w)}`}>
                         <span className="pp-music-icon" aria-hidden>♪</span>
                       </a>
-                      <h3><a href={`#work-${i}`}>{w.title}</a></h3>
+                      <h3><a href={`#work-${i}`}>{workTitle(w)}</a></h3>
                       <div className="meta">{[w.kind && w.kind !== "مقطوعة" ? w.kind : "مقطوعة", w.date ?? (w.year !== undefined ? D(w.year) : "")].filter(Boolean).join(" · ")}</div>
                     </article>
                   ))}

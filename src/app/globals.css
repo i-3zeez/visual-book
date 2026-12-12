@@ -329,12 +329,23 @@ button { font: inherit; color: inherit; }
 .reader-bar .bar-arrow svg { width: 18px; height: 18px; }
 .reader-bar .bar-arrow:hover, .reader-bar .bar-arrow:focus-visible { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .reader-bar .bar-arrow.is-empty { visibility: hidden; }
+/* مسافة بين السهمين واسم الكتاب حتى لا يغطّي نقشُ التأشير السهمين (طلب المالك 12 ديسمبر) */
+.reader-bar .title-nav { gap: 1.6rem; }
+.reader-bar .bar-arrow { position: relative; z-index: 1; }
+.reader-bar .title-nav .title::before { inset-inline: -1.1rem; }
 @media (min-width: 1181px) {
-  .reader-bar .title-nav { justify-content: flex-end; padding-inline-end: 1.25rem; }
+  .reader-bar .title-nav { justify-content: flex-end; padding-inline-end: clamp(0.5rem, 100vw - 1380px, 2.75rem); }
+  .reader-bar .title-nav .title { flex: none; }
+}
+/* الشاشات المتوسطة: شريط الأقسام أضيق داخل القارئ حتى يتّسع اسم الكتاب وسهماه */
+@media (min-width: 1181px) and (max-width: 1420px) {
+  .reader-bar .site-nav { gap: 0; margin-inline-start: 0.25rem; }
+  .reader-bar .site-nav > a, .reader-bar .nav-trigger { padding-inline: 0.38rem; font-size: 0.94rem; }
+  .reader-bar .title-nav { gap: 1.1rem; }
   .reader-bar .title-nav .title { text-align: center; }
 }
 @media (max-width: 560px) {
-  .reader-bar .title-nav { gap: 0.1rem; }
+  .reader-bar .title-nav { gap: 0.6rem; }
   .reader-bar .bar-arrow { width: 28px; height: 28px; }
   .reader-bar .bar-arrow svg { width: 15px; height: 15px; }
   .reader-bar .title-nav .title { min-width: 5.4rem; }
@@ -2029,6 +2040,25 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 }
 @keyframes rt-flag-in { from { opacity: 0; transform: rotate(4deg) translateY(-10px); } }
 .page-text:has(.rt-flag) { margin-top: 1.4rem; }
+/* الفاصل الوحيد: أعلى يسار الصفحة (طلب المالك 12 ديسمبر: لا ورقة في نهاية السطر) */
+.page-text:has(.rt-flag-slot .rt-tag) { margin-top: 1.6rem; }
+.rt-flag-slot { position: absolute; top: -2rem; inset-inline-end: -0.4rem; z-index: 3; }
+.rt-flag-slot .rt-tag-wrap { margin: 0; }
+.rt-flag-slot .rt-tag { font-size: 0.85rem; padding: 0.7em 1em 0.8em 1.25em; transform: rotate(4deg); }
+.rt-flag-slot .rt-tag:hover, .rt-flag-slot .rt-tag:focus-visible { transform: rotate(4deg) translateY(-2px); }
+/* زر الفاصل أسفل الصفحة بجانب «اقتباس» */
+.rt-tag-wrap.rt-tag-wrap-btn { margin: 0; font-size: 1rem; line-height: inherit; vertical-align: baseline; }
+.rt-tag-wrap-btn .rt-tag-note { top: calc(100% + 0.35rem); }
+.rt-row:has(.rt-tag-note) { margin-bottom: 2.4rem; }
+.rt-flag-slot .rt-pop, .rt-flag-slot .rt-login-msg { bottom: auto; top: calc(100% + 0.55rem); }
+.rt-flag-slot .rt-login-msg::after { top: auto; bottom: 100%; border-top-color: transparent; border-bottom-color: var(--ink); }
+.rt-flag-slot .rt-pop .rt-link { font-size: 0.9rem; font-weight: 700; }
+/* زر إزالة الاقتباس عند الضغط عليه خارج وضع الاقتباس */
+.rt-pick { position: fixed; z-index: 60; transform: translate(-50%, -100%); animation: fadein 0.15s ease; }
+.rt-pick-btn {
+  font: inherit; font-size: 0.85rem; cursor: pointer; padding: 0.4rem 0.9rem; border-radius: 999px;
+  background: var(--ink); color: var(--bg); border: 2px solid var(--hl); box-shadow: var(--shadow);
+}
 
 /* وضع الاقتباس: كل ما حول نص الكتاب يُظلَّل */
 .reader.quoting::before {
@@ -2039,7 +2069,7 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   z-index: 46; background: var(--surface); border-radius: 14px;
   box-shadow: 0 0 0 clamp(0.75rem, 2vw, 1.5rem) var(--surface), 0 30px 80px -20px rgba(0, 0, 0, 0.6);
 }
-.reader.quoting .page-end, .reader.quoting .notes, .reader.quoting .rt-flag, .reader.quoting .rt-tag-wrap { opacity: 0.12; pointer-events: none; }
+.reader.quoting .page-end, .reader.quoting .notes, .reader.quoting .rt-flag, .reader.quoting .rt-tag-wrap, .reader.quoting .rt-flag-slot { opacity: 0.12; pointer-events: none; }
 .reader.quoting .page-arrow, .reader.quoting .reader-bar { pointer-events: none; }
 .reader.quoting .quote-zone { cursor: text; }
 .reader.quoting .quote-zone ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }

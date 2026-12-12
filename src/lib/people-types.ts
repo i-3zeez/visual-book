@@ -70,6 +70,8 @@ export interface Work {
   title: string;
   /** العنوان بلغته الأصلية */
   titleOriginal?: string;
+  /** العنوان بالإنجليزية (الأعمال الموسيقية): يُعرض «العربي · English» (طلب أبو سعود 12 ديسمبر) */
+  titleEn?: string;
   year?: number;
   /** نص العرض للتاريخ إن احتاج، مثل «نحو 1503–1519» */
   date?: string;

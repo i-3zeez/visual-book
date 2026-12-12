@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { hasStoredSession, useSession } from "@/lib/auth";
 import { addHighlight, deleteProgress, listHighlights, removeHighlights, type Highlight } from "@/lib/account";
 import { clearProgress, MARK_COLORS, saveProgress, useProgress, type MarkColor } from "@/lib/preferences";
-import { QuoteIcon, UndoIcon } from "./Icons";
+import { QuoteIcon, StickyIcon, UndoIcon } from "./Icons";
 
 /**
  * أدوات العضو في القارئ: فاصل القراءة (Sticky note) والاقتباس المظلَّل.
@@ -96,19 +96,11 @@ function Swatches({ value, onPick, label }: { value: MarkColor | null; onPick: (
   );
 }
 
-/** الفاصل اللاصق أعلى الصفحة التي وضعه العضو عليها */
-export function BookmarkFlag({ slug, pageId }: { slug: string; pageId: string }) {
-  const member = useMember();
-  const progress = useProgress(slug);
-  if (!member || !progress || progress.pageId !== pageId || !progress.color) return null;
-  return <div className={`rt-flag hl-${progress.color}`} aria-label="فاصل"><span>فاصل</span></div>;
-}
-
 /**
- * الفاصل: ورقة لاصقة صغيرة في نهاية آخر سطر من نص الصفحة.
+ * الفاصل: زر «ضع الفاصل» أسفل الصفحة بجانب «اقتباس»، وورقة لاصقة «فاصل» أعلى يسار الصفحة بعد وضعه (والضغط عليها يفتح الخيارات نفسها).
  * كلمة «فاصل» مرسومة بـCSS (لا نص في الصفحة) كي لا تدخل في مواضع الاقتباس ولا في النسخ.
  */
-export function BookmarkTag({ slug, pageId }: { slug: string; pageId: string }) {
+export function BookmarkTag({ slug, pageId, variant = "flag" }: { slug: string; pageId: string; variant?: "flag" | "button" }) {
   const member = useMember();
   const progress = useProgress(slug);
   const here = member && progress?.pageId === pageId && !!progress.color;
@@ -148,15 +140,22 @@ export function BookmarkTag({ slug, pageId }: { slug: string; pageId: string }) 
     setNote("أُزيل الفاصل");
   };
 
+  const button = variant === "button";
+  // الورقة أعلى يسار الصفحة تظهر فقط بعد وضع الفاصل؛ والزر أسفل الصفحة دائماً
+  if (!button && !here) return null;
   return (
-    <span className="rt-tag-wrap" ref={boxRef} data-nosel="">
+    <span className={`rt-tag-wrap${button ? " rt-tag-wrap-btn" : ""}`} ref={boxRef} data-nosel="">
       <GateButton
         member={member} onMember={() => setOpen((o) => !o)} expanded={member ? open : undefined}
-        className={`rt-tag hl-${here ? progress!.color : "yellow"}${here ? " rt-on" : ""}`}
+        className={button
+          ? `btn rt-btn${here ? ` rt-on hl-${progress!.color}` : ""}`
+          : `rt-tag hl-${progress!.color} rt-on`}
         label={here ? "فاصل: فاصلك على هذه الصفحة" : "فاصل: ضع فاصلاً على هذه الصفحة"}
         inline
       >
-        <span className="rt-tag-label" data-label="فاصل" aria-hidden />
+        {button
+          ? <><StickyIcon /> <span data-label={here ? "فاصلك هنا" : "ضع الفاصل"} aria-hidden /></>
+          : <span className="rt-tag-label" data-label="فاصل" aria-hidden />}
       </GateButton>
       {open && (
         <span className="rt-pop rt-pop-tag" ref={popRef}>
@@ -171,10 +170,11 @@ export function BookmarkTag({ slug, pageId }: { slug: string; pageId: string }) 
 }
 
 /** زر الاقتباس أسفل الصفحة */
-export function ReaderTools({ quoting, onQuote }: { quoting: boolean; onQuote: () => void }) {
+export function ReaderTools({ slug, pageId, quoting, onQuote }: { slug: string; pageId: string; quoting: boolean; onQuote: () => void }) {
   const member = useMember();
   return (
     <div className="rt-row">
+      <div className="rt-item"><BookmarkTag slug={slug} pageId={pageId} variant="button" /></div>
       <div className="rt-item">
         <GateButton member={member} onMember={onQuote} pressed={member ? quoting : undefined} className="btn rt-btn" label="اقتباس">
           <QuoteIcon /> اقتباس
@@ -333,6 +333,42 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
     }
   }, [color, pageId, slug, textRef]);
 
+  // خارج وضع الاقتباس: الضغط على اقتباس محفوظ يُظهر زر «أزِل الاقتباس» بجانبه
+  const [picked, setPicked] = useState<{ h: Highlight; x: number; y: number } | null>(null);
+  const pickRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (quoting || !member) { setPicked(null); return; }
+    const root = textRef.current;
+    if (!root) return;
+    const onClick = (e: MouseEvent) => {
+      const sel = window.getSelection();
+      if (!sel || !sel.isCollapsed || sel.rangeCount === 0 || !root.contains(sel.anchorNode)) return;
+      const at = offsetOf(root, sel.anchorNode!, sel.anchorOffset);
+      const hit = itemsRef.current.find((h) => at >= h.start_at && at <= h.end_at && !h.id.startsWith("tmp-"));
+      setPicked(hit ? { h: hit, x: e.clientX, y: e.clientY } : null);
+    };
+    const close = (e: Event) => { if (!pickRef.current?.contains(e.target as Node) && !root.contains(e.target as Node)) setPicked(null); };
+    const onScroll = () => setPicked(null);
+    root.addEventListener("click", onClick);
+    document.addEventListener("pointerdown", close);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      root.removeEventListener("click", onClick);
+      document.removeEventListener("pointerdown", close);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [quoting, member, textRef]);
+
+  const removePicked = () => {
+    if (!picked) return;
+    const hit = picked.h;
+    setPicked(null);
+    setItems(itemsRef.current.filter((h) => h.id !== hit.id));
+    removeHighlights([hit.id])
+      .then(() => { historyRef.current.push({ added: null, removed: [hit] }); setCanUndo(true); setNote("أُزيل الاقتباس"); })
+      .catch(() => { setItems(itemsRef.current.concat(hit)); setNote("تعذّر الحفظ الآن"); });
+  };
+
   // الحاسوب: عند إفلات الفأرة. الجوال: بعد أن يستقرّ التحديد قليلاً
   useEffect(() => {
     if (!quoting || !member) return;
@@ -390,7 +426,19 @@ export function QuoteLayer({ slug, pageId, textRef, quoting, onDone }: {
 
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  if (!mounted || (!quoting && !note)) return null;
+  if (!mounted) return null;
+  if (picked && !quoting) {
+    return createPortal(
+      <div
+        ref={pickRef} className="rt-pick" role="dialog" aria-label="الاقتباس"
+        style={{ left: Math.min(Math.max(picked.x, 90), window.innerWidth - 90), top: Math.max(picked.y - 12, 60) }}
+      >
+        <button type="button" className={`rt-pick-btn hl-${picked.h.color}`} onClick={removePicked}>أزِل الاقتباس</button>
+      </div>,
+      document.body,
+    );
+  }
+  if (!quoting && !note) return null;
 
   return createPortal(
     <div className={`rt-quote-bar${quoting ? "" : " rt-quote-bar-note"}`} role={quoting ? "toolbar" : undefined} aria-label="أدوات الاقتباس">

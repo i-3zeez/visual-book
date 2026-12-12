@@ -136,7 +136,7 @@ export default async function BranchPage({ params }: Props) {
                 {groups.filter((g) => g.k.id !== "diseases").map(({ k, list }) => (
                   <section key={k.id} id={k.id} className="sc-kind sc-ledger">
                     <h3 className="sc-ledger-title">{k.name}</h3>
-                    <p className="sc-ledger-desc">{k.desc}</p>
+                    <p className="sc-ledger-desc">{linkPeople(k.desc, { linker })}</p>
                     <ol className="sc-ledger-list">
                       {list.map((e) => (
                         <li key={e.slug}>
@@ -158,7 +158,7 @@ export default async function BranchPage({ params }: Props) {
           ) : groups.map(({ k, list }) => (
             <section key={k.id} id={k.id} className="sc-kind">
               <h3 className="sc-kind-title">{k.name}</h3>
-              <p className="sc-kind-desc">{k.desc}</p>
+              <p className="sc-kind-desc">{linkPeople(k.desc, { linker })}</p>
               <div className="sc-grid">
                 {list.map((e) => (
                   <Link key={e.slug} href={scienceHref(e)} className="sc-card">

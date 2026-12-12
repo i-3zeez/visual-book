@@ -1,18 +1,28 @@
 /* ——— أقسام العلوم: سبعة فروع وأقسامها الفرعية ——— */
-.sc-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.2rem; padding: 1rem 0 4rem; }
+.sc-branches {
+  /* بطاقات أفقية مدمجة، ٣ في الصف والصف الأخير في الوسط (لا بطاقة يتيمة في طرف الصفحة) */
+  --sc-gap: 1.1rem;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sc-gap); padding: 1rem 0 4rem;
+}
 .sc-branch {
-  display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;
-  padding: 2rem 1.4rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.2);
+  flex: 0 1 calc((100% - 2 * var(--sc-gap)) / 3);
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto 1fr; column-gap: 1.1rem; row-gap: 0.25rem;
+  align-items: start; text-align: start;
+  padding: 1.25rem 1.3rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.2);
   background: var(--surface); color: var(--ink); text-decoration: none; position: relative; overflow: hidden;
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s;
 }
+.sc-branch > :not(.sc-branch-icon) { grid-column: 2; }
+.sc-branch .sc-branch-icon { grid-column: 1; grid-row: 1 / span 3; align-self: center; width: 3.2rem; text-align: center; }
+@media (max-width: 1000px) { .sc-branch { flex-basis: calc((100% - var(--sc-gap)) / 2); } }
+@media (max-width: 640px) { .sc-branch { flex-basis: 100%; } }
 .sc-branch:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover, var(--shadow)); border-color: var(--gold, var(--accent)); }
-.sc-branch-icon { font-size: 2.6rem; line-height: 1; color: var(--gold, var(--accent)); font-variant-emoji: text; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", serif; }
+.sc-branch-icon { font-size: 2.3rem; line-height: 1; color: var(--gold, var(--accent)); font-variant-emoji: text; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", serif; }
 .sc-branch-svg { display: block; height: 1em; width: auto; }
 .sc-branch-svg-wide { height: 0.95em; }
-.sc-branch strong { font-family: var(--font-display); font-weight: 400; font-size: 1.9rem; color: var(--accent); }
+.sc-branch strong { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; line-height: 1.5; color: var(--accent); }
 .sc-branch-tag { color: var(--ink-soft); }
-.sc-branch-subs { font-size: 0.85rem; color: var(--muted); line-height: 1.9; }
+.sc-branch-subs { font-size: 0.85rem; color: var(--muted); line-height: 1.8; margin-top: 0.2rem; }
 .sc-branch-count { font-size: 0.9rem; color: var(--muted); }
 
 .sc-switch { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 1.2rem; }

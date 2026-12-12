@@ -63,7 +63,7 @@
 /* «عن مَرقوم»: فهرس جانبي يتتبّع القسم الحالي (لون كحلي يناسب السمات الثلاث) */
 .about-layout { --spy: #2b4470; }
 [data-theme="sepia"] .about-layout { --spy: #2a3f66; }
-[data-theme="dark"] .about-layout { --spy: #8fa9d8; }
+[data-theme="dark"] .about-layout, [data-theme="dark"] .about-spy { --spy: var(--gold, #c9a45c); }
 .about-spy a {
   display: block; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.6; white-space: nowrap;
   transition: color 0.2s, background 0.2s, border-color 0.2s;

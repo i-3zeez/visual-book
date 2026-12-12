@@ -1,0 +1,42 @@
+/* ——— صفحة الموسيقى: المصطلحات والمقامات العربية ——— */
+.mg-hall { padding-bottom: 2rem; }
+.mg-hall .pp-hall-head span { font-size: 0.95rem; }
+.mg-groups { justify-content: center; margin-bottom: 0.5rem; }
+.mg-group { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
+.mg-group-title { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; color: var(--accent); margin: 1.6rem 0 0.8rem; }
+.mg-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.mg-term {
+  padding: 1.1rem 1.2rem 1.2rem; border-radius: var(--radius); background: var(--surface);
+  border: 1px solid var(--line); border-top: 2px solid var(--accent); line-height: 1.85;
+  scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem);
+}
+.mg-term h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; color: var(--accent); margin: 0 0 0.3rem; line-height: 1.5; }
+.mg-term h3 .latin { font-size: 0.95rem; margin-inline-start: 0.3rem; }
+.mg-term p { margin: 0.35rem 0; color: var(--ink-soft); }
+.mg-term .mg-meaning { color: var(--ink); font-weight: 700; }
+.mg-label { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
+.mg-examples { margin: 0.2rem 0 0; padding-inline-start: 1.2rem; color: var(--ink-soft); }
+.mg-examples li { margin: 0.15rem 0; }
+.mg-examples a.person-link, .mg-term p a.person-link { border-bottom: 1px dashed currentColor; }
+.mg-plays { display: grid; gap: 0.5rem; margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px dashed var(--line); }
+.mg-play-who { font-size: 0.88rem; color: var(--muted); text-decoration: none; border-bottom: 1px dashed currentColor; }
+.mg-sources { margin: 1.4rem 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.9; }
+.mg-more { display: inline-block; margin-top: 0.6rem; font-size: 0.9rem; }
+.mg-intro { max-width: 52rem; margin: 0 auto 1.4rem; line-height: 1.95; color: var(--ink-soft); }
+.mg-defs { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 1rem 0; }
+.mg-defs div { padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); }
+.mg-defs dt { font-family: var(--font-display); color: var(--accent); font-size: 1.2rem; }
+.mg-defs dd { margin: 0.2rem 0 0; font-size: 0.95rem; line-height: 1.8; }
+.mg-legend { font-size: 0.9rem; color: var(--muted); }
+.mq-tonic { display: block; font-family: var(--font-body, inherit); font-size: 0.9rem; color: var(--muted); }
+/* السلّم: النغمات صعوداً من اليمين، وبين كل نغمتين البُعد */
+.mq-scale { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0; margin: 0.6rem 0 0.5rem; padding: 0; }
+.mq-scale li { display: flex; align-items: center; }
+.mq-note {
+  min-width: 2.6rem; text-align: center; padding: 0.2rem 0.45rem; border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+  color: var(--accent); font-weight: 700; font-size: 0.95rem;
+}
+.mq-note sup { font-size: 0.7em; margin-inline-start: 0.1rem; color: var(--gold, var(--accent)); direction: ltr; unicode-bidi: isolate; }
+.mq-step { min-width: 1.6rem; text-align: center; font-size: 0.78rem; color: var(--muted); direction: ltr; unicode-bidi: isolate; }
+.mg-play-title { font-size: 0.92rem; color: var(--ink-soft); line-height: 1.7; }

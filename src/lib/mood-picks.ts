@@ -9,6 +9,7 @@ import { getPerson, personHref } from "./people";
 import { commonsAudioSources } from "./commons-audio";
 import { commonsPage } from "./art";
 import { MOOD_MUSIC } from "./mood-music";
+import { workTitle } from "@/lib/work-title";
 
 /**
  * مجمّع اقتراحات «المزاج الثقافي» من المحتوى الثابت، يُحسب وقت البناء.
@@ -106,7 +107,7 @@ export const getMoodPools = cache(async (): Promise<MoodPools> => {
       const w = p?.status === "hidden" ? undefined : p?.works.find((x) => x.title === work);
       if (!p || !w?.audio || (!w.audio.src && !w.audio.commons)) continue;
       pools[mood].music.push({
-        key: `music/${person}/${work}`, slot: "music", title: w.title, by: p.name,
+        key: `music/${person}/${work}`, slot: "music", title: workTitle(w), by: p.name,
         from: [w.kind, w.audio.part].filter(Boolean).join(" · "),
         excerpt: w.note, href: personHref(person),
         audio: {

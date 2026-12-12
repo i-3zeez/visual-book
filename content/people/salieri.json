@@ -40,7 +40,10 @@
     }
   },
   "summary": "قائد موسيقى البلاط في فيينا وأستاذ بيتهوفن وشوبرت وليست، الذي ظلمته أسطورة عداوته لموتسارت.",
-  "portrait": {"commons": "Antonio Salieri painted by Joseph Willibrord Mähler.jpg", "alt": "سالييري بريشة يوزف ميلر"},
+  "portrait": {
+    "commons": "Antonio Salieri painted by Joseph Willibrord Mähler.jpg",
+    "alt": "سالييري بريشة يوزف ميلر"
+  },
   "bio": {
     "early": [
       "وُلد في لينيانو قرب فيرونا لأسرة تاجر، وتيتّم في الخامسة عشرة، فأخذه المؤلّف غاسمان إلى فيينا."
@@ -61,16 +64,19 @@
   "works": [
     {
       "title": "الدانايد",
+      "titleEn": "Les Danaïdes",
       "year": 1784,
       "kind": "أوبرا"
     },
     {
       "title": "تارار",
+      "titleEn": "Tarare",
       "year": 1787,
       "kind": "أوبرا"
     },
     {
       "title": "القدّاس الجنائزي",
+      "titleEn": "Requiem",
       "year": 1804,
       "kind": "موسيقى دينية"
     }

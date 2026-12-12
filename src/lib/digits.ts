@@ -37,7 +37,7 @@ export function digitsFor(p: PersonLike) {
 /** مفاتيح لا تُحوَّل أرقامها: معرّفات وروابط وتواريخ آلية وأسماء ملفات ونصوص لاتينية */
 const KEEP = new Set([
   "slug", "commons", "src", "url", "wikidata", "date", "country", "countries", "href", "imslp", "nameLatin",
-  "titleOriginal", "to", "bySlug", "schools", "fields", "type", "license", "sources", "portrait", "audio", "moreAudio", "ref", "image",
+  "titleOriginal", "titleEn", "to", "bySlug", "schools", "fields", "type", "license", "sources", "portrait", "audio", "moreAudio", "ref", "image",
 ]);
 
 /** نسخة للعرض: كل نصوص الكائن بأرقام مشرقية (إلا المفاتيح الآلية أعلاه) */

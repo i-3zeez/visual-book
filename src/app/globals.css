@@ -2224,3 +2224,16 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 @media (prefers-reduced-motion: reduce) {
   :is(.pp-card, .pp-school, .sc-card:not(.sc-ledger-item)):is(:hover, :focus-visible) { transform: none; }
 }
+/* ألقاب الأعضاء وألوانها (src/lib/member-titles.tsx): الفاتح والبنّي ثم الداكن */
+.mt { font-weight: 600; }
+.mt-scholar { color: var(--accent); }
+.mt-researcher { color: #0e8a9e; }
+.mt-contemplative { color: #6b7280; }
+.mt-connoisseur { color: #b02aa8; }
+.mt-passionate { color: #1d8fd1; }
+[data-theme="dark"] .mt-researcher { color: #3fd0e0; }
+[data-theme="dark"] .mt-contemplative { color: #a3a9b4; }
+[data-theme="dark"] .mt-connoisseur { color: #ec6be3; }
+[data-theme="dark"] .mt-passionate { color: #6cc4ff; }
+.mt.mt-plain { color: var(--ink); }
+.acc-menu-name .mt { font-family: var(--font-body, inherit); font-size: 0.8rem; }

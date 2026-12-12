@@ -16,7 +16,7 @@ export default function AccountPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container acc-page">
+      <main className="container acc-page acc-page-wide">
         <AccountClient />
       </main>
       <SiteFooter />

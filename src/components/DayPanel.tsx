@@ -1,5 +1,7 @@
 "use client";
 
+import { membersOnDay, type MemberDay } from "@/lib/members-day";
+import { MemberDayText } from "./MembersOnThisDay";
 import Link from "next/link";
 import { Flag } from "./Flag";
 import { DayWeather } from "./DayWeather";
@@ -111,6 +113,8 @@ function useStickyFit(ref: React.RefObject<HTMLElement | null>) {
   }, [ref]);
 }
 
+type PanelItem = DayItem | { member: MemberDay };
+
 export function DayPanel() {
   const panelRef = useRef<HTMLElement>(null);
   useAlignWithLogo(panelRef);
@@ -125,7 +129,7 @@ export function DayPanel() {
     ? (`${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}` as DayKey)
     : null;
 
-  const [items, setItems] = useState<DayItem[] | null>(null);
+  const [items, setItems] = useState<PanelItem[] | null>(null);
   const [idx, setIdx] = useState(0);
   const [nudge, setNudge] = useState(0); // يُعيد مؤقّت التبديل التلقائي بعد كل ضغطة سهم
   const step = (d: number) => {
@@ -137,13 +141,17 @@ export function DayPanel() {
   useEffect(() => {
     if (!day) return;
     let alive = true;
-    fetch(`/on-this-day/data/${day}.json`)
-      .then((r) => (r.ok ? r.json() : []))
-      .then((list: DayItem[]) => {
+    // ذكريات اليوم الثابتة + أعضاء مَرقوم الذين انضمّوا أو وُلدوا فيه (أولاً، كي يرى العضو نفسه)
+    Promise.all([
+      fetch(`/on-this-day/data/${day}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => []),
+      membersOnDay(day).catch(() => []),
+    ])
+      .then(([days, members]: [DayItem[], MemberDay[]]) => {
         if (!alive) return;
-        // يبدأ من موضع عشوائي كي لا يرى الزائر الحدث نفسه أولاً في كل صفحة
+        const list: PanelItem[] = [...members.map((member) => ({ member })), ...days];
+        // يبدأ من موضع عشوائي كي لا يرى الزائر الحدث نفسه أولاً في كل صفحة، إلا إن كان في اليوم أعضاء فيبدأ بهم
         setItems(list);
-        setIdx(list.length ? Math.floor(Math.random() * list.length) : 0);
+        setIdx(members.length || !list.length ? 0 : Math.floor(Math.random() * list.length));
       })
       .catch(() => alive && setItems([]));
     return () => { alive = false; };
@@ -168,8 +176,10 @@ export function DayPanel() {
   const greg = digits(`${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}م`);
   const dayName = digits(`${Number(day.slice(3))} ${MONTHS[Number(day.slice(0, 2)) - 1]}`);
 
-  const it = items?.length ? items[idx % items.length] : null;
-  const yearText = it ? digits(it.year < 0 ? `${-it.year} ق.م` : `${it.year}م`) : "";
+  const cur = items?.length ? items[idx % items.length] : null;
+  const member = cur && "member" in cur ? cur.member : null;
+  const it = cur && !("member" in cur) ? cur : null;
+  const yearText = it ? digits(it.year < 0 ? `${-it.year} ق.م` : `${it.year}م`) : member?.year ? digits(`${member.year}م`) : "";
 
   return (
     <aside ref={panelRef} className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
@@ -200,7 +210,15 @@ export function DayPanel() {
 
       <section className="dp-otd" aria-label="في مثل هذا اليوم">
         <h2 className="dp-otd-title"><span aria-hidden>✦</span> في مثل هذا اليوم</h2>
-        {it ? (
+        {member ? (
+          <div key={`${day}-${idx}`} className="dp-event dp-event-member">
+            <div className="dp-event-meta">
+              {yearText && <span className="dp-event-year">{yearText}</span>}
+              <span className="dp-event-kind">{member.kind === "join" ? "من أعضاء مَرقوم" : "ميلاد عضو"}</span>
+            </div>
+            <p className="dp-event-text"><MemberDayText m={member} /></p>
+          </div>
+        ) : it ? (
           <div key={`${day}-${idx}`} className="dp-event">
             <div className="dp-event-meta">
               <span className="dp-event-year">{yearText}</span>

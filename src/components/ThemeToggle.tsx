@@ -13,7 +13,7 @@ export function ThemeToggle() {
   return (
     <button
       type="button"
-      className="icon-btn"
+      className="icon-btn theme-btn"
       onClick={() => update({ theme: next })}
       aria-label={`السمة الحالية: ${LABEL[prefs.theme]}. التبديل إلى ${LABEL[next]}`}
       title={`الوضع ${LABEL[next]}`}

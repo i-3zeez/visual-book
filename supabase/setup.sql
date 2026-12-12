@@ -111,3 +111,71 @@ alter table public.highlights enable row level security;
 drop policy if exists "own highlights" on public.highlights;
 create policy "own highlights" on public.highlights for all to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+
+-- ——— الهوية الشخصية والثقافية (2026-12-12) ———
+-- تاريخ الميلاد (يُخفى عن العرض إن شاء العضو) وتاريخ الانضمام إلى مَرقوم
+alter table public.profiles add column if not exists birthdate date
+  check (birthdate is null or birthdate >= date '1900-01-01');
+alter table public.profiles add column if not exists hide_birthdate boolean not null default false;
+alter table public.profiles add column if not exists joined_at timestamptz;
+update public.profiles p set joined_at = u.created_at from auth.users u where u.id = p.id and p.joined_at is null;
+alter table public.profiles alter column joined_at set default now();
+
+-- الإعجاب بالأعلام ومواد العلوم: نوع «topic» واسم المادّة وقسمها محفوظة مع الإعجاب
+alter table public.favorites drop constraint if exists favorites_kind_check;
+alter table public.favorites add constraint favorites_kind_check check (kind in ('book', 'art', 'person', 'topic'));
+alter table public.favorites add column if not exists title text check (title is null or char_length(title) <= 200);
+alter table public.favorites add column if not exists section text check (section is null or char_length(section) <= 120);
+alter table public.favorites add column if not exists section_href text check (section_href is null or char_length(section_href) <= 200);
+
+-- كتبي: «أرغب في قراءته» و«أتممت قراءته» (و«أقرؤه حالياً» يُعرف من موضع القراءة)
+create table if not exists public.book_status (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  book text not null check (char_length(book) <= 120),
+  status text not null check (status in ('want', 'finished')),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, book)
+);
+alter table public.book_status enable row level security;
+drop policy if exists "own book status" on public.book_status;
+create policy "own book status" on public.book_status for all to authenticated
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+
+-- «في مثل هذا اليوم»: من انضمّ ومن وُلد من الأعضاء في يوم معيّن (اسم العرض والصورة فقط، بلا سنة الميلاد)
+create or replace function public.members_on_day(m int, d int)
+returns table (id uuid, name text, avatar_url text, kind text, year int)
+language sql stable security definer set search_path = '' as $$
+  (select p.id, p.display_name, p.avatar_url, 'join'::text,
+          extract(year from p.joined_at at time zone 'Asia/Riyadh')::int
+     from public.profiles p
+    where p.display_name <> '' and p.joined_at is not null
+      and extract(month from p.joined_at at time zone 'Asia/Riyadh') = m
+      and extract(day from p.joined_at at time zone 'Asia/Riyadh') = d
+    order by p.joined_at limit 40)
+  union all
+  (select p.id, p.display_name, p.avatar_url, 'birth'::text, null::int
+     from public.profiles p
+    where p.display_name <> '' and p.birthdate is not null and not p.hide_birthdate
+      and extract(month from p.birthdate) = m and extract(day from p.birthdate) = d
+    limit 40);
+$$;
+revoke all on function public.members_on_day(int, int) from public;
+grant execute on function public.members_on_day(int, int) to anon, authenticated;
+
+-- الهوية الثقافية العامة لعضو: اسمه وصورته وانضمامه وميلاده (يوم وشهر، إن لم يُخفه) وأعلامه ومواضيعه المفضّلة
+create or replace function public.member_public(uid uuid)
+returns json language sql stable security definer set search_path = '' as $$
+  select json_build_object(
+    'name', p.display_name,
+    'avatar', p.avatar_url,
+    'joined', p.joined_at,
+    'birthday', case when p.hide_birthdate or p.birthdate is null then null else to_char(p.birthdate, 'MM-DD') end,
+    'likes', coalesce((
+      select json_agg(json_build_object('kind', f.kind, 'slug', f.slug, 'title', f.title, 'section', f.section,
+                                        'section_href', f.section_href, 'created_at', f.created_at) order by f.created_at desc)
+        from public.favorites f where f.user_id = p.id and f.kind in ('person', 'topic')), '[]'::json)
+  )
+  from public.profiles p where p.id = uid and p.display_name <> '';
+$$;
+revoke all on function public.member_public(uuid) from public;
+grant execute on function public.member_public(uuid) to anon, authenticated;

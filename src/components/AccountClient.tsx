@@ -1,30 +1,50 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { authEnabled, callbackUrl, getSupabase, memberHref, NEXT_KEY, SOCIAL, useSession } from "@/lib/auth";
+import { changeEmail, deleteAccount, loadProfile, PROFILE_LIMITS, saveProfile, uploadAvatar, type Profile } from "@/lib/account";
+import { MEMBER_TITLE } from "@/lib/members-day";
+import { initialOf } from "./AccountButton";
 import { isOwnerId } from "@/lib/owners";
-import { authEnabled, callbackUrl, getSupabase, SOCIAL, useSession } from "@/lib/auth";
-import {
-  listHighlights, removeHighlights, type Highlight,
-  deleteAccount, listFavorites, loadProfile, PROFILE_LIMITS, saveProfile, setFavorite, syncReading, uploadAvatar,
-  type Profile,
-} from "@/lib/account";
-import { getProgress, localProgressSlugs } from "@/lib/preferences";
-import { NEXT_KEY } from "@/lib/auth";
-import { KIND_LABEL, type MyEntry } from "@/lib/submission-types";
-import { arabicNumber } from "@/lib/text";
-import { Stars } from "./BookReviews";
-import { HeartIcon } from "./Icons";
 
-export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[] }
+export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string }
 
-const errMsg = (e: unknown, fallback: string) =>
+export const errMsg = (e: unknown, fallback: string) =>
   e instanceof TypeError ? "تعذّر الاتصال. تأكّد من الإنترنت وحاول مرة أخرى." : fallback;
 
-/** صفحة «حسابي»: شاشة الدخول للزائر، ولوحة العضو بعد دخوله */
-export function AccountClient({ books }: { books: AccountBook[] }) {
-  // force: هذه الصفحة تقرأ الجلسة دائماً، وهي أيضاً صفحة الرجوع من رابط الإيميل وقوقل وآبل
+/** صفحة «حسابي» = الهوية الشخصية: شاشة الدخول للزائر، ثم صورة العضو واسمه وبريده وميلاده */
+export function AccountClient() {
+  return <MemberGate>{(ctx) => <PersonalIdentity {...ctx} />}</MemberGate>;
+}
+
+export interface MemberCtx {
+  profile: Profile;
+  setProfile: (p: Profile) => void;
+  email: string;
+  userId: string;
+}
+
+/**
+ * يحرس صفحات العضو: الزائر يرى شاشة الدخول، والعضو الجديد بلا اسم عرض يُطلب منه أولاً،
+ * ثم تُعرض الصفحة بملفّه الشخصي.
+ */
+export function MemberGate({ children }: { children: (ctx: MemberCtx) => ReactNode }) {
+  // force: هذه الصفحات تقرأ الجلسة دائماً، و«حسابي» أيضاً صفحة الرجوع من رابط الإيميل وقوقل وآبل
   const { ready, session } = useSession(true);
+  const [profile, setProfile] = useState<Profile | null>(null);
+  const [failed, setFailed] = useState(false);
+  const uid = session?.user.id;
+
+  useEffect(() => {
+    if (!uid) return;
+    // بعد الرجوع من رابط الدخول: تنظيف العنوان من الرموز
+    if (location.hash.includes("access_token")) history.replaceState(null, "", location.pathname + location.search);
+    let alive = true;
+    loadProfile().then((p) => alive && setProfile(p)).catch(() => alive && setFailed(true));
+    return () => { alive = false; };
+  }, [uid]);
+
   if (!authEnabled) {
     return (
       <section className="acc-card acc-center">
@@ -34,8 +54,45 @@ export function AccountClient({ books }: { books: AccountBook[] }) {
     );
   }
   if (!ready) return <p className="acc-muted acc-center" aria-live="polite">لحظة…</p>;
-  if (session && returnTo()) return <p className="acc-muted acc-center" aria-live="polite">لحظات…</p>;
-  return session ? <Dashboard books={books} email={session.user.email ?? ""} owner={isOwnerId(session.user.id)} /> : <SignIn />;
+  if (!session) return <SignIn />;
+  if (failed) return <p className="vs-error acc-center" role="alert">تعذّر تحميل ملفّك الآن. حدّث الصفحة بعد قليل.</p>;
+  if (!profile) return <p className="acc-muted acc-center" aria-live="polite">لحظات…</p>;
+  if (!profile.display_name.trim()) return <NameGate profile={profile} onSaved={setProfile} />;
+  if (returnTo()) return <p className="acc-muted acc-center" aria-live="polite">لحظات…</p>;
+  return <>{children({ profile, setProfile, email: session.user.email ?? "", userId: session.user.id })}</>;
+}
+
+/** بعد أوّل دخول: اسم العرض شرط قبل أيّ شيء */
+function NameGate({ profile, onSaved }: { profile: Profile; onSaved: (p: Profile) => void }) {
+  const [name, setName] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  async function save(e: React.FormEvent) {
+    e.preventDefault();
+    const n = name.trim();
+    if (n.length < 2) return setError("اكتب اسم عرض من حرفين على الأقل.");
+    setBusy(true);
+    setError(null);
+    try { onSaved(await saveProfile({ ...profile, display_name: n })); } catch (err) {
+      setBusy(false);
+      setError(errMsg(err, "تعذّر الحفظ. حاول مرة أخرى."));
+    }
+  }
+  return (
+    <section className="acc-card acc-signin">
+      <div className="vs-star" aria-hidden>✦</div>
+      <h1>أهلاً بك في مَرقوم</h1>
+      <form className="acc-form" onSubmit={save} noValidate>
+        <label className="vs-field">
+          <span className="vs-label">اسم العرض</span>
+          <input autoFocus maxLength={PROFILE_LIMITS.name} value={name} autoComplete="nickname" onChange={(e) => setName(e.target.value)} />
+        </label>
+        <p className="acc-note">هذا الاسم هو الذي سيظهر أسفل مشاركاتك في مَرقوم</p>
+        {error && <p className="vs-error" role="alert">{error}</p>}
+        <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? "يُحفظ…" : "متابعة"}</button>
+      </form>
+    </section>
+  );
 }
 
 /**
@@ -229,37 +286,64 @@ function SignIn() {
   );
 }
 
-// ——————————————————— لوحة العضو ———————————————————
 
-const STATUS_LABEL: Record<MyEntry["status"], string> = { pending: "قيد المراجعة", approved: "منشورة", rejected: "لم تُقبل" };
+/** التاريخ والوقت بالضبط بتوقيت الرياض: «١٢ ديسمبر ٢٠٢٦، ٣:٠٥ م» */
+const whenFmt = (() => {
+  try {
+    return new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-arab", {
+      timeZone: "Asia/Riyadh", year: "numeric", month: "long", day: "numeric", hour: "numeric", minute: "2-digit",
+    });
+  } catch { return null; }
+})();
+export const fmtWhen = (iso?: string | null) => (iso && whenFmt ? whenFmt.format(new Date(iso)) : "");
+const dateFmt = (() => {
+  try { return new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-arab", { timeZone: "Asia/Riyadh", year: "numeric", month: "long", day: "numeric" }); } catch { return null; }
+})();
+export const fmtDate = (iso?: string | null) => (iso && dateFmt ? dateFmt.format(new Date(iso)) : "");
 
-function Dashboard({ books, email, owner }: { books: AccountBook[]; email: string; owner: boolean }) {
-  const bySlug = new Map(books.map((b) => [b.slug, b]));
-  const [profile, setProfile] = useState<Profile | null>(null);
-  const [draft, setDraft] = useState<Profile>({ display_name: "", bio: "", avatar_url: null });
+/** صورة العضو، أو أوّل حرف من اسم عرضه */
+export function MemberAvatar({ src, name, className = "acc-avatar" }: { src: string | null | undefined; name: string; className?: string }) {
+  return (
+    <span className={className}>
+      {src ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={src} alt="" referrerPolicy="no-referrer" />
+      ) : <span aria-hidden>{initialOf(name)}</span>}
+    </span>
+  );
+}
+
+// ——————————————————— الهوية الشخصية ———————————————————
+
+function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
+  const [draft, setDraft] = useState<Profile>(profile);
   const [saving, setSaving] = useState<"idle" | "saving" | "saved">("idle");
   const [avatarBusy, setAvatarBusy] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
-  const [favs, setFavs] = useState<string[] | null>(null);
-  const [reading, setReading] = useState<string[] | null>(null);
-  const [entries, setEntries] = useState<MyEntry[] | null>(null);
-  const [quotes, setQuotes] = useState<Highlight[] | null>(null);
-  const [confirmDelete, setConfirmDelete] = useState("");
+  const [newEmail, setNewEmail] = useState("");
+  const [emailState, setEmailState] = useState<{ busy?: boolean; sent?: string; error?: string }>({});
   const [deleting, setDeleting] = useState(false);
   const [deleteError, setDeleteError] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
 
+  // الرجوع من رابط تأكيد البريد الجديد
+  const [emailChanged, setEmailChanged] = useState(false);
   useEffect(() => {
-    // بعد الرجوع من رابط الدخول: تنظيف العنوان من الرموز
-    if (location.hash.includes("access_token")) history.replaceState(null, "", location.pathname);
-    loadProfile().then((p) => { setProfile(p); setDraft(p); }).catch(() => setProfileError("تعذّر تحميل ملفّك الآن."));
-    listFavorites().then(setFavs).catch(() => setFavs([]));
-    listHighlights().then(setQuotes).catch(() => setQuotes([]));
-    syncReading(localProgressSlugs()).then(setReading).catch(() => setReading(localProgressSlugs()));
-    getToken().then((t) => fetch("/api/me", { headers: { Authorization: `Bearer ${t}` }, cache: "no-store" }))
-      .then((r) => (r.ok ? r.json() : { items: [] }))
-      .then((d: { items?: MyEntry[] }) => setEntries(d.items ?? []))
-      .catch(() => setEntries([]));
+    if (/type=email_change/.test(location.hash) || /message=/.test(location.hash)) {
+      setEmailChanged(true);
+      history.replaceState(null, "", location.pathname);
+    }
+    // قالب الرسالة برابط marqom.net نفسه: /account?token_hash=…&type=email_change
+    const q = new URLSearchParams(location.search);
+    const tokenHash = q.get("token_hash");
+    if (tokenHash && q.get("type") === "email_change") {
+      history.replaceState(null, "", location.pathname);
+      getSupabase()
+        .then((sb) => sb.auth.verifyOtp({ token_hash: tokenHash, type: "email_change" }))
+        .then(({ error }) => { if (!error) setEmailChanged(true); })
+        .catch(() => undefined);
+    }
   }, []);
 
   async function getToken() {
@@ -269,6 +353,7 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
 
   async function onSave(e: React.FormEvent) {
     e.preventDefault();
+    if (draft.display_name.trim().length < 2) return setProfileError("اسم العرض مطلوب (حرفان على الأقل).");
     setProfileError(null);
     setSaving("saving");
     try {
@@ -292,9 +377,9 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
     setAvatarBusy(true);
     try {
       const url = await uploadAvatar(file);
-      const saved = await saveProfile({ ...draft, avatar_url: url });
+      const saved = await saveProfile({ ...profile, avatar_url: url });
       setProfile(saved);
-      setDraft(saved);
+      setDraft((d) => ({ ...d, avatar_url: saved.avatar_url }));
     } catch (err) {
       setProfileError(errMsg(err, "تعذّر رفع الصورة. جرّب صورة أخرى."));
     } finally {
@@ -302,16 +387,33 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
     }
   }
 
-  async function removeEntry(id: string) {
-    if (!confirm("تحذف هذه المشاركة نهائياً؟")) return;
-    const t = await getToken();
-    const res = await fetch(`/api/me?id=${encodeURIComponent(id)}`, { method: "DELETE", headers: { Authorization: `Bearer ${t}` } });
-    if (res.ok) setEntries((l) => l?.filter((x) => x.id !== id) ?? l);
+  async function removeAvatar() {
+    setAvatarBusy(true);
+    try {
+      const saved = await saveProfile({ ...profile, avatar_url: null });
+      setProfile(saved);
+      setDraft((d) => ({ ...d, avatar_url: null }));
+    } catch (err) {
+      setProfileError(errMsg(err, "تعذّر إزالة الصورة."));
+    } finally {
+      setAvatarBusy(false);
+    }
   }
 
-  async function unfav(slug: string) {
-    setFavs((l) => l?.filter((s) => s !== slug) ?? l);
-    await setFavorite(slug, false).catch(() => setFavs((l) => (l ? [slug, ...l] : l)));
+  async function onEmail(e: React.FormEvent) {
+    e.preventDefault();
+    const addr = newEmail.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(addr)) return setEmailState({ error: "اكتب بريداً إلكترونياً صحيحاً." });
+    if (addr.toLowerCase() === email.toLowerCase()) return setEmailState({ error: "هذا بريدك الحالي." });
+    setEmailState({ busy: true });
+    try {
+      await changeEmail(addr);
+      setEmailState({ sent: addr });
+      setNewEmail("");
+    } catch (err) {
+      const status = (err as { status?: number })?.status;
+      setEmailState({ error: status === 429 ? "طلبات كثيرة في وقت قصير. انتظر دقيقة ثم حاول." : errMsg(err, "تعذّر تغيير البريد. قد يكون مستعملاً في حساب آخر.") });
+    }
   }
 
   async function signOut() {
@@ -320,30 +422,30 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
     try { sessionStorage.removeItem("vb:synced"); } catch { /* ممنوع */ }
   }
 
-  async function onDelete(e: React.FormEvent) {
-    e.preventDefault();
-    if (confirmDelete.trim().replace(/[\u064B-\u0652\u0640]/g, "").replace(/[أإآ]/g, "ا") !== "احذف") return setDeleteError("اكتب كلمة «احذف» للتأكيد.");
+  async function confirmDelete() {
     setDeleting(true);
     setDeleteError(null);
     try {
       await deleteAccount(await getToken());
-      location.assign("/");
+      location.replace("/");
     } catch (err) {
       setDeleting(false);
+      dialogRef.current?.close();
       setDeleteError(errMsg(err, "تعذّر حذف الحساب الآن. حاول بعد قليل."));
     }
   }
 
-  const dirty = profile && (draft.display_name !== profile.display_name || draft.bio !== profile.bio);
-  const readingBooks = (reading ?? [])
-    .map((slug) => ({ book: bySlug.get(slug), p: getProgress(slug) }))
-    .filter((x): x is { book: AccountBook; p: NonNullable<ReturnType<typeof getProgress>> } => !!x.book && !!x.p)
-    .sort((a, b) => b.p.updatedAt - a.p.updatedAt);
-  const reviews = entries?.filter((x) => x.kind === "review") ?? [];
-  const works = entries?.filter((x) => x.kind !== "review") ?? [];
+  const dirty = draft.display_name !== profile.display_name || draft.bio !== profile.bio
+    || (draft.birthdate ?? "") !== (profile.birthdate ?? "") || !!draft.hide_birthdate !== !!profile.hide_birthdate;
+  const today = new Date().toISOString().slice(0, 10);
 
   return (
     <div className="acc-dash">
+      <nav className="pp-toc pp-toc-center acc-tabs" aria-label="حسابي">
+        <Link href="/account" aria-current="page">الهوية الشخصية</Link>
+        <Link href="/account/culture">الهوية الثقافية</Link>
+      </nav>
+
       <section className="acc-card acc-profile" aria-labelledby="acc-h">
         <div className="acc-avatar-wrap">
           <button type="button" className="acc-avatar" onClick={() => fileRef.current?.click()} disabled={avatarBusy} aria-label="غيّر صورتك">
@@ -351,23 +453,26 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
               // eslint-disable-next-line @next/next/no-img-element
               <img src={draft.avatar_url} alt="" referrerPolicy="no-referrer" />
             ) : (
-              <span aria-hidden>{(draft.display_name || email || "؟").trim().charAt(0)}</span>
+              <span aria-hidden>{initialOf(draft.display_name)}</span>
             )}
             <i>{avatarBusy ? "يُرفع…" : "غيّر الصورة"}</i>
           </button>
           <input ref={fileRef} type="file" accept="image/jpeg,image/png,image/webp" hidden onChange={onAvatar} />
+          {draft.avatar_url && <button type="button" className="acc-link acc-small" onClick={removeAvatar} disabled={avatarBusy}>أزِل الصورة</button>}
+          <span className="acc-title-badge">{MEMBER_TITLE}</span>
         </div>
         <form className="acc-form" onSubmit={onSave} noValidate>
-          <h1 id="acc-h">حسابي</h1>
-          <p className="acc-muted acc-small" dir="ltr">{email}</p>
-          {owner && <p className="acc-small"><Link href="/admin">لوحة المراجعة (صاحب الموقع)</Link></p>}
+          <h1 id="acc-h">الهوية الشخصية</h1>
+          {profile.joined_at && <p className="acc-muted acc-small">انضممت إلى مَرقوم في {fmtDate(profile.joined_at)}</p>}
+          {isOwnerId(userId) && <p className="acc-small"><Link href="/admin">لوحة المراجعة (صاحب الموقع)</Link></p>}
           <label className="vs-field">
             <span className="vs-label">اسم العرض</span>
             <input
               maxLength={PROFILE_LIMITS.name} value={draft.display_name} autoComplete="nickname"
-              onChange={(e) => setDraft({ ...draft, display_name: e.target.value })} placeholder="كما تحبّ أن يظهر على مشاركاتك"
+              onChange={(e) => setDraft({ ...draft, display_name: e.target.value })}
             />
           </label>
+          <p className="acc-note">هذا الاسم هو الذي سيظهر أسفل مشاركاتك في مَرقوم</p>
           <label className="vs-field">
             <span className="vs-label">نبذة عنك <i>اختياري</i></span>
             <textarea
@@ -375,149 +480,71 @@ function Dashboard({ books, email, owner }: { books: AccountBook[]; email: strin
               onChange={(e) => setDraft({ ...draft, bio: e.target.value })} placeholder="سطران عنك وعن قراءاتك"
             />
           </label>
+          <label className="vs-field">
+            <span className="vs-label">تاريخ الميلاد <i>اختياري</i></span>
+            <input type="date" dir="ltr" min="1900-01-01" max={today} value={draft.birthdate ?? ""}
+              onChange={(e) => setDraft({ ...draft, birthdate: e.target.value || null })} />
+          </label>
+          <label className="acc-check">
+            <input type="checkbox" checked={!!draft.hide_birthdate} onChange={(e) => setDraft({ ...draft, hide_birthdate: e.target.checked })} />
+            <span>أخفِ تاريخ ميلادي عن العرض</span>
+          </label>
+          <p className="acc-muted acc-small">
+            {draft.hide_birthdate || !draft.birthdate
+              ? "لن يظهر ميلادك لأحد."
+              : <>في يوم ميلادك يظهر اسمك ولقبك «{MEMBER_TITLE}» في «في مثل هذا اليوم» (اليوم والشهر فقط، بلا سنة الميلاد).</>}
+          </p>
           {profileError && <p className="vs-error" role="alert">{profileError}</p>}
           <div className="vs-actions">
             <button className="btn btn-primary" type="submit" disabled={!dirty || saving === "saving"}>
               {saving === "saving" ? "يُحفظ…" : saving === "saved" ? "حُفظ ✓" : "احفظ التغييرات"}
             </button>
-            <button className="btn" type="button" onClick={signOut}>تسجيل الخروج</button>
+            <Link className="btn" href={memberHref(userId)}>صفحتي كما يراها الأعضاء</Link>
           </div>
         </form>
       </section>
 
-      <section className="acc-card" aria-labelledby="acc-fav">
-        <h2 id="acc-fav"><HeartIcon /> مفضّلتي</h2>
-        {favs === null ? <p className="acc-muted">…</p> : favs.length === 0 ? (
-          <p className="acc-muted">لا كتب في مفضّلتك بعد. اضغط «أضف إلى مفضّلتي» في صفحة أيّ كتاب.</p>
+      <section className="acc-card" aria-labelledby="acc-email">
+        <h2 id="acc-email">البريد الإلكتروني</h2>
+        <p className="acc-muted">بريدك الحالي: <bdi dir="ltr">{email}</bdi></p>
+        {emailChanged && <p className="acc-sent" role="status">تمّ تأكيد بريدك ✓</p>}
+        {emailState.sent ? (
+          <p className="acc-sent" role="status">
+            أرسلنا رابط تأكيد إلى <bdi dir="ltr">{emailState.sent}</bdi>. لن يتغيّر بريدك حتى تضغط الرابط في الرسالة (وقد يصلك تأكيد على بريدك الحالي أيضاً).
+          </p>
         ) : (
-          <ul className="acc-books">
-            {favs.map((slug) => bySlug.get(slug)).filter((b): b is AccountBook => !!b).map((b) => (
-              <li key={b.slug}>
-                <Link href={`/books/${b.slug}`} className="acc-book">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={b.cover} alt="" loading="lazy" />
-                  <span><strong>{b.title}</strong><small>{b.author}</small></span>
-                </Link>
-                <button type="button" className="acc-link" onClick={() => unfav(b.slug)}>أزِل</button>
-              </li>
-            ))}
-          </ul>
+          <form className="acc-form acc-inline-form" onSubmit={onEmail} noValidate>
+            <label className="vs-field">
+              <span className="vs-label">البريد الجديد</span>
+              <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={newEmail} onChange={(e) => setNewEmail(e.target.value)} placeholder="name@example.com" />
+            </label>
+            {emailState.error && <p className="vs-error" role="alert">{emailState.error}</p>}
+            <button className="btn" type="submit" disabled={emailState.busy}>{emailState.busy ? "لحظات…" : "غيّر البريد"}</button>
+          </form>
         )}
       </section>
 
-      <section className="acc-card" aria-labelledby="acc-read">
-        <h2 id="acc-read">أقرأ الآن</h2>
-        {reading === null ? <p className="acc-muted">…</p> : readingBooks.length === 0 ? (
-          <p className="acc-muted">ابدأ أيّ كتاب أو قصيدة وسيُحفظ موضعك هنا وعلى كل أجهزتك.</p>
-        ) : (
-          <ul className="acc-books">
-            {readingBooks.map(({ book: b, p }) => {
-              const idx = Math.max(0, b.pageIds.indexOf(p.pageId));
-              const pct = ((idx + 1) / Math.max(1, b.pageIds.length)) * 100;
-              return (
-                <li key={b.slug}>
-                  <Link href={`/books/${b.slug}/read/${b.pageIds.includes(p.pageId) ? p.pageId : b.pageIds[0]}`} className="acc-book">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={b.cover} alt="" loading="lazy" />
-                    <span>
-                      <strong>{b.title}</strong>
-                      <small>صفحة {arabicNumber(idx + 1)} من {arabicNumber(b.pageIds.length)}</small>
-                      <span className="progress-track" aria-hidden><span style={{ width: `${pct}%` }} /></span>
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
-      <section className="acc-card" aria-labelledby="acc-quotes">
-        <h2 id="acc-quotes">اقتباساتي</h2>
-        {quotes === null ? <p className="acc-muted">…</p> : quotes.length === 0 ? (
-          <p className="acc-muted">لا اقتباسات بعد. اضغط «اقتباس» أسفل أيّ صفحة في القارئ ثم حدّد ما أعجبك.</p>
-        ) : (
-          <ul className="acc-quotes">
-            {quotes.map((q) => {
-              const b = bySlug.get(q.book);
-              const idx = b ? b.pageIds.indexOf(q.page_id) : -1;
-              return (
-                <li key={q.id} className={`hl-${q.color}`}>
-                  <blockquote>«{q.quote}»</blockquote>
-                  <div className="acc-quote-meta">
-                    {b ? (
-                      <Link href={`/books/${b.slug}/read/${q.page_id}`}>{b.title}{idx >= 0 ? ` — صفحة ${arabicNumber(idx + 1)}` : ""}</Link>
-                    ) : <span />}
-                    <button type="button" className="acc-link" onClick={() => {
-                      setQuotes((xs) => xs?.filter((x) => x.id !== q.id) ?? null);
-                      removeHighlights([q.id]).catch(() => setQuotes((xs) => (xs ? [q, ...xs] : xs)));
-                    }}>أزِل</button>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
-      <section className="acc-card" aria-labelledby="acc-works">
-        <h2 id="acc-works">مشاركاتي</h2>
-        {entries === null ? <p className="acc-muted">…</p> : works.length === 0 ? (
-          <p className="acc-muted">لم ترسل رسمة أو خاطرة أو قصيدة بعد. <Link href="/visitors">انشر رسمتك</Link>.</p>
-        ) : (
-          <ul className="acc-entries">
-            {works.map((w) => (
-              <li key={w.id}>
-                {w.image && w.status === "approved" ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={`/api/submissions/${w.id}/image`} alt="" loading="lazy" />
-                ) : <span className="acc-entry-kind" aria-hidden>✦</span>}
-                <span className="acc-entry-body">
-                  <strong>{w.title || KIND_LABEL[w.kind]}</strong>
-                  <small>{KIND_LABEL[w.kind]} · <em className={`acc-status acc-${w.status}`}>{STATUS_LABEL[w.status]}</em></small>
-                </span>
-                <button type="button" className="acc-link" onClick={() => removeEntry(w.id)}>احذف</button>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
-
-      <section className="acc-card" aria-labelledby="acc-reviews">
-        <h2 id="acc-reviews">مراجعاتي</h2>
-        {entries === null ? <p className="acc-muted">…</p> : reviews.length === 0 ? (
-          <p className="acc-muted">لم تكتب مراجعة بعد. تجد قسم المراجعات أسفل صفحة كل كتاب.</p>
-        ) : (
-          <ul className="acc-entries">
-            {reviews.map((r) => {
-              const b = r.book ? bySlug.get(r.book) : undefined;
-              return (
-                <li key={r.id}>
-                  <span className="acc-entry-body">
-                    <strong>{b ? <Link href={`/books/${b.slug}#reviews`}>{b.title}</Link> : "كتاب"}</strong>
-                    <small><Stars value={r.rating ?? 0} /> · <em className={`acc-status acc-${r.status}`}>{STATUS_LABEL[r.status]}</em></small>
-                    {r.text && <p>{r.text}</p>}
-                  </span>
-                  <button type="button" className="acc-link" onClick={() => removeEntry(r.id)}>احذف</button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
+      <div className="acc-card acc-actions">
+        <button className="btn" type="button" onClick={signOut}>تسجيل الخروج</button>
+      </div>
 
       <details className="acc-card acc-danger">
         <summary>حذف الحساب</summary>
-        <form className="acc-form" onSubmit={onDelete} noValidate>
-          <p>يُحذف حسابك وصورتك ومفضّلتك وموضع قراءتك، وكل رسماتك ومراجعاتك المرسلة من هذا الحساب، ولا يمكن التراجع.</p>
-          <label className="vs-field">
-            <span className="vs-label">للتأكيد اكتب: احذف</span>
-            <input value={confirmDelete} onChange={(e) => setConfirmDelete(e.target.value)} />
-          </label>
+        <div className="acc-form">
+          <p>يُحذف حسابك وصورتك ومفضّلاتك وموضع قراءتك واقتباساتك، وكل مشاركاتك ومراجعاتك المرسلة من هذا الحساب، ولا يمكن التراجع.</p>
           {deleteError && <p className="vs-error" role="alert">{deleteError}</p>}
-          <button className="btn acc-delete" type="submit" disabled={deleting}>{deleting ? "يُحذف…" : "احذف حسابي نهائياً"}</button>
-        </form>
+          <button className="btn acc-delete" type="button" onClick={() => dialogRef.current?.showModal()}>حذف الحساب</button>
+        </div>
       </details>
+
+      <dialog ref={dialogRef} className="acc-confirm" aria-labelledby="acc-confirm-h" onCancel={(e) => deleting && e.preventDefault()}>
+        <h2 id="acc-confirm-h">هل أنت متأكّد من رغبتك في حذف الحساب؟</h2>
+        <p>ستفقد تقدّمك في القراءة وجميع مُفَضّلاتك.</p>
+        <div className="acc-confirm-actions">
+          <button type="button" className="btn acc-confirm-ok" onClick={confirmDelete} disabled={deleting}>{deleting ? "يُحذف…" : "موافق"}</button>
+          <button type="button" className="btn acc-confirm-cancel" onClick={() => dialogRef.current?.close()} disabled={deleting} autoFocus>إلغاء طلب الحذف</button>
+        </div>
+      </dialog>
     </div>
   );
 }

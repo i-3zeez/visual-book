@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
+import { LikeButton } from "@/components/LikeButton";
 import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
@@ -87,6 +88,9 @@ export default async function ScienceEntryPage({ params }: Props) {
           <h1>{e.title}</h1>
           {e.titleLatin && <div className="pp-fullname latin">{e.titleLatin}</div>}
           <p>{linkPeople(e.summary, lSum)}</p>
+          <div className="pp-like-row">
+            <LikeButton kind="topic" slug={`${b.id}/${e.slug}`} title={e.title} section={b.name} section_href={`/sciences/${b.id}`} />
+          </div>
           <div className="ornament" aria-hidden>✦</div>
         </section>
 

@@ -1,3 +1,5 @@
+import { LikeButton } from "@/components/LikeButton";
+import { hallOfField } from "@/lib/museum-halls";
 import { networkHref } from "@/lib/network-eras";
 import type { Metadata } from "next";
 import { digitsFor, isArabPerson, localizeDigits } from "@/lib/digits";
@@ -189,6 +191,11 @@ export default async function PersonPage({ params }: Props) {
               {p.era && <div><dt>العصر</dt><dd>{p.era}</dd></div>}
               <div><dt>المجال</dt><dd>{p.fields.map((f) => FIELD_LABELS[f]).join("، ")}</dd></div>
             </dl>
+            <div className="pp-like-row">
+              <LikeButton kind="person" slug={p.slug} title={p.name}
+                section={hallOfField(p.fields[0])?.name ?? FIELD_LABELS[p.fields[0]]}
+                section_href={hallOfField(p.fields[0]) ? `/museum#${hallOfField(p.fields[0])!.id}` : "/museum"} />
+            </div>
           </div>
         </header>
 

@@ -3,9 +3,10 @@ import Link from "next/link";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
-import { getAllPeople, getAllSchools, schoolHref, type Person, type PersonField } from "@/lib/people";
+import { getAllPeople, getAllSchools, schoolHref, type Person } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
+import { HALLS } from "@/lib/museum-halls";
 import "../people.css";
 
 export const metadata: Metadata = {
@@ -13,14 +14,6 @@ export const metadata: Metadata = {
   description: "موسوعة ثقافية تفاعلية تربط المبدع بعصره وبيئته وأعماله: سير، خرائط رحلات، شروح أبيات، لوحات مستوحاة، وشبكة علاقات موثّقة.",
 };
 
-const HALLS: { id: string; name: string; desc: string; fields: PersonField[] }[] = [
-  { id: "poets", name: "مجلس الشعراء", desc: "من المعلّقات إلى شعراء العالم", fields: ["poetry"] },
-  { id: "writers", name: "مجلس الأدباء", desc: "كتّاب النثر والرواية والحكاية", fields: ["literature"] },
-  { id: "thinkers", name: "مجلس الفلاسفة", desc: "العقول التي سألت عن العالم وتأمّلته", fields: ["philosophy"] },
-  { id: "scientists", name: "مجلس العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"] },
-  { id: "painters", name: "مجلس الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"] },
-  { id: "musicians", name: "مجلس الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"] },
-];
 
 export default async function MuseumPage() {
   const people = await getAllPeople();

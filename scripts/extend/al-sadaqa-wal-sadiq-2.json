@@ -1,0 +1,60 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "رسالة بين صديقين",
+    "kind": "study",
+    "mood": "وفاء",
+    "description": "رسالة مطويّة ومحبرة وقلم قصب على طاولة خشبية في بيت عباسيّ.",
+    "prompt": "A folded letter, an inkwell and a reed pen on a wooden table in an Abbasid house, lamp light",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المأمون وصديقه الشيخ",
+    "kind": "court",
+    "mood": "حنين",
+    "description": "مجلس خليفة عباسيّ خالٍ في قصر ببغداد، ووسائد وسجّاد.",
+    "prompt": "An empty Abbasid caliph's private majlis in a Baghdad palace with cushions and carpets, evening",
+    "moods": [
+     "nostalgia"
+    ],
+    "anchor": "قال يحيى بن أكثم"
+   },
+   {
+    "title": "عروة في العقيق",
+    "kind": "garden",
+    "mood": "سكينة",
+    "description": "وادٍ أخضر فيه نخل وبئر قرب المدينة المنوّرة.",
+    "prompt": "A green valley with palm trees and a well near Medina, quiet afternoon, no people",
+    "moods": [
+     "serenity"
+    ],
+    "anchor": "لما وقع الاختلاف بالمدينة"
+   }
+  ],
+  "2": [
+   {
+    "title": "حصير الخليل",
+    "kind": "study",
+    "mood": "حكمة",
+    "description": "حصير صغير في غرفة بسيطة فيها كتب قليلة وسراج.",
+    "prompt": "A small woven mat in a simple room with a few books and an oil lamp",
+    "moods": [
+     "wisdom"
+    ],
+    "anchor": "دخلت على الخليل"
+   }
+  ]
+ }
+}

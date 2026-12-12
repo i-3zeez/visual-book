@@ -1,0 +1,371 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: مقدّمة المؤلّف.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إبراهيم النخعي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: إبراهيم النخعي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أبو ثور صاحب الشافعي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو ثور صاحب الشافعي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أبو إسحاق المروزي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو إسحاق المروزي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الأستاذ الإسفرايني",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الأستاذ الإسفرايني.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أبو اسحاق الشيرازي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو اسحاق الشيرازي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ابراهيم بن أدهم",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابراهيم بن أدهم.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "العراقي الخطيب",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: العراقي الخطيب.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ابن عسكر الموصلي",
+    "kind": "city",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن عسكر الموصلي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "إبراهيم الصولي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: إبراهيم الصولي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "نفطويه",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: نفطويه.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "أبو إسحاق الزجاج",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو إسحاق الزجاج.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الافليلي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الافليلي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الحصري صاحب زهر الآدب",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الحصري صاحب زهر الآدب.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "ابن قرقول",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن قرقول.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "أحمد بن حنبل",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أحمد بن حنبل.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "ابن سريج",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن سريج.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "ابن القاص",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن القاص.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "المروروذي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: المروروذي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "ابن القطان",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن القطان.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الطحاوي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الطحاوي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "أبو حامد الإسفرايني",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو حامد الإسفرايني.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "أبو الحسن المحاملي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو الحسن المحاملي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "أبو بكر البيهقي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: أبو بكر البيهقي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "النسائي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: النسائي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "القدوري",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: القدوري.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "الثعلبي",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الثعلبي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "ابن أبي دواد",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: ابن أبي دواد.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "الحافظ أبو نعيم",
+    "kind": "study",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الحافظ أبو نعيم.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "الخطيب البغدادي",
+    "kind": "city",
+    "mood": "",
+    "description": "وفيات الأعيان وأنباء أبناء الزمان: الخطيب البغدادي.",
+    "prompt": "Medieval Islamic library with scholars and manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

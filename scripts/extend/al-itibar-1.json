@@ -1,0 +1,923 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "معركة قنسرين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: معركة قنسرين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أسامة في دمشق (1138 - 1144 م)",
+    "kind": "city",
+    "mood": "",
+    "description": "الاعتبار: أسامة في دمشق (1138 - 1144 م).",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ثورة في الجيش المصري",
+    "kind": "city",
+    "mood": "",
+    "description": "الاعتبار: ثورة في الجيش المصري.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خروج ابن السلار على الظافر",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: خروج ابن السلار على الظافر.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "هزيمة ابن مصال",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: هزيمة ابن مصال.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الخليفة يكيد لوزيره الجديد",
+    "kind": "palace",
+    "mood": "",
+    "description": "الاعتبار: الخليفة يكيد لوزيره الجديد.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "أسامة يخلص زنجيا",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامة يخلص زنجيا.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "مزور التوقيع تضرب رقبته",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مزور التوقيع تضرب رقبته.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أسامة بمهمة حربية لدى نور الدين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامة بمهمة حربية لدى نور الدين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "فطنة دليل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: فطنة دليل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "خرج المال يضيع",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: خرج المال يضيع.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "مقابلة نور الدين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مقابلة نور الدين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الشق في مسجد الرقيم",
+    "kind": "study",
+    "mood": "",
+    "description": "الاعتبار: الشق في مسجد الرقيم.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "موقعة مع الإفرنج في عسقلان",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: موقعة مع الإفرنج في عسقلان.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "موقعة أخرى في بيت جبريل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: موقعة أخرى في بيت جبريل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "مهاجمة يبنى",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مهاجمة يبنى.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "مقتل أخي أسامه",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "الاعتبار: مقتل أخي أسامه.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "اغتيال ابن السلار",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "الاعتبار: اغتيال ابن السلار.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "عباس يتولى الوزارة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الاعتبار: عباس يتولى الوزارة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الخليفة يحرش ابن عباس على أبيه",
+    "kind": "palace",
+    "mood": "",
+    "description": "الاعتبار: الخليفة يحرش ابن عباس على أبيه.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "الوزير يغتال الخليفة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الاعتبار: الوزير يغتال الخليفة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "مبايعة ابن الظافر",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مبايعة ابن الظافر.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "الإجهاز على أسرة الخليفة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الاعتبار: الإجهاز على أسرة الخليفة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "بواب يموت جزعا",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "الاعتبار: بواب يموت جزعا.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "عباس يقمع الثورة",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: عباس يقمع الثورة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "عباس يفر إلى الشام",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: عباس يفر إلى الشام.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "المكيدة ضد عباس",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: المكيدة ضد عباس.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "أسامة جريح",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامة جريح.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "عباس يقتله الإفرنج",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: عباس يقتله الإفرنج.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "مخاطر وادي موسى",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مخاطر وادي موسى.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "في دمشق",
+    "kind": "city",
+    "mood": "",
+    "description": "الاعتبار: في دمشق.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "قصة السرج",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: قصة السرج.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "عدم الاتعاظ بنكبة رضوان",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: عدم الاتعاظ بنكبة رضوان.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "أسامه بمهمة سياسية تجاه رضوان",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامه بمهمة سياسية تجاه رضوان.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "34": [
+   {
+    "title": "رضوان في حبس مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "الاعتبار: رضوان في حبس مصر.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "رضوان يقتله الحرس الفاطمي",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: رضوان يقتله الحرس الفاطمي.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "36": [
+   {
+    "title": "بالفصاد ينجو جريح",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: بالفصاد ينجو جريح.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "37": [
+   {
+    "title": "زيارة أسامة الثانية لدمشق (1154 - 1164 م)",
+    "kind": "city",
+    "mood": "",
+    "description": "الاعتبار: زيارة أسامة الثانية لدمشق (1154 - 1164 م).",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "38": [
+   {
+    "title": "أسرة أسامة بيد الإفرنج",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسرة أسامة بيد الإفرنج.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "39": [
+   {
+    "title": "معارك مع الإفرنج ومع المسلمين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: معارك مع الإفرنج ومع المسلمين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "40": [
+   {
+    "title": "شرف الفارس جمعة",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: شرف الفارس جمعة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "41": [
+   {
+    "title": "في صدر الإسلام",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: في صدر الإسلام.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "42": [
+   {
+    "title": "سلامة المطعون",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: سلامة المطعون.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "43": [
+   {
+    "title": "أول قتال حضره أسامة",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أول قتال حضره أسامة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "44": [
+   {
+    "title": "يسلم بعد أن قطع شريان قلبه",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: يسلم بعد أن قطع شريان قلبه.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "45": [
+   {
+    "title": "واخر يموت من إبرة",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "الاعتبار: واخر يموت من إبرة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "46": [
+   {
+    "title": "حوادث الزمر كل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: حوادث الزمر كل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "47": [
+   {
+    "title": "سرقة الخيل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: سرقة الخيل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "48": [
+   {
+    "title": "أتابك يستولي على حصان أسامة",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أتابك يستولي على حصان أسامة.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "49": [
+   {
+    "title": "سهم في حلق",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: سهم في حلق.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "50": [
+   {
+    "title": "طعنه في فرس",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: طعنه في فرس.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "51": [
+   {
+    "title": "في زند",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: في زند.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "52": [
+   {
+    "title": "طعنة تقطع عدة أضلاع",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: طعنة تقطع عدة أضلاع.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "53": [
+   {
+    "title": "وأخرى تقطع الزرد",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: وأخرى تقطع الزرد.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "54": [
+   {
+    "title": "وثالثة تنفذ في صدر الإفرنجي",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: وثالثة تنفذ في صدر الإفرنجي.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "55": [
+   {
+    "title": "طعنة تودي بفارسين وفرسين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: طعنة تودي بفارسين وفرسين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "56": [
+   {
+    "title": "والد أسامة مقاتلا",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: والد أسامة مقاتلا.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "57": [
+   {
+    "title": "والد أسامة ناسخا",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: والد أسامة ناسخا.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "58": [
+   {
+    "title": "غلام يفدي مولاه",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: غلام يفدي مولاه.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "59": [
+   {
+    "title": "عم أسامه يطعن في جفن عينه",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: عم أسامه يطعن في جفن عينه.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "60": [
+   {
+    "title": "شجاعة عم أسامه ووالده",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: شجاعة عم أسامه ووالده.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "61": [
+   {
+    "title": "مكيدة أفرنجيه على شيرز",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: مكيدة أفرنجيه على شيرز.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "62": [
+   {
+    "title": "أسامة وجمعة يهزمان ثمانية فرسان",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامة وجمعة يهزمان ثمانية فرسان.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "63": [
+   {
+    "title": "ثم يهزمها رويجل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: ثم يهزمها رويجل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "64": [
+   {
+    "title": "المداواة بالعلل",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: المداواة بالعلل.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "65": [
+   {
+    "title": "استخلاص ابن عم أسامه من أيدي الإفرنج",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: استخلاص ابن عم أسامه من أيدي الإفرنج.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "66": [
+   {
+    "title": "شوكه تشفي عين باز",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: شوكه تشفي عين باز.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "67": [
+   {
+    "title": "الهزيمة أمام إفرنج إنطاكية",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: الهزيمة أمام إفرنج إنطاكية.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "68": [
+   {
+    "title": "جمعة نفسه يهرب",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: جمعة نفسه يهرب.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "69": [
+   {
+    "title": "أسامة يطعن رفيقه خطأ",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أسامة يطعن رفيقه خطأ.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "70": [
+   {
+    "title": "جمعة يستخلص أسيرا",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: جمعة يستخلص أسيرا.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "71": [
+   {
+    "title": "منزلة الفارس عند الأفرنج",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: منزلة الفارس عند الأفرنج.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "72": [
+   {
+    "title": "أمان تنكرد لا قيمة له",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: أمان تنكرد لا قيمة له.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "73": [
+   {
+    "title": "فارس إفرنجي يهزم أربعة مسلمين",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: فارس إفرنجي يهزم أربعة مسلمين.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "74": [
+   {
+    "title": "واخر يحمل على عسكر",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: واخر يحمل على عسكر.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "75": [
+   {
+    "title": "واحد يغزو ثمانية",
+    "kind": "field",
+    "mood": "",
+    "description": "الاعتبار: واحد يغزو ثمانية.",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

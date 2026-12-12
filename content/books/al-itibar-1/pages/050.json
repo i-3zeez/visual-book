@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-itibar-1",
+  "number": 50,
+  "chapter": "سهم في حلق",
+  "text": "وشاهدت في الحرب عند انتهاء المدة كان عندنا رجل من الجند يقال له رافع الكلابي، وهو فارس مشهور. اقتتلنا نحن وبنو قراجا وقد جمعوا لنا من التركمان وغيرهم وحشدوا وباسطناهم على فسحة من البلد، ثم تكاثروا علينا فرجعنا وبعضنا يحمي بعضا. وهذا رافع فيمن يحمي الأعقاب، وهو لابس كزاغند وعلى رأسه خوذة بلا لئام. فالتفت لعله يرى فيهم فرصه فينحرف عليهم فضربه سهم كشما في حلقه ذبحه ووقع مكانه ميتا.",
+  "scene": {
+    "title": "سهم في حلق",
+    "description": "الاعتبار: سهم في حلق.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-itibar-1/images/050.svg",
+    "alt": "الاعتبار: سهم في حلق.",
+    "status": "placeholder",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

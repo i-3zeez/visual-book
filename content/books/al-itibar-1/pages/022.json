@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-itibar-1",
+  "number": 22,
+  "chapter": "مبايعة ابن الظافر",
+  "text": "وعباس قتل الظافر وعزم على أن يقول اخوته قتله ويقتلهم به فخرج ولد الظافر وهو صبي محمول على كتف أستاذ من أستاذي القصر، فأخذه عباس فحمله وبكى الناس ثم دخل به وهو حامله إلى مجلس أبيه وفيه أولاد الحافظ الأمير يوسف والأمير جبريل وأبن أخيهم الأمير ابو البلقي.",
+  "scene": {
+    "title": "مبايعة ابن الظافر",
+    "description": "الاعتبار: مبايعة ابن الظافر.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-itibar-1/images/022.svg",
+    "alt": "الاعتبار: مبايعة ابن الظافر.",
+    "status": "placeholder",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

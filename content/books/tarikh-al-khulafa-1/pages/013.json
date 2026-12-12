@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-al-khulafa-1",
+  "number": 13,
+  "chapter": "فصل",
+  "text": "قال النووي في تهذيبه: الصديق أحد الصحابة الذين حفظوا القرآن كله، وذكر هذا أيضا جماعة منهم ابن كثير في تفسيره، وأما حديث أنس: \"جمع القرآن في عهد رسول الله -عليه الصلاة والسلام- أربعة\" فمراده من الأنصار كما أوضحته في كتاب الإتقان، وأما ما أخرجه ابن أبي داود عن الشعبي قال: مات أبو بكر الصديق -رضي الله عنه- ولم يجمع القرآن كله، فهو مدفوع، أو مأول على أن المراد جمعه في المصحف على الترتيب الذي صنعه عثمان رضي الله عنه.",
+  "scene": {
+    "title": "فصل",
+    "description": "تاريخ الخلفاء: فصل.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-al-khulafa-1/images/013.svg",
+    "alt": "تاريخ الخلفاء: فصل.",
+    "status": "placeholder",
+    "prompt": "Early Islamic Medina, desert landscape with palm trees and a simple mosque, no people, warm painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "نسبه",
+    "kind": "city",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: نسبه.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سلفه بالأندلس",
+    "kind": "city",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: سلفه بالأندلس.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سلفه بأفريقية",
+    "kind": "city",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: سلفه بأفريقية.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "نشأته ومشيخته وحاله",
+    "kind": "study",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: نشأته ومشيخته وحاله.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ولاية العلامة بتونس ثم الرحلة بعدها إلى المغرب والكتابة عن السلطان أبي عنان",
+    "kind": "palace",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: ولاية العلامة بتونس ثم الرحلة بعدها إلى المغرب والكتابة عن السلطان أبي عنان.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "حدوث النكبة من السلطان أبي عنان",
+    "kind": "palace",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: حدوث النكبة من السلطان أبي عنان.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الكتابة عن السلطان أبي سالم في السر والإنشاء",
+    "kind": "palace",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: الكتابة عن السلطان أبي سالم في السر والإنشاء.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الرحلة إلى الأندلس",
+    "kind": "desert",
+    "mood": "",
+    "description": "التعريف بابن خلدون ورحلته غرباً وشرقاً: الرحلة إلى الأندلس.",
+    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

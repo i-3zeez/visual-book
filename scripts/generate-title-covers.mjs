@@ -551,6 +551,54 @@ BOOKS["iliad-3"] = BOOKS["iliad-1"];
 BOOKS["odyssey-3"] = BOOKS["odyssey-1"];
 BOOKS["aeneid-2"] = BOOKS["aeneid-1"];
 
+
+// كتب التاريخ والسِيَر (ديسمبر 12)
+BOOKS["al-itibar-1"] = { bg: ["#140c08", "#4a2a1a", "#9a6a3a"], frame: "ring", art: `
+<path d="M-70,-110 L70,-110 L70,10 C70,80 0,120 0,120 C0,120 -70,80 -70,10 Z" stroke-width="6"/>
+<path d="M-40,-80 L40,-80 L40,5 C40,50 0,78 0,78 C0,78 -40,50 -40,5 Z" fill="url(#eg)" stroke="none" opacity=".35"/>
+<line x1="-150" y1="150" x2="150" y2="-150" stroke-width="7"/><line x1="105" y1="-135" x2="135" y2="-105" stroke-width="7"/>
+<path d="M-160,160 L-140,140" stroke-width="12"/>` };
+BOOKS["al-nawadir-al-sultaniyya-1"] = { bg: ["#140f06", "#4a3812", "#b08a3a"], frame: "ring", art: `
+<path d="M-110,140 L-110,40 L110,40 L110,140 Z" stroke-width="5"/>
+<path d="M-80,40 C-80,-60 80,-60 80,40" fill="url(#eg)" stroke="none"/>
+<line x1="0" y1="-62" x2="0" y2="-100" stroke-width="5"/>
+${crescent(0, -118, 16)}
+<line x1="-140" y1="140" x2="140" y2="140" stroke-width="5"/>
+${[-70, -35, 0, 35, 70].map((x) => `<path d="M${x - 10},130 L${x - 10},80 C${x - 10},66 ${x + 10},66 ${x + 10},80 L${x + 10},130"/>`).join("")}` };
+BOOKS["al-fakhri-1"] = { bg: ["#0a1014", "#22384a", "#7a9ab0"], frame: "ring", art: `
+<path d="M-120,60 L-140,-80 L-70,-10 L0,-110 L70,-10 L140,-80 L120,60 Z" stroke-width="6"/>
+<path d="M-120,60 L120,60 L110,100 L-110,100 Z" fill="url(#eg)" stroke="none"/>
+${[-140, 0, 140].map((x, i) => `<circle cx="${x}" cy="${[-80, -110, -80][i]}" r="10" fill="url(#eg)" stroke="none"/>`).join("")}` };
+BOOKS["al-tarif-ibn-khaldun-1"] = { bg: ["#120e08", "#3e3018", "#9a7a44"], frame: "ring", art: `
+<path d="M-90,130 C-40,40 40,-40 120,-150" stroke-width="5"/>
+<path d="M120,-150 C60,-120 10,-60 -20,0 C20,-30 60,-60 120,-150 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-150,140 C-80,110 -20,150 40,120 S130,110 160,130" stroke-width="3"/>
+${[[-120, -90, 4], [-60, -140, 3], [40, 40, 3], [100, 60, 4]].map(([x, y, r]) => star(x, y, r, 0.8)).join("")}` };
+BOOKS["al-ifada-wal-itibar-1"] = { bg: ["#16100a", "#5a4020", "#c09a5a"], frame: "ring", art: `
+<path d="M-150,80 L-70,-60 L10,80 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-10,80 L70,-100 L150,80 Z" stroke-width="5"/>
+${waves(120, 3, -160, 160, 8, 40, 3)}` };
+BOOKS["tarikh-al-khulafa-1"] = { bg: ["#0a120c", "#1e3a26", "#6a9a72"], frame: "ring", art: `
+<path d="M-90,140 L-90,-20 C-90,-110 90,-110 90,-20 L90,140" stroke-width="6"/>
+<path d="M-50,140 L-50,10 C-50,-50 50,-50 50,10 L50,140 Z" fill="url(#eg)" stroke="none" opacity=".4"/>
+${crescent(0, -130, 20)}
+<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["wafayat-al-ayan-1"] = { bg: ["#0e0a12", "#2e2440", "#8a7aa8"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-60, -30, 0, 30, 60].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}` };
+BOOKS["ajaib-al-athar-1"] = { bg: ["#120a0a", "#4a2222", "#a06a5a"], frame: "ring", art: `
+<path d="M-110,140 L-110,-60 L-95,-80 L-80,-60 L-80,140" stroke-width="5"/>
+<path d="M-95,-80 L-95,-130" stroke-width="4"/>${crescent(-95, -145, 10)}
+<path d="M10,80 L150,80 L130,110 L30,110 Z" fill="url(#eg)" stroke="none"/>
+<path d="M80,80 L80,-90 M80,-80 L140,40 L80,40 M80,-60 L30,40 L80,40" stroke-width="4"/>
+${waves(130, 2, -160, 160, 6, 40, 3)}` };
+BOOKS["rihlat-ibn-battuta-1"] = { bg: ["#081014", "#1a3a48", "#6a9aaa"], frame: "ring", art: `
+<circle cx="0" cy="-10" r="110" stroke-width="5"/>
+<path d="M0,-150 L22,-10 L0,130 L-22,-10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-140,-10 L0,-30 L140,-10 L0,10 Z" stroke-width="4"/>
+${star(0, -10, 6)}` };
+
 function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {
   const ring = `<circle cx="${CX}" cy="${CY}" r="215" stroke="url(#fg)" stroke-width="2" fill="none"/>
 <circle cx="${CX}" cy="${CY}" r="203" stroke="url(#fg)" stroke-width=".8" fill="none"/>

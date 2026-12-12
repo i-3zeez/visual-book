@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الأمور السلطانية: خصال الملك الفاضل",
+    "kind": "palace",
+    "mood": "",
+    "description": "الفخري في الآداب السلطانية والدول الإسلامية: الأمور السلطانية: خصال الملك الفاضل.",
+    "prompt": "Abbasid palace council, caliph and vizier, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأمور السلطانية: في سياسة الملك وآدابه",
+    "kind": "palace",
+    "mood": "",
+    "description": "الفخري في الآداب السلطانية والدول الإسلامية: الأمور السلطانية: في سياسة الملك وآدابه.",
+    "prompt": "Abbasid palace council, caliph and vizier, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

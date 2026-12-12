@@ -1,0 +1,203 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة ابن جُزَيّ",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: مقدّمة ابن جُزَيّ.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الخروج من طنجة",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: الخروج من طنجة.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "تونس وصفاقس وقابس وطرابلس",
+    "kind": "city",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: تونس وصفاقس وقابس وطرابلس.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الإسكندرية",
+    "kind": "city",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: الإسكندرية.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "منار الإسكندرية",
+    "kind": "ruins",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: منار الإسكندرية.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "عمود السواري الهائل",
+    "kind": "ruins",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: عمود السواري الهائل.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "خبر بعض علماء الإسكندرية",
+    "kind": "study",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: خبر بعض علماء الإسكندرية.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "مسجد عمرو بن العاص والمدارس والمارستانات والزوايا",
+    "kind": "study",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: مسجد عمرو بن العاص والمدارس والمارستانات والزوايا.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "نيل مصر",
+    "kind": "river",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: نيل مصر.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الأهرام والبرابي",
+    "kind": "ruins",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: الأهرام والبرابي.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "خبر الملك الناصر سلطان مصر",
+    "kind": "palace",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: خبر الملك الناصر سلطان مصر.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "أمراء مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: أمراء مصر.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "قضاة مصر عند دخولي إليها",
+    "kind": "study",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: قضاة مصر عند دخولي إليها.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "نبذة عن بعض علماء مصر وأعيانها",
+    "kind": "study",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: نبذة عن بعض علماء مصر وأعيانها.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "يوم المحمل",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: يوم المحمل.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "قصة خصيب، والرحلة في صعيد مصر",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن بطوطة: قصة خصيب، والرحلة في صعيد مصر.",
+    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

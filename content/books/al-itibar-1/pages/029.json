@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-itibar-1",
+  "number": 29,
+  "chapter": "عباس يقتله الإفرنج",
+  "text": "وسرنا إلى يوم الأحد ثالث وعشرين ربيع الأخر فصبحنا الإفرنج جمعهم على المليح فقتلوا عباسا وابنه حسام الملك وأسروا ابنه ناصر الدين وأخذوا خزانته وحرمه وقتلوا من ظفروا به، وأخذ أخي نجم الدولة أبا عبد الله محمد رحمه الله أسيرا، وعادوا عنا ونحن قد تحصنا عنهم في الجبال.",
+  "scene": {
+    "title": "عباس يقتله الإفرنج",
+    "description": "الاعتبار: عباس يقتله الإفرنج.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-itibar-1/images/029.svg",
+    "alt": "الاعتبار: عباس يقتله الإفرنج.",
+    "status": "placeholder",
+    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

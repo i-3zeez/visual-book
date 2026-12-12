@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "سنة ١٢١٣: نزول الفرنسيس بالإسكندرية",
+    "kind": "field",
+    "mood": "",
+    "description": "عجائب الآثار في التراجم والأخبار: سنة ١٢١٣: نزول الفرنسيس بالإسكندرية.",
+    "prompt": "Cairo in 1798, minarets, Nile boats, French ships, warm orientalist painting",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "شهرا صفر وربيع الأول: وقعة إمبابة ودخول الفرنسيس القاهرة",
+    "kind": "field",
+    "mood": "",
+    "description": "عجائب الآثار في التراجم والأخبار: شهرا صفر وربيع الأول: وقعة إمبابة ودخول الفرنسيس القاهرة.",
+    "prompt": "Cairo in 1798, minarets, Nile boats, French ships, warm orientalist painting",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "شهر ربيع الثاني سنة ١٢١٣",
+    "kind": "city",
+    "mood": "",
+    "description": "عجائب الآثار في التراجم والأخبار: شهر ربيع الثاني سنة ١٢١٣.",
+    "prompt": "Cairo in 1798, minarets, Nile boats, French ships, warm orientalist painting",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "شهر جمادى الأولى سنة ١٢١٣: قيام أهل القاهرة",
+    "kind": "city",
+    "mood": "",
+    "description": "عجائب الآثار في التراجم والأخبار: شهر جمادى الأولى سنة ١٢١٣: قيام أهل القاهرة.",
+    "prompt": "Cairo in 1798, minarets, Nile boats, French ships, warm orientalist painting",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ]
+ }
+}

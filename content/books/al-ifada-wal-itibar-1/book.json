@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-ifada-wal-itibar-1",
+  "title": "الإفادة والاعتبار",
+  "subtitle": "الجزء الأول: في الأمور المشاهدة بأرض مصر",
+  "author": "عبد اللطيف البغدادي",
+  "authorDates": "557–629هـ / 1162–1231م",
+  "language": "ar",
+  "era": "مصر الأيوبية",
+  "year": 1204,
+  "category": "وصف البلدان",
+  "section": "history",
+  "description": "طبيب وعالم من بغداد يصف مصر كما رآها بعينه سنة 600هـ: النيل وأرضها ونباتها وحيوانها، والأهرام وأبو الهول وآثار منف، وأبنيتها وسفنها وأطعمتها، بدقّة عالم وفضول رحّالة.",
+  "longDescription": [
+    "موفّق الدين عبد اللطيف البغدادي طبيب وفيلسوف لقي صلاح الدين، وأقام في القاهرة يدرّس. وكتابه هذا من أدقّ ما كُتب في وصف مصر في العصور الوسطى، وتُرجم إلى لغات أوروبية كثيرة.",
+    "يضمّ هذا الجزء المقالة الأولى بفصولها الستة: خواصّ مصر العامة، والنبات، والحيوان، والآثار القديمة، والأبنية والسفن، والأطعمة."
+  ],
+  "cover": {
+    "src": "/books/al-ifada-wal-itibar-1/cover.svg",
+    "alt": "غلاف الإفادة والاعتبار",
+    "overlayTitle": true
+  },
+  "accentColor": "#8a6a3a",
+  "tags": [
+    "مصر",
+    "الأهرام",
+    "النيل",
+    "وصف البلدان",
+    "عبد اللطيف البغدادي"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«الإفادة والاعتبار» لـعبد اللطيف البغدادي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0650AH/blob/master/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+    "retrieved": "2026-12-12",
+    "license": "المؤلّف توفي سنة 1231م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من أسماء البحور وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين. النص كما في المصدر، والعناوين من الكتاب. هذا الجزء: المقالة الأولى كاملة بلا حذف."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 37,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1231,
+    "authorDeathNote": "12 محرّم 629هـ / 1231م، بغداد",
+    "firstPublicationYear": 1204,
+    "firstPublicationNote": "كتبه في القاهرة سنة 600هـ",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1231م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0650AH/blob/master/data/0629CabdLatifBaghdadi/0629CabdLatifBaghdadi.IfadaWaIctibar/0629CabdLatifBaghdadi.IfadaWaIctibar.Shamela0037031-ara1",
+        "date": "2026-12-12"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-12",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-12",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد التسعة» (2026-12-12 23:24Z) بعد عرض العناوين التسعة ومصادرها."
+      }
+    ]
+  }
+}

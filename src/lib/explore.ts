@@ -20,15 +20,13 @@ export const INTRO_SECTIONS: readonly { href: string; name: string; match?: stri
   { href: "/museum", name: "المتحف الثقافي", match: ["/museum", "/people", "/science", "/schools"] },
 ];
 
-/** قائمة «العلوم» المنسدلة في الترويسة (src/lib/sciences.ts) */
+/** قائمة «العلوم» المنسدلة في الترويسة: الأقسام الخمسة بنصوص المالك (12 ديسمبر)، تطابق FIELDS في src/lib/sciences.ts */
 export const SCIENCE_LINKS: readonly ExploreLink[] = [
-  { href: "/sciences/astronomy", name: "الفَلَك", description: "أسرارُ الكون، وعوالمُ النُّجومِ والمَجَرَّات، وظواهرُ الأجرامِ السماويَّة." },
-  { href: "/sciences/medicine", name: "الطِبّ", description: "خفايا الجسد البَشَريّ، وأسرارُ الصِّحَّة، وسُبُلِ الوقايةِ والعِلاج." },
-  { href: "/sciences/chemistry", name: "الكيمياء", description: "عالمُ المادَّة، وخصائصُ العناصر، وأسرارُ التفاعلاتِ والتحوُّلات." },
-  { href: "/sciences/physics", name: "الفيزياء", description: "نواميسُ الطبيعة، وقوانينُ الحركةِ والطَّاقة، وتفسيرُ الظواهرِ الكونيَّة." },
-  { href: "/sciences/biology", name: "الأَحياء", description: "أسرارُ الحياة، وتَنَوُّعُ الكائناتِ الحيَّة، وعجائبُ تكوينها وتَطَوُّرها." },
-  { href: "/sciences/earth", name: "عِلم الأَرض", description: "تاريخُ كوكبنا، وخفايا باطنه، وظواهرُ سطحه." },
-  { href: "/sciences/psychology", name: "عِلم النَفس", description: "خفايا النَّفس البشريَّة، وأسرارُ الإدراك، وفهمُ السُّلوكِ والانفعالات." },
+  { href: "/sciences/philosophy", name: "الفلسفة والفِكر", description: "المَنطِق، الأخلاق، الوجود، نظريَّة المَعرِفة، وفَلسَفَة الجمال." },
+  { href: "/sciences/language", name: "علوم اللغة والدلالة", description: "اللسانيّات، السيميائيَّات، علم الدلالة، البلاغة، والنحو والصرف." },
+  { href: "/sciences/humanities", name: "العلوم الإنسانيّة والاجتماعيّة", description: "علم النَفس، علم الاجتماع، الأنثروبولوجيا، علم الآثار، والدراسات الثقافيّة." },
+  { href: "/sciences/politics", name: "العلوم السياسيّة", description: "الجيوسياسة، العلاقات الدوليّة، الفِكر السياسي، الدراسات الاستراتيجيّة، الاقتصاد، والقانون." },
+  { href: "/sciences/natural", name: "العلوم الطبيعيّة", description: "الفَلَك، الفِيزياء، الكِيمياء، الأَحياء، والجيولوجيا." },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

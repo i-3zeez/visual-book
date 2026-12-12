@@ -272,6 +272,7 @@ try {
       for (const k of ["title", "summary"]) if (!e[k]) errors.push(where(`الحقل ${k} مفقود`));
       if (!Array.isArray(e.body) || !e.body.length) errors.push(where("الحقل body مفقود"));
       if (!e.sources?.length) errors.push(where("لا مصادر"));
+      if (e.uses !== undefined && (!Array.isArray(e.uses) || !e.uses.length || e.uses.some((u) => typeof u !== "string" || !u.trim()))) errors.push(where("الحقل uses يجب أن يكون قائمة جمل"));
       for (const sec of e.sections ?? []) if (!sec.title || !Array.isArray(sec.paras) || !sec.paras.length) errors.push(where("قسم بلا عنوان أو فقرات"));
       if (e.year === undefined && e.sortYear === undefined) errors.push(where("لا سنة للترتيب (year أو sortYear)"));
       for (const s of e.people ?? []) if (!(await person(s))) errors.push(where(`العالِم غير موجود: ${s}`));

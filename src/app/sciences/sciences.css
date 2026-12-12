@@ -70,6 +70,9 @@
 .sc-steps { margin: 0.6rem 0; padding-inline-start: 1.4rem; }
 .sc-steps li { margin: 0.25rem 0; }
 .sc-answer strong, .sc-problem strong { color: var(--accent); }
+.sc-uses { max-width: 44rem; margin: 0; padding-inline-start: 1.4rem; font-size: 1.08rem; line-height: 2; color: var(--ink-soft); }
+.sc-uses li { margin: 0.2rem 0; }
+.sc-uses li::marker { color: var(--gold, var(--accent)); }
 .sc-sources { padding-inline-start: 1.2rem; line-height: 2; color: var(--ink-soft); }
 .sc-note { color: var(--muted); font-size: 0.95rem; }
 .sc-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.5rem 0 3rem; }

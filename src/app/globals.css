@@ -2107,6 +2107,8 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   .header-end .theme-btn:hover svg { animation: hdr-theme 0.8s var(--ease); }
   /* الموسيقى: نفس تأثير العدسة (تكبر)، طلبه 12 ديسمبر */
   .header-end .music-toggle:hover svg { transform: scale(1.28); animation: none; }
+  /* الإذاعة: نفس تأثير العدسة */
+  .header-end .radio-btn:hover svg { transform: scale(1.28); }
   .header-end .account-btn:hover :is(img, .account-initial, svg) { animation: hdr-account 0.6s var(--ease); }
   .header-end .account-btn:hover img { box-shadow: 0 0 0 2px var(--accent), 0 0 12px color-mix(in srgb, var(--accent) 60%, transparent); }
 }
@@ -2309,3 +2311,37 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 @media (hover: none) {
   .mg-term.mg-term:active::before, .mg-defs.mg-defs > div:active::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
 }
+
+/* ——— إذاعة مَرقوم (Radio.tsx) ——— */
+.icon-btn.radio-btn[aria-pressed] { border-color: transparent; color: inherit; }
+.icon-btn.radio-btn[aria-pressed="true"] { color: var(--accent); }
+.radio-btn .radio-waves { opacity: 0; transition: opacity 0.3s; }
+.radio-btn[data-state="on"] .radio-waves { opacity: 1; animation: radio-wave 1.6s ease-in-out infinite; }
+.radio-btn[data-state="loading"] .radio-waves { opacity: 0.5; animation: radio-wave 0.8s ease-in-out infinite; }
+@keyframes radio-wave { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.radio-dock {
+  position: fixed; left: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 44;
+  display: flex; align-items: center; gap: 0.65rem; max-width: min(380px, calc(100vw - 2rem));
+  padding: 0.5rem 0.6rem 0.5rem 0.9rem; border-radius: 999px;
+  background: var(--surface); color: var(--ink); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+  box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.5); animation: fadein 0.3s both;
+}
+.radio-dock-live { display: flex; align-items: flex-end; gap: 2px; height: 16px; flex: none; }
+.radio-dock-live i { width: 3px; height: 100%; border-radius: 2px; background: var(--accent); animation: radio-eq 1s ease-in-out infinite; transform-origin: bottom; }
+.radio-dock-live i:nth-child(2) { animation-delay: -0.35s; }
+.radio-dock-live i:nth-child(3) { animation-delay: -0.7s; }
+.radio-dock[data-loading] .radio-dock-live i { animation-play-state: paused; transform: scaleY(0.3); }
+@keyframes radio-eq { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+.radio-dock-text { display: grid; min-width: 0; line-height: 1.35; }
+.radio-dock-name { font-size: 0.7rem; color: var(--accent); font-weight: 700; }
+.radio-dock-title { font-size: 0.9rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: clip; }
+.radio-dock-by { font-size: 0.78rem; opacity: 0.8; white-space: nowrap; overflow: hidden; }
+.radio-dock-by a { color: inherit; text-decoration: underline dashed 1px; text-underline-offset: 3px; }
+.radio-dock-btn {
+  flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer;
+  transition: color 0.25s, border-color 0.25s, transform 0.25s var(--ease);
+}
+.radio-dock-btn svg { width: 15px; height: 15px; fill: currentColor; }
+@media (hover: hover) { .radio-dock-btn:hover { color: var(--accent); border-color: var(--accent); transform: scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .radio-btn .radio-waves, .radio-dock-live i { animation: none !important; } }

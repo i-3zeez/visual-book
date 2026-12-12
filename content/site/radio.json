@@ -1,0 +1,8 @@
+{
+  "_help": "إذاعة مَرقوم. source = works: كل تسجيلات أعمال الموسيقيين من كومنز + ما في tracks. source = custom: ما في tracks وحده. كل عنصر في tracks: {title, by, commons} لملف من كومنز، أو {title, by, src} لرابط MP3 خارجي https (مثل Cloudflare R2، وأضف نطاقه إلى media-src في next.config.ts). exclude: أسماء ملفات كومنز تُستبعد. لا ترفع ملفات صوت إلى الموقع نفسه.",
+  "enabled": true,
+  "name": "إذاعة مَرقوم",
+  "source": "works",
+  "exclude": [],
+  "tracks": []
+}

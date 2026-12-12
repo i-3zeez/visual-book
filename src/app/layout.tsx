@@ -7,6 +7,7 @@ import "./globals.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
+import { RadioDock } from "@/components/Radio";
 import { TouchFx } from "@/components/TouchFx";
 import { QuickNav } from "@/components/QuickNav";
 import { CursorGlow } from "@/components/CursorGlow";
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <BackgroundMusic />
+        <RadioDock />
         <QuickNav />
         <CursorGlow />
         <ScrollMemory />

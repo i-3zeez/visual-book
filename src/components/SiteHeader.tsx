@@ -3,6 +3,7 @@ import { ViewTransition, type ReactElement } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { LogoMark, LogoRays } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
+import { RadioButton } from "./Radio";
 import { SiteNav } from "./SiteNav";
 import { SiteSearch } from "./SiteSearch";
 import { AccountButton } from "./AccountButton";
@@ -66,6 +67,7 @@ export function SiteHeader() {
           <SiteNav />
           <div className="header-end">
             <SiteSearch />
+            <RadioButton />
             <MusicToggle />
             <ThemeToggle />
             <AccountButton />

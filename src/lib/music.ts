@@ -273,6 +273,9 @@ export function startMusic() {
   }, true);
   const resume = (e: Event) => {
     if (!isNarration(e.target)) return;
+    // الإذاعة بين مقطوعتين (أو أُوقفت لتبدأ غيرها): لا تعود الموسيقى الخلفية إلا إذا أُطفئت الإذاعة
+    const r = (e.target as HTMLElement).dataset.radio;
+    if (r === "on" || r === "quiet") return;
     ducked = false;
     void tryPlay();
   };

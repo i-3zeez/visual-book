@@ -33,10 +33,11 @@ export function BookCard({ book }: { book: ShelfBook }) {
 }
 
 /** شبكة أعمال رفّ واحد، مع بطاقة «قريباً» في آخرها، أو شريط «قريباً» إن كان الرفّ فارغاً */
-export function ShelfGrid({ books, label, limit, more }: { books: BookSummary[]; label: string; limit?: number; more?: ReactNode }) {
+/** rail: شريط أفقي بلا بطاقة «قريباً» (داخل <Rail>) */
+export function ShelfGrid({ books, label, limit, more, rail }: { books: BookSummary[]; label: string; limit?: number; more?: ReactNode; rail?: boolean }) {
   if (!books.length) return <div className="shelf-soon">قريباً على هذا الرفّ</div>;
   return (
-    <section className={more ? "shelf rail-track" : "shelf"} aria-label={label}>
+    <section className={more || rail ? "shelf rail-track" : "shelf"} aria-label={label}>
       <SortedItems
         limit={limit}
         items={groupParts(books).map((b) => ({
@@ -45,7 +46,7 @@ export function ShelfGrid({ books, label, limit, more }: { books: BookSummary[];
           node: <BookCard book={b} />,
         }))}
       />
-      {!limit && !more && <div className="book-placeholder" aria-hidden>أعمال جديدة قريباً</div>}
+      {!limit && !more && !rail && <div className="book-placeholder" aria-hidden>أعمال جديدة قريباً</div>}
       {more}
     </section>
   );

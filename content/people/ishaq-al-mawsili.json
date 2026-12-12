@@ -38,7 +38,11 @@
     }
   },
   "summary": "أعظم موسيقيي بغداد العباسية، جمع الغناء إلى الأدب والفقه ووضع قواعد الألحان.",
-  "portrait": {"src": "/portraits/ishaq-al-mawsili.svg", "alt": "رسم تخيّلي لإسحاق الموصلي مع عوده", "imagined": true},
+  "portrait": {
+    "src": "/portraits/ishaq-al-mawsili.svg",
+    "alt": "رسم تخيّلي لإسحاق الموصلي مع عوده",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "نشأ في بيت موسيقى، فأبوه إبراهيم الموصلي مغنّي الرشيد الأول، وتعلّم معه الغناء والعود، ودرس اللغة والحديث والشعر على علماء عصره."
@@ -87,5 +91,8 @@
       "name": "Wikipedia — Ishaq al-Mawsili",
       "url": "https://en.wikipedia.org/wiki/Ishaq_al-Mawsili"
     }
+  ],
+  "schools": [
+    "abbasid-music"
   ]
 }

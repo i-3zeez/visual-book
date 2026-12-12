@@ -32,7 +32,10 @@
     }
   },
   "summary": "صوت استثنائي جمع الطرب الشرقي والأداء الأوبرالي، غنّت «يا طيور» و«ليالي الأنس في فيينا» وماتت في الحادية والثلاثين.",
-  "portrait": {"commons": "Asmahan photo.jpg", "alt": "أسمهان"},
+  "portrait": {
+    "commons": "Asmahan photo.jpg",
+    "alt": "أسمهان"
+  },
   "bio": {
     "early": [
       "وُلدت على متن سفينة بين إزمير وبيروت لأسرة الأطرش من جبل العرب، ثم انتقلت مع أمها وإخوتها إلى القاهرة بعد الثورة السورية."
@@ -115,5 +118,8 @@
       "name": "Wikipedia — Asmahan",
       "url": "https://en.wikipedia.org/wiki/Asmahan"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

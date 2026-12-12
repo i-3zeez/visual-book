@@ -51,7 +51,7 @@ export const SHELVES = [
   },
   {
     id: "reflections", name: "رفّ الخواطر", short: "الخواطر",
-    description: "نصوص قصيرة وتأمّلات ورسائل أدبية تُقرأ في جلسة واحدة، من أقلام الأدباء وأقلام الزوّار.",
+    description: "نصوص قصيرة وتَأَمُّلات ورسائلَ أدبية تُقرأ في جلسة واحدة.",
     subs: [
       { id: "classics", name: "خواطر الأدباء", source: "books", description: "تأمّلات ورسائل أدبية من أعلام النثر العربي الحديث، كجبران والمنفلوطي." },
       { id: "creators", name: "من أقلام أعضاء مَرقوم", source: "visitors", visitorKind: "reflection", description: "خواطر كتبها أعضاء مَرقوم بأقلامهم، تُنشر بعد مراجعتها." },

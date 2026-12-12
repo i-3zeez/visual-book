@@ -37,10 +37,10 @@ export function ArtCard({ art }: { art: ArtworkSummary }) {
 }
 
 /** معرض اللوحات: أعمدة متدفقة تحفظ لكل لوحة نسبتها الأصلية */
-export function ArtGallery({ artworks, label, limit, more }: { artworks: ArtworkSummary[]; label: string; limit?: number; more?: ReactNode }) {
+export function ArtGallery({ artworks, label, limit, more, rail }: { artworks: ArtworkSummary[]; label: string; limit?: number; more?: ReactNode; rail?: boolean }) {
   if (!artworks.length) return <div className="shelf-soon">قريباً على هذا الرفّ</div>;
   return (
-    <section className={more ? "art-gallery rail-track" : "art-gallery"} aria-label={label}>
+    <section className={more || rail ? "art-gallery rail-track" : "art-gallery"} aria-label={label}>
       <SortedItems
         limit={limit}
         items={artworks.map((a) => ({

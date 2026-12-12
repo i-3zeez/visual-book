@@ -33,7 +33,10 @@
     }
   },
   "summary": "مجدّد اللحن المصري وعازف عود أم كلثوم الأول، صاحب «رقّ الحبيب».",
-  "portrait": {"commons": "Qasabgi.jpg", "alt": "محمد القصبجي"},
+  "portrait": {
+    "commons": "Qasabgi.jpg",
+    "alt": "محمد القصبجي"
+  },
   "bio": {
     "early": [
       "وُلد في القاهرة لأب ملحّن ومدرّس عود، ودرس في الأزهر ثم مدرسة المعلّمين، وعمل مدرّساً قبل أن يتفرّغ للموسيقى."
@@ -97,5 +100,8 @@
       "name": "Wikipedia — Mohamed El Qasabgi",
       "url": "https://en.wikipedia.org/wiki/Mohamed_El_Qasabgi"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

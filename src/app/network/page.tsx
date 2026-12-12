@@ -31,7 +31,6 @@ export default async function NetworkPage() {
       <SiteHeader />
       <main className="container">
         <section className="pp-intro">
-          <div className="eyebrow">المتحف الثقافي</div>
           <h1>شبكة العلاقات الثقافية</h1>
           <p>المبدعون لا يعيشون في جزر: شاعر يلهم رسّاماً، وروائي يُلهم موسيقياً، وفيلسوف يتتلمذ عليه طبيب. هنا {arabicNumber(edges.length)} علاقة بين {arabicNumber(nodes.length)} علَماً، كلّ منها موثّق بمصدره.</p>
           <div className="pp-intro-links">

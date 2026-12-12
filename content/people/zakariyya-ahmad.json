@@ -28,7 +28,10 @@
     }
   },
   "summary": "ملحّن الطرب الأصيل، لحّن لأم كلثوم «أهل الهوى» و«الأمل» و«هو صحيح الهوى غلّاب».",
-  "portrait": {"commons": "Ahmad zakaryia.jpg", "alt": "الشيخ زكريا أحمد"},
+  "portrait": {
+    "commons": "Ahmad zakaryia.jpg",
+    "alt": "الشيخ زكريا أحمد"
+  },
   "bio": {
     "early": [
       "نشأ في القاهرة ودرس في الأزهر، وتعلّم الإنشاد والتواشيح على كبار المنشدين، فتشرّب الأصول القديمة."
@@ -91,5 +94,8 @@
       "name": "Wikipedia — Zakariyya Ahmad",
       "url": "https://en.wikipedia.org/wiki/Zakariyya_Ahmad"
     }
+  ],
+  "schools": [
+    "arab-music-renaissance"
   ]
 }

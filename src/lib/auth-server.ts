@@ -1,4 +1,5 @@
 import "server-only";
+import { isOwnerId } from "./owners";
 
 /**
  * التحقّق من عضو مَرقوم على الخادم: يُسأل Supabase عن صاحب الرمز (طلب واحد قصير).
@@ -27,4 +28,11 @@ export async function userFromRequest(h: Headers): Promise<AuthUser | null> {
   } finally {
     clearTimeout(t);
   }
+}
+
+/** هل الطلب من حساب صاحب الموقع؟ (انظر owners.ts) */
+export async function ownerFromRequest(h: Headers): Promise<boolean> {
+  if (!h.get("authorization")) return false;
+  const u = await userFromRequest(h);
+  return isOwnerId(u?.id);
 }

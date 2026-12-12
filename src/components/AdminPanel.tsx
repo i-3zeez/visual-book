@@ -7,9 +7,18 @@ import { MoodChips } from "./MoodChips";
 import type { MoodId } from "@/lib/moods";
 import { Stars } from "./BookReviews";
 import { arabicNumber } from "@/lib/text";
+import { accessToken, hasStoredSession } from "@/lib/auth";
 import { KIND_LABEL, type Submission, type SubmissionStatus } from "@/lib/submission-types";
 
 const KEY = "marqom-admin-key";
+/** بدل كلمة المرور: الدخول بحساب صاحب الموقع (رمز Supabase) */
+const OWNER = "\u0000owner";
+
+async function authHeaders(k: string): Promise<Record<string, string>> {
+  if (k !== OWNER) return { "x-admin-key": k };
+  const t = await accessToken();
+  return t ? { authorization: `Bearer ${t}` } : {};
+}
 const TABS: { id: SubmissionStatus; label: string }[] = [
   { id: "pending", label: "بانتظار المراجعة" },
   { id: "approved", label: "منشورة" },
@@ -21,7 +30,8 @@ function PrivateImage({ id, adminKey, alt }: { id: string; adminKey: string; alt
   const [url, setUrl] = useState<string | null>(null);
   useEffect(() => {
     let u: string | null = null;
-    fetch(`/api/submissions/${id}/image`, { headers: { "x-admin-key": adminKey } })
+    authHeaders(adminKey)
+      .then((headers) => fetch(`/api/submissions/${id}/image`, { headers }))
       .then((r) => (r.ok ? r.blob() : null))
       .then((b) => { if (b) { u = URL.createObjectURL(b); setUrl(u); } });
     return () => { if (u) URL.revokeObjectURL(u); };
@@ -45,15 +55,20 @@ export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
   const [busy, setBusy] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
 
-  useEffect(() => { setKey(sessionStorage.getItem(KEY)); }, []);
+  useEffect(() => { setKey(sessionStorage.getItem(KEY) ?? (hasStoredSession() ? OWNER : null)); }, []);
 
   const load = useCallback(async (k: string, status: SubmissionStatus) => {
     setItems(null);
     setError(null);
-    const res = await fetch(`/api/admin/submissions?status=${status}`, { headers: { "x-admin-key": k }, cache: "no-store" });
+    const res = await fetch(`/api/admin/submissions?status=${status}`, { headers: await authHeaders(k), cache: "no-store" });
     const data = (await res.json().catch(() => ({}))) as { ok?: boolean; items?: Submission[]; message?: string };
     if (!res.ok || !data.ok) {
-      if (res.status === 401) { sessionStorage.removeItem(KEY); setKey(null); }
+      if (res.status === 401 || (k === OWNER && res.status === 503)) {
+        sessionStorage.removeItem(KEY);
+        setKey(null);
+        // عضو ليس صاحب الموقع: نعرض نموذج كلمة المرور بلا رسالة خطأ
+        if (k === OWNER) { setItems(null); return; }
+      }
       setError(data.message ?? "تعذّر التحميل.");
       setItems([]);
       return;
@@ -68,7 +83,7 @@ export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
     setBusy(id);
     const res = await fetch("/api/admin/submissions", {
       method: "POST",
-      headers: { "content-type": "application/json", "x-admin-key": key },
+      headers: { "content-type": "application/json", ...(await authHeaders(key)) },
       body: JSON.stringify({ id, action }),
     });
     setBusy(null);
@@ -83,7 +98,7 @@ export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
     setItems((list) => list?.map((s) => (s.id === id ? { ...s, moods } : s)) ?? null);
     const res = await fetch("/api/admin/submissions", {
       method: "POST",
-      headers: { "content-type": "application/json", "x-admin-key": key },
+      headers: { "content-type": "application/json", ...(await authHeaders(key)) },
       body: JSON.stringify({ id, action: "moods", moods }),
     });
     if (!res.ok) setError(((await res.json().catch(() => ({}))) as { message?: string }).message ?? "تعذّر حفظ المزاج.");
@@ -113,7 +128,7 @@ export function AdminPanel({ books = {} }: { books?: Record<string, string> }) {
             <button key={t.id} type="button" aria-current={tab === t.id ? "page" : undefined} onClick={() => setTab(t.id)}>{t.label}</button>
           ))}
         </nav>
-        <button className="btn" type="button" onClick={() => { sessionStorage.removeItem(KEY); setKey(null); setItems(null); }}>خروج</button>
+        <button className="btn" type="button" onClick={() => { sessionStorage.removeItem(KEY); setKey(null); setItems(null); }} hidden={key === OWNER}>خروج</button>
       </div>
 
       {error && <p className="vs-error" role="alert">{error}</p>}

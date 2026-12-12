@@ -14,3 +14,28 @@ export function LogoMark({ size = 30 }: { size?: number }) {
     </svg>
   );
 }
+
+/** أشعّة ذهبية تظهر خلف شعار الترويسة عند التأشير. */
+export function LogoRays() {
+  const rays = Array.from({ length: 32 }, (_, i) => {
+    const a = (((i * 360) / 32 + 5.6) * Math.PI) / 180;
+    const long = i % 2 === 0;
+    const r2 = long ? 140 : 95;
+    return (
+      <line key={i} x1={40 * Math.cos(a)} y1={40 * Math.sin(a)} x2={r2 * Math.cos(a)} y2={r2 * Math.sin(a)}
+        strokeWidth={long ? 3 : 1.8} strokeLinecap="round" opacity={0.6} />
+    );
+  });
+  return (
+    <svg className="logo-rays" viewBox="-150 -150 300 300" stroke="#c9a45c" aria-hidden focusable="false">
+      <defs>
+        <radialGradient id="logo-rays-glow">
+          <stop offset="0" stopColor="#c9a45c" stopOpacity={0.55} />
+          <stop offset="1" stopColor="#c9a45c" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <circle r={150} fill="url(#logo-rays-glow)" stroke="none" />
+      {rays}
+    </svg>
+  );
+}

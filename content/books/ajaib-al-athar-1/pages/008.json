@@ -12,10 +12,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/ajaib-al-athar-1/images/008.svg",
-    "alt": "عجائب الآثار في التراجم والأخبار: شهرا صفر وربيع الأول: وقعة إمبابة ودخول الفرنسيس القاهرة.",
-    "status": "placeholder",
-    "prompt": "Cairo in 1798, minarets, Nile boats, French ships, warm orientalist painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Description_de_l'%C3%89gypte.jpg?width=1280",
+    "commons": "Description de l'Égypte.jpg",
+    "alt": "شهرا صفر وربيع الأول: وقعة إمبابة ودخول الفرنسيس القاهرة",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.04,

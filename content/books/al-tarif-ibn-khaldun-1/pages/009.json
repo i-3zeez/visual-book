@@ -12,10 +12,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/al-tarif-ibn-khaldun-1/images/009.svg",
-    "alt": "التعريف بابن خلدون ورحلته غرباً وشرقاً: نشأته ومشيخته وحاله.",
-    "status": "placeholder",
-    "prompt": "Medieval Tunis and Fez, scholar travelling, warm orientalist painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Tunis_mosque_1899.jpg?width=1280",
+    "commons": "Tunis mosque 1899.jpg",
+    "alt": "نشأته ومشيخته وحاله",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

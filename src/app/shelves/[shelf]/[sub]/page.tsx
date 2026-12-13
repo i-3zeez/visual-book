@@ -12,7 +12,7 @@ type Props = { params: Promise<{ shelf: string; sub: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return (SHELVES as readonly ShelfDef[]).flatMap((s) => (s.subs ?? []).map((sub) => ({ shelf: s.id, sub: sub.id })));
+  return (SHELVES as readonly ShelfDef[]).flatMap((s) => (s.subs ?? []).filter((sub) => !sub.href).map((sub) => ({ shelf: s.id, sub: sub.id })));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function SubShelfPage({ params }: Props) {
   const p = await params;
   const found = getSubShelf(p.shelf, p.sub);
-  if (!found) notFound();
+  if (!found || found.sub.href) notFound();
   const { shelf, sub } = found;
   return (
     <>

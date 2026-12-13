@@ -36,7 +36,7 @@ for (const slug of await listBooks()) {
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
   {
     // أقسام رفّ الكتب (src/lib/shelves.ts): كل كتاب في رفّ الكتب له قسم معروف
-    const BOOK_SECTIONS = ["history", "philosophy", "novels", "adab"];
+    const BOOK_SECTIONS = ["biography", "history", "philosophy", "novels", "adab"];
     if ((book.shelf ?? "books") === "books" && !BOOK_SECTIONS.includes(book.section)) errors.push(where(`قسم رفّ الكتب مفقود أو غير معروف (section): ${book.section ?? "—"}`));
     // رفّ الشعر: بلا section = «الشعر العربي»، و"world" = «الشعر العالمي»
     if (book.shelf === "poetry" && book.section !== undefined && !["classics", "world"].includes(book.section)) errors.push(where(`قسم رفّ الشعر غير معروف (section): ${book.section}`));

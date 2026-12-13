@@ -92,11 +92,26 @@ function setText(node: Text, en: string) {
   const v = node.nodeValue ?? "";
   const lead = v.match(/^\s*/)![0], tail = v.match(/\s*$/)![0];
   const next = lead + en + tail;
+  flipped.set(node, next);
   if (v !== next) node.nodeValue = next;
+}
+
+/** الأسهم تنعكس في الإنجليزي (طلبه 13 ديسمبر): ← ↔ → و‹ ↔ ›. النصوص المترجمة تأتي أسهمها معكوسة من القاموس،
+ *  فالعكس هنا للعُقد التي لا عربي فيها (سهم وحده)؛ ونتذكّر ما كتبناه حتى لا يُعكس مرتين */
+const FLIP: Record<string, string> = { "←": "→", "→": "←", "‹": "›", "›": "‹" };
+const flipped = new WeakMap<Text, string>();
+function arrows(node: Text): boolean {
+  const v = node.nodeValue ?? "";
+  if (!/[←→‹›]/.test(v) || AR.test(v) || flipped.get(node) === v) return false;
+  const out = v.replace(/[←→‹›]/g, (c) => FLIP[c]);
+  node.nodeValue = out;
+  flipped.set(node, out);
+  return true;
 }
 
 function textNode(node: Text) {
   const v = node.nodeValue;
+  if (v && arrows(node)) return;
   if (!v || (!AR.test(v) && !HAS_INDIC.test(v))) return;
   const en = tr(v, 0, scopeOf(node.parentElement));
   if (en !== null) setText(node, en);

@@ -51,7 +51,9 @@ export function Rail({ children, label, className }: { children: ReactNode; labe
     const cs = getComputedStyle(t);
     const gap = parseFloat(cs.columnGap) || 0;
     const pad = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
-    t.scrollBy({ left: -dir * (t.clientWidth - pad + gap), behavior: "smooth" });
+    // بالإنجليزي (ltr) التالي يميناً
+    const sign = getComputedStyle(t).direction === "ltr" ? 1 : -1;
+    t.scrollBy({ left: sign * dir * (t.clientWidth - pad + gap), behavior: "smooth" });
   };
 
   return (

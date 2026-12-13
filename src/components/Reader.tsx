@@ -80,8 +80,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
       if (settingsOpen || quoting || e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
-      if (e.key === "ArrowLeft") { e.preventDefault(); goTo(nextId); }
-      else if (e.key === "ArrowRight") { e.preventDefault(); goTo(prevId); }
+      // بالإنجليزي ينعكس الاتجاه: السهم الأيمن للتالية
+      const ltr = document.documentElement.dir === "ltr";
+      if (e.key === "ArrowLeft") { e.preventDefault(); goTo(ltr ? prevId : nextId); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); goTo(ltr ? nextId : prevId); }
       else if (e.key === "+" || e.key === "=") {
         const i = FONT_SCALES.indexOf(prefs.fontScale);
         update({ fontScale: FONT_SCALES[Math.min(FONT_SCALES.length - 1, (i < 0 ? 2 : i) + 1)] });

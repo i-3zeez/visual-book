@@ -8,7 +8,7 @@ export function DayWorks({ works }: { works?: DayWork[] }) {
     <span className="otd-works">
       {works.map((w) => (
         <Link key={w.href} href={w.href} className="otd-work">
-          {workVerb(w)} «{w.title}»<span className="otd-work-arrow" aria-hidden>←</span>
+          {workVerb(w)} <span className="otd-work-title">{w.title}</span><span className="otd-work-arrow" aria-hidden>←</span>
         </Link>
       ))}
     </span>

@@ -333,7 +333,7 @@ try {
 // ——— مدينة الأسبوع (content/city-of-week/reports) ———
 {
   const CW = path.join(ROOT, "content", "city-of-week", "reports");
-  const W0 = Date.parse("2026-12-05T00:00:00+03:00");
+  const W0 = Date.parse("2026-12-06T00:00:00+03:00");
   const byYear = new Map();
   for (const f of (await readdir(CW).catch(() => [])).filter((f) => f.endsWith(".json"))) {
     const where = (m) => `مدينة الأسبوع ${f}: ${m}`;
@@ -342,7 +342,7 @@ try {
       if (r[k] === undefined) errors.push(where(`الحقل ${k} مفقود`));
     if (`${r.id}.json` !== f) errors.push(where("id لا يطابق اسم الملف"));
     const t = Date.parse(`${r.from}T00:00:00+03:00`);
-    if (!Number.isFinite(t) || (t - W0) % (7 * 864e5) !== 0) errors.push(where(`from يجب أن يكون سبتاً (بداية أسبوع): ${r.from}`));
+    if (!Number.isFinite(t) || (t - W0) % (7 * 864e5) !== 0) errors.push(where(`from يجب أن يكون أحداً (بداية أسبوع): ${r.from}`));
     if (!["draft", "approved"].includes(r.status)) errors.push(where(`status غير معروف: ${r.status}`));
     if (r.status === "approved" && !(r.approval?.by && r.approval?.date)) errors.push(where("معتمد بلا approval {by, date}"));
     if (!r.hero?.commons || !r.hero?.author || !r.hero?.license) errors.push(where("صورة الغلاف تحتاج commons وauthor وlicense"));

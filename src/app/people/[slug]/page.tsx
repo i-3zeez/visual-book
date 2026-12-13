@@ -32,7 +32,10 @@ import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople, type LinkCtx } from "@/components/PeopleText";
 import { withPlays } from "@/components/WorkMentions";
 import { personPlays, type WorkPlay } from "@/lib/work-plays";
+import { HistoryList } from "@/components/history/HistoryList";
+import { getPersonHistory } from "@/lib/history";
 import "../../people.css";
+import "../../history.css";
 import "../../sciences/sciences.css";
 import { workKey, workTitle } from "@/lib/work-title";
 
@@ -160,6 +163,7 @@ export default async function PersonPage({ params }: Props) {
   const plays = { list: personPlays(p), seen: new Set<string>() };
   const T = (t: string) => linkPeople(t, L);
   const science = await getScienceForPerson(slug);
+  const history = await getPersonHistory(p, 6);
   const toc = [
     ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
     ...(p.journeys?.length ? [["journeys", G("خريطة رحلاته", "خريطة رحلاتها")]] : []),
@@ -169,6 +173,7 @@ export default async function PersonPage({ params }: Props) {
     ["distinction", G("ما تميّز به", "ما تميّزت به")],
     ...(science.length ? [["science", "في أقسام العلوم"]] : []),
     ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
+    ...(history.length ? [["history", G("أحداث عصره", "أحداث عصرها")]] : []),
     ...(onsiteCount ? [["onsite", G("أعماله في مَرقوم", "أعمالها في مَرقوم")]] : []),
     ["sources", "المصادر"],
   ] as const;
@@ -363,6 +368,13 @@ export default async function PersonPage({ params }: Props) {
                 </ul>
               </div>
               <p className="pp-more"><Link href={networkHref(p)} className="btn">الشبكة الثقافية كاملة ←</Link></p>
+            </section>
+          )}
+
+          {!!history.length && (
+            <section id="history" className="section pp-history">
+              <h2>{G("أحداث عصره", "أحداث عصرها")}</h2>
+              <HistoryList events={history} linker={linker} self={p.slug} compact />
             </section>
           )}
 

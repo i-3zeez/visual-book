@@ -1,0 +1,36 @@
+{
+ "slug": "andalus",
+ "name": "الأندلس",
+ "country": "ES",
+ "match": {
+  "countries": [
+   "ES",
+   "PT"
+  ],
+  "from": 711,
+  "to": 1492
+ },
+ "epithet": "ثمانية قرون",
+ "image": {
+  "commons": "Dawn Charles V Palace Alhambra Granada Andalusia Spain.jpg",
+  "license": "CC0",
+  "author": "Jebulon"
+ },
+ "summary": "حضارة المسلمين في شبه جزيرة إيبيريا من الفتح سنة ٧١١م إلى سقوط غرناطة سنة ١٤٩٢م.",
+ "description": [
+  "بلغت ذروتها في خلافة قرطبة، ثم توزّعت في عصر الطوائف والمرابطين والموحّدين وبني الأحمر.",
+  "أخرجت ابن حزم وابن زيدون وابن طفيل وابن رشد وابن زهر، ومنها انتقلت العلوم العربية إلى أوروبا عبر طليطلة."
+ ],
+ "sources": [
+  {
+   "name": "ويكيبيديا — Al-Andalus",
+   "url": "https://en.wikipedia.org/wiki/Al-Andalus"
+  },
+  {
+   "name": "ويكيبيديا — الأندلس",
+   "url": "https://ar.wikipedia.org/wiki/الأندلس"
+  }
+ ],
+ "kind": "civ",
+ "order": 7
+}

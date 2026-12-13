@@ -13,6 +13,7 @@ import {
   ROLE_LABELS,
   ROLE_LABELS_F,
 } from "./on-this-day-types";
+import type { HistoryEventFile } from "./history-types";
 
 /**
  * «في مثل هذا اليوم ثقافياً»: يجمع أحداث كل يوم من السنة من مصدرين:
@@ -146,6 +147,17 @@ function build(): Map<DayKey, DayItem[]> {
       person: e.person ? personRef(e.person) : undefined,
       text: e.text,
     });
+  }
+
+  // أحداث قسم «التاريخ» المعروف يومها: تُضاف إن لم تكن في الفهرس، ويُربط الموجود منها بصفحتها
+  const history = readJson<HistoryEventFile[]>(path.join(ROOT, "content", "history", "events.json"));
+  for (const h of history) {
+    if (!isFullDate(h.date)) continue;
+    const list = days.get(dayOf(h.date));
+    const more = `/history#e-${h.id}`;
+    const same = list?.find((x) => x.type === "history" && x.date === h.date);
+    if (same) { same.more = more; continue; }
+    push(h.date, { type: "history", text: h.text ? `${h.title}: ${h.text}` : h.title, more });
   }
 
   // أعلام السير الذين ليسوا في الفهرس الخفيف: نأخذ تواريخهم من ملفاتهم مباشرة

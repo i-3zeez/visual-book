@@ -35,6 +35,8 @@ export interface AtlasEvent {
   title: string;
   region?: string;
   kind: "politics" | "culture" | "science";
+  /** صفحة الحدث في قسم «التاريخ» */
+  href?: string;
   /** حدث من حياة علَم (صدور عمل، عرض أول) */
   person?: { slug: string; name: string; href: string };
 }

@@ -1,0 +1,34 @@
+{
+ "slug": "roman",
+ "name": "الرومان",
+ "country": "IT",
+ "match": {
+  "countries": [
+   "IT"
+  ],
+  "to": 500
+ },
+ "epithet": "الجمهورية والإمبراطورية",
+ "image": {
+  "commons": "Colosseo 2020.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "FeaturedPics"
+ },
+ "summary": "دولة بدأت مدينة صغيرة على نهر التيبر، فصارت إمبراطورية تحيط بالبحر المتوسط، وتركت القانون والطرق والعمارة.",
+ "description": [
+  "قامت جمهورية ثم إمبراطورية منذ سنة ٢٧ق.م، وحكمت الشام ومصر وشمال أفريقيا قروناً.",
+  "انقسمت إلى شطرين، فسقط الغربي سنة ٤٧٦م، وبقي الشرقي (البيزنطي) حتى فتح القسطنطينية سنة ١٤٥٣م."
+ ],
+ "sources": [
+  {
+   "name": "ويكيبيديا — Ancient Rome",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Rome"
+  },
+  {
+   "name": "ويكيبيديا — روما_القديمة",
+   "url": "https://ar.wikipedia.org/wiki/روما_القديمة"
+  }
+ ],
+ "kind": "civ",
+ "order": 6
+}

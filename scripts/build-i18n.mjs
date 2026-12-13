@@ -12,7 +12,7 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const C = (...p) => path.join(ROOT, "content", ...p);
-const DIA = /[ً-ٰٟـ‌-‏⁦-⁩]/g;
+const DIA = /[ً-ٰٟـ‌-‏⁦-⁩︎️]/g;
 const INDIC = /[٠-٩۰-۹]/g;
 const AR = /[؀-ۿ]/;
 const key = (s) => s.replace(DIA, "").replace(INDIC, (c) => String((c.charCodeAt(0) & 0xf) % 10)).replace(/\s+/g, " ").trim();

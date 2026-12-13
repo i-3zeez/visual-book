@@ -14,14 +14,16 @@ import { useEffect } from "react";
 type Dict = { d: Record<string, string>; p: [string, string][] };
 
 const AR = /[؀-ۿ]/;
-const DIA = /[ً-ٰٟـ‌-‏⁦-⁩]/g;
+const DIA = /[ً-ٰٟـ‌-‏⁦-⁩︎️]/g;
 const INDIC = /[٠-٩۰-۹]/g;
 const HAS_INDIC = /[\u0660-\u0669\u06F0-\u06F9]/;
-const SKIP = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA", "CODE", "PRE", "svg", "SVG"]);
+// الرسوم (svg) تُترجَم نصوصها (أسماء الأماكن في خرائط الرحلات، تسميات الشبكة) عُقدةً عُقدة بلا دمج
+const SKIP = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA", "CODE", "PRE"]);
 const ATTRS = ["aria-label", "title", "placeholder", "alt"];
 
 const westDigits = (s: string) => s.replace(INDIC, (c) => String((c.charCodeAt(0) & 0xf) % 10));
-export const i18nKey = (s: string) => westDigits(s.replace(DIA, "")).replace(/\s+/g, " ").trim();
+// المقابل اللاتيني المضمَّن بعد العنوان (« · ⁨Safini Marra⁩») ليس في مفاتيح القاموس، فيُحذف قبل البحث
+export const i18nKey = (s: string) => westDigits(s.replace(/\s*·\s*\u2068[^\u2069]*\u2069/g, "").replace(DIA, "")).replace(/\s+/g, " ").trim();
 
 let dict: Map<string, string> | null = null;
 let pats: [RegExp, string][] = [];
@@ -68,15 +70,58 @@ function tr(s: string, depth = 0, scope?: string | null): string | null {
   const hit = dict.get(k);
   if (hit !== undefined) return hit;
   if (depth > 2) return null;
+  // «عنوان عربي» · ⁨Latin⁩ ثم بقيّة («: الحركة الثالثة»، « ل» قبل رابط): اللاتيني بدل العربي، وتُترجم البقيّة وحدها
+  const tw = s.match(/^([^⁨]*?) · ⁨([^⁩]+)⁩(.*)$/s);
+  if (tw && AR.test(tw[3])) {
+    const m = tw[3].match(/^(\s*[:،,]?\s*)(.*?)(\s*)$/s)!;
+    const body = m[2] === "ل" ? "by" : tr(m[2], depth + 1);
+    if (body && !AR.test(body)) return `${tw[2]}${m[1].replace("،", ",")}${body}${m[3]}`;
+  }
+  let partial: string | null = null;
   for (const [re, rep] of pats) {
     const m = k.match(re);
     if (!m) continue;
-    return rep.replace(/\$(\d)/g, (_, n) => {
+    const out = rep.replace(/\$(\d)/g, (_, n) => {
       const g = m[Number(n)] ?? "";
       return tr(g, depth + 1) ?? westDigits(g);
     });
+    // قالب لم تُترجَم أجزاؤه: نجرّب ما بعده (لا نُرجع نصاً نصفه عربي إلا إن لم يوجد غيره)
+    if (!AR.test(out)) return out;
+    partial ??= out;
   }
-  return k.length <= 120 ? byWords(k) : null;
+  // أجزاء مفصولة بـ« · » (مكان · مدينة، تاريخ · مكان): يُترجم كل جزء وحده
+  if (k.includes(" · ")) {
+    const parts = k.split(" · ").map((x) => (AR.test(x) ? tr(x, depth + 1) : x));
+    if (parts.every((x) => x !== null && !AR.test(x))) return parts.join(" · ");
+  }
+  const rest = dateish(k) ?? (k.length <= 120 ? byWords(k) : null);
+  return rest ?? partial;
+}
+
+/** التواريخ المركّبة («قبل 330هـ / نحو 932م – 392هـ / 1002م»، «1982–؟م»، «ق.م»): تُحوَّل رمزاً رمزاً،
+ *  ولا تُقبل إلا إن لم يبق فيها حرف عربي */
+const DATE_TOKENS: [RegExp, string][] = [
+  [/على الأرجح/g, "probably"], [/(\d)\s*ق\.\s?م/g, "$1 BC"], [/ق\.\s?م/g, "BC"],
+  [/(\d)\s*هـ?(?![\u0600-\u06FF])/g, "$1 AH"], [/(\d|؟)\s*م(?![\u0600-\u06FF])/g, "$1"],
+  [/نحو\s*/g, "c. "], [/قبل\s+/g, "before "], [/بعد\s+/g, "after "], [/حتى\s+/g, "until "],
+  [/ و(?=\d)/g, " & "], [/، /g, ", "], [/؟/g, "?"],
+];
+const MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
+const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const ORD_AR = ["الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن", "التاسع", "العاشر", "الحادي عشر", "الثاني عشر", "الثالث عشر", "الرابع عشر", "الخامس عشر", "السادس عشر", "السابع عشر", "الثامن عشر", "التاسع عشر", "العشرين", "الحادي والعشرين"];
+const ordEn = (n: number) => `${n}${n % 10 === 1 && n !== 11 ? "st" : n % 10 === 2 && n !== 12 ? "nd" : n % 10 === 3 && n !== 13 ? "rd" : "th"}`;
+const ORD_RE = [...ORD_AR].sort((a, b) => b.length - a.length).join("|");
+const CENTURY = new RegExp(`القرن (${ORD_RE})(?: (الهجري|الميلادي))?`, "g");
+function dateish(k: string): string | null {
+  if ((!/\d/.test(k) && !k.includes("القرن")) || k.length > 90) return null;
+  let out = k.replace(CENTURY, (_, o: string, era?: string) => `${ordEn(ORD_AR.indexOf(o) + 1)} century${era === "الهجري" ? " AH" : era === "الميلادي" ? " AD" : ""}`);
+  MONTHS_AR.forEach((m, i) => { out = out.replace(new RegExp(m, "g"), MONTHS_EN[i]); });
+  out = out.replace(new RegExp(`/ (${ORD_RE}) (الهجري|الميلادي)`, "g"), (_, o: string, era: string) => `/ ${ordEn(ORD_AR.indexOf(o) + 1)} century ${era === "الهجري" ? "AH" : "AD"}`);
+  out = out.replace(/\(أو /g, "(or ").replace(/بالتقويم القديم/g, "Old Style").replace(/مطلع /g, "early ").replace(/أواخر /g, "late ").replace(/منتصف /g, "mid-").replace(/نشط /g, "active ");
+  for (const [re, rep] of DATE_TOKENS) out = out.replace(re, rep);
+  // ما بقي من كلمات عربية (اسم بين قوسين) يُبحث عنه في القاموس
+  out = out.replace(/[\u0600-\u06FF][\u0600-\u06FF ]*[\u0600-\u06FF]|[\u0600-\u06FF]/g, (w) => dict?.get(i18nKey(w)) ?? w);
+  return AR.test(out) ? null : out;
 }
 
 const scopeOf = (el: Element | null) => el?.closest("[data-i18n-scope]")?.getAttribute("data-i18n-scope") ?? null;
@@ -132,6 +177,23 @@ function wholeElement(el: Element): boolean {
   for (let t = walker.nextNode() as Text | null; t; t = walker.nextNode() as Text | null) nodes.push(t);
   const all = nodes.map((t) => t.nodeValue ?? "").join("");
   if (all.length > 4000 || !AR.test(all)) return false;
+  // «<strong>عنوان</strong> نصّ» محفوظ في القاموس «عنوان: نصّ» (ما ميّزه): يُقسم الناتج عند أول «: »
+  const lead = el.firstElementChild;
+  if (lead && (lead.tagName === "STRONG" || lead.tagName === "B") && el.firstChild === lead && nodes.length >= 2) {
+    const head = lead.textContent ?? "";
+    const rest = all.slice(head.length);
+    const both = tr(`${head.trim()}: ${rest.trim()}`, 0, scopeOf(el));
+    const at = both?.indexOf(": ") ?? -1;
+    if (both && at > 0 && !AR.test(both)) {
+      const leadNodes = nodes.filter((t) => lead.contains(t));
+      const restNodes = nodes.filter((t) => !lead.contains(t) && t.nodeValue?.trim());
+      if (leadNodes[0] && restNodes[0]) {
+        leadNodes.forEach((t, i) => (i ? (t.nodeValue = "") : setText(t, both.slice(0, at))));
+        restNodes.forEach((t, i) => (i ? (t.nodeValue = "") : setText(t, both.slice(at + 2))));
+        return true;
+      }
+    }
+  }
   const en = tr(all, 0, scopeOf(el));
   // لا يُدمج العنصر كاملاً إلا بترجمة حقيقية (قالب عامّ قد يمرّر النص العربي كما هو فيُسحق التنسيق)
   if (en === null || AR.test(en)) return false;
@@ -161,6 +223,16 @@ function attrs(el: Element) {
   }
 }
 
+/** حرف الصورة البديلة في بطاقة العَلَم (pp-mono): أول حرف من اسمه الإنجليزي */
+function monos(root: ParentNode) {
+  root.querySelectorAll?.(".pp-mono, .pp-ego-mono").forEach((m) => {
+    if (!AR.test(m.textContent ?? "")) return;
+    const name = m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name")?.textContent ?? "";
+    const ch = name.match(/[A-Za-zÀ-ž]/)?.[0];
+    if (ch) m.textContent = ch.toUpperCase();
+  });
+}
+
 function walk(root: Node) {
   if (root.nodeType === Node.TEXT_NODE) {
     const p = root.parentElement;
@@ -168,12 +240,13 @@ function walk(root: Node) {
     return;
   }
   if (!(root instanceof Element) || skipped(root)) return;
+  queueMicrotask(() => monos(root));
   const stack: Element[] = [root];
   while (stack.length) {
     const el = stack.pop()!;
     if (SKIP.has(el.tagName) || el.hasAttribute("data-i18n-skip")) continue;
     attrs(el);
-    if (wholeElement(el)) {
+    if (!(el instanceof SVGElement) && wholeElement(el)) {
       // ما استُثني من نصّ العنصر (أزرار ومشغّلات داخله) يُترجم وحده، وكذلك سمات العناصر الداخلية (title…)
       el.querySelectorAll("*").forEach((c) => attrs(c));
       el.querySelectorAll(".pp-player, [data-twin], button").forEach((w) => stack.push(w));

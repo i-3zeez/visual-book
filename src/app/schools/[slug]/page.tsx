@@ -50,7 +50,7 @@ export default async function SchoolPage({ params }: Props) {
         <section className="pp-intro">
           <div className="eyebrow">{s.fields.map((f) => (f === "painting" ? "الرسم" : FIELD_LABELS[f])).join(" · ")} · {s.period.label ?? s.period.from}</div>
           <h1>{s.name}</h1>
-          {s.nameLatin && <div className="pp-fullname latin">{s.nameLatin}</div>}
+          {s.nameLatin && <div className="pp-fullname latin" data-twin="">{s.nameLatin}</div>}
           <p>{linkPeople(s.summary, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>

@@ -154,7 +154,7 @@ export function SiteNav() {
 
   return (
     <>
-      <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef}>
+      <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef} data-i18n-scope="nav">
         {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
         {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
           s.subs ? (

@@ -16,6 +16,7 @@ import { ReadingSync } from "@/components/ReadingSync";
 import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
 import { NavProgress } from "@/components/NavProgress";
+import { Translator } from "@/components/Translator";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <TocSpy />
         <TouchFx />
         <NavProgress />
+        <Translator />
       </body>
     </html>
   );

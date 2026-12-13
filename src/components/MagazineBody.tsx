@@ -27,7 +27,7 @@ function inline(text: string, linker?: PersonLinker | null, plays?: Map<string, 
     const k = out.length;
     if (m[5]) {
       const p = plays?.get(`${m[5]}|${m[6]}`);
-      if (p?.en) out.push(` · \u2068${p.en}\u2069`);
+      if (p?.en) out.push(<span key={`${k}-en`} data-twin="">{` · \u2068${p.en}\u2069`}</span>);
       if (p) out.push(<WorkPlayer key={k} inline sources={p.sources} title={p.title} credit={p.credit} creditHref={p.creditHref} />);
     } else if (m[1]) out.push(<strong key={k}>{m[1]}</strong>);
     else if (m[2]) out.push(<em key={k}>{m[2]}</em>);

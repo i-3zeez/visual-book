@@ -62,7 +62,7 @@ async function FieldPage({ f }: { f: Field }) {
         {!!kalam.length && (
           <section id="kalam" className="sc-field">
             <h2 className="sc-part">مدارس علم الكلام</h2>
-            <p className="sc-kind-desc">علم الكلام يبحث في مسائل العقيدة بالأدلّة العقلية والنقلية، وهو حقل مستقلّ عن الفلسفة وإن تقاطعت مسائلهما.</p>
+            <p className="sc-kind-desc">علم الكلام يبحث في مسائل العقيدة بالأدلّة العقليّة والنقليّة، وهو حقل مستقلّ عن الفلسفة وإن تقاطعت مسائلهما.</p>
             <SchoolCards schools={kalam} />
           </section>
         )}

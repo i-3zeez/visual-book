@@ -157,6 +157,11 @@ export const PEOPLE = {
   "buxtehude": { hair: "wig", hairColor: "#5a4a3a", dress: "baroque", robe: "#2a2a3a", ornament: "ring", beard: "none", skin: "light", props: ["organ", "notes"], bg: "stone" },
   "pachelbel": { hair: "wig", hairColor: "#8a7a62", dress: "baroque", robe: "#3a2a2a", ornament: "ring", beard: "none", skin: "light", props: ["organ", "notes"], bg: "sand" },
   "marc": { ...MODERN, hairColor: "#4a3a2a", beard: "short", beardColor: "#4a3a2a", robe: "#2f4a7a", tie: null, skin: "light", props: ["palette"], bg: "sky" },
+  "abu-al-hasan-al-ashari": { ...SCHOLAR, robe: "#3a4a3a", beardColor: "#5a5048", props: ["books", "scroll"], bg: "sand" },
+  "al-nazzam": { ...SCHOLAR, robe: "#4a3a5a", beardColor: "#3a3028", props: ["quill", "scroll"], bg: "stone" },
+  "wasil-ibn-ata": { ...SCHOLAR, robe: "#5a4a2f", beardColor: "#2f2820", props: ["books"], bg: "rose" },
+  "fakhr-al-din-al-razi": { ...SCHOLAR, robe: "#2f3f5a", beardColor: "#8a8278", age: "old", props: ["books", "quill"], bg: "sky" },
+  "seneca": { hair: "short", hairColor: "#6a5a4a", dress: "robe", robe: "#e6dcc8", ornament: "ring", beard: "short", beardColor: "#6a5a4a", skin: "light", age: "old", props: ["scroll"], bg: "stone" },
 };
 
 if (import.meta.url === `file://${process.argv[1]}`) {

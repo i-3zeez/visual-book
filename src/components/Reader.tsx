@@ -170,11 +170,16 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           </figure>
         )}
 
-        <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`}>
+        <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`} data-has-en={page.textEn ? "" : undefined}>
           {/* الفاصل بعد وضعه: ورقة لاصقة أعلى يسار الصفحة (الزر نفسه أسفل الصفحة بجانب «اقتباس») */}
           <div className="rt-flag-slot"><BookmarkTag slug={slug} pageId={pageId} /></div>
           {page.chapter && <div className="chapter">{page.chapter}</div>}
           <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
+          {page.textEn && (
+            <div className="text text-en" lang="en" dir="ltr" data-i18n-skip="">
+              {page.textEn.split(/\n\s*\n/).map((p, i) => <p key={i} className={/\n/.test(p) ? "verse" : undefined}>{p}</p>)}
+            </div>
+          )}
           <div className="page-end">
             <div className="ornament" aria-hidden>✦</div>
             <ReaderTools slug={slug} pageId={pageId} quoting={quoting} onQuote={toggleQuote} />

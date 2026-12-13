@@ -173,6 +173,8 @@ const SECTIONS: Record<string, string> = {
   magazine: "magazine", "on-this-day": "onthisday", music: "people",
 };
 const sectionOf = (p: string) => SECTIONS[p.split("/")[1] ?? ""] ?? null;
+// لوحة «في مثل هذا اليوم» تظهر في صفحات كثيرة خارج قسمها، فقاموسها يُحمَّل متى وُجدت
+const neededSections = () => [sectionOf(location.pathname), document.querySelector(".day-panel") ? "onthisday" : null];
 const sections = new Map<string, Promise<void>>();
 function loadSection(sec: string | null): Promise<void> {
   if (!sec) return Promise.resolve();
@@ -207,7 +209,7 @@ export function Translator() {
     let obs: MutationObserver | null = null;
     let cancelled = false;
     load().then(async (ok) => {
-      if (ok) await loadSection(sectionOf(location.pathname));
+      if (ok) await Promise.all(neededSections().map(loadSection));
       if (cancelled) return;
       if (ok) {
         walk(document.body);
@@ -217,9 +219,9 @@ export function Translator() {
         const flush = () => {
           raf = 0;
           // تنقّل داخل الموقع إلى قسم لم يُحمَّل قاموسه بعد: حمّله ثم أعد الترجمة
-          const sec = sectionOf(location.pathname);
-          if (sec && !sections.has(sec)) {
-            loadSection(sec).then(() => {
+          const missing = neededSections().filter((x): x is string => !!x && !sections.has(x));
+          if (missing.length) {
+            Promise.all(missing.map(loadSection)).then(() => {
               if (cancelled) return;
               obs?.disconnect();
               walk(document.body);

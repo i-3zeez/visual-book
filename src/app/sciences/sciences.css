@@ -87,7 +87,6 @@
 .sc-uses li::marker { color: var(--gold, var(--accent)); }
 .sc-sources { padding-inline-start: 1.2rem; line-height: 2; color: var(--ink-soft); }
 .sc-note { color: var(--muted); font-size: 0.95rem; }
-.sc-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.5rem 0 3rem; }
 
 /* قسم «في أقسام العلوم» في صفحة العالِم */
 .sc-person-list { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0; margin: 0; list-style: none; }

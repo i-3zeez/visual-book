@@ -1,4 +1,5 @@
 import { LikeButton } from "@/components/LikeButton";
+import { BackLink } from "@/components/BackLink";
 import { hallOfField } from "@/lib/museum-halls";
 import { networkHref } from "@/lib/network-eras";
 import type { Metadata } from "next";
@@ -411,9 +412,9 @@ export default async function PersonPage({ params }: Props) {
                 <small>→ السابق</small><strong>{prev.name}</strong>
               </Link>
             ) : <span />}
-            <Link href={hall ? `/museum#${hall.id}` : "/museum"} className="pp-pager-hall" data-touch-fx>
+            <BackLink href={hall ? `/museum#${hall.id}` : "/museum"} className="pp-pager-hall">
               <small>العودة إلى</small><strong>{hall?.name ?? "المتحف الثقافي"}</strong>
-            </Link>
+            </BackLink>
             {next ? (
               <Link href={personHref(next.slug)} className="pp-pager-link pp-pager-next" data-touch-fx>
                 <small>التالي ←</small><strong>{next.name}</strong>

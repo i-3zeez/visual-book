@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { LikeButton } from "@/components/LikeButton";
+import { BackLink } from "@/components/BackLink";
 import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
@@ -212,12 +213,21 @@ export default async function ScienceEntryPage({ params }: Props) {
             {b.id === "psychology" && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة المختص النفسي.</p>}
           </section>
 
-          {(prev || next) && (
-            <nav className="sc-pager" aria-label="المواد المجاورة">
-              {prev ? <Link href={scienceHref(prev)} className="btn">→ {prev.title}</Link> : <span />}
-              {next ? <Link href={scienceHref(next)} className="btn">{next.title} ←</Link> : <span />}
-            </nav>
-          )}
+          <nav className="pp-pager" aria-label="التنقّل بين المواد">
+            {prev ? (
+              <Link href={scienceHref(prev)} className="pp-pager-link pp-pager-prev" data-touch-fx>
+                <small>→ السابق</small><strong>{prev.title}</strong>
+              </Link>
+            ) : <span />}
+            <BackLink href={`/sciences/${b.id}`} className="pp-pager-hall">
+              <small>العودة إلى</small><strong>{b.name}</strong>
+            </BackLink>
+            {next ? (
+              <Link href={scienceHref(next)} className="pp-pager-link pp-pager-next" data-touch-fx>
+                <small>التالي ←</small><strong>{next.title}</strong>
+              </Link>
+            ) : <span />}
+          </nav>
         </div>
       </main>
       <SiteFooter />

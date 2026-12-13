@@ -37,6 +37,14 @@
   ],
   "sources": [
     {
+      "title": "NASA NSSDC — Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "title": "NASA Science — Mercury Facts",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
       "title": "ويكيبيديا: عطارد",
       "url": "https://ar.wikipedia.org/wiki/عطارد"
     }
@@ -46,5 +54,6 @@
     "caption": "عطارد بعدسة المسبار «ماسنجر»",
     "credit": "ويكيميديا كومنز"
   },
-  "sortYear": -1000
+  "sortYear": -1000,
+  "reviewed": "2026-12-13"
 }

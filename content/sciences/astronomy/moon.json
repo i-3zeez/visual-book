@@ -33,6 +33,10 @@
   ],
   "sources": [
     {
+      "title": "NASA NSSDC — Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
       "title": "ويكيبيديا: القمر",
       "url": "https://ar.wikipedia.org/wiki/القمر"
     }
@@ -42,5 +46,6 @@
     "caption": "القمر بدراً",
     "credit": "ويكيميديا كومنز"
   },
-  "sortYear": -2900
+  "sortYear": -2900,
+  "reviewed": "2026-12-13"
 }

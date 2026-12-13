@@ -28,7 +28,7 @@ import { portraitUrl, toCard } from "@/lib/people-view";
 import { g, type Work } from "@/lib/people-types";
 import { getShelf, getSubShelf } from "@/lib/shelves";
 import { workType } from "@/lib/work-type";
-import { getBranch, getScienceForPerson, scienceHref } from "@/lib/sciences";
+import { getBranch, getDisciplines, getScienceForPerson, scienceHref } from "@/lib/sciences";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople, type LinkCtx } from "@/components/PeopleText";
 import { withPlays } from "@/components/WorkMentions";
@@ -161,6 +161,7 @@ export default async function PersonPage({ params }: Props) {
   const plays = { list: personPlays(p), seen: new Set<string>() };
   const T = (t: string) => linkPeople(t, L);
   const science = await getScienceForPerson(slug);
+  const disciplines = (await getDisciplines(slug)).map((id) => getBranch(id)!);
   const toc = [
     ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
     ...(p.journeys?.length ? [["journeys", G("خريطة رحلاته", "خريطة رحلاتها")]] : []),
@@ -168,7 +169,7 @@ export default async function PersonPage({ params }: Props) {
     ...(p.inspiredWorks?.length ? [["inspired", isPainter ? G("أعمال استلهمته", "أعمال استلهمتها") : G("أعمال مستوحاة منه", "أعمال مستوحاة منها")]] : []),
     ...(p.bio.death?.length ? [["death", G("وفاته", "وفاتها")]] : []),
     ["distinction", G("ما تميّز به", "ما تميّزت به")],
-    ...(science.length ? [["science", "في أقسام العلوم"]] : []),
+    ...(science.length || disciplines.length ? [["science", "في أقسام المعارف والعلوم"]] : []),
     ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
     ...(onsiteCount ? [["onsite", G("أعماله في مَرقوم", "أعمالها في مَرقوم")]] : []),
     ["sources", "المصادر"],
@@ -334,16 +335,21 @@ export default async function PersonPage({ params }: Props) {
             })}</ul>
           </section>
 
-          {!!science.length && (
+          {(!!science.length || !!disciplines.length) && (
             <section id="science" className="section">
-              <h2>في أقسام العلوم</h2>
-              <ul className="sc-person-list">
+              <h2>في أقسام المعارف والعلوم</h2>
+              {!!disciplines.length && (
+                <ul className="pp-disciplines" aria-label="الاختصاصات">
+                  {disciplines.map((b) => <li key={b.id}><Link href={`/sciences/${b.id}`}>{b.name}</Link></li>)}
+                </ul>
+              )}
+              {!!science.length && <ul className="sc-person-list">
                 {science.map((e) => (
                   <li key={`${e.branch}/${e.slug}`}>
                     <Link href={scienceHref(e)}><span>{e.title}</span><small>{getBranch(e.branch)?.name}</small></Link>
                   </li>
                 ))}
-              </ul>
+              </ul>}
             </section>
           )}
 

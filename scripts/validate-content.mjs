@@ -255,19 +255,27 @@ try {
   const PEOPLE = path.join(path.dirname(BOOKS_DIR), "people");
   // الأقسام الفرعية لكل فرع: يجب أن تطابق kinds في src/lib/sciences.ts
   const KINDS = {
-    astronomy: ["solar-system", "stars", "galaxies", "black-holes", "cosmology"],
-    medicine: ["anatomy", "diseases", "treatments", "surgery", "preventive"],
+    astronomy: ["solar-system", "stars", "galaxies", "black-holes", "nebulae", "cosmology"],
+    medicine: ["history", "anatomy", "immunology", "diseases", "treatments", "surgery", "preventive"],
     chemistry: ["organic", "inorganic", "physical", "analytical", "biochemistry"],
     physics: ["mechanics", "electricity", "thermodynamics", "optics", "modern"],
-    biology: ["zoology", "botany", "microbiology", "mycology", "human-biology", "genetics", "cell-biology", "ecology", "marine-biology"],
-    earth: ["geology", "rocks-minerals", "earthquakes-volcanoes", "oceans", "atmosphere"],
+    biology: ["zoology", "botany", "microbiology", "mycology", "human-biology", "genetics", "evolution", "cell-biology", "ecology", "marine-biology"],
+    earth: ["geology", "rocks-minerals", "fossils", "earthquakes-volcanoes", "oceans", "atmosphere"],
     psychology: ["cognitive", "behavioral", "social", "developmental", "clinical"],
     logic: ["classical", "fallacies", "symbolic"],
     ethics: ["virtue", "duty", "applied"],
     metaphysics: ["being", "causality", "mind"],
     epistemology: ["definition", "sources", "method"],
     aesthetics: ["beauty", "art"],
-    linguistics: ["phonetics", "lexicography", "historical", "general"],
+    linguistics: ["lexicography", "historical", "general"],
+    "political-philosophy": ["concepts", "theories"],
+    "philosophy-of-science": ["method", "progress"],
+    "philosophy-of-language": ["meaning", "use"],
+    pragmatics: ["speech-acts", "context"],
+    prosody: ["meters", "rhyme"],
+    phonetics: ["articulatory", "phonology"],
+    "human-geography": ["environment", "population"],
+    finance: ["institutions", "concepts"],
     semiotics: ["theory", "writing"],
     semantics: ["relations", "fields", "change"],
     rhetoric: ["arabic", "oratory"],
@@ -289,6 +297,11 @@ try {
     for (const [b, v] of Object.entries(info)) for (const s of v.scientists ?? []) if (!(await person(s))) errors.push(`العلوم/${b}: العالِم غير موجود: ${s}`);
   } catch (e) { errors.push(`العلوم: branches.json غير صالح (${e.message})`); }
   for (const d of await readdir(SCI)) if (!d.endsWith(".json") && !KINDS[d]) errors.push(`العلوم: مجلد فرع غير معروف: ${d}`);
+  // اختصاصات الأعلام الدقيقة: معرّفات فروع معروفة
+  for (const f of (await readdir(PEOPLE)).filter((f) => f.endsWith(".json"))) {
+    const p = await readJson(path.join(PEOPLE, f));
+    for (const d of p.disciplines ?? []) if (!KINDS[d]) errors.push(`people/${f}: اختصاص غير معروف في disciplines: ${d}`);
+  }
   for (const [branch, kinds] of Object.entries(KINDS)) {
     let files = [];
     try { files = (await readdir(path.join(SCI, branch))).filter((f) => f.endsWith(".json")); } catch { continue; }
@@ -302,6 +315,12 @@ try {
       if (!e.sources?.length) errors.push(where("لا مصادر"));
       if (e.uses !== undefined && (!Array.isArray(e.uses) || !e.uses.length || e.uses.some((u) => typeof u !== "string" || !u.trim()))) errors.push(where("الحقل uses يجب أن يكون قائمة جمل"));
       for (const sec of e.sections ?? []) if (!sec.title || !Array.isArray(sec.paras) || !sec.paras.length) errors.push(where("قسم بلا عنوان أو فقرات"));
+      if (e.reviewed !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed)) errors.push(where("reviewed يجب أن يكون تاريخاً YYYY-MM-DD"));
+      if (e.status !== undefined && !["fact", "theory", "hypothesis", "historical", "debated"].includes(e.status)) errors.push(where(`status غير معروف: ${e.status}`));
+      for (const c of e.concepts ?? []) if (!c.term || !c.def) errors.push(where("مفهوم بلا term أو def"));
+      for (const w of e.works ?? []) if (!w.title) errors.push(where("مؤلَّف بلا عنوان"));
+      for (const r of e.related ?? []) if (!(await exists(path.join(SCI, `${r}.json`)))) errors.push(where(`related غير موجود: ${r}`));
+      for (const s of e.sources) if (s.url && /^https?:\/\/[^/]+\/?$/.test(s.url)) warnings.push(where(`مصدر يشير إلى الصفحة الرئيسية: ${s.url}`));
       if (e.year === undefined && e.sortYear === undefined) errors.push(where("لا سنة للترتيب (year أو sortYear)"));
       for (const s of e.people ?? []) if (!(await person(s))) errors.push(where(`العالِم غير موجود: ${s}`));
       const text = JSON.stringify(e);

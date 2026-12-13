@@ -6,6 +6,8 @@ const ICONS: Partial<Record<BranchId, ReactNode>> = {
   logic: "∴", ethics: <ScalesIcon />, metaphysics: "∞", epistemology: "✧", aesthetics: "❀",
   linguistics: "ض", semiotics: "◈", semantics: "❝", rhetoric: <PenIcon />, grammar: "✎",
   psychology: "✺", sociology: "⌂", anthropology: "☉", archaeology: <HourglassIcon />, "cultural-studies": "❖",
+  "political-philosophy": "♛", "philosophy-of-science": "⌬", "philosophy-of-language": "❡",
+  pragmatics: "❞", prosody: "♫", phonetics: "◉", "human-geography": "⌖", finance: "¤",
   geopolitics: "⊕", "international-relations": "⚑", "political-thought": "♜", "strategic-studies": "♞", economics: "◎", law: "§",
   astronomy: <AstroIcon />, physics: <CradleIcon />, chemistry: <FlaskIcon />, biology: <DnaIcon />, earth: <MountainIcon />, medicine: <MedIcon />,
 };

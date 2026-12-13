@@ -8,7 +8,7 @@ import { PersonCard } from "@/components/people/PersonCard";
 import { commonsImage, commonsPage } from "@/lib/art";
 import { getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { fieldOf, isNatural, getAllScienceEntries, getRelated, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
+import { STATUS_LABELS, reviewedText, fieldOf, isNatural, getAllScienceEntries, getRelated, getScienceNames, getBranch, getBranchEntries, getScienceEntry, kindOf, scienceHref, yearText } from "@/lib/sciences";
 import { getPersonLinker } from "@/lib/person-links";
 import { isUnitUse, linkPeople, type LinkCtx } from "@/components/PeopleText";
 import "../../sciences.css";
@@ -51,7 +51,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { branch, slug } = await params;
   const e = await getScienceEntry(branch, slug);
-  return e ? { title: `${e.title} — ${getBranch(branch)!.name}`, description: e.summary } : {};
+  if (!e) return {};
+  const title = `${e.title} — ${getBranch(branch)!.name}`;
+  const description = e.summary.replace(/\[\[|\]\]/g, "");
+  return { title, description, alternates: { canonical: `/sciences/${branch}/${slug}` }, openGraph: { title, description, type: "article" } };
 }
 
 export default async function ScienceEntryPage({ params }: Props) {
@@ -79,7 +82,7 @@ export default async function ScienceEntryPage({ params }: Props) {
       <SiteHeader />
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span>
+          <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${b.id}`}>{b.name}</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${b.id}#${e.kind}`}>{kind?.name}</Link>
@@ -88,6 +91,7 @@ export default async function ScienceEntryPage({ params }: Props) {
           <div className="eyebrow">{b.name} · {kind?.name}{year && ` · ${year}`}</div>
           <h1>{e.title}</h1>
           {e.titleLatin && <div className="pp-fullname latin" data-twin="">{e.titleLatin}</div>}
+          {e.status && <div className="sc-status" data-status={e.status}>{STATUS_LABELS[e.status]}</div>}
           <p>{linkPeople(e.summary, lSum)}</p>
           <div className="pp-like-row">
             <LikeButton kind="topic" slug={`${b.id}/${e.slug}`} title={e.title} section={b.name} section_href={`/sciences/${b.id}`} />
@@ -112,6 +116,15 @@ export default async function ScienceEntryPage({ params }: Props) {
             <h2>{e.formula ? "نصّ القانون وشرحه" : e.kind === "diseases" ? "عن المرض" : "عن الموضوع"}</h2>
             <div className="prose">{e.body.map((t, i) => <p key={i}><M names={names} L={lBody} text={t} /></p>)}</div>
           </section>
+
+          {!!e.concepts?.length && (() => { const lC = L(); return (
+            <section className="section" id="concepts">
+              <h2>المفاهيم والمصطلحات</h2>
+              <dl className="sc-facts sc-concepts">
+                {e.concepts.map((c) => <div key={c.term}><dt>{c.term}</dt><dd><M names={names} L={lC} text={c.def} /></dd></div>)}
+              </dl>
+            </section>
+          ); })()}
 
           {e.formula && (
             <section className="section" id="formula">
@@ -172,6 +185,15 @@ export default async function ScienceEntryPage({ params }: Props) {
             </section>
           ); })}
 
+          {!!e.works?.length && (
+            <section className="section" id="works">
+              <h2>أبرز المؤلّفات والمراجع</h2>
+              <ul className="sc-works">
+                {e.works.map((w) => <li key={w.title}><bdi dir="auto"><strong>{w.title}</strong>{w.author && <> · {w.author}</>}</bdi>{w.year && <small> ({w.year})</small>}</li>)}
+              </ul>
+            </section>
+          )}
+
           {!!people.length && (
             <section className="section" id="people">
               <h2>{isNatural(b.id) ? (people.length > 1 ? "العلماء المرتبطون" : "العالِم المرتبط") : people.length > 1 ? "الأعلام المرتبطون" : "العلَم المرتبط"}</h2>
@@ -211,6 +233,8 @@ export default async function ScienceEntryPage({ params }: Props) {
             </ul>
             {(b.id === "medicine" || e.kind === "botany") && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة الطبيب أو الطبيب البيطري.</p>}
             {b.id === "psychology" && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة المختص النفسي.</p>}
+            {b.id === "finance" && <p className="sc-note">مادة معرفية، وليست توصية مالية أو استثمارية.</p>}
+            {e.reviewed && <p className="sc-reviewed">آخر مراجعة للمحتوى: <time dateTime={e.reviewed}>{reviewedText(e.reviewed)}</time></p>}
           </section>
 
           <nav className="pp-pager" aria-label="التنقّل بين المواد">

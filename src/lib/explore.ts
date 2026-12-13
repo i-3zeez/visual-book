@@ -20,13 +20,13 @@ export const INTRO_SECTIONS: readonly { href: string; name: string; match?: stri
   { href: "/museum", name: "المتحف الثقافي", match: ["/museum", "/people", "/science", "/schools"] },
 ];
 
-/** قائمة «العلوم» المنسدلة في الترويسة: الأقسام الخمسة بنصوص المالك (12 ديسمبر)، تطابق FIELDS في src/lib/sciences.ts */
+/** قائمة «المعارف والعلوم» المنسدلة في الترويسة: الأقسام الخمسة بتسميات المالك وأوصافه (13 ديسمبر)، تطابق FIELDS في src/lib/sciences.ts */
 export const SCIENCE_LINKS: readonly ExploreLink[] = [
-  { href: "/sciences/philosophy", name: "الفلسفة والفِكر", description: "المَنطِق، الأخلاق، الوجود، نظريَّة المَعرِفة، وفَلسَفَة الجمال." },
-  { href: "/sciences/language", name: "علوم اللغة والدلالة", description: "اللسانيّات، السيميائيَّات، علم الدلالة، البلاغة، والنحو والصرف." },
-  { href: "/sciences/humanities", name: "العلوم الإنسانيّة والاجتماعيّة", description: "علم النَفس، علم الاجتماع، الأنثروبولوجيا، علم الآثار، والدراسات الثقافيّة." },
-  { href: "/sciences/politics", name: "العلوم السياسيّة", description: "الجيوسياسة، العلاقات الدوليّة، الفِكر السياسي، الدراسات الاستراتيجيّة، الاقتصاد، والقانون." },
-  { href: "/sciences/natural", name: "العلوم الطبيعيّة", description: "الفَلَك، الطِبّ، الفيزياء، الكيمياء، الأحياء، والجيولوجيا." },
+  { href: "/sciences/philosophy", name: "الفلسفة والفِكر", description: "تأمّلاتٌ في الوجود والمعرفة والفِكر الإنساني." },
+  { href: "/sciences/language", name: "علوم اللغة والدلالة", description: "استكشافُ اللغة وأسرار المعاني والرّموز." },
+  { href: "/sciences/humanities", name: "العلوم الإنسانيّة والاجتماعيّة", description: "دراسةُ الإنسان والمجتمعات والثقافات." },
+  { href: "/sciences/politics", name: "العلوم السياسيّة والاقتصاديّة", description: "دراسةُ الحُكم والسياسة والاقتصاد والعلاقات الدوليّة." },
+  { href: "/sciences/natural", name: "العلوم الطبيعيّة والتطبيقيّة", description: "استكشافُ أسرار الطبيعة والحياة والكون." },
 ];
 
 export const EXPLORE: readonly ExploreLink[] = [

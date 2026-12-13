@@ -7,8 +7,8 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllSchools, getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
-import { SchoolCards, isPhilosophySchool } from "@/components/people/SchoolCards";
+import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getBranchPeople, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
+import { SchoolCards, isKalamSchool, isPhilosophySchool } from "@/components/people/SchoolCards";
 import { BranchCards } from "@/components/sciences/BranchCards";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
@@ -26,35 +26,44 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const id = (await params).branch;
   const f = getField(id);
-  if (f) return { title: `${f.name} — العلوم`, description: f.intro };
+  if (f) return { title: `${f.name} — المعارف والعلوم`, description: f.intro };
   const b = getBranch(id);
-  return b ? { title: `${b.name} — العلوم`, description: b.intro } : {};
+  return b ? { title: `${b.name} — المعارف والعلوم`, description: b.intro } : {};
 }
 
 /** صفحة قسم من الأقسام الخمسة: وصفه ومقدّمته وبطاقات فروعه */
 async function FieldPage({ f }: { f: Field }) {
   const linker = await getPersonLinker();
-  const schools = f.id === "philosophy" ? (await getAllSchools()).filter(isPhilosophySchool) : [];
+  const all = f.id === "philosophy" ? await getAllSchools() : [];
+  const schools = all.filter(isPhilosophySchool);
+  const kalam = all.filter(isKalamSchool);
   return (
     <>
       <SiteHeader />
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span><span>{f.name}</span>
+          <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span><span>{f.name}</span>
         </nav>
         <section className="pp-intro">
           <h1>{f.name}</h1>
           <p>{linkPeople(f.intro, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
-        <nav className="sc-switch" aria-label="أقسام العلوم">
+        <nav className="sc-switch" aria-label="أقسام المعارف والعلوم">
           {FIELDS.map((x) => <Link key={x.id} href={`/sciences/${x.id}`} aria-current={x.id === f.id ? "page" : undefined}>{x.name}</Link>)}
         </nav>
         <BranchCards field={f} />
         {!!schools.length && (
           <section id="schools" className="sc-field">
-            <h2 className="sc-part">مدارس الفلسفة</h2>
+            <h2 className="sc-part">المدارس والمذاهب الفلسفيّة</h2>
             <SchoolCards schools={schools} />
+          </section>
+        )}
+        {!!kalam.length && (
+          <section id="kalam" className="sc-field">
+            <h2 className="sc-part">مدارس علم الكلام</h2>
+            <p className="sc-kind-desc">علم الكلام يبحث في مسائل العقيدة بالأدلّة العقلية والنقلية، وهو حقل مستقلّ عن الفلسفة وإن تقاطعت مسائلهما.</p>
+            <SchoolCards schools={kalam} />
           </section>
         )}
       </main>
@@ -80,13 +89,13 @@ export default async function BranchPage({ params }: Props) {
   const ledger = b.id === "medicine";
   const groups = b.kinds.map((k) => ({ k, list: entries.filter((e) => e.kind === k.id) })).filter((g) => g.list.length);
   const topicsTitle = natural ? "القوانين والشروحات" : "المواد والشروحات";
-  const scientists = info.scientists.map((s) => peopleMap.get(s)).filter((p) => !!p);
+  const scientists = (await getBranchPeople(b.id)).map((s) => peopleMap.get(s)).filter((p) => !!p);
   return (
     <>
       <SiteHeader />
       <main className="container">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
-          <Link href="/sciences">العلوم</Link><span aria-hidden>‹</span>
+          <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span><span>{b.name}</span>
         </nav>
         <section className="pp-intro">

@@ -9,6 +9,7 @@ import { markHistoryNav } from "@/lib/back-state";
  * يعيده ويثبّته حتى تكتمل الصفحة (الصور والقوائم التي تُجلب لاحقاً وانتقال الصفحات) فلا يُقصّ الموضع.
  * الأشرطة الأفقية (.rail-track) تعود كذلك إلى البطاقة التي كانت ظاهرة، ولوحات الصفحة التي
  * تستعمل useBackState (src/lib/back-state.ts) تعود بمحتواها.
+ * أثناء الإرجاع تبقى الصفحة مخفيّة لحظةً (data-restoring) حتى تستقرّ في موضعها، فلا يُرى تمرير (طلب أبو سعود 13 ديسمبر).
  * التنقّل الجديد بالروابط يبقى يبدأ من أعلى الصفحة كالمعتاد، والتحديث (Reload) كذلك.
  */
 const KEY = "marqom-scroll";
@@ -77,6 +78,12 @@ export function ScrollMemory() {
       const xs = rails[here()];
       if (saved[here()] === undefined && !xs) return;
       const target = saved[here()] ?? 0;
+      // الصفحة تبقى مخفيّة لحظةً حتى تُرسم في موضعها المحفوظ، فلا يُرى أي تمرير عند الرجوع
+      const html = document.documentElement;
+      const oldMain = document.querySelector("main");
+      let hidden = target > 0;
+      const reveal = () => { if (hidden) { hidden = false; delete html.dataset.restoring; } };
+      if (hidden) { html.dataset.restoring = ""; window.setTimeout(reveal, 900); }
       // الصفحة السابقة قد تُرسم بعد لحظات (انتقال الصفحات)، وقد يطول محتواها مع وصول الصور
       // والقوائم التي تُجلب لاحقاً: ننتظر حتى يتّسع طولها للموضع المحفوظ، وننزل إليه أولاً بأول
       const until = performance.now() + RESTORE_MS;
@@ -87,7 +94,11 @@ export function ScrollMemory() {
         if (Math.abs(window.scrollY - want) > 2) {
           window.scrollTo({ top: want, behavior: "instant" });
           settled = 0;
-        } else if (max >= target - 2) settled++;
+        } else if (max >= target - 2) {
+          settled++;
+          // الصفحة الجديدة رُسمت (تغيّر <main>) وبلغت الموضع المحفوظ: نُظهرها
+          if (hidden && document.querySelector("main") !== oldMain) reveal();
+        }
         if (xs?.length) {
           const list = tracks();
           if (list.length === xs.length) list.forEach((t, i) => {
@@ -95,7 +106,7 @@ export function ScrollMemory() {
           });
         }
         // نثبّت الموضع حتى يستقرّ عدة إطارات متتالية أو تنتهي المهلة
-        if (settled > 20 || performance.now() > until) { restoring = 0; persist(); return; }
+        if (settled > 20 || performance.now() > until) { reveal(); restoring = 0; persist(); return; }
         restoring = requestAnimationFrame(tick);
       };
       restoring = requestAnimationFrame(tick);

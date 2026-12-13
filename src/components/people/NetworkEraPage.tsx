@@ -43,7 +43,7 @@ export async function NetworkEraPage({ era }: { era: number }) {
         </section>
         <nav className="nw-eras" aria-label="العصور">
           {NETWORK_ERAS.map((e, i) => (
-            <Link key={e.id} href={e.href} className="nw-era" aria-current={i === era ? "page" : undefined} prefetch={false}>
+            <Link key={e.id} href={e.href} className="nw-era" aria-current={i === era ? "page" : undefined} prefetch={false} scroll={false}>
               <strong>{e.title}</strong>
               <small>{e.range}</small>
             </Link>

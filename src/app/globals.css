@@ -1036,7 +1036,23 @@ html, body { overflow-x: clip; }
   box-shadow: 0 18px 40px -30px rgba(17, 24, 39, 0.45);
 }
 .day-panel-loading { min-height: 22rem; }
-.day-panel { scrollbar-width: thin; overscroll-behavior: contain; }
+/* لا تمرير داخلي أبداً: إن ضاقت الشاشة تُحكَم اللوحة على درجتين (data-fit من useStickyFit) */
+.day-panel { overflow: visible; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) { gap: 0.55rem; padding: 0.95rem 1rem 0.85rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-clock { padding-bottom: 0.55rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-day-row { margin-top: 0.3rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-dates { gap: 0.35rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-otd { gap: 0.4rem; padding-top: 0.6rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-event { min-height: 6rem; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-event-text { line-height: 1.7; }
+.day-panel:is([data-fit="1"], [data-fit="2"], [data-fit="flow"]) .dp-nav { margin: 0 0 0.45rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-hm { font-size: 2.1rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-dates > div { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-dates dd { font-size: 0.98rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-otd-title { font-size: 1.1rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-event { min-height: 4.8rem; }
+.day-panel:is([data-fit="2"], [data-fit="flow"]) .dp-all { padding-block: 0.4rem; min-height: 38px; }
+.day-panel[data-fit="flow"] { position: relative; }
 /* الشاشات القصيرة: اللوحة أكثر إحكاماً حتى تظهر كاملة (من الساعة إلى زرّ «كل ما حدث») */
 @media (min-width: 901px) and (max-height: 860px) {
   .day-panel { gap: 0.6rem; padding: 1rem 1rem 0.9rem; }

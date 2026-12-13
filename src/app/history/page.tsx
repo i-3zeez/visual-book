@@ -39,7 +39,7 @@ export default async function HistoryPage() {
           {liveSections().map((s) => (
             <Link key={s.id} href={historyHref(s.id)} className="pp-school" data-touch-fx>
               <strong>{s.name}</strong>
-              <span>{arNum(getEntries(s.id).length)} {s.one}</span>
+              <span>{`${arNum(getEntries(s.id).length)} ${s.one}`}</span>
               <p>{s.description}</p>
             </Link>
           ))}

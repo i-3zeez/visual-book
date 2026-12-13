@@ -652,26 +652,28 @@ button { font: inherit; color: inherit; }
    الصفحة القديمة تنزلق قليلاً إلى اليمين وتتلاشى بسرعة، والجديدة تدخل من اليسار
    بهدوء — اتجاه التقدّم في القراءة العربية. المتصفحات غير الداعمة تنتقل فوراً كما كانت.
    ========================================================================== */
+/* مدد قصيرة (≈ ربع ثانية) بلا تأخير قبل دخول الصفحة الجديدة: الحركة الأطول (≈ 0.8 ث)
+   كانت تجعل كل تنقّل يبدو بطيئاً حتى لو وصلت الصفحة فوراً */
 ::view-transition-old(.page-out) {
-  animation: 260ms cubic-bezier(0.4, 0, 1, 1) both vb-fade-out, 360ms cubic-bezier(0.4, 0, 1, 1) both vb-slide-out;
+  animation: 140ms cubic-bezier(0.4, 0, 1, 1) both vb-fade-out, 180ms cubic-bezier(0.4, 0, 1, 1) both vb-slide-out;
 }
 ::view-transition-new(.page-in) {
-  animation: 420ms cubic-bezier(0, 0, 0.2, 1) 160ms both vb-fade-in, 700ms var(--ease) 120ms both vb-slide-in;
+  animation: 220ms cubic-bezier(0, 0, 0.2, 1) 40ms both vb-fade-in, 300ms var(--ease) both vb-slide-in;
 }
 /* الأشرطة الثابتة (الترويسة، شريط القارئ، شريط التنقل) لا تنزلق مع الصفحة:
    لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
 .reader-bar { view-transition-name: reader-bar; }
 .player { view-transition-name: player; }
 ::view-transition-old(site-header.page-out), ::view-transition-new(site-header.page-in) { animation: none; }
-::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.25s; }
+::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { animation-duration: 0.2s; }
 /* أدوات الاستكشاف الثقيلة (الخريطة، الأطلس، الشبكة): تلاشٍ قصير بلا انزلاق
    فيبدو الانتقال فورياً (QuickNav يضع data-vt="quick" عند الضغط) */
 html[data-vt="quick"]::view-transition-old(.page-out) { animation: 110ms ease-out both vb-fade-out; }
 html[data-vt="quick"]::view-transition-new(.page-in) { animation: 150ms ease-out both vb-fade-in; }
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
-@keyframes vb-slide-out { to { transform: translateX(120px); } }
-@keyframes vb-slide-in { from { transform: translateX(-160px); } }
+@keyframes vb-slide-out { to { transform: translateX(48px); } }
+@keyframes vb-slide-in { from { transform: translateX(-64px); } }
 
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-old(.page-out), ::view-transition-new(.page-in) { animation: 200ms ease both vb-fade-out; }
@@ -2338,4 +2340,16 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 }
 @media (hover: none) {
   .mg-term.mg-term:active::before, .mg-defs.mg-defs > div:active::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+}
+.mood-loading { color: var(--muted); text-align: center; padding: 1.2rem 0; }
+
+/* شريط التقدّم أثناء التنقّل (NavProgress): يظهر بعد ١٥٠ مللي ثانية فقط فلا يومض في التنقّل الفوري */
+.nav-progress {
+  position: fixed; inset-block-start: 0; inset-inline: 0; height: 2px; z-index: 1000;
+  pointer-events: none; opacity: 0; transform-origin: right; transform: scaleX(0);
+  background: var(--accent); view-transition-name: nav-progress;
+}
+html[data-navigating] .nav-progress {
+  opacity: 1; transform: scaleX(0.85);
+  transition: opacity 0.2s 150ms, transform 6s cubic-bezier(0.1, 0.6, 0.2, 1) 150ms;
 }

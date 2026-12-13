@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { BookCover } from "./BookCover";
 import { WorkPlayer } from "./people/WorkPlayer";
 import { Poem } from "./Poem";
-import { MOODS, isMoodId, moodsOfDay, type MoodId, type MoodPick, type MoodPools, type MoodSlot } from "@/lib/moods";
+import { MOODS, isMoodId, moodsOfDay, type MoodId, type MoodPick, type MoodSlot } from "@/lib/moods";
 import type { PublicSubmission } from "@/lib/submission-types";
 import { visitorShelf } from "@/lib/shelves";
 import { useBackState } from "@/lib/back-state";
@@ -14,11 +14,13 @@ import { nameColor } from "@/lib/member-titles";
 /**
  * «بمَ تشعر اليوم؟» — المزاج الثقافي.
  * يختار الزائر شعوره، فيقترح مَرقوم قصيدة وخاطرة ولوحة وكتاباً من كل الرفوف.
- * المحتوى الثابت يأتي محسوباً من الخادم (pools)، ومشاركات الزوّار المعتمدة تُجلب عند أول اختيار.
+ * اقتراحات المحتوى الثابت تُبنى ملفاً لكل شعور (/mood-picks/<شعور>.json) وتُجلب حين يُختار الشعور
+ * (أو يمرّ عليه المؤشّر)، ومشاركات الزوّار المعتمدة تُجلب عند أول اختيار.
  * لا يُحفظ الاختيار: كل فتح أو تحديث أو تنقّل يبدأ بلا شعور محدّد (إلا الرجوع بزرّ «الخلف» فيعيد ما كان)، والضغط على الشعور المحدّد مرة ثانية يلغيه.
  */
 
 type Picks = Partial<Record<MoodSlot, MoodPick>>;
+type Pool = Record<MoodSlot, MoodPick[]>;
 
 const SLOTS: { id: MoodSlot; label: string }[] = [
   { id: "poem", label: "قصيدة" },
@@ -117,10 +119,23 @@ function PickCard({ pick, label }: { pick: MoodPick; label: string }) {
   );
 }
 
-export function MoodPicker({ pools }: { pools: MoodPools }) {
+export function MoodPicker({ eligible }: { eligible: MoodId[] }) {
   // الشعور المختار واقتراحاته يبقيان عند الرجوع إلى الرئيسية بزرّ الرجوع فقط
   const [mood, setMood] = useBackState<MoodId | null>("mood", null);
-  const eligible = useMemo(() => MOODS.map((m) => m.id).filter((id) => SLOTS.filter(({ id: s }) => pools[id][s].length > 0).length >= 3), [pools]);
+  // اقتراحات كل شعور تُجلب مرة واحدة عند الحاجة
+  const [pools, setPools] = useState<Partial<Record<MoodId, Pool>>>({});
+  const poolReqs = useRef(new Map<MoodId, Promise<Pool>>());
+  const loadPool = useCallback((m: MoodId) => {
+    let req = poolReqs.current.get(m);
+    if (!req) {
+      req = fetch(`/mood-picks/${m}.json`)
+        .then((r) => (r.ok ? (r.json() as Promise<Pool>) : Promise.reject(new Error(String(r.status)))))
+        .then((pool) => { setPools((cur) => ({ ...cur, [m]: pool })); return pool; });
+      req.catch(() => poolReqs.current.delete(m));
+      poolReqs.current.set(m, req);
+    }
+    return req;
+  }, []);
   // أمزجة اليوم تُحسب في المتصفّح بتاريخ جهاز الزائر؛ قبلها نعرض أول ستة حتى لا تقفز الصفحة
   const [dayMoods, setDayMoods] = useState<MoodId[]>(() => eligible.slice(0, 6));
   const [picks, setPicks] = useBackState<Picks>("mood-picks", {});
@@ -131,7 +146,7 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
 
   const poolFor = useCallback((m: MoodId, slot: MoodSlot) => {
     const extra = (visitors ?? []).filter((p) => p.slot === slot && visitorMoods[p.key]?.includes(m));
-    return [...pools[m][slot], ...extra];
+    return [...(pools[m]?.[slot] ?? []), ...extra];
   }, [pools, visitors, visitorMoods]);
 
   const shuffle = useCallback((m: MoodId, prev?: Partial<Record<MoodSlot, MoodPick>>) => {
@@ -157,11 +172,25 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
   }, []);
 
   // شعور مُستعاد بالرجوع: نجلب مشاركات الزوّار كما لو اختاره الآن
-  useEffect(() => { if (mood) loadVisitors(); }, [mood, loadVisitors]);
+  useEffect(() => { if (mood) { loadVisitors(); loadPool(mood).catch(() => {}); } }, [mood, loadVisitors, loadPool]);
+
+  // حين يصل ملف الشعور المختار نملأ اقتراحاته (إن لم تكن مستعادة بالرجوع)
+  const pending = useRef<MoodId | null>(null);
+  useEffect(() => {
+    if (!mood || pending.current !== mood || !pools[mood]) return;
+    pending.current = null;
+    shuffle(mood);
+  }, [mood, pools, shuffle]);
 
   const choose = (m: MoodId) => {
     setMood(m);
-    shuffle(m);
+    if (pools[m]) shuffle(m);
+    else {
+      setPicks({});
+      pending.current = m;
+      // تعذّر الجلب: تظهر الخانات فارغة بدل الانتظار بلا نهاية
+      loadPool(m).catch(() => setPools((cur) => ({ ...cur, [m]: { poem: [], reflection: [], art: [], book: [], music: [] } })));
+    }
     loadVisitors();
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
   };
@@ -184,15 +213,16 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
 
   // حين تصل مشاركات الزوّار نملأ أيّ خانة كانت فارغة دون تبديل ما يقرؤه الزائر
   useEffect(() => {
-    if (!mood || !visitors?.length) return;
+    if (!mood || !visitors?.length || !pools[mood]) return;
     setPicks((cur) => {
       const next = { ...cur };
       for (const { id } of SLOTS) if (!next[id]) next[id] = pickOne(poolFor(mood, id));
       return next;
     });
-  }, [visitors, mood, poolFor]);
+  }, [visitors, mood, poolFor, pools]);
 
   const current = mood ? MOODS.find((m) => m.id === mood)! : null;
+  const waiting = !!mood && !pools[mood] && !Object.keys(picks).length;
   const canShuffle = !!mood && SLOTS.some(({ id }) => poolFor(mood, id).length > 1);
 
   return (
@@ -207,6 +237,9 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
           <button
             key={m.id} type="button" className="mood-option" aria-pressed={mood === m.id}
             onClick={() => (mood === m.id ? clear() : choose(m.id))}
+            onPointerEnter={() => { loadPool(m.id).catch(() => {}); }}
+            onTouchStart={() => { loadPool(m.id).catch(() => {}); }}
+            onFocus={() => { loadPool(m.id).catch(() => {}); }}
           >
             <span className="mood-emoji" aria-hidden>{m.emoji}</span>
             <span className="mood-name">{m.name}</span>
@@ -218,15 +251,16 @@ export function MoodPicker({ pools }: { pools: MoodPools }) {
         {current && (
           <>
             <p className="mood-line"><span aria-hidden>{current.emoji}</span> {current.line}</p>
+            {waiting && <p className="mood-loading">نجهّز اقتراحاتك</p>}
             {picks.music && <ListenCard key={picks.music.key} pick={picks.music} />}
-            <div className="mood-grid">
+            {!waiting && <div className="mood-grid">
               {CARD_SLOTS.map(({ id, label }) => {
                 const p = picks[id];
                 return p
                   ? <PickCard key={`${id}-${p.key}`} pick={p} label={label} />
                   : <div key={id} className="mood-card mood-card-empty"><div className="mood-card-kind">{label}</div><p>لم نجد لهذا الشعور ما يناسبه في هذا الرفّ بعد، وسيُضاف قريباً.</p></div>;
               })}
-            </div>
+            </div>}
             {canShuffle && (
               <div className="mood-actions">
                 <button type="button" className="btn" onClick={() => shuffle(current.id, picks)}>

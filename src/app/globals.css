@@ -1031,6 +1031,7 @@ html, body { overflow-x: clip; }
   box-shadow: 0 18px 40px -30px rgba(17, 24, 39, 0.45);
 }
 .day-panel-loading { min-height: 22rem; }
+.day-panel { scrollbar-width: thin; overscroll-behavior: contain; }
 /* الشاشات القصيرة: اللوحة أكثر إحكاماً حتى تظهر كاملة (من الساعة إلى زرّ «كل ما حدث») */
 @media (min-width: 901px) and (max-height: 860px) {
   .day-panel { gap: 0.6rem; padding: 1rem 1rem 0.9rem; }

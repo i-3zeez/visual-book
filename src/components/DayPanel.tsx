@@ -92,7 +92,8 @@ function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
 
 /**
  * اللوحة ثابتة أثناء التمرير؛ فإن كانت أطول من الشاشة رُفعت حتى يظهر أسفلها كاملاً
- * (زرّ «كل ما حدث» وأسهم التنقّل) بدل أن يبقى مقصوصاً تحت حافة الشاشة.
+ * (زرّ «كل ما حدث» وأسهم التنقّل) بدل أن يبقى مقصوصاً تحت حافة الشاشة،
+ * لكن لا ترتفع أبداً تحت الترويسة: إن لم تتّسع لها الشاشة تتمرّر من داخلها.
  */
 function useStickyFit(ref: React.RefObject<HTMLElement | null>) {
   useEffect(() => {
@@ -100,10 +101,20 @@ function useStickyFit(ref: React.RefObject<HTMLElement | null>) {
     if (!el) return;
     const fit = () => {
       el.style.top = "";
+      el.style.maxHeight = "";
+      el.style.overflowY = "";
       if (getComputedStyle(el).position !== "sticky") return;
       const top = parseFloat(getComputedStyle(el).top) || 0;
+      // لا ترتفع اللوحة فوق أسفل الترويسة أبداً، فلا تُحجب قمّتها (الساعة) أثناء التمرير
+      const header = document.querySelector(".site-header")?.getBoundingClientRect().height ?? 0;
+      const minTop = Math.round(header + 8);
       const room = window.innerHeight - el.offsetHeight - 16;
-      if (room < top) el.style.top = `${Math.round(room)}px`;
+      if (room >= top) return;
+      if (room >= minTop) { el.style.top = `${Math.round(room)}px`; return; }
+      // أطول من المساحة بين الترويسة وأسفل الشاشة: تثبت تحت الترويسة وتتمرّر من داخلها
+      el.style.top = `${minTop}px`;
+      el.style.maxHeight = `${window.innerHeight - minTop - 16}px`;
+      el.style.overflowY = "auto";
     };
     fit();
     const ro = new ResizeObserver(fit);

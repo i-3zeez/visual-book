@@ -12,10 +12,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/rihlat-ibn-battuta-1/images/009.svg",
-    "alt": "رحلة ابن بطوطة: عمود السواري الهائل.",
-    "status": "placeholder",
-    "prompt": "Fourteenth century North Africa and Egypt, traveller caravan, Alexandria lighthouse, warm orientalist painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Caire_mosqu%C3%A9e_Amr_ibn_al-As.jpg?width=1280",
+    "commons": "Le Caire mosquée Amr ibn al-As.jpg",
+    "alt": "عمود السواري الهائل",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

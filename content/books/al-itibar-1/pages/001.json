@@ -12,10 +12,10 @@
     "mood": ""
   },
   "image": {
-    "src": "/books/al-itibar-1/images/001.svg",
-    "alt": "الاعتبار: معركة قنسرين.",
-    "status": "placeholder",
-    "prompt": "Crusader-era Syrian castle on a river, horsemen, warm orientalist painting",
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf_Schreyer_-_Arab_Horsemen_-_1917.8.1_-_Reading_Public_Museum.jpg?width=1280",
+    "commons": "Adolf Schreyer - Arab Horsemen - 1917.8.1 - Reading Public Museum.jpg",
+    "alt": "معركة قنسرين",
+    "status": "final",
     "motion": {
       "from": {
         "scale": 1.1,

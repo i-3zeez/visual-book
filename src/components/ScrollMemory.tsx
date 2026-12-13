@@ -13,6 +13,10 @@ import { markHistoryNav } from "@/lib/back-state";
  */
 const KEY = "marqom-scroll";
 const RAILS_KEY = "marqom-rails";
+/** آخر صفحة انتقل منها القارئ برابط داخلي */
+export const FROM_KEY = "marqom-from";
+/** حدث يطلب إعادة موضع الصفحة الحالية المحفوظ (BackLink بعد الانتقال إلى صفحة القسم) */
+export const RESTORE_EVENT = "marqom:restore";
 /** الأشرطة الأفقية التي يُحفظ موضعها */
 const RAIL_SELECTOR = ".rail-track";
 /** أقصى مدة ننتظر فيها اكتمال الصفحة لإعادة الموضع */
@@ -61,6 +65,11 @@ export function ScrollMemory() {
     // فيرجع زرّ «الخلف» إلى الصفحة السابقة مباشرة بدل التنقّل بين أقسام الصفحة نفسها
     const onClick = (e: MouseEvent) => {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      // الصفحة التي جاء منها القارئ: يستعملها BackLink ليرجع بزرّ الرجوع نفسه إلى النقطة ذاتها
+      const link = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (link && !link.target && link.origin === location.origin && link.pathname !== location.pathname) {
+        try { sessionStorage.setItem(FROM_KEY, here()); } catch { /* */ }
+      }
       const a = (e.target as Element | null)?.closest?.("a[href*='#']") as HTMLAnchorElement | null;
       if (!a || !a.hash || a.target || a.pathname !== location.pathname || a.search !== location.search) return;
       const el = document.getElementById(decodeURIComponent(a.hash.slice(1)));
@@ -112,6 +121,7 @@ export function ScrollMemory() {
     window.addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("scroll", onInnerScroll, { capture: true, passive: true });
     window.addEventListener("popstate", onPop);
+    window.addEventListener(RESTORE_EVENT, onPop);
     window.addEventListener("click", onClick, true);
     window.addEventListener("wheel", userMove, { passive: true });
     window.addEventListener("touchstart", userMove, { passive: true });
@@ -127,6 +137,7 @@ export function ScrollMemory() {
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("scroll", onInnerScroll, { capture: true });
       window.removeEventListener("popstate", onPop);
+      window.removeEventListener(RESTORE_EVENT, onPop);
       window.removeEventListener("click", onClick, true);
       window.removeEventListener("wheel", userMove);
       window.removeEventListener("touchstart", userMove);

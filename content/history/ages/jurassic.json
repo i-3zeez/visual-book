@@ -1,0 +1,98 @@
+{
+  "slug": "jurassic",
+  "section": "ages",
+  "name": "العصر الجوراسي",
+  "nameLatin": "Jurassic Period",
+  "names": [
+    "الجوراسي"
+  ],
+  "epithet": "عصر الديناصورات العملاقة",
+  "summary": "العصر الأوسط من حقبة الحياة الوسطى، امتدّ من نحو ٢٠١ إلى ١٤٣ مليون سنة مضت، وفيه بلغت الديناصورات العملاقة آكلة النبات ذروة حجمها، وظهر أقدم الطيور المعروفة.",
+  "period": {
+    "from": -201400000,
+    "to": -143100000,
+    "label": "نحو ٢٠١ – ١٤٣ مليون سنة مضت"
+  },
+  "image": {
+    "commons": "Archaeopteryx lithographica (Berlin specimen).jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "H. Raab",
+    "caption": "أحفورة الأركيوبتركس الأصلية في متحف التاريخ الطبيعي ببرلين"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "paras": [
+        "سُمّي باسم جبال الجورا بين فرنسا وسويسرا حيث دُرست صخوره الجيرية. وهو العصر الذي ارتبط في الأذهان بالديناصورات الضخمة."
+      ]
+    },
+    {
+      "id": "dating",
+      "paras": [
+        "بدايته في جدول الطبقات الدولي نحو ٢٠١٫٤ مليون سنة، ونهايته نحو ١٤٣٫١ مليون سنة، وكانت المراجع الأقدم تضعها عند ١٤٥ مليون سنة."
+      ]
+    },
+    {
+      "id": "earth",
+      "paras": [
+        "انقسمت بانجيا إلى كتلتين كبيرتين: «لوراسيا» في الشمال و«غندوانا» في الجنوب، وبدأ المحيط الأطلسي ينفتح. وكان المناخ دافئاً رطباً، وارتفع مستوى البحر فغمر أجزاء من القارّات."
+      ]
+    },
+    {
+      "id": "life",
+      "paras": [
+        "عاشت فيه الديناصورات طويلة الأعناق كالديبلودوكس والبراكيوصور، والمفترسة كالألوصور، والمدرّعة كالستيغوصور. وظهر الأركيوبتركس قبل نحو ١٥٠ مليون سنة يجمع صفات الزواحف والطيور، وانتشرت في البحار الأمونيتات والزواحف البحرية."
+      ]
+    },
+    {
+      "id": "end",
+      "paras": [
+        "لم ينتهِ الجوراسي بكارثة كبرى كغيره، بل انتقل إلى الطباشيري بتغيّرات تدريجية، ولذلك يصعب تحديد الحدّ الفاصل بينهما بدقّة."
+      ]
+    },
+    {
+      "id": "evidence",
+      "paras": [
+        "من أشهر مواقعه «ساحل الجوراسي» في جنوب إنجلترا المسجّل في التراث العالمي، وحجر سولنهوفن الجيري في ألمانيا الذي حفظ أحافير الأركيوبتركس."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "كثير من الديناصورات التي يُظنّ أنها جوراسية، مثل التيرانوصور والترايسيراتوبس، عاشت في الحقيقة في أواخر الطباشيري، أي بعد نهاية الجوراسي بعشرات ملايين السنين."
+      ]
+    }
+  ],
+  "related": [
+    "ages/mesozoic",
+    "ages/triassic",
+    "ages/cretaceous"
+  ],
+  "sciences": [
+    "earth/plate-tectonics"
+  ],
+  "order": 3,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart (2024/12)",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+    },
+    {
+      "title": "Natural History Museum, London — The Jurassic Period",
+      "url": "https://www.nhm.ac.uk/discover/the-jurassic-period.html"
+    },
+    {
+      "title": "Natural History Museum, London — When did dinosaurs live?",
+      "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+    },
+    {
+      "title": "U.S. Geological Survey — Did all the dinosaurs live together, and at the same time?",
+      "url": "https://www.usgs.gov/faqs/did-all-dinosaurs-live-together-and-same-time"
+    },
+    {
+      "title": "U.S. National Park Service — Dinosaurs",
+      "url": "https://home.nps.gov/subjects/fossils/dinosaurs.htm"
+    }
+  ]
+}

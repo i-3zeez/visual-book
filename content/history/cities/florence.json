@@ -1,0 +1,108 @@
+{
+  "slug": "florence",
+  "section": "cities",
+  "name": "فلورنسا",
+  "nameLatin": "Florence",
+  "names": [
+    "فلورنسا",
+    "فيرنتسه",
+    "فلورنتيا"
+  ],
+  "epithet": "مهد عصر النهضة",
+  "summary": "مدينة توسكانية صارت في القرنين الرابع عشر والخامس عشر مهد عصر النهضة الأوروبية برعاية أسرة ميديتشي، وموطن دانتي ودافنشي وميكيلانجلو ومكيافيلي.",
+  "country": "IT",
+  "location": "وسط إيطاليا، في إقليم توسكانا على نهر أرنو",
+  "founded": "سنة ٥٩ ق.م مستعمرةً رومانية",
+  "aka": [
+    "فلورنسا"
+  ],
+  "image": {
+    "commons": "Panoramica Firenze.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Wikibusters"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "أسّسها الرومان مستعمرة للجند المتقاعدين سنة ٥٩ ق.م، وسمّوها فلورنتيا أي «المزهرة»."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "صارت في العصور الوسطى جمهورية تجارية غنية بصناعة الصوف والمصارف، وسُكّ فيها الفلورين الذهبي. ثم حكمتها أسرة ميديتشي في القرن الخامس عشر، فرعت الفنّانين والعلماء، وصارت فيما بعد عاصمة دوقية توسكانا، ثم عاصمة إيطاليا مؤقّتاً بين ١٨٦٥ و١٨٧١م."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "وُلد فيها أو عمل دانتي وبوكاتشيو وبترارك، ودافنشي وميكيلانجلو وبوتيتشيلي ودوناتيلو، ومكيافيلي صاحب «الأمير»، وغاليليو في آخر حياته."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "مركزها التاريخي مسجّل في التراث العالمي، ومن معالمها قبّة برونليسكي التي كانت فتحاً هندسياً، وقصر فيكيو، والجسر القديم (بونتي فيكيو)، ومتحف أوفيزي."
+      ]
+    },
+    {
+      "id": "works",
+      "paras": [
+        "«الكوميديا الإلهية» لدانتي، و«الديكاميرون» لبوكاتشيو الذي تدور أحداثه في فلورنسا أثناء الطاعون، و«الأمير» لمكيافيلي."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "تسمية «عصر النهضة» نفسها وفكرة انبعاثه فجأة في فلورنسا يراجعها المؤرّخون، فقد كانت له جذور في العصور الوسطى وفي العلوم العربية المترجمة."
+      ]
+    }
+  ],
+  "people": [
+    "dante",
+    "boccaccio",
+    "petrarch",
+    "da-vinci",
+    "michelangelo",
+    "botticelli",
+    "donatello",
+    "machiavelli",
+    "galileo",
+    "verrocchio",
+    "vasari"
+  ],
+  "civilizations": [
+    "roman"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "inferno-1"
+    },
+    {
+      "type": "book",
+      "slug": "the-prince-1"
+    },
+    {
+      "type": "art",
+      "slug": "mona-lisa"
+    }
+  ],
+  "order": 27,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre — Historic Centre of Florence",
+      "url": "https://whc.unesco.org/en/list/174/"
+    },
+    {
+      "title": "World History Encyclopedia — Renaissance Art",
+      "url": "https://www.worldhistory.org/Renaissance_Art/"
+    },
+    {
+      "title": "World History Encyclopedia — Renaissance Architecture",
+      "url": "https://www.worldhistory.org/Renaissance_Architecture/"
+    }
+  ]
+}

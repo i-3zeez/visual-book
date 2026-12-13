@@ -1,0 +1,86 @@
+{
+  "slug": "damascus",
+  "section": "cities",
+  "name": "دمشق",
+  "nameLatin": "Damascus",
+  "names": [
+    "الفيحاء",
+    "جِلّق",
+    "الشام"
+  ],
+  "epithet": "الفيحاء",
+  "summary": "من أقدم المدن المأهولة في العالم، وعاصمة الدولة الأموية التي امتدّت من الأندلس إلى السند، وفيها الجامع الأموي.",
+  "country": "SY",
+  "location": "جنوب غرب سوريا، في غوطة يرويها نهر بردى عند سفح جبل قاسيون",
+  "founded": "الألف الثالث ق.م على الأقل، وهي من أقدم مدن العالم المأهولة",
+  "aka": [
+    "دمشق"
+  ],
+  "image": {
+    "commons": "Damascus coll.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "عُمرت دمشق منذ الألف الثالث ق.م، وصارت عاصمة مملكة آرامية في الألف الأول ق.م، ثم دخلت في حكم الآشوريين والفرس والإغريق والرومان."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "فتحها المسلمون سنة ١٤هـ (٦٣٥م) بقيادة خالد بن الوليد وأبي عبيدة بن الجرّاح رضي الله عنهما، ثم اتخذها معاوية بن أبي سفيان رضي الله عنه عاصمة للدولة الأموية سنة ٤١هـ (٦٦١م).",
+        "بعد قيام العباسيين انتقل مركز الخلافة إلى العراق، ثم عادت دمشق مركزاً كبيراً في عهد نور الدين زنكي وصلاح الدين الذي دُفن فيها، ثم في عهد المماليك والعثمانيين، وصارت عاصمة سوريا الحديثة."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "كانت دمشق مدينة علم: فيها كتب ابن عساكر «تاريخ دمشق» في ثمانين مجلّداً، ودرّس فيها النووي وابن تيمية وابن كثير، وكثرت فيها المدارس والبيمارستانات كبيمارستان نور الدين."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "من معالمها الجامع الأموي الذي بناه الوليد بن عبد الملك بين ٧٠٥ و٧١٥م بفسيفسائه الشهيرة، وقلعة دمشق، وسوق الحميدية، وقصر العظم، والمدينة القديمة المسجّلة في التراث العالمي."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "ادّعاء أنها «أقدم عاصمة مأهولة في العالم» شائع، ويتنافس عليه عدّة مدن، والثابت أنها مأهولة منذ آلاف السنين دون انقطاع طويل."
+      ]
+    }
+  ],
+  "civilizations": [
+    "roman",
+    "islamic"
+  ],
+  "events": [
+    "umayyad",
+    "umayyad-mosque",
+    "syria-1925",
+    "syria-1946"
+  ],
+  "order": 7,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre — Ancient City of Damascus",
+      "url": "https://whc.unesco.org/en/list/20/"
+    },
+    {
+      "title": "World History Encyclopedia — Ancient Syria",
+      "url": "https://www.worldhistory.org/syria/"
+    },
+    {
+      "title": "World History Encyclopedia — Umayyad Dynasty",
+      "url": "https://www.worldhistory.org/Umayyad_Dynasty/"
+    },
+    {
+      "title": "The Met, Heilbrunn Timeline of Art History — The Art of the Umayyad Period (661–750)",
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750"
+    }
+  ]
+}

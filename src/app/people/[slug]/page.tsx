@@ -33,7 +33,11 @@ import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople, type LinkCtx } from "@/components/PeopleText";
 import { withPlays } from "@/components/WorkMentions";
 import { personPlays, type WorkPlay } from "@/lib/work-plays";
+import { HistoryList } from "@/components/history/HistoryList";
+import { getPersonHistory, getPersonInHistory } from "@/lib/history";
+import { historyHref } from "@/lib/history-types";
 import "../../people.css";
+import "../../history.css";
 import "../../sciences/sciences.css";
 import { workKey, workTitle } from "@/lib/work-title";
 
@@ -162,6 +166,8 @@ export default async function PersonPage({ params }: Props) {
   const T = (t: string) => linkPeople(t, L);
   const science = await getScienceForPerson(slug);
   const disciplines = (await getDisciplines(slug)).map((id) => getBranch(id)!);
+  const history = await getPersonHistory(p, 6);
+  const inHistory = await getPersonInHistory(p);
   const toc = [
     ["early", "المولد والنشأة"], ["life", G("قصة حياته", "قصة حياتها")], ["works", G("قائمة أعماله", "قائمة أعمالها")],
     ...(p.journeys?.length ? [["journeys", G("خريطة رحلاته", "خريطة رحلاتها")]] : []),
@@ -171,6 +177,7 @@ export default async function PersonPage({ params }: Props) {
     ["distinction", G("ما تميّز به", "ما تميّزت به")],
     ...(science.length || disciplines.length ? [["science", "في أقسام المعارف والعلوم"]] : []),
     ...(relations.length ? [["network", G("شبكة علاقاته", "شبكة علاقاتها")]] : []),
+    ...(history.length || inHistory.length ? [["history", "في التاريخ والحضارات"]] : []),
     ...(onsiteCount ? [["onsite", G("أعماله في مَرقوم", "أعمالها في مَرقوم")]] : []),
     ["sources", "المصادر"],
   ] as const;
@@ -370,6 +377,19 @@ export default async function PersonPage({ params }: Props) {
                 </ul>
               </div>
               <p className="pp-more"><Link href={networkHref(p)} className="btn">الشبكة الثقافية كاملة ←</Link></p>
+            </section>
+          )}
+
+          {!!(history.length || inHistory.length) && (
+            <section id="history" className="section pp-history">
+              <h2>في التاريخ والحضارات</h2>
+              {!!inHistory.length && (
+                <div className="hx-city-chips hx-chips-start">
+                  {inHistory.map((x) => <Link key={`${x.section}/${x.slug}`} href={historyHref(x.section, x.slug)} className="pp-chip">{x.name}</Link>)}
+                </div>
+              )}
+              {!!history.length && <h3 className="hx-sub">{G("أحداث عصره", "أحداث عصرها")}</h3>}
+              <HistoryList events={history} linker={linker} self={p.slug} compact />
             </section>
           )}
 

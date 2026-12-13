@@ -1,0 +1,107 @@
+{
+  "slug": "cordoba",
+  "section": "cities",
+  "name": "قرطبة",
+  "nameLatin": "Córdoba",
+  "names": [
+    "قرطبة",
+    "كوردوبا"
+  ],
+  "epithet": "جوهرة العالم",
+  "summary": "عاصمة الأندلس الأموية، كانت في القرن العاشر الميلادي من أعظم مدن أوروبا والعالم، وفيها جامعها الكبير ومكتبة الحكم المستنصر، وبقربها مدينة الزهراء.",
+  "country": "ES",
+  "location": "جنوب إسبانيا، على نهر الوادي الكبير في إقليم الأندلس",
+  "founded": "مدينة رومانية قديمة من القرن الثاني ق.م، وصارت عاصمة الأندلس سنة ٩٧هـ (٧١٦م)",
+  "aka": [
+    "قرطبة"
+  ],
+  "image": {
+    "commons": "Centro Histórico, 16.9 -- 2023 -- Córdoba, España.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Jose María Ligero Loarte"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "أسّسها الرومان في القرن الثاني ق.م، وكانت مسقط رأس الفيلسوف سينيكا. وفتحها المسلمون سنة ٩٢هـ (٧١١م)، ثم صارت مقرّ الولاة."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "اتخذها عبد الرحمن الداخل عاصمة لإمارته سنة ٧٥٦م، وأعلن عبد الرحمن الناصر فيها الخلافة سنة ٩٢٩م، وبنى قربها مدينة الزهراء. وبلغت في عهده وعهد ابنه الحكم المستنصر ذروة الازدهار.",
+        "ثم عصفت بها الفتنة البربرية وسقطت الخلافة سنة ١٠٣١م، فصارت مملكة طائفية صغيرة، ثم خضعت للمرابطين والموحّدين، حتى سقطت بيد قشتالة سنة ١٢٣٦م."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "جمع الحكم المستنصر مكتبة يُروى أنها ضمّت مئات الآلاف من المجلّدات، وكانت قرطبة موطن ابن حزم وابن زيدون وولّادة وابن رشد وابن عبد ربّه والزهراوي، وقصدها طلّاب العلم من أنحاء أوروبا والمغرب."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "جامع قرطبة الكبير بغابة أعمدته وأقواسه المزدوجة الحمراء والبيضاء ومحرابه المزخرف بالفسيفساء، وقد حُوّل إلى كاتدرائية بعد السقوط. ومن آثارها القنطرة على الوادي الكبير، وأطلال مدينة الزهراء المسجّلة في التراث العالمي سنة ٢٠١٨."
+      ]
+    },
+    {
+      "id": "works",
+      "paras": [
+        "«طوق الحمامة» لابن حزم وأشعار ابن زيدون في ولّادة من أشهر ما كُتب في قرطبة، وقصيدته النونية «أضحى التنائي» من عيون الشعر الأندلسي."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "أعداد سكّان قرطبة ومساجدها وحمّاماتها وكتب مكتبتها كما ترد في المصادر العربية المتأخّرة كالمقّري تبدو مبالغاً فيها، ويقدّر المؤرّخون اليوم أرقاماً أقلّ وإن ظلّت كبيرة لزمانها."
+      ]
+    }
+  ],
+  "people": [
+    "ibn-hazm",
+    "ibn-zaydun",
+    "ibn-rushd",
+    "ibn-abd-rabbih",
+    "al-zahrawi",
+    "ziryab",
+    "abbas-ibn-firnas",
+    "ibn-shuhayd",
+    "seneca"
+  ],
+  "civilizations": [
+    "andalusian",
+    "islamic",
+    "roman"
+  ],
+  "events": [
+    "andalus-fath",
+    "andalus-umayyad",
+    "cordoba-caliphate",
+    "taifa",
+    "cordoba-fall"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "tawq-al-hamama"
+    }
+  ],
+  "order": 20,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre — Historic Centre of Cordoba",
+      "url": "https://whc.unesco.org/en/list/313/"
+    },
+    {
+      "title": "The Met, Heilbrunn Timeline of Art History — The Art of the Umayyad Period in Spain (711–1031)",
+      "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031"
+    },
+    {
+      "title": "World History Encyclopedia — Abd al-Rahman III",
+      "url": "https://www.worldhistory.org/Abd_al-Rahman_III/"
+    }
+  ]
+}

@@ -66,13 +66,30 @@
 
 /* بطاقات المدن */
 .hx-city-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); padding-bottom: 1rem; }
-.hx-city-card.pp-school { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.9rem; align-items: start; padding: 0.8rem; }
-.hx-city-card img { width: 7.5rem; height: 7.5rem; object-fit: cover; border-radius: calc(var(--radius) * 0.8); }
+.hx-city-card.pp-school { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.9rem; align-items: start; padding: 0.8rem; padding-inline-start: 2.15rem; }
+.hx-city-card > img { width: 7.5rem; height: 7.5rem; object-fit: cover; border-radius: calc(var(--radius) * 0.8); }
 .hx-city-card div { display: grid; gap: 0.15rem; }
 .hx-city-card p { font-size: 0.93rem; line-height: 1.75; }
-.hx-city-card .flag { width: 1.05em; vertical-align: -0.12em; }
+.hx-city-card .flag { width: 1.05em; height: auto; vertical-align: -0.12em; }
 .hx-city-figure { margin: 1.4rem auto 0; max-width: 52rem; }
 .hx-city-figure img { width: 100%; max-height: 26rem; object-fit: cover; border-radius: var(--radius); }
 
 /* أحداث عصره في صفحة العَلَم */
 .pp-history .hx-list { max-width: none; }
+
+/* صفحة المدخل */
+.hx-sections { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); margin: 0 0 2.5rem; }
+.hx-timeline-title { text-align: center; font-family: var(--font-display); font-weight: 400; color: var(--accent); font-size: 2rem; margin: 2rem 0 0.3rem; }
+.hx-timeline-lead { text-align: center; max-width: 42rem; margin: 0 auto 1rem; color: var(--ink-soft); line-height: 1.9; }
+.hx-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 0.6rem 1.4rem; max-width: 52rem; margin: 0.6rem auto 1.2rem; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.hx-facts div { display: grid; gap: 0.1rem; }
+.hx-facts dt { color: var(--muted); font-size: 0.85rem; }
+.hx-facts dd { margin: 0; color: var(--ink); line-height: 1.7; }
+.hx-facts .flag { width: 1.05em; vertical-align: -0.12em; }
+.hx-city-figure figcaption { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
+.hx-chips-start { justify-content: flex-start; }
+.hx-also { margin: 0.8rem 0 0; color: var(--ink-soft); line-height: 1.9; }
+.hx-also a { color: var(--accent); border-bottom: 1px dashed currentColor; }
+.hx-sub { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; color: var(--muted); font-weight: 400; }
+.hx-card-mono { display: grid; place-items: center; width: 7.5rem; height: 7.5rem; border-radius: calc(var(--radius) * 0.8); background: var(--surface-2); color: var(--accent); font-family: var(--font-display); font-size: 3rem; }
+.hx-entry .like-btn { margin-top: 0.6rem; }

@@ -1,0 +1,81 @@
+{
+  "slug": "kufa",
+  "section": "cities",
+  "name": "الكوفة",
+  "nameLatin": "Kufa",
+  "names": [
+    "الكوفة",
+    "كوفة الجند"
+  ],
+  "epithet": "كوفة الجند",
+  "summary": "مدينة أسّسها سعد بن أبي وقّاص رضي الله عنه بعد القادسية، واتخذها علي بن أبي طالب رضي الله عنه عاصمة للخلافة، وكانت حاضرة النحو والقراءات والفقه، وإليها يُنسب الخطّ الكوفي.",
+  "country": "IQ",
+  "location": "وسط العراق، على الفرات قرب النجف",
+  "founded": "سنة ١٧هـ (٦٣٨م) على يد سعد بن أبي وقّاص رضي الله عنه بعد القادسية",
+  "aka": [
+    "الكوفة"
+  ],
+  "image": {
+    "commons": "Kufa Mosque.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ali Alturaihy"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "بعد معركة القادسية وفتح المدائن، أمر عمر بن الخطاب رضي الله عنه سعداً أن يتّخذ للمسلمين داراً لا يفصلها عن المدينة بحر، فاختطّ الكوفة على الفرات سنة ١٧هـ، وبنى فيها المسجد ودار الإمارة."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "اتخذها علي بن أبي طالب رضي الله عنه عاصمة للخلافة سنة ٣٦هـ، واستُشهد فيها سنة ٤٠هـ. ثم كانت مركزاً للأحداث السياسية في العصر الأموي، وفيها بويع أبو العبّاس السفّاح أوّل خلفاء بني العبّاس سنة ١٣٢هـ، ثم تراجعت بعد بناء بغداد."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "نشأت فيها مدرسة الكوفة في النحو على يد الكسائي والفرّاء، ومنها ثلاثة من القرّاء السبعة: عاصم وحمزة والكسائي، وفيها درّس أبو حنيفة النعمان. وإليها يُنسب الخطّ الكوفي الذي كُتبت به المصاحف الأولى، ومنها خرج المتنبي."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "من آثارها مسجد الكوفة الكبير ودار الإمارة التي كشفت عنها الحفريات بجواره."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "ليس كلّ ما يُسمّى «الخطّ الكوفي» نشأ في الكوفة، فالباحثون يرون أنّ التسمية متأخّرة وأنّ الخطّ تطوّر في مدن عدّة."
+      ]
+    }
+  ],
+  "people": [
+    "al-mutanabbi"
+  ],
+  "civilizations": [
+    "islamic"
+  ],
+  "events": [
+    "qadisiyyah",
+    "basra-kufa"
+  ],
+  "order": 11,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "World History Encyclopedia — Ali ibn Abi Talib",
+      "url": "https://www.worldhistory.org/Ali_ibn_Abi_Talib/"
+    },
+    {
+      "title": "World History Encyclopedia — Rashidun Government",
+      "url": "https://www.worldhistory.org/Rashidun_Government/"
+    },
+    {
+      "title": "World History Encyclopedia — Early Muslim Conquests (622–656 CE)",
+      "url": "https://www.worldhistory.org/article/1571/early-muslim-conquests-622-656-ce/"
+    }
+  ]
+}

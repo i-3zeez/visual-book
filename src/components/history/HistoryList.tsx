@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Flag } from "@/components/Flag";
 import { linkPeople } from "@/components/PeopleText";
 import type { PersonLinker } from "@/lib/person-links";
-import { cityHref, eraOf, KIND_LABEL, type HistoryEvent } from "@/lib/history-types";
+import { eraOf, historyHref, KIND_LABEL, type HistoryEvent } from "@/lib/history-types";
 
 /** حدث واحد في الخطّ الزمني: التاريخ، النوع، العنوان، النص، وروابطه (المدينة، الأعلام، الخريطة، اليوم) */
 export function HistoryItem({ e, linker, self, compact }: { e: HistoryEvent; linker: PersonLinker | null; self?: string; compact?: boolean }) {
@@ -17,7 +17,7 @@ export function HistoryItem({ e, linker, self, compact }: { e: HistoryEvent; lin
         <h3>{e.title}</h3>
         {e.text && !compact && <p>{linkPeople(e.text, { linker, self, seen: new Set(named) })}</p>}
         <div className="hx-links">
-          {e.city && <Link href={cityHref(e.city.slug)} className="hx-link">{e.city.name}</Link>}
+          {e.city && <Link href={historyHref("cities", e.city.slug)} className="hx-link">{e.city.name}</Link>}
           {e.people.filter((p) => p.slug !== self).map((p) => <Link key={p.slug} href={`/people/${p.slug}`} className="hx-link">{p.name}</Link>)}
           <Link href={`/map?c=${e.region}`} className="hx-link hx-link-map"><Flag code={e.region} /> {e.regionName}</Link>
           {e.day && <Link href={`/on-this-day/${e.day}`} className="hx-link hx-link-day">في مثل هذا اليوم</Link>}

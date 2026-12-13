@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ExploreSwitch } from "@/components/ExploreSwitch";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { HistoryFilters } from "@/components/history/HistoryFilters";
 import { HistoryItem } from "@/components/history/HistoryList";
-import { getAllCities, getHistoryEvents } from "@/lib/history";
-import { cityHref, eraOf, HISTORY_ERAS, historyYearLabel } from "@/lib/history-types";
+import { getEntries, getHistoryEvents, liveSections } from "@/lib/history";
+import { eraOf, HISTORY_DESC, HISTORY_ERAS, historyHref, historyYearLabel } from "@/lib/history-types";
 import { getPersonLinker } from "@/lib/person-links";
+import { arNum } from "@/lib/on-this-day-types";
 import "../atlas.css";
+import "../people.css";
 import "../history.css";
 
 export const metadata: Metadata = {
-  title: "التاريخ",
-  description: "خطّ زمني من الحضارات القديمة إلى اليوم: الفتوحات الإسلامية، والمعارك الفاصلة، والثورات، وقيام الدول، مربوطاً بالأعلام والمدن والخريطة.",
+  title: "التاريخ والحضارات",
+  description: `${HISTORY_DESC} الحضارات والمدن التاريخية، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`,
   alternates: { canonical: "/history" },
 };
 
@@ -25,18 +26,27 @@ export default async function HistoryPage() {
     const era = eraOf(e.year);
     counts[era] = (counts[era] ?? 0) + 1;
   }
-  const cities = getAllCities().filter((c) => c.kind === "city");
   return (
     <>
       <SiteHeader />
       <main className="container hx-page">
         <header className="atlas-hero">
-          <p className="atlas-kicker">استكشف</p>
-          <h1>التاريخ</h1>
-          <p className="lead">من ألواح سومر إلى يومنا: الفتوحات الإسلامية، والمعارك الفاصلة، والثورات، وقيام الدول. اختر عصراً أو نوعاً، وانتقل من كل حدث إلى مدينته وأعلامه وموضعه على الخريطة.</p>
-          <ExploreSwitch current="/history" />
+          <h1>التاريخ والحضارات</h1>
+          <p className="lead">{HISTORY_DESC}</p>
         </header>
 
+        <nav className="hx-sections" aria-label="أقسام التاريخ والحضارات">
+          {liveSections().map((s) => (
+            <Link key={s.id} href={historyHref(s.id)} className="pp-school" data-touch-fx>
+              <strong>{s.name}</strong>
+              <span>{arNum(getEntries(s.id).length)} {s.one}</span>
+              <p>{s.description}</p>
+            </Link>
+          ))}
+        </nav>
+
+        <h2 className="hx-timeline-title" id="timeline">الخطّ الزمني</h2>
+        <p className="hx-timeline-lead">من ألواح سومر إلى يومنا: الفتوحات الإسلامية، والمعارك الفاصلة، والثورات، وقيام الدول. اختر عصراً أو نوعاً، وانتقل من كل حدث إلى مدينته وأعلامه وموضعه على الخريطة.</p>
         <HistoryFilters counts={counts} />
 
         {HISTORY_ERAS.map((era) => {
@@ -56,16 +66,8 @@ export default async function HistoryPage() {
         })}
         <p className="hx-empty" hidden>لا أحداث تطابق اختيارك.</p>
 
-        <section className="hx-cities" aria-label="مدن ومدنيّات">
-          <h2>مدن صنعت التاريخ</h2>
-          <div className="hx-city-chips">
-            {cities.map((c) => <Link key={c.slug} href={cityHref(c.slug)} className="pp-chip">{c.name}</Link>)}
-            <Link href="/cities" className="pp-chip">مدن ومدنيّات ←</Link>
-          </div>
-        </section>
-
         <p className="hx-sources">
-          التواريخ بالتقويم الميلادي كما تُذكر عادةً في ويكيبيديا والموسوعات، والهجري حيث يُعرف. ما اختلفت المصادر في يومه ذُكرت سنته فقط.
+          التواريخ بالتقويم الميلادي، والهجري حيث يُعرف. ما اختلفت المصادر في يومه ذُكرت سنته فقط. مصادر كل حدث في صفحته أو صفحة حضارته ومدينته.
         </p>
       </main>
       <SiteFooter />

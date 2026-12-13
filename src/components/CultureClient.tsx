@@ -253,7 +253,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
         <>
         {likes === null ? <p className="acc-muted">…</p> : topics.length === 0 ? (
           <Empty>اضغط زرّ القلب في صفحة أيّ مادّة في <Link href="/sciences">المعارف والعلوم</Link> لتُضاف هنا.</Empty>
-        ) : <LikesTable rows={topics} head={["المادّة", "القسم"]} hrefOf={(l) => `/sciences/${l.slug}`} onRemove={unlike} />}
+        ) : <LikesTable rows={topics} head={["المادّة", "القسم"]} hrefOf={(l) => (l.slug.startsWith("history/") ? `/${l.slug}` : `/sciences/${l.slug}`)} onRemove={unlike} />}
         </>
       ),
     },

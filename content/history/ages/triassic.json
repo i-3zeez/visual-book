@@ -1,0 +1,94 @@
+{
+  "slug": "triassic",
+  "section": "ages",
+  "name": "العصر الترياسي",
+  "nameLatin": "Triassic Period",
+  "names": [
+    "الترياسي",
+    "الثلاثي"
+  ],
+  "epithet": "فجر الديناصورات",
+  "summary": "أوّل عصور حقبة الحياة الوسطى، امتدّ من نحو ٢٥٢ إلى ٢٠١ مليون سنة مضت، بدأ بعد أكبر انقراض جماعي عرفته الأرض، وفي أواخره ظهرت الديناصورات الأولى والثدييات الأولى.",
+  "period": {
+    "from": -251902000,
+    "to": -201400000,
+    "label": "نحو ٢٥٢ – ٢٠١ مليون سنة مضت"
+  },
+  "image": {
+    "commons": "Plateosaurus Skelett 1.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "FunkMonk",
+    "caption": "هيكل ديناصور بلاتيوصور من أواخر العصر الترياسي"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "paras": [
+        "سُمّي الترياسي بهذا الاسم لأنّ طبقاته في ألمانيا تنقسم إلى ثلاث طبقات واضحة. وهو العصر الذي تعافت فيه الحياة بعد كارثة نهاية العصر البرمي التي يُقدّر أنها قضت على معظم أنواع الكائنات البحرية."
+      ]
+    },
+    {
+      "id": "dating",
+      "paras": [
+        "بدايته في جدول الطبقات الدولي نحو ٢٥١٫٩ مليون سنة، ونهايته نحو ٢٠١٫٤ مليون سنة."
+      ]
+    },
+    {
+      "id": "earth",
+      "paras": [
+        "كانت القارّات مجتمعة في «بانجيا»، فكان داخلها شديد الجفاف والحرارة، وأحاط بها محيط واحد كبير."
+      ]
+    },
+    {
+      "id": "life",
+      "paras": [
+        "ظهرت الديناصورات الأولى في أواخر العصر نحو ٢٣٠ مليون سنة، وكانت صغيرة نسبياً في البداية، كما ظهرت الزواحف الطائرة والثدييات الأولى الصغيرة، وانتشرت الصنوبريات والسراخس."
+      ]
+    },
+    {
+      "id": "end",
+      "paras": [
+        "انتهى العصر بانقراض جماعي قبل نحو ٢٠١ مليون سنة يربطه العلماء بثورانات بركانية هائلة صاحبت بداية تشقّق بانجيا، فخلت الساحة بعده للديناصورات."
+      ]
+    },
+    {
+      "id": "evidence",
+      "paras": [
+        "من أشهر مواقعه طبقات ألمانيا التي أخذ منها اسمه، ومواقع في الأرجنتين والولايات المتحدة كشفت عن أقدم الديناصورات المعروفة."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "لم تكن الديناصورات سيدة الأرض منذ بداية الترياسي، فقد شاركتها زواحف أخرى كبيرة، ولم تُصبح المجموعة الغالبة إلا في الجوراسي."
+      ]
+    }
+  ],
+  "related": [
+    "ages/mesozoic",
+    "ages/jurassic"
+  ],
+  "sciences": [
+    "earth/plate-tectonics"
+  ],
+  "order": 2,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart (2024/12)",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+    },
+    {
+      "title": "Natural History Museum, London — When did dinosaurs live?",
+      "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+    },
+    {
+      "title": "U.S. Geological Survey — Mesozoic",
+      "url": "https://www.usgs.gov/youth-and-education-in-science/mesozoic"
+    },
+    {
+      "title": "U.S. National Park Service — Geologic Time Scale",
+      "url": "https://www.nps.gov/subjects/geology/time-scale.htm"
+    }
+  ]
+}

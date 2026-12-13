@@ -21,7 +21,7 @@ export const PageText = memo(function PageText({ text, timings, activeIndex, onW
   const paragraphs = useMemo(() => buildParagraphs(text, timings), [text, timings]);
   const clickable = !!onWordClick && !!timings?.length;
   return (
-    <div className="text" lang="ar">
+    <div className="text" lang="ar" data-i18n-skip="">
       {paragraphs.map((words, pi) => (
         <p key={pi} className={words.length > 1 && /\n/.test(text.slice(words[0].from, words.at(-1)!.to)) ? "verse" : undefined}>
           {words.map((w, k) => {

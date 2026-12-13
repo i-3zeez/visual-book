@@ -45,7 +45,7 @@ export function Poem({ text, limit, className }: { text: string; limit?: number;
   }
   const classical = lines.some((l) => l.kind === "bayt");
   return (
-    <div className={`poem${classical ? " poem-classical" : ""}${className ? ` ${className}` : ""}`}>
+    <div className={`poem${classical ? " poem-classical" : ""}${className ? ` ${className}` : ""}`} data-i18n-skip="">
       {lines.map((l, i) =>
         l.kind === "gap" ? (
           <div key={i} className="poem-gap" aria-hidden />

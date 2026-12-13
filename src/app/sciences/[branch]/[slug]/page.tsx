@@ -87,7 +87,7 @@ export default async function ScienceEntryPage({ params }: Props) {
         <section className="pp-intro">
           <div className="eyebrow">{b.name} · {kind?.name}{year && ` · ${year}`}</div>
           <h1>{e.title}</h1>
-          {e.titleLatin && <div className="pp-fullname latin">{e.titleLatin}</div>}
+          {e.titleLatin && <div className="pp-fullname latin" data-twin="">{e.titleLatin}</div>}
           <p>{linkPeople(e.summary, lSum)}</p>
           <div className="pp-like-row">
             <LikeButton kind="topic" slug={`${b.id}/${e.slug}`} title={e.title} section={b.name} section_href={`/sciences/${b.id}`} />

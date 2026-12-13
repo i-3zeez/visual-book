@@ -1,0 +1,115 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "room",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "شارع في روما",
+        "kind": "city",
+        "mood": "غضب",
+        "description": "شارع روماني مزدحم بالعامّة في يوم عيد، وأعمدة وتماثيل مزيّنة.",
+        "prompt": "A crowded ancient Roman street on a festival day, columns and decorated statues",
+        "moods": [
+          "revolt"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "موكب الاحتفال",
+        "kind": "city",
+        "mood": "ترقّب",
+        "description": "ساحة رومانيّة عامّة يمرّ فيها موكب بالموسيقى وسط جمع كبير.",
+        "prompt": "An ancient Roman public square with a procession and a great crowd",
+        "moods": [
+          "ambition"
+        ]
+      },
+      {
+        "title": "حديث على انفراد",
+        "kind": "city",
+        "mood": "تأمّل",
+        "description": "رجلان في ظلّ رواق رومانيّ بعيداً عن الهتاف.",
+        "prompt": "Two figures in the shade of a Roman portico, distant cheering crowd",
+        "moods": [
+          "friendship",
+          "anxiety"
+        ],
+        "anchor": "كاسيوس: ألا تذهب لترى مجرى السباق؟"
+      },
+      {
+        "title": "نهر التيبر",
+        "kind": "river",
+        "mood": "بأس",
+        "description": "نهر التيبر هائجاً في يوم بارد عاصف قرب روما.",
+        "prompt": "The Tiber river in flood on a cold gusty day near ancient Rome",
+        "moods": [
+          "pride"
+        ],
+        "anchor": "كاسيوس: أعرف فيك هذه الفضيلة"
+      },
+      {
+        "title": "عودة قيصر",
+        "kind": "palace",
+        "mood": "قلق",
+        "description": "موكب يعود في ساحة رومانيّة، وجوه عابسة تحت أعمدة الكابيتول.",
+        "prompt": "A procession returning past the columns of the Capitol in Rome",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "(يعود قيصر وحاشيته.)"
+      },
+      {
+        "title": "رواية كاسكا",
+        "kind": "city",
+        "mood": "سخرية",
+        "description": "ساحة السوق في روما بعد انفضاض الجمع.",
+        "prompt": "The Roman forum marketplace after the crowd has left",
+        "moods": [
+          "perplexity"
+        ],
+        "anchor": "كاسكا: جذبتني من عباءتي"
+      },
+      {
+        "title": "تدبير كاسيوس",
+        "kind": "night",
+        "mood": "عزم",
+        "description": "نافذة بيت رومانيّ في الليل تحت ضوء مصباح زيت.",
+        "prompt": "A Roman house window at night lit by an oil lamp",
+        "moods": [
+          "ambition"
+        ],
+        "anchor": "كاسيوس: حسناً يا بروتوس، إنّك نبيل"
+      }
+    ],
+    "2": [
+      {
+        "title": "ليلة العاصفة",
+        "kind": "storm",
+        "mood": "رهبة",
+        "description": "شوارع روما في ليلة عاصفة يشقّها البرق فوق المعابد.",
+        "prompt": "Ancient Rome at night in a violent thunderstorm, lightning over temples",
+        "moods": [
+          "anxiety",
+          "wonder"
+        ]
+      },
+      {
+        "title": "رواق بومبي",
+        "kind": "night",
+        "mood": "عزم",
+        "description": "رواق مسرح بومبي مظلماً في ليلة ماطرة.",
+        "prompt": "A dark colonnade of an ancient Roman theatre on a stormy night",
+        "moods": [
+          "revolt"
+        ],
+        "anchor": "كاسيوس: تمّت الصفقة"
+      }
+    ]
+  }
+}

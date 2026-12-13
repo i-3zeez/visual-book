@@ -1,0 +1,115 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "room",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "السفينة في العاصفة",
+        "kind": "storm",
+        "mood": "رعب",
+        "description": "سفينة شراعيّة تصارع موجاً عالياً تحت البرق.",
+        "prompt": "A sailing ship battling huge waves under lightning",
+        "moods": [
+          "anxiety"
+        ]
+      }
+    ],
+    "1": [
+      {
+        "title": "أمام المسكن",
+        "kind": "mountain",
+        "mood": "رأفة",
+        "description": "جزيرة صخريّة والبحر الهائج في الأفق.",
+        "prompt": "A rocky island with a raging sea on the horizon",
+        "moods": [
+          "tenderness"
+        ]
+      },
+      {
+        "title": "ميلانو",
+        "kind": "city",
+        "mood": "حنين",
+        "description": "مدينة إيطاليّة قديمة بأبراجها في ضوء المساء.",
+        "prompt": "An old Italian city with towers in evening light",
+        "moods": [
+          "nostalgia"
+        ],
+        "anchor": "بروسبيرو: أخي وعمّك، واسمه أنطونيو"
+      },
+      {
+        "title": "القارب المتعفّن",
+        "kind": "river",
+        "mood": "لوعة",
+        "description": "قارب صغير متهالك في بحر واسع في الليل.",
+        "prompt": "A small battered boat on a vast sea at night",
+        "moods": [
+          "exile",
+          "loss"
+        ],
+        "anchor": "بروسبيرو: سؤال في محلّه"
+      },
+      {
+        "title": "آرييل",
+        "kind": "storm",
+        "mood": "عجب",
+        "description": "نار مضيئة على صواري سفينة في الليل.",
+        "prompt": "Glowing fire on the masts of a ship at night, St Elmo fire",
+        "moods": [
+          "wonder"
+        ],
+        "anchor": "(يدخل آرييل.)"
+      },
+      {
+        "title": "الصنوبرة المشقوقة",
+        "kind": "mountain",
+        "mood": "رهبة",
+        "description": "شجرة صنوبر مشقوقة على جرف صخريّ.",
+        "prompt": "A split pine tree on a rocky cliff",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "بروسبيرو: تكذب أيّها المخلوق"
+      },
+      {
+        "title": "كاليبان",
+        "kind": "mountain",
+        "mood": "غضب",
+        "description": "كهف صخريّ وحطب مكوّم على ساحل جزيرة.",
+        "prompt": "A rocky cave with piled firewood on an island shore",
+        "moods": [
+          "revolt"
+        ],
+        "anchor": "بروسبيرو: أيّها العبد المسموم"
+      },
+      {
+        "title": "الرمال الصفراء",
+        "kind": "river",
+        "mood": "عجب",
+        "description": "شاطئ رمليّ أصفر وموج هادئ في ضوء الشمس.",
+        "prompt": "A yellow sandy beach with calm waves in sunlight",
+        "moods": [
+          "wonder",
+          "serenity"
+        ],
+        "anchor": "(يخرج كاليبان. يعود آرييل"
+      },
+      {
+        "title": "اللقاء",
+        "kind": "garden",
+        "mood": "رقّة",
+        "description": "شاطئ جزيرة عند الأصيل وشجر على الصخور.",
+        "prompt": "An island shore at golden hour with trees on rocks",
+        "moods": [
+          "tenderness",
+          "hope"
+        ],
+        "anchor": "بروسبيرو: ارفعي ستائر عينيك"
+      }
+    ]
+  }
+}

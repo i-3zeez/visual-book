@@ -1,0 +1,183 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "room",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "قاعة العرش",
+        "kind": "palace",
+        "mood": "وقار",
+        "description": "قاعة عرش في قلعة قديمة، وخريطة مبسوطة على طاولة.",
+        "prompt": "A great hall of an ancient British castle with a map spread on a table",
+        "moods": [
+          "ambition"
+        ]
+      },
+      {
+        "title": "لا شيء",
+        "kind": "palace",
+        "mood": "حزن",
+        "description": "قاعة قلعة قديمة يسقط فيها ضوء بارد من نافذة عالية.",
+        "prompt": "A cold light falling from a high window into an old castle hall",
+        "moods": [
+          "sorrow"
+        ],
+        "anchor": "كورديليا: لا شيء يا مولاي."
+      },
+      {
+        "title": "نفي كِنت",
+        "kind": "palace",
+        "mood": "غضب",
+        "description": "قلعة قديمة على تلّ تحت سماء ملبّدة.",
+        "prompt": "An old castle on a hill under a heavy clouded sky",
+        "moods": [
+          "loyalty"
+        ],
+        "anchor": "كِنت: أيّها الملك لير، يا من أجللتك"
+      },
+      {
+        "title": "ملك فرنسا وكورديليا",
+        "kind": "field",
+        "mood": "رقّة",
+        "description": "سهل أخضر وطريق بعيد نحو البحر عند الغروب.",
+        "prompt": "A green plain and a distant road toward the sea at sunset",
+        "moods": [
+          "tenderness"
+        ],
+        "anchor": "ملك فرنسا: يا أجمل كورديليا"
+      },
+      {
+        "title": "الأختان",
+        "kind": "room",
+        "mood": "مكر",
+        "description": "ممرّ مظلم في قلعة تضيئه شموع قليلة.",
+        "prompt": "A dark castle corridor lit by a few candles",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "غونريل: يا أختي، ليس قليلاً"
+      }
+    ],
+    "1": [
+      {
+        "title": "رسالة إدموند",
+        "kind": "room",
+        "mood": "مكر",
+        "description": "غرفة في قلعة، ورسالة مطويّة على طاولة خشبيّة.",
+        "prompt": "A room in an old castle with a folded letter on a wooden table",
+        "moods": [
+          "ambition"
+        ]
+      },
+      {
+        "title": "كسوف الشمس",
+        "kind": "field",
+        "mood": "نذير",
+        "description": "كسوف الشمس فوق ريف إنجليزيّ قديم.",
+        "prompt": "A solar eclipse over an old English countryside",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "غلوستر: إنّ هذا الكسوف والخسوف"
+      },
+      {
+        "title": "إدغار",
+        "kind": "room",
+        "mood": "قلق",
+        "description": "باب خشبيّ ومفتاح في ضوء شمعة.",
+        "prompt": "A wooden door and a key in candlelight",
+        "moods": [
+          "perplexity"
+        ],
+        "anchor": "(يدخل إدغار.)"
+      }
+    ],
+    "2": [
+      {
+        "title": "قصر ألباني",
+        "kind": "palace",
+        "mood": "ضيق",
+        "description": "قاعة في قصر قديم بعد الصيد، أبواق معلّقة على الجدار.",
+        "prompt": "A hall in an old palace with hunting horns hung on the wall",
+        "moods": [
+          "anxiety"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "كِنت المتنكّر",
+        "kind": "palace",
+        "mood": "وفاء",
+        "description": "قاعة قلعة واسعة يدخلها موكب صيد.",
+        "prompt": "A wide castle hall as a hunting party enters",
+        "moods": [
+          "loyalty"
+        ]
+      },
+      {
+        "title": "حِكم المهرّج",
+        "kind": "room",
+        "mood": "سخرية",
+        "description": "موقد في قاعة قلعة وقلنسوة معلّقة.",
+        "prompt": "A fireplace in a castle hall with a jester cap hanging",
+        "moods": [
+          "perplexity"
+        ],
+        "anchor": "(يعطي كِنت مالاً. يدخل المهرّج.)"
+      },
+      {
+        "title": "غضب غونريل",
+        "kind": "palace",
+        "mood": "غضب",
+        "description": "قاعة قصر باردة وطاولة مأدبة مهجورة.",
+        "prompt": "A cold palace hall with a deserted banquet table",
+        "moods": [
+          "revolt"
+        ],
+        "anchor": "(تدخل غونريل.)"
+      },
+      {
+        "title": "لعنة الأب",
+        "kind": "storm",
+        "mood": "لوعة",
+        "description": "سماء عاصفة فوق قلعة على صخرة.",
+        "prompt": "A stormy sky over a castle on a rock",
+        "moods": [
+          "sorrow",
+          "loss"
+        ],
+        "anchor": "لير: قد يكون ذلك يا سيّدي. اسمعي"
+      },
+      {
+        "title": "رسالة إلى الأخت",
+        "kind": "field",
+        "mood": "مكر",
+        "description": "فارس يعدو على طريق ريفيّ موحل.",
+        "prompt": "A rider galloping on a muddy country road",
+        "moods": [
+          "anxiety"
+        ],
+        "anchor": "غونريل: لقد تلقّى هذا الرجل نصيحة حسنة"
+      }
+    ],
+    "4": [
+      {
+        "title": "فناء القصر",
+        "kind": "palace",
+        "mood": "قلق",
+        "description": "فناء قصر قديم والخيل مسرجة عند المساء.",
+        "prompt": "An old palace courtyard with saddled horses at dusk",
+        "moods": [
+          "anxiety",
+          "sorrow"
+        ]
+      }
+    ]
+  }
+}

@@ -542,6 +542,37 @@ ${star(-110, -120, 14)}${star(90, -150, 8)}${star(-20, -180, 6)}` },
 <line x1="-17" y1="-20" x2="-17" y2="130" stroke-width="2"/><line x1="0" y1="-20" x2="0" y2="130" stroke-width="2"/><line x1="17" y1="-20" x2="17" y2="130" stroke-width="2"/>
 <rect x="-56" y="130" width="112" height="22" fill="${INK}" stroke-width="4"/>
 ${star(-130, -60, 8)}${star(130, -70, 8)}${star(-90, -170, 5)}${star(100, -170, 5)}` },
+  "julius-caesar-1": { bg: ["#140c06", "#3a2412", "#9a6a3a"], frame: "arch", art: `
+<path d="M-70,-150 C-110,-110 -110,-40 -70,0 M70,-150 C110,-110 110,-40 70,0" stroke-width="5"/>
+${[-140, -115, -90, -65, -40].map((y, k) => `<ellipse cx="${-86 - k * 2}" cy="${y + 10}" rx="9" ry="16" transform="rotate(-30 ${-86 - k * 2} ${y + 10})" fill="url(#eg)" stroke="none"/><ellipse cx="${86 + k * 2}" cy="${y + 10}" rx="9" ry="16" transform="rotate(30 ${86 + k * 2} ${y + 10})" fill="url(#eg)" stroke="none"/>`).join("")}
+<rect x="-90" y="30" width="180" height="16" fill="${INK}" stroke-width="4"/>
+${[-60, -20, 20, 60].map((x) => `<rect x="${x - 10}" y="46" width="20" height="104" fill="${INK}" stroke-width="3"/>`).join("")}
+<rect x="-100" y="150" width="200" height="16" fill="${INK}" stroke-width="4"/>
+<path d="M95,-190 L75,-150 L90,-150 L70,-110" stroke-width="3"/>${star(-120, -190, 5)}` },
+  "king-lear-1": { bg: ["#0e0c14", "#2a2636", "#6a6488"], frame: "ring", art: `
+<path d="M-90,40 L-90,-40 L-55,0 L-20,-60 L0,-10 M20,-60 L55,0 L90,-40 L90,40 Z" fill="${INK}" stroke-width="5"/>
+<path d="M-90,40 L90,40" stroke-width="5"/>
+<circle cx="-20" cy="-66" r="7" fill="url(#eg)" stroke="none"/><circle cx="20" cy="-66" r="7" fill="url(#eg)" stroke="none"/><circle cx="90" cy="-46" r="7" fill="url(#eg)" stroke="none"/><circle cx="-90" cy="-46" r="7" fill="url(#eg)" stroke="none"/>
+<path d="M-150,110 C-90,80 -40,130 0,100 C40,70 90,120 150,95" stroke-width="2.5"/>
+<path d="M-150,140 C-90,110 -40,160 0,130 C40,100 90,150 150,125" stroke-width="1.5" opacity=".7"/>
+<path d="M-120,-150 C-80,-180 -40,-140 0,-165 C40,-190 80,-150 120,-170" stroke-width="2" opacity=".8"/>
+<path d="M60,-130 L45,-100 L58,-100 L40,-70" stroke-width="3"/>` },
+  "the-tempest-1": { bg: ["#06121a", "#123444", "#3e7a8a"], frame: "ring", art: `
+<path d="M-60,40 L60,40 L45,70 L-45,70 Z" fill="${INK}" stroke-width="4"/>
+<path d="M0,40 L0,-110" stroke-width="4"/>
+<path d="M4,-105 C50,-80 55,-20 6,10 Z" fill="${INK}" stroke-width="3"/>
+<path d="M-4,-90 C-40,-70 -44,-20 -6,5 Z" fill="${INK}" stroke-width="3"/>
+<path d="M-170,90 C-130,60 -100,110 -60,80 C-20,50 20,110 60,80 C100,50 130,100 170,75" stroke-width="3"/>
+<path d="M-170,120 C-130,95 -100,140 -60,110 C-20,85 20,140 60,110 C100,85 130,130 170,105" stroke-width="2" opacity=".75"/>
+<path d="M110,-180 L85,-130 L102,-130 L78,-80" stroke-width="3.5"/>
+<path d="M-120,-150 C-90,-175 -50,-160 -40,-140 C-20,-150 10,-140 5,-120 L-120,-120 Z" stroke-width="2" opacity=".8"/>` },
+  "hamlet-1": { bg: ["#08080e", "#1c1c2c", "#4a4a66"], frame: "arch", art: `
+${crescent(80, -140, 32, 20)}
+<path d="M-110,60 L-110,-40 L-90,-40 L-90,-55 L-70,-55 L-70,-40 L-50,-40 L-50,-90 L-40,-110 L-30,-90 L-30,-40 L10,-40 L10,-55 L30,-55 L30,-40 L50,-40 L50,-70 L70,-70 L70,60 Z" fill="${INK}" stroke-width="4"/>
+<rect x="-46" y="-70" width="12" height="18" fill="url(#eg)" stroke="none" opacity=".8"/>
+<path d="M-150,60 L150,60 L120,130 L-120,130 Z" fill="${INK}" stroke-width="3"/>
+<path d="M-160,150 C-110,130 -60,165 0,145 C60,125 110,160 160,140" stroke-width="2"/>
+${star(-130, -150, 5)}${star(-60, -180, 4)}${star(130, -60, 4)}` },
 };
 BOOKS["iliad-4"] = BOOKS["iliad-1"];
 BOOKS["odyssey-4"] = BOOKS["odyssey-1"];

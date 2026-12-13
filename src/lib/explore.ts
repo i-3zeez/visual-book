@@ -34,6 +34,8 @@ export const EXPLORE: readonly ExploreLink[] = [
   { href: "/map", name: "الخريطة الثقافية", description: "اختر بلداً وتعرّف على أعلامه" },
   { href: "/atlas", name: "الأطلس الزمني للثقافة", description: "مَن عاصر مَن في الأدب والفن" },
   { href: "/on-this-day", name: "في مثل هذا اليوم", description: "مواليد ورحيل وأحداث ثقافية في تاريخ اليوم" },
+  { href: "/history", name: "التاريخ", description: "الفتوحات والمعارك والثورات وقيام الدول" },
+  { href: "/cities", name: "مدن ومدنيّات", description: "مدن وحضارات صنعت التاريخ وأعلامها" },
 ];
 
 /** وصف الموسيقى (نص المالك 12 ديسمبر): يظهر في القائمة وفي صفحة /music */

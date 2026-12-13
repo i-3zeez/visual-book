@@ -70,6 +70,7 @@ function Item({ it, linker }: { it: DayItem; linker: PersonLinker | null }) {
           <>
             <p className="otd-event-text">{it.text && T(it.text)} <DayWorks works={it.works} /></p>
             {it.person?.href && <Link href={it.person.href} className="otd-more-link">سيرة {it.person.name}</Link>}
+            {it.more && <Link href={it.more} className="otd-more-link">في قسم التاريخ</Link>}
           </>
         )}
       </div>
@@ -106,6 +107,7 @@ export default async function OnThisDayPage({ params }: Props) {
               <div className="eyebrow">ذكرى اليوم · {yearLabel(featured.year)} <YearsAgo year={featured.year} /></div>
               <h2>{featured.text}</h2>
               {featured.person?.href && <Link href={featured.person.href} className="btn">سيرة {featured.person.name}</Link>}
+              {featured.more && <Link href={featured.more} className="btn">في قسم التاريخ</Link>}
             </div>
           </section>
         )}

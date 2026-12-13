@@ -1,0 +1,34 @@
+{
+ "slug": "ancient-egypt",
+ "name": "مصر القديمة",
+ "country": "EG",
+ "match": {
+  "countries": [
+   "EG"
+  ],
+  "to": 640
+ },
+ "epithet": "حضارة النيل",
+ "image": {
+  "commons": "All Gizah Pyramids.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Ricardo Liberato"
+ },
+ "summary": "حضارة قامت على ضفاف النيل أكثر من ثلاثة آلاف سنة، تركت الأهرام والكتابة الهيروغليفية.",
+ "description": [
+  "توحّد الوجهان القبلي والبحري نحو ٣١٠٠ق.م، فقامت دولة عرفت الكتابة والهندسة والطب والفلك.",
+  "وبعد الإسكندر حكم البطالمة ثم الروم، حتى فتحها المسلمون سنة ٦٤١م. وفكّ شامبليون رموز كتابتها سنة ١٨٢٢م."
+ ],
+ "sources": [
+  {
+   "name": "ويكيبيديا — Ancient Egypt",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egypt"
+  },
+  {
+   "name": "ويكيبيديا — مصر_القديمة",
+   "url": "https://ar.wikipedia.org/wiki/مصر_القديمة"
+  }
+ ],
+ "kind": "civ",
+ "order": 1
+}

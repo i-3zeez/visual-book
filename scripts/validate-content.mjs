@@ -330,6 +330,37 @@ try {
   }
 }
 
+// ——— قسم «التاريخ» و«مدن ومدنيّات» ———
+{
+  const { readFile } = await import("node:fs/promises");
+  const cityFiles = (await readdir(path.join(ROOT, "content", "cities"))).filter((f) => f.endsWith(".json"));
+  const cities = new Set();
+  for (const f of cityFiles) {
+    const c = JSON.parse(await readFile(path.join(ROOT, "content", "cities", f), "utf8"));
+    const where = (m) => `cities/${f}: ${m}`;
+    if (c.slug + ".json" !== f) errors.push(where("slug لا يطابق اسم الملف"));
+    for (const k of ["name", "kind", "country", "summary", "description", "sources"]) if (!c[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!["city", "civ"].includes(c.kind)) errors.push(where(`kind غير معروف: ${c.kind}`));
+    if (c.kind === "civ" && !c.match?.countries?.length) errors.push(where("الحضارة تحتاج match.countries"));
+    cities.add(c.slug);
+  }
+  const hist = JSON.parse(await readFile(path.join(ROOT, "content", "history", "events.json"), "utf8"));
+  const ids = new Set();
+  const KINDS = ["conquest", "battle", "revolution", "state", "event"];
+  for (const e of hist) {
+    const where = (m) => `history/${e.id}: ${m}`;
+    if (!e.id || ids.has(e.id)) errors.push(where("id مفقود أو مكرّر"));
+    ids.add(e.id);
+    if (!/^-?\d{4}(-\d{2}-\d{2})?$/.test(e.date ?? "")) errors.push(where(`تاريخ غير صحيح: ${e.date}`));
+    if (!KINDS.includes(e.kind)) errors.push(where(`kind غير معروف: ${e.kind}`));
+    if (!/^[A-Z]{2}$/.test(e.region ?? "")) errors.push(where("region يحتاج رمز بلد من حرفين"));
+    if (!e.title) errors.push(where("title مفقود"));
+    if (e.city && !cities.has(e.city)) errors.push(where(`مدينة غير موجودة: ${e.city}`));
+    for (const s of e.people ?? []) if (!(await exists(path.join(ROOT, "content", "people", `${s}.json`)))) errors.push(where(`العلَم غير موجود: ${s}`));
+    if (/…|\.\.\./.test(JSON.stringify(e))) warnings.push(where("فيه «…»"));
+  }
+}
+
 // ——— تقرير الحقوق ———
 console.log("\n⚖️  مراجعة الحقوق (لا يُنشر إلا المعتمد):");
 for (const { slug, title, rights: r } of rightsReport) {

@@ -50,6 +50,13 @@ export function SiteSearch() {
   // الانتقال إلى صفحة أخرى يغلق النافذة
   useEffect(close, [pathname, close]);
 
+  // تحميل الفهرس مسبقاً في وقت فراغ المتصفح، فتفتح النافذة والنتائج جاهزة (خاصة على الجوال حيث لا تمرير مؤشّر)
+  useEffect(() => {
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1));
+    const t = window.setTimeout(() => ric(() => void loadIndex().catch(() => {})), 2500);
+    return () => window.clearTimeout(t);
+  }, []);
+
   // اختصارات الفتح من أي مكان
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

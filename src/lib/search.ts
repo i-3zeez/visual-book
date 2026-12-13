@@ -96,20 +96,33 @@ export function normalizeWithMap(input: string): { text: string; map: number[] }
   return { text, map };
 }
 
-export const normalize = (s: string) => normalizeWithMap(s).text;
+const TASHKEEL_G = new RegExp(TASHKEEL.source, "g");
+/** التطبيع السريع (بلا خريطة): يعطي النص نفسه الذي يعطيه normalizeWithMap، أسرع بأضعاف */
+export const normalize = (s: string) =>
+  s.replace(TASHKEEL_G, "")
+    .replace(/[أإآٱ]/g, "ا").replace(/[ىئ]/g, "ي").replace(/ة/g, "ه").replace(/ؤ/g, "و")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
 
 /** مدخل جاهز للمطابقة: النصوص مطبّعة مسبقاً مرة واحدة */
 export interface PreparedEntry {
   e: SearchEntry;
   title: string;
-  titleMap: number[];
+  /** خريطة مواضع العنوان المطبّع في الأصل؛ تُحسب عند الحاجة فقط (لإبراز المطابقة) */
+  readonly titleMap: number[];
   rest: string;
 }
 
 export function prepare(entries: SearchEntry[]): PreparedEntry[] {
   return entries.map((e) => {
-    const { text, map } = normalizeWithMap(e.t);
-    return { e, title: text, titleMap: map, rest: normalize(`${e.d ?? ""} ${e.x ?? ""}`) };
+    let map: number[] | undefined;
+    return {
+      e,
+      title: normalize(e.t),
+      get titleMap() { return (map ??= normalizeWithMap(e.t).map); },
+      rest: normalize(`${e.d ?? ""} ${e.x ?? ""}`),
+    };
   });
 }
 
@@ -137,18 +150,52 @@ const allowed = (len: number) => (len < 4 ? 0 : len < 7 ? 1 : 2);
  * مطابقة قريبة (طلب أبو سعود 12 ديسمبر 2026): هل في النص كلمة تشبه الجزء المكتوب ولو بخطأ إملائي يسير؟
  * تُقارن بأول الكلمة بطول المكتوب (فالكلمة قيد الكتابة تطابق) وبعد حذف «ال» وحروف العطف والجر.
  */
+function fuzzyWord(word: string, token: string, k: number): boolean {
+  // الكلمة كما هي، وبلا «ال» وحروف العطف والجر في أولها
+  for (const w of new Set([word, word.replace(/^(و|ف|ب|ل|ك)?(ال|لل)/, ""), word.replace(/^(و|ف)/, "")])) {
+    if (w.length < token.length - k) continue;
+    // تصفية سريعة: لا بد أن يوجد في أول الكلمة معظم حروف المكتوب (كلها إلا k)
+    const head = w.slice(0, token.length + k);
+    let common = 0;
+    for (const c of token) if (head.includes(c)) common++;
+    if (common < token.length - k) continue;
+    // أول الكلمة بأطوال قريبة من طول المكتوب (حرف زائد أو ناقص)
+    for (let len = token.length - k; len <= token.length + k; len++) {
+      if (len > 0 && len <= w.length && editDistance(w.slice(0, len), token, k) <= k) return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * ذاكرة للسرعة: الكلمات تتكرّر آلاف المرات في الفهرس وبين البطاقات، فنحسب «هل تشبه الكلمةُ المكتوبَ؟»
+ * مرة واحدة لكل كلمة، ونقسّم كل نص إلى كلماته مرة واحدة. (كان البحث يعيد آلاف حسابات مسافة التحرير مع كل حرف)
+ */
+const tokenCache = new Map<string, Map<string, boolean>>();
+const wordsCache = new Map<string, string[]>();
+function wordsOf(text: string): string[] {
+  let w = wordsCache.get(text);
+  if (!w) {
+    if (wordsCache.size > 30000) wordsCache.clear();
+    w = [...new Set(text.split(" "))];
+    wordsCache.set(text, w);
+  }
+  return w;
+}
+
 export function fuzzyHas(text: string, token: string): boolean {
   const k = allowed(token.length);
   if (!k) return false;
-  for (const word of text.split(" ")) {
-    // الكلمة كما هي، وبلا «ال» وحروف العطف والجر في أولها
-    for (const w of new Set([word, word.replace(/^(و|ف|ب|ل|ك)?(ال|لل)/, ""), word.replace(/^(و|ف)/, "")])) {
-      if (w.length < token.length - k) continue;
-      // أول الكلمة بأطوال قريبة من طول المكتوب (حرف زائد أو ناقص)
-      for (let len = token.length - k; len <= token.length + k; len++) {
-        if (len > 0 && len <= w.length && editDistance(w.slice(0, len), token, k) <= k) return true;
-      }
-    }
+  let memo = tokenCache.get(token);
+  if (!memo) {
+    if (tokenCache.size > 64) tokenCache.clear();
+    memo = new Map();
+    tokenCache.set(token, memo);
+  }
+  for (const word of wordsOf(text)) {
+    let hit = memo.get(word);
+    if (hit === undefined) { hit = fuzzyWord(word, token, k); memo.set(word, hit); }
+    if (hit) return true;
   }
   return false;
 }
@@ -179,7 +226,7 @@ function wordStart(text: string, token: string): number {
   }
 }
 
-function scoreEntry(p: PreparedEntry, q: string, tokens: string[]): SearchHit | null {
+function scoreEntry(p: PreparedEntry, q: string, tokens: string[], fuzzy: boolean): SearchHit | null {
   let score = 0;
   let mark: [number, number] | undefined;
   const t = p.title;
@@ -206,8 +253,8 @@ function scoreEntry(p: PreparedEntry, q: string, tokens: string[]): SearchHit | 
       if (inRest !== -1) { score += 40; continue; }
       if (p.rest.includes(tok)) { score += 15; continue; }
       // نتائج شبيهة: خطأ إملائي يسير، أقل ترتيباً من المطابقة الحرفية
-      if (fuzzyHas(t, tok)) { score += 30; continue; }
-      if (fuzzyHas(p.rest, tok)) { score += 8; continue; }
+      if (fuzzy && fuzzyHas(t, tok)) { score += 30; continue; }
+      if (fuzzy && fuzzyHas(p.rest, tok)) { score += 8; continue; }
       return null;
     }
     // نُبرز أول كلمة وُجدت في العنوان
@@ -230,10 +277,18 @@ export function search(index: PreparedEntry[], query: string, scope: SearchScope
   const tokens = q.split(" ").filter(Boolean);
   const hits: SearchHit[] = [];
   const seen = new Set<string>();
-  for (const p of index) {
-    if (scope !== "all" && !p.e.s.includes(scope)) continue;
-    const hit = scoreEntry(p, q, tokens);
+  const pool = scope === "all" ? index : index.filter((p) => p.e.s.includes(scope));
+  // الجولة الأولى حرفية فقط وهي سريعة جداً؛ المطابقة القريبة (الأبطأ) لا تعمل إلا إذا قلّت النتائج
+  for (const p of pool) {
+    const hit = scoreEntry(p, q, tokens, false);
     if (hit) hits.push(hit);
+  }
+  if (hits.length < limit) {
+    hits.length = 0;
+    for (const p of pool) {
+      const hit = scoreEntry(p, q, tokens, true);
+      if (hit) hits.push(hit);
+    }
   }
   hits.sort((a, b) => b.score - a.score);
   const out: SearchHit[] = [];

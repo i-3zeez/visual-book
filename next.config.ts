@@ -111,8 +111,6 @@ const nextConfig: NextConfig = {
             // «مخارج الحروف» انتقلت إلى فرع «علم الأصوات» الجديد (13 ديسمبر 2026)
             { source: "/sciences/linguistics/makharij", destination: "/sciences/phonetics/makharij", permanent: true },
             { source: "/sciences/psychology/ibn-khaldun-asabiyya", destination: "/sciences/sociology/asabiyya", permanent: true },
-            // لا سِيَر للأحياء (القاعدة الدائمة): أُزيلت صفحة نيشا ماك سويني (مواليد 1982)
-            { source: "/people/naoise-mac-sweeney", destination: "/people", permanent: false },
           ];
         },
         async rewrites() {

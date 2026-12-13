@@ -207,7 +207,7 @@ export function DayPanel() {
 
   return (
     <aside ref={panelRef} className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
-      <div className="dp-clock" dir={en ? "ltr" : "rtl"}>
+      <div className="dp-clock" dir={en ? "ltr" : "rtl"} data-i18n-parts>
         <time className="dp-time" dateTime={now.toISOString()}>
           <span className="dp-hms" dir="ltr">
             <span className="dp-hm">{time}</span>
@@ -221,7 +221,7 @@ export function DayPanel() {
         </div>
       </div>
 
-      <dl className="dp-dates">
+      <dl className="dp-dates" data-i18n-parts>
         <div>
           <dt>الهجري</dt>
           <dd>{hijri}</dd>

@@ -2464,3 +2464,6 @@ html[data-lang="en"] .otd-work-title::after { content: "\201D"; }
 /* توقيع كلمة المؤسّس في الإنجليزي: إلى اليمين (طرف السطر) كما هو يساراً في العربي */
 html[data-lang="en"] .owner-sign, html[data-lang="en"] .policy-page .owner-sign { text-align: right; }
 html[data-lang="en"] .otd-work:hover .otd-work-arrow { transform: translateX(0.25em); }
+/* الإنجليزية: الحرف اللاتيني يبدو أكبر من العربي بنفس المقاس، فتُصغَّر الخطوط كلها لتماثل أحجام العربية (طلبه 13 ديسمبر 2026) */
+html[data-lang="en"] { font-size: 93.5%; }
+html[data-lang="en"] .owner-name { font-size: 1.3rem; }

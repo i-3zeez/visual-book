@@ -115,10 +115,12 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
   );
 }
 
-/** المكتبة ومعها لوحة الساعة والتاريخ و«في مثل هذا اليوم» بجانبها (بدل قائمة الأقسام الجانبية القديمة) */
-export function ShelfBrowser({ children }: {
+/** المكتبة ومعها (في الرئيسية فقط) لوحة الساعة والتاريخ و«في مثل هذا اليوم» بجانبها (بدل قائمة الأقسام الجانبية القديمة) */
+export function ShelfBrowser({ children, home }: {
   current?: string; currentSub?: string; home?: boolean; children: React.ReactNode;
 }) {
+  // لوحة الساعة في الرئيسية فقط (طلبه 13 ديسمبر 2026)
+  if (!home) return <div className="side-main">{children}</div>;
   return (
     <div className="with-side">
       <DayPanel />

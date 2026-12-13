@@ -11,8 +11,8 @@ export function ExploreSwitch({ current, className = "atlas-links" }: { current:
   return (
     <nav className={className} aria-label="انتقال سريع">
       {PAGES.map((p) => p.href === current
-        ? <Link key={p.href} href={p.href} className="btn btn-primary" aria-current="page">{p.name}</Link>
-        : <Link key={p.href} href={p.href} className="btn">{p.name}</Link>)}
+        ? <Link key={p.href} href={p.href} className="btn btn-primary" aria-current="page" scroll={false}>{p.name}</Link>
+        : <Link key={p.href} href={p.href} className="btn" scroll={false}>{p.name}</Link>)}
     </nav>
   );
 }

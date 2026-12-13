@@ -32,7 +32,7 @@ export function SubShelfNav({ shelf, current }: { shelf: ShelfDef; current?: str
   return (
     <nav className="subshelf-nav" aria-label={`أقسام ${shelf.name}`}>
       {shelf.subs.map((sub) => (
-        <Link key={sub.id} href={subHref(shelf.id, sub.id)} aria-current={current === sub.id ? "page" : undefined}>
+        <Link key={sub.id} href={subHref(shelf.id, sub.id)} scroll={false} aria-current={current === sub.id ? "page" : undefined}>
           {sub.name}
         </Link>
       ))}

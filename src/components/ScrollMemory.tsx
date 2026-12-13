@@ -90,7 +90,8 @@ export function ScrollMemory() {
       // الصفحة تبقى مخفيّة لحظةً حتى تُرسم في موضعها المحفوظ، فلا يُرى أي تمرير عند الرجوع
       const html = document.documentElement;
       const oldMain = document.querySelector("main");
-      let hidden = target > 0;
+      // أثناء انزلاق الرجوع (QuickNav يضع data-nav) لا نخفي الصفحة: SwipeScroll أعاد الموضع قبل التقاطها
+      let hidden = target > 0 && html.dataset.nav !== "back";
       const reveal = () => { if (hidden) { hidden = false; delete html.dataset.restoring; } };
       if (hidden) { html.dataset.restoring = ""; window.setTimeout(reveal, 900); }
       // الصفحة السابقة قد تُرسم بعد لحظات (انتقال الصفحات)، وقد يطول محتواها مع وصول الصور

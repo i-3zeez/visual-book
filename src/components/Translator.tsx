@@ -103,23 +103,30 @@ function textNode(node: Text) {
   else if (/[٠-٩۰-۹]/.test(v)) node.nodeValue = westDigits(v);
 }
 
+/** عناصر مضمَّنة داخل الفقرة لا تدخل في نصّها (مشغّل صوت، مقابل لاتيني) فتبقى كما هي */
+const INLINE_WIDGET = ".pp-player, [data-twin], [data-i18n-skip], button, audio";
+
 /** عنصر نصّه مقسوم بين عدّة عُقد (جملة فيها رابط): يُطابَق نصّه كاملاً */
 function wholeElement(el: Element): boolean {
   const n = el.childNodes.length;
-  if (n < 2 || n > 14) return false;
-  const all = el.textContent ?? "";
-  if (all.length > 600 || !AR.test(all)) return false;
+  if (n < 2 || n > 60) return false;
+  const nodes: Text[] = [];
+  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+    acceptNode: (t) => (t.parentElement?.closest(INLINE_WIDGET) && el.contains(t.parentElement.closest(INLINE_WIDGET)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+  });
+  for (let t = walker.nextNode() as Text | null; t; t = walker.nextNode() as Text | null) nodes.push(t);
+  const all = nodes.map((t) => t.nodeValue ?? "").join("");
+  if (all.length > 4000 || !AR.test(all)) return false;
   const en = tr(all, 0, scopeOf(el));
   if (en === null) return false;
-  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
   let first: Text | null = null;
-  for (let t = walker.nextNode() as Text | null; t; t = walker.nextNode() as Text | null) {
+  for (const t of nodes) {
     if (!t.nodeValue?.trim()) continue;
     if (!first) { first = t; setText(t, en); } else t.nodeValue = "";
   }
   // العناصر الفارغة بعد النقل (روابط داخل الجملة) تختفي
   el.querySelectorAll("*").forEach((c) => {
-    if (c.contains(first)) return;
+    if (c.contains(first) || c.closest(INLINE_WIDGET)) return;
     if (!(c.textContent ?? "").trim() && c.childElementCount === 0 && c.tagName !== "IMG" && c.tagName !== "BR" && !(c instanceof SVGElement)) c.setAttribute("data-i18n-hide", "");
   });
   return true;

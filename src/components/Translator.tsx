@@ -227,9 +227,11 @@ function attrs(el: Element) {
 
 /** حرف الصورة البديلة في بطاقة العَلَم (pp-mono): أول حرف من اسمه الإنجليزي */
 function monos(root: ParentNode) {
-  root.querySelectorAll?.(".pp-mono, .pp-ego-mono").forEach((m) => {
+  root.querySelectorAll?.(".pp-mono, .pp-ego-mono, .hx-card-mono").forEach((m) => {
     if (!AR.test(m.textContent ?? "")) return;
-    const name = m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name")?.textContent ?? "";
+    const name = m.classList.contains("hx-card-mono")
+      ? (m.parentElement?.querySelector("strong")?.textContent ?? "").replace(/^(The |al-)/i, "")
+      : m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name")?.textContent ?? "";
     const ch = name.match(/[A-Za-zÀ-ž]/)?.[0];
     if (ch) m.textContent = ch.toUpperCase();
   });
@@ -274,6 +276,7 @@ const SECTIONS: Record<string, string> = {
   people: "people", schools: "people", museum: "people", network: "people", atlas: "people", map: "people",
   sciences: "sciences", science: "sciences", art: "art", books: "books", shelves: "books",
   magazine: "magazine", "on-this-day": "onthisday", music: "people",
+  history: "history", "city-of-week": "history",
 };
 const sectionOf = (p: string) => SECTIONS[p.split("/")[1] ?? ""] ?? null;
 // لوحة «في مثل هذا اليوم» تظهر في صفحات كثيرة خارج قسمها، فقاموسها يُحمَّل متى وُجدت
@@ -284,6 +287,7 @@ const neededSections = () => [
   document.querySelector('main a[href^="/art/"]') ? "art" : null,
   document.querySelector('main a[href^="/magazine/"]') ? "magazine" : null,
   document.querySelector('main a[href^="/books/"]') ? "books" : null,
+  document.querySelector('main a[href^="/history/"], main a[href^="/city-of-week"]') ? "history" : null,
 ];
 const sections = new Map<string, Promise<void>>();
 function loadSection(sec: string | null): Promise<void> {

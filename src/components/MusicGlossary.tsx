@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { WorkPlayer } from "@/components/people/WorkPlayer";
+import { CardFold } from "@/components/CardFold";
 import { linkPeople } from "@/components/PeopleText";
 import { commonsPage } from "@/lib/art";
 import { commonsAudioSources } from "@/lib/commons-audio";
@@ -59,7 +60,7 @@ export async function MusicTerms() {
                   <h3>{t.term} <span className="latin">{t.latin}</span></h3>
                   <p className="mg-meaning">{t.meaning}</p>
                   <details className="mg-fold">
-                    <summary>الشرح والأمثلة{t.plays.length ? " والتسجيلات" : ""}</summary>
+                    <summary aria-hidden="true" tabIndex={-1} />
                     <p>{linkPeople(t.body, { linker, seen })}</p>
                     <div className="mg-label">أمثلة مشهورة</div>
                     <ul className="mg-examples">
@@ -83,6 +84,7 @@ export async function MusicTerms() {
         </div>
       ))}
       <Sources items={TERM_SOURCES} />
+      <CardFold />
     </section>
   );
 }
@@ -117,7 +119,7 @@ export async function MaqamatSection() {
                 ))}
               </ol>
               <details className="mg-fold">
-                <summary>البناء والطابع والأمثلة</summary>
+                <summary aria-hidden="true" tabIndex={-1} />
                 <p><strong>البناء: </strong>{m.ajnas}</p>
                 <p><strong>الطابع: </strong>{m.character}</p>
                 <div className="mg-label">أمثلة مشهورة</div>

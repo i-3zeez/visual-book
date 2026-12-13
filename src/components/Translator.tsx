@@ -248,7 +248,7 @@ function monos(root: ParentNode) {
     if (!AR.test(m.textContent ?? "")) return;
     const name = m.classList.contains("hx-card-mono")
       ? (m.parentElement?.querySelector("strong")?.textContent ?? "").replace(/^(The |al-)/i, "")
-      : m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name")?.textContent ?? "";
+      : (m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name") ?? m.closest(".pp-hero")?.querySelector("h1"))?.textContent ?? "";
     const ch = name.match(/[A-Za-zÀ-ž]/)?.[0];
     if (ch) m.textContent = ch.toUpperCase();
   });

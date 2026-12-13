@@ -9,6 +9,7 @@
   --f-science: #2f7a74;
   --f-painting: #b0603a;
   --f-music: #2b4470;
+  --f-history: #7a5c2e;
 }
 [data-theme="dark"] {
   --f-poetry: #d4b06a;
@@ -17,6 +18,7 @@
   --f-science: #6fbcb4;
   --f-painting: #e09a72;
   --f-music: #8aa6d8;
+  --f-history: #d4b483;
 }
 [data-field="poetry"] { --f: var(--f-poetry); }
 [data-field="literature"] { --f: var(--f-literature); }
@@ -24,6 +26,7 @@
 [data-field="science"] { --f: var(--f-science); }
 [data-field="painting"] { --f: var(--f-painting); }
 [data-field="music"] { --f: var(--f-music); }
+[data-field="history"] { --f: var(--f-history); }
 
 /* ——— مقدّمة الصفحات ——— */
 .pp-intro { text-align: center; padding: 3.5rem 0 1.5rem; }

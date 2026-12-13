@@ -13,7 +13,7 @@ import "../history.css";
 
 export const metadata: Metadata = {
   title: "التاريخ والحضارات",
-  description: `${HISTORY_DESC} الحضارات والمدن التاريخية، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`,
+  description: `${HISTORY_DESC} الحضارات والمدن التاريخيّة، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`,
   alternates: { canonical: "/history" },
 };
 
@@ -46,7 +46,7 @@ export default async function HistoryPage() {
         </nav>
 
         <h2 className="hx-timeline-title" id="timeline">الخطّ الزمني</h2>
-        <p className="hx-timeline-lead">من ألواح سومر إلى يومنا: الفتوحات الإسلامية، والمعارك الفاصلة، والثورات، وقيام الدول. اختر عصراً أو نوعاً، وانتقل من كل حدث إلى مدينته وأعلامه وموضعه على الخريطة.</p>
+        <p className="hx-timeline-lead">من ألواح سومر إلى يومنا: الفتوحات الإسلاميّة، والمعارك الفاصلة، والثورات، وقيام الدول. اختر عصراً أو نوعاً، وانتقل من كل حدث إلى مدينته وأعلامه وموضعه على الخريطة.</p>
         <HistoryFilters counts={counts} />
 
         {HISTORY_ERAS.map((era) => {

@@ -49,16 +49,15 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
   });
 
   return (
-    <div className="hx-filters">
-      <div className="atlas-chips" role="radiogroup" aria-label="الحقبة">
-        <button type="button" role="radio" aria-checked={era === "all"} onClick={() => setEra("all")}>كل العصور</button>
-        {HISTORY_ERAS.map((e) => (
-          <button key={e.id} type="button" role="radio" aria-checked={era === e.id} onClick={() => setEra(e.id)} title={e.note}>
-            {e.name}<small>{counts[e.id] ?? 0}</small>
-          </button>
-        ))}
-      </div>
-      <div className="atlas-chips hx-kinds" aria-label="نوع الحدث">
+    <div className="hx-filters" role="search">
+      <label className="hx-era-pick">
+        <span className="sr-only">الحقبة</span>
+        <select value={era} onChange={(e) => setEra(e.target.value)}>
+          <option value="all">كل العصور</option>
+          {HISTORY_ERAS.map((e) => <option key={e.id} value={e.id}>{e.name} ({counts[e.id] ?? 0})</option>)}
+        </select>
+      </label>
+      <div className="hx-kinds" aria-label="نوع الحدث">
         {HISTORY_KINDS.map((k) => (
           <button key={k.id} type="button" aria-pressed={kinds.has(k.id)} data-kind={k.id} onClick={() => toggle(k.id)}>
             <span className="hx-dot" aria-hidden />{k.name}<small>{counts[k.id] ?? 0}</small>
@@ -67,7 +66,7 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
       </div>
       <label className="hx-search">
         <span className="sr-only">ابحث في الأحداث</span>
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="ابحث عن حدث أو مدينة أو عَلَم…" />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="ابحث عن حدث أو مدينة أو عَلَم" />
       </label>
     </div>
   );

@@ -1,0 +1,97 @@
+{
+  "slug": "harun-al-rashid",
+  "name": "هارون الرشيد",
+  "fullName": "أبو جعفر هارون بن محمد المهدي",
+  "nameLatin": "Harun al-Rashid",
+  "epithet": "خامس خلفاء بني العبّاس",
+  "fields": [
+    "history"
+  ],
+  "roles": [
+    "خليفة"
+  ],
+  "country": "IQ",
+  "countries": [
+    "IR",
+    "SA"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 763,
+    "label": "نحو ١٤٦هـ / ٧٦٣م",
+    "place": {
+      "name": "الريّ",
+      "country": "IR",
+      "lat": 35.59,
+      "lon": 51.44
+    }
+  },
+  "died": {
+    "year": 809,
+    "label": "١٩٣هـ / ٨٠٩م",
+    "place": {
+      "name": "طوس",
+      "country": "IR",
+      "lat": 36.48,
+      "lon": 59.52
+    }
+  },
+  "summary": "خامس الخلفاء العباسيين (١٧٠–١٩٣هـ / ٧٨٦–٨٠٩م)، بلغت الدولة في عهده ذروة قوّتها وثرائها، وكانت بغداد في أيّامه حاضرة العالم، وكان يحجّ عاماً ويغزو عاماً.",
+  "portrait": {
+    "src": "/portraits/harun-al-rashid.svg",
+    "alt": "رسم تخيّلي لـهارون الرشيد",
+    "imagined": true
+  },
+  "bio": {
+    "early": [
+      "وُلد في الريّ حين كان أبوه المهدي والياً عليها، ونشأ في كنف الدولة، وقاد في شبابه حملة على الروم بلغت مضيق البوسفور."
+    ],
+    "life": [
+      "تولّى الخلافة سنة ١٧٠هـ/٧٨٦م بعد وفاة أخيه الهادي، واعتمد على البرامكة في الإدارة سبع عشرة سنة، ثم نكبهم سنة ١٨٧هـ/٨٠٣م.",
+      "عُرف بكثرة الحجّ والغزو، وأنشأ بيت الحكمة نواةً لمكتبة كبرى، ورعى العلماء والشعراء والموسيقيين مثل إبراهيم الموصلي.",
+      "قسم ولاية العهد بين ابنيه الأمين والمأمون، فكان ذلك سبب الحرب بينهما بعده."
+    ],
+    "death": [
+      "توفّي في طوس بخراسان سنة ١٩٣هـ/٨٠٩م وهو في طريقه لإخماد ثورة في ما وراء النهر."
+    ],
+    "distinction": [
+      "صار عهده رمزاً للعصر الذهبي لبغداد، ودخل اسمه حكايات «ألف ليلة وليلة»، وهي صورة أدبيّة لا تاريخيّة.",
+      "تبادل السفارات مع شارلمان ملك الفرنجة."
+    ]
+  },
+  "relations": [
+    {
+      "to": "al-mamun",
+      "type": "family",
+      "note": "المأمون ابن هارون الرشيد، وجعله الرشيد وليّ عهد ثانياً بعد الأمين.",
+      "source": {
+        "name": "World History Encyclopedia — Abbasid Dynasty",
+        "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+      }
+    },
+    {
+      "to": "ibrahim-al-mawsili",
+      "type": "patron",
+      "note": "كان إبراهيم الموصلي نديم الرشيد ومغنّيه المقرّب.",
+      "source": {
+        "name": "World History Encyclopedia — Abbasid Dynasty",
+        "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "World History Encyclopedia — Abbasid Dynasty",
+      "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+    },
+    {
+      "name": "World History Encyclopedia — Timeline: Abbasid Dynasty",
+      "url": "https://www.worldhistory.org/timeline/Abbasid_Dynasty/"
+    },
+    {
+      "name": "World History Encyclopedia — Islamic Caliphates",
+      "url": "https://www.worldhistory.org/Islamic_Caliphates/"
+    }
+  ],
+  "works": []
+}

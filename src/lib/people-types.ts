@@ -29,7 +29,7 @@ export interface Portrait {
   license?: string;
 }
 
-export type PersonField = "literature" | "poetry" | "philosophy" | "science" | "painting" | "music";
+export type PersonField = "literature" | "poetry" | "philosophy" | "science" | "painting" | "music" | "history";
 
 export const FIELD_LABELS: Record<PersonField, string> = {
   literature: "الأدب",
@@ -38,6 +38,7 @@ export const FIELD_LABELS: Record<PersonField, string> = {
   science: "العلوم",
   painting: "رسّام",
   music: "الموسيقى",
+  history: "التاريخ",
 };
 
 export interface Place {

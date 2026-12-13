@@ -21,6 +21,7 @@ function personScopes(p: Person): Scope[] {
   if (p.fields.includes("science")) s.push("science");
   if (p.fields.includes("painting")) s.push("art");
   if (p.fields.includes("poetry")) s.push("poetry");
+  if (p.fields.includes("history")) s.push("history");
   return s;
 }
 

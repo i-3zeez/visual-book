@@ -19,16 +19,31 @@
 [data-kind="state"] { --hk: var(--hx-state); }
 [data-kind="event"] { --hk: var(--hx-event); }
 
-.hx-filters { position: sticky; top: var(--header-h, 64px); z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); padding: 0.6rem 0 0.2rem; margin-bottom: 1rem; }
-.hx-filters .atlas-chips { margin-bottom: 0.6rem; }
-.hx-dot { display: inline-block; width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--hk); margin-inline-end: 0.45em; vertical-align: 0.05em; }
-.hx-kinds button[aria-pressed="true"] .hx-dot { box-shadow: 0 0 0 2px var(--accent-ink); }
-.hx-search { display: flex; justify-content: center; margin-bottom: 0.4rem; }
-.hx-search input {
-  width: min(100%, 30rem); padding: 0.6rem 1rem; border-radius: 999px; border: 1px solid var(--line);
-  background: var(--surface); color: var(--ink); font: inherit;
+/* شريط التصفية: صفّ واحد مضغوط (طلبه 13 ديسمبر: كان كبيراً للغاية) */
+.hx-filters {
+  position: sticky; top: var(--header-h, 64px); z-index: 5;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.45rem;
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px);
+  padding: 0.45rem 0; margin-bottom: 0.8rem; border-bottom: 1px solid var(--line);
 }
-.hx-search input:focus { outline: none; border-color: var(--accent); }
+.hx-era-pick select, .hx-search input {
+  height: 34px; padding: 0 0.8rem; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 0.88rem;
+}
+.hx-era-pick select { padding-inline-end: 1.8rem; cursor: pointer; }
+.hx-kinds { display: flex; gap: 0.3rem; }
+.hx-kinds button {
+  position: relative; display: inline-flex; align-items: center; height: 34px; padding: 0 0.65rem; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 0.86rem; cursor: pointer; white-space: nowrap;
+}
+.hx-kinds button small { color: var(--muted); font-size: 0.72rem; margin-inline-start: 0.35rem; }
+.hx-kinds button:hover { border-color: var(--accent); }
+.hx-kinds button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.hx-kinds button[aria-pressed="true"] small { color: inherit; opacity: 0.8; }
+.hx-dot { display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: var(--hk); margin-inline-end: 0.4em; }
+.hx-kinds button[aria-pressed="true"] .hx-dot { box-shadow: 0 0 0 2px var(--accent-ink); }
+.hx-search input { width: 15rem; }
+.hx-era-pick select:focus, .hx-search input:focus { outline: none; border-color: var(--accent); }
 
 .hx-era { margin: 2.2rem 0 1rem; }
 .hx-era-head { display: grid; gap: 0.15rem; margin-bottom: 1rem; text-align: center; }
@@ -61,7 +76,13 @@
 @media (max-width: 640px) {
   .hx-item { grid-template-columns: 1fr; gap: 0.3rem; }
   .hx-when { display: flex; gap: 0.6rem; align-items: center; }
-  .hx-filters { position: static; }
+  .hx-filters { position: static; gap: 0.35rem; }
+  .hx-era-pick { flex: 1 1 40%; }
+  .hx-era-pick select { width: 100%; }
+  .hx-search { flex: 1 1 50%; }
+  .hx-search input { width: 100%; }
+  .hx-kinds { order: 3; flex: 1 0 100%; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; }
+  .hx-kinds button { height: 30px; font-size: 0.8rem; padding: 0 0.55rem; }
 }
 
 /* بطاقات المدن */

@@ -7,7 +7,7 @@ import { labelZooms, layoutNetwork, separateNodes } from "@/lib/network-layout";
 import { NETWORK_ERAS, eraIndexOf } from "@/lib/network-eras";
 import "@/app/people.css";
 
-const ORDER: PersonField[] = ["poetry", "literature", "philosophy", "science", "painting", "music"];
+const ORDER: PersonField[] = ["poetry", "literature", "philosophy", "science", "painting", "music", "history"];
 
 /** صفحة عصر واحد من شبكة العلاقات: تُرسم أعلامه وعلاقاتهم فيما بينهم، وتُذكر علاقاتهم بأعلام العصور الأخرى في اللوحة الجانبية */
 export async function NetworkEraPage({ era }: { era: number }) {

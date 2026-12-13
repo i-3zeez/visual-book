@@ -2141,9 +2141,9 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
     transform: translateY(-2px);
     box-shadow: 0 10px 22px -12px var(--accent), 0 0 0 4px color-mix(in srgb, var(--accent) 8%, transparent);
   }
-  /* العدسة والموسيقى تكبران، والهلال يدور */
+  /* العدسة والموسيقى والهلال/الشمس: كلها تكبر بنفس التأثير (الهلال طلبه 13 ديسمبر) */
   .header-end .search-btn:hover svg { transform: scale(1.28); }
-  .header-end .theme-btn:hover svg { animation: hdr-theme 0.8s var(--ease); }
+  .header-end .theme-btn:hover svg { transform: scale(1.28); animation: none; }
   /* الموسيقى: نفس تأثير العدسة (تكبر)، طلبه 12 ديسمبر */
   .header-end .music-toggle:hover svg { transform: scale(1.28); animation: none; }
   .header-end .account-btn:hover :is(img, .account-initial, svg) { animation: hdr-account 0.6s var(--ease); }

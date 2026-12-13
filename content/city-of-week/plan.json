@@ -1,10 +1,73 @@
 {
- "_note": "قائمة المدن المقترحة لمدينة الأسبوع (52 مدينة لسنة كاملة، بالترتيب). لا يظهر منها شيء في الموقع إلا مدينة لها تقرير في reports/ اعتمده أبو سعود. لا تتكرّر مدينة في السنة نفسها إلا بقرار منه.",
+ "_note": "قائمة مدن «مدينة الأسبوع» بترتيب السحب العشوائي (بذرة 20261213): مدن أبو سعود الست عشرة المقترحة أولاً بترتيب عشوائي، ثم الباقي؛ بلا تكرار في السنة، وتُتجنّب قارّتان متتاليتان. طلبه 13 ديسمبر 2026: «جهّزهم في الموقع واسحب كل أسبوع بشكل عشوائي». المدينة رقم n تُعرض في الأسبوع n (الأسبوع 1 = الأحد 13 ديسمبر 2026) حين يكتمل تقريرها في reports/؛ وإن لم يكتمل تبقى السابقة. لا تُعِد ترتيب ما مضى.",
  "plan": [
   {
    "slug": "florence",
    "name": "فلورنسا",
    "native": "Firenze",
+   "country": "إيطاليا",
+   "countryCode": "IT",
+   "continent": "europe"
+  },
+  {
+   "slug": "samarkand",
+   "name": "سمرقند",
+   "native": "Samarqand",
+   "country": "أوزبكستان",
+   "countryCode": "UZ",
+   "continent": "asia"
+  },
+  {
+   "slug": "prague",
+   "name": "براغ",
+   "native": "Praha",
+   "country": "التشيك",
+   "countryCode": "CZ",
+   "continent": "europe"
+  },
+  {
+   "slug": "damascus",
+   "name": "دمشق",
+   "country": "سوريا",
+   "countryCode": "SY",
+   "continent": "asia"
+  },
+  {
+   "slug": "granada",
+   "name": "غرناطة",
+   "native": "Granada",
+   "country": "إسبانيا",
+   "countryCode": "ES",
+   "continent": "europe"
+  },
+  {
+   "slug": "kyoto",
+   "name": "كيوتو",
+   "native": "京都",
+   "country": "اليابان",
+   "countryCode": "JP",
+   "continent": "asia"
+  },
+  {
+   "slug": "paris",
+   "name": "باريس",
+   "native": "Paris",
+   "country": "فرنسا",
+   "countryCode": "FR",
+   "continent": "europe"
+  },
+  {
+   "slug": "bukhara",
+   "name": "بخارى",
+   "native": "Buxoro",
+   "country": "أوزبكستان",
+   "countryCode": "UZ",
+   "continent": "asia"
+  },
+  {
+   "slug": "venice",
+   "name": "البندقية",
+   "native": "Venezia",
    "country": "إيطاليا",
    "countryCode": "IT",
    "continent": "europe"
@@ -17,14 +80,6 @@
    "continent": "asia"
   },
   {
-   "slug": "kyoto",
-   "name": "كيوتو",
-   "native": "京都",
-   "country": "اليابان",
-   "countryCode": "JP",
-   "continent": "asia"
-  },
-  {
    "slug": "cordoba",
    "name": "قرطبة",
    "native": "Córdoba",
@@ -33,12 +88,11 @@
    "continent": "europe"
   },
   {
-   "slug": "timbuktu",
-   "name": "تمبكتو",
-   "native": "Tombouctou",
-   "country": "مالي",
-   "countryCode": "ML",
-   "continent": "africa"
+   "slug": "diriyah",
+   "name": "الدرعية",
+   "country": "المملكة العربية السعودية",
+   "countryCode": "SA",
+   "continent": "asia"
   },
   {
    "slug": "vienna",
@@ -49,49 +103,11 @@
    "continent": "europe"
   },
   {
-   "slug": "samarkand",
-   "name": "سمرقند",
-   "native": "Samarqand",
-   "country": "أوزبكستان",
-   "countryCode": "UZ",
-   "continent": "asia"
-  },
-  {
    "slug": "alexandria",
    "name": "الإسكندرية",
    "country": "مصر",
    "countryCode": "EG",
    "continent": "africa"
-  },
-  {
-   "slug": "diriyah",
-   "name": "الدرعية",
-   "country": "المملكة العربية السعودية",
-   "countryCode": "SA",
-   "continent": "asia"
-  },
-  {
-   "slug": "prague",
-   "name": "براغ",
-   "native": "Praha",
-   "country": "التشيك",
-   "countryCode": "CZ",
-   "continent": "europe"
-  },
-  {
-   "slug": "cusco",
-   "name": "كوسكو",
-   "native": "Cusco",
-   "country": "البيرو",
-   "countryCode": "PE",
-   "continent": "americas"
-  },
-  {
-   "slug": "damascus",
-   "name": "دمشق",
-   "country": "سوريا",
-   "countryCode": "SY",
-   "continent": "asia"
   },
   {
    "slug": "athens",
@@ -102,135 +118,12 @@
    "continent": "europe"
   },
   {
-   "slug": "isfahan",
-   "name": "أصفهان",
-   "native": "اصفهان",
-   "country": "إيران",
-   "countryCode": "IR",
-   "continent": "asia"
-  },
-  {
-   "slug": "fes",
-   "name": "فاس",
-   "country": "المغرب",
-   "countryCode": "MA",
-   "continent": "africa"
-  },
-  {
    "slug": "rome",
    "name": "روما",
    "native": "Roma",
    "country": "إيطاليا",
    "countryCode": "IT",
    "continent": "europe"
-  },
-  {
-   "slug": "xian",
-   "name": "شيآن",
-   "native": "西安",
-   "country": "الصين",
-   "countryCode": "CN",
-   "continent": "asia"
-  },
-  {
-   "slug": "granada",
-   "name": "غرناطة",
-   "native": "Granada",
-   "country": "إسبانيا",
-   "countryCode": "ES",
-   "continent": "europe"
-  },
-  {
-   "slug": "bukhara",
-   "name": "بخارى",
-   "native": "Buxoro",
-   "country": "أوزبكستان",
-   "countryCode": "UZ",
-   "continent": "asia"
-  },
-  {
-   "slug": "paris",
-   "name": "باريس",
-   "native": "Paris",
-   "country": "فرنسا",
-   "countryCode": "FR",
-   "continent": "europe"
-  },
-  {
-   "slug": "cairo",
-   "name": "القاهرة",
-   "country": "مصر",
-   "countryCode": "EG",
-   "continent": "africa"
-  },
-  {
-   "slug": "venice",
-   "name": "البندقية",
-   "native": "Venezia",
-   "country": "إيطاليا",
-   "countryCode": "IT",
-   "continent": "europe"
-  },
-  {
-   "slug": "mexico-city",
-   "name": "مكسيكو",
-   "native": "Ciudad de México",
-   "country": "المكسيك",
-   "countryCode": "MX",
-   "continent": "americas"
-  },
-  {
-   "slug": "istanbul",
-   "name": "إسطنبول",
-   "native": "İstanbul",
-   "country": "تركيا",
-   "countryCode": "TR",
-   "continent": "europe"
-  },
-  {
-   "slug": "alula",
-   "name": "العُلا",
-   "country": "المملكة العربية السعودية",
-   "countryCode": "SA",
-   "continent": "asia"
-  },
-  {
-   "slug": "kairouan",
-   "name": "القيروان",
-   "country": "تونس",
-   "countryCode": "TN",
-   "continent": "africa"
-  },
-  {
-   "slug": "saint-petersburg",
-   "name": "سانت بطرسبرغ",
-   "native": "Санкт-Петербург",
-   "country": "روسيا",
-   "countryCode": "RU",
-   "continent": "europe"
-  },
-  {
-   "slug": "herat",
-   "name": "هراة",
-   "native": "هرات",
-   "country": "أفغانستان",
-   "countryCode": "AF",
-   "continent": "asia"
-  },
-  {
-   "slug": "seville",
-   "name": "إشبيلية",
-   "native": "Sevilla",
-   "country": "إسبانيا",
-   "countryCode": "ES",
-   "continent": "europe"
-  },
-  {
-   "slug": "jerusalem",
-   "name": "القدس",
-   "country": "فلسطين",
-   "countryCode": "PS",
-   "continent": "asia"
   },
   {
    "slug": "nara",
@@ -241,19 +134,12 @@
    "continent": "asia"
   },
   {
-   "slug": "lisbon",
-   "name": "لشبونة",
-   "native": "Lisboa",
-   "country": "البرتغال",
-   "countryCode": "PT",
+   "slug": "istanbul",
+   "name": "إسطنبول",
+   "native": "İstanbul",
+   "country": "تركيا",
+   "countryCode": "TR",
    "continent": "europe"
-  },
-  {
-   "slug": "marrakesh",
-   "name": "مراكش",
-   "country": "المغرب",
-   "countryCode": "MA",
-   "continent": "africa"
   },
   {
    "slug": "delhi",
@@ -264,18 +150,19 @@
    "continent": "asia"
   },
   {
-   "slug": "edinburgh",
-   "name": "إدنبرة",
-   "native": "Edinburgh",
-   "country": "المملكة المتحدة",
-   "countryCode": "GB",
-   "continent": "europe"
+   "slug": "mexico-city",
+   "name": "مكسيكو",
+   "native": "Ciudad de México",
+   "country": "المكسيك",
+   "countryCode": "MX",
+   "continent": "americas"
   },
   {
-   "slug": "aleppo",
-   "name": "حلب",
-   "country": "سوريا",
-   "countryCode": "SY",
+   "slug": "hangzhou",
+   "name": "هانغتشو",
+   "native": "杭州",
+   "country": "الصين",
+   "countryCode": "CN",
    "continent": "asia"
   },
   {
@@ -287,17 +174,146 @@
    "continent": "africa"
   },
   {
-   "slug": "salzburg",
-   "name": "سالزبورغ",
-   "native": "Salzburg",
-   "country": "النمسا",
-   "countryCode": "AT",
+   "slug": "lisbon",
+   "name": "لشبونة",
+   "native": "Lisboa",
+   "country": "البرتغال",
+   "countryCode": "PT",
    "continent": "europe"
   },
   {
-   "slug": "hangzhou",
-   "name": "هانغتشو",
-   "native": "杭州",
+   "slug": "isfahan",
+   "name": "أصفهان",
+   "native": "اصفهان",
+   "country": "إيران",
+   "countryCode": "IR",
+   "continent": "asia"
+  },
+  {
+   "slug": "weimar",
+   "name": "فايمار",
+   "native": "Weimar",
+   "country": "ألمانيا",
+   "countryCode": "DE",
+   "continent": "europe"
+  },
+  {
+   "slug": "cusco",
+   "name": "كوسكو",
+   "native": "Cusco",
+   "country": "البيرو",
+   "countryCode": "PE",
+   "continent": "americas"
+  },
+  {
+   "slug": "cairo",
+   "name": "القاهرة",
+   "country": "مصر",
+   "countryCode": "EG",
+   "continent": "africa"
+  },
+  {
+   "slug": "beijing",
+   "name": "بكين",
+   "native": "北京",
+   "country": "الصين",
+   "countryCode": "CN",
+   "continent": "asia"
+  },
+  {
+   "slug": "edinburgh",
+   "name": "إدنبرة",
+   "native": "Edinburgh",
+   "country": "المملكة المتحدة",
+   "countryCode": "GB",
+   "continent": "europe"
+  },
+  {
+   "slug": "herat",
+   "name": "هراة",
+   "native": "هرات",
+   "country": "أفغانستان",
+   "countryCode": "AF",
+   "continent": "asia"
+  },
+  {
+   "slug": "kairouan",
+   "name": "القيروان",
+   "country": "تونس",
+   "countryCode": "TN",
+   "continent": "africa"
+  },
+  {
+   "slug": "alula",
+   "name": "العُلا",
+   "country": "المملكة العربية السعودية",
+   "countryCode": "SA",
+   "continent": "asia"
+  },
+  {
+   "slug": "tunis",
+   "name": "تونس",
+   "country": "تونس",
+   "countryCode": "TN",
+   "continent": "africa"
+  },
+  {
+   "slug": "krakow",
+   "name": "كراكوف",
+   "native": "Kraków",
+   "country": "بولندا",
+   "countryCode": "PL",
+   "continent": "europe"
+  },
+  {
+   "slug": "agra",
+   "name": "آغرا",
+   "native": "आगरा",
+   "country": "الهند",
+   "countryCode": "IN",
+   "continent": "asia"
+  },
+  {
+   "slug": "seville",
+   "name": "إشبيلية",
+   "native": "Sevilla",
+   "country": "إسبانيا",
+   "countryCode": "ES",
+   "continent": "europe"
+  },
+  {
+   "slug": "marrakesh",
+   "name": "مراكش",
+   "country": "المغرب",
+   "countryCode": "MA",
+   "continent": "africa"
+  },
+  {
+   "slug": "jerusalem",
+   "name": "القدس",
+   "country": "فلسطين",
+   "countryCode": "PS",
+   "continent": "asia"
+  },
+  {
+   "slug": "fes",
+   "name": "فاس",
+   "country": "المغرب",
+   "countryCode": "MA",
+   "continent": "africa"
+  },
+  {
+   "slug": "saint-petersburg",
+   "name": "سانت بطرسبرغ",
+   "native": "Санкт-Петербург",
+   "country": "روسيا",
+   "countryCode": "RU",
+   "continent": "europe"
+  },
+  {
+   "slug": "xian",
+   "name": "شيآن",
+   "native": "西安",
    "country": "الصين",
    "countryCode": "CN",
    "continent": "asia"
@@ -311,35 +327,26 @@
    "continent": "europe"
   },
   {
-   "slug": "jeddah",
-   "name": "جدة التاريخية",
-   "native": "جدة",
-   "country": "المملكة العربية السعودية",
-   "countryCode": "SA",
+   "slug": "aleppo",
+   "name": "حلب",
+   "country": "سوريا",
+   "countryCode": "SY",
    "continent": "asia"
   },
   {
-   "slug": "krakow",
-   "name": "كراكوف",
-   "native": "Kraków",
-   "country": "بولندا",
-   "countryCode": "PL",
-   "continent": "europe"
-  },
-  {
-   "slug": "shiraz",
-   "name": "شيراز",
-   "native": "شیراز",
-   "country": "إيران",
-   "countryCode": "IR",
-   "continent": "asia"
-  },
-  {
-   "slug": "tunis",
-   "name": "تونس",
-   "country": "تونس",
-   "countryCode": "TN",
+   "slug": "timbuktu",
+   "name": "تمبكتو",
+   "native": "Tombouctou",
+   "country": "مالي",
+   "countryCode": "ML",
    "continent": "africa"
+  },
+  {
+   "slug": "nizwa",
+   "name": "نزوى",
+   "country": "عُمان",
+   "countryCode": "OM",
+   "continent": "asia"
   },
   {
    "slug": "london",
@@ -350,6 +357,13 @@
    "continent": "europe"
   },
   {
+   "slug": "sanaa",
+   "name": "صنعاء",
+   "country": "اليمن",
+   "countryCode": "YE",
+   "continent": "asia"
+  },
+  {
    "slug": "havana",
    "name": "هافانا",
    "native": "La Habana",
@@ -358,26 +372,19 @@
    "continent": "americas"
   },
   {
-   "slug": "weimar",
-   "name": "فايمار",
-   "native": "Weimar",
-   "country": "ألمانيا",
-   "countryCode": "DE",
+   "slug": "salzburg",
+   "name": "سالزبورغ",
+   "native": "Salzburg",
+   "country": "النمسا",
+   "countryCode": "AT",
    "continent": "europe"
   },
   {
-   "slug": "sanaa",
-   "name": "صنعاء",
-   "country": "اليمن",
-   "countryCode": "YE",
-   "continent": "asia"
-  },
-  {
-   "slug": "beijing",
-   "name": "بكين",
-   "native": "北京",
-   "country": "الصين",
-   "countryCode": "CN",
+   "slug": "jeddah",
+   "name": "جدة التاريخية",
+   "native": "جدة",
+   "country": "المملكة العربية السعودية",
+   "countryCode": "SA",
    "continent": "asia"
   },
   {
@@ -389,18 +396,11 @@
    "continent": "europe"
   },
   {
-   "slug": "nizwa",
-   "name": "نزوى",
-   "country": "عُمان",
-   "countryCode": "OM",
-   "continent": "asia"
-  },
-  {
-   "slug": "agra",
-   "name": "آغرا",
-   "native": "आगरा",
-   "country": "الهند",
-   "countryCode": "IN",
+   "slug": "shiraz",
+   "name": "شيراز",
+   "native": "شیراز",
+   "country": "إيران",
+   "countryCode": "IR",
    "continent": "asia"
   }
  ]

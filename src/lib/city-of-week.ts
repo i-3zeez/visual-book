@@ -8,7 +8,7 @@ import { weekDate, weekOfDate } from "./week";
 /**
  * «مدينة الأسبوع» (طلب أبو سعود 13 ديسمبر 2026).
  *  - content/city-of-week/plan.json            المدن المقترحة لسنة كاملة بالترتيب (لا يظهر منها شيء وحده)
- *  - content/city-of-week/reports/<id>.json    تقرير أسبوع واحد: id = <city>-<YYYY>، from = سبت بداية العرض
+ *  - content/city-of-week/reports/<id>.json    تقرير أسبوع واحد: id = <city>-<YYYY>، from = أحد بداية العرض
  * لا يُعرض تقرير إلا وstatus = "approved" وفيه approval باسم أبو سعود وتاريخه (بعد ضغطه بطاقة الاعتماد).
  * المسودّات لا تُبنى صفحاتها إطلاقاً (تُعرض عليه صوراً قبل الاعتماد).
  * المدينة نفسها لها صفحة مركزية واحدة (city = معرّفها في قسم التاريخ والحضارات)؛ التقرير يضيف المحتوى التحريري للأسبوع فقط.
@@ -54,7 +54,7 @@ export interface CityReport {
   city: string;
   status: "draft" | "approved";
   approval?: { by: string; date: string };
-  /** سبت بداية العرض YYYY-MM-DD */
+  /** أحد بداية العرض YYYY-MM-DD */
   from: string;
   name: string;
   /** الاسم بلغتها الأصلية */

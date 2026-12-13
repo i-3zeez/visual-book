@@ -18,7 +18,7 @@ export async function CityWeekSchedule() {
   return (
     <section className="section adm-cities" aria-labelledby="adm-cities-h">
       <h2 id="adm-cities-h">جدول مدينة الأسبوع</h2>
-      <p>يتبدّل العرض تلقائياً كل سبت ٠٠:٠٠ بتوقيت الرياض. لا يظهر تقرير إلا بعد اعتمادك، وإن لم تُعتمد مدينة جديدة تبقى الحالية.</p>
+      <p>يتبدّل العرض تلقائياً كل أحد ٠٠:٠٠ بتوقيت الرياض. لا يظهر تقرير إلا بعد اعتمادك، وإن لم تُعتمد مدينة جديدة تبقى الحالية.</p>
       <ul className="adm-list">
         <li><b>الآن:</b> {current ? <Link href={cityReportHref(current.report.id)}>{current.report.name}</Link> : "لا مدينة معتمدة بعد (البطاقة مخفية)"}</li>
         {upcoming.map((u) => (

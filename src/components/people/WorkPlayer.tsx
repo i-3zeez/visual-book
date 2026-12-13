@@ -9,6 +9,11 @@ import { getProgress, saveProgress } from "@/lib/preferences";
  * تشغيل أي مقطوعة يوقف غيرها. والموسيقى الخلفية تتوقف تلقائياً ما دام تسجيل يعمل
  * وتعود بعده (src/lib/music.ts يراقب أي عنصر صوت آخر في الصفحة).
  */
+/** مستوى الصوت الابتدائي لكل المقطوعات: المنتصف (طلب أبو سعود 13 ديسمبر).
+ *  مفتاح جديد للحفظ حتى يبدأ الجميع من المنتصف مرة واحدة بدل المستوى الكامل القديم */
+const DEFAULT_VOLUME = 0.5;
+const VOLUME_KEY = "work-volume-v2";
+
 export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }: {
   sources: { src: string; type?: string }[];
   /** مقدّمة منطوقة تُسمع مرة قبل المقطوعة */
@@ -26,9 +31,9 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   const [progress, setProgress] = useState(0);
   const [failed, setFailed] = useState(false);
   const [duration, setDuration] = useState(0);
-  const [volume, setVolume] = useState(1);
+  const [volume, setVolume] = useState(DEFAULT_VOLUME);
   const seeking = useRef(false);
-  const lastVol = useRef(1);
+  const lastVol = useRef(DEFAULT_VOLUME);
   const introRef = useRef<HTMLAudioElement>(null);
   const [inIntro, setInIntro] = useState(false);
   const introDone = useRef(false);
@@ -37,9 +42,9 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   const resume = useRef(0);
   const [resumeAt, setResumeAt] = useState(0);
 
-  // مستوى الصوت مشترك بين المقطوعات ومحفوظ في المتصفح
+  // مستوى الصوت مشترك بين المقطوعات ومحفوظ في المتصفح، ويبدأ من المنتصف (٥٠٪)
   useEffect(() => {
-    const v = Number(localStorage.getItem("work-volume") ?? "1");
+    const v = Number(localStorage.getItem(VOLUME_KEY) ?? String(DEFAULT_VOLUME));
     if (Number.isFinite(v)) { setVolume(v); [ref.current, introRef.current].forEach((a) => { if (a) a.volume = v; }); }
   }, []);
 
@@ -143,7 +148,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   const changeVolume = (v: number) => {
     if (v > 0) lastVol.current = v;
     setVolume(v);
-    localStorage.setItem("work-volume", String(v));
+    localStorage.setItem(VOLUME_KEY, String(v));
     document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { o.volume = v; o.muted = v === 0; });
   };
   const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;

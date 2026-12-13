@@ -6,6 +6,21 @@ import { useEffect, useRef, useState } from "react";
 import { authEnabled, getSupabase, useMe } from "@/lib/auth";
 import { UserIcon } from "./Icons";
 import { MemberTitle, nameColor } from "@/lib/member-titles";
+import { currentLang, setLang, type Lang } from "@/lib/lang";
+
+/** خيارا اللغة بجانب اسم العضو أعلى القائمة (طلبه 13 ديسمبر 2026) */
+function LangSwitch() {
+  const [lang, setL] = useState<Lang>("ar");
+  useEffect(() => { setL(currentLang()); }, []);
+  return (
+    <div className="lang-switch" role="group" aria-label="اللغة" data-i18n-skip="">
+      {([["ar", "عربي", "العربية"], ["en", "EN", "English"]] as const).map(([l, short, full]) => (
+        <button key={l} type="button" lang={l} aria-pressed={lang === l} title={full} aria-label={full}
+          onClick={() => setLang(l)}>{short}</button>
+      ))}
+    </div>
+  );
+}
 
 /** أوّل حرف من اسم العرض: الصورة الافتراضية لكل عضو */
 export const initialOf = (name?: string | null) => (name || "؟").trim().charAt(0) || "؟";
@@ -33,9 +48,19 @@ export function AccountButton() {
   if (!authEnabled) return null;
   if (!me) {
     return (
-      <Link href="/account" className="icon-btn account-btn" aria-label="تسجيل الدخول" title="تسجيل الدخول">
-        <UserIcon />
-      </Link>
+      <div className="acc-menu-group" ref={box} data-open={open || undefined}>
+        <button type="button" className="icon-btn account-btn" aria-label="حسابي" title="حسابي"
+          aria-haspopup="menu" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+          <UserIcon />
+        </button>
+        <div className="acc-menu" role="menu" aria-label="حسابي">
+          <div className="acc-menu-name acc-menu-head"><span>زائر</span><LangSwitch /></div>
+          <Link role="menuitem" href="/account">
+            <span className="nav-menu-name">تسجيل الدخول</span>
+            <span className="nav-menu-desc">احفظ كتبك واقتباساتك وتقدّم قراءتك</span>
+          </Link>
+        </div>
+      </div>
     );
   }
   const label = `حسابي${me.name ? `: ${me.name}` : ""}`;
@@ -62,7 +87,10 @@ export function AccountButton() {
         )}
       </button>
       <div className="acc-menu" role="menu" aria-label="حسابي">
-        {me.name && <div className="acc-menu-name"><span className={nameColor(me.title, me.plain)}>{me.name}</span><MemberTitle id={me.title} plain={me.plain} /></div>}
+        <div className="acc-menu-name acc-menu-head">
+          <div className="acc-menu-who">{me.name && <><span className={nameColor(me.title, me.plain)}>{me.name}</span><MemberTitle id={me.title} plain={me.plain} /></>}</div>
+          <LangSwitch />
+        </div>
         <Link role="menuitem" href="/account" aria-current={pathname === "/account" ? "page" : undefined}>
           <span className="nav-menu-name">الهوية الشخصية</span>
           <span className="nav-menu-desc">صورتك واسمك وبريدك وميلادك</span>

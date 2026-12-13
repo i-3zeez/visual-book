@@ -56,7 +56,7 @@ export default async function ArtworkPage({ params }: Props) {
 
         <header className="art-title">
           <h1>{art.title}</h1>
-          {art.originalTitle && <div className="original">{art.originalTitle}</div>}
+          {art.originalTitle && <div className="original" data-twin="">{art.originalTitle}</div>}
           <div className="by">{art.artist.person ? <Link href={`/people/${art.artist.person}`} className="person-link">{art.artist.name}</Link> : art.artist.name} · {art.date}</div>
           <p className="lead">{linkPeople(art.summary, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
@@ -117,7 +117,7 @@ export default async function ArtworkPage({ params }: Props) {
 
           <aside className="art-facts" aria-label="بطاقة اللوحة">
             <dl>
-              <div><dt>{art.artist.gender === "female" ? "الرسّامة" : "الرسّام"}</dt><dd>{art.artist.person ? <Link href={`/people/${art.artist.person}`}>{art.artist.name}</Link> : art.artist.name}{art.artist.nameLatin && <span className="latin">{art.artist.nameLatin}</span>}</dd></div>
+              <div><dt>{art.artist.gender === "female" ? "الرسّامة" : "الرسّام"}</dt><dd>{art.artist.person ? <Link href={`/people/${art.artist.person}`}>{art.artist.name}</Link> : art.artist.name}{art.artist.nameLatin && <span className="latin" data-twin="">{art.artist.nameLatin}</span>}</dd></div>
               {(art.artist.dates || art.artist.origin) && (
                 <div><dt>{art.artist.gender === "female" ? "حياتها" : "حياته"}</dt><dd>{[art.artist.dates, art.artist.origin].filter(Boolean).join(" · ")}</dd></div>
               )}

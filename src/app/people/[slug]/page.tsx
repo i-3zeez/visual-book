@@ -201,7 +201,7 @@ export default async function PersonPage({ params }: Props) {
               )}
             </div>
             {p.epithet && <div className="pp-epithet">{p.epithet}</div>}
-            {p.fullName && <div className="pp-fullname">{p.fullName}{p.nameLatin && <>{" "}<span className="latin">{p.nameLatin}</span></>}</div>}
+            {p.fullName && <div className="pp-fullname" data-twin={p.nameLatin ? "" : undefined}>{p.fullName}{p.nameLatin && <>{" "}<span className="latin">{p.nameLatin}</span></>}</div>}
             <p className="lead">{T(p.summary)}</p>
             <dl className="pp-facts">
               <div><dt>المولد</dt><dd><Place d={p.born} D={D} /></dd></div>
@@ -256,7 +256,7 @@ export default async function PersonPage({ params }: Props) {
                     <span className="pp-work-year">{w.date ?? (w.year !== undefined ? D(w.year) : "")}</span>
                     <span className="pp-work-main">
                       {href ? <Link href={href} className="pp-work-title">{w.title}</Link> : <span className="pp-work-title">{w.title}</span>}
-                      {w.titleEn ? <> · <span className="latin pp-work-en" dir="ltr">{w.titleEn}</span></> : w.titleOriginal && <span className="latin"> {w.titleOriginal}</span>}
+                      {w.titleEn ? <span data-twin=""> · <span className="latin pp-work-en" dir="ltr">{w.titleEn}</span></span> : w.titleOriginal && <span className="latin" data-twin=""> {w.titleOriginal}</span>}
                       {(() => { const t = workType(w.kind, p.fields); return <span className="pp-work-type" data-type={t}>{t}</span>; })()}
                       {w.kind && w.kind !== workType(w.kind, p.fields) && <span className="pp-work-kind">{w.kind}</span>}
                       {at && <Link href={at.href} className="pp-work-onsite">{at.verb} في {at.section} ←</Link>}

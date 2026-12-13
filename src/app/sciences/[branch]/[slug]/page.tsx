@@ -90,7 +90,7 @@ export default async function ScienceEntryPage({ params }: Props) {
         <section className="pp-intro">
           <div className="eyebrow">{b.name} · {kind?.name}{year && ` · ${year}`}</div>
           <h1>{e.title}</h1>
-          {e.titleLatin && <div className="pp-fullname latin">{e.titleLatin}</div>}
+          {e.titleLatin && <div className="pp-fullname latin" data-twin="">{e.titleLatin}</div>}
           {e.status && <div className="sc-status" data-status={e.status}>{STATUS_LABELS[e.status]}</div>}
           <p>{linkPeople(e.summary, lSum)}</p>
           <div className="pp-like-row">

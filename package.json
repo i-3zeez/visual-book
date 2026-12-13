@@ -6,7 +6,8 @@
   "license": "MIT",
   "scripts": {
     "dev": "next dev",
-    "build": "npm run validate && next build",
+    "build": "npm run validate && npm run i18n && next build",
+    "i18n": "node scripts/build-i18n.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",

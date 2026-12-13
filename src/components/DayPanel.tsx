@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Flag } from "./Flag";
 import { DayWeather } from "./DayWeather";
 import { DayWorks } from "./DayWorks";
+import { currentLang } from "@/lib/lang";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { type DayItem, type DayKey, MONTHS, typeVerb } from "@/lib/on-this-day-types";
 
@@ -77,7 +78,9 @@ function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
       // الموضع الذي كان فيه الشعار قبل نقله إلى أقصى اليمين: يمين حاوية الصفحة (1180px)
       const vw = document.documentElement.clientWidth;
       const cw = Math.min(1180, vw - 40);
-      const oldCenter = (vw + cw) / 2 - b.width / 2;
+      // بالإنجليزي (ltr) الشعار يسار، فتنعكس الحسبة وتقع اللوحة يساراً
+      const ltr = document.documentElement.dir === "ltr";
+      const oldCenter = ltr ? (vw - cw) / 2 + b.width / 2 : (vw + cw) / 2 - b.width / 2;
       let dx = oldCenter - (r.left + r.width / 2);
       dx = Math.min(dx, window.innerWidth - 12 - r.right);
       dx = Math.max(dx, 12 - r.left);
@@ -185,10 +188,16 @@ export function DayPanel() {
   const h = now.getHours();
   const time = digits(`${h % 12 || 12}:${String(now.getMinutes()).padStart(2, "0")}`);
   const seconds = digits(String(now.getSeconds()).padStart(2, "0"));
-  const period = h < 12 ? "ص" : "م";
-  const weekday = fmt("ar-SA", { weekday: "long" }, now);
-  const hijri = digits(fmt(`ar-SA-u-ca-islamic-umalqura-nu-${nu}`, { day: "numeric", month: "long", year: "numeric" }, now));
-  const greg = digits(`${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}م`);
+  // بالإنجليزي: اليوم والتاريخان بصيغة إنجليزية مباشرة (لا تمرّ بالقاموس)
+  const en = currentLang() === "en";
+  const period = en ? (h < 12 ? "AM" : "PM") : h < 12 ? "ص" : "م";
+  const weekday = en ? fmt("en-GB", { weekday: "long" }, now) : fmt("ar-SA", { weekday: "long" }, now);
+  const hijri = en
+    ? `${fmt("en-GB-u-ca-islamic-umalqura-nu-latn", { day: "numeric", month: "long", year: "numeric" }, now).replace(/\s*(AH|BC)?$/, "")} AH`
+    : digits(fmt(`ar-SA-u-ca-islamic-umalqura-nu-${nu}`, { day: "numeric", month: "long", year: "numeric" }, now));
+  const greg = en
+    ? fmt("en-GB", { day: "numeric", month: "long", year: "numeric" }, now)
+    : digits(`${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}م`);
   const dayName = digits(`${Number(day.slice(3))} ${MONTHS[Number(day.slice(0, 2)) - 1]}`);
 
   const cur = items?.length ? items[idx % items.length] : null;

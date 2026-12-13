@@ -436,3 +436,6 @@ html :is(.acc-table, .acc-empty) a:not(.btn):is(:focus-visible, :active) { backg
 @media (prefers-reduced-motion: reduce) {
   html :is(.acc-table, .acc-empty) a, .acc-table tbody tr, .acc-table .acc-link { transition: none; }
 }
+
+/* التقويم يطفو فوق المحتوى (لا يُنزل «شارَتك» ولا غيرها)، طلبه 13 ديسمبر */
+.acs .bp-pop { position: absolute; top: 100%; inset-inline-start: 0; z-index: 30; }

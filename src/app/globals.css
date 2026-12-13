@@ -2355,3 +2355,6 @@ html[data-navigating] .nav-progress {
   opacity: 1; transform: scaleX(0.85);
   transition: opacity 0.2s 150ms, transform 6s cubic-bezier(0.1, 0.6, 0.2, 1) 150ms;
 }
+
+/* نوع العنصر في «ذات صلة» و«في مَرقوم» (طلب أبو سعود 13 ديسمبر) */
+.rel-type { display: inline-block; font-size: 0.72rem; line-height: 1.5; padding: 0 0.5em; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 999px; color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); font-family: var(--font-body, inherit); vertical-align: 0.15em; white-space: nowrap; }

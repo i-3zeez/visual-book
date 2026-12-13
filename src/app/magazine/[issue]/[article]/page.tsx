@@ -11,6 +11,7 @@ import { arabicNumber } from "@/lib/text";
 import { getPersonLinker } from "@/lib/person-links";
 import "@/app/art.css";
 import "@/app/magazine.css";
+import { relatedType } from "@/lib/related-type";
 
 type Props = { params: Promise<{ issue: string; article: string }> };
 
@@ -88,7 +89,7 @@ export default async function ArticlePage({ params }: Props) {
               {!!a.related?.length && (
                 <div className="mag-related">
                   <h2>في مَرقوم</h2>
-                  <ul>{a.related.map((r) => <li key={r.href}><Link href={r.href}>{r.label}</Link></li>)}</ul>
+                  <ul>{a.related.map((r) => { const t = relatedType(r.href); return <li key={r.href}>{t && <><span className="rel-type">{t}</span> </>}<Link href={r.href}>{r.label}</Link></li>; })}</ul>
                 </div>
               )}
             </aside>

@@ -185,7 +185,7 @@ export default async function ScienceEntryPage({ params }: Props) {
                 <div className="sc-grid">
                   {related.topics.map((x) => (
                     <Link key={`${x.branch}/${x.slug}`} href={scienceHref(x)} className="sc-card">
-                      <span className="sc-card-kind">{getBranch(x.branch)?.name}</span>
+                      <span className="sc-card-kind"><span className="rel-type">موضوع</span> {getBranch(x.branch)?.name}</span>
                       <strong className="sc-card-title">{x.title}</strong>
                     </Link>
                   ))}
@@ -194,7 +194,7 @@ export default async function ScienceEntryPage({ params }: Props) {
               {!!related.books.length && (
                 <ul className="sc-related-books">
                   {related.books.map((bk) => (
-                    <li key={bk.slug}><Link href={`/books/${bk.slug}`}>📖 {bk.title}</Link> <small>{bk.author}</small></li>
+                    <li key={bk.slug}><span className="rel-type">كتاب</span> <Link href={`/books/${bk.slug}`}>{bk.title}</Link> <small>{bk.author}</small></li>
                   ))}
                 </ul>
               )}

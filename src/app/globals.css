@@ -1362,14 +1362,14 @@ html, body { overflow-x: clip; }
   .btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
   .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a,
   .toc a, .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .art-frame, .art-nav-name,
-  .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .sort-options button, .subshelf-head a.more, .featured, .vs-invite
+  .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .sort-options button, .subshelf-head a.more, .weekly-more a, .featured, .vs-invite
 ) { position: relative; isolation: isolate; }
 
 .btn::after, .icon-btn::after, .shelf-nav a::after, .subshelf-nav a::after, .shelf-subs a::after, .book-parts a::after,
 .site-nav > a::after, .nav-trigger::after, .nav-menu a::after,
 .nav-sheet-item::after, .nav-sheet-subs a::after, .toc a::after, .cast-item::after, .upcoming-card::after,
 .subshelf-panel::after, .vs-note-card a::after, .art-frame::after, .art-nav-name::after,
-.player .rate::after, .player .play::after, .pp-player-btn::after, .cmap-zoom button::after, .segmented button::after, .sort-options button::after, .subshelf-head a.more::after,
+.player .rate::after, .player .play::after, .pp-player-btn::after, .cmap-zoom button::after, .segmented button::after, .sort-options button::after, .subshelf-head a.more::after, .weekly-more a::after,
 .featured::after, .vs-invite::after,
 .book-cover::before {
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
@@ -1385,7 +1385,7 @@ html, body { overflow-x: clip; }
 /* التشغيل: التمرير بالفأرة أو التركيز بلوحة المفاتيح */
 :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
     .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
-    .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .sort-options button,  .subshelf-head a.more):focus-visible::after,
+    .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button, .segmented button, .sort-options button,  .subshelf-head a.more, .weekly-more a, .weekly-more a):focus-visible::after,
 .art-nav a:focus-visible .art-nav-name::after,
 :is(.book-card, .featured) > a:focus-visible .book-cover::before,
 .art-card a:focus-visible .art-frame::after {
@@ -1395,7 +1395,7 @@ html, body { overflow-x: clip; }
   :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
       .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
       .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
-      .segmented button, .sort-options button, .subshelf-head a.more, .featured, .vs-invite):hover::after,
+      .segmented button, .sort-options button, .subshelf-head a.more, .weekly-more a, .featured, .vs-invite):hover::after,
   .art-nav a:hover .art-nav-name::after,
   .art-card:hover .art-frame::after, .art-frame:hover::after,
   .book-card:hover .book-cover::before, a:hover .book-cover::before, .book-cover:hover::before {
@@ -1406,7 +1406,7 @@ html, body { overflow-x: clip; }
 @media (hover: none) {
   :is(.btn, .icon-btn, .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
       .nav-sheet-item, .nav-sheet-subs a, .toc a, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
-      .segmented button, .sort-options button,  .subshelf-head a.more):active::after,
+      .segmented button, .sort-options button,  .subshelf-head a.more, .weekly-more a, .weekly-more a):active::after,
   .art-card:active .art-frame::after, .book-card:active .book-cover::before {
     background-position: 100% 0; transition: background-position 0.7s var(--shine-ease);
   }

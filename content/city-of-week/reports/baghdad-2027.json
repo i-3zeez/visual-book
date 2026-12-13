@@ -1,7 +1,12 @@
 {
  "id": "baghdad-2027",
  "city": "baghdad",
- "status": "draft",
+ "status": "approved",
+ "approval": {
+  "by": "أبو سعود",
+  "date": "2026-12-13",
+  "note": "تفويض عام ببطاقة قرار: «انشرها بدون مراجعتي»"
+ },
  "from": "2027-02-14",
  "name": "بغداد",
  "country": "العراق",
@@ -366,13 +371,6 @@
    "alt": "واجهة المدرسة المستنصرية وأقواسها الآجرّية",
    "caption": "المدرسة المستنصرية على ضفّة دجلة",
    "author": "Taisir Mahdi",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "commons": "Abbasid Palace.jpg",
-   "alt": "القصر العباسي في بغداد",
-   "caption": "القصر العباسي (دار المسنّاة)",
-   "author": "Mohammed Qays Kazem",
    "license": "CC BY-SA 4.0"
   }
  ],

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "fath-ammuriyya",
+  "number": 4,
+  "chapter": "فتح عمّورية (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "لم تطلع الشمس فيه يوم ذاك على\nبان بأهل ولم تغرب على عزب\n\nما ربع مية معمورا يطيف به\nغيلان أبهى ربى من ربعها الخرب\n\nولا الخدود وقد أدمين من خجل\nأشهى إلى ناظري من خدها الترب\n\nسماجة غنيت منا العيون بها\nعن كل حسن بدا أو منظر عجب\n\nوحسن منقلب تبقى عواقبه\nجاءت بشاشته من سوء منقلب\n\nلو يعلم الكفر كم من أعصر كمنت\nله العواقب بين السمر والقضب\n\nتدبير معتصم بالله منتقم\nلله مرتقب في الله مرتغب\n\nومطعم النصر لم تكهم أسنته\nيوما ولا حجبت عن روح محتجب\n\nلم يغز قوما ولم ينهد إلى بلد\nإلا تقدمه جيش من الرعب\n\nلو لم يقد جحفلا يوم الوغى لغدا\nمن نفسه وحدها في جحفل لجب",
+  "scene": {
+    "title": "لم تطلع الشمس فيه",
+    "description": "حصن قديم على جبل تحيط به نار الحرب ودخانها.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Burning_of_the_Houses_of_Parliament_-_Joseph_Mallord_William_Turner_-_ABDAG007154.jpg?width=1280",
+    "commons": "The Burning of the Houses of Parliament - Joseph Mallord William Turner - ABDAG007154.jpg",
+    "alt": "لم تطلع الشمس فيه",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "ambition"
+  ]
+}

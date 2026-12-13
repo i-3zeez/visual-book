@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<!-- غلاف «banat-suad»: مولَّد بـ scripts/generate-title-covers.mjs -->
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c120a"/><stop offset=".55" stop-color="#24361c"/><stop offset="1" stop-color="#8a9a5a"/></linearGradient>
+  <radialGradient id="glow" cx="300" cy="290" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4e6c0" stop-opacity=".28"/><stop offset=".6" stop-color="#f4e6c0" stop-opacity=".06"/><stop offset="1" stop-color="#f4e6c0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fg" x1="60" y1="60" x2="540" y2="840" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e6b0"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#7a5e2c"/></linearGradient>
+  <linearGradient id="eg" x1="-180" y1="-200" x2="180" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbedb8"/><stop offset=".45" stop-color="#d8b46a"/><stop offset="1" stop-color="#8a6a32"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<rect width="600" height="900" fill="url(#glow)"/>
+
+<g transform="translate(300,290)" fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-130,150 L-110,20 C-60,0 60,0 110,20 L130,150 Z" fill="url(#eg)" stroke="none" opacity=".85"/>
+<path d="M-80,20 L-92,150" stroke="#0b0c14" stroke-width="2"/><path d="M-40,20 L-46,150" stroke="#0b0c14" stroke-width="2"/><path d="M0,20 L0,150" stroke="#0b0c14" stroke-width="2"/><path d="M40,20 L46,150" stroke="#0b0c14" stroke-width="2"/><path d="M80,20 L92,150" stroke="#0b0c14" stroke-width="2"/>
+<path d="M-110,20 C-60,40 60,40 110,20" stroke="#0b0c14" stroke-width="3"/>
+<path transform="translate(0,-120) rotate(0)" d="M0,-36 A36,36 0 1 0 0,36 A45,45 0 0 1 0,-36 Z" fill="url(#eg)" stroke="none"/><path d="M-110,-159 L-107.48,-152.52 L-101,-150 L-107.48,-147.48 L-110,-141 L-112.52,-147.48 L-119,-150 L-112.52,-152.52 Z" fill="url(#eg)" stroke="none" opacity="1"/><path d="M110,-147 L111.96,-141.96 L117,-140 L111.96,-138.04 L110,-133 L108.04,-138.04 L103,-140 L108.04,-141.96 Z" fill="url(#eg)" stroke="none" opacity="1"/>
+</g>
+<path d="M0,760 C150,730 450,740 600,765 L600,900 L0,900 Z" fill="#0b0c14" opacity=".5"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#fg)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#fg)" stroke-width=".8"/>
+<path d="M40,31 L49,40 L40,49 L31,40 Z" fill="url(#fg)"/><path d="M560,31 L569,40 L560,49 L551,40 Z" fill="url(#fg)"/><path d="M40,851 L49,860 L40,869 L31,860 Z" fill="url(#fg)"/><path d="M560,851 L569,860 L560,869 L551,860 Z" fill="url(#fg)"/>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "banat-suad",
+  "number": 2,
+  "chapter": "بانت سعاد (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "ولن يبلغها إلا عذافرة\nلها على الأين إرقال وتبغيل\n\nمن كل نضاخة الذفرى إذا عرقت\nعرضتها طامس الأعلام مجهول\n\nترمي الغيوب بعيني مفرد لهق\nإذا توقدت الحزان والميل\n\nضخم مقلدها فعم مقيدها\nفي خلقها عن بنات الفحل تفضيل\n\nغلباء وجناء علكوم مذكرة\nفي دفها سعة قدامها ميل\n\nوجلدها من أطوم ما يؤيسه\nطلح بضاحية المتنين مهزول\n\nحرف أخوها أبوها من مهجنة\nوعمها خالها قوداء شمليل\n\nيمشي القراد عليها ثم يزلقه\nمنها لبان وأقراب زهاليل\n\nعيرانة قذفت بالنحض عن عرض\nمرفقها عن بنات الزور مفتول\n\nكأنما فات عينيها ومذبحها\nمن خطمها ومن اللحيين برطيل",
+  "scene": {
+    "title": "ولن يبلغها إلا عذافرة",
+    "description": "ناقة تعبر الصحراء نحو المدينة المنوّرة.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Camel_Train_in_the_Desert'_by_Charles-Th%C3%A9odore_Fr%C3%A8re%2C_1855.jpg?width=1280",
+    "commons": "'Camel Train in the Desert' by Charles-Théodore Frère, 1855.jpg",
+    "alt": "ولن يبلغها إلا عذافرة",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope",
+    "pride",
+    "patience"
+  ]
+}

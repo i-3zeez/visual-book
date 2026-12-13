@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-ibn-zaydun",
+  "number": 4,
+  "chapter": "نونيّة ابن زيدون (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "لسنا نسميك إجلالا وتكرمة\nوقدرك المعتلي عن ذاك يغنينا\n\nإذا انفردت وما شوركت في صفة\nفحسبنا الوصف إيضاحا وتبيينا\n\nكأننا لم نبت والوصل ثالثنا\nوالسعد قد غض من أجفان واشينا\n\nسران في خاطر الظلماء يكتمنا\nحتى يكاد لسان الصبح يفشينا\n\nلا غرو في أن ذكرنا الحزن حين نهت\nعنه النهى وتركنا الصبر ناسينا\n\nإنا قرأنا الأسى يوم النوى سورا\nمكتوبة وأخذنا الصبر تلقينا\n\nأما هواك فلم نعدل بمنهله\nشربا وإن كان يروينا فيظمينا\n\nلم نجف أفق جمال أنت كوكبه\nسالين عنه ولم نهجره قالينا\n\nولا اختيارا تجنبناه عن كثب\nلكن عدتنا على كره عوادينا\n\nدومي على العهد ما دمنا محافظة\nفالحر من دان إنصافا كما دينا",
+  "scene": {
+    "title": "لسنا نسميك إجلالا وتكرمة",
+    "description": "قصر أندلسي وحديقة على نهر في ليلة مقمرة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hill_of_the_Alhambra%2C_Granada_MET_DP226882.jpg?width=1280",
+    "commons": "The Hill of the Alhambra, Granada MET DP226882.jpg",
+    "alt": "لسنا نسميك إجلالا وتكرمة",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "love",
+    "sorrow"
+  ]
+}

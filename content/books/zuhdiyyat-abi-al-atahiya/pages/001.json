@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 1,
+  "chapter": "لعمرك ما الدنيا بدار (١)",
+  "form": "verse",
+  "text": "لعمرك ما الدنيا بدار بقاء\nكفاك بدار الموت دار فناء\n\nفلا تعشق الدنيا أخي فإنما\nيرى عاشق الدنيا بجهد بلاء\n\nحلاوتها ممزوجة بمرارة\nوراحتها ممزوجة بعناء\n\nفلا تمش يوما في ثياب مخيلة\nفإنك من طين خلقت وماء\n\nلقل امرؤ تلقاه لله شاكرا\nوقل امرؤ يرضى له بقضاء\n\nولله نعماء علينا عظيمة\nولله إحسان وفضل عطاء\n\nوما الدهر يوما واحدا في اختلافه\nوما كل أيام الفتى بسواء\n\nوما هو إلا يوم بؤس وشدة\nويوم سرور مرة ورخاء\n\nوما كل ما لم أرج أحرم نفعه\nوما كل ما أرجوه أهل رجاء\n\nأيا عجبا للدهر لا بل لريبه\nيخرم ريب الدهر كل إخاء\n\nوشتت ريب الدهر كل جماعة\nوكدر ريب الدهر كل صفاء\n\nإذا ما خليلي حل في برزخ البلى\nفحسبي به نأيا وبعد لقاء",
+  "scene": {
+    "title": "لعمرك ما الدنيا بدار",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "cemetery",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Louis_Cl%C3%A9risseau_(1722-1820)_(after)_-_Ruins_at_Palmyra_-_14P_-_Paxton_House.jpg?width=1280",
+    "commons": "Charles Louis Clérisseau (1722-1820) (after) - Ruins at Palmyra - 14P - Paxton House.jpg",
+    "alt": "لعمرك ما الدنيا بدار",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

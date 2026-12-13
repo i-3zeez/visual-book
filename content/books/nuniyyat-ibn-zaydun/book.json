@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "slug": "nuniyyat-ibn-zaydun",
+  "title": "نونيّة ابن زيدون",
+  "subtitle": "أضحى التنائي بديلاً من تدانينا",
+  "author": "ابن زيدون",
+  "authorDates": "394–463هـ / 1003–1071م",
+  "language": "ar",
+  "era": "الأندلس، قرطبة وإشبيلية",
+  "year": 1050,
+  "category": "شعر",
+  "description": "أشهر قصائد الحنين في الشعر الأندلسي: كتبها ابن زيدون بعد فراق ولّادة بنت المستكفي، يبكي فيها أيام قرطبة الخالية: «أضحى التنائي بديلاً من تدانينا وناب عن طيب لقيانا تجافينا».",
+  "longDescription": [
+    "أبو الوليد أحمد ابن زيدون وزير وشاعر أندلسي من قرطبة، سُجن في عهد ابن جهور ثم فرّ، وصار وزيراً للمعتضد ابن عبّاد في إشبيلية، ولُقّب «بحتري المغرب».",
+    "النونيّة رسالة شوق ووفاء: يذكر فيها الفراق وشماتة الحسّاد، ويستعيد الأيام البيض في قرطبة، ويحمّل البرق والنسيم تحيّاته، ويختم بالعهد الباقي: «عليكِ منّا سلام الله ما بقيت صبابة بكِ نخفيها فتخفينا»."
+  ],
+  "cover": {
+    "src": "/books/nuniyyat-ibn-zaydun/cover.svg",
+    "alt": "غلاف نونيّة ابن زيدون",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e2e5a",
+  "tags": [
+    "شعر أندلسي",
+    "الحنين",
+    "نونيّات",
+    "قرطبة"
+  ],
+  "moods": [
+    "nostalgia",
+    "love",
+    "sorrow"
+  ],
+  "source": {
+    "name": "ديوان ابن زيدون، نسخة الشعر العربي (ShamAY) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnZaydun/0463IbnZaydun.Diwan/0463IbnZaydun.Diwan.ShamAY0037870-ara1",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 463هـ.",
+    "fidelityNote": "النص كما في المصدر (50 بيتاً). حذفنا خمسة أبيات مراعاةً لجمهور المنصّة: «ربيب ملكٍ كأنّ الله أنشأه مسكاً…» (مبالغة في صفة الخلق)، و«يا جنّة الخلد أُبدلنا بسدرتها…» و«في موقف الحشر نلقاكم وتلقونا» (ألفاظ الآخرة في الغزل)، وبيتي الشراب والغناء «نأسى عليك إذا حُثّت مشعشعة…» و«لا أكؤس الراح…»؛ فبقي 45 بيتاً. وأصلحنا أخطاء الرقن: «لأرواحن ا… رياحين ا» ← «لأرواحنا… رياحينا»، و«أن طالما» ← «إنّ طالما»، وأكملنا أول البيت الأخير الساقط من النسخة «ك منّا» ← «عليكِ منّا» كما في الرواية المشهورة. وحذفنا علامات الترقيم التي أضافها الناشر الرقمي. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات أندلسية: قصور وحدائق وأقواس ونهر الوادي الكبير وليل مقمر، أزرق ليلي وفضّي. بلا أشخاص بارزين.",
+    "promptPrefix": "Andalusian palace gardens, Cordoba, arches and fountains, moonlit river, night blue and silver, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1071,
+    "authorDeathNote": "463هـ / 1071م، إشبيلية",
+    "firstPublicationYear": 1050,
+    "firstPublicationNote": "قيلت نحو منتصف القرن الخامس الهجري، وجُمع الديوان بعده",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن الخامس الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان ابن زيدون في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnZaydun/0463IbnZaydun.Diwan/0463IbnZaydun.Diwan.ShamAY0037870-ara1",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. حُذفت خمسة أبيات (مبالغة، ألفاظ الآخرة في الغزل، الشراب) وسُجّلت في ملاحظة الأمانة."
+      }
+    ]
+  }
+}

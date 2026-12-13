@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ritha-al-andalus",
+  "number": 2,
+  "chapter": "رثاء الأندلس (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "دار الزمان على دارا وقاتله\nوأم كسرى فما آواه إيوان\n\nكأنما الصعب لم يسهل له سبب\nيوما ولا ملك الدنيا سليمان\n\nفجائع الدهر أنواع منوعة\nوللزمان مسرات وأحزان\n\nوللحوادث سلوان يسهلها\nوما لما حل بالإسلام سلوان\n\nدهى الجزيرة أمر لا عزاء له\nهوى له أحد وانهد ثهلان\n\nأصابها العين في الإسلام فامتحنت\nحتى خلت منه أقطار وبلدان\n\nفاسأل بلنسية ما شأن مرسية\nوأين شاطبة أم أين جيان\n\nوأين قرطبة دار العلوم فكم\nمن عالم قد سما فيها له شان\n\nوأين حمص وما تحويه من نزه\nونهرها العذب فياض وملآن\n\nقواعد كن أركان البلاد فما\nعسى البقاء إذا لم تبق أركان",
+  "scene": {
+    "title": "دار الزمان على دارا",
+    "description": "أطلال مدينة أندلسية وأقواس مهدّمة عند الغروب.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hill_of_the_Alhambra%2C_Granada_MET_DP226882.jpg?width=1280",
+    "commons": "The Hill of the Alhambra, Granada MET DP226882.jpg",
+    "alt": "دار الزمان على دارا",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "nostalgia",
+    "loss"
+  ]
+}

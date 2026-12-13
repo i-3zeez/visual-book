@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamiyyat-al-ajam",
+  "title": "لاميّة العجم",
+  "subtitle": "شكوى الزمان وعزّة النفس",
+  "author": "الطغرائي",
+  "authorDates": "453–513هـ / 1061–1119م",
+  "language": "ar",
+  "era": "العصر السلجوقي، بغداد",
+  "year": 1111,
+  "category": "شعر",
+  "description": "قصيدة مؤيّد الدين الطغرائي التي نظمها في بغداد سنة 505هـ يشكو فيها غربته وتقدّم من دونه، وسُمّيت «لاميّة العجم» معارضةً للاميّة العرب، ومنها «أعلّل النفس بالآمال أرقبها ما أضيق العيش لولا فسحة الأمل».",
+  "longDescription": [
+    "الطغرائي هو أبو إسماعيل الحسين ابن علي، من أصبهان، كاتب الطُّغراء (توقيع السلطان) للسلاجقة ثم وزير، قُتل نحو سنة 513هـ في فتنة بين السلطانين محمود ومسعود. وكان عالماً بالكيمياء القديمة إلى جانب الشعر والكتابة.",
+    "يبدأ القصيدة بالفخر «أصالة الرأي صانتني عن الخطل»، ثم يصف رحلة ليلية ورفيقاً شجاعاً، ثم يشكو الحظّ والزمان ويختم بوصايا في القناعة والحذر من الناس. وقد شرحها الصفدي في أربعة مجلّدات سمّاها «الغيث المسجم»."
+  ],
+  "cover": {
+    "src": "/books/lamiyyat-al-ajam/cover.svg",
+    "alt": "غلاف لاميّة العجم",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a1a",
+  "tags": [
+    "شعر سلجوقي",
+    "لاميّات",
+    "شكوى",
+    "حكمة"
+  ],
+  "moods": [
+    "pride",
+    "exile",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«وفيات الأعيان» لابن خلّكان (ترجمة الطغرائي) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0700AH/blob/master/data/0681IbnKhallikan/0681IbnKhallikan.WafayatAcyan/0681IbnKhallikan.WafayatAcyan.Shamela0001000-ara1.mARkdown",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 513هـ، وابن خلّكان 681هـ.",
+    "fidelityNote": "النص كما أورده ابن خلّكان كاملاً في ترجمة الطغرائي (58 بيتاً)، وقابلناه بما في «الكشكول» و«الوافي بالوفيات». حذفنا بيتاً واحداً في الغزل الحسّي («يُشفى لديغ العوالي في بيوتهم بنهلة من غدير الخمر والعسل») مراعاةً لجمهور المنصّة، فبقي 57 بيتاً. وصوّبنا أخطاء رقن ظاهرة: «ولح» ← «ولجّ»، «اكوار» ← «الأكوار»، «من بين ثعل» ← «من بني ثعل»، «حافلة» ← «جافلة»، «القول العمل» ← «القول والعمل»، «أصمت» ← «اصمت». ولم ندخل بيتي «فإنما رجل الدنيا وواحدها» و«اقنع تجلّ» لأنهما ليسا في رواية ابن خلّكان. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات بأسلوب المستشرقين: بغداد القديمة على دجلة، وقوافل ليلية، وجبال وصحارى، نحاسي وأزرق ليلي.",
+    "promptPrefix": "orientalist painting, old Baghdad on the Tigris, night caravan, desert mountains, copper and night blue, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1119,
+    "authorDeathNote": "قُتل نحو 513هـ / 1119م، قرب همذان",
+    "firstPublicationYear": 1111,
+    "firstPublicationNote": "نظمها في بغداد سنة 505هـ / 1111م",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "ابن خلّكان (أورد القصيدة في «وفيات الأعيان»، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 681هـ / 1282م.",
+        "deathYear": 1282
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن السادس الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "وفيات الأعيان لابن خلّكان في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0700AH/blob/master/data/0681IbnKhallikan/0681IbnKhallikan.WafayatAcyan/0681IbnKhallikan.WafayatAcyan.Shamela0001000-ara1.mARkdown",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. حُذف بيت واحد في الغزل الحسّي وسُجّل في ملاحظة الأمانة."
+      }
+    ]
+  }
+}

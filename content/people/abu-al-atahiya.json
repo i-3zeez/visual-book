@@ -33,7 +33,11 @@
     }
   },
   "summary": "شاعر الزهد والحكمة بلغة قريبة من الناس، قال الشعر بسهولة حتى قال: «لَوْ شِئْتُ أَنْ أَجْعَلَ كَلَامِي كُلَّهُ شِعْراً لَفَعَلْتُ».",
-  "portrait": {"commons": "Abū al-ʻAtāhiyya, Sayr mulhimah min al-Sharq wa-al-Gharb.png", "alt": "رسم تخيّلي لأبي العتاهية", "imagined": true},
+  "portrait": {
+    "commons": "Abū al-ʻAtāhiyya, Sayr mulhimah min al-Sharq wa-al-Gharb.png",
+    "alt": "رسم تخيّلي لأبي العتاهية",
+    "imagined": true
+  },
   "bio": {
     "early": [
       "وُلد في عين التمر قرب الكوفة لأسرة فقيرة، وعمل في صباه بائعاً للجرار الفخّارية في الكوفة."
@@ -59,6 +63,14 @@
     {
       "title": "الأرجوزة ذات الأمثال",
       "kind": "منظومة حكم"
+    },
+    {
+      "title": "من زهديّات أبي العتاهية",
+      "kind": "مختارات",
+      "ref": {
+        "type": "book",
+        "slug": "zuhdiyyat-abi-al-atahiya"
+      }
     }
   ],
   "journeys": [

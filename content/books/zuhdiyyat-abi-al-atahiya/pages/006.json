@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 6,
+  "chapter": "إذا ما خلوت الدهر",
+  "form": "verse",
+  "text": "إذا ما خلوت الدهر يوما فلا تقل\nخلوت ولكن قل علي رقيب\n\nولا تحسبن الله يغفل ما مضى\nولا أن ما يخفى عليه يغيب\n\nلهونا لعمر الله حتى تتابعت\nذنوب على آثارهن ذنوب\n\nفيا ليت أن الله يغفر ما مضى\nويأذن في توباتنا فنتوب\n\nإذا ما مضى القرن الذي كنت فيهم\nوخلفت في قرن فأنت غريب\n\nوإن امرأ قد سار خمسين حجة\nإلى منهل من ورده لقريب\n\nنسيبك من ناجاك بالود قلبه\nوليس لمن تحت التراب نسيب\n\nفأحسن جزاء ما اجتهدت فإنما\nبقرضك تجزى والقروض ضروب",
+  "scene": {
+    "title": "إذا ما خلوت الدهر",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Robert_-_Aqueduct_in_Ruins.jpg?width=1280",
+    "commons": "Hubert Robert - Aqueduct in Ruins.jpg",
+    "alt": "إذا ما خلوت الدهر",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

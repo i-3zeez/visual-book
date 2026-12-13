@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "zuhdiyyat-abi-al-atahiya",
+  "title": "من زهديّات أبي العتاهية",
+  "subtitle": "تسع قصائد في الموت والدنيا",
+  "author": "أبو العتاهية",
+  "authorDates": "130–211هـ / 748–826م",
+  "language": "ar",
+  "era": "العصر العباسي الأول، بغداد",
+  "year": 800,
+  "category": "شعر",
+  "description": "مختارات من شعر الزهد لأبي العتاهية، إمام هذا الفنّ في العربية: «لِدوا للموت وابنوا للخراب»، و«إذا ما خلوت الدهر يوماً فلا تقل خلوت ولكن قل عليّ رقيب».",
+  "longDescription": [
+    "أبو العتاهية إسماعيل ابن القاسم شاعر عباسي من الكوفة، عاش في بغداد زمن المهدي والرشيد، ثم انقطع إلى الزهد فصار شعره فيه سهلاً قريباً يحفظه العامّة والخاصّة.",
+    "تضمّ هذه المختارات تسع قصائد كاملة من ديوانه: في فناء الدنيا، ومراقبة الله في الخلوة، وزيارة القبور، وذهاب الملوك والقرون، والشيب والتوبة. وبين القصيدة والأخرى صفحة جديدة."
+  ],
+  "cover": {
+    "src": "/books/zuhdiyyat-abi-al-atahiya/cover.svg",
+    "alt": "غلاف من زهديّات أبي العتاهية",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3a30",
+  "tags": [
+    "شعر عباسي",
+    "الزهد",
+    "الموعظة",
+    "مختارات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ],
+  "source": {
+    "name": "ديوان أبي العتاهية، نسخة الشعر العربي (ShamAY) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 211هـ.",
+    "fidelityNote": "اخترنا تسع قصائد كاملة من الديوان (99 بيتاً). حذفنا بيتاً واحداً فاسد الرواية في النسخة الرقمية («ولو علوا في عيشة…» في قصيدة «أين القرون»). وصوّبنا أخطاء رقن ظاهرة: «أهل هاء» ← «أهل بهاء»، «أمرءا» ← «امرأً»، «ألا نبا بي» ← «إلا نبا بي»، «وارجلهم» ← «وأرجلهم»، «نقلدت» ← «تقلّدت»، «أحلد» ← «أخلد»، «حلة الموت» ← «حيلة الموت»، «كانوا اللوك» ← «كانوا الملوك». وحذفنا علامات الترقيم التي أضافها الناشر الرقمي. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات تأمّلية: أطلال وقبور قديمة وصحارى وغروب ومدن خالية، رمادي وذهبي باهت. بلا أشخاص.",
+    "promptPrefix": "contemplative painting, ancient ruins, old graves in the desert, sunset, empty ancient city, grey and pale gold, no people, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 826,
+    "authorDeathNote": "211هـ / 826م، بغداد",
+    "firstPublicationYear": 800,
+    "firstPublicationNote": "الديوان مجموع بعد وفاته",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن الثاني الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان أبي العتاهية في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0211AbuCatahiya/0211AbuCatahiya.Diwan/0211AbuCatahiya.Diwan.ShamAY0037815-ara1",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. حُذف بيت واحد فاسد الرواية."
+      }
+    ]
+  }
+}

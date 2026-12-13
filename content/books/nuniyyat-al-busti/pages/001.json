@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-busti",
+  "number": 1,
+  "chapter": "نونيّة البستي (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "زيادة المرء في دنياه نقصان\nوربحه غير محض الخير خسران\n\nوكل وجدان حظ لا ثبات له\nفإن معناه في التحقيق فقدان\n\nيا عامرا لخراب الدار مجتهدا\nبالله هل لخراب العمر عمران\n\nويا حريصا على الأموال تجمعها\nأنسيت أن سرور المال أحزان\n\nزع الفؤاد عن الدنيا وزينتها\nفصفوها كدر والوصل هجران\n\nوأرع سمعك أمثالا أفصلها\nكما يفصل ياقوت ومرجان\n\nأحسن إلى الناس تستعبد قلوبهم\nفطالما استعبد الإنسان إحسان\n\nيا خادم الجسم كم تشقى بخدمته\nأتطلب الربح فيما فيه خسران\n\nأقبل على النفس واستكمل فضائلها\nفأنت بالنفس لا بالجسم إنسان\n\nوإن أساء مسيء فليكن لك في\nعروض زلته صفح وغفران",
+  "scene": {
+    "title": "زيادة المرء في دنياه",
+    "description": "مجلس علم قديم وكتب ومصباح.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/DiezAlbumsLandscape.jpg?width=1280",
+    "commons": "DiezAlbumsLandscape.jpg",
+    "alt": "زيادة المرء في دنياه",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

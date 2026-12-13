@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 5,
+  "chapter": "أذل الحرص والطمع الرقابا (٣)",
+  "form": "verse",
+  "text": "إلى كم طول صبوتنا بدار\nرأيت لها اغتصابا واستلابا\n\nألا ما للكهول وللتصابي\nإذا ما اغتر مكتهل تصابى\n\nفزعت إلى خضاب الشيب مني\nوإن نصوله فضح الخضابا\n\nمضى عني الشباب بغير رد\nفعند الله احتسب الشبابا\n\nوما من غاية إلا المنايا\nلمن خلقت شبيبته وشابا",
+  "scene": {
+    "title": "إلى كم طول صبوتنا",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Autumn_Landscape'_by_Jasper_F._Cropsey%2C_Dayton_Art_Institute.JPG?width=1280",
+    "commons": "'Autumn Landscape' by Jasper F. Cropsey, Dayton Art Institute.JPG",
+    "alt": "إلى كم طول صبوتنا",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

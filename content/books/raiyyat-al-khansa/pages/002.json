@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-khansa",
+  "number": 2,
+  "chapter": "رائيّة الخنساء (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "وما عجول على بو تطيف به\nلها حنينان إعلان وإسرار\n\nترتع ما رتعت حتى إذا ادكرت\nفإنما هي إقبال وإدبار\n\nلا تسمن الدهر في أرض وإن رتعت\nفإنما هي تحنان وتسجار\n\nيوما بأوجد مني يوم فارقني\nصخر وللدهر إحلاء وإمرار\n\nوإن صخرا لوالينا وسيدنا\nوإن صخرا إذا نشتو لنحار\n\nوإن صخرا لمقدام إذا ركبوا\nوإن صخرا إذا جاعوا لعقار\n\nوإن صخرا لتأتم الهداة به\nكأنه علم في رأسه نار\n\nجلد جميل المحيا كامل ورع\nوللحروب غداة الروع مسعار\n\nحمال ألوية هباط أودية\nشهاد أندية للجيش جرار\n\nفقلت لما رأيت الدهر ليس له\nمعاتب وحده يسدي ونيار",
+  "scene": {
+    "title": "وما عجول على بو",
+    "description": "جبل في الصحراء عند الغروب ونار على قمّته.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Camels_at_a_watering_trough_(1857)%2C_by_Jean-L%C3%A9on_G%C3%A9r%C3%B4me.jpg?width=1280",
+    "commons": "Camels at a watering trough (1857), by Jean-Léon Gérôme.jpg",
+    "alt": "وما عجول على بو",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "pride"
+  ]
+}

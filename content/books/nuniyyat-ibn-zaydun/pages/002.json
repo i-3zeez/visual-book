@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-ibn-zaydun",
+  "number": 2,
+  "chapter": "نونيّة ابن زيدون (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "بنتم وبنا فما ابتلت جوانحنا\nشوقا إليكم ولا جفت مآقينا\n\nنكاد حين تناجيكم ضمائرنا\nيقضي علينا الأسى لولا تأسينا\n\nحالت لفقدكم أيامنا فغدت\nسودا وكانت بكم بيضا ليالينا\n\nإذ جانب العيش طلق من تألفنا\nومربع اللهو صاف من تصافينا\n\nوإذ هصرنا فنون الوصل دانية\nقطافها فجنينا منه ما شينا\n\nليسق عهدكم عهد السرور فما\nكنتم لأرواحنا إلا رياحينا\n\nلا تحسبوا نأيكم عنا يغيرنا\nإن طالما غير النأي المحبينا\n\nوالله ما طلبت أهواؤنا بدلا\nمنكم ولا انصرفت عنكم أمانينا\n\nيا ساري البرق غاد القصر واسق به\nمن كان صرف الهوى والود يسقينا\n\nواسأل هنالك هل عنى تذكرنا\nإلفا تذكره أمسى يعنينا؟",
+  "scene": {
+    "title": "بنتم وبنا فما ابتلت",
+    "description": "قصر أندلسي وحديقة على نهر في ليلة مقمرة.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sargent_-_Alhambra%2C_Patio_de_los_Leones_(Court_of_the_Lions)%2C_1879%2C_nr._748.jpg?width=1280",
+    "commons": "Sargent - Alhambra, Patio de los Leones (Court of the Lions), 1879, nr. 748.jpg",
+    "alt": "بنتم وبنا فما ابتلت",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "love",
+    "sorrow"
+  ]
+}

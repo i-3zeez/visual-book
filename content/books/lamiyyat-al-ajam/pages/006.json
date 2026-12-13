@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-ajam",
+  "number": 6,
+  "chapter": "لاميّة العجم (الأبيات ٥١–٥٧)",
+  "form": "verse",
+  "text": "إن كان ينجع شيء في ثباتهم\nعلى العهود فسبق السيف للعذل\n\nيا واردا سؤر عيش كله كدر\nأنفقت صفوك في أيامك الأول\n\nفيم اقتحامك لج البحر تركبه\nوأنت يكفيك منه مصة الوشل\n\nملك القناعة لا يخشى عليه ولا\nيحتاج فيه إلى الأنصار والحول\n\nترجو البقاء بدار لا ثبات لها\nفهل سمعت بظل غير منتقل\n\nويا خبيرا على الأسرار مطلعا\nاصمت ففي الصمت منجاة من الزلل\n\nقد رشحوك لأمر لو فطنت له\nفاربأ بنفسك أن ترعى مع الهمل",
+  "scene": {
+    "title": "إن كان ينجع شيء",
+    "description": "مسافر على ناقته في ليل الصحراء وبغداد خلفه.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Andries_van_Eertvelt_-_Stormy_Sea_(Hermitage).jpg?width=1280",
+    "commons": "Andries van Eertvelt - Stormy Sea (Hermitage).jpg",
+    "alt": "إن كان ينجع شيء",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "exile",
+    "wisdom"
+  ]
+}

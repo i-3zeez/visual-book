@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-al-hajiri",
+  "title": "من شعر الحاجري",
+  "subtitle": "من «بلبل الغرام»",
+  "author": "حسام الدين الحاجري",
+  "authorDates": "582–632هـ / 1186–1235م",
+  "language": "ar",
+  "era": "العصر الأيوبي، إربل",
+  "year": 1230,
+  "category": "شعر",
+  "description": "مختارات قليلة من شعر الحاجري صاحب ديوان «بلبل الغرام»، كما رواها صديقه ابن خلّكان: حنينه في سجن قلعة إربل، ودوبيت «حيّا وسقى الحمى سحاب هامي».",
+  "longDescription": [
+    "حسام الدين عيسى ابن سنجر الإربلي جندي وشاعر من إربل، اشتهر بالحاجري لكثرة ذكره «حاجر» (موضع بالحجاز) في شعره، وجُمع شعره في ديوان سُمّي «بلبل الغرام الكاشف عن لثام الانسجام»، وفيه الشعر والدوبيت والمواليا. سُجن في قلعة إربل ثم أُطلق، وقُتل غيلةً سنة 632هـ.",
+    "لم نجد ديوانه كاملاً في نسخة رقمية موثوقة مفتوحة، فجمعنا هنا ما رواه عنه ابن خلّكان سماعاً في «وفيات الأعيان»، وهو صديقه ومعاصره."
+  ],
+  "cover": {
+    "src": "/books/min-shir-al-hajiri/cover.svg",
+    "alt": "غلاف من شعر الحاجري",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e2440",
+  "tags": [
+    "شعر أيوبي",
+    "الحنين",
+    "دوبيت",
+    "السجن"
+  ],
+  "moods": [
+    "nostalgia",
+    "exile",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«وفيات الأعيان» لابن خلّكان (ترجمة الحاجري) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0700AH/blob/master/data/0681IbnKhallikan/0681IbnKhallikan.WafayatAcyan/0681IbnKhallikan.WafayatAcyan.Shamela0001000-ara1.mARkdown",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 632هـ.",
+    "fidelityNote": "مختارات لا الديوان: ديوان «بلبل الغرام» غير متاح لنا في نسخة رقمية موثوقة. الأبيات كما رواها ابن خلّكان في ترجمة الحاجري: قطعتا السجن في قلعة إربل، ودوبيتان. وتركنا ما في الترجمة من غزل بالمذكّر، وقطعة فيها تلاعب بألفاظ القرآن («استوى على العرش»)، وأبيات رسالته الأخيرة لفساد نصّها في المصدر. وصوّبنا «أسير كم» ← «أسيركم». بين المقطّعات علامة ٭ ٭ ٭. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 2,
+  "pages": [
+    "001",
+    "002"
+  ],
+  "artDirection": {
+    "style": "لوحات ليلية: قلعة على تلّ وبرق ومطر ونسيم الصحراء، أزرق داكن وذهبي. بلا أشخاص.",
+    "promptPrefix": "night painting, citadel on a hill, lightning and rain, desert breeze, dark blue and gold, no people, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1235,
+    "authorDeathNote": "قُتل 632هـ / 1235م، إربل",
+    "firstPublicationYear": 1230,
+    "firstPublicationNote": "جُمع شعره في ديوان «بلبل الغرام» في حياته أو بعدها بقليل",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "ابن خلّكان (أُخذت من كتابه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 681هـ / 1282م.",
+        "deathYear": 1282
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن السابع الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "وفيات الأعيان لابن خلّكان في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0700AH/blob/master/data/0681IbnKhallikan/0681IbnKhallikan.WafayatAcyan/0681IbnKhallikan.WafayatAcyan.Shamela0001000-ara1.mARkdown",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. مختارات قليلة لأنّ الديوان غير متاح؛ تُرك الغزل بالمذكّر وقطعة فيها تلاعب بألفاظ القرآن."
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "slug": "raiyyat-al-khansa",
+  "title": "رائيّة الخنساء",
+  "subtitle": "في رثاء صخر",
+  "author": "الخنساء",
+  "authorDates": "ت. نحو 24هـ / 645م",
+  "language": "ar",
+  "era": "العصر الجاهلي وصدر الإسلام، نجد",
+  "year": 615,
+  "category": "شعر",
+  "description": "أشهر قصائد الرثاء في العربية: تبكي فيها الخنساء أخاها صخراً، ومنها البيت السائر «وإنّ صخراً لتأتمّ الهداة به كأنّه علمٌ في رأسه نار».",
+  "longDescription": [
+    "الخنساء تماضر بنت عمرو السُّلَمية شاعرة مخضرمة من نجد، قُتل أخواها معاوية وصخر في الجاهلية فرثتهما بقصائد صارت مثلاً في الرثاء. وأسلمت ووفدت على النبي ﷺ، واستُشهد أبناؤها الأربعة في القادسية.",
+    "في هذه الرائيّة تسأل عينها عن دمعها، ثم تعدّد مناقب صخر: كرمه في الجدب، وشجاعته في الحرب، وحمايته للجار، وتشبّه حنينها بحنين الناقة الفاقدة."
+  ],
+  "cover": {
+    "src": "/books/raiyyat-al-khansa/cover.svg",
+    "alt": "غلاف رائيّة الخنساء",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2020",
+  "tags": [
+    "رثاء",
+    "شعر مخضرم",
+    "رائيّات",
+    "شاعرات"
+  ],
+  "moods": [
+    "sorrow",
+    "loss",
+    "pride"
+  ],
+  "source": {
+    "name": "ديوان الخنساء، نسخة الشعر العربي (ShamAY) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفيت الشاعرة نحو 24هـ.",
+    "fidelityNote": "النص كما في المصدر (35 بيتاً) بلا حذف. والنسخة الرقمية مكتوبة بلا همزات في أكثر ألفاتها، فأثبتنا الهمزات («أم»، «إذ»، «إنّ»، «أبو عمرو»، «أستار»، «إقبال وإدبار»، «إحلاء وإمرار»…) وصوّبنا «اذخلت» ← «إذ خلت». وأبقينا ترتيب الأبيات كما في النسخة وإن خالف بعض الروايات. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: جبال نجد وغروب وخيام ونوق، أحمر داكن وذهبي. بلا أشخاص.",
+    "promptPrefix": "orientalist painting, Najd desert mountains at dusk, tents and camels, dark red and gold, no people, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 645,
+    "authorDeathNote": "نحو 24هـ / 645م",
+    "firstPublicationYear": 615,
+    "firstPublicationNote": "شعر متناقَل رواية، دُوّن في كتب الأدب منذ القرن الثاني الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر جاهلي مخضرم: ملك عام بكل المعايير.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان الخنساء في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0024TumadirBinCamrKhansa/0024TumadirBinCamrKhansa.Diwan/0024TumadirBinCamrKhansa.Diwan.ShamAY0037828-ara1",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. لا حذف. لا صور أشخاص: الخنساء صحابيّة."
+      }
+    ]
+  }
+}

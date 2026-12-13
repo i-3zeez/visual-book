@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 13,
+  "chapter": "أين القرون بنو القرون",
+  "form": "verse",
+  "text": "أين القرون بنو القرون\nوذوو المدائن والحصون\n\nوذوو التجبر في المجا\nلس والتكبر في العيون\n\nكانوا الملوك فأيهم\nلم يفنه ريب المنون\n\nأو أيهم لم يلف في\nدار البلى علق الرهون\n\nصاروا حديثا بعدهم\nإن الحديث لذو شجون\n\nوالدهر دائبة عجا\nئب صرفه جم الفنون",
+  "scene": {
+    "title": "أين القرون بنو القرون",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hubert_Robert_-_Roman_Ruins.JPG?width=1280",
+    "commons": "Hubert Robert - Roman Ruins.JPG",
+    "alt": "أين القرون بنو القرون",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

@@ -166,6 +166,27 @@ function title() {
   if (en !== t) document.title = en;
 }
 
+/** القواميس الطويلة (السِيَر والعلوم واللوحات…) مقسّمة بالقسم: لا تُحمَّل إلا في صفحاته */
+const SECTIONS: Record<string, string> = {
+  people: "people", schools: "people", museum: "people", network: "people", atlas: "people", map: "people",
+  sciences: "sciences", science: "sciences", art: "art", books: "books", shelves: "books",
+  magazine: "magazine", "on-this-day": "onthisday", music: "people",
+};
+const sectionOf = (p: string) => SECTIONS[p.split("/")[1] ?? ""] ?? null;
+const sections = new Map<string, Promise<void>>();
+function loadSection(sec: string | null): Promise<void> {
+  if (!sec) return Promise.resolve();
+  let pr = sections.get(sec);
+  if (!pr) {
+    pr = fetch(`/i18n/en-${sec}.json`)
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d: Record<string, string>) => { for (const [k, v] of Object.entries(d)) dict?.set(k, v); })
+      .catch(() => undefined);
+    sections.set(sec, pr);
+  }
+  return pr;
+}
+
 async function load(): Promise<boolean> {
   if (dict) return true;
   try {
@@ -185,7 +206,8 @@ export function Translator() {
     if (html.dataset.lang !== "en") return;
     let obs: MutationObserver | null = null;
     let cancelled = false;
-    load().then((ok) => {
+    load().then(async (ok) => {
+      if (ok) await loadSection(sectionOf(location.pathname));
       if (cancelled) return;
       if (ok) {
         walk(document.body);
@@ -194,6 +216,17 @@ export function Translator() {
         let raf = 0;
         const flush = () => {
           raf = 0;
+          // تنقّل داخل الموقع إلى قسم لم يُحمَّل قاموسه بعد: حمّله ثم أعد الترجمة
+          const sec = sectionOf(location.pathname);
+          if (sec && !sections.has(sec)) {
+            loadSection(sec).then(() => {
+              if (cancelled) return;
+              obs?.disconnect();
+              walk(document.body);
+              obs?.observe(document.body, OPTS);
+              obs?.observe(document.head, { childList: true, subtree: true, characterData: true });
+            });
+          }
           obs?.disconnect();
           queue.forEach((n) => { if (n.isConnected) walk(n); });
           queue.clear();

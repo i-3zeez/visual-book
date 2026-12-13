@@ -3,16 +3,17 @@
 import { IntentLink as Link } from "./IntentLink";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { NESTED_SHELVES, SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
+import { LIBRARY_SHELVES, SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
 import { authEnabled, useMe } from "@/lib/auth";
 
 const shelves = SHELVES as readonly ShelfDef[];
-const getShelfSubs = (id: string) => shelves.find((s) => s.id === id)?.subs ?? [];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
-/** رفوف تُعرض داخل قوائم مجمّعة: الشعر والخواطر داخل «المكتبة» (طلب المالك 13 ديسمبر، وأُزيل «الأدب»)، واللوحات داخل «الفنون» */
-const GROUPED = new Set([...NESTED_SHELVES, "art"]);
+/** رفوف تُعرض داخل قوائم مجمّعة: الكتب والشعر والخواطر داخل «المكتبة» (طلب المالك 13 ديسمبر، وأُزيل «الأدب»)، واللوحات داخل «الفنون» */
+const GROUPED = new Set<string>([...LIBRARY_SHELVES, "art"]);
+/** رفوف «المكتبة» بالترتيب: الكتب (وأقسامها تنفتح داخلها)، الشعر، الخواطر */
+const library = LIBRARY_SHELVES.map((id) => shelves.find((s) => s.id === id)!);
 
 /** يغلق القائمة عند الضغط خارجها أو بزرّ Esc */
 function useDismiss(open: boolean, close: () => void, ref: React.RefObject<HTMLElement | null>) {
@@ -90,9 +91,46 @@ export function SiteNav() {
   }, [sheet]);
 
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
-  const shelfActive = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
-  /** الرفّ نشط في القائمة إن كنّا فيه أو في رفّ مضمَّن داخله («المكتبة» تنشط في الشعر والخواطر) */
-  const active = (id: string) => shelfActive(id) || (getShelfSubs(id).some((x) => x.source === "shelf" && shelfActive(x.id)));
+  const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
+  const libraryActive = LIBRARY_SHELVES.some(active);
+  // «الكتب» داخل «المكتبة»: أقسامها تنفتح تحتها بالضغط (مفتوحة سلفاً إن كنّا في أحد أقسامها)
+  const [booksOpen, setBooksOpen] = useState(false);
+  useEffect(() => { setBooksOpen(pathname.startsWith("/shelves/books/")); }, [pathname]);
+
+  /** قائمة «المكتبة»: الكتب (زرّ تنفتح منه أقسامها) ثم الشعر والخواطر */
+  const libraryItems = (mobile: boolean) => library.map((s) =>
+    s.subs && s.id === "books" ? (
+      <div key={s.id} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={booksOpen || undefined}>
+        <button type="button" className="nav-nest-toggle" aria-expanded={booksOpen} onClick={() => setBooksOpen((v) => !v)}>
+          <span className="nav-nest-text">
+            <span className="nav-menu-name">{s.short}</span>
+            <span className={mobile ? "nav-sheet-desc" : "nav-menu-desc"}>{s.description.split(":")[0]}</span>
+          </span>
+          <ChevronDownIcon className="nav-chev" />
+        </button>
+        <div className="nav-nest-subs" inert={!booksOpen}>
+          <div>
+            <Link href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>كل الكتب</Link>
+            {s.subs.map((sub) => (
+              <Link key={sub.id} href={subHref(s.id, sub.id)} onClick={closeAll} aria-current={pathname === subHref(s.id, sub.id) ? "page" : undefined}>
+                {sub.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    ) : mobile ? (
+      <Link key={s.id} href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>
+        {s.short}
+        <span className="nav-sheet-desc">{s.description}</span>
+      </Link>
+    ) : (
+      <Link key={s.id} href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>
+        <span className="nav-menu-name">{s.short}</span>
+        <span className="nav-menu-desc">{s.description}</span>
+      </Link>
+    ),
+  );
 
   /** «الفن»: ينسدل منه الموسيقى واللوحات الفنية فقط، وفرعا اللوحات داخل صفحتها */
   const artLinks: ExploreLink[] = [
@@ -154,6 +192,14 @@ export function SiteNav() {
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef} data-i18n-scope="nav">
         {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
+        <div className="nav-group" data-open={open === "library" || undefined}>
+          <button type="button" className="nav-trigger" aria-expanded={open === "library"} aria-controls={`${uid}-library`}
+            data-active={libraryActive || undefined} onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
+            المكتبة
+            <ChevronDownIcon className="nav-chev" />
+          </button>
+          <div className="nav-menu" id={`${uid}-library`} inert={open !== "library"}>{libraryItems(false)}</div>
+        </div>
         {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
           s.subs ? (
             <div key={s.id} className="nav-group" data-open={open === s.id || undefined}>
@@ -209,6 +255,14 @@ export function SiteNav() {
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
             {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
+            <div className="nav-sheet-group" data-open={open === "library" || undefined}>
+              <button type="button" className="nav-sheet-item" aria-expanded={open === "library"}
+                onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
+                المكتبة
+                <ChevronDownIcon className="nav-chev" />
+              </button>
+              <div className="nav-sheet-subs" inert={open !== "library"}><div>{libraryItems(true)}</div></div>
+            </div>
             {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
               s.subs ? (
                 <div key={s.id} className="nav-sheet-group" data-open={open === s.id || undefined}>

@@ -33,7 +33,9 @@ export function TitlePicker({ id, plain, onChange }: { id?: string | null; plain
   return (
     <div className="tp" role="radiogroup" aria-label="شارَتك">
       {TITLES.map((t) => (
-        <div key={t.id} className="tp-row" data-on={cur === t.id || undefined}>
+        // الضغط في أيّ مكان من المستطيل (عدا المربّعين) يختار الشارة كالضغط على اسمها
+        <div key={t.id} className="tp-row" data-on={cur === t.id || undefined}
+          onClick={(e) => { if (!(e.target as Element).closest(".tp-sw, .tp-label-btn")) onChange(t.id, false); }}>
           <button type="button" className="tp-label-btn" aria-label={`اختر شارة ${t.label}`} onClick={() => onChange(t.id, false)}>
             <MemberTitle id={t.id} plain={cur === t.id && !!plain} className="tp-label" />
           </button>

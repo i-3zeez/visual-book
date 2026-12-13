@@ -753,6 +753,21 @@ html[data-restoring] body > :not(.site-header, .reader-bar, .player, .nav-progre
 .nav-menu-desc { font-size: 0.82rem; color: var(--muted); white-space: nowrap; }
 .nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
 .nav-menu a[aria-current="page"] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+/* «المكتبة»: «الكتب» زرّ تنفتح تحته أقسامها (طلب المالك 13 ديسمبر) */
+.nav-nest-toggle {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; width: 100%;
+  padding: 0.6rem 0.9rem; border-radius: var(--radius-sm); border: 0; background: none; cursor: pointer;
+  font: inherit; color: var(--ink); text-align: start; transition: background 0.2s, color 0.2s;
+}
+.nav-nest-text { display: grid; gap: 0.05rem; }
+.nav-nest-toggle:hover, .nav-nest-toggle:focus-visible { background: color-mix(in srgb, var(--ink) 5%, transparent); color: var(--accent); }
+.nav-nest[data-open] > .nav-nest-toggle { color: var(--accent); }
+.nav-nest[data-open] > .nav-nest-toggle .nav-chev { transform: rotate(180deg); }
+.nav-nest-subs { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease); }
+.nav-nest-subs > div { overflow: hidden; display: grid; gap: 0.1rem; }
+.nav-nest[data-open] .nav-nest-subs { grid-template-rows: 1fr; }
+.nav-menu .nav-nest-subs > div { margin-inline-start: 1.1rem; padding-inline-start: 0.5rem; border-inline-start: 2px solid color-mix(in srgb, var(--gold, var(--accent)) 55%, transparent); }
+.nav-menu .nav-nest-subs a { padding: 0.4rem 0.8rem; font-size: 1rem; }
 
 /* الجوال: زرّ ☰ ولوح ينسدل تحت الترويسة، وفيه تنفتح الفروع باللمس */
 .nav-mobile { display: none; }
@@ -797,6 +812,9 @@ html.nav-locked, html.nav-locked body { overflow: hidden; overscroll-behavior: n
 .nav-sheet-desc.is-long { font-size: min(0.82rem, 2.9vw); }
 .nav-sheet-subs a::before { content: "✦"; color: var(--gold, var(--accent)); font-size: 0.7em; }
 .nav-sheet-subs a[aria-current="page"] { color: var(--accent); }
+.nav-nest-sheet > .nav-nest-toggle { padding: 0.75rem 1.2rem; min-height: 46px; border-radius: 0; border-bottom: 1px dashed var(--line); color: var(--ink-soft); font-size: 1.05rem; }
+.nav-nest-sheet > .nav-nest-toggle .nav-chev { width: 16px; height: 16px; }
+.nav-nest-sheet .nav-nest-subs a { padding-inline-start: 2.4rem; font-size: 1rem; }
 @media (prefers-reduced-motion: reduce) {
   .nav-menu, .nav-sheet, .nav-sheet-subs, .nav-chev { transition: none !important; }
 }

@@ -2,8 +2,8 @@
 
 import { startTransition, useEffect, useState } from "react";
 
-/** أشرطة الأقسام: الضغط عليها تبديلٌ فوري بلا حركة انتقال */
-const SECTION_BARS = ".site-nav, .nav-sheet, .pp-toc, .subshelf-nav, .shelf-subs, .nw-eras, .atlas-links, .sc-kinds";
+/** أشرطة الأقسام داخل الصفحة: الضغط عليها تبديلٌ فوري بلا حركة انتقال. القائمة العلوية وقائمة ☰ تنزلقان كبقية الروابط (طلبه 13 ديسمبر) */
+const SECTION_BARS = ".pp-toc, .subshelf-nav, .shelf-subs, .nw-eras, .atlas-links, .sc-kinds";
 
 type NavEvent = Event & { navigationType?: string; destination?: { index: number }; hasUAVisualTransition?: boolean };
 type NavApi = EventTarget & { currentEntry?: { index: number } };

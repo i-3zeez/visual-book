@@ -2427,3 +2427,9 @@ html[data-lang="en"] .acc-menu { left: auto; right: 0; transform-origin: top rig
   html[data-lang="en"] .site-header .header-end { gap: 0.15rem; }
 }
 @media (max-width: 430px) { html[data-lang="en"] .site-header .brand-mark { font-size: 1.1rem; } }
+/* النص الإنجليزي الأصلي للكتب المترجمة عن الإنجليزية: يظهر بدل العربي في وضع الإنجليزية فقط،
+   وتختفي معه ملاحظات الترجمة العربية */
+.text-en { display: none; }
+.text-en p.verse { white-space: pre-line; }
+html[data-lang="en"] .page-text[data-has-en] .text-en { display: block; }
+html[data-lang="en"] .page-text[data-has-en] :is(.quote-zone, .notes) { display: none; }

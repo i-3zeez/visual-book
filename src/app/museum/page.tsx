@@ -4,7 +4,7 @@ import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllPeople, getAllSchools, type Person } from "@/lib/people";
-import { SchoolCards, isPhilosophySchool } from "@/components/people/SchoolCards";
+import { SchoolCards, isKalamSchool, isPhilosophySchool } from "@/components/people/SchoolCards";
 import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
 import { HALLS } from "@/lib/museum-halls";
@@ -20,7 +20,8 @@ export default async function MuseumPage() {
   const people = await getAllPeople();
   const schools = await getAllSchools();
   const philSchools = schools.filter(isPhilosophySchool);
-  const artSchools = schools.filter((s) => !isPhilosophySchool(s));
+  const kalamSchools = schools.filter(isKalamSchool);
+  const artSchools = schools.filter((s) => !isPhilosophySchool(s) && !isKalamSchool(s));
   const used = new Set<string>();
   // كل علَم في مجلس واحد: أوّل مجلس يطابق مجاله الأساسي
   const hallOf = (p: Person) => HALLS.find((h) => h.fields.includes(p.fields[0]))?.id;
@@ -48,6 +49,7 @@ export default async function MuseumPage() {
           {HALLS.filter((h) => people.some((p) => hallOf(p) === h.id)).map((h) => <a key={h.id} href={`#${h.id}`}>{h.name}</a>)}
           {!!artSchools.length && <a href="#schools">المدارس الأدبية والفنية</a>}
           {!!philSchools.length && <a href="#philosophy-schools">مدارس الفلسفة</a>}
+          {!!kalamSchools.length && <a href="#kalam-schools">مدارس علم الكلام</a>}
         </nav>
 
         {HALLS.map((h) => {
@@ -75,8 +77,14 @@ export default async function MuseumPage() {
         )}
         {!!philSchools.length && (
           <section id="philosophy-schools" className="pp-hall">
-            <div className="pp-hall-head"><h2>مدارس الفلسفة والفِكر</h2><span>المذاهب التي جمعت الفلاسفة والمتكلّمين</span></div>
+            <div className="pp-hall-head"><h2>مدارس الفلسفة والفِكر</h2><span>المذاهب التي جمعت الفلاسفة</span></div>
             <SchoolCards schools={philSchools} />
+          </section>
+        )}
+        {!!kalamSchools.length && (
+          <section id="kalam-schools" className="pp-hall">
+            <div className="pp-hall-head"><h2>مدارس علم الكلام</h2><span>مذاهب المتكلّمين في مسائل العقيدة</span></div>
+            <SchoolCards schools={kalamSchools} />
           </section>
         )}
       </main>

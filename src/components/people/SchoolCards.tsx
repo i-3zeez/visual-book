@@ -16,5 +16,8 @@ export function SchoolCards({ schools }: { schools: School[] }) {
   );
 }
 
-/** مدارس الفلسفة: ما كان مجالها الأول الفلسفة */
-export const isPhilosophySchool = (s: School) => s.fields[0] === "philosophy";
+/** مدارس علم الكلام: تُفصل عن المدارس الفلسفية ولا تُخلط بها */
+export const isKalamSchool = (s: School) => s.tradition === "kalam";
+
+/** مدارس الفلسفة: ما كان مجالها الأول الفلسفة، عدا مدارس علم الكلام */
+export const isPhilosophySchool = (s: School) => s.fields[0] === "philosophy" && !isKalamSchool(s);

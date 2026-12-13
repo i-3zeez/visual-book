@@ -38,7 +38,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
     }
   }
   out.push({ t: "المجلّة الشهرية", h: "/magazine", k: "section", s: ["pages", "magazine"], w: 2 });
-  out.push({ t: "العلوم", d: "الفَلَك والطب والكيمياء والفيزياء والأحياء وعلم الأرض وعلم النفس", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
+  out.push({ t: "المعارف والعلوم", d: "الفلسفة والفِكر، علوم اللغة والدلالة، العلوم الإنسانية والاجتماعية، العلوم السياسية والاقتصادية، العلوم الطبيعية والتطبيقية", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
   for (const e of SCIENCE_LINKS) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages", "science"], w: 2 });
   for (const e of EXPLORE) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages"], w: 2 });
 

@@ -190,7 +190,7 @@ export function SiteNav() {
         )}
         {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
         {/* الترتيب (طلب المالك 11 ديسمبر مساءً): الكتب، الأدب، العلوم، الفنون */}
-        {menu("sciences", "العلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
+        {menu("sciences", "المعارف والعلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
         {menu("arts", "الفنون", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
@@ -239,7 +239,7 @@ export function SiteNav() {
               ),
             )}
             {sheetMenu("prose", "الأدب", proseLinks)}
-            {sheetMenu("sciences", "العلوم", SCIENCE_LINKS)}
+            {sheetMenu("sciences", "المعارف والعلوم", SCIENCE_LINKS)}
             {sheetMenu("arts", "الفنون", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}

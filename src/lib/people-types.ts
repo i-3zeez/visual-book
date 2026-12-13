@@ -162,6 +162,8 @@ export interface Person {
   died?: LifeDate;
   /** مدارس أدبية أو فنية ينتمي إليها: slugs من content/schools */
   schools?: string[];
+  /** اختصاصات دقيقة إضافية: معرّفات فروع «المعارف والعلوم» (logic, medicine…). تُضاف إلى ما يُستنتج آلياً من branches.json ومواد العلوم */
+  disciplines?: string[];
   /** سطر واحد يعرّف به */
   summary: string;
   /** صورة شخصية من ويكيميديا كومنز (ملكية عامة) */
@@ -217,6 +219,8 @@ export interface School {
   description: string[];
   /** سمات المدرسة */
   traits?: string[];
+  /** «kalam» لمدارس علم الكلام (المعتزلة والأشاعرة…): تُعرض منفصلة عن المدارس الفلسفية (طلب المالك 13 ديسمبر) */
+  tradition?: "kalam";
   sources: Source[];
 }
 

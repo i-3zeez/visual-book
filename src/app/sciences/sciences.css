@@ -245,3 +245,18 @@
   .sc-ledger { padding: 1.1rem 1rem 0.4rem; }
   .sc-ledger .sc-ledger-item { grid-template-columns: 1fr; gap: 0.15rem; }
 }
+
+/* ——— القالب الموحّد للمواد (13 ديسمبر 2026): المنزلة، المفاهيم، المؤلّفات، تاريخ المراجعة ——— */
+.sc-status { display: inline-block; margin: 0.4rem auto 0; padding: 0.15rem 0.8rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 0.85rem; }
+.sc-status[data-status="historical"], .sc-status[data-status="debated"], .sc-status[data-status="hypothesis"] { border-style: dashed; }
+.sc-concepts dt { color: var(--ink); font-weight: 600; min-width: 8rem; }
+.sc-works { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem; }
+.sc-works li { padding: 0.45rem 0; border-bottom: 1px dashed var(--line); color: var(--ink-soft); }
+.sc-works strong { color: var(--ink); font-weight: 600; }
+.sc-works small { color: var(--muted); }
+.sc-reviewed { margin-top: 0.8rem; color: var(--muted); font-size: 0.85rem; }
+
+/* وسوم الاختصاصات في صفحة العلَم */
+.pp-disciplines { display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0; margin: 0 0 1rem; list-style: none; }
+.pp-disciplines a { display: inline-block; padding: 0.2rem 0.85rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 0.9rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.pp-disciplines a:hover, .pp-disciplines a:focus-visible { background: var(--accent); color: var(--surface, #fff); }

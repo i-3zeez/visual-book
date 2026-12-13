@@ -4,7 +4,7 @@ import path from "node:path";
 import { cache } from "react";
 
 /**
- * أقسام العلوم في مَرقوم: خمسة أقسام كبرى (FIELDS) تضمّ ٢٧ فرعاً (BRANCHES)، والطبّ داخل العلوم الطبيعيّة.
+ * أقسام «المعارف والعلوم» في مَرقوم: خمسة أقسام كبرى (FIELDS) تضمّ ٣٥ فرعاً (BRANCHES)، والطبّ داخل العلوم الطبيعيّة والتطبيقيّة.
  * كل مادة ملف JSON في content/sciences/<branch>/<slug>.json، ومربوطة بصفحات العلماء
  * عبر حقل people (slugs من content/people). صفحة العالِم تعرض المواد التي تذكره.
  */
@@ -12,13 +12,15 @@ import { cache } from "react";
 export type BranchId =
   | "logic" | "ethics" | "metaphysics" | "epistemology" | "aesthetics"
   | "linguistics" | "semiotics" | "semantics" | "rhetoric" | "grammar"
-  | "psychology" | "sociology" | "anthropology" | "archaeology" | "cultural-studies"
-  | "geopolitics" | "international-relations" | "political-thought" | "strategic-studies" | "economics" | "law"
+  | "political-philosophy" | "philosophy-of-science" | "philosophy-of-language"
+  | "pragmatics" | "prosody" | "phonetics"
+  | "psychology" | "sociology" | "anthropology" | "archaeology" | "cultural-studies" | "human-geography"
+  | "geopolitics" | "international-relations" | "political-thought" | "strategic-studies" | "economics" | "finance" | "law"
   | "astronomy" | "physics" | "chemistry" | "biology" | "earth" | "medicine";
 
 export type FieldId = "philosophy" | "language" | "humanities" | "politics" | "natural";
 
-/** الأقسام الخمسة الكبرى بترتيب المالك ونصوصه (12 ديسمبر 2026)؛ الوصف سطر واحد في القائمة المنسدلة */
+/** الأقسام الخمسة الكبرى بترتيب المالك وتسمياته وأوصافه (13 ديسمبر 2026)؛ الوصف سطر واحد في القائمة المنسدلة */
 export interface Field {
   id: FieldId;
   name: string;
@@ -32,37 +34,37 @@ export const FIELDS: readonly Field[] = [
   {
     id: "philosophy",
     name: "الفلسفة والفِكر",
-    desc: "المَنطِق، الأخلاق، الوجود، نظريَّة المَعرِفة، وفَلسَفَة الجمال.",
-    intro: "أسئلة العقل الكبرى: كيف نفكّر تفكيراً سليماً، وما الخير والواجب، وما حقيقة الوجود، وكيف نعرف ما نعرف، وما معنى الجمال؛ من أفلاطون وأرسطو إلى الكندي والفارابي وابن سينا وابن رشد، ثم ديكارت وكانط.",
-    branches: ["logic", "ethics", "metaphysics", "epistemology", "aesthetics"],
+    desc: "تأمّلاتٌ في الوجود والمعرفة والفِكر الإنساني.",
+    intro: "أسئلة العقل الكبرى: كيف نفكّر تفكيراً سليماً، وما الخير والواجب، وما حقيقة الوجود، وكيف نعرف ما نعرف، وما معنى الجمال، وما الدولة العادلة، وكيف يعمل العلم، وكيف تحمل اللغة المعنى؛ من أفلاطون وأرسطو إلى الكندي والفارابي وابن سينا وابن رشد، ثم ديكارت وكانط.",
+    branches: ["logic", "ethics", "metaphysics", "epistemology", "aesthetics", "political-philosophy", "philosophy-of-science", "philosophy-of-language"],
   },
   {
     id: "language",
     name: "علوم اللغة والدلالة",
-    desc: "اللسانيّات، السيميائيَّات، علم الدلالة، البلاغة، والنحو والصرف.",
-    intro: "اللغة من أصواتها إلى معانيها: كيف تُنطق الحروف وتُبنى الكلمات وتُضبط الجمل، وكيف تحمل العلامات معانيها، وكيف يؤثّر الكلام الجميل في النفوس؛ من الخليل وسيبويه وابن جنّي والجاحظ وعبد القاهر الجرجاني إلى اللسانيات الحديثة.",
-    branches: ["linguistics", "semiotics", "semantics", "rhetoric", "grammar"],
+    desc: "استكشافُ اللغة وأسرار المعاني والرّموز.",
+    intro: "اللغة من أصواتها إلى معانيها: كيف تُنطق الحروف وتُبنى الكلمات وتُضبط الجمل وتُوزن الأشعار، وكيف تحمل العلامات معانيها، وكيف يتغيّر المعنى بتغيّر المقام، وكيف يؤثّر الكلام الجميل في النفوس؛ من الخليل وسيبويه وابن جنّي والجاحظ وعبد القاهر الجرجاني إلى اللسانيات الحديثة.",
+    branches: ["linguistics", "semiotics", "semantics", "pragmatics", "rhetoric", "grammar", "prosody", "phonetics"],
   },
   {
     id: "humanities",
     name: "العلوم الإنسانيّة والاجتماعيّة",
-    desc: "علم النَفس، علم الاجتماع، الأنثروبولوجيا، علم الآثار، والدراسات الثقافيّة.",
-    intro: "الإنسان فرداً وجماعة: نفسه وسلوكه، ومجتمعه وقوانين عمرانه، وعادات الشعوب وثقافاتها، وآثار الأمم الماضية؛ من ابن خلدون والبيروني إلى مدارس العصر الحديث، ومعها آثار الجزيرة العربية.",
-    branches: ["psychology", "sociology", "anthropology", "archaeology", "cultural-studies"],
+    desc: "دراسةُ الإنسان والمجتمعات والثقافات.",
+    intro: "الإنسان فرداً وجماعة: نفسه وسلوكه، ومجتمعه وقوانين عمرانه، وعادات الشعوب وثقافاتها، وآثار الأمم الماضية، وعلاقته بالمكان الذي يسكنه؛ من ابن خلدون والبيروني إلى مدارس العصر الحديث، ومعها آثار الجزيرة العربية.",
+    branches: ["psychology", "sociology", "anthropology", "archaeology", "cultural-studies", "human-geography"],
   },
   {
     id: "politics",
-    name: "العلوم السياسيّة",
-    desc: "الجيوسياسة، العلاقات الدوليّة، الفِكر السياسي، الدراسات الاستراتيجيّة، الاقتصاد، والقانون.",
-    intro: "الدولة والحكم والثروة والقانون: أثر الجغرافيا في القوة، وعلاقات الدول ومعاهداتها، ونظريات الحكم من أفلاطون والفارابي والماوردي إلى العصر الحديث، وفنّ الاستراتيجية، ومبادئ الاقتصاد، وتاريخ الشرائع والقوانين.",
-    branches: ["geopolitics", "international-relations", "political-thought", "strategic-studies", "economics", "law"],
+    name: "العلوم السياسيّة والاقتصاديّة",
+    desc: "دراسةُ الحُكم والسياسة والاقتصاد والعلاقات الدوليّة.",
+    intro: "الدولة والحكم والثروة والقانون: نظريات الحكم من أفلاطون والفارابي والماوردي إلى العصر الحديث، وأثر الجغرافيا في القوة، وعلاقات الدول ومعاهداتها، وفنّ الاستراتيجية، ومبادئ الاقتصاد والأسواق المالية، وتاريخ الشرائع والقوانين؛ تُعرض المدارس فيها عرضاً معرفياً محايداً.",
+    branches: ["political-thought", "geopolitics", "international-relations", "strategic-studies", "economics", "finance", "law"],
   },
   {
     id: "natural",
-    name: "العلوم الطبيعيّة",
-    desc: "الفَلَك، الطِبّ، الفيزياء، الكيمياء، الأحياء، والجيولوجيا.",
-    intro: "الكون والإنسان والمادة والحياة والأرض: الفَلَك من النظام الشمسي إلى علم الكون، والطبّ وموسوعة الأمراض، والفيزياء والكيمياء بقوانينهما وأمثلة محلولة، والأحياء من الحيوان والنبات إلى الخلية والوراثة، والجيولوجيا بصخورها وزلازلها ومحيطاتها.",
-    branches: ["astronomy", "medicine", "physics", "chemistry", "biology", "earth"],
+    name: "العلوم الطبيعيّة والتطبيقيّة",
+    desc: "استكشافُ أسرار الطبيعة والحياة والكون.",
+    intro: "الكون والإنسان والمادة والحياة والأرض: الفَلَك من النظام الشمسي إلى علم الكون، والفيزياء والكيمياء بقوانينهما وأمثلة محلولة، والأحياء من الحيوان والنبات إلى الخلية والوراثة، وعلوم الأرض بصخورها وزلازلها ومحيطاتها ومناخها، والطبّ وموسوعة الأمراض.",
+    branches: ["astronomy", "physics", "chemistry", "biology", "earth", "medicine"],
   },
 ];
 
@@ -105,6 +107,7 @@ const BRANCH_LIST: readonly Branch[] = [
       { id: "stars", name: "النجوم", desc: "النجوم وفهارسها وآلات رصدها" },
       { id: "galaxies", name: "المجرّات", desc: "درب التبّانة والمجرّات البعيدة" },
       { id: "black-holes", name: "الثقوب السوداء", desc: "أجرام لا يفلت منها الضوء" },
+      { id: "nebulae", name: "السُّدُم", desc: "سحب الغاز والغبار التي تولد فيها النجوم" },
       { id: "cosmology", name: "علم الكون", desc: "نشأة الكون وتمدّده وأقدم ضوء فيه" },
     ],
   },
@@ -115,10 +118,12 @@ const BRANCH_LIST: readonly Branch[] = [
     intro: "تاريخ الطب من أبقراط وجالينوس إلى الرازي وابن سينا والزهراوي وابن النفيس، ثم التخدير واللقاحات والمضادات الحيوية؛ مرتّباً في خمسة أقسام: التشريح ووظائف الأعضاء، والأمراض، والأدوية والعلاجات، والجراحة، والطب الوقائي. هذه مادة ثقافية وتاريخية، ولا تغني عن استشارة الطبيب.",
     kinds: [
       // ترتيب أبو سعود (12 ديسمبر): الأقسام الأربعة القصيرة أولاً، ثم «أنواع الأمراض» جدولاً كاملاً في الآخر
+      { id: "history", name: "تاريخ الطبّ", desc: "مدارس الطبّ وأطبّاؤه عبر العصور" },
       { id: "anatomy", name: "التشريح ووظائف الأعضاء", desc: "تركيب الجسم وعمل أعضائه" },
-      { id: "treatments", name: "الأدوية والعلاجات", desc: "الأدوية والمستشفيات وكتب العلاج" },
+      { id: "immunology", name: "علم المناعة", desc: "دفاع الجسم عن نفسه" },
+      { id: "treatments", name: "علم الأدوية والعلاجات", desc: "الأدوية والمستشفيات وكتب العلاج" },
       { id: "surgery", name: "الجراحة", desc: "أدوات الجراحة والتعقيم والتخدير" },
-      { id: "preventive", name: "الطب الوقائي", desc: "اللقاحات والنظافة ومنع العدوى" },
+      { id: "preventive", name: "الصحّة العامّة والطبّ الوقائي", desc: "اللقاحات والنظافة ومنع العدوى" },
       { id: "diseases", name: "أنواع الأمراض", desc: "وصف الأمراض وأسبابها وتشخيصها" },
     ],
   },
@@ -160,6 +165,7 @@ const BRANCH_LIST: readonly Branch[] = [
       { id: "mycology", name: "علم الفطريات", desc: "الفقع والخميرة والعفن" },
       { id: "human-biology", name: "علم الأحياء البشرية", desc: "الأعصاب والدم وجسم الإنسان" },
       { id: "genetics", name: "علم الوراثة", desc: "انتقال الصفات والحمض النووي" },
+      { id: "evolution", name: "التطوّر", desc: "تغيّر الكائنات الحية عبر الأجيال" },
       { id: "cell-biology", name: "علم الخلية", desc: "الخلية وانقسامها" },
       { id: "ecology", name: "علم البيئة", desc: "الكائنات وبيئتها" },
       { id: "marine-biology", name: "علم الأحياء البحرية", desc: "الشعاب والقرم وكائنات البحر" },
@@ -167,15 +173,16 @@ const BRANCH_LIST: readonly Branch[] = [
   },
   {
     id: "earth",
-    name: "الجيولوجيا",
+    name: "علوم الأرض",
     tagline: "تاريخُ كوكبنا، وخفايا باطنه، وظواهرُ سطحه.",
-    intro: "كوكبنا من باطنه إلى سمائه: كيف نشأت الجبال والطبقات، وما الصخور والمعادن، ولماذا تقع الزلازل وتثور البراكين، وكيف تتحرّك مياه المحيطات ورياح الغلاف الجوي، ومعها أمثلة من أرض الجزيرة العربية.",
+    intro: "كوكبنا من باطنه إلى سمائه: كيف نشأت الجبال والطبقات وتحرّكت الصفائح، وما الصخور والمعادن والأحافير، ولماذا تقع الزلازل وتثور البراكين، وكيف تتحرّك مياه المحيطات ويتشكّل المناخ، ومعها أمثلة من أرض الجزيرة العربية.",
     kinds: [
-      { id: "geology", name: "الجيولوجيا", desc: "نشأة الجبال والطبقات وحركة القارات" },
+      { id: "geology", name: "الجيولوجيا والصفائح التكتونيّة", desc: "نشأة الجبال والطبقات وحركة القارات" },
       { id: "rocks-minerals", name: "الصخور والمعادن", desc: "أنواع الصخور وخصائص المعادن" },
+      { id: "fossils", name: "الأحافير", desc: "بقايا الكائنات القديمة في الصخور" },
       { id: "earthquakes-volcanoes", name: "الزلازل والبراكين", desc: "رصد الزلازل وقياسها والحرّات البركانية" },
       { id: "oceans", name: "علوم المحيطات", desc: "المدّ والتيارات والأعماق" },
-      { id: "atmosphere", name: "علوم الغلاف الجوي", desc: "الضغط الجوي والرياح وطبقات الجو" },
+      { id: "atmosphere", name: "علم المناخ والغلاف الجوي", desc: "الضغط الجوي والرياح وطبقات الجو والمناخ" },
     ],
   },
   {
@@ -216,7 +223,7 @@ const BRANCH_LIST: readonly Branch[] = [
   },
   {
     id: "metaphysics",
-    name: "الوجود",
+    name: "الميتافيزيقا وعلم الوجود",
     tagline: "أسئلةُ الوجودِ الكبرى، وعِلَلُ الأشياء، وحقيقةُ العقلِ والمادَّة.",
     intro: "مبحث «ما بعد الطبيعة»: ما الوجود، وما الفرق بين حقيقة الشيء ووجوده، وما العلل التي يقوم بها كل شيء، وهل للعالم بداية، وما صلة النفس بالجسد؛ من أفلاطون وأرسطو إلى الكندي وابن سينا وديكارت.",
     kinds: [
@@ -253,7 +260,6 @@ const BRANCH_LIST: readonly Branch[] = [
     tagline: "أصواتُ اللغةِ وبنيتُها، ونشأتُها وتطوُّرُها، وصِلتُها بالفِكر.",
     intro: "العلم الذي يدرس اللغة الإنسانية: أصواتها ومخارجها، ومعاجمها، وقرابة اللغات وتغيّرها عبر الزمن، وصلتها بالعقل والثقافة؛ من الخليل وسيبويه وابن جنّي إلى همبولت وغريم واللسانيات الحديثة.",
     kinds: [
-      { id: "phonetics", name: "علم الأصوات", desc: "مخارج الحروف وصفاتها" },
       { id: "lexicography", name: "صناعة المعجم", desc: "جمع الألفاظ وترتيبها" },
       { id: "historical", name: "اللسانيات التاريخية", desc: "قرابة اللغات وتغيّرها" },
       { id: "general", name: "اللسانيات العامة", desc: "نشأة اللغة وصلتها بالفكر" },
@@ -408,6 +414,87 @@ const BRANCH_LIST: readonly Branch[] = [
       { id: "international", name: "القانون الدولي", desc: "قانون الحرب والسلام بين الدول" },
     ],
   },
+  // ——— فروع أُضيفت 13 ديسمبر 2026 (خطة «المعارف والعلوم») ———
+  {
+    id: "political-philosophy",
+    name: "الفلسفة السياسيّة",
+    tagline: "العدالةُ والحريَّة، والسُّلطةُ ومشروعيَّتُها، وحقوقُ المواطن.",
+    intro: "مبحث فلسفي يسأل عن أسس الحكم لا عن تاريخه: ما العدالة، وما الحرية وحدودها، ومتى تكون السلطة مشروعة، وما الذي يجعل الإنسان مواطناً؛ ويختلف عن «الفِكر السياسي» الذي يعرض النظريات والكتب في سياقها التاريخي.",
+    kinds: [
+      { id: "concepts", name: "مفاهيم أساسية", desc: "العدالة والحرية والمشروعية والمواطنة" },
+      { id: "theories", name: "نظريات ومذاهب", desc: "المذاهب الكبرى في تبرير السلطة وتوزيع الحقوق" },
+    ],
+  },
+  {
+    id: "philosophy-of-science",
+    name: "فلسفة العلوم",
+    tagline: "كيف يعمل العلم، ومتى تكون النظريةُ علميَّة، وكيف يتقدَّم.",
+    intro: "مبحث يدرس العلم نفسه: ما المنهج العلمي، وكيف نختبر النظريات، وما الفرق بين العلم وما يشبهه، وكيف تتغيّر النظريات الكبرى؛ من منهج ابن الهيثم في «المناظر» و«الأورغانون الجديد» لفرانسيس بيكون إلى نقاشات القرن العشرين.",
+    kinds: [
+      { id: "method", name: "المنهج العلمي", desc: "الملاحظة والفرضية والتجربة" },
+      { id: "progress", name: "تقدّم العلم", desc: "كيف تتغيّر النظريات وتُستبدل" },
+    ],
+  },
+  {
+    id: "philosophy-of-language",
+    name: "فلسفة اللغة",
+    tagline: "المعنى والإحالة، وصلةُ الكلماتِ بالأشياءِ والعقول.",
+    intro: "مبحث فلسفي يسأل: كيف تدلّ الكلمات على الأشياء، وما المعنى، وهل الأسماء بالطبع أم بالاصطلاح؛ من محاورة «كراتيلوس» لأفلاطون ونقاش المتكلّمين في أصل اللغة، إلى فريغه وفتغنشتاين.",
+    kinds: [
+      { id: "meaning", name: "المعنى والإحالة", desc: "كيف تدلّ الألفاظ على مدلولاتها" },
+      { id: "use", name: "اللغة والاستعمال", desc: "المعنى في سياق الاستعمال" },
+    ],
+  },
+  {
+    id: "pragmatics",
+    name: "التداوليّات",
+    tagline: "المعنى في سياقه، وما يقصده المتكلِّمُ وراء ألفاظه.",
+    intro: "علم يدرس اللغة في الاستعمال: كيف نفهم مقصود المتكلّم لا ظاهر كلامه وحده، وكيف ننجز أفعالاً بالكلام كالوعد والأمر والاعتذار، وكيف يحدّد السياق معنى «أنا» و«هنا» و«الآن»؛ وله صلات قديمة بفكرة «مقتضى الحال» عند البلاغيين العرب.",
+    kinds: [
+      { id: "speech-acts", name: "أفعال الكلام", desc: "الإنجاز بالكلام" },
+      { id: "context", name: "السياق والمقصود", desc: "الاستلزام والإشاريات والافتراض المسبق" },
+    ],
+  },
+  {
+    id: "prosody",
+    name: "العَروض والقوافي",
+    tagline: "موازينُ الشِّعر، وبحورُه وتفعيلاتُه، وأحكامُ القافية.",
+    intro: "علم أوزان الشعر العربي: وضعه الخليل بن أحمد الفراهيدي في القرن الثاني الهجري فحصر البحور في دوائر، ثم زاد الأخفش بحراً، ومعه علم القافية الذي يدرس أواخر الأبيات وحروفها وعيوبها.",
+    kinds: [
+      { id: "meters", name: "البحور والتفعيلات", desc: "أوزان الشعر ودوائرها" },
+      { id: "rhyme", name: "القافية", desc: "حروف القافية وحركاتها وعيوبها" },
+    ],
+  },
+  {
+    id: "phonetics",
+    name: "علم الأصوات",
+    tagline: "مخارجُ الحروف وصفاتُها، وكيف تُنطقُ الأصواتُ وتُسمَع.",
+    intro: "علم يدرس أصوات الكلام: كيف تُنتجها أعضاء النطق، وكيف تنتقل وتُسمَع، وكيف تنتظم في كل لغة؛ من مخارج الحروف عند الخليل وسيبويه وابن جنّي إلى الأبجدية الصوتية الدولية.",
+    kinds: [
+      { id: "articulatory", name: "مخارج الأصوات وصفاتها", desc: "كيف تُنطق الحروف" },
+      { id: "phonology", name: "علم الأصوات الوظيفي", desc: "نظام الأصوات في اللغة" },
+    ],
+  },
+  {
+    id: "human-geography",
+    name: "الجغرافيا البشريّة",
+    tagline: "الإنسانُ والمكان، والمدنُ والهجرة، وأثرُ البيئةِ في العُمران.",
+    intro: "فرع يدرس علاقة الإنسان بالمكان: أين يسكن الناس ولماذا، وكيف تنشأ المدن وتنمو، ولماذا يهاجر البشر، وكيف تؤثّر البيئة في طرق العيش وتتأثّر بها؛ من أقاليم الجغرافيين المسلمين ومقدّمة ابن خلدون إلى الدراسات الحديثة.",
+    kinds: [
+      { id: "environment", name: "الإنسان والبيئة", desc: "أثر المكان في العيش وأثر الإنسان في المكان" },
+      { id: "population", name: "السكّان والمدن", desc: "التحضّر والهجرة وتوزّع السكّان" },
+    ],
+  },
+  {
+    id: "finance",
+    name: "العلوم الماليّة",
+    tagline: "المصارفُ والأسواق، وإدارةُ المال والمخاطرة.",
+    intro: "علم يدرس كيف تُجمع الأموال وتُدار وتُستثمر: المصارف والأسواق المالية، والأسهم والسندات، والتضخّم والبنوك المركزية، والمالية الإسلامية؛ وهي مادة معرفية لا توصية استثمارية.",
+    kinds: [
+      { id: "institutions", name: "المصارف والأسواق", desc: "المصارف والبورصات والبنوك المركزية" },
+      { id: "concepts", name: "مفاهيم مالية", desc: "التضخّم والمخاطرة والتنويع" },
+    ],
+  },
 ];
 
 /** الفروع مرتّبة بحسب الأقسام الخمسة */
@@ -421,6 +508,20 @@ export interface SolvedExample {
   /** الجواب النهائي */
   answer: string;
 }
+
+export type ScienceStatus = "fact" | "theory" | "hypothesis" | "historical" | "debated";
+
+/** تسميات منزلة المادة (طلب المالك 13 ديسمبر: التمييز بين الحقائق والنظريات والفرضيات والآراء والخلافات) */
+export const STATUS_LABELS: Record<ScienceStatus, string> = {
+  fact: "حقيقة علميّة راسخة",
+  theory: "نظريّة علميّة",
+  hypothesis: "فرضيّة",
+  historical: "نظريّة تاريخيّة",
+  debated: "مسألة خلافيّة",
+};
+
+/** «١٣ ديسمبر ٢٠٢٦» من تاريخ YYYY-MM-DD */
+export const reviewedText = (d: string) => new Intl.DateTimeFormat("ar-SA-u-ca-gregory-nu-arab", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 
 export interface ScienceImage {
   /** اسم الملف في ويكيميديا كومنز (صور حقيقية فقط) */
@@ -465,6 +566,16 @@ export interface ScienceEntry {
   sources: { title: string; url?: string }[];
   /** ترتيب داخل النوع */
   order?: number;
+  /** تاريخ آخر مراجعة فعلية للمادة ومصادرها (YYYY-MM-DD) */
+  reviewed?: string;
+  /** منزلة المادة معرفياً: حقيقة ثابتة، نظرية علمية، فرضية، نظرية تاريخية، أو مسألة خلافية */
+  status?: ScienceStatus;
+  /** المفاهيم والمصطلحات الأساسية */
+  concepts?: { term: string; def: string }[];
+  /** أبرز المؤلّفات والمراجع في الموضوع */
+  works?: { title: string; author?: string; year?: string }[];
+  /** مواد ذات صلة موثّقة يختارها المحرّر ("branch/slug")، تُقدَّم على المقترحة آلياً */
+  related?: string[];
   /** سنة تقريبية للترتيب الزمني حين لا تكون year رقماً دقيقاً (أقدم توثيق أو اكتشاف) */
   sortYear?: number;
 }
@@ -504,6 +615,27 @@ export const getAllScienceEntries = cache(async () => (await Promise.all(BRANCHE
 export const getScienceEntry = cache(async (branch: string, slug: string) => {
   if (!getBranch(branch)) return null;
   return (await loadBranch(branch as BranchId)).find((e) => e.slug === slug) ?? null;
+});
+
+/**
+ * اختصاصات العلَم الدقيقة (فروع المعارف والعلوم) بلا تكرار صفحته: تُجمع من «أبرز الأعلام» في branches.json،
+ * ومن المواد التي تذكره، ومن حقل disciplines في ملفه. فيظهر ابن سينا في الفلسفة والطبّ معاً من صفحة واحدة.
+ */
+export const getDisciplines = cache(async (slug: string): Promise<BranchId[]> => {
+  const { getPeopleMap } = await import("./people");
+  const p = (await getPeopleMap()).get(slug);
+  const set = new Set<string>(p?.disciplines ?? []);
+  for (const b of BRANCHES) if ((await getBranchInfo(b.id)).scientists.includes(slug)) set.add(b.id);
+  for (const e of await getAllScienceEntries()) if (e.people?.includes(slug)) set.add(e.branch);
+  return BRANCHES.map((b) => b.id).filter((id) => set.has(id));
+});
+
+/** أعلام الفرع: «أبرز الأعلام» في branches.json ثم من أُسند إليه الفرع في حقل disciplines */
+export const getBranchPeople = cache(async (branch: BranchId): Promise<string[]> => {
+  const { getAllPeople } = await import("./people");
+  const list = [...(await getBranchInfo(branch)).scientists];
+  for (const p of await getAllPeople()) if (p.disciplines?.includes(branch) && !list.includes(p.slug)) list.push(p.slug);
+  return list;
 });
 
 /** المواد العلمية التي تذكر علَماً بعينه (لصفحة العالِم) */
@@ -550,12 +682,13 @@ export const getRelated = cache(async (branch: string, slug: string) => {
   if (!e) return { topics: [] as ScienceEntry[], books: [] as { slug: string; title: string; author: string }[] };
   const all = await getAllScienceEntries();
   const mine = new Set(e.people ?? []);
+  const picked = (e.related ?? []).map((r) => all.find((x) => `${x.branch}/${x.slug}` === r)).filter((x): x is ScienceEntry => !!x);
   const scored = all
     .filter((x) => !(x.branch === e.branch && x.slug === e.slug))
     .map((x) => ({ x, s: (x.people ?? []).filter((p) => mine.has(p)).length }))
     .filter((r) => r.s > 0)
     .sort((a, z) => z.s - a.s || discoveryYear(a.x) - discoveryYear(z.x));
-  const topics = scored.map((r) => r.x).slice(0, 6);
+  const topics = [...picked, ...scored.map((r) => r.x).filter((x) => !picked.includes(x))].slice(0, 6);
   if (topics.length < 4) {
     for (const x of all) {
       if (topics.length >= 4) break;

@@ -108,6 +108,8 @@ const nextConfig: NextConfig = {
             ...["leeuwenhoek-microbes", "jahiz-animals", "asmai-horses-camels"].map((slug) => ({
               source: `/sciences/medicine/${slug}`, destination: `/sciences/biology/${slug}`, permanent: true,
             })),
+            // «مخارج الحروف» انتقلت إلى فرع «علم الأصوات» الجديد (13 ديسمبر 2026)
+            { source: "/sciences/linguistics/makharij", destination: "/sciences/phonetics/makharij", permanent: true },
           ];
         },
         async rewrites() {

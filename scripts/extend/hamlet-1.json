@@ -1,0 +1,174 @@
+{
+  "mode": "match",
+  "target": 2300,
+  "max": 3500,
+  "defaultKind": "room",
+  "skip": {},
+  "chapterTitles": {},
+  "mergeInto": {},
+  "scenes": {
+    "0": [
+      {
+        "title": "على الأسوار",
+        "kind": "night",
+        "mood": "رهبة",
+        "description": "أسوار قلعة على البحر في ليلة باردة مقمرة.",
+        "prompt": "The battlements of a seaside castle on a cold moonlit night",
+        "moods": [
+          "anxiety"
+        ]
+      },
+      {
+        "title": "الشبح",
+        "kind": "night",
+        "mood": "رعب",
+        "description": "ضباب على أسوار قلعة في منتصف الليل.",
+        "prompt": "Mist over castle ramparts at midnight",
+        "moods": [
+          "wonder",
+          "anxiety"
+        ],
+        "anchor": "(يدخل الشبح في عدّة الحرب.)"
+      },
+      {
+        "title": "ما وراء النُّذُر",
+        "kind": "city",
+        "mood": "قلق",
+        "description": "أطلال روما تحت سماء غريبة.",
+        "prompt": "Ruins of ancient Rome under a strange sky",
+        "moods": [
+          "perplexity"
+        ],
+        "anchor": "هوراشيو: إنّه قذاة"
+      },
+      {
+        "title": "طلوع الفجر",
+        "kind": "mountain",
+        "mood": "سكينة",
+        "description": "الفجر يطلع على تلّ في المشرق فوق البحر.",
+        "prompt": "Dawn rising over a hill above the sea",
+        "moods": [
+          "hope"
+        ],
+        "anchor": "هوراشيو: هكذا سمعت"
+      }
+    ],
+    "1": [
+      {
+        "title": "قاعة العرش",
+        "kind": "palace",
+        "mood": "وقار",
+        "description": "قاعة عرش في قلعة دنماركيّة قديمة.",
+        "prompt": "A throne room in an old Danish castle",
+        "moods": [
+          "ambition"
+        ]
+      },
+      {
+        "title": "المناجاة",
+        "kind": "room",
+        "mood": "حزن",
+        "description": "نافذة قلعة مطلّة على بحر رماديّ.",
+        "prompt": "A castle window looking out on a grey sea",
+        "moods": [
+          "sorrow",
+          "solitude"
+        ],
+        "anchor": "(يخرج الجميع إلّا هاملت.)"
+      },
+      {
+        "title": "أصدقاء فيتنبرغ",
+        "kind": "room",
+        "mood": "ترقّب",
+        "description": "قاعة حجريّة يضيئها نور المساء.",
+        "prompt": "A stone hall lit by evening light",
+        "moods": [
+          "friendship"
+        ],
+        "anchor": "(يدخل هوراشيو ومارسيلّوس وبرناردو.)"
+      }
+    ],
+    "2": [
+      {
+        "title": "بيت بولونيوس",
+        "kind": "room",
+        "mood": "حنان",
+        "description": "غرفة في بيت قديم ونافذة على الميناء.",
+        "prompt": "A room in an old house with a window on the harbour",
+        "moods": [
+          "tenderness"
+        ]
+      },
+      {
+        "title": "وصايا الأب",
+        "kind": "river",
+        "mood": "حكمة",
+        "description": "سفينة تتأهّب للإبحار من ميناء قديم.",
+        "prompt": "A ship preparing to sail from an old harbour",
+        "moods": [
+          "wisdom"
+        ],
+        "anchor": "(يدخل بولونيوس.)"
+      }
+    ],
+    "3": [
+      {
+        "title": "ليلة الانتظار",
+        "kind": "night",
+        "mood": "قلق",
+        "description": "أسوار قلعة ليلاً وأضواء احتفال من النوافذ.",
+        "prompt": "Castle ramparts at night with festive lights in the windows",
+        "moods": [
+          "anxiety"
+        ]
+      },
+      {
+        "title": "الجرف",
+        "kind": "mountain",
+        "mood": "رهبة",
+        "description": "جرف شاهق يطلّ على بحر هائج ليلاً.",
+        "prompt": "A towering cliff over a raging sea at night",
+        "moods": [
+          "anxiety",
+          "wonder"
+        ],
+        "anchor": "(يدخل الشبح.)"
+      }
+    ],
+    "4": [
+      {
+        "title": "حديث الشبح",
+        "kind": "night",
+        "mood": "رهبة",
+        "description": "ركن بعيد من قلعة تحت القمر والضباب.",
+        "prompt": "A remote corner of a castle under moon and mist",
+        "moods": [
+          "sorrow",
+          "anxiety"
+        ]
+      },
+      {
+        "title": "البستان",
+        "kind": "garden",
+        "mood": "حزن",
+        "description": "بستان قلعة هادئ بعد الظهر.",
+        "prompt": "A quiet castle orchard in the afternoon",
+        "moods": [
+          "loss"
+        ],
+        "anchor": "هاملت: آه يا روحي التي تنبّأت!"
+      },
+      {
+        "title": "القسم",
+        "kind": "night",
+        "mood": "عزم",
+        "description": "سيف على حجر في ضوء القمر.",
+        "prompt": "A sword on a stone in moonlight",
+        "moods": [
+          "loyalty"
+        ],
+        "anchor": "(يدخل هوراشيو ومارسيلّوس.)"
+      }
+    ]
+  }
+}

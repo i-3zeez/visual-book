@@ -4,7 +4,7 @@ import { IntentLink as Link } from "./IntentLink";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
-import { EXPLORE, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
+import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
 import { authEnabled, useMe } from "@/lib/auth";
 
@@ -191,6 +191,8 @@ export function SiteNav() {
         {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
         {/* الترتيب (طلب المالك 11 ديسمبر مساءً): الكتب، الأدب، العلوم، الفنون */}
         {menu("sciences", "المعارف والعلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
+        {/* «التاريخ والحضارات» بعد «المعارف والعلوم» (موافقة المالك 13 ديسمبر) */}
+        {menu("history", "التاريخ والحضارات", HISTORY_LINKS, pathname === "/history" || pathname.startsWith("/history/"))}
         {menu("arts", "الفنون", artLinks, artActive)}
         <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
@@ -240,6 +242,7 @@ export function SiteNav() {
             )}
             {sheetMenu("prose", "الأدب", proseLinks)}
             {sheetMenu("sciences", "المعارف والعلوم", SCIENCE_LINKS)}
+            {sheetMenu("history", "التاريخ والحضارات", HISTORY_LINKS)}
             {sheetMenu("arts", "الفنون", artLinks)}
             <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}

@@ -1,0 +1,116 @@
+{
+  "slug": "baghdad",
+  "section": "cities",
+  "name": "بغداد",
+  "nameLatin": "Baghdad",
+  "names": [
+    "مدينة السلام",
+    "الزوراء",
+    "المدينة المدوّرة"
+  ],
+  "epithet": "مدينة السلام",
+  "summary": "عاصمة الخلافة العباسية التي بناها المنصور مدينة مدوّرة على دجلة، فيها بيت الحكمة الذي جمع علوم الأمم، وكانت من أكبر مدن العالم في زمانها حتى سقطت بيد المغول سنة ١٢٥٨م.",
+  "country": "IQ",
+  "location": "وسط العراق، على ضفّتي نهر دجلة حيث يقترب من الفرات",
+  "founded": "سنة ١٤٥هـ (٧٦٢م) على يد الخليفة العباسي أبي جعفر المنصور",
+  "aka": [
+    "بغداد"
+  ],
+  "image": {
+    "commons": "Iraq. (Mesopotamia). Baghdad. River scenes on the Tigris. The Tigris. Dwellings on river wall. Raised well above river's high water mark on E. bank LOC matpc.16024.jpg",
+    "license": "Public domain",
+    "author": "American Colony Photo Dept."
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "اختار أبو جعفر المنصور موضعاً قرب قرية قديمة تُسمّى بغداد، وبنى فيه سنة ١٤٥هـ (٧٦٢م) مدينة مدوّرة بأربعة أبواب، في وسطها قصر الخليفة والجامع، وسمّاها «مدينة السلام»."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "بلغت بغداد ذروتها في عهد هارون الرشيد والمأمون، وكانت مركز عالم يمتدّ من المغرب إلى آسيا الوسطى. ثم ضعفت الخلافة فتسلّط عليها البويهيون ثم السلاجقة سنة ١٠٥٥م.",
+        "وفي سنة ٦٥٦هـ (١٢٥٨م) اقتحمها المغول بقيادة هولاكو وقتلوا الخليفة المستعصم، فانتهت الخلافة العباسية فيها. ثم تعاقب عليها الإيلخانيون والجلائريون والصفويون والعثمانيون، وصارت عاصمة العراق الحديث."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "كان فيها بيت الحكمة الذي ترجم فيه حنين بن إسحاق وغيره كتب اليونان والفرس والهند، وعمل فيه الخوارزمي وبنو موسى. وأُسّست فيها المدرسة النظامية سنة ١٠٦٧م ودرّس فيها الغزالي، والمدرسة المستنصرية. وكانت سوق الورّاقين فيها من أكبر أسواق الكتب في العالم."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "لم يبقَ من المدينة المدوّرة شيء، وأبرز ما بقي من آثارها العباسية المدرسة المستنصرية والقصر العباسي، ومرقد الإمام أبي حنيفة، وجسور دجلة."
+      ]
+    },
+    {
+      "id": "works",
+      "paras": [
+        "كتب الخطيب البغدادي «تاريخ بغداد»، وارتبطت بالمدينة حكايات «ألف ليلة وليلة» في عهد هارون الرشيد، وإن كانت أصولها أقدم وأوسع."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "صورة «بغداد ألف ليلة» صورة أدبية لا تاريخية. ويختلف المؤرّخون في تقدير عدد سكانها في عصرها الذهبي، وفي حجم ما ضاع من كتبها عند اجتياح المغول."
+      ]
+    }
+  ],
+  "people": [
+    "al-khwarizmi",
+    "al-kindi",
+    "hunayn-ibn-ishaq",
+    "banu-musa",
+    "al-ghazali",
+    "al-jahiz",
+    "abu-tammam",
+    "al-buhturi",
+    "ishaq-al-mawsili",
+    "ibrahim-al-mawsili",
+    "ziryab"
+  ],
+  "civilizations": [
+    "islamic",
+    "persian"
+  ],
+  "events": [
+    "abbasid",
+    "baghdad-built",
+    "seljuk-baghdad",
+    "baghdad-fall",
+    "iraq-1932"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "al-fakhri-1"
+    },
+    {
+      "type": "book",
+      "slug": "tarikh-al-khulafa-1"
+    }
+  ],
+  "sciences": [
+    "astronomy/maragha-observatory"
+  ],
+  "order": 9,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "World History Encyclopedia — Abbasid Dynasty",
+      "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+    },
+    {
+      "title": "World History Encyclopedia — Islamic Caliphates",
+      "url": "https://www.worldhistory.org/Islamic_Caliphates/"
+    },
+    {
+      "title": "World History Encyclopedia — Abbasid Dynasty timeline",
+      "url": "https://www.worldhistory.org/timeline/Abbasid_Dynasty/"
+    }
+  ]
+}

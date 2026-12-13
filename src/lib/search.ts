@@ -17,6 +17,7 @@ export const SEARCH_SCOPES = [
   { id: "people", name: "الأعلام" },
   { id: "music", name: "الموسيقى" },
   { id: "science", name: "العلماء" },
+  { id: "history", name: "التاريخ" },
   { id: "magazine", name: "المجلّة" },
   { id: "places", name: "البلدان" },
   { id: "schools", name: "المدارس" },
@@ -28,7 +29,7 @@ export type SearchScope = (typeof SEARCH_SCOPES)[number]["id"];
 /** نوع النتيجة: يحدّد الوسم الصغير بجوارها */
 export type SearchKind =
   | "book" | "chapter" | "artwork" | "person" | "work" | "school"
-  | "issue" | "article" | "country" | "section" | "topic";
+  | "issue" | "article" | "country" | "section" | "topic" | "civ" | "city" | "event";
 
 export const KIND_LABELS: Record<SearchKind, string> = {
   book: "كتاب",
@@ -42,6 +43,9 @@ export const KIND_LABELS: Record<SearchKind, string> = {
   country: "بلد",
   section: "قسم",
   topic: "مادة علمية",
+  civ: "حضارة",
+  city: "مدينة",
+  event: "حدث تاريخي",
 };
 
 /** مدخل واحد في الفهرس (مفاتيح قصيرة لتصغير الملف) */

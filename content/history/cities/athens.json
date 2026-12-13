@@ -1,0 +1,92 @@
+{
+  "slug": "athens",
+  "section": "cities",
+  "name": "أثينا",
+  "nameLatin": "Athens",
+  "names": [
+    "أثينا",
+    "أثينة"
+  ],
+  "epithet": "مدينة الحكماء",
+  "summary": "مدينة سقراط وأفلاطون وأرسطو، وموطن الديمقراطية الأثينية والمسرح الإغريقي، وعلى أكروبوليسها معبد البارثينون.",
+  "country": "GR",
+  "location": "جنوب شرق اليونان، في سهل أتيكا قرب بحر إيجه",
+  "founded": "مأهولة منذ العصر الحجري الحديث، وصارت مدينة كبرى منذ الألف الثاني ق.م",
+  "aka": [
+    "أثينا"
+  ],
+  "image": {
+    "commons": "Akropolis 2015.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "author": "Thomas Wolf"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "سكن الناس صخرة الأكروبوليس منذ آلاف السنين، وكانت أثينا مركزاً ميسينياً، ثم نمت في العصر القديم مدينة دولة نُسبت إلى الإلهة أثينا."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "أجرى فيها كليسثنيس إصلاحاته الديمقراطية سنة ٥٠٨ ق.م، وانتصرت على الفرس في ماراثون، وبلغت ذروتها في عهد بريكليس، ثم هُزمت أمام إسبرطة في الحرب البيلوبونيزية. وخضعت للمقدونيين ثم الرومان والبيزنطيين والعثمانيين، وصارت عاصمة اليونان الحديثة سنة ١٨٣٤م."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "فيها أسّس أفلاطون الأكاديمية، وأرسطو الليقيون، وفيها حوكم سقراط، وعُرضت مسرحيات أسخيلوس وسوفوكليس ويوربيديس."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "الأكروبوليس بمعبد البارثينون ومعبد إرخثيون والبروبيلايا مسجّل في التراث العالمي، ومن معالمها الأغورا القديمة ومسرح ديونيسوس."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "ديمقراطية أثينا كانت مقصورة على المواطنين الذكور الأحرار، فلا تطابق الديمقراطية الحديثة كما يُصوّرها بعضهم."
+      ]
+    }
+  ],
+  "people": [
+    "socrates",
+    "plato",
+    "aristotle",
+    "aeschylus",
+    "sophocles",
+    "euripides"
+  ],
+  "civilizations": [
+    "greek",
+    "roman"
+  ],
+  "events": [
+    "marathon"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "apology-of-socrates"
+    }
+  ],
+  "order": 25,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "World History Encyclopedia — Athens",
+      "url": "https://www.worldhistory.org/Athens/"
+    },
+    {
+      "title": "UNESCO World Heritage Centre — Acropolis, Athens",
+      "url": "https://whc.unesco.org/en/list/404/"
+    },
+    {
+      "title": "World History Encyclopedia — Ancient Greece",
+      "url": "https://www.worldhistory.org/greece/"
+    }
+  ]
+}

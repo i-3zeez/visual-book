@@ -3,6 +3,8 @@ import { cache } from "react";
 import worldMap from "@/data/world-map.json";
 import eras from "../../content/events/eras.json";
 import events from "../../content/events/events.json";
+import history from "../../content/history/events.json";
+import { historyYear, type HistoryEventFile } from "./history-types";
 import { getAllPeople, lifeSpan, personHref, type PersonField } from "./people";
 import type { AtlasEra, AtlasEvent, AtlasField, AtlasPerson, MapCountry } from "./atlas-types";
 
@@ -58,5 +60,11 @@ export const getAtlasEvents = cache(async (): Promise<AtlasEvent[]> => {
       person: { slug: p.slug, name: p.name, href: personHref(p.slug) },
     })),
   ).filter((e) => Number.isFinite(e.year));
-  return [...getEvents(), ...own].sort((a, b) => a.year - b.year);
+  // أحداث قسم «التاريخ» (ما لم يكن في أحداث الأطلس نفسها بالسنة والبلد)
+  const base = getEvents();
+  const seen = new Set(base.map((e) => `${e.year}|${e.region}`));
+  const hist = (history as HistoryEventFile[])
+    .map((e) => ({ year: historyYear(e.date), title: e.title, region: e.region, kind: "politics" as const, href: `/history#e-${e.id}` }))
+    .filter((e) => !seen.has(`${e.year}|${e.region}`));
+  return [...base, ...hist, ...own].sort((a, b) => a.year - b.year);
 });

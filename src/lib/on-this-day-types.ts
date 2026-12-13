@@ -47,6 +47,8 @@ export interface DayItem {
   text: string;
   /** أعمال مذكورة في الذكرى (أو لصاحبها) موجودة على مَرقوم: رابط سريع بجوارها */
   works?: DayWork[];
+  /** صفحة الحدث في قسم «التاريخ» */
+  more?: string;
 }
 
 export interface DayWork { title: string; href: string; kind: "book" | "art" }

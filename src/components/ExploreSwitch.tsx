@@ -6,7 +6,7 @@ const PAGES = [
   { href: "/atlas", name: "الأطلس الزمني للثقافة" },
 ];
 
-/** تنقّل سريع بين صفحات «استكشف» الثلاث بترتيب القائمة، والحالية مميّزة */
+/** تنقّل سريع بين صفحات «استكشف» بترتيب القائمة، والحالية مميّزة */
 export function ExploreSwitch({ current, className = "atlas-links" }: { current: string; className?: string }) {
   return (
     <nav className={className} aria-label="انتقال سريع">

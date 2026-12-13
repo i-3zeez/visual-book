@@ -29,6 +29,17 @@ export const SCIENCE_LINKS: readonly ExploreLink[] = [
   { href: "/sciences/natural", name: "العلوم الطبيعيّة والتطبيقيّة", description: "استكشافُ أسرار الطبيعة والحياة والكون." },
 ];
 
+/**
+ * قائمة «التاريخ والحضارات» المنسدلة: الأقسام المنشورة فقط بتسميات المالك وأوصافه (13 ديسمبر)،
+ * تطابق HISTORY_SECTIONS في src/lib/history-types.ts. قسم جديد يُنشر ← أضِف سطره هنا.
+ */
+export const HISTORY_LINKS: readonly ExploreLink[] = [
+  { href: "/history/ages", name: "عصور ما قبل التاريخ", description: "تاريخُ الأرض والحياة قبل التدوين، من عصر الديناصورات إلى العصر الحديدي." },
+  { href: "/history/civilizations", name: "الحضارات والمدنيّات", description: "دراسةُ نشأة الحضارات وازدهارها وإرثها الإنساني." },
+  { href: "/history/cities", name: "المُدن التاريخيّة", description: "تاريخُ المُدن وعمرانها ومكانتها الحضاريّة والثقافيّة." },
+  { href: "/history#timeline", name: "الخطّ الزمني", description: "الفتوحات والمعارك والثورات وقيام الدول عبر العصور." },
+];
+
 export const EXPLORE: readonly ExploreLink[] = [
   { href: "/network", name: "شبكة العلاقات الثقافية", description: "من أثّر في من، عبر العصور والفنون" },
   { href: "/map", name: "الخريطة الثقافية", description: "اختر بلداً وتعرّف على أعلامه" },

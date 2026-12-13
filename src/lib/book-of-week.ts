@@ -1,5 +1,5 @@
 /**
- * «كتاب الأسبوع» في الرئيسية (طلب أبو سعود 12 ديسمبر 2026): يتغيّر كل أسبوع (يبدأ الأحد بتوقيت الرياض)،
+ * «كتاب الأسبوع» في الرئيسية (طلب أبو سعود 12 ديسمبر 2026): يتغيّر كل أسبوع (يبدأ السبت ٠٠:٠٠ بتوقيت الرياض، src/lib/week.ts)،
  * ولا يتكرّر كتاب في أسبوع لاحق. الترتيب سُحب عشوائياً مرّة واحدة بأوزان بحسب شهرة العمل وتقييماته
  * العالمية وأثره (الأعمال الكبرى وزنها ٦، المشهورة ٣، والباقي ١)، ثم ثُبّت هنا.
  * كتاب جديد = يُضاف في آخر القائمة (لا تُعِد ترتيب ما سبق، فالأسابيع الماضية مبنية عليه).
@@ -55,16 +55,45 @@ export const BOOK_OF_WEEK_ORDER: readonly string[] = [
   "al-mustatraf",
   "a-hunger-artist",
   "al-mustajad-1",
+  // توسيع 13 ديسمبر 2026 (طلب أبو سعود: «كثّر المختارات») — منوّعة بين العربي والعالمي
+  "iliad-1",
+  "rihlat-ibn-battuta-1",
+  "hamlet-1",
+  "sayd-al-khatir-1",
+  "apology-of-socrates",
+  "wahy-al-qalam-1",
+  "odyssey-1",
+  "al-tarif-ibn-khaldun-1",
+  "baudelaire-fleurs-du-mal",
+  "lamiyyat-al-arab",
+  "king-lear-1",
+  "adab-al-dunya-wal-din-1",
+  "aeneid-1",
+  "al-itibar-1",
+  "goethe-poems",
+  "min-al-shawqiyyat",
+  "enchiridion",
+  "tarikh-al-khulafa-1",
+  "shakespeare-sonnets",
+  "al-fakhri-1",
+  "metamorphoses-1",
+  "diwan-al-shafii",
+  "julius-caesar-1",
+  "wafayat-al-ayan-1",
+  "petrarch-canzoniere",
+  "ajaib-al-athar-1",
+  "the-tempest-1",
+  "al-nawadir-al-sultaniyya-1",
+  "sappho-poems",
+  "al-ifada-wal-itibar-1",
+  "whitman-leaves-of-grass",
+  "holderlin-poems",
+  "blake-songs",
+  "pindar-odes",
+  "wordsworth-poems",
 ];
 
-/** بداية الأسبوع الأول: الأحد 6 ديسمبر 2026، منتصف الليل بتوقيت الرياض */
-const START = Date.parse("2026-12-06T00:00:00+03:00");
-const WEEK = 7 * 24 * 60 * 60 * 1000;
-
-/** رقم الأسبوع منذ البداية (0 = أسبوع 6–12 ديسمبر 2026) */
-export function weekIndex(now: number = Date.now()) {
-  return Math.max(0, Math.floor((now - START) / WEEK));
-}
+export { weekIndex } from "./week";
 
 /** كتاب أسبوع معيّن؛ بعد نفاد القائمة يعود إلى أولها (أضف كتباً جديدة قبل ذلك) */
 export function bookOfWeek(index: number) {

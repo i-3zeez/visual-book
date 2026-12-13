@@ -330,6 +330,38 @@ try {
   }
 }
 
+// ——— مدينة الأسبوع (content/city-of-week/reports) ———
+{
+  const CW = path.join(ROOT, "content", "city-of-week", "reports");
+  const W0 = Date.parse("2026-12-05T00:00:00+03:00");
+  const byYear = new Map();
+  for (const f of (await readdir(CW).catch(() => [])).filter((f) => f.endsWith(".json"))) {
+    const where = (m) => `مدينة الأسبوع ${f}: ${m}`;
+    const r = await readJson(path.join(CW, f));
+    for (const k of ["id", "city", "status", "from", "name", "country", "countryCode", "continent", "tagline", "hero", "coords", "sources", "reviewed"])
+      if (r[k] === undefined) errors.push(where(`الحقل ${k} مفقود`));
+    if (`${r.id}.json` !== f) errors.push(where("id لا يطابق اسم الملف"));
+    const t = Date.parse(`${r.from}T00:00:00+03:00`);
+    if (!Number.isFinite(t) || (t - W0) % (7 * 864e5) !== 0) errors.push(where(`from يجب أن يكون سبتاً (بداية أسبوع): ${r.from}`));
+    if (!["draft", "approved"].includes(r.status)) errors.push(where(`status غير معروف: ${r.status}`));
+    if (r.status === "approved" && !(r.approval?.by && r.approval?.date)) errors.push(where("معتمد بلا approval {by, date}"));
+    if (!r.hero?.commons || !r.hero?.author || !r.hero?.license) errors.push(where("صورة الغلاف تحتاج commons وauthor وlicense"));
+    for (const g of r.gallery ?? []) if (!g.commons || !g.author || !g.license) errors.push(where(`صورة بلا توثيق: ${g.commons}`));
+    const n = r.sources?.length ?? 0;
+    for (const s of r.sources ?? []) {
+      if (!s.url || !s.title || !s.publisher) errors.push(where("مصدر ناقص (title/publisher/url)"));
+      if (/wikipedia\.org/.test(s.url ?? "")) errors.push(where(`ويكيبيديا ليست مصدراً: ${s.url}`));
+      if (/[?&]utm_/.test(s.url ?? "")) errors.push(where(`رابط فيه utm: ${s.url}`));
+    }
+    const refs = JSON.stringify(r).match(/"refs":\[[^\]]*\]/g) ?? [];
+    for (const m of refs) for (const x of JSON.parse(m.slice(7))) if (x < 1 || x > n) errors.push(where(`مرجع رقم ${x} خارج قائمة المصادر`));
+    // لا تتكرّر مدينة في السنة نفسها إلا بقرار إداري (repeatApproved)
+    const key = `${r.city}@${String(r.from).slice(0, 4)}`;
+    if (byYear.has(key) && !r.repeatApproved) errors.push(where(`المدينة ${r.city} مكرّرة في سنة ${key.split("@")[1]} (مع ${byYear.get(key)})`));
+    byYear.set(key, f);
+  }
+}
+
 // ——— «التاريخ والحضارات» ———
 {
   const { readFile } = await import("node:fs/promises");

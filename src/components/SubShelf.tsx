@@ -60,7 +60,8 @@ export async function SubShelfContent({ shelf, sub, preview, rail }: { shelf: Sh
     if (rail) return <ArtGallery artworks={artworks} label={sub.name} rail />;
     return <ArtGallery artworks={artworks} label={sub.name} limit={preview ? 6 : undefined} />;
   }
-  const books = booksInSub(await getAllBooks(), shelf.id, sub.id);
+  // رفّ مضمَّن (الشعر والخواطر داخل «المكتبة»): أعماله كلها، و«عرض الكل» يأخذ إلى صفحته
+  const books = sub.source === "shelf" ? (await getAllBooks()).filter((b) => b.shelf === sub.id) : booksInSub(await getAllBooks(), shelf.id, sub.id);
   if (!books.length) return <p className="subshelf-desc subshelf-soon">تُضاف كتب هذا القسم قريباً.</p>;
   if (rail) return <ShelfGrid books={books} label={sub.name} rail />;
   return <ShelfGrid books={books} label={sub.name} limit={preview ? 4 : undefined} />;
@@ -73,6 +74,7 @@ export async function SubShelfSections({ shelf }: { shelf: ShelfDef }) {
       sub.source === "artworks" ? (await getAllArtworks()).length
         : sub.source === "poets" ? (await modernPoets()).length
         : sub.source === "books" ? groupParts(booksInSub(await getAllBooks(), shelf.id, sub.id)).length
+        : sub.source === "shelf" ? groupParts((await getAllBooks()).filter((b) => b.shelf === sub.id)).length
         : null),
   );
   const carousel = true;

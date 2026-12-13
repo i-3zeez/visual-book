@@ -3,15 +3,16 @@
 import { IntentLink as Link } from "./IntentLink";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
+import { NESTED_SHELVES, SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
 import { authEnabled, useMe } from "@/lib/auth";
 
 const shelves = SHELVES as readonly ShelfDef[];
+const getShelfSubs = (id: string) => shelves.find((s) => s.id === id)?.subs ?? [];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
-/** رفوف تُعرض داخل قوائم مجمّعة: «الأدب» (الشعر والخواطر) و«الفن» (الموسيقى واللوحات) */
-const GROUPED = new Set(["poetry", "reflections", "art"]);
+/** رفوف تُعرض داخل قوائم مجمّعة: الشعر والخواطر داخل «المكتبة» (طلب المالك 13 ديسمبر، وأُزيل «الأدب»)، واللوحات داخل «الفنون» */
+const GROUPED = new Set([...NESTED_SHELVES, "art"]);
 
 /** يغلق القائمة عند الضغط خارجها أو بزرّ Esc */
 function useDismiss(open: boolean, close: () => void, ref: React.RefObject<HTMLElement | null>) {
@@ -89,17 +90,14 @@ export function SiteNav() {
   }, [sheet]);
 
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
-  const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
+  const shelfActive = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
+  /** الرفّ نشط في القائمة إن كنّا فيه أو في رفّ مضمَّن داخله («المكتبة» تنشط في الشعر والخواطر) */
+  const active = (id: string) => shelfActive(id) || (getShelfSubs(id).some((x) => x.source === "shelf" && shelfActive(x.id)));
 
   /** «الفن»: ينسدل منه الموسيقى واللوحات الفنية فقط، وفرعا اللوحات داخل صفحتها */
   const artLinks: ExploreLink[] = [
     ...MAIN_SECTIONS.map((m) => ({ href: m.href, name: m.name, description: MUSIC_DESC })),
     { href: "/shelves/art", name: "اللوحات الفنية", description: shelves.find((s) => s.id === "art")!.description },
-  ];
-  /** «الأدب»: ينسدل منه الشعر والخواطر فقط، ولكلٍّ فروعه داخل صفحته */
-  const proseLinks: ExploreLink[] = [
-    { href: "/shelves/poetry", name: "الشعر", description: shelves.find((s) => s.id === "poetry")!.description },
-    { href: "/shelves/reflections", name: "الخواطر", description: shelves.find((s) => s.id === "reflections")!.description },
   ];
   const artActive = MAIN_SECTIONS.some((m) => mainActive(m.match)) || active("art") || pathname.startsWith("/art/");
 
@@ -188,8 +186,7 @@ export function SiteNav() {
             <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
           ),
         )}
-        {menu("prose", "الأدب", proseLinks, active("poetry") || active("reflections"))}
-        {/* الترتيب (طلب المالك 11 ديسمبر مساءً): الكتب، الأدب، العلوم، الفنون */}
+        {/* الترتيب: المكتبة (وفيها الشعر والخواطر)، العلوم، التاريخ، الفنون */}
         {menu("sciences", "المعارف والعلوم", SCIENCE_LINKS, pathname === "/sciences" || pathname.startsWith("/sciences/"))}
         {/* «التاريخ والحضارات» بعد «المعارف والعلوم» (موافقة المالك 13 ديسمبر) */}
         {menu("history", "التاريخ والحضارات", HISTORY_LINKS, pathname === "/history" || pathname.startsWith("/history/"))}
@@ -240,7 +237,6 @@ export function SiteNav() {
                 <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
               ),
             )}
-            {sheetMenu("prose", "الأدب", proseLinks)}
             {sheetMenu("sciences", "المعارف والعلوم", SCIENCE_LINKS)}
             {sheetMenu("history", "التاريخ والحضارات", HISTORY_LINKS)}
             {sheetMenu("arts", "الفنون", artLinks)}

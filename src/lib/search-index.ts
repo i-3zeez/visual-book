@@ -33,10 +33,10 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
   const out: SearchEntry[] = [];
 
   // الأقسام نفسها
-  out.push({ t: "المكتبة", h: "/", k: "section", s: ["pages"], x: "الرئيسية مَرقوم" });
+  out.push({ t: "الرئيسية", h: "/", k: "section", s: ["pages"], x: "مَرقوم" });
   for (const shelf of SHELVES as readonly ShelfDef[]) {
     out.push({ t: shelf.name, d: shelf.description, h: `/shelves/${shelf.id}`, k: "section", s: ["pages"], x: shelf.short, w: 2 });
-    for (const sub of shelf.subs ?? []) {
+    for (const sub of (shelf.subs ?? []).filter((x) => !x.href)) {
       out.push({ t: sub.name, d: shelf.short, h: subHref(shelf.id, sub.id), k: "section", s: ["pages"], x: sub.description, w: 1 });
     }
   }

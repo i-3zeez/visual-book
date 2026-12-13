@@ -21,13 +21,13 @@ export const KIND_LABEL: Record<HistoryKind, string> = {
 
 /** حقب الخطّ الزمني (السنوات ميلادية، والسالب قبل الميلاد) */
 export const HISTORY_ERAS: readonly { id: string; name: string; from: number; to: number; note: string }[] = [
-  { id: "before-islam", name: "ما قبل الإسلام", from: -9999, to: 609, note: "من سومر ومصر القديمة إلى الإغريق والرومان وعرب الجاهلية." },
+  { id: "before-islam", name: "ما قبل الإسلام", from: -9999, to: 609, note: "من سومر ومصر القديمة إلى الإغريق والرومان وعرب الجاهليّة." },
   { id: "prophetic", name: "العهد النبوي", from: 610, to: 632, note: "البعثة والهجرة والغزوات وفتح مكة المكرمة." },
   { id: "rashidun", name: "الخلافة الراشدة", from: 633, to: 660, note: "فتوح الشام والعراق ومصر وفارس." },
-  { id: "umayyad", name: "الدولة الأموية", from: 661, to: 749, note: "من دمشق امتدت الدولة إلى الأندلس والسند." },
-  { id: "abbasid", name: "العصر العباسي وعصر الدول", from: 750, to: 1257, note: "بغداد وقرطبة والقاهرة، والحروب الصليبية." },
-  { id: "mamluk-ottoman", name: "المماليك والعثمانيون", from: 1258, to: 1797, note: "عين جالوت وفتح القسطنطينية وسقوط غرناطة." },
-  { id: "modern", name: "العصر الحديث", from: 1798, to: 1944, note: "الثورات الكبرى، والدولة السعودية، ومقاومة الاستعمار." },
+  { id: "umayyad", name: "الدولة الأمويّة", from: 661, to: 749, note: "من دمشق امتدت الدولة إلى الأندلس والسند." },
+  { id: "abbasid", name: "العصر العباسي وعصر الدول", from: 750, to: 1257, note: "بغداد وقرطبة والقاهرة، والحروب الصليبيّة." },
+  { id: "mamluk-ottoman", name: "المماليك والعثمانيون", from: 1258, to: 1797, note: "عين جالوت وفتح القسطنطينيّة وسقوط غرناطة." },
+  { id: "modern", name: "العصر الحديث", from: 1798, to: 1944, note: "الثورات الكبرى، والدولة السعوديّة، ومقاومة الاستعمار." },
   { id: "contemporary", name: "العصر المعاصر", from: 1945, to: 9999, note: "استقلال الدول وقيام الاتحادات." },
 ];
 
@@ -159,7 +159,7 @@ export interface HistoryEntry {
 }
 
 /** خانات القالب بالترتيب. ما يبدأ بـ@ يُبنى آلياً من الروابط */
-export const TEMPLATES: Record<"ages" | "civilizations" | "cities", { id: string; title: string }[]> = {
+export const TEMPLATES: Record<"ages" | "civilizations" | "cities" | "states", { id: string; title: string }[]> = {
   civilizations: [
     { id: "@map", title: "خريطة تاريخيّة" },
     { id: "origins", title: "النشأة والتطوّر" },
@@ -193,6 +193,23 @@ export const TEMPLATES: Record<"ages" | "civilizations" | "cities", { id: string
     { id: "@civs", title: "عصور وحضارات مرتبطة" },
     { id: "@works", title: "في مَرقوم" },
     { id: "disputes", title: "بين العلم والشائع" },
+  ],
+  states: [
+    { id: "@map", title: "خريطة تاريخيّة" },
+    { id: "origins", title: "النشأة والتأسيس" },
+    { id: "rulers", title: "أبرز الحكّام" },
+    { id: "expansion", title: "التوسّع والحدود" },
+    { id: "politics", title: "نظام الحكم والإدارة" },
+    { id: "@cities", title: "العواصم وأبرز المُدن" },
+    { id: "economy", title: "الاقتصاد والمجتمع" },
+    { id: "culture", title: "العلم والثقافة والعمران" },
+    { id: "@people", title: "أبرز الأعلام" },
+    { id: "@events", title: "الأحداث التاريخيّة" },
+    { id: "fall", title: "الضعف والنهاية" },
+    { id: "legacy", title: "الإرث" },
+    { id: "@civs", title: "دُول وحضارات مرتبطة" },
+    { id: "disputes", title: "بين الرواية والتاريخ" },
+    { id: "@works", title: "في مَرقوم" },
   ],
   cities: [
     { id: "founding", title: "النشأة" },

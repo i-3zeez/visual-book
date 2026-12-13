@@ -1,0 +1,97 @@
+{
+  "slug": "julius-caesar",
+  "name": "يوليوس قيصر",
+  "nameLatin": "Julius Caesar",
+  "epithet": "القائد الذي أنهى الجمهوريّة",
+  "fields": [
+    "history"
+  ],
+  "roles": [
+    "قائد عسكري",
+    "سياسي",
+    "مؤرّخ"
+  ],
+  "country": "IT",
+  "countries": [
+    "FR",
+    "EG"
+  ],
+  "era": "العصر الروماني",
+  "born": {
+    "year": -100,
+    "label": "١٠٠ ق.م",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.89,
+      "lon": 12.49
+    }
+  },
+  "died": {
+    "year": -44,
+    "label": "١٥ مارس ٤٤ ق.م",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.89,
+      "lon": 12.49
+    }
+  },
+  "summary": "قائد وسياسي روماني، فتح بلاد الغال، وانتصر في الحرب الأهليّة، فصار حاكماً مطلقاً لروما، واغتيل سنة ٤٤ ق.م، وكانت نهايته بداية تحوّل الجمهوريّة إلى إمبراطوريّة.",
+  "portrait": {
+    "commons": "Retrato de Julio César (26724093101).jpg",
+    "alt": "تمثال نصفي ليوليوس قيصر"
+  },
+  "bio": {
+    "early": [
+      "وُلد في روما لأسرة أرستقراطيّة عريقة متوسّطة الثراء، وتدرّج في المناصب السياسيّة."
+    ],
+    "life": [
+      "تحالف مع بومبي وكراسوس فيما يُعرف بالحلف الثلاثي الأوّل، ونال قنصليّة روما سنة ٥٩ ق.م.",
+      "قاد حروب الغال (٥٨–٥٠ ق.م) وكتب عنها مذكّراته، ثم عبر نهر الروبيكون بجيشه سنة ٤٩ ق.م فاندلعت الحرب الأهليّة، وانتصر على بومبي.",
+      "أقام في مصر زمناً وتحالف مع كليوباترا، وأصلح التقويم الروماني فصار يُعرف بالتقويم اليولياني."
+    ],
+    "death": [
+      "اغتاله جماعة من أعضاء مجلس الشيوخ في روما يوم ١٥ مارس ٤٤ ق.م خوفاً من أن يجعل نفسه ملكاً."
+    ],
+    "distinction": [
+      "مذكّرات «حروب الغال» من أوضح نصوص النثر اللاتيني.",
+      "التقويم اليولياني الذي بقي معمولاً به في أوروبا حتى القرن السادس عشر، ومنه أخذ شهر يوليو اسمه."
+    ]
+  },
+  "works": [
+    {
+      "title": "حروب الغال",
+      "kind": "تاريخ"
+    },
+    {
+      "title": "الحرب الأهليّة",
+      "kind": "تاريخ"
+    }
+  ],
+  "relations": [
+    {
+      "to": "cleopatra",
+      "type": "family",
+      "note": "تحالف قيصر وكليوباترا، ووُلد لهما ابن هو بطليموس قيصرون.",
+      "source": {
+        "name": "World History Encyclopedia — Cleopatra VII",
+        "url": "https://www.worldhistory.org/Cleopatra_VII/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "World History Encyclopedia — Caesar: The Flawed Genius",
+      "url": "https://www.worldhistory.org/article/2748/caesar-the-flawed-genius/"
+    },
+    {
+      "name": "World History Encyclopedia — Julius Caesar",
+      "url": "https://www.worldhistory.org/Julius_Caesar/"
+    },
+    {
+      "name": "World History Encyclopedia — The Assassination of Julius Caesar",
+      "url": "https://www.worldhistory.org/article/803/the-assassination-of-julius-caesar/"
+    }
+  ]
+}

@@ -170,7 +170,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
 // ——— الأعلام والمدارس: content/people/<slug>.json و content/schools/<slug>.json (src/lib/people-types.ts) ———
 {
   const CONTENT = path.dirname(BOOKS_DIR);
-  const FIELDS = ["literature", "poetry", "philosophy", "science", "painting", "music"];
+  const FIELDS = ["literature", "poetry", "philosophy", "science", "painting", "music", "history"];
   const REL = ["influenced", "taught", "patron", "inspired", "translated", "wrote-about", "friend", "rival", "collaborated", "met", "family"];
   const ISO2 = /^[A-Z]{2}$/;
   const load = async (dir) => {
@@ -209,7 +209,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
     if (!p.roles?.length) errors.push(where("roles مفقودة"));
     if (p.gender !== undefined && p.gender !== "female") errors.push(where(`gender إمّا "female" أو يُحذف (${p.gender})`));
     // صفة مؤنّثة بلا gender: عناوين السيرة ستُكتب بالمذكّر («قصة حياته»)
-    if (!p.gender && (p.roles ?? []).some((r) => /ة$/.test(r.split(" ")[0]) && !["راوية", "علّامة", "رحّالة"].includes(r.split(" ")[0])))
+    if (!p.gender && (p.roles ?? []).some((r) => /ة$/.test(r.split(" ")[0]) && !["راوية", "علّامة", "رحّالة", "خليفة"].includes(r.split(" ")[0])))
       warnings.push(where(`الأدوار مؤنّثة (${p.roles.join("، ")}): أضف "gender": "female"`));
     if (!p.born && !p.died) errors.push(where("يلزم تاريخ الميلاد أو الوفاة على الأقل"));
     checkDate(where, p.born, "الميلاد");

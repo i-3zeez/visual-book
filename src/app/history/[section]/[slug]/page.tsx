@@ -65,7 +65,7 @@ export default async function HistoryEntryPage({ params }: Props) {
   /** محتوى كل خانة في القالب، وما لا محتوى له لا يظهر */
   const block = (id: string): ReactNode => {
     switch (id) {
-      case "@map": return e.map ? <Figure img={e.map} alt={`خريطة ${e.name}`} note="(حدود تقريبية)" /> : null;
+      case "@map": return e.map ? <Figure img={e.map} alt={`خريطة ${e.name}`} note="(حدود تقريبيّة)" /> : null;
       case "@cities": return linkedCities.length ? <EntryCards entries={linkedCities} /> : null;
       case "@civs": return linkedOther.length ? (
         <div className="hx-city-chips hx-chips-start">{linkedOther.map((x) => <Link key={`${x.section}/${x.slug}`} href={historyHref(x.section, x.slug)} className="pp-chip">{x.name}</Link>)}</div>
@@ -144,10 +144,10 @@ export default async function HistoryEntryPage({ params }: Props) {
             <ul className="pp-sources">
               {e.sources.map((x, k) => <li key={k}><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title}</a></li>)}
               {[e.image, e.map].filter((x): x is HistoryImage => !!x).map((img) => (
-                <li key={img.commons}>{img === e.map ? "الخريطة" : "الصورة"}: <a href={commonsPage(img.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a>{img.author ? `، ${img.author}` : ""} ({img.license ?? "ملكية عامة"})</li>
+                <li key={img.commons}>{img === e.map ? "الخريطة" : "الصورة"}: <a href={commonsPage(img.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a>{img.author ? `، ${img.author}` : ""} ({img.license ?? "ملكيّة عامة"})</li>
               ))}
             </ul>
-            <p className="source-note">النص مكتوب لمَرقوم بصياغة أصلية اعتماداً على المصادر المذكورة. آخر مراجعة: {reviewedText(e.reviewed)}.</p>
+            <p className="source-note">النص مكتوب لمَرقوم بصياغة أصليّة اعتماداً على المصادر المذكورة. آخر مراجعة: {reviewedText(e.reviewed)}.</p>
           </section>
           <nav className="pp-pager" aria-label={`التنقّل في ${s.name}`}>
             {prev ? <Link href={historyHref(prev.section, prev.slug)} className="pp-pager-link pp-pager-prev" data-touch-fx><small>→ السابق</small><strong>{prev.name}</strong></Link> : <span />}

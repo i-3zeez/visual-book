@@ -1,0 +1,83 @@
+{
+  "slug": "augustus",
+  "name": "أغسطس",
+  "nameLatin": "Augustus",
+  "epithet": "أوّل أباطرة روما",
+  "fields": [
+    "history"
+  ],
+  "roles": [
+    "إمبراطور"
+  ],
+  "country": "IT",
+  "era": "العصر الروماني",
+  "born": {
+    "year": -63,
+    "label": "٦٣ ق.م",
+    "place": {
+      "name": "روما",
+      "country": "IT",
+      "lat": 41.89,
+      "lon": 12.49
+    }
+  },
+  "died": {
+    "year": 14,
+    "date": "0014-08-19",
+    "label": "١٩ أغسطس ١٤م",
+    "place": {
+      "name": "نولا",
+      "country": "IT",
+      "lat": 40.93,
+      "lon": 14.53
+    }
+  },
+  "summary": "أوكتافيان ابن أخت يوليوس قيصر بالتبنّي، انتصر في الحروب الأهليّة، فصار أوّل أباطرة روما سنة ٢٧ ق.م، وبدأ في عهده «السلام الروماني».",
+  "portrait": {
+    "commons": "Augustus Bevilacqua Glyptothek Munich 317.jpg",
+    "alt": "تمثال نصفي لأغسطس في متحف ميونخ"
+  },
+  "bio": {
+    "early": [
+      "وُلد باسم غايوس أوكتافيوس، وتبنّاه خاله الأكبر يوليوس قيصر في وصيّته، فورث اسمه وأنصاره وهو في التاسعة عشرة."
+    ],
+    "life": [
+      "تحالف مع مارك أنطونيو وليبيدوس، ثم انفرد بالسلطة بعد انتصاره على أنطونيو وكليوباترا في معركة أكتيوم سنة ٣١ ق.م، وضمّ مصر.",
+      "منحه مجلس الشيوخ لقب «أغسطس» سنة ٢٧ ق.م، فحكم إمبراطوراً مع الإبقاء على مظاهر الجمهوريّة، ونظّم الجيش والولايات والضرائب."
+    ],
+    "death": [
+      "توفّي في نولا جنوب إيطاليا سنة ١٤م بعد أكثر من أربعين سنة في الحكم، وخلفه ربيبه تيبيريوس."
+    ],
+    "distinction": [
+      "أسّس نظام الحكم الإمبراطوري (البرنسيباتوس) الذي بقي قروناً.",
+      "رعى الشعراء فيرجيل وهوراس وأوفيد، وسُمّي شهر أغسطس باسمه."
+    ]
+  },
+  "works": [
+    {
+      "title": "أعمال أغسطس الإلهي (سجلّ إنجازاته)",
+      "kind": "نقش"
+    }
+  ],
+  "relations": [
+    {
+      "to": "julius-caesar",
+      "type": "family",
+      "note": "تبنّاه يوليوس قيصر، وهو خاله الأكبر، في وصيّته.",
+      "source": {
+        "name": "World History Encyclopedia — The Principate of Augustus",
+        "url": "https://www.worldhistory.org/article/2363/the-principate-of-augustus/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "World History Encyclopedia — The Principate of Augustus",
+      "url": "https://www.worldhistory.org/article/2363/the-principate-of-augustus/"
+    },
+    {
+      "name": "World History Encyclopedia — Augustus",
+      "url": "https://www.worldhistory.org/augustus/"
+    }
+  ]
+}

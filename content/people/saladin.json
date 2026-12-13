@@ -1,0 +1,89 @@
+{
+  "slug": "saladin",
+  "name": "صلاح الدين الأيوبي",
+  "fullName": "الملك الناصر صلاح الدين يوسف بن أيّوب",
+  "nameLatin": "Saladin",
+  "epithet": "محرّر بيت المقدس",
+  "fields": [
+    "history"
+  ],
+  "roles": [
+    "سلطان",
+    "قائد عسكري"
+  ],
+  "country": "EG",
+  "countries": [
+    "IQ",
+    "SY",
+    "PS"
+  ],
+  "era": "العصر الأيوبي",
+  "born": {
+    "year": 1137,
+    "label": "٥٣٢هـ / ١١٣٧م تقريباً",
+    "place": {
+      "name": "تكريت",
+      "country": "IQ",
+      "lat": 34.6,
+      "lon": 43.68
+    }
+  },
+  "died": {
+    "year": 1193,
+    "date": "1193-03-04",
+    "label": "٢٧ صفر ٥٨٩هـ / ٤ مارس ١١٩٣م",
+    "place": {
+      "name": "دمشق",
+      "country": "SY",
+      "lat": 33.51,
+      "lon": 36.29
+    }
+  },
+  "summary": "مؤسّس الدولة الأيوبيّة، وحّد مصر والشام، وانتصر في حطّين، واسترد بيت المقدس سنة ٥٨٣هـ/١١٨٧م، واشتهر بالعدل والتسامح حتى عند خصومه.",
+  "portrait": {
+    "src": "/portraits/saladin.svg",
+    "alt": "رسم تخيّلي لـصلاح الدين الأيوبي",
+    "imagined": true
+  },
+  "bio": {
+    "early": [
+      "وُلد في تكريت لأسرة كرديّة كان أبوه نجم الدين أيّوب والياً على قلعتها، ونشأ في بعلبك ودمشق في خدمة الزنكيين."
+    ],
+    "life": [
+      "رافق عمّه أسد الدين شيركوه في حملاته على مصر، فصار وزيراً للخليفة الفاطمي العاضد سنة ٥٦٤هـ/١١٦٩م، ثم أنهى الخلافة الفاطميّة سنة ٥٦٧هـ/١١٧١م.",
+      "بعد وفاة نور الدين زنكي ضمّ دمشق وحلب والموصل، فأحاط بالإمارات الصليبيّة، وانتصر في حطّين في ٢٤ ربيع الآخر ٥٨٣هـ (٤ يوليو ١١٨٧م)، ثم دخل بيت المقدس صلحاً.",
+      "واجه الحملة الصليبيّة الثالثة بقيادة ريتشارد قلب الأسد، فانتهت بصلح الرملة سنة ٥٨٨هـ/١١٩٢م."
+    ],
+    "death": [
+      "توفّي في دمشق بعد أشهر من الصلح، ودُفن قرب الجامع الأموي، ولم يترك من المال إلّا القليل."
+    ],
+    "distinction": [
+      "توحيد مصر والشام والجزيرة في جبهة واحدة بعد عقود من التفرّق.",
+      "معاملته لأهل بيت المقدس عند دخوله، التي أثنى عليها المؤرّخون المسلمون والأوروبيّون."
+    ]
+  },
+  "works": [
+    {
+      "title": "قلعة صلاح الدين في القاهرة",
+      "kind": "عمارة"
+    }
+  ],
+  "sources": [
+    {
+      "name": "World History Encyclopedia — Saladin & the Unification of the Muslim Front",
+      "url": "https://www.worldhistory.org/article/1384/saladin--the-unification-of-the-muslim-front-1169/"
+    },
+    {
+      "name": "World History Encyclopedia — Saladin's Conquest of Jerusalem",
+      "url": "https://www.worldhistory.org/article/1553/saladins-conquest-of-jerusalem-1187-ce/"
+    },
+    {
+      "name": "World History Encyclopedia — Timeline: Saladin",
+      "url": "https://www.worldhistory.org/timeline/Saladin/"
+    },
+    {
+      "name": "World History Encyclopedia — Third Crusade",
+      "url": "https://www.worldhistory.org/Third_Crusade/"
+    }
+  ]
+}

@@ -8,8 +8,20 @@
 .weekly-grid.n-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .weekly-slot { display: flex; min-width: 0; }
 .weekly-more { text-align: center; margin: 1.1rem 0 0; }
-.weekly-more a { color: var(--accent); text-decoration: none; background: linear-gradient(currentColor, currentColor) bottom / 0 1px no-repeat; transition: background-size 0.3s; }
-.weekly-more a:hover { background-size: 100% 1px; }
+.weekly-more a {
+  display: inline-flex; align-items: center; gap: 0.5rem; overflow: hidden;
+  color: var(--accent); text-decoration: none; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 999px; padding: 0.35rem 1.2rem;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease), background-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+.weekly-more a span { display: inline-block; transition: transform 0.3s var(--ease); }
+@media (hover: hover) {
+  .weekly-more a:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); transform: translateY(-2px); box-shadow: 0 6px 18px -10px var(--accent); }
+  .weekly-more a:hover span { transform: translateX(-5px); }
+}
+.weekly-more a:focus-visible span, .weekly-more a[data-fx-on] span { transform: translateX(-5px); }
+html[dir="ltr"] .weekly-more a span { transform: scaleX(-1); }
+html[dir="ltr"] .weekly-more a:hover span { transform: scaleX(-1) translateX(-5px); }
 
 .featured.week-card {
   display: flex; flex-direction: column; gap: 0; flex: 1; min-width: 0;

@@ -5,7 +5,6 @@ import { BookProgress, ReadActions } from "@/components/BookProgress";
 import { WeekPick } from "@/components/WeekPick";
 import { cityImageUrl, cityReportHref, citySchedule, type CityReport } from "@/lib/city-of-week";
 import type { BookSummary } from "@/lib/types";
-import { weekRangeLabel } from "@/lib/week";
 
 /**
  * «مختارات مَرقوم الأسبوعيّة» في الرئيسية (طلب أبو سعود 13 ديسمبر 2026): بطاقات متجاورة بالمقاس نفسه.
@@ -43,7 +42,7 @@ export function WeeklyPicks({ thisWeek, books, describe, cities }: {
       <div className={`weekly-grid n-${picks.length}`}>
         {picks.map((p) => <div key={p.id} className="weekly-slot">{p.node}</div>)}
       </div>
-      <p className="weekly-more"><Link href="/weekly">أرشيف مختارات مَرقوم</Link></p>
+      <div className="weekly-more"><Link href="/weekly" data-touch-fx>أرشيف مختارات مَرقوم <span aria-hidden="true">←</span></Link></div>
     </section>
   );
 }
@@ -59,7 +58,6 @@ function BookCard({ book, week, describe }: { book: BookSummary; week: number; d
         <h2><Link href={`/books/${book.slug}`}>{book.title}</Link></h2>
         <div className="meta">{book.author}{book.subtitle ? ` · ${book.subtitle}` : ""}</div>
         <p>{describe(book)}</p>
-        <div className="week-when">{weekRangeLabel(week)}</div>
         <ReadActions slug={book.slug} pageIds={book.pageIds} />
         <BookProgress slug={book.slug} pageIds={book.pageIds} />
       </div>
@@ -84,7 +82,6 @@ function CityCard({ report: r, week }: { report: CityReport; week: number }) {
         </h2>
         <div className="meta">{r.country}</div>
         <p>{r.tagline}</p>
-        <div className="week-when">{weekRangeLabel(week)}</div>
         <div className="actions"><Link href={href} className="btn btn-primary">استكشف المدينة</Link></div>
       </div>
     </article>

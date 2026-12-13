@@ -2,8 +2,6 @@ import Link from "next/link";
 import { getAllBooks } from "@/lib/books";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
-import { BookProgress, ReadActions } from "@/components/BookProgress";
-import { BookCover } from "@/components/BookCover";
 import { ShelfGrid } from "@/components/Shelf";
 import { groupParts } from "@/lib/book-parts";
 import { ShelfBrowser } from "@/components/SubShelf";
@@ -12,10 +10,12 @@ import { HeroLogoFx } from "@/components/HeroLogoFx";
 import { getAllArtworks } from "@/lib/art";
 import { ArtGallery } from "@/components/Art";
 import { Rail, RailMore } from "@/components/Rail";
-import { WeekPick } from "@/components/WeekPick";
+import { WeeklyPicks } from "@/components/WeeklyPicks";
+import { getCityReports } from "@/lib/city-of-week";
 import { bookOfWeek, weekIndex } from "@/lib/book-of-week";
 import { arabicNumber } from "@/lib/text";
 import "@/app/on-this-day.css";
+import "@/app/weekly.css";
 import { getIssues, issueHref } from "@/lib/magazine";
 import { MagazineCover } from "@/components/MagazineCover";
 import { ShelfSortBar } from "@/components/ShelfSort";
@@ -37,6 +37,7 @@ export default async function LibraryPage() {
   const thisWeek = weekIndex();
   const weekly = Array.from({ length: 9 }, (_, k) => ({ week: thisWeek + k, book: bySlug.get(bookOfWeek(thisWeek + k)) }))
     .filter((w): w is { week: number; book: NonNullable<typeof w.book> } => !!w.book);
+  const cityReports = await getCityReports();
   const issue = (await getIssues())[0];
   const linker = await getPersonLinker();
   const moodEligible = await getMoodEligible();
@@ -60,26 +61,8 @@ export default async function LibraryPage() {
 
         <MoodPicker eligible={moodEligible} />
 
-        {weekly.length > 0 && (
-          <WeekPick items={weekly.map(({ week, book: featured }) => ({
-            week,
-            node: (
-              <section className="featured" aria-label="كتاب الأسبوع">
-                <Link href={`/books/${featured.slug}`} aria-label={featured.title}>
-                  <BookCover book={featured} eager />
-                </Link>
-                <div>
-                  <div className="eyebrow">كتاب الأسبوع</div>
-                  <h2><Link href={`/books/${featured.slug}`}>{featured.title}</Link></h2>
-                  <div className="meta">{featured.author}{featured.subtitle ? ` · ${featured.subtitle}` : ""}</div>
-                  <p>{linkPeople(featured.description, { linker })}</p>
-                  <ReadActions slug={featured.slug} pageIds={featured.pageIds} />
-                  <BookProgress slug={featured.slug} pageIds={featured.pageIds} />
-                </div>
-              </section>
-            ),
-          }))} />
-        )}
+        <WeeklyPicks thisWeek={thisWeek} books={weekly} cities={cityReports}
+          describe={(b) => linkPeople(b.description, { linker })} />
 
         {issue && (
           <section className="mag-home" aria-label="مجلّة مَرقوم الشهرية">

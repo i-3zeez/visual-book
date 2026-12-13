@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { AdminPanel } from "@/components/AdminPanel";
+import { CityWeekSchedule } from "@/components/CityWeekSchedule";
 import { getAllBooks } from "@/lib/books";
 import "@/app/visitors.css";
 
@@ -21,6 +22,7 @@ export default async function AdminPage() {
           <div className="ornament" aria-hidden>✦</div>
         </section>
         <AdminPanel books={books} />
+        <CityWeekSchedule />
       </main>
       <SiteFooter />
     </>

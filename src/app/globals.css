@@ -2322,15 +2322,15 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .mg-term .mq-scale { margin: 0.4rem 0 0.2rem; }
 .mg-term .mq-note { min-width: 2.2rem; padding: 0.1rem 0.35rem; font-size: 0.85rem; }
 .mg-term .mq-step { min-width: 1.3rem; font-size: 0.72rem; }
-.mg-fold { margin-top: 0.35rem; }
-.mg-fold > summary {
-  cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 0.35rem;
-  font-size: 0.85rem; color: var(--accent); border-bottom: 1px dashed currentColor; line-height: 1.6;
-}
-.mg-fold > summary::-webkit-details-marker { display: none; }
-.mg-fold > summary::after { content: "▾"; font-size: 0.8em; transition: transform 0.25s var(--ease); }
-.mg-fold[open] > summary::after { transform: rotate(180deg); }
-.mg-fold[open] > summary { margin-bottom: 0.3rem; }
+.mg-fold { margin-top: 0; }
+.mg-fold > summary { display: none; }
+.mg-fold[open] { margin-top: 0.4rem; padding-top: 0.4rem; border-top: 1px dashed var(--line); }
+.mg-term.mg-term:has(.mg-fold) { cursor: pointer; }
+.mg-term.mg-term:has(.mg-fold) :is(.mg-fold[open] *) { cursor: auto; }
+.mg-term.mg-term:has(.mg-fold) :is(a, audio, button) { cursor: pointer; }
+.mg-term.mg-term:focus-visible { outline: 2px solid var(--gold, #c9a45c); outline-offset: 2px; }
+.mg-term.mg-term[data-open]::before { opacity: 1; background: var(--card-gold); filter: drop-shadow(0 0 4px var(--card-gold)); }
+.mg-term.mg-term[data-open] { border-color: var(--gold, #c9a45c); }
 .mg-fold p, .mg-fold .mg-examples { font-size: 0.92rem; }
 .mg-defs.mg-defs > div { position: relative; isolation: isolate; padding-block: 0.6rem; padding-inline: 2.15rem 0.8rem; border-radius: 12px; transition: border-color 0.3s, box-shadow 0.3s; }
 .mg-defs.mg-defs dt { font-size: 1.1rem; }

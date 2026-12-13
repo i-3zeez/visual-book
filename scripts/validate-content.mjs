@@ -359,6 +359,10 @@ try {
     const key = `${r.city}@${String(r.from).slice(0, 4)}`;
     if (byYear.has(key) && !r.repeatApproved) errors.push(where(`المدينة ${r.city} مكرّرة في سنة ${key.split("@")[1]} (مع ${byYear.get(key)})`));
     byYear.set(key, f);
+    // ترتيب السحب في plan.json: المدينة رقم n تُعرض في الأسبوع n
+    const plan = (await readJson(path.join(ROOT, "content", "city-of-week", "plan.json"))).plan.map((p) => p.slug);
+    const wk = Math.round((t - W0) / (7 * 864e5));
+    if (!r.repeatApproved && plan.indexOf(r.city) + 1 !== wk) errors.push(where(`from لا يطابق ترتيب السحب في plan.json (الأسبوع ${wk}، والمدينة رقم ${plan.indexOf(r.city) + 1})`));
   }
 }
 

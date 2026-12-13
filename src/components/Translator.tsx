@@ -118,7 +118,8 @@ function wholeElement(el: Element): boolean {
   const all = nodes.map((t) => t.nodeValue ?? "").join("");
   if (all.length > 4000 || !AR.test(all)) return false;
   const en = tr(all, 0, scopeOf(el));
-  if (en === null) return false;
+  // لا يُدمج العنصر كاملاً إلا بترجمة حقيقية (قالب عامّ قد يمرّر النص العربي كما هو فيُسحق التنسيق)
+  if (en === null || AR.test(en)) return false;
   let first: Text | null = null;
   for (const t of nodes) {
     if (!t.nodeValue?.trim()) continue;
@@ -157,7 +158,12 @@ function walk(root: Node) {
     const el = stack.pop()!;
     if (SKIP.has(el.tagName) || el.hasAttribute("data-i18n-skip")) continue;
     attrs(el);
-    if (wholeElement(el)) continue;
+    if (wholeElement(el)) {
+      // ما استُثني من نصّ العنصر (أزرار ومشغّلات داخله) يُترجم وحده، وكذلك سمات العناصر الداخلية (title…)
+      el.querySelectorAll("*").forEach((c) => attrs(c));
+      el.querySelectorAll(".pp-player, [data-twin], button").forEach((w) => stack.push(w));
+      continue;
+    }
     for (let c = el.lastChild; c; c = c.previousSibling) {
       if (c.nodeType === Node.TEXT_NODE) textNode(c as Text);
       else if (c instanceof Element) stack.push(c);
@@ -181,7 +187,14 @@ const SECTIONS: Record<string, string> = {
 };
 const sectionOf = (p: string) => SECTIONS[p.split("/")[1] ?? ""] ?? null;
 // لوحة «في مثل هذا اليوم» تظهر في صفحات كثيرة خارج قسمها، فقاموسها يُحمَّل متى وُجدت
-const neededSections = () => [sectionOf(location.pathname), document.querySelector(".day-panel") ? "onthisday" : null];
+// والرئيسية وصفحات الرفوف تعرض بطاقات لوحات ومقالات مجلّة وكتب، فتُحمَّل قواميسها متى ظهرت روابطها في المحتوى
+const neededSections = () => [
+  sectionOf(location.pathname),
+  document.querySelector(".day-panel") ? "onthisday" : null,
+  document.querySelector('main a[href^="/art/"]') ? "art" : null,
+  document.querySelector('main a[href^="/magazine/"]') ? "magazine" : null,
+  document.querySelector('main a[href^="/books/"]') ? "books" : null,
+];
 const sections = new Map<string, Promise<void>>();
 function loadSection(sec: string | null): Promise<void> {
   if (!sec) return Promise.resolve();

@@ -192,10 +192,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           </div>
           {page.editorialNotes?.length ? (
             <details className="notes">
-              <summary>ملاحظات تحريرية على النص ({arabicNumber(page.editorialNotes.length)})</summary>
+              <summary><span>ملاحظات تحريرية على النص</span> ({arabicNumber(page.editorialNotes.length)})</summary>
               <ul>
                 {page.editorialNotes.map((n, i) => (
-                  <li key={i}>«{n.original}» — المرجّح: «{n.suggested}». {n.note}</li>
+                  <li key={i}><span data-i18n-skip>«{n.original}»</span> — <span>المرجّح:</span> <span data-i18n-skip>«{n.suggested}»</span>. <span>{n.note}</span></li>
                 ))}
               </ul>
             </details>

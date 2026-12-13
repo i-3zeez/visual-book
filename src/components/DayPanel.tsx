@@ -207,7 +207,7 @@ export function DayPanel() {
 
   return (
     <aside ref={panelRef} className="day-panel" aria-label="الساعة والتاريخ وفي مثل هذا اليوم">
-      <div className="dp-clock" dir="rtl">
+      <div className="dp-clock" dir={en ? "ltr" : "rtl"}>
         <time className="dp-time" dateTime={now.toISOString()}>
           <span className="dp-hms" dir="ltr">
             <span className="dp-hm">{time}</span>
@@ -274,7 +274,7 @@ export function DayPanel() {
             <span style={{ width: `${((idx % items.length) + 1) / items.length * 100}%` }} />
           </div>
         )}
-        <Link className="btn dp-all" href={`/on-this-day/${day}`}>كل ما حدث في {dayName}</Link>
+        <Link className="btn dp-all" href={`/on-this-day/${day}`}>{`أحداث ${dayName}`}</Link>
       </section>
     </aside>
   );

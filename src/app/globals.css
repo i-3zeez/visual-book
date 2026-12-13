@@ -2440,3 +2440,27 @@ html[data-lang="en"] .acc-menu { left: auto; right: 0; transform-origin: top rig
 .text-en p.verse { white-space: pre-line; }
 html[data-lang="en"] .page-text[data-has-en] .text-en { display: block; }
 html[data-lang="en"] .page-text[data-has-en] :is(.quote-zone, .notes) { display: none; }
+
+/* ——— الإنجليزي: الأسهم وتأثيرات الاتجاه تنعكس (طلبه 13 ديسمبر) ——— */
+/* الخط السفلي ينساب من اليسار إلى اليمين */
+html[data-lang="en"] :is(.book-card h3 a, .featured h2 a, .shelf-title a, .source-note a) { background-position: 0 100%; }
+html[data-lang="en"] :is(.sc-dt-name, .sc-ledger-u, :is(.acc-table, .acc-empty) a:not(.btn)) { background-position: left bottom; }
+html[data-lang="en"] .nav-progress { transform-origin: left; }
+/* سهم الروابط (::after) يشير لليمين وينزلق من اليمين */
+html[data-lang="en"] :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-name, a.pp-work-title, a.nw-panel-name, a.sc-dt-name,
+  .book-card h3 a, .art-card-text h3 a, .mood-card-title a,
+  .pp-card-name, .search-hit-title, .upcoming-name, .pp-school strong, .mag-toc-title, .mag-mini-title,
+  a.person-link, :is(p, li, dd, td, figcaption, blockquote, .by) a[href^="/people/"]:not(.btn, .icon-btn, :has(img, svg))
+)::after { content: "→"; transform: translateX(-0.3em); }
+/* أسهم القارئ: السابقة يساراً والتالية يميناً */
+html[data-lang="en"] :is(.page-arrow, .bar-arrow) svg { transform: scaleX(-1); }
+html[data-lang="en"] .page-arrow-prev { right: auto; left: max(0.6rem, env(safe-area-inset-left)); }
+html[data-lang="en"] .page-arrow-next { left: auto; right: max(0.6rem, env(safe-area-inset-right)); }
+/* أعمال «في مثل هذا اليوم»: علامات تنصيص إنجليزية */
+.otd-work-title::before { content: "«"; }
+.otd-work-title::after { content: "»"; }
+html[data-lang="en"] .otd-work-title::before { content: "\201C"; }
+html[data-lang="en"] .otd-work-title::after { content: "\201D"; }
+/* توقيع كلمة المؤسّس في الإنجليزي: إلى اليمين (طرف السطر) كما هو يساراً في العربي */
+html[data-lang="en"] .owner-sign, html[data-lang="en"] .policy-page .owner-sign { text-align: right; }
+html[data-lang="en"] .otd-work:hover .otd-work-arrow { transform: translateX(0.25em); }

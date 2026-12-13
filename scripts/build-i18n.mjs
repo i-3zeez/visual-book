@@ -12,11 +12,12 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const C = (...p) => path.join(ROOT, "content", ...p);
-const DIA = /[ً-ٰٟـ‌-‏⁦-⁩]/g;
+const DIA = /[ً-ٰٟـ‌-‏⁦-⁩︎️]/g;
 const INDIC = /[٠-٩۰-۹]/g;
 const AR = /[؀-ۿ]/;
 const key = (s) => s.replace(DIA, "").replace(INDIC, (c) => String((c.charCodeAt(0) & 0xf) % 10)).replace(/\s+/g, " ").trim();
-const latin = (s) => typeof s === "string" && /[A-Za-zÀ-ž]/.test(s) && !AR.test(s);
+// لاتيني فقط: العناوين الروسية واليونانية واليابانية والصينية لا تُعرض للقارئ الإنجليزي (لها ترجمة يدوية في content/i18n/titles.json)
+const latin = (s) => typeof s === "string" && /[A-Za-zÀ-ž]/.test(s) && !AR.test(s) && !/[\u0370-\u03FF\u1F00-\u1FFF\u0400-\u04FF\u0590-\u05FF\u0900-\u097F\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]/.test(s);
 
 const d = new Map();
 const add = (ar, en, force = false) => {

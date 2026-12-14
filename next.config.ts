@@ -1,4 +1,6 @@
 import type { NextConfig } from "next";
+import { execSync } from "node:child_process";
+import { mkdirSync, writeFileSync } from "node:fs";
 
 /**
  * إعدادات Next.js.
@@ -83,7 +85,23 @@ const dashboardHeaders = [
   { key: "Cache-Control", value: "no-cache" },
 ];
 
+/**
+ * رقم النسخة: يُكتب في public/version.json ويُضمَّن في الصفحة، فيعرف التبويب المفتوح أن نسخة أحدث نُشرت
+ * (VersionWatch). حماية اختلاف النسخ تُبقي التبويب القديم على نسخته ما دام يتنقّل داخلياً، فبدون هذا
+ * لا يرى الزائر التحديثات حتى يغلق التبويب.
+ */
+const buildVersion = (() => {
+  const fromEnv = process.env.COMMIT_REF;
+  if (fromEnv) return fromEnv;
+  try { return execSync("git rev-parse HEAD").toString().trim(); } catch { return "dev"; }
+})();
+try {
+  mkdirSync("public", { recursive: true });
+  writeFileSync("public/version.json", JSON.stringify({ v: buildVersion }));
+} catch { /* القراءة فقط: لا شيء */ }
+
 const nextConfig: NextConfig = {
+  env: { NEXT_PUBLIC_BUILD_VERSION: buildVersion },
   reactStrictMode: true,
   poweredByHeader: false,
   ...(isStaticExport

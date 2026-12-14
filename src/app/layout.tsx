@@ -9,6 +9,7 @@ import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
 import { TouchFx } from "@/components/TouchFx";
 import { QuickNav } from "@/components/QuickNav";
+import { VersionWatch } from "@/components/VersionWatch";
 import { CursorGlow } from "@/components/CursorGlow";
 import { ScrollMemory } from "@/components/ScrollMemory";
 import { CoverTitleFit } from "@/components/CoverTitleFit";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <TouchFx />
         <NavProgress />
         <Translator />
+        <VersionWatch />
       </body>
     </html>
   );

@@ -36,6 +36,10 @@
   ],
   "sources": [
     {
+      "title": "NASA NSSDC — Planetary Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
       "title": "ويكيبيديا: الأرض",
       "url": "https://ar.wikipedia.org/wiki/الأرض"
     }
@@ -45,5 +49,6 @@
     "caption": "الأرض من رحلة أبولو 17 سنة 1972، وتظهر فيها جزيرة العرب",
     "credit": "ويكيميديا كومنز"
   },
-  "sortYear": -240
+  "sortYear": -240,
+  "reviewed": "2026-12-13"
 }

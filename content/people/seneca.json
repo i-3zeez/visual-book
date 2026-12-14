@@ -1,6 +1,11 @@
 {
   "slug": "seneca",
   "name": "سينيكا",
+  "portrait": {
+    "src": "/portraits/seneca.svg",
+    "alt": "رسم تخيّلي لـسينيكا",
+    "imagined": true
+  },
   "fullName": "لوكيوس أنّايوس سينيكا",
   "nameLatin": "Lucius Annaeus Seneca",
   "wikidata": "Q2054",

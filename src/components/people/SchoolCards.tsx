@@ -16,7 +16,7 @@ export function SchoolCards({ schools }: { schools: School[] }) {
   );
 }
 
-/** مدارس علم الكلام: تُفصل عن المدارس الفلسفية ولا تُخلط بها */
+/** مدارس علم الكلام: تُفصل عن المدارس الفلسفيّة ولا تُخلط بها */
 export const isKalamSchool = (s: School) => s.tradition === "kalam";
 
 /** مدارس الفلسفة: ما كان مجالها الأول الفلسفة، عدا مدارس علم الكلام */

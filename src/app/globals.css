@@ -648,41 +648,17 @@ button { font: inherit; color: inherit; }
 }
 
 /* ==========================================================================
-   الانتقال بين الصفحات (View Transitions): تأثير التمرير كتطبيقات الجوال
-   التقدّم: الصفحة الجديدة تنزلق كاملةً من جهة القراءة فوق القديمة، والقديمة تنزاح قليلاً
-   وتخفت. الرجوع: العكس تماماً، الصفحة الحالية تنزلق خارجةً وتنكشف السابقة من تحتها.
-   الاتجاه مرآة بين العربي (rtl) والإنجليزي (ltr)، ويعمل في كل الأوضاع لأنه لا يعتمد على الألوان.
-   QuickNav يضع data-nav="back" على المستند عند الرجوع/التقدّم في السجلّ و«العودة إلى».
+   الانتقال بين الصفحات (View Transitions): تلاشٍ سريع (القديمة تخفت والجديدة تظهر).
    المتصفحات غير الداعمة تنتقل فوراً كما كانت.
    ========================================================================== */
-/* --vt-from: من أين تدخل الصفحة الجديدة (−1 يسار، 1 يمين). العربي: التقدّم من اليسار */
-/* كروم في الصفحات العربية (rtl) يجعل عرض طبقة الانتقال صفراً ويثبّتها يميناً، فتُرسم اللقطات
-   منزاحةً بعرض الشاشة (تختفي الصفحة والترويسة أثناء الانتقال): نثبّتها يساراً بعرض كامل */
+/* تلاشٍ سريع أنيق بدل الانزلاق (طلبه 14 ديسمبر: الانزلاق يبطّئ ويغطّي المحتوى):
+   القديمة تخفت والجديدة تظهر مكانها مع صعود خفيف جداً، بلا ظلّ ولا تغطية، في ربع ثانية تقريباً */
 ::view-transition { position: fixed; left: 0; right: auto; width: 100vw; }
-/* مدة أطول ومنحنى انزلاق الجوال (يبدأ سريعاً ويستقرّ بهدوء) ليكون الانزلاق واضحاً (طلبه 13 ديسمبر) */
-html { --vt-from: -1; --vt-ease: cubic-bezier(0.32, 0.72, 0, 1); --vt-ms: 560ms; }
-html[dir="ltr"] { --vt-from: 1; }
-::view-transition-group(.page-in), ::view-transition-group(.page-out) { animation-duration: var(--vt-ms); }
-/* التقدّم: الجديدة فوق القديمة */
-::view-transition-group(.page-in) { z-index: 2; }
-::view-transition-group(.page-out) { z-index: 1; }
-::view-transition-new(.page-in) {
-  animation: var(--vt-ms) var(--vt-ease) both vb-swipe-in;
-  background: var(--bg); box-shadow: 0 0 40px rgb(0 0 0 / 0.28);
-}
-::view-transition-old(.page-out) { animation: var(--vt-ms) var(--vt-ease) both vb-swipe-under-out; }
-/* الرجوع: الحالية (القديمة) فوق، تنزلق خارجةً باتجاه معاكس، والسابقة تنكشف من تحتها */
-html[data-nav="back"]::view-transition-group(.page-out) { z-index: 2; }
-html[data-nav="back"]::view-transition-group(.page-in) { z-index: 1; }
-html[data-nav="back"]::view-transition-old(.page-out) {
-  animation: var(--vt-ms) var(--vt-ease) both vb-swipe-out;
-  background: var(--bg); box-shadow: 0 0 40px rgb(0 0 0 / 0.28);
-}
-html[data-nav="back"]::view-transition-new(.page-in) { animation: var(--vt-ms) var(--vt-ease) both vb-swipe-under-in; box-shadow: none; }
-@keyframes vb-swipe-in { from { transform: translateX(calc(var(--vt-from) * 100%)); } }
-@keyframes vb-swipe-under-out { to { transform: translateX(calc(var(--vt-from) * -35%)); opacity: 0.35; } }
-@keyframes vb-swipe-out { to { transform: translateX(calc(var(--vt-from) * 100%)); } }
-@keyframes vb-swipe-under-in { from { transform: translateX(calc(var(--vt-from) * -35%)); opacity: 0.35; } }
+html { --vt-ease: cubic-bezier(0.2, 0, 0, 1); }
+::view-transition-group(.page-in), ::view-transition-group(.page-out) { animation-duration: 240ms; }
+::view-transition-old(.page-out) { animation: 160ms ease-out both vb-fade-out; }
+::view-transition-new(.page-in) { animation: 240ms var(--vt-ease) 60ms both vb-fade-up; }
+@keyframes vb-fade-up { from { opacity: 0; transform: translateY(6px); } }
 /* الأشرطة الثابتة (الترويسة، شريط القارئ، شريط التنقل) لا تنزلق مع الصفحة:
    لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
 .reader-bar { view-transition-name: reader-bar; }
@@ -697,8 +673,8 @@ html[data-restoring] body > :not(.site-header, .reader-bar, .player, .nav-progre
 
 @media (prefers-reduced-motion: reduce) {
   /* تقليل الحركة: تلاشٍ قصير بدل الانزلاق */
-  ::view-transition-old(.page-out), html[data-nav="back"]::view-transition-old(.page-out) { animation: 160ms ease both vb-fade-out; box-shadow: none; }
-  ::view-transition-new(.page-in), html[data-nav="back"]::view-transition-new(.page-in) { animation: 160ms ease both vb-fade-in; box-shadow: none; }
+  ::view-transition-old(.page-out) { animation: 120ms ease both vb-fade-out; }
+  ::view-transition-new(.page-in) { animation: 120ms ease both vb-fade-in; }
 }
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
@@ -2492,6 +2468,43 @@ html[data-lang="en"] :is(.cmap-group li > a:first-child, a.pp-rel-name, a.otd-na
 html[data-lang="en"] :is(.page-arrow, .bar-arrow) svg { transform: scaleX(-1); }
 html[data-lang="en"] .page-arrow-prev { right: auto; left: max(0.6rem, env(safe-area-inset-left)); }
 html[data-lang="en"] .page-arrow-next { left: auto; right: max(0.6rem, env(safe-area-inset-right)); }
+/* النسخة الإنجليزية كتاب إنجليزي فعلاً (طلبه 14 ديسمبر): الكعب يساراً، والغلاف ينفتح من اليسار إلى اليمين،
+   والفاصل اللاصق الذي يطلع من أعلى الصفحة مقلوب (ميلانه وطيّة زاويته) */
+html[data-lang="en"] .book-cover { border-radius: 4px 10px 10px 4px; }
+html[data-lang="en"] .book-cover::after { background: linear-gradient(to left, rgba(0, 0, 0, 0.28), transparent); }
+html[data-lang="en"] :is(.book-card, .featured) > a:first-child::before,
+html[data-lang="en"] .mood-book-cover::before {
+  inset: 2% 1% 2% 3%; border-radius: 2px 8px 8px 2px;
+  background:
+    linear-gradient(to left, var(--gold) 0 2px, transparent 2px),
+    repeating-linear-gradient(to left, #f4ecda 0 3px, #e2d3b2 3px 4px);
+}
+html[data-lang="en"] :is(.book-card, .featured) > a:first-child .book-cover,
+html[data-lang="en"] .mood-book-cover .book-cover { transform-origin: left center; }
+@media (hover: hover) and (pointer: fine) {
+  html[data-lang="en"] .book-card:hover .book-cover, html[data-lang="en"] .featured > a:first-child:hover .book-cover {
+    transform: rotateY(-32deg) translateY(-4px);
+    box-shadow: 18px 18px 30px -16px rgba(17, 24, 39, 0.6);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  html[data-lang="en"] .mood-card:hover .mood-book-cover .book-cover {
+    transform: rotateY(-32deg) translateY(-4px);
+    box-shadow: 18px 18px 30px -16px rgba(17, 24, 39, 0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-lang="en"] .book-card:hover .book-cover, html[data-lang="en"] .featured > a:first-child:hover .book-cover { transform: none !important; }
+}
+html[data-lang="en"] .rt-tag {
+  padding: 0.42em 1.05em 0.5em 0.85em; transform: rotate(3deg);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 84% 100%, 0 100%);
+}
+html[data-lang="en"] .rt-tag:hover, html[data-lang="en"] .rt-tag:focus-visible { transform: rotate(3deg) translateY(-2px); }
+html[data-lang="en"] .rt-flag-slot .rt-tag { padding: 0.7em 1.25em 0.8em 1em; transform: rotate(-4deg); }
+html[data-lang="en"] .rt-flag-slot .rt-tag:hover, html[data-lang="en"] .rt-flag-slot .rt-tag:focus-visible { transform: rotate(-4deg) translateY(-2px); }
+html[data-lang="en"] .rt-flag { transform: rotate(-4deg); clip-path: polygon(0 0, 100% 0, 100% 78%, 78% 100%, 0 100%); animation-name: rt-flag-in-en; }
+@keyframes rt-flag-in-en { from { opacity: 0; transform: rotate(-4deg) translateY(-10px); } }
 /* أعمال «في مثل هذا اليوم»: علامات تنصيص إنجليزية */
 .otd-work-title::before { content: "«"; }
 .otd-work-title::after { content: "»"; }
@@ -2503,3 +2516,6 @@ html[data-lang="en"] .otd-work:hover .otd-work-arrow { transform: translateX(0.2
 /* الإنجليزية: الحرف اللاتيني يبدو أكبر من العربي بنفس المقاس، فتُصغَّر الخطوط كلها لتماثل أحجام العربية (طلبه 13 ديسمبر 2026) */
 html[data-lang="en"] { font-size: 87%; }
 html[data-lang="en"] .owner-name { font-size: 1.3rem; }
+/* الإنجليزي: روابط القائمة العلوية أكبر (طلبه 14 ديسمبر) */
+html[data-lang="en"] :is(.site-nav > a, .nav-trigger) { font-size: 1.3rem; }
+html[data-lang="en"] .reader-bar :is(.site-nav > a, .nav-trigger) { font-size: 1.15rem; }

@@ -1,3 +1,4 @@
+import { LangRoot } from "@/components/LangRoot";
 import type { Metadata, Viewport } from "next";
 import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
@@ -52,7 +53,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: SCROLL_TOP_ON_RELOAD }} />
       </head>
       <body>
-        {children}
+        <LangRoot>
+          {children}
+          <Translator />
+        </LangRoot>
         <BackgroundMusic />
         <QuickNav />
         <CursorGlow />
@@ -63,7 +67,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <TocSpy />
         <TouchFx />
         <NavProgress />
-        <Translator />
         <VersionWatch />
       </body>
     </html>

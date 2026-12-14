@@ -109,7 +109,9 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
     const p = e.changedTouches[0];
     const dx = p.clientX - s.x, dy = p.clientY - s.y;
     if (Math.abs(dx) > 80 && Math.abs(dx) > Math.abs(dy) * 1.8 && Date.now() - s.t < 600) {
-      goTo(dx > 0 ? nextId : prevId);
+      // بالإنجليزي ينعكس: السحب نحو اليسار = التالية (تقليب الكتاب الإنجليزي)
+      const ltr = document.documentElement.dir === "ltr";
+      goTo((ltr ? dx < 0 : dx > 0) ? nextId : prevId);
     }
   };
 

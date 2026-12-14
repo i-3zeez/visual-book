@@ -255,6 +255,8 @@ function monos(root: ParentNode) {
 }
 
 function walk(root: Node) {
+  // بعد التبديل إلى العربية بلا إعادة تحميل (setLang) قد يبقى تحديث مؤجَّل من المراقب: لا يُترجم شيء
+  if (document.documentElement.dataset.lang !== "en") return;
   if (root.nodeType === Node.TEXT_NODE) {
     const p = root.parentElement;
     if (p && !skipped(p) && !wholeElement(p)) textNode(root as Text);
@@ -281,11 +283,13 @@ function walk(root: Node) {
 }
 
 function title() {
+  if (document.documentElement.dataset.lang !== "en") return;
   const t = document.title;
   if (!AR.test(t)) return;
   const parts = t.split(" · ");
   const en = parts.map((x) => tr(x) ?? x).join(" · ");
-  if (en !== t) document.title = en;
+  // العنوان العربي محفوظ ليعود عند التبديل إلى العربية بلا إعادة تحميل (setLang)
+  if (en !== t) { (window as unknown as { __vbArTitle?: string }).__vbArTitle = t; document.title = en; }
 }
 
 /** القواميس الطويلة (السِيَر والعلوم واللوحات…) مقسّمة بالقسم: لا تُحمَّل إلا في صفحاته */
@@ -349,6 +353,7 @@ export function Translator() {
         let raf = 0;
         const flush = () => {
           raf = 0;
+          if (cancelled) return;
           // تنقّل داخل الموقع إلى قسم لم يُحمَّل قاموسه بعد: حمّله ثم أعد الترجمة
           const missing = neededSections().filter((x): x is string => !!x && !sections.has(x));
           if (missing.length) {

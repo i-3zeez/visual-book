@@ -2,8 +2,7 @@ import { ViewTransition } from "react";
 import { SwipeScroll } from "@/components/SwipeScroll";
 
 /**
- * تأثير التمرير بين الصفحات: الصفحة الجديدة تنزلق من جهة القراءة فوق القديمة،
- * والرجوع يعكس الحركة (QuickNav وSwipeScroll).
+ * تأثير الانتقال بين الصفحات: تلاشٍ سريع (طلبه 14 ديسمبر بدل الانزلاق).
  * القالب (template) يُعاد تركيبه مع كل تنقّل، فتعمل حركتا الدخول والخروج.
  * الحركات نفسها في globals.css تحت ::view-transition-*.
  */

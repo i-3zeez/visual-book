@@ -104,7 +104,7 @@ export default async function OnThisDayPage({ params }: Props) {
         {featured && (
           <section className="featured otd-featured" aria-label="ذكرى اليوم">
             <div>
-              <div className="eyebrow">ذكرى اليوم · {yearLabel(featured.year)} <YearsAgo year={featured.year} /></div>
+              <div className="eyebrow" data-i18n-parts>ذكرى اليوم · {yearLabel(featured.year)} <YearsAgo year={featured.year} /></div>
               <h2>{featured.text}</h2>
               {featured.person?.href && <Link href={featured.person.href} className="btn">سيرة {featured.person.name}</Link>}
               {featured.more && <Link href={featured.more} className="btn">في قسم التاريخ</Link>}

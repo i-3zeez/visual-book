@@ -62,12 +62,12 @@
   ],
   "sources": [
     {
-      "title": "ويكيبيديا: سرطان",
-      "url": "https://ar.wikipedia.org/wiki/سرطان"
-    },
-    {
       "title": "منظمة الصحة العالمية: السرطان",
       "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+    },
+    {
+      "title": "ويكيبيديا: سرطان",
+      "url": "https://ar.wikipedia.org/wiki/سرطان"
     }
   ],
   "image": {
@@ -75,5 +75,6 @@
     "caption": "خلية سرطان الثدي تحت المجهر الإلكتروني الماسح",
     "credit": "ويكيميديا كومنز"
   },
-  "sortYear": -1600
+  "sortYear": -1600,
+  "reviewed": "2026-12-13"
 }

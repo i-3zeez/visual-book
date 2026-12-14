@@ -38,6 +38,10 @@
   ],
   "sources": [
     {
+      "title": "NASA NSSDC — Sun Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    {
       "title": "ويكيبيديا: الشمس",
       "url": "https://ar.wikipedia.org/wiki/الشمس"
     }
@@ -47,5 +51,6 @@
     "caption": "الشمس بعدسة مرصد ديناميكا الشمس التابع لناسا",
     "credit": "ويكيميديا كومنز"
   },
-  "sortYear": -3000
+  "sortYear": -3000,
+  "reviewed": "2026-12-13"
 }

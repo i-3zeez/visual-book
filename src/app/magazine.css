@@ -344,3 +344,11 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   border-radius: 999px; padding: 0.4rem 1rem; min-width: 15rem; cursor: pointer;
 }
 .mag-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* فهرس العدد في صفحة المجلّة: مستطيل خفيف عند التأشير (طلبه 13 ديسمبر، باللغتين) */
+.mag-mini-toc a { padding-inline: 0.7rem; border-radius: 8px; transition: background-color 0.25s, box-shadow 0.25s; }
+@media (hover: hover) {
+  .mag-mini-toc a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent); }
+}
+.mag-mini-toc a:active { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+html[data-lang="en"] .mag-section { min-width: 7.2rem; }

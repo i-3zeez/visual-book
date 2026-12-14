@@ -659,7 +659,8 @@ button { font: inherit; color: inherit; }
 /* كروم في الصفحات العربية (rtl) يجعل عرض طبقة الانتقال صفراً ويثبّتها يميناً، فتُرسم اللقطات
    منزاحةً بعرض الشاشة (تختفي الصفحة والترويسة أثناء الانتقال): نثبّتها يساراً بعرض كامل */
 ::view-transition { position: fixed; left: 0; right: auto; width: 100vw; }
-html { --vt-from: -1; --vt-ease: cubic-bezier(0.22, 0.8, 0.24, 1); --vt-ms: 340ms; }
+/* مدة أطول ومنحنى انزلاق الجوال (يبدأ سريعاً ويستقرّ بهدوء) ليكون الانزلاق واضحاً (طلبه 13 ديسمبر) */
+html { --vt-from: -1; --vt-ease: cubic-bezier(0.32, 0.72, 0, 1); --vt-ms: 560ms; }
 html[dir="ltr"] { --vt-from: 1; }
 ::view-transition-group(.page-in), ::view-transition-group(.page-out) { animation-duration: var(--vt-ms); }
 /* التقدّم: الجديدة فوق القديمة */
@@ -667,7 +668,7 @@ html[dir="ltr"] { --vt-from: 1; }
 ::view-transition-group(.page-out) { z-index: 1; }
 ::view-transition-new(.page-in) {
   animation: var(--vt-ms) var(--vt-ease) both vb-swipe-in;
-  background: var(--bg); box-shadow: 0 0 28px rgb(0 0 0 / 0.16);
+  background: var(--bg); box-shadow: 0 0 40px rgb(0 0 0 / 0.28);
 }
 ::view-transition-old(.page-out) { animation: var(--vt-ms) var(--vt-ease) both vb-swipe-under-out; }
 /* الرجوع: الحالية (القديمة) فوق، تنزلق خارجةً باتجاه معاكس، والسابقة تنكشف من تحتها */
@@ -675,13 +676,13 @@ html[data-nav="back"]::view-transition-group(.page-out) { z-index: 2; }
 html[data-nav="back"]::view-transition-group(.page-in) { z-index: 1; }
 html[data-nav="back"]::view-transition-old(.page-out) {
   animation: var(--vt-ms) var(--vt-ease) both vb-swipe-out;
-  background: var(--bg); box-shadow: 0 0 28px rgb(0 0 0 / 0.16);
+  background: var(--bg); box-shadow: 0 0 40px rgb(0 0 0 / 0.28);
 }
 html[data-nav="back"]::view-transition-new(.page-in) { animation: var(--vt-ms) var(--vt-ease) both vb-swipe-under-in; box-shadow: none; }
 @keyframes vb-swipe-in { from { transform: translateX(calc(var(--vt-from) * 100%)); } }
-@keyframes vb-swipe-under-out { to { transform: translateX(calc(var(--vt-from) * -30%)); opacity: 0.55; } }
+@keyframes vb-swipe-under-out { to { transform: translateX(calc(var(--vt-from) * -35%)); opacity: 0.35; } }
 @keyframes vb-swipe-out { to { transform: translateX(calc(var(--vt-from) * 100%)); } }
-@keyframes vb-swipe-under-in { from { transform: translateX(calc(var(--vt-from) * -30%)); opacity: 0.55; } }
+@keyframes vb-swipe-under-in { from { transform: translateX(calc(var(--vt-from) * -35%)); opacity: 0.35; } }
 /* الأشرطة الثابتة (الترويسة، شريط القارئ، شريط التنقل) لا تنزلق مع الصفحة:
    لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
 .reader-bar { view-transition-name: reader-bar; }
@@ -2500,5 +2501,5 @@ html[data-lang="en"] .otd-work-title::after { content: "\201D"; }
 html[data-lang="en"] .owner-sign, html[data-lang="en"] .policy-page .owner-sign { text-align: right; }
 html[data-lang="en"] .otd-work:hover .otd-work-arrow { transform: translateX(0.25em); }
 /* الإنجليزية: الحرف اللاتيني يبدو أكبر من العربي بنفس المقاس، فتُصغَّر الخطوط كلها لتماثل أحجام العربية (طلبه 13 ديسمبر 2026) */
-html[data-lang="en"] { font-size: 93.5%; }
+html[data-lang="en"] { font-size: 87%; }
 html[data-lang="en"] .owner-name { font-size: 1.3rem; }

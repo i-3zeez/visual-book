@@ -92,7 +92,7 @@ export default async function ScienceEntryPage({ params }: Props) {
           <h1>{e.title}</h1>
           {e.titleLatin && <div className="pp-fullname latin" data-twin="">{e.titleLatin}</div>}
           {e.status && <div className="sc-status" data-status={e.status}>{STATUS_LABELS[e.status]}</div>}
-          <p>{linkPeople(e.summary, lSum)}</p>
+          <p>{linkPeople(e.summary.replace(/\[\[|\]\]/g, ""), lSum)}</p>
           <div className="pp-like-row">
             <LikeButton kind="topic" slug={`${b.id}/${e.slug}`} title={e.title} section={b.name} section_href={`/sciences/${b.id}`} />
           </div>
@@ -231,9 +231,9 @@ export default async function ScienceEntryPage({ params }: Props) {
                 <li key={s.title}>{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a> : s.title}</li>
               ))}
             </ul>
-            {(b.id === "medicine" || e.kind === "botany") && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة الطبيب أو الطبيب البيطري.</p>}
-            {b.id === "psychology" && <p className="sc-note">مادة ثقافية وتاريخية، لا تغني عن استشارة المختص النفسي.</p>}
-            {b.id === "finance" && <p className="sc-note">مادة معرفية، وليست توصية مالية أو استثمارية.</p>}
+            {(b.id === "medicine" || e.kind === "botany") && <p className="sc-note">مادة ثقافيّة وتاريخيّة، لا تغني عن استشارة الطبيب أو الطبيب البيطري.</p>}
+            {b.id === "psychology" && <p className="sc-note">مادة ثقافيّة وتاريخيّة، لا تغني عن استشارة المختص النفسي.</p>}
+            {b.id === "finance" && <p className="sc-note">مادة معرفيّة، وليست توصية ماليّة أو استثماريّة.</p>}
             {e.reviewed && <p className="sc-reviewed">آخر مراجعة للمحتوى: <time dateTime={e.reviewed}>{reviewedText(e.reviewed)}</time></p>}
           </section>
 

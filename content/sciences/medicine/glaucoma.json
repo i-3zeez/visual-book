@@ -19,7 +19,7 @@
     },
     {
       "label": "أكثر الفئات عرضة",
-      "value": "من تجاوز الأربعين، ومن في عائلته زرق، ومرضى السكّري"
+      "value": "من تجاوز الستين، ومن في عائلته زرق، ومرضى السكّري"
     },
     {
       "label": "أول جراحة ناجحة",
@@ -57,6 +57,10 @@
   ],
   "sources": [
     {
+      "title": "MedlinePlus — Glaucoma",
+      "url": "https://medlineplus.gov/glaucoma.html"
+    },
+    {
       "title": "ويكيبيديا: زرق",
       "url": "https://ar.wikipedia.org/wiki/زرق"
     }
@@ -65,5 +69,6 @@
     "commons": "Patient and tonometer.jpg",
     "caption": "قياس ضغط العين، وهو من أهمّ فحوص الزرق",
     "credit": "ويكيميديا كومنز"
-  }
+  },
+  "reviewed": "2026-12-13"
 }

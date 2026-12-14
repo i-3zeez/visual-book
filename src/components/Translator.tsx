@@ -90,9 +90,10 @@ function tr(s: string, depth = 0, scope?: string | null): string | null {
     partial ??= out;
   }
   // أجزاء مفصولة بـ« · » (مكان · مدينة، تاريخ · مكان): يُترجم كل جزء وحده
-  if (k.includes(" · ")) {
-    const parts = k.split(" · ").map((x) => (AR.test(x) ? tr(x, depth + 1) : x));
-    if (parts.every((x) => x !== null && !AR.test(x))) return parts.join(" · ");
+  for (const sep of [" · ", " — "]) {
+    if (!k.includes(sep)) continue;
+    const parts = k.split(sep).map((x) => (AR.test(x) ? tr(x, depth + 1) : x));
+    if (parts.every((x) => x !== null && !AR.test(x))) return parts.join(sep);
   }
   const rest = dateish(k) ?? (k.length <= 120 ? byWords(k) : null);
   return rest ?? partial;
@@ -137,6 +138,7 @@ function setText(node: Text, en: string) {
   const v = node.nodeValue ?? "";
   const lead = v.match(/^\s*/)![0], tail = v.match(/\s*$/)![0];
   const next = lead + en + tail;
+  if (AR.test(v)) origOf.set(node, v);
   flipped.set(node, next);
   if (v !== next) node.nodeValue = next;
 }
@@ -145,6 +147,9 @@ function setText(node: Text, en: string) {
  *  فالعكس هنا للعُقد التي لا عربي فيها (سهم وحده)؛ ونتذكّر ما كتبناه حتى لا يُعكس مرتين */
 const FLIP: Record<string, string> = { "←": "→", "→": "←", "‹": "›", "›": "‹" };
 const flipped = new WeakMap<Text, string>();
+/** النص العربي الأصلي لعقدة ترجمناها (اسم في رابط يُترجم قبل جملته): يُستعمل حين تُطابَق الجملة كاملة */
+const origOf = new WeakMap<Text, string>();
+const origText = (t: Text) => (flipped.get(t) === t.nodeValue && origOf.get(t)) || t.nodeValue || "";
 function arrows(node: Text): boolean {
   const v = node.nodeValue ?? "";
   if (!/[←→‹›]/.test(v) || AR.test(v) || flipped.get(node) === v) return false;
@@ -164,7 +169,7 @@ function textNode(node: Text) {
 }
 
 /** عناصر مضمَّنة داخل الفقرة لا تدخل في نصّها (مشغّل صوت، مقابل لاتيني) فتبقى كما هي */
-const INLINE_WIDGET = ".pp-player, [data-twin], [data-i18n-skip], button, audio";
+const INLINE_WIDGET = ".pp-player, [data-twin], [data-i18n-skip], button, audio, .cw-refs";
 
 /** عنصر نصّه مقسوم بين عدّة عُقد (جملة فيها رابط): يُطابَق نصّه كاملاً */
 function wholeElement(el: Element): boolean {
@@ -177,12 +182,13 @@ function wholeElement(el: Element): boolean {
     acceptNode: (t) => (t.parentElement?.closest(INLINE_WIDGET) && el.contains(t.parentElement.closest(INLINE_WIDGET)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
   });
   for (let t = walker.nextNode() as Text | null; t; t = walker.nextNode() as Text | null) nodes.push(t);
-  const all = nodes.map((t) => t.nodeValue ?? "").join("");
+  const all = nodes.map(origText).join("");
   if (all.length > 4000 || !AR.test(all)) return false;
   // «<strong>عنوان</strong> نصّ» محفوظ في القاموس «عنوان: نصّ» (ما ميّزه): يُقسم الناتج عند أول «: »
   const lead = el.firstElementChild;
+  const leadText = lead ? nodes.filter((t) => lead.contains(t)).map(origText).join("") : "";
   if (lead && (lead.tagName === "STRONG" || lead.tagName === "B") && el.firstChild === lead && nodes.length >= 2) {
-    const head = lead.textContent ?? "";
+    const head = leadText;
     const rest = all.slice(head.length);
     const both = tr(`${head.trim()}: ${rest.trim()}`, 0, scopeOf(el));
     const at = both?.indexOf(": ") ?? -1;
@@ -196,17 +202,28 @@ function wholeElement(el: Element): boolean {
       }
     }
   }
-  const en = tr(all, 0, scopeOf(el));
+  let en = tr(all, 0, scopeOf(el));
+  let body = nodes;
+  // «<strong>المسألة:</strong> نصّ» وقد تُرجم العنوان وحده من قبل: يُترجم ما بعده وحده ويبقى العنوان
+  if ((en === null || AR.test(en)) && lead && (lead.tagName === "STRONG" || lead.tagName === "B") && el.firstChild === lead) {
+    const rest = tr(all.slice(leadText.length).trim(), 0, scopeOf(el));
+    if (rest !== null && !AR.test(rest)) {
+      const h = lead.textContent ?? "";
+      if (AR.test(h)) { const he = tr(h.trim()); if (he) lead.textContent = he; }
+      en = ` ${rest}`;
+      body = nodes.filter((t) => !lead.contains(t));
+    }
+  }
   // لا يُدمج العنصر كاملاً إلا بترجمة حقيقية (قالب عامّ قد يمرّر النص العربي كما هو فيُسحق التنسيق)
   if (en === null || AR.test(en)) return false;
   let first: Text | null = null;
-  for (const t of nodes) {
+  for (const t of body) {
     if (!t.nodeValue?.trim()) continue;
     if (!first) { first = t; setText(t, en); } else t.nodeValue = "";
   }
   // العناصر الفارغة بعد النقل (روابط داخل الجملة) تختفي
   el.querySelectorAll("*").forEach((c) => {
-    if (c.contains(first) || c.closest(INLINE_WIDGET)) return;
+    if (c.contains(first) || c.closest(INLINE_WIDGET) || (body !== nodes && c === lead)) return;
     if (!(c.textContent ?? "").trim() && c.childElementCount === 0 && c.tagName !== "IMG" && c.tagName !== "BR" && !(c instanceof SVGElement)) c.setAttribute("data-i18n-hide", "");
   });
   return true;
@@ -227,9 +244,11 @@ function attrs(el: Element) {
 
 /** حرف الصورة البديلة في بطاقة العَلَم (pp-mono): أول حرف من اسمه الإنجليزي */
 function monos(root: ParentNode) {
-  root.querySelectorAll?.(".pp-mono, .pp-ego-mono").forEach((m) => {
+  root.querySelectorAll?.(".pp-mono, .pp-ego-mono, .hx-card-mono").forEach((m) => {
     if (!AR.test(m.textContent ?? "")) return;
-    const name = m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name")?.textContent ?? "";
+    const name = m.classList.contains("hx-card-mono")
+      ? (m.parentElement?.querySelector("strong")?.textContent ?? "").replace(/^(The |al-)/i, "")
+      : (m.closest(".pp-card, .pp-ego-node")?.querySelector(".pp-card-name, .pp-ego-name") ?? m.closest(".pp-hero")?.querySelector("h1"))?.textContent ?? "";
     const ch = name.match(/[A-Za-zÀ-ž]/)?.[0];
     if (ch) m.textContent = ch.toUpperCase();
   });
@@ -274,6 +293,7 @@ const SECTIONS: Record<string, string> = {
   people: "people", schools: "people", museum: "people", network: "people", atlas: "people", map: "people",
   sciences: "sciences", science: "sciences", art: "art", books: "books", shelves: "books",
   magazine: "magazine", "on-this-day": "onthisday", music: "people",
+  history: "history", "city-of-week": "history",
 };
 const sectionOf = (p: string) => SECTIONS[p.split("/")[1] ?? ""] ?? null;
 // لوحة «في مثل هذا اليوم» تظهر في صفحات كثيرة خارج قسمها، فقاموسها يُحمَّل متى وُجدت
@@ -284,6 +304,7 @@ const neededSections = () => [
   document.querySelector('main a[href^="/art/"]') ? "art" : null,
   document.querySelector('main a[href^="/magazine/"]') ? "magazine" : null,
   document.querySelector('main a[href^="/books/"]') ? "books" : null,
+  document.querySelector('main a[href^="/history/"], main a[href^="/city-of-week"], .day-panel') || /^\/(on-this-day|people)\//.test(location.pathname) ? "history" : null,
 ];
 const sections = new Map<string, Promise<void>>();
 function loadSection(sec: string | null): Promise<void> {

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hajiri",
+  "number": 1,
+  "chapter": "في سجن إربل",
+  "form": "verse",
+  "text": "يا برق إن جئت الديار بإربل\nوعلى عليك من التداني رونق\n\nبلغ تحية نازح حسراته\nأبدا بأذيال الصبا تتعلق\n\nقل يا جعلت لك الفداء أسيركم\nمن كل مشتاق إليكم أشوق\n\nوالله ما سرت الصبا نجدية\nإلا وكدت بدمع عيني أشرق\n\nكيف السبيل إلى اللقاء ودونه\nشماء شاهقة وباب مغلق\n\n٭ ٭ ٭\n\nأحبابنا أي داع بالبعاد دعا\nوأي خطب دهانا منه تفريق\n\nلا كان دهر رمانا بالفراق فقد\nأضحى له في صميم القلب تمزيق\n\nكانت تضيق بي الدنيا بغيبتكم\nفكيف سجن ومن عاداته الضيق",
+  "scene": {
+    "title": "يا برق إن جئت",
+    "description": "قلعة على تلّ في ليل ممطر وبرق يلمع في الأفق.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortress_Beyazid.jpg?width=1280",
+    "commons": "Fortress Beyazid.jpg",
+    "alt": "يا برق إن جئت",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "exile",
+    "sorrow"
+  ]
+}

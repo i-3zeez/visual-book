@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-khansa",
+  "number": 3,
+  "chapter": "رائيّة الخنساء (الأبيات ٢١–٣٠)",
+  "form": "verse",
+  "text": "لقد نعى ابن نهيك لي أخا ثقة\nكانت ترجم عنه قبل أخبار\n\nفبت ساهرة للنجم أرقبه\nحتى أتى دون غور النجم أستار\n\nلم تره جارة يمشي بساحتها\nلريبة حين يخلي بيته الجار\n\nولا تراه وما في البيت يأكله\nلكنه بارز بالصحن مهمار\n\nومطعم القوم شحما عند مسغبهم\nوفي الجدوب كريم الجد ميسار\n\nقد كان خالصتي من كل ذي نسب\nفقد أصيب فما للعيش أوطار\n\nمثل الرديني لم تنفد شبيبته\nكأنه تحت طي البرد أسوار\n\nجهم المحيا تضيء الليل صورته\nآباؤه من طوال السمك أحرار\n\nمورث المجد ميمون نقيبته\nضخم الدسيعة في العزاء مغوار\n\nفرع لفرع كريم غير مؤتشب\nجلد المريرة عند الجمع فخار",
+  "scene": {
+    "title": "لقد نعى ابن نهيك",
+    "description": "جبل في الصحراء عند الغروب ونار على قمّته.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Malcolm_Arabian_by_Henry_Bernard_Chalon%2C_1819.jpg?width=1280",
+    "commons": "The Malcolm Arabian by Henry Bernard Chalon, 1819.jpg",
+    "alt": "لقد نعى ابن نهيك",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "pride"
+  ]
+}

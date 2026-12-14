@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-busti",
+  "number": 6,
+  "chapter": "نونيّة البستي (الأبيات ٥١–٦٣)",
+  "form": "verse",
+  "text": "يا أيها العالم المرضي سيرته\nأبشر فأنت بغير الماء ريان\n\nويا أخا الجهل لو أصبحت في لجج\nفأنت ما بينها لا شك ظمان\n\nلا تحسبن سرورا دائما أبدا\nمن سره زمن ساءته أزمان\n\nإذا جفاك خليل كنت تألفه\nفاطلب سواه فكل الناس إخوان\n\nوإن نبت بك أوطان نشأت بها\nفارحل فكل بلاد الله أوطان\n\nيا رافلا في الشباب الرحب منتشيا\nمن كأسه هل أصاب الرشد نشوان\n\nلا تغترر بشباب رائق نضر\nفكم تقدم قبل الشيب شبان\n\nويا أخا الشيب لو ناصحت نفسك لم\nيكن لمثلك في اللذات إمعان\n\nهب الشبيبة تبدي عذر صاحبها\nما عذر أشيب يستهويه شيطان\n\nكل الذنوب فإن الله يغفرها\nإن شيع المرء إخلاص وإيمان\n\nوكل كسر فإن الدين يجبره\nوما لكسر قناة الدين جبران\n\nخذها سوائر أمثال مهذبة\nفيها لمن يبتغي التبيان تبيان\n\nما ضر حسانها والطبع صائغها\nأن لم يصغها قريع الشعر حسان",
+  "scene": {
+    "title": "يا أيها العالم المرضي",
+    "description": "مجلس علم قديم وكتب ومصباح.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Page_4_of_a_Shilha_manuscript_written_in_Arabic_script.jpg?width=1280",
+    "commons": "Page 4 of a Shilha manuscript written in Arabic script.jpg",
+    "alt": "يا أيها العالم المرضي",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

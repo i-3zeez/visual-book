@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hajiri",
+  "number": 2,
+  "chapter": "دوبيت وشوق",
+  "form": "verse",
+  "text": "حيا وسقى الحمى سحاب هامي\nما كان ألذ عامه من عام\n\nيا علوة ما ذكرت أيامكم\nإلا وتظلمت على الأيام\n\n٭ ٭ ٭\n\nلو كنت كفيت من هواك البينا\nما بات يحاكي دمع عيني عينا\n\nلولاك لما ذكرت نجدا بفمي\nمن أين أنا وحاجر من أين",
+  "scene": {
+    "title": "حيا وسقى الحمى سحاب",
+    "description": "قلعة على تلّ في ليل ممطر وبرق يلمع في الأفق.",
+    "characters": [],
+    "setting": "storm",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubovskoy_Before_a_thunderstorm_Nizhny_Tagil.jpg?width=1280",
+    "commons": "Dubovskoy Before a thunderstorm Nizhny Tagil.jpg",
+    "alt": "حيا وسقى الحمى سحاب",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "exile",
+    "sorrow"
+  ]
+}

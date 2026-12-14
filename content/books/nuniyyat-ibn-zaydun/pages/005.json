@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-ibn-zaydun",
+  "number": 5,
+  "chapter": "نونيّة ابن زيدون (الأبيات ٤١–٤٥)",
+  "form": "verse",
+  "text": "فما استعضنا خليلا منك يحبسنا\nولا استفدنا حبيبا عنك يثنينا\n\nولو صبا نحونا من علو مطلعه\nبدر الدجى لم يكن حاشاك يصبينا\n\nأبكي وفاء وإن لم تبذلي صلة\nفالطيف يقنعنا والذكر يكفينا\n\nوفي الجواب متاع إن شفعت به\nبيض الأيادي التي ما زلت تولينا\n\nعليك منا سلام الله ما بقيت\nصبابة بك نخفيها فتخفينا",
+  "scene": {
+    "title": "فما استعضنا خليلا منك",
+    "description": "قصر أندلسي وحديقة على نهر في ليلة مقمرة.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_der_Neer%2C_Aert_-_River_Scene_by_Moonlight_-_Google_Art_Project.jpg?width=1280",
+    "commons": "Van der Neer, Aert - River Scene by Moonlight - Google Art Project.jpg",
+    "alt": "فما استعضنا خليلا منك",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "love",
+    "sorrow"
+  ]
+}

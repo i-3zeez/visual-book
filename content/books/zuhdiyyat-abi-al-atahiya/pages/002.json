@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 2,
+  "chapter": "لعمرك ما الدنيا بدار (٢)",
+  "form": "verse",
+  "text": "أزور قبور المترفين فلا أرى\nبهاء وكانوا قبل أهل بهاء\n\nوكل زمان واصل بصريمة\nوكل زمان ملطف بجفاء\n\nيعز دفاع الموت عن كل حيلة\nويعيا بداء الموت كل دواء\n\nونفس الفتى مسرورة بنمائها\nوللنقص تنمو كل ذات نماء\n\nوكم من مفدى مات لم ير أهله\nحبوه ولا جادوا له بفداء\n\nأمامك يا نومان دار سعادة\nيدوم البقا فيها ودار شقاء\n\nخلقت لإحدى الغايتين فلا تنم\nوكن بين خوف منهما ورجاء\n\nوفي الناس شر لو بدا ما تعاشروا\nولكن كساه الله ثوب غطاء",
+  "scene": {
+    "title": "أزور قبور المترفين فلا",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Barret_the_elder_(1728-1732-1784)_-_Sunset_and_Ruins_-_BELUM.U2261_-_Ulster_Museum.jpg?width=1280",
+    "commons": "George Barret the elder (1728-1732-1784) - Sunset and Ruins - BELUM.U2261 - Ulster Museum.jpg",
+    "alt": "أزور قبور المترفين فلا",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

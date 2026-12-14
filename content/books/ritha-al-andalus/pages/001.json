@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ritha-al-andalus",
+  "number": 1,
+  "chapter": "رثاء الأندلس (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "لكل شيء إذا ما تم نقصان\nفلا يغر بطيب العيش إنسان\n\nهي الأمور كما شاهدتها دول\nمن سره زمن ساءته أزمان\n\nوهذه الدار لا تبقي على أحد\nولا يدوم على حال لها شان\n\nيمزق الدهر حتما كل سابغة\nإذا نبت مشرفيات وخرصان\n\nوينتضي كل سيف للفناء ولو\nكان ابن ذي يزن والغمد غمدان\n\nأين الملوك ذوو التيجان من يمن\nوأين منهم أكاليل وتيجان\n\nوأين ما شاده شداد في إرم\nوأين ما ساسه في الفرس ساسان\n\nوأين ما حازه قارون من ذهب\nوأين عاد وشداد وقحطان\n\nأتى على الكل أمر لا مرد له\nحتى قضوا فكأن القوم ما كانوا\n\nوصار ما كان من ملك ومن ملك\nكما حكى عن خيال الطيف وسنان",
+  "scene": {
+    "title": "لكل شيء إذا ما",
+    "description": "أطلال مدينة أندلسية وأقواس مهدّمة عند الغروب.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Moffat_Peter_Lindner_-_Ronda_from_the_Casa_del_Rey_Moro_-_Lindner-98463.jpg?width=1280",
+    "commons": "Moffat Peter Lindner - Ronda from the Casa del Rey Moro - Lindner-98463.jpg",
+    "alt": "لكل شيء إذا ما",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "nostalgia",
+    "loss"
+  ]
+}

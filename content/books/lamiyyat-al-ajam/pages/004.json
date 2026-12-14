@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-ajam",
+  "number": 4,
+  "chapter": "لاميّة العجم (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "ودع غمار العلا للمقدمين على\nركوبها واقتنع منهن بالبلل\n\nرضى الذليل بخفض العيش مسكنة\nوالعز تحت رسيم الأينق الذلل\n\nفادرأ بها في نحور البيد جافلة\nمعارضات مثاني اللجم بالجدل\n\nإن العلا حدثتني وهي صادقة\nفيما تحدث أن العز في النقل\n\nلو أن في شرف المأوى بلوغ منى\nلم تبرح الشمس يوما دارة الحمل\n\nأهبت بالحظ لو ناديت مستمعا\nوالحظ عني بالجهال في شغل\n\nلعله إن بدا فضلي ونقصهم\nلعينه نام عنهم أو تنبه لي\n\nأعلل النفس بالآمال أرقبها\nما أضيق العيش لولا فسحة الأمل\n\nلم أرض بالعيش والأيام مقبلة\nفكيف أرضى وقد ولت على عجل\n\nغالى بنفسي عرفاني بقيمتها\nفصنتها عن رخيص القدر مبتذل",
+  "scene": {
+    "title": "ودع غمار العلا للمقدمين",
+    "description": "مسافر على ناقته في ليل الصحراء وبغداد خلفه.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/'Camel_Train_in_the_Desert'_by_Charles-Th%C3%A9odore_Fr%C3%A8re%2C_1855.jpg?width=1280",
+    "commons": "'Camel Train in the Desert' by Charles-Théodore Frère, 1855.jpg",
+    "alt": "ودع غمار العلا للمقدمين",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "exile",
+    "wisdom"
+  ]
+}

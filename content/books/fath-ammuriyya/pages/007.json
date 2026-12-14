@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "fath-ammuriyya",
+  "number": 7,
+  "chapter": "فتح عمّورية (الأبيات ٦١–٦٧)",
+  "form": "verse",
+  "text": "ومغضب رجعت بيض السيوف به\nحي الرضا من رداهم ميت الغضب\n\nوالحرب قائمة في مأزق لجج\nتجثو القيام به صغرا على الركب\n\nخليفة الله جازى الله سعيك عن\nجرثومة الدين والإسلام والحسب\n\nبصرت بالراحة الكبرى فلم ترها\nتنال إلا على جسر من التعب\n\nإن كان بين صروف الدهر من رحم\nموصولة أو ذمام غير منقضب\n\nفبين أيامك اللاتي نصرت بها\nوبين أيام بدر أقرب النسب\n\nأبقت بني الأصفر الممراض كاسمهم\nصفر الوجوه وجلت أوجه العرب",
+  "scene": {
+    "title": "ومغضب رجعت بيض السيوف",
+    "description": "حصن قديم على جبل تحيط به نار الحرب ودخانها.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne_Fromentin_-_Horsemen_at_the_Foot_of_the_Chiffa_Cliffs_-_1914-BD_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg?width=1280",
+    "commons": "Eugène Fromentin - Horsemen at the Foot of the Chiffa Cliffs - 1914-BD - Museum of Fine Arts Ghent (MSK).jpg",
+    "alt": "ومغضب رجعت بيض السيوف",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "ambition"
+  ]
+}

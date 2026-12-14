@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "fath-ammuriyya",
+  "title": "فتح عمّورية",
+  "subtitle": "السيف أصدق أنباءً من الكتب",
+  "author": "أبو تمّام الطائي",
+  "authorDates": "188–231هـ / 804–846م",
+  "language": "ar",
+  "era": "العصر العباسي، سامرّاء وبلاد الروم",
+  "year": 838,
+  "category": "شعر",
+  "description": "بائيّة أبي تمّام في فتح المعتصم عمّورية سنة 223هـ، يردّ فيها على المنجّمين الذين أنذروا بالهزيمة: «السيف أصدق أنباءً من الكتب في حدّه الحدّ بين الجدّ واللعب».",
+  "longDescription": [
+    "أبو تمّام حبيب ابن أوس الطائي من أكبر شعراء العصر العباسي، وُلد قرب دمشق وتنقّل بين مصر والشام والعراق، وجمع ديوان «الحماسة» المشهور، وعُرف بالبديع وعمق المعاني.",
+    "في سنة 223هـ أغار الروم على زِبَطْرة فاستغاثت امرأة بالمعتصم، فسار بجيشه وفتح عمّورية أمنع مدنهم، وكان المنجّمون قد زعموا أنها لا تُفتح إلا في وقت نضج التين والعنب. فجاءت هذه القصيدة سجلّاً للفتح وسخريةً من التنجيم."
+  ],
+  "cover": {
+    "src": "/books/fath-ammuriyya/cover.svg",
+    "alt": "غلاف فتح عمّورية",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2414",
+  "tags": [
+    "شعر عباسي",
+    "الفتوح",
+    "المعتصم",
+    "بائيّات"
+  ],
+  "moods": [
+    "pride",
+    "wonder",
+    "ambition"
+  ],
+  "source": {
+    "name": "ديوان أبي تمّام، نسخة الشعر العربي (ShamAY) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0250AH/blob/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 231هـ.",
+    "fidelityNote": "النص كما في المصدر (71 بيتاً). حذفنا أربعة أبيات في السبايا («كم نيل تحت سناها من سنا قمر…» إلى «بيضٌ إذا انتُضيت من حُجبها…») مراعاةً لجمهور المنصّة، فبقي 67 بيتاً. وصوّبنا أخطاء رقن: «لافي» ← «لا في»، «ولاغرب» ← «ولا غرب»، «ماحل» ← «ما حلّ»، «لاسنة» ← «لا سنة»، «الأبراج العليا» ← «الأبرج العليا» كما يستقيم الوزن والرواية. وحذفنا علامات الترقيم التي أضافها الناشر الرقمي. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات معارك وحصون قديمة بلا دماء: أسوار وجبال الأناضول ونار ودخان وخيل، أحمر ناري وذهبي.",
+    "promptPrefix": "historical painting, ancient fortress on a hill, smoke and fire, Anatolian mountains, horses, no gore, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 846,
+    "authorDeathNote": "231هـ / 846م، الموصل",
+    "firstPublicationYear": 838,
+    "firstPublicationNote": "قيلت سنة 223هـ / 838م بعد فتح عمّورية",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن الثالث الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان أبي تمّام في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0250AH/blob/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. حُذفت أربعة أبيات في السبايا وسُجّلت في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-14",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد التسعة» (2026-12-14 01:36Z) بعد عرض العناوين ومصادرها وما حُذف منها."
+      }
+    ]
+  }
+}

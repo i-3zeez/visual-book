@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-khansa",
+  "number": 1,
+  "chapter": "رائيّة الخنساء (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "قذى بعينك أم بالعين عوار\nأم ذرفت إذ خلت من أهلها الدار\n\nكأن عيني لذكراه إذا خطرت\nفيض يسيل على الخدين مدرار\n\nتبكي لصخر هي العبرى وقد ولهت\nودونه من جديد الترب استار\n\nتبكي خناس فما تنفك ما عمرت\nلها عليه رنين وهي مفتار\n\nتبكي خناس على صخر وحق لها\nإذ رابها الدهر إن الدهر ضرار\n\nلا بد من ميتة في صرفها عبر\nوالدهر في صرفه حول وأطوار\n\nقد كان فيكم أبو عمرو يسودكم\nنعم المعمم للداعين نصار\n\nصلب النحيزة وهاب إذا منعوا\nوفي الحروب جريء الصدر مهصار\n\nيا صخر وراد ماء قد تناذره\nأهل الموارد ما في ورده عار\n\nمشى السبنتى إلى هيجاء معضلة\nله سلاحان أنياب وأظفار",
+  "scene": {
+    "title": "قذى بعينك أم بالعين",
+    "description": "جبل في الصحراء عند الغروب ونار على قمّته.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aus_der_SinaiWueste_-_Eugen_Bracht.jpg?width=1280",
+    "commons": "Aus der SinaiWueste - Eugen Bracht.jpg",
+    "alt": "قذى بعينك أم بالعين",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "pride"
+  ]
+}

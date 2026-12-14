@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-ajam",
+  "number": 1,
+  "chapter": "لاميّة العجم (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "أصالة الرأي صانتني عن الخطل\nوحلية الفضل زانتني لدى العطل\n\nمجدي أخيرا ومجدي أولا شرع\nوالشمس رأد الضحى كالشمس في الطفل\n\nفيم الإقامة بالزوراء لا سكني\nبها ولا ناقتي فيها ولا جملي\n\nناء عن الأهل صفر الكف منفرد\nكالسيف عري متناه عن الخلل\n\nفلا صديق إليه مشتكى حزني\nولا أنيس إليه منتهى جذلي\n\nطال اغترابي حتى حن راحلتي\nورحلها وقرى العسالة الذبل\n\nوضج من لغب نضوي وعج لما\nيلقى ركابي ولج الركب في عذلي\n\nأريد بسطة كف أستعين بها\nعلى قضاء حقوق للعلا قبلي\n\nوالدهر يعكس آمالي ويقنعني\nمن الغنيمة بعد الكد بالقفل\n\nوذي شطاط كصدر الرمح معتقل\nبمثله غير هياب ولا وكل",
+  "scene": {
+    "title": "أصالة الرأي صانتني عن",
+    "description": "مسافر على ناقته في ليل الصحراء وبغداد خلفه.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugen_Bracht_-_Rast_in_der_Syrischen_W%C3%BCste.jpg?width=1280",
+    "commons": "Eugen Bracht - Rast in der Syrischen Wüste.jpg",
+    "alt": "أصالة الرأي صانتني عن",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "exile",
+    "wisdom"
+  ]
+}

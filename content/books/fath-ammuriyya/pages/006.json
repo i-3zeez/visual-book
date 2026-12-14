@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "fath-ammuriyya",
+  "number": 6,
+  "chapter": "فتح عمّورية (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "غدا يصرف بالأموال جريتها\nفعزه البحر ذو التيار والحدب\n\nهيهات زعزعت الأرض الوقور به\nعن غزو محتسب لا غزو مكتسب\n\nلم ينفق الذهب المربي بكثرته\nعلى الحصى وبه فقر إلى الذهب\n\nإن الأسود أسود الغيل همتها\nيوم الكريهة في المسلوب لا السلب\n\nولى وقد ألجم الخطي منطقه\nبسكتة تحتها الأحشاء في صخب\n\nأحذى قرابينه صرف الردى ومضى\nيحتث أنجى مطاياه من الهرب\n\nموكلا بيفاع الأرض يشرفه\nمن خفة الخوف لا من خفة الطرب\n\nإن يعد من حرها عدو الظليم فقد\nأوسعت جاحمها من كثرة الحطب\n\nتسعون ألفا كآساد الشرى نضجت\nجلودهم قبل نضج التين والعنب\n\nيا رب حوباء لما اجتث دابرهم\nطابت ولو ضمخت بالمسك لم تطب",
+  "scene": {
+    "title": "غدا يصرف بالأموال جريتها",
+    "description": "حصن قديم على جبل تحيط به نار الحرب ودخانها.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf_Schreyer_-_Two_Arab_Horsemen_-_30.500_-_Museum_of_Fine_Arts.jpg?width=1280",
+    "commons": "Adolf Schreyer - Two Arab Horsemen - 30.500 - Museum of Fine Arts.jpg",
+    "alt": "غدا يصرف بالأموال جريتها",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "ambition"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-busti",
+  "number": 5,
+  "chapter": "نونيّة البستي (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "فللتدابير فرسان إذا ركضوا\nفيها أبروا كما للحرب فرسان\n\nوللأمور مواقيت مقدرة\nوكل أمر له حد وميزان\n\nفلا تكن عجلا بالأمر تطلبه\nفليس يحمد قبل النضج بحران\n\nكفى من العيش ما قد سد من عوز\nففيه للحر إن حققت غنيان\n\nوذو القناعة راض من معيشته\nوصاحب الحرص إن أثرى فغضبان\n\nحسب الفتى عقله خلا يعاشره\nإذا تحاماه إخوان وخلان\n\nهما رضيعا لبان حكمة وتقى\nوساكنا وطن مال وطغيان\n\nإذا نبا بكريم موطن فله\nوراءه في بسيط الأرض أوطان\n\nيا ظالما فرحا بالعز ساعده\nإن كنت في سنة فالدهر يقظان\n\nما استمرأ الظلم لو أنصفت آكله\nوهل يلذ مذاق المرء خطبان",
+  "scene": {
+    "title": "فللتدابير فرسان إذا ركضوا",
+    "description": "مجلس علم قديم وكتب ومصباح.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf_Schreyer_-_Arab_Horsemen_-_1917.8.1_-_Reading_Public_Museum.jpg?width=1280",
+    "commons": "Adolf Schreyer - Arab Horsemen - 1917.8.1 - Reading Public Museum.jpg",
+    "alt": "فللتدابير فرسان إذا ركضوا",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "slug": "nuniyyat-al-busti",
+  "title": "نونيّة البستي",
+  "subtitle": "عنوان الحِكَم",
+  "author": "أبو الفتح البستي",
+  "authorDates": "330–400هـ / 942–1010م",
+  "language": "ar",
+  "era": "العصر العباسي، بُست وغزنة في خراسان",
+  "year": 1000,
+  "category": "شعر",
+  "description": "قصيدة الحكمة السائرة «زيادة المرء في دنياه نقصان»: ثلاثة وستون بيتاً من الأمثال في الإحسان والقناعة والصداقة والزهد، حفظها الناس قروناً وسمّوها «عنوان الحِكَم».",
+  "longDescription": [
+    "أبو الفتح علي ابن محمد البستي كاتب وشاعر من بُست في سجستان، عمل كاتباً لأمراء غزنة، واشتهر بالجناس والحكمة القصيرة، وتوفي في بخارى نحو سنة 400هـ.",
+    "قصيدته النونيّة سلسلة من الوصايا، كل بيت منها مثل قائم بذاته: «أحسن إلى الناس تستعبد قلوبهم»، و«من استعان بغير الله في طلب فإنّ ناصره عجز وخذلان»، و«وإن نبت بك أوطان نشأت بها فارحل فكلّ بلاد الله أوطان»."
+  ],
+  "cover": {
+    "src": "/books/nuniyyat-al-busti/cover.svg",
+    "alt": "غلاف نونيّة البستي",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2e52",
+  "tags": [
+    "شعر عباسي",
+    "حكمة",
+    "نونيّات",
+    "وصايا"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ],
+  "source": {
+    "name": "«قصيدة عنوان الحكم» لأبي الفتح البستي (نسخة الشاملة) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0400AH/blob/master/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر نحو 400هـ.",
+    "fidelityNote": "النص كاملاً كما في المصدر (63 بيتاً) بعد حذف أرقام الأبيات والصفحات، وقابلناه بنسخة JK في المدوّنة نفسها. وصوّبنا أخطاء رقن: «لاثبات» ← «لا ثبات»، «لو ارده» ← «لوارده»، «بغى» ← «بغي»، و«نحو هدى» ← «نحو هوى» كما في الرواية المشهورة لأنّ المعنى لا يستقيم بغيرها. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة بأسلوب المخطوطات والمستشرقين: مكتبات وحدائق ومدن خراسان القديمة، بنفسجي داكن وذهبي.",
+    "promptPrefix": "orientalist and Persian miniature style, old library, gardens, Khorasan city, purple and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1010,
+    "authorDeathNote": "نحو 400هـ / 1010م، بخارى",
+    "firstPublicationYear": 1000,
+    "firstPublicationNote": "متناقَلة في كتب الأدب منذ القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن الرابع الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "قصيدة عنوان الحكم في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0400AH/blob/master/data/0400IbnMuhammadBusti/0400IbnMuhammadBusti.QasidatCunwanHukm/0400IbnMuhammadBusti.QasidatCunwanHukm.Shamela0006873-ara1",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. لا حذف."
+      },
+      {
+        "date": "2026-12-14",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد التسعة» (2026-12-14 01:36Z) بعد عرض العناوين ومصادرها وما حُذف منها."
+      }
+    ]
+  }
+}

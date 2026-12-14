@@ -630,6 +630,60 @@ BOOKS["rihlat-ibn-battuta-1"] = { bg: ["#081014", "#1a3a48", "#6a9aaa"], frame: 
 <path d="M-140,-10 L0,-30 L140,-10 L0,10 Z" stroke-width="4"/>
 ${star(0, -10, 6)}` };
 
+// قصائد كبار الشعراء واللاميّات (13 ديسمبر 2026)
+// بردة مطويّة تحت هلال: بانت سعاد
+BOOKS["banat-suad"] = { bg: ["#0c120a", "#24361c", "#8a9a5a"], frame: "arch", art: `
+<path d="M-130,150 L-110,20 C-60,0 60,0 110,20 L130,150 Z" fill="url(#eg)" stroke="none" opacity=".85"/>
+${[-80, -40, 0, 40, 80].map((x) => `<path d="M${x},20 L${x * 1.15},150" stroke="${INK}" stroke-width="2"/>`).join("")}
+<path d="M-110,20 C-60,40 60,40 110,20" stroke="${INK}" stroke-width="3"/>
+${crescent(0, -120, 36, 0)}${star(-110, -150, 9)}${star(110, -140, 7)}` };
+// ميزان وشمعة: نونية البستي (عنوان الحكم)
+BOOKS["nuniyyat-al-busti"] = { bg: ["#100c16", "#2e2440", "#8a7aa8"], frame: "ring", art: `
+<rect x="-14" y="-20" width="28" height="150" fill="url(#eg)" stroke="none"/>
+<path d="M0,-30 C-16,-60 -8,-90 0,-120 C8,-90 16,-60 0,-30 Z" fill="url(#eg)" stroke="none"/>
+<line x1="-60" y1="130" x2="60" y2="130" stroke-width="6"/>
+${star(-110, -100, 10)}${star(110, -120, 8)}${star(-140, -10, 6)}${star(140, 10, 6)}` };
+// سيف وقلم متقاطعان تحت الشمس: لامية العجم
+BOOKS["lamiyyat-al-ajam"] = { bg: ["#140c0a", "#3e2418", "#a06a4a"], frame: "ring", art: `
+<circle cx="0" cy="-110" r="34" fill="url(#eg)" stroke="none"/>
+<path d="M-120,140 L100,-60" stroke-width="7"/><path d="M90,-70 L120,-90 L110,-50 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-100,-40 L-80,-60" stroke-width="10"/>
+<path d="M120,140 L-90,-50 L-100,-70 L-80,-60 Z" fill="url(#eg)" stroke="none"/>` };
+// حصن يحترق وسيف: فتح عمورية
+BOOKS["fath-ammuriyya"] = { bg: ["#160a08", "#4a1e12", "#c0603a"], frame: "ring", art: `
+<path d="M-150,150 L-150,20 L-120,20 L-120,0 L-95,0 L-95,20 L-60,20 L-60,-20 L-30,-20 L-30,20 L30,20 L30,-20 L60,-20 L60,20 L95,20 L95,0 L120,0 L120,20 L150,20 L150,150 Z" fill="${INK}" stroke-width="4"/>
+${[-90, 0, 90].map((x, k) => `<path d="M${x},20 C${x - 30},-40 ${x + 10},-70 ${x},-${120 + k * 10} C${x + 30},-70 ${x + 30},-20 ${x},20 Z" fill="url(#eg)" stroke="none" opacity=".85"/>`).join("")}
+<path d="M-40,150 L-40,90 C-40,60 40,60 40,90 L40,150" stroke-width="3"/>` };
+// قصر الزهراء ونسيم: نونية ابن زيدون
+BOOKS["nuniyyat-ibn-zaydun"] = { bg: ["#0a0e1e", "#1e2e5a", "#7a8ab0"], frame: "arch", art: `
+${[-100, -50, 0, 50, 100].map((x) => `<path d="M${x - 22},150 L${x - 22},40 C${x - 22},10 ${x + 22},10 ${x + 22},40 L${x + 22},150" stroke-width="4"/>`).join("")}
+<line x1="-140" y1="150" x2="140" y2="150" stroke-width="5"/>
+${crescent(-60, -120, 30, 10)}${star(60, -150, 9)}${star(120, -100, 6)}
+<path d="M-150,-40 C-80,-70 -20,-20 40,-50 S130,-60 160,-40" stroke-width="2.5" opacity=".7"/>` };
+// صخرة وعلم في رأسه نار: رائية الخنساء
+BOOKS["raiyyat-al-khansa"] = { bg: ["#0e0a0a", "#3a2020", "#9a6a5a"], frame: "ring", art: `
+<path d="M-160,150 L-40,-60 L20,10 L70,-30 L160,150 Z" fill="${INK}" stroke-width="4"/>
+<path d="M-40,-60 C-60,-100 -30,-130 -40,-170 C-10,-140 -10,-100 -40,-60 Z" fill="url(#eg)" stroke="none"/>
+${drop(80, -110, 0.9)}${drop(110, -70, 0.6)}` };
+// قنطرة وأقواس مهدّمة: رثاء الأندلس
+BOOKS["ritha-al-andalus"] = { bg: ["#100a10", "#3a2238", "#9a7a9a"], frame: "arch", art: `
+${[-90, -30, 30, 90].map((x, k) => `<path d="M${x - 26},150 L${x - 26},${30 + k * 10} C${x - 26},${-10 + k * 10} ${x + 26},${-10 + k * 10} ${x + 26},${30 + k * 10} L${x + 26},150" stroke-width="4"/>`).join("")}
+<path d="M-140,150 L140,150" stroke-width="5"/>
+<path d="M120,150 L120,-60 L135,-80 L150,-60 L150,150" stroke-width="4" opacity=".7"/>
+${crescent(-80, -120, 26, 20)}${star(20, -150, 7)}` };
+// ساعة رملية: زهديات أبي العتاهية
+BOOKS["zuhdiyyat-abi-al-atahiya"] = { bg: ["#0c0c0c", "#2a2a2a", "#8a8a7a"], frame: "ring", art: `
+<path d="M-80,-140 L80,-140 L80,-130 C80,-60 12,-20 12,0 C12,20 80,60 80,130 L80,140 L-80,140 L-80,130 C-80,60 -12,20 -12,0 C-12,-20 -80,-60 -80,-130 Z" stroke-width="5"/>
+<path d="M-60,-110 L60,-110 C50,-60 10,-30 0,-10 C-10,-30 -50,-60 -60,-110 Z" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M-66,130 C-40,80 40,80 66,130 Z" fill="url(#eg)" stroke="none"/>
+<line x1="0" y1="0" x2="0" y2="90" stroke-width="2"/>` };
+// برق فوق قلعة وطائر: من شعر الحاجري
+BOOKS["min-shir-al-hajiri"] = { bg: ["#0a0c16", "#1e2440", "#6a7aa8"], frame: "ring", art: `
+<path d="M-150,150 L-150,40 L-110,40 L-110,20 L-80,20 L-80,40 L-40,40 L-40,0 L40,0 L40,40 L80,40 L80,20 L110,20 L110,40 L150,40 L150,150 Z" fill="${INK}" stroke-width="4"/>
+<rect x="-14" y="60" width="28" height="44" stroke-width="3"/>
+<path d="M60,-180 L20,-90 L50,-90 L10,-10" stroke-width="6"/>
+<g transform="translate(-90,-100) scale(.6)">${dove}</g>` };
+
 function cover(slug, { bg, frame, art, glow = "#f4e6c0" }) {
   const ring = `<circle cx="${CX}" cy="${CY}" r="215" stroke="url(#fg)" stroke-width="2" fill="none"/>
 <circle cx="${CX}" cy="${CY}" r="203" stroke="url(#fg)" stroke-width=".8" fill="none"/>

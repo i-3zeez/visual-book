@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 11,
+  "chapter": "سلام على أهل القبور",
+  "form": "verse",
+  "text": "سلام على أهل القبور الدوارس\nكأنهم لم يجلسوا في المجالس\n\nولم يبلغوا من بارد الماء لذة\nولم يطعموا ما بين رطب ويابس\n\nولم يك منهم في الحياة منافس\nطويل المنى فيها كثير الوساوس\n\nلقد صرتم في غاية الموت والبلى\nوأنتم بها ما بين راج وآئس\n\nفلو عقل المرء المنافس في الذي\nتركتم من الدنيا إذا لم ينافس",
+  "scene": {
+    "title": "سلام على أهل القبور",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Baalbek%2C_1906-2.jpg?width=1280",
+    "commons": "Baalbek, 1906-2.jpg",
+    "alt": "سلام على أهل القبور",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

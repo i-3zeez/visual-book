@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "zuhdiyyat-abi-al-atahiya",
+  "number": 10,
+  "chapter": "ألا إننا كلنا بائد",
+  "form": "verse",
+  "text": "ألا إننا كلنا بائد\nوأي بني آدم خالد؟\n\nوبدءهم كان من ربهم\nوكل إلى ربه عائد\n\nفيا عجبا كيف يعصي الإله\nأم كيف يجحده الجاحد\n\nولله في كل تحريكة\nوفي كل تسكينة شاهد\n\nوفي كل شيء له آية\nتدل على أنه الواحد",
+  "scene": {
+    "title": "ألا إننا كلنا بائد",
+    "description": "أطلال قديمة وقبور في صحراء عند الغروب.",
+    "characters": [],
+    "setting": "cemetery",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_Palmyra_LOC_matpc.14029.jpg?width=1280",
+    "commons": "Ruins of Palmyra LOC matpc.14029.jpg",
+    "alt": "ألا إننا كلنا بائد",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "sorrow"
+  ]
+}

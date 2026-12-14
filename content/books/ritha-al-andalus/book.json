@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "ritha-al-andalus",
+  "title": "رثاء الأندلس",
+  "subtitle": "لكلّ شيء إذا ما تمّ نقصان",
+  "author": "أبو البقاء الرُّندي",
+  "authorDates": "601–684هـ / 1204–1285م",
+  "language": "ar",
+  "era": "الأندلس، رُندة",
+  "year": 1267,
+  "category": "شعر",
+  "description": "نونيّة أبي البقاء الرندي في بكاء مدن الأندلس بعد سقوط قرطبة وإشبيلية وبلنسية ومرسية: «لكلّ شيء إذا ما تمّ نقصان فلا يُغرّ بطيب العيش إنسان».",
+  "longDescription": [
+    "أبو البقاء صالح ابن شريف الرندي أديب وشاعر من رُندة في جنوب الأندلس، عاش في القرن السابع الهجري حين سقطت حواضر الأندلس الكبرى واحدة بعد أخرى.",
+    "تبدأ القصيدة بتأمّل في تقلّب الدول وفناء الملوك، ثم تعدّد المدن الضائعة، وتصف المساجد والمنابر الباكية، وتستنهض الفرسان وراء البحر، وتختم بمشهد الأسرى والأمّهات. وقد نقلها المقّري في «نفح الطيب» وذكر أنّ ما يُزاد فيها من ذكر غرناطة ليس منها."
+  ],
+  "cover": {
+    "src": "/books/ritha-al-andalus/cover.svg",
+    "alt": "غلاف رثاء الأندلس",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2238",
+  "tags": [
+    "شعر أندلسي",
+    "رثاء المدن",
+    "نونيّات",
+    "التاريخ"
+  ],
+  "moods": [
+    "sorrow",
+    "nostalgia",
+    "loss"
+  ],
+  "source": {
+    "name": "«نفح الطيب من غصن الأندلس الرطيب» للمقّري (نونيّة الرندي) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1050AH/blob/master/data/1041Maqqari/1041Maqqari.NafhTib/1041Maqqari.NafhTib.Shamela0001002-ara1.completed",
+    "retrieved": "2026-12-13",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 684هـ، والمقّري 1041هـ.",
+    "fidelityNote": "النص كما نقله المقّري في «نفح الطيب» (42 بيتاً) بلا حذف ولا زيادة، وتحقّقنا آلياً من أنّ كل بيت موجود في المصدر حرفياً. والمصدر يكتب البيت سطراً واحداً، ففصلنا الشطرين. ولم نُدخل الأبيات المزيدة في ذكر غرناطة وبسطة، لأنّ المقّري نبّه على أنها ليست من القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات أندلسية: أطلال وأقواس وقصور ومساجد قديمة وبحر الزقاق عند الغروب، بنفسجي ورمادي. بلا صلبان ولا كنائس.",
+    "promptPrefix": "Andalusian ruins at sunset, Moorish arches, Alhambra style, old mosques, sea strait, purple and grey, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1285,
+    "authorDeathNote": "684هـ / 1285م",
+    "firstPublicationYear": 1267,
+    "firstPublicationNote": "قيلت بعد سقوط مدن الأندلس الكبرى منتصف القرن السابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "المقّري (نقل القصيدة في «نفح الطيب»، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 1041هـ / 1632م.",
+        "deathYear": 1632
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الشعر من القرن السابع الهجري، والناقل من القرن الحادي عشر: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نفح الطيب للمقّري في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1050AH/blob/master/data/1041Maqqari/1041Maqqari.NafhTib/1041Maqqari.NafhTib.Shamela0001002-ara1.completed",
+        "date": "2026-12-13"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-13",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام. لا حذف."
+      },
+      {
+        "date": "2026-12-14",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد التسعة» (2026-12-14 01:36Z) بعد عرض العناوين ومصادرها وما حُذف منها."
+      }
+    ]
+  }
+}

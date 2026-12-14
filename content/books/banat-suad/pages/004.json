@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "banat-suad",
+  "number": 4,
+  "chapter": "بانت سعاد (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "تسعى الغواة جنابيها وقولهم\nإنك يا بن أبي سلمى لمقتول\n\nوقال كل صديق كنت آمله\nلا ألهينك إني عنك مشغول\n\nفقلت خلوا سبيلي لا أبا لكم\nفكل ما قدر الرحمن مفعول\n\nكل ابن أنثى وإن طالت سلامته\nيوما على آلة حدباء محمول\n\nنبئت أن رسول الله أوعدني\nوالعفو عند رسول الله مأمول\n\nمهلا هداك الذي أعطاك نافلة\nالقرآن فيها مواعيظ وتفصيل\n\nلا تأخذني بأقوال الوشاة ولم\nأذنب ولو كثرت في الأقاويل\n\nلقد أقوم مقاما لو يقوم به\nأرى وأسمع ما لو يسمع الفيل\n\nلظل يرعد إلا أن يكون له\nمن الرسول بإذن الله تنويل\n\nحتى وضعت يميني ما أنازعه\nفي كف ذي نقمات قيله القيل",
+  "scene": {
+    "title": "تسعى الغواة جنابيها وقولهم",
+    "description": "ناقة تعبر الصحراء نحو المدينة المنوّرة.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles-Philog%C3%A8ne_Tschaggeny_-_An_Arabian_in_the_desert.jpg?width=1280",
+    "commons": "Charles-Philogène Tschaggeny - An Arabian in the desert.jpg",
+    "alt": "تسعى الغواة جنابيها وقولهم",
+    "status": "final",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope",
+    "pride",
+    "patience"
+  ]
+}

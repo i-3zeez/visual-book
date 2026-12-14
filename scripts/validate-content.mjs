@@ -36,7 +36,7 @@ for (const slug of await listBooks()) {
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
   {
     // أقسام رفّ الكتب (src/lib/shelves.ts): كل كتاب في رفّ الكتب له قسم معروف
-    const BOOK_SECTIONS = ["history", "philosophy", "novels", "adab"];
+    const BOOK_SECTIONS = ["biography", "history", "philosophy", "novels", "adab"];
     if ((book.shelf ?? "books") === "books" && !BOOK_SECTIONS.includes(book.section)) errors.push(where(`قسم رفّ الكتب مفقود أو غير معروف (section): ${book.section ?? "—"}`));
     // رفّ الشعر: بلا section = «الشعر العربي»، و"world" = «الشعر العالمي»
     if (book.shelf === "poetry" && book.section !== undefined && !["classics", "world"].includes(book.section)) errors.push(where(`قسم رفّ الشعر غير معروف (section): ${book.section}`));
@@ -170,7 +170,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
 // ——— الأعلام والمدارس: content/people/<slug>.json و content/schools/<slug>.json (src/lib/people-types.ts) ———
 {
   const CONTENT = path.dirname(BOOKS_DIR);
-  const FIELDS = ["literature", "poetry", "philosophy", "science", "painting", "music"];
+  const FIELDS = ["literature", "poetry", "philosophy", "science", "painting", "music", "history"];
   const REL = ["influenced", "taught", "patron", "inspired", "translated", "wrote-about", "friend", "rival", "collaborated", "met", "family"];
   const ISO2 = /^[A-Z]{2}$/;
   const load = async (dir) => {
@@ -209,7 +209,7 @@ for (const f of (await readdir(ART_DIR).catch(() => [])).filter((f) => f.endsWit
     if (!p.roles?.length) errors.push(where("roles مفقودة"));
     if (p.gender !== undefined && p.gender !== "female") errors.push(where(`gender إمّا "female" أو يُحذف (${p.gender})`));
     // صفة مؤنّثة بلا gender: عناوين السيرة ستُكتب بالمذكّر («قصة حياته»)
-    if (!p.gender && (p.roles ?? []).some((r) => /ة$/.test(r.split(" ")[0]) && !["راوية", "علّامة", "رحّالة"].includes(r.split(" ")[0])))
+    if (!p.gender && (p.roles ?? []).some((r) => /ة$/.test(r.split(" ")[0]) && !["راوية", "علّامة", "رحّالة", "خليفة"].includes(r.split(" ")[0])))
       warnings.push(where(`الأدوار مؤنّثة (${p.roles.join("، ")}): أضف "gender": "female"`));
     if (!p.born && !p.died) errors.push(where("يلزم تاريخ الميلاد أو الوفاة على الأقل"));
     checkDate(where, p.born, "الميلاد");
@@ -327,6 +327,99 @@ try {
       if ((text.match(/\[\[/g) ?? []).length !== (text.match(/\]\]/g) ?? []).length) errors.push(where("أقواس [[ ]] غير متوازنة"));
       if (/…|\.\.\./.test(text.replace(/\+ …/g, ""))) warnings.push(where("فيه «…»"));
     }
+  }
+}
+
+// ——— مدينة الأسبوع (content/city-of-week/reports) ———
+{
+  const CW = path.join(ROOT, "content", "city-of-week", "reports");
+  const W0 = Date.parse("2026-12-06T00:00:00+03:00");
+  const byYear = new Map();
+  for (const f of (await readdir(CW).catch(() => [])).filter((f) => f.endsWith(".json"))) {
+    const where = (m) => `مدينة الأسبوع ${f}: ${m}`;
+    const r = await readJson(path.join(CW, f));
+    for (const k of ["id", "city", "status", "from", "name", "country", "countryCode", "continent", "tagline", "hero", "coords", "sources", "reviewed"])
+      if (r[k] === undefined) errors.push(where(`الحقل ${k} مفقود`));
+    if (`${r.id}.json` !== f) errors.push(where("id لا يطابق اسم الملف"));
+    const t = Date.parse(`${r.from}T00:00:00+03:00`);
+    if (!Number.isFinite(t) || (t - W0) % (7 * 864e5) !== 0) errors.push(where(`from يجب أن يكون أحداً (بداية أسبوع): ${r.from}`));
+    if (!["draft", "approved"].includes(r.status)) errors.push(where(`status غير معروف: ${r.status}`));
+    if (r.status === "approved" && !(r.approval?.by && r.approval?.date)) errors.push(where("معتمد بلا approval {by, date}"));
+    if (!r.hero?.commons || !r.hero?.author || !r.hero?.license) errors.push(where("صورة الغلاف تحتاج commons وauthor وlicense"));
+    for (const g of r.gallery ?? []) if (!g.commons || !g.author || !g.license) errors.push(where(`صورة بلا توثيق: ${g.commons}`));
+    const n = r.sources?.length ?? 0;
+    for (const s of r.sources ?? []) {
+      if (!s.url || !s.title || !s.publisher) errors.push(where("مصدر ناقص (title/publisher/url)"));
+      if (/wikipedia\.org/.test(s.url ?? "")) errors.push(where(`ويكيبيديا ليست مصدراً: ${s.url}`));
+      if (/[?&]utm_/.test(s.url ?? "")) errors.push(where(`رابط فيه utm: ${s.url}`));
+    }
+    const refs = JSON.stringify(r).match(/"refs":\[[^\]]*\]/g) ?? [];
+    for (const m of refs) for (const x of JSON.parse(m.slice(7))) if (x < 1 || x > n) errors.push(where(`مرجع رقم ${x} خارج قائمة المصادر`));
+    // لا تتكرّر مدينة في السنة نفسها إلا بقرار إداري (repeatApproved)
+    const key = `${r.city}@${String(r.from).slice(0, 4)}`;
+    if (byYear.has(key) && !r.repeatApproved) errors.push(where(`المدينة ${r.city} مكرّرة في سنة ${key.split("@")[1]} (مع ${byYear.get(key)})`));
+    byYear.set(key, f);
+    // ترتيب السحب في plan.json: المدينة رقم n تُعرض في الأسبوع n
+    const plan = (await readJson(path.join(ROOT, "content", "city-of-week", "plan.json"))).plan.map((p) => p.slug);
+    const wk = Math.round((t - W0) / (7 * 864e5));
+    if (!r.repeatApproved && plan.indexOf(r.city) + 1 !== wk) errors.push(where(`from لا يطابق ترتيب السحب في plan.json (الأسبوع ${wk}، والمدينة رقم ${plan.indexOf(r.city) + 1})`));
+  }
+}
+
+// ——— «التاريخ والحضارات» ———
+{
+  const { readFile } = await import("node:fs/promises");
+  const H = path.join(ROOT, "content", "history");
+  const SECTIONS = ["ages", "civilizations", "states", "cities", "wars", "revolutions", "landmarks", "peoples", "journeys", "sciences"];
+  const keys = new Set();
+  const entries = [];
+  for (const sec of SECTIONS) {
+    if (!(await exists(path.join(H, sec)))) continue;
+    for (const f of (await readdir(path.join(H, sec))).filter((x) => x.endsWith(".json"))) {
+      const e = JSON.parse(await readFile(path.join(H, sec, f), "utf8"));
+      entries.push([sec, f, e]);
+      keys.add(`${sec}/${e.slug}`);
+    }
+  }
+  const hist = JSON.parse(await readFile(path.join(H, "events.json"), "utf8"));
+  const eventIds = new Set(hist.map((e) => e.id));
+  const person = (s) => exists(path.join(ROOT, "content", "people", `${s}.json`));
+  for (const [sec, f, e] of entries) {
+    const where = (m) => `history/${sec}/${f}: ${m}`;
+    if (e.slug + ".json" !== f) errors.push(where("slug لا يطابق اسم الملف"));
+    for (const k of ["name", "summary", "sections", "sources", "reviewed"]) if (!e[k]) errors.push(where(`الحقل ${k} مفقود`));
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.reviewed ?? "")) errors.push(where("reviewed بصيغة YYYY-MM-DD"));
+    for (const x of e.sources ?? []) {
+      if (!x.title || !/^https:\/\//.test(x.url ?? "")) errors.push(where("كل مصدر يحتاج title ورابطاً مباشراً https"));
+      if (/wikipedia\.org|utm_/.test(x.url ?? "")) errors.push(where(`مصدر غير مقبول (ويكيبيديا أو رابط تتبّع): ${x.url}`));
+    }
+    for (const s2 of e.people ?? []) if (!(await person(s2))) errors.push(where(`العلَم غير موجود: ${s2}`));
+    for (const [k, list] of [["cities", e.cities], ["civilizations", e.civilizations], ["states", e.states]])
+      for (const s2 of list ?? []) if (!keys.has(`${k}/${s2}`)) warnings.push(where(`${k}/${s2} غير موجود بعد`));
+    for (const r of e.related ?? []) if (!keys.has(r)) errors.push(where(`related غير موجود: ${r}`));
+    for (const id of e.events ?? []) if (!eventIds.has(id)) errors.push(where(`حدث غير موجود: ${id}`));
+    for (const w of e.works ?? []) {
+      const ok = w.type === "book" ? await exists(path.join(ROOT, "content", "books", w.slug, "book.json")) : await exists(path.join(ROOT, "content", "art", `${w.slug}.json`));
+      if (!ok) errors.push(where(`عمل غير موجود: ${w.type}/${w.slug}`));
+    }
+    for (const r of e.sciences ?? []) if (!(await exists(path.join(ROOT, "content", "sciences", `${r}.json`)))) errors.push(where(`مادة علوم غير موجودة: ${r}`));
+    for (const x of e.sections ?? []) if (!x.id || !Array.isArray(x.paras) || !x.paras.length) errors.push(where("قسم بلا id أو فقرات"));
+    const text = JSON.stringify(e);
+    if (/…|\.\.\./.test(text)) warnings.push(where("فيه «…»"));
+  }
+  const ids = new Set();
+  const KINDS = ["conquest", "battle", "revolution", "state", "event"];
+  for (const e of hist) {
+    const where = (m) => `history/events/${e.id}: ${m}`;
+    if (!e.id || ids.has(e.id)) errors.push(where("id مفقود أو مكرّر"));
+    ids.add(e.id);
+    if (!/^-?\d{4}(-\d{2}-\d{2})?$/.test(e.date ?? "")) errors.push(where(`تاريخ غير صحيح: ${e.date}`));
+    if (!KINDS.includes(e.kind)) errors.push(where(`kind غير معروف: ${e.kind}`));
+    if (!/^[A-Z]{2}$/.test(e.region ?? "")) errors.push(where("region يحتاج رمز بلد من حرفين"));
+    if (!e.title) errors.push(where("title مفقود"));
+    if (e.city && !keys.has(`cities/${e.city}`)) errors.push(where(`مدينة غير موجودة: ${e.city}`));
+    for (const s2 of e.people ?? []) if (!(await person(s2))) errors.push(where(`العلَم غير موجود: ${s2}`));
+    if (/…|\.\.\./.test(JSON.stringify(e))) warnings.push(where("فيه «…»"));
   }
 }
 

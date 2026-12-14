@@ -5,7 +5,9 @@ import { getAllPeople, getAllSchools, personHref, schoolHref, FIELD_LABELS, type
 import { getIssues, getIssueArticles, issueHref, articleHref } from "./magazine";
 import { countryNames, getAtlasPeople } from "./atlas";
 import { SHELVES, subHref, type ShelfDef } from "./shelves";
-import { EXPLORE, SCIENCE_LINKS } from "./explore";
+import { EXPLORE, HISTORY_LINKS, SCIENCE_LINKS } from "./explore";
+import { getAllEntries, getHistoryEvents } from "./history";
+import { HISTORY_DESC, historyHref, historySection } from "./history-types";
 import { getAllScienceEntries, getBranch, scienceHref } from "./sciences";
 import { arabicNumber } from "./text";
 import type { SearchEntry, SearchScope } from "./search";
@@ -19,6 +21,7 @@ function personScopes(p: Person): Scope[] {
   if (p.fields.includes("science")) s.push("science");
   if (p.fields.includes("painting")) s.push("art");
   if (p.fields.includes("poetry")) s.push("poetry");
+  if (p.fields.includes("history")) s.push("history");
   return s;
 }
 
@@ -30,7 +33,7 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
   const out: SearchEntry[] = [];
 
   // الأقسام نفسها
-  out.push({ t: "المكتبة", h: "/", k: "section", s: ["pages"], x: "الرئيسية مَرقوم" });
+  out.push({ t: "الرئيسية", h: "/", k: "section", s: ["pages"], x: "مَرقوم" });
   for (const shelf of SHELVES as readonly ShelfDef[]) {
     out.push({ t: shelf.name, d: shelf.description, h: `/shelves/${shelf.id}`, k: "section", s: ["pages"], x: shelf.short, w: 2 });
     for (const sub of shelf.subs ?? []) {
@@ -40,6 +43,8 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
   out.push({ t: "المجلّة الشهرية", h: "/magazine", k: "section", s: ["pages", "magazine"], w: 2 });
   out.push({ t: "المعارف والعلوم", d: "الفلسفة والفِكر، علوم اللغة والدلالة، العلوم الإنسانية والاجتماعية، العلوم السياسية والاقتصادية، العلوم الطبيعية والتطبيقية", h: "/sciences", k: "section", s: ["pages", "science"], w: 2 });
   for (const e of SCIENCE_LINKS) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages", "science"], w: 2 });
+  out.push({ t: "التاريخ والحضارات", d: HISTORY_DESC, h: "/history", k: "section", s: ["pages", "history"], w: 2 });
+  for (const e of HISTORY_LINKS) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages", "history"], w: 2 });
   for (const e of EXPLORE) out.push({ t: e.name, d: e.description, h: e.href, k: "section", s: ["pages"], w: 2 });
 
   // الكتب وأبوابها
@@ -94,6 +99,14 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
   // أقسام العلوم: قوانين الفيزياء ومواد الفَلَك والطب
   for (const e of await getAllScienceEntries()) {
     out.push({ t: e.title, d: [getBranch(e.branch)?.name, getBranch(e.branch)?.kinds.find((k) => k.id === e.kind)?.name].filter(Boolean).join(" · "), h: scienceHref(e), k: "topic", s: ["science"], x: [e.titleLatin, e.summary].filter(Boolean).join(" "), w: 3 });
+  }
+
+  // التاريخ والحضارات: المداخل وأحداث الخطّ الزمني
+  for (const e of getAllEntries()) {
+    out.push({ t: e.name, d: historySection(e.section)?.name, h: historyHref(e.section, e.slug), k: e.section === "cities" ? "city" : "civ", s: ["history"], x: [e.nameLatin, ...(e.names ?? []), e.summary].filter(Boolean).join(" "), w: 3 });
+  }
+  for (const e of await getHistoryEvents()) {
+    out.push({ t: e.title, d: e.dateLabel, h: `/history#e-${e.id}`, k: "event", s: ["history"], x: e.text, w: 1 });
   }
 
   // المجلة

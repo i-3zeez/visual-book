@@ -136,6 +136,14 @@ ${head(o)}
 const SCHOLAR = { hat: "turban", dress: "robe", ornament: "star", beard: "full" };
 const MODERN = { dress: "suit", ornament: "ring", hair: "short", beard: "moustache", tie: "#6b2a2a" };
 export const PEOPLE = {
+  // أعلام «التاريخ والحضارات» (الدفعة ٢، 13 ديسمبر): لا صورة حقيقية موثّقة لهم
+  "harun-al-rashid": { ...SCHOLAR, robe: "#1f2a4a", band: "#c9a04a", beardColor: "#2b1d14", props: ["palm", "scroll"], bg: "sand" },
+  "al-mamun": { ...SCHOLAR, robe: "#2f3f6b", band: "#2f5e4e", beard: "short", beardColor: "#3b2a1f", props: ["stars", "books"], bg: "sky" },
+  "saladin": { ...SCHOLAR, robe: "#6b4a2a", band: "#c9a04a", beardColor: "#3b2a1f", props: ["palm"], bg: "sand" },
+  "qutuz": { hat: "turban", dress: "robe", ornament: "star", beard: "short", beardColor: "#4a3a30", robe: "#5a2a2a", band: "#7a2a2a", skin: "light", props: ["scroll"], bg: "stone" },
+  "baybars": { hat: "turban", dress: "robe", ornament: "star", beard: "short", beardColor: "#6a5a4a", robe: "#2f4a3a", band: "#c9a04a", skin: "light", props: ["scroll"], bg: "sage" },
+  "charlemagne": { hair: "short", hairColor: "#cfcac0", dress: "robe", robe: "#5a2a3a", ornament: "ring", beard: "full", beardColor: "#d9d6cf", age: "old", skin: "light", props: ["books"], bg: "stone" },
+  "wallada": { female: true, hat: "scarf", scarf: "#5a3a5a", dress: "modest", robe: "#2f3a5a", ornament: "star", props: ["quill", "palm"], bg: "rose" },
   "abd-al-qahir-al-jurjani": { ...SCHOLAR, robe: "#2f4a6b", beardColor: "#6a6058", props: ["books", "scroll"], bg: "stone", band: "#2f5e4e" },
   "al-sufi": { ...SCHOLAR, robe: "#2f3f6b", beardColor: "#4a3a30", props: ["stars"], bg: "sky" },
   "al-jawahiri": { ...MODERN, hat: "skullcap", hatColor: "#3a3a3a", hair: null, robe: "#3a3f4a", tie: null, beard: "moustache", beardColor: "#d9d6cf", age: "old", props: ["pen"], bg: "sand", ornament: "star" },

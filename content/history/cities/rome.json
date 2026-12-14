@@ -1,0 +1,100 @@
+{
+  "slug": "rome",
+  "section": "cities",
+  "name": "روما",
+  "nameLatin": "Rome",
+  "names": [
+    "روما",
+    "رومية",
+    "المدينة الخالدة"
+  ],
+  "epithet": "المدينة الخالدة",
+  "summary": "عاصمة الجمهورية والإمبراطورية الرومانية التي حكمت المتوسط كله، وفيها الكولوسيوم والبانثيون والمنتدى، وهي اليوم عاصمة إيطاليا.",
+  "country": "IT",
+  "location": "وسط إيطاليا، على نهر التيبر قرب ساحل البحر التيراني",
+  "founded": "سنة ٧٥٣ ق.م بحسب الرواية الرومانية",
+  "aka": [
+    "روما"
+  ],
+  "image": {
+    "commons": "Rome Skyline (8012016319).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Bert Kaufmann"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "تروي الأسطورة أنّ التوأمين رومولوس وريموس أسّساها سنة ٧٥٣ ق.م، والآثار تشهد بقرى على تلالها السبعة في القرن الثامن ق.م اتّحدت مدينة واحدة."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "كانت روما عاصمة المملكة ثم الجمهورية ثم الإمبراطورية، وبلغ سكانها في القرن الثاني الميلادي نحو مليون نسمة في تقدير كثير من الباحثين. ثم انتقل ثقل الإمبراطورية إلى القسطنطينية، ونُهبت روما على يد القوط سنة ٤١٠م، وسقطت الإمبراطورية الغربية سنة ٤٧٦م. وصارت عاصمة إيطاليا الموحّدة سنة ١٨٧١م."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "كانت روما مركز الأدب اللاتيني عند فرجيل وأوفيد وشيشرون، ثم مركز فنّ عصر النهضة والباروك عند ميكيلانجلو ورافائيل وكارافاجيو."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "مركزها التاريخي مسجّل في التراث العالمي، ومن معالمها الكولوسيوم والمنتدى الروماني والبانثيون بقبّته الخرسانية الضخمة، وحمّامات كاراكالا، والقنوات المائية."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "قصّة الذئبة التي أرضعت التوأمين أسطورة تأسيس. ويختلف الباحثون في تقدير عدد سكّان روما القديمة اختلافاً كبيراً."
+      ]
+    }
+  ],
+  "people": [
+    "virgil",
+    "cicero",
+    "seneca",
+    "marcus-aurelius",
+    "michelangelo",
+    "raphael",
+    "caravaggio"
+  ],
+  "civilizations": [
+    "roman"
+  ],
+  "events": [
+    "rome-founded",
+    "augustus",
+    "rome-west-fall",
+    "italy-unified"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "aeneid-1"
+    },
+    {
+      "type": "book",
+      "slug": "julius-caesar-1"
+    }
+  ],
+  "order": 9,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre — Historic Centre of Rome",
+      "url": "https://whc.unesco.org/en/list/91/"
+    },
+    {
+      "title": "World History Encyclopedia — Ancient Rome",
+      "url": "https://www.worldhistory.org/Rome/"
+    },
+    {
+      "title": "World History Encyclopedia — Roman Empire",
+      "url": "https://www.worldhistory.org/Roman_Empire/"
+    }
+  ]
+}

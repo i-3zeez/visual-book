@@ -5,6 +5,7 @@
   --f-science: #4f7d6a;
   --f-painting: #a3523f;
   --f-music: #2b4470;
+  --f-history: #7a5c2e;
 }
 [data-theme="dark"] {
   --f-literature: #c9a45c;
@@ -12,12 +13,14 @@
   --f-science: #7fb39b;
   --f-painting: #d4836c;
   --f-music: #8aa6d8;
+  --f-history: #d4b483;
 }
 [data-field="literature"] { --fc: var(--f-literature); }
 [data-field="philosophy"] { --fc: var(--f-philosophy); }
 [data-field="science"] { --fc: var(--f-science); }
 [data-field="painting"] { --fc: var(--f-painting); }
 [data-field="music"] { --fc: var(--f-music); }
+[data-field="history"] { --fc: var(--f-history); }
 .field-dot { display: inline-block; width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--fc, var(--accent)); margin-inline-end: 0.45em; vertical-align: 0.05em; }
 
 .atlas-page { padding-bottom: 3rem; }

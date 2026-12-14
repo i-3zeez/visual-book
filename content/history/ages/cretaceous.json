@@ -1,0 +1,104 @@
+{
+  "slug": "cretaceous",
+  "section": "ages",
+  "name": "العصر الطباشيري",
+  "nameLatin": "Cretaceous Period",
+  "names": [
+    "الطباشيري",
+    "الكريتاسي"
+  ],
+  "epithet": "آخر عصور الديناصورات",
+  "summary": "آخر عصور حقبة الحياة الوسطى وأطولها، امتدّ من نحو ١٤٣ إلى ٦٦ مليون سنة مضت، وفيه عاش التيرانوصور والترايسيراتوبس، وانتشرت النباتات المزهرة، وانتهى بانقراض الديناصورات غير الطيرية.",
+  "period": {
+    "from": -143100000,
+    "to": -66000000,
+    "label": "نحو ١٤٣ – ٦٦ مليون سنة مضت"
+  },
+  "image": {
+    "commons": "Tyrannosaurus rex Sue at FMNH.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Jonathan Chen",
+    "caption": "هيكل التيرانوصور «سو» في متحف فيلد بشيكاغو"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "paras": [
+        "سُمّي من الكلمة اللاتينية «كريتا» أي الطباشير، لكثرة طبقات الطباشير التي ترسّبت في بحاره، ومنها منحدرات دوفر البيضاء في إنجلترا."
+      ]
+    },
+    {
+      "id": "dating",
+      "paras": [
+        "بدايته في جدول الطبقات الدولي نحو ١٤٣٫١ مليون سنة، ونهايته ٦٦ مليون سنة بالضبط تقريباً، ويُعرف حدّه الأخير بطبقة رقيقة غنيّة بعنصر الإيريديوم توجد في أنحاء العالم."
+      ]
+    },
+    {
+      "id": "earth",
+      "paras": [
+        "واصلت القارّات تباعدها حتى قاربت أشكالها الحالية، وكان مستوى البحر مرتفعاً جداً فغمرت بحار ضحلة أجزاء واسعة من القارّات، ومنها بحر قسم أمريكا الشمالية إلى نصفين."
+      ]
+    },
+    {
+      "id": "life",
+      "paras": [
+        "عاشت فيه أشهر الديناصورات: التيرانوصور والترايسيراتوبس والفيلوسيرابتور، والسبينوصور في شمال إفريقيا. وظهرت النباتات المزهرة وانتشرت، ومعها الحشرات الملقّحة كالنحل."
+      ]
+    },
+    {
+      "id": "arabia",
+      "paras": [
+        "عُثر في الواحات المصرية، وخاصّة واحة البحرية، على أحافير السبينوصور وديناصورات أخرى من الطباشيري. وكانت أجزاء من جزيرة العرب مغمورة ببحار ضحلة تكوّنت فيها صخور جيرية ارتبط بعضها لاحقاً بتكوّن مكامن النفط."
+      ]
+    },
+    {
+      "id": "end",
+      "paras": [
+        "انتهى قبل ٦٦ مليون سنة باصطدام كويكب يُقدّر قطره بنحو عشرة كيلومترات بمنطقة تشيكشولوب في المكسيك، فأثار غباراً حجب الشمس وبرّد الأرض، فانقرضت الديناصورات غير الطيرية والأمونيتات وكثير غيرها. ويرى بعض العلماء أنّ بركانية مصاطب الدكن في الهند أسهمت في الكارثة."
+      ]
+    },
+    {
+      "id": "evidence",
+      "paras": [
+        "اكتشف العالم لويس ألفاريز وفريقه سنة ١٩٨٠ طبقة الإيريديوم عند حدّ الطباشيري والباليوجيني، ثم حُدّدت فوّهة تشيكشولوب في التسعينيات، فقويت نظرية الاصطدام."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "الطيور التي نراها اليوم سليلة الديناصورات التي نجت من الانقراض، لذلك يقول العلماء إنّ الديناصورات لم تنقرض كلّها. والوزن النسبي للكويكب والبراكين في الانقراض ما زال موضع نقاش علمي."
+      ]
+    }
+  ],
+  "related": [
+    "ages/mesozoic",
+    "ages/jurassic"
+  ],
+  "sciences": [
+    "earth/hutton-deep-time"
+  ],
+  "order": 4,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart (2024/12)",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+    },
+    {
+      "title": "Natural History Museum, London — The Cretaceous Period",
+      "url": "https://www.nhm.ac.uk/discover/the-cretaceous-period.html"
+    },
+    {
+      "title": "American Museum of Natural History — Cretaceous Period",
+      "url": "https://www.amnh.org/explore/ology/ology-cards/030-cretaceous-period"
+    },
+    {
+      "title": "Natural History Museum, London — When did dinosaurs live?",
+      "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+    },
+    {
+      "title": "U.S. Geological Survey — Mesozoic",
+      "url": "https://www.usgs.gov/youth-and-education-in-science/mesozoic"
+    }
+  ]
+}

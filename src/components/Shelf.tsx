@@ -19,7 +19,7 @@ export function BookCard({ book }: { book: ShelfBook }) {
         <h3><Link href={`/books/${book.slug}`}>{book.title}</Link></h3>
         <div className="meta">{book.author}</div>
         <div className="meta" style={{ fontSize: "0.85rem" }}>
-          {book.category ? `${book.category} · ` : ""}{arabicNumber(book.pageCount)} {book.pageCount > 10 ? "صفحة" : "صفحات"}{book.status === "sample" ? " · نسخة تجريبية" : ""}
+          {book.category ? `${book.category} · ` : ""}<span>{`${arabicNumber(book.pageCount)} ${book.pageCount > 10 ? "صفحة" : "صفحات"}`}</span>{book.status === "sample" ? " · نسخة تجريبية" : ""}
         </div>
         {book.parts && (
           <nav className="book-parts" aria-label={`أجزاء ${book.title}`}>

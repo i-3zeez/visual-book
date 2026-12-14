@@ -221,7 +221,7 @@ export function TimeAtlas({ people, events, eras, countryNames }: Props) {
               {evs.map((e, k) => (
                 <li key={k} data-kind={e.kind}>
                   <span className="y">{fmtYear(e.year)}</span>
-                  <span className="t">{e.person && <><Link href={e.person.href}>{e.person.name}</Link>: </>}{e.title}</span>
+                  <span className="t">{e.person && <><Link href={e.person.href}>{e.person.name}</Link>: </>}{e.href ? <Link href={e.href}>{e.title}</Link> : e.title}</span>
                   <span className="k">
                     {EVENT_KIND[e.kind]}
                     {e.region && <> · <Link href={`/map?c=${e.region}`}>{countryNames[e.region] ?? e.region}</Link></>}

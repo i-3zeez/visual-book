@@ -30,11 +30,13 @@ export interface ShelfDef {
 
 export const SHELVES = [
   {
-    id: "books", name: "رفّ الكتب", short: "الكتب",
-    description: "كتب خالدة من التراث العربي والعالمي: تاريخ وفلسفة وروايات وأدب، بنصّها الكامل كما كُتبت.",
-    // أقسام رفّ الكتب (طلب المالك 11 ديسمبر، وقُلّصت إلى أربعة بطلبه): كل كتاب يحدّد قسمه بالحقل section في book.json
+    // «الكتب» داخل قائمة «المكتبة» مع الشعر والخواطر (طلب المالك 13 ديسمبر؛ أُزيل «الأدب»). القائمة في SiteNav (LIBRARY)
+    id: "books", name: "الكتب", short: "الكتب",
+    description: "كتب خالدة من التراث العربي والعالمي: سِيَر وتاريخ وفلسفة وروايات وأدب، بنصّها الكامل كما كُتبت.",
+    // أقسام الكتب: كل كتاب يحدّد قسمه بالحقل section في book.json. «السِيَر والتراجم» فُصلت عن التاريخ بطلبه (13 ديسمبر)
     subs: [
-      { id: "history", name: "كتب التاريخ والسِيَر", source: "books", description: "شواهدُ العصور، وسِيَرُ الأعلام، ووقائعُ شكَّلتْ مَلامحَ الحضارات." },
+      { id: "biography", name: "كتب السِيَر والتراجم", source: "books", description: "سِيَرُ الأعلامِ وتراجمُهم، ومذكّراتٌ كتبها أصحابُها بأقلامهم." },
+      { id: "history", name: "كتب التاريخ", source: "books", description: "شواهدُ العصور، ووقائعُ شكَّلتْ مَلامحَ الحضارات." },
       { id: "philosophy", name: "كتب الفَلسفة والفِكِر", source: "books", description: "تأمُّلاتٌ في الوجود، وتساؤلاتٌ في المَعرفة، ورؤًى في ماهيَّة الإنسان." },
       { id: "novels", name: "كتب الروايات والمَسرَح", source: "books", description: "عوالمُ من الخيال، وحكاياتٌ تُجسِّدُ التجربةَ الإنسانيَّةَ في شتّى صورها." },
       { id: "adab", name: "كتب الأدب والحِكمَة", source: "books", description: "نفائسُ البيان، وروائعُ النَّثر، وخُلاصاتٌ من حِكمةِ العصور." },
@@ -93,13 +95,16 @@ export function getSubShelf(shelfId: string, subId: string) {
 
 export const subHref = (shelfId: string, subId: string) => `/shelves/${shelfId}/${subId}`;
 
+/** قائمة «المكتبة» العلوية: الكتب (وأقسامها داخلها) ثم الشعر ثم الخواطر (طلب المالك 13 ديسمبر) */
+export const LIBRARY_SHELVES = ["books", "poetry", "reflections"] as const;
+
 /** الرفّ الفرعي الذي تُنشر فيه مشاركات الزوّار من نوع معيّن */
 export function visitorShelf(kind: "reflection" | "art" | "poem") {
   for (const shelf of SHELVES as readonly ShelfDef[]) {
     const sub = shelf.subs?.find((s) => s.visitorKind === kind);
     if (sub) return { href: subHref(shelf.id, sub.id), name: sub.name };
   }
-  return { href: "/", name: "المكتبة" };
+  return { href: "/", name: "الرئيسية" };
 }
 
 /** رفوف لا تلاحق فيها أزرار الأقسام الفرعية القارئ عند النزول (طلب المالك 12 ديسمبر)؛ «ترتيب حسب» تبقى لاصقة */

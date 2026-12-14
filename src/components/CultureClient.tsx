@@ -253,7 +253,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
         <>
         {likes === null ? <p className="acc-muted">…</p> : topics.length === 0 ? (
           <Empty>اضغط زرّ القلب في صفحة أيّ مادّة في <Link href="/sciences">المعارف والعلوم</Link> لتُضاف هنا.</Empty>
-        ) : <LikesTable rows={topics} head={["المادّة", "القسم"]} hrefOf={(l) => `/sciences/${l.slug}`} onRemove={unlike} />}
+        ) : <LikesTable rows={topics} head={["المادّة", "القسم"]} hrefOf={(l) => (l.slug.startsWith("history/") ? `/${l.slug}` : `/sciences/${l.slug}`)} onRemove={unlike} />}
         </>
       ),
     },
@@ -356,7 +356,7 @@ function ContinueReading({ books }: { books: AccountBook[] }) {
         <h1>استكمال القراءة</h1>
         <p className="acc-muted">الكتب والقصائد والخواطر التي فتحتها ولم تُكملها، كلٌّ من حيث وضعت الفاصل.</p>
         {list === null ? <p className="acc-muted">…</p> : list.length === 0 ? (
-          <Empty>لا شيء ينتظرك الآن. ابدأ من <Link href="/shelves/books">رفّ الكتب</Link>.</Empty>
+          <Empty>لا شيء ينتظرك الآن. ابدأ من <Link href="/shelves/books">المكتبة</Link>.</Empty>
         ) : (
           <ul className="acc-continue-list">
             {list.map((r) => (

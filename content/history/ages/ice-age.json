@@ -1,0 +1,111 @@
+{
+  "slug": "ice-age",
+  "section": "ages",
+  "name": "العصر الجليدي",
+  "nameLatin": "Ice Age (Pleistocene glaciations)",
+  "names": [
+    "العصر الجليدي الأخير",
+    "البلستوسين",
+    "العصر الحديث الأقرب"
+  ],
+  "epithet": "زمن الماموث والصفائح الجليديّة",
+  "summary": "فترة من تاريخ الأرض تتعاقب فيها موجات برد طويلة تزحف فيها الصفائح الجليدية، وفترات دفء أقصر. بدأت قبل نحو ٢٫٥٨ مليون سنة، وبلغ آخر امتداد كبير للجليد ذروته قبل نحو ٢٠ ألف سنة.",
+  "period": {
+    "from": -2580000,
+    "to": -9700,
+    "label": "نحو ٢٫٥٨ مليون سنة – ١١٧٠٠ سنة مضت (عصر البلستوسين)"
+  },
+  "image": {
+    "commons": "Woolly mammoth model Royal BC Museum in Victoria.jpg",
+    "license": "CC BY 2.0",
+    "author": "Thomas Quine",
+    "caption": "مجسّم للماموث الصوفي في متحف بريتش كولومبيا الملكي"
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "paras": [
+        "حين يقول الناس «العصر الجليدي» يقصدون عادةً عصر البلستوسين، وفيه تقدّم الجليد وتراجع عشرات المرّات. وكانت آخر موجة برد كبرى بين نحو ١١٥ ألف سنة و١١٧٠٠ سنة مضت، وهي التي عاش فيها الإنسان الحديث والماموث."
+      ]
+    },
+    {
+      "id": "dating",
+      "paras": [
+        "يبدأ البلستوسين في جدول الطبقات الدولي قبل ٢٫٥٨ مليون سنة، وينتهي قبل ١١٧٠٠ سنة ببداية عصر الهولوسين الذي نعيش فيه. وفي المليون سنة الأخيرة تكرّرت الدورات الجليدية نحو كل مئة ألف سنة."
+      ]
+    },
+    {
+      "id": "earth",
+      "paras": [
+        "في ذروة الجليد الأخيرة، قبل نحو ٢٦ إلى ١٩ ألف سنة، غطّت الصفائح الجليدية معظم كندا وشمال أوروبا، وانخفض مستوى البحر بنحو ١٢٠ متراً، فانكشفت جسور برّية مثل بيرينغ بين آسيا وأمريكا، ويبست أجزاء من الخليج العربي."
+      ]
+    },
+    {
+      "id": "life",
+      "paras": [
+        "عاشت فيه حيوانات كبيرة تكيّفت مع البرد، كالماموث الصوفي ووحيد القرن الصوفي والقطّ ذي الأنياب السيفية والدبّ الكهفي، وانقرض أكثرها قرب نهاية العصر."
+      ]
+    },
+    {
+      "id": "humans",
+      "paras": [
+        "فيه انتشر الإنسان العاقل من إفريقيا إلى بقية القارّات، وعاش إلى جانب إنسان نياندرتال في أوروبا وغرب آسيا حتى اختفى الأخير قبل نحو ٤٠ ألف سنة. وترك صيّادو العصر الجليدي رسوماً في الكهوف وأدوات من الحجر والعظم."
+      ]
+    },
+    {
+      "id": "arabia",
+      "paras": [
+        "لم يكن الجليد في جزيرة العرب، لكنّ مناخها تقلّب بين فترات جفاف وفترات رطبة امتلأت فيها البحيرات في صحرائها، وتدلّ الدراسات على أنّ البشر والحيوانات عبروها في تلك الفترات الخضراء."
+      ]
+    },
+    {
+      "id": "end",
+      "paras": [
+        "بدأ الجليد يتراجع قبل نحو ٢٠ ألف سنة، وانتهى البلستوسين قبل ١١٧٠٠ سنة، فارتفع البحر ودفئ المناخ، ومهّد ذلك لنشأة الزراعة في العصر الحجري الحديث."
+      ]
+    },
+    {
+      "id": "evidence",
+      "paras": [
+        "يعرف العلماء تاريخ الجليد من لبّ الجليد المستخرج من القارّة القطبية الجنوبية وغرينلاند، ومن رواسب قاع المحيطات، ومن الصخور التي نحتها الجليد ونقلها."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "بالمعنى العلمي الدقيق ما زلنا نعيش داخل عصر جليدي، لأنّ الصفائح الجليدية ما زالت تغطّي غرينلاند والقطب الجنوبي، وإنما نحن في فترة دفء بين جليديّتين. ولم يعش الماموث والديناصورات في زمن واحد."
+      ]
+    }
+  ],
+  "related": [
+    "ages/stone-age"
+  ],
+  "sciences": [
+    "earth/hutton-deep-time",
+    "archaeology/radiocarbon"
+  ],
+  "order": 5,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "International Commission on Stratigraphy — International Chronostratigraphic Chart (2024/12)",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+    },
+    {
+      "title": "U.S. Geological Survey — Glacier extent and sea level during the Last Glacial Maximum",
+      "url": "https://www.usgs.gov/faqs/how-does-present-glacier-extent-and-sea-level-compare-extent-glaciers-and-global-sea-level"
+    },
+    {
+      "title": "U.S. Geological Survey — Are today's glaciers leftovers from the Pleistocene ice age?",
+      "url": "https://www.usgs.gov/faqs/are-todays-glaciers-leftovers-pleistocene-ice-age"
+    },
+    {
+      "title": "NOAA Climate.gov — What's the coldest the Earth's ever been?",
+      "url": "https://www.climate.gov/news-features/climate-qa/whats-coldest-earths-ever-been"
+    },
+    {
+      "title": "World History Encyclopedia — Paleolithic",
+      "url": "https://www.worldhistory.org/Paleolithic/"
+    }
+  ]
+}

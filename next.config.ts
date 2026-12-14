@@ -25,7 +25,8 @@ const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: https://*.wikimedia.org${authImg}`,
+  // بلاطات خريطة المدينة في «مدينة الأسبوع» من OpenStreetMap (تُحمَّل حين تظهر الخريطة فقط)
+  `img-src 'self' data: blob: https://*.wikimedia.org https://tile.openstreetmap.org${authImg}`,
   "font-src 'self' data:",
   // تسجيلات الأعمال الموسيقية في صفحات الأعلام من ويكيميديا كومنز
   "media-src 'self' blob: https://upload.wikimedia.org",

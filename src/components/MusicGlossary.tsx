@@ -109,8 +109,8 @@ export async function MaqamatSection() {
           const seen = new Set<string>();
           return (
             <article key={m.id} id={`maqam-${m.id}`} className="mg-term mq-card">
-              <h3>مقام {m.name.replace(/^ال/, "")} <span className="mq-tonic">القرار: {m.tonic}</span></h3>
-              <ol className="mq-scale" aria-label={`سلّم مقام ${m.name}`}>
+              <h3>{`مقام ${m.name.replace(/^ال/, "")}`} <span className="mq-tonic">{`القرار: ${m.tonic}`}</span></h3>
+              <ol className="mq-scale" data-i18n-scope="note" aria-label={`سلّم مقام ${m.name}`}>
                 {m.notes.map(([n, acc], i) => (
                   <li key={i}>
                     <span className="mq-note">{n}{acc && <sup>{acc}</sup>}</span>

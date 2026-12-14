@@ -8,6 +8,7 @@ export const HALLS: { id: string; name: string; desc: string; fields: PersonFiel
   { id: "scientists", name: "مجلس العلماء والمخترعين", desc: "من قاس العالم وصنع أدواته", fields: ["science"] },
   { id: "painters", name: "مجلس الرسّامين", desc: "أصحاب اللوحات الخالدة ومدارسهم", fields: ["painting"] },
   { id: "musicians", name: "مجلس الموسيقيين", desc: "أعلام الموسيقى الكلاسيكية", fields: ["music"] },
+  { id: "history", name: "مجلس التاريخ", desc: "القادة والحكّام والمؤرّخون والرحّالة", fields: ["history"] },
 ];
 
 export const hallOfField = (field: PersonField | undefined) => HALLS.find((h) => field && h.fields.includes(field));

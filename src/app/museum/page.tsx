@@ -63,6 +63,7 @@ export default async function MuseumPage() {
                 <span>{h.desc}</span>
                 {h.id === "scientists" && <Link href="/science" className="pp-hall-more">الخط الزمني للعلماء ومن أثّر في من ←</Link>}
                 {h.id === "musicians" && <Link href="/music" className="pp-hall-more">قاعة الموسيقى والتسجيلات ←</Link>}
+                {h.id === "history" && <Link href="/history" className="pp-hall-more">التاريخ والحضارات ←</Link>}
               </div>
               <div className="pp-grid">{list.map((p) => <PersonCard key={p.slug} p={toCard(p)} />)}</div>
             </section>

@@ -12,11 +12,12 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const C = (...p) => path.join(ROOT, "content", ...p);
-const DIA = /[ً-ٰٟـ‌-‏⁦-⁩]/g;
+const DIA = /[ً-ٰٟـ‌-‏⁦-⁩︎️]/g;
 const INDIC = /[٠-٩۰-۹]/g;
 const AR = /[؀-ۿ]/;
 const key = (s) => s.replace(DIA, "").replace(INDIC, (c) => String((c.charCodeAt(0) & 0xf) % 10)).replace(/\s+/g, " ").trim();
-const latin = (s) => typeof s === "string" && /[A-Za-zÀ-ž]/.test(s) && !AR.test(s);
+// لاتيني فقط: العناوين الروسية واليونانية واليابانية والصينية لا تُعرض للقارئ الإنجليزي (لها ترجمة يدوية في content/i18n/titles.json)
+const latin = (s) => typeof s === "string" && /[A-Za-zÀ-ž]/.test(s) && !AR.test(s) && !/[\u0370-\u03FF\u1F00-\u1FFF\u0400-\u04FF\u0590-\u05FF\u0900-\u097F\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]/.test(s);
 
 const d = new Map();
 const add = (ar, en, force = false) => {
@@ -64,4 +65,16 @@ for (const [re] of p) new RegExp(re); // يفشل البناء إن كان نم�
 const out = path.join(ROOT, "public", "i18n");
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(path.join(out, "en.json"), JSON.stringify({ d: Object.fromEntries(d), p }));
-console.log(`i18n: ${d.size} entries, ${p.length} patterns`);
+// القواميس الطويلة بالقسم: content/i18n/long/<قسم>.json ← public/i18n/en-<قسم>.json
+const longDir = C("i18n", "long");
+let longN = 0;
+if (fs.existsSync(longDir)) for (const f of fs.readdirSync(longDir).filter((x) => x.endsWith(".json")).sort()) {
+  const sec = {};
+  for (const [ar, en] of Object.entries(JSON.parse(fs.readFileSync(path.join(longDir, f), "utf8")))) {
+    if (typeof en !== "string" || !AR.test(ar)) continue;
+    const k = key(ar);
+    if (k && !d.has(k)) { sec[k] = en; longN++; }
+  }
+  fs.writeFileSync(path.join(out, `en-${f.replace(/\.json$/, "")}.json`), JSON.stringify(sec));
+}
+console.log(`i18n: ${d.size} entries, ${p.length} patterns, ${longN} long`);

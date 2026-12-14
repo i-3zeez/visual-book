@@ -1,0 +1,97 @@
+{
+  "slug": "al-mamun",
+  "name": "المأمون",
+  "fullName": "أبو العبّاس عبد الله بن هارون الرشيد",
+  "nameLatin": "al-Ma'mun",
+  "epithet": "راعي بيت الحكمة",
+  "fields": [
+    "history"
+  ],
+  "roles": [
+    "خليفة"
+  ],
+  "country": "IQ",
+  "countries": [
+    "IR",
+    "TR"
+  ],
+  "era": "العصر العباسي",
+  "born": {
+    "year": 786,
+    "label": "١٧٠هـ / ٧٨٦م",
+    "place": {
+      "name": "بغداد",
+      "country": "IQ",
+      "lat": 33.31,
+      "lon": 44.36
+    }
+  },
+  "died": {
+    "year": 833,
+    "label": "٢١٨هـ / ٨٣٣م",
+    "place": {
+      "name": "طرسوس",
+      "country": "TR",
+      "lat": 36.92,
+      "lon": 34.89
+    }
+  },
+  "summary": "سابع الخلفاء العباسيين (١٩٨–٢١٨هـ / ٨١٣–٨٣٣م)، اقترن اسمه بحركة الترجمة وبيت الحكمة في بغداد ورعاية الفلك والرياضيّات.",
+  "portrait": {
+    "src": "/portraits/al-mamun.svg",
+    "alt": "رسم تخيّلي لـالمأمون",
+    "imagined": true
+  },
+  "bio": {
+    "early": [
+      "وُلد في بغداد في الليلة التي تولّى فيها أبوه هارون الرشيد الخلافة، وتلقّى تعليماً واسعاً في الفقه واللغة والعلوم."
+    ],
+    "life": [
+      "كان والياً على خراسان حين اندلعت الحرب بينه وبين أخيه الأمين، فانتهت بمقتل الأمين ودخول جيش المأمون بغداد سنة ١٩٨هـ/٨١٣م.",
+      "وسّع نشاط بيت الحكمة، وأرسل البعثات لجلب الكتب اليونانيّة، ورعى المترجمين مثل حُنين بن إسحاق، وأقام مراصد في بغداد ودمشق.",
+      "أمر بقياس درجة من محيط الأرض في سهل سنجار، وعمل في عهده الخوارزمي وبنو موسى."
+    ],
+    "death": [
+      "توفّي سنة ٢١٨هـ/٨٣٣م في حملة على الروم قرب طرسوس، ودُفن فيها."
+    ],
+    "distinction": [
+      "بلغت حركة الترجمة من اليونانيّة إلى العربيّة في عهده أوجها.",
+      "اقترن عهده أيضاً بمحنة خلق القرآن التي امتُحن فيها العلماء، ومنهم الإمام أحمد بن حنبل، وهي من أشدّ أحداث عصره أثراً."
+    ]
+  },
+  "relations": [
+    {
+      "to": "al-khwarizmi",
+      "type": "patron",
+      "note": "عمل الخوارزمي في بيت الحكمة في عهد المأمون، وأهدى إليه كتابه في الجبر.",
+      "source": {
+        "name": "World History Encyclopedia — Abbasid Dynasty",
+        "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+      }
+    },
+    {
+      "to": "hunayn-ibn-ishaq",
+      "type": "patron",
+      "note": "رعى المأمون حركة الترجمة التي كان حُنين بن إسحاق من أعلامها.",
+      "source": {
+        "name": "World History Encyclopedia — Abbasid Dynasty",
+        "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "World History Encyclopedia — Abbasid Dynasty",
+      "url": "https://www.worldhistory.org/Abbasid_Dynasty/"
+    },
+    {
+      "name": "Muslim Heritage — The House of Wisdom: Baghdad’s Intellectual Powerhouse",
+      "url": "https://muslimheritage.com/house-of-wisdom/"
+    },
+    {
+      "name": "World History Encyclopedia — Islamic Caliphates",
+      "url": "https://www.worldhistory.org/Islamic_Caliphates/"
+    }
+  ],
+  "works": []
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "basra",
+  "section": "cities",
+  "name": "البصرة",
+  "nameLatin": "Basra",
+  "names": [
+    "البصرة",
+    "خِزانة العرب",
+    "قبّة العلم"
+  ],
+  "epithet": "خِزانة العرب",
+  "summary": "مدينة أسّسها المسلمون في عهد عمر بن الخطاب رضي الله عنه معسكراً للجند، فصارت مهد علم النحو والعروض، وموطن الخليل وسيبويه والجاحظ، وميناء العراق على الخليج.",
+  "country": "IQ",
+  "location": "جنوب العراق، قرب شطّ العرب على طرف البادية",
+  "founded": "سنة ١٤هـ (٦٣٥–٦٣٨م) على يد عتبة بن غزوان رضي الله عنه في عهد عمر بن الخطاب",
+  "aka": [
+    "البصرة"
+  ],
+  "image": {
+    "commons": "Basra-Shatt-Al-Arab.jpg",
+    "license": "CC BY-SA 2.5",
+    "author": "Aziz1005"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "أمر عمر بن الخطاب رضي الله عنه عتبة بن غزوان أن ينزل بالجند على طرف البادية قرب شطّ العرب، فاختطّ البصرة أوّلاً من القصب ثم بُنيت باللبن، ونزلتها القبائل خِططاً."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "صارت البصرة إحدى حاضرتي العراق مع الكوفة، ومنها خرجت جيوش فتح فارس، وشهدت وقعة الجمل سنة ٣٦هـ. ثم ازدهرت ميناءً للتجارة مع الهند والصين، وتعرّضت لثورة الزنج في القرن الثالث الهجري، وتراجعت بعدها حتى قامت البصرة الحديثة قرب موضعها."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "في البصرة نشأ علم النحو على يد أبي الأسود الدؤلي ثم الخليل بن أحمد الذي وضع العروض وأوّل معجم عربي، وسيبويه صاحب «الكتاب». ومنها الجاحظ والأصمعي والحسن البصري، وفيها نشأ المعتزلة على يد واصل بن عطاء، وكان سوق المربد منبراً للشعراء كجرير والفرزدق."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "لم يبقَ من البصرة القديمة إلا أطلال قليلة في موضع «الزبير» القريب، وأشهر ما يُذكر من عمارتها جامعها ومربدها."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "تختلف المصادر في سنة تأسيس البصرة بين ١٤ و١٧هـ، وفي تفاصيل الخلاف بين «مدرسة البصرة» و«مدرسة الكوفة» النحويتين، وقد ضخّمته كتب الطبقات المتأخّرة."
+      ]
+    }
+  ],
+  "people": [
+    "al-khalil",
+    "sibawayh",
+    "al-jahiz",
+    "al-asmai",
+    "wasil-ibn-ata",
+    "jarir",
+    "al-farazdaq",
+    "abu-amr-ibn-al-ala"
+  ],
+  "civilizations": [
+    "islamic"
+  ],
+  "events": [
+    "basra-kufa"
+  ],
+  "works": [
+    {
+      "type": "book",
+      "slug": "al-bukhala"
+    }
+  ],
+  "order": 28,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "World History Encyclopedia — Rashidun Government",
+      "url": "https://www.worldhistory.org/Rashidun_Government/"
+    },
+    {
+      "title": "World History Encyclopedia — Early Muslim Conquests (622–656 CE)",
+      "url": "https://www.worldhistory.org/article/1571/early-muslim-conquests-622-656-ce/"
+    },
+    {
+      "title": "World History Encyclopedia — Islamic Caliphates",
+      "url": "https://www.worldhistory.org/Islamic_Caliphates/"
+    }
+  ]
+}

@@ -83,7 +83,7 @@ export async function BranchCards({ field }: { field: Field }) {
     <div className="sc-branches">
       {branches.map((b) => (
         <Link key={b.id} href={`/sciences/${b.id}`} className="sc-branch">
-          <span className="sc-branch-icon" aria-hidden>{iconOf(b.id)}</span>
+          <span className="sc-branch-icon" data-i18n-scope="icon" aria-hidden>{iconOf(b.id)}</span>
           <strong>{b.name}</strong>
           <span className="sc-branch-tag">{b.tagline}</span>
           <span className="sc-branch-subs">{b.kinds.map((k) => k.name).join(" · ")}</span>

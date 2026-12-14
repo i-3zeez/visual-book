@@ -16,6 +16,7 @@ export function BackLink({ href, className, children }: { href: string; classNam
       href={href}
       className={className}
       data-touch-fx
+      data-back
       onClick={(e) => {
         if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
         const path = href.split("#")[0];

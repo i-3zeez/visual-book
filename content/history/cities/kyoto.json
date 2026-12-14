@@ -1,0 +1,83 @@
+{
+  "slug": "kyoto",
+  "section": "cities",
+  "name": "كيوتو",
+  "nameLatin": "Kyoto",
+  "names": [
+    "كيوتو",
+    "هييان-كيو"
+  ],
+  "epithet": "العاصمة القديمة",
+  "summary": "عاصمة اليابان الإمبراطورية أكثر من ألف عام منذ ٧٩٤م، فيها نشأ أدب عصر هييان، ومعابدها وحدائقها من مواقع التراث العالمي.",
+  "country": "JP",
+  "location": "غرب جزيرة هونشو اليابانية، في حوض تحيط به الجبال",
+  "founded": "سنة ٧٩٤م باسم هييان-كيو",
+  "aka": [
+    "كيوتو"
+  ],
+  "image": {
+    "commons": "Famous Places of Kyoto-Yodo River-by Utagawa Hiroshige-Tokyo National Museum.jpg",
+    "license": "Public domain",
+    "author": "Utagawa Hiroshige"
+  },
+  "sections": [
+    {
+      "id": "founding",
+      "paras": [
+        "نقل الإمبراطور كامّو العاصمة إليها سنة ٧٩٤م، وخُطّطت على نمط المدن الصينية بشوارع متعامدة على مثال عاصمة أسرة تانغ."
+      ]
+    },
+    {
+      "id": "history",
+      "paras": [
+        "بقيت مقرّ الإمبراطور حتى نُقل إلى طوكيو سنة ١٨٦٩م بعد إصلاح ميجي، وإن انتقلت السلطة الفعلية إلى الشوغون في كاماكورا ثم إيدو. ودمّرت حرب أونين في القرن الخامس عشر أجزاء كبيرة منها."
+      ]
+    },
+    {
+      "id": "culture",
+      "paras": [
+        "فيها كتبت موراساكي شيكيبو «حكاية غينجي»، ونشأت مراسم الشاي ومسرح النو وفنّ تنسيق الحدائق، وما زالت مركزاً للحرف التقليدية."
+      ]
+    },
+    {
+      "id": "architecture",
+      "paras": [
+        "مسجّلة في التراث العالمي بسبعة عشر موقعاً، منها الجناح الذهبي (كينكاكو-جي) ومعبد كيوميزو-ديرا وقلعة نيجو وحديقة ريوان-جي الصخرية."
+      ]
+    },
+    {
+      "id": "works",
+      "paras": [
+        "رسمها هيروشيغه في سلسلة «أماكن كيوتو الشهيرة»."
+      ]
+    },
+    {
+      "id": "disputes",
+      "paras": [
+        "يُروى أنّ كيوتو نجت من القصف في الحرب العالمية الثانية لقيمتها الثقافية، والمؤرّخون يناقشون دوافع ذلك القرار وتفاصيله."
+      ]
+    }
+  ],
+  "people": [
+    "hiroshige"
+  ],
+  "civilizations": [
+    "japanese",
+    "chinese"
+  ],
+  "events": [
+    "meiji"
+  ],
+  "order": 34,
+  "reviewed": "2026-12-13",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre — Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "url": "https://whc.unesco.org/en/list/688/"
+    },
+    {
+      "title": "World History Encyclopedia — Heian Period",
+      "url": "https://www.worldhistory.org/Heian_Period/"
+    }
+  ]
+}

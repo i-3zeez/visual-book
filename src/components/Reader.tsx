@@ -80,8 +80,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
       if (settingsOpen || quoting || e.metaKey || e.ctrlKey || e.altKey) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
-      if (e.key === "ArrowLeft") { e.preventDefault(); goTo(nextId); }
-      else if (e.key === "ArrowRight") { e.preventDefault(); goTo(prevId); }
+      // بالإنجليزي ينعكس الاتجاه: السهم الأيمن للتالية
+      const ltr = document.documentElement.dir === "ltr";
+      if (e.key === "ArrowLeft") { e.preventDefault(); goTo(ltr ? prevId : nextId); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); goTo(ltr ? nextId : prevId); }
       else if (e.key === "+" || e.key === "=") {
         const i = FONT_SCALES.indexOf(prefs.fontScale);
         update({ fontScale: FONT_SCALES[Math.min(FONT_SCALES.length - 1, (i < 0 ? 2 : i) + 1)] });
@@ -170,11 +172,16 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           </figure>
         )}
 
-        <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`}>
+        <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`} data-has-en={page.textEn ? "" : undefined}>
           {/* الفاصل بعد وضعه: ورقة لاصقة أعلى يسار الصفحة (الزر نفسه أسفل الصفحة بجانب «اقتباس») */}
           <div className="rt-flag-slot"><BookmarkTag slug={slug} pageId={pageId} /></div>
           {page.chapter && <div className="chapter">{page.chapter}</div>}
           <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
+          {page.textEn && (
+            <div className="text text-en" lang="en" dir="ltr" data-i18n-skip="">
+              {page.textEn.split(/\n\s*\n/).map((p, i) => <p key={i} className={/\n/.test(p) ? "verse" : undefined}>{p}</p>)}
+            </div>
+          )}
           <div className="page-end">
             <div className="ornament" aria-hidden>✦</div>
             <ReaderTools slug={slug} pageId={pageId} quoting={quoting} onQuote={toggleQuote} />
@@ -187,10 +194,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           </div>
           {page.editorialNotes?.length ? (
             <details className="notes">
-              <summary>ملاحظات تحريرية على النص ({arabicNumber(page.editorialNotes.length)})</summary>
+              <summary><span>ملاحظات تحريرية على النص</span> ({arabicNumber(page.editorialNotes.length)})</summary>
               <ul>
                 {page.editorialNotes.map((n, i) => (
-                  <li key={i}>«{n.original}» — المرجّح: «{n.suggested}». {n.note}</li>
+                  <li key={i}><span data-i18n-skip>«{n.original}»</span> — <span>المرجّح:</span> <span data-i18n-skip>«{n.suggested}»</span>. <span>{n.note}</span></li>
                 ))}
               </ul>
             </details>

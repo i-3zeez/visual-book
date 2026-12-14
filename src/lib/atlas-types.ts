@@ -9,6 +9,7 @@ export const ATLAS_FIELDS = [
   { id: "science", name: "العلوم", plural: "علماء" },
   { id: "painting", name: "رسّام", plural: "رسّامون" },
   { id: "music", name: "الموسيقى", plural: "موسيقيون" },
+  { id: "history", name: "التاريخ", plural: "قادة ومؤرّخون ورحّالة" },
 ] as const;
 
 export type AtlasField = (typeof ATLAS_FIELDS)[number]["id"];
@@ -35,6 +36,8 @@ export interface AtlasEvent {
   title: string;
   region?: string;
   kind: "politics" | "culture" | "science";
+  /** صفحة الحدث في قسم «التاريخ» */
+  href?: string;
   /** حدث من حياة علَم (صدور عمل، عرض أول) */
   person?: { slug: string; name: string; href: string };
 }

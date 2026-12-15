@@ -33,10 +33,10 @@
   ],
   "2": [
    {
-    "title": "انخذال الأعداء واستيلاء الرعب عليهم",
+    "title": "أحشاد العدو",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: انخذال الأعداء واستيلاء الرعب عليهم.",
+    "description": "لباب الآداب: أحشاد العدو.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -45,10 +45,10 @@
   ],
   "3": [
    {
-    "title": "طيران المنهزمين بأجنحة وسوء حالهم",
+    "title": "أعمال الأسلحة",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: طيران المنهزمين بأجنحة وسوء حالهم.",
+    "description": "لباب الآداب: أعمال الأسلحة.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -57,10 +57,10 @@
   ],
   "4": [
    {
-    "title": "حسن المخالطة",
-    "kind": "study",
+    "title": "الأدعية السلطانية عند الفتوح وغيرها",
+    "kind": "palace",
     "mood": "",
-    "description": "لباب الآداب: حسن المخالطة.",
+    "description": "لباب الآداب: الأدعية السلطانية عند الفتوح وغيرها.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -69,10 +69,10 @@
   ],
   "5": [
    {
-    "title": "إهداء السلام",
+    "title": "وصف الشوق والحنين",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: إهداء السلام.",
+    "description": "لباب الآداب: وصف الشوق والحنين.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -81,10 +81,10 @@
   ],
   "6": [
    {
-    "title": "الجواب عن العيادة",
+    "title": "وصف النظم والنثر معا",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: الجواب عن العيادة.",
+    "description": "لباب الآداب: وصف النظم والنثر معا.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -93,10 +93,10 @@
   ],
   "7": [
    {
-    "title": "أدعية التهنئة بالملاك",
+    "title": "العتاب على قطع الكتاب",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: أدعية التهنئة بالملاك.",
+    "description": "لباب الآداب: العتاب على قطع الكتاب.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -105,10 +105,10 @@
   ],
   "8": [
    {
-    "title": "ذكر وصول الهدية",
+    "title": "التهنئة بالخلع والأحبية ووصفها",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: ذكر وصول الهدية.",
+    "description": "لباب الآداب: التهنئة بالخلع والأحبية ووصفها.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -117,10 +117,10 @@
   ],
   "9": [
    {
-    "title": "التسلية ببقاء الباقي عن الماضي",
+    "title": "ذكر البكاء",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: التسلية ببقاء الباقي عن الماضي.",
+    "description": "لباب الآداب: ذكر البكاء.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -129,10 +129,10 @@
   ],
   "10": [
    {
-    "title": "العلم والأدب",
+    "title": "عظات التعزية",
     "kind": "study",
     "mood": "",
-    "description": "لباب الآداب: العلم والأدب.",
+    "description": "لباب الآداب: عظات التعزية.",
     "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -140,6 +140,18 @@
    }
   ],
   "11": [
+   {
+    "title": "حسن الخلق",
+    "kind": "study",
+    "mood": "",
+    "description": "لباب الآداب: حسن الخلق.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
    {
     "title": "الجهل والسخف والخرق",
     "kind": "study",

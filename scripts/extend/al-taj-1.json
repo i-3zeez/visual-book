@@ -33,10 +33,10 @@
   ],
   "2": [
    {
-    "title": "في حضرة الملك",
+    "title": "طبقات الندماء",
     "kind": "palace",
     "mood": "",
-    "description": "التاج في أخلاق الملوك: في حضرة الملك.",
+    "description": "التاج في أخلاق الملوك: طبقات الندماء.",
     "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
     "moods": [
      "wisdom"
@@ -44,6 +44,42 @@
    }
   ],
   "3": [
+   {
+    "title": "انقلاب الحال في عهد بهرام جور",
+    "kind": "palace",
+    "mood": "",
+    "description": "التاج في أخلاق الملوك: انقلاب الحال في عهد بهرام جور.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في عهد العباسيين",
+    "kind": "palace",
+    "mood": "",
+    "description": "التاج في أخلاق الملوك: في عهد العباسيين.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الخليفة الأمين",
+    "kind": "palace",
+    "mood": "",
+    "description": "التاج في أخلاق الملوك: الخليفة الأمين.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
    {
     "title": "تطيب الملك وتجمله",
     "kind": "palace",
@@ -55,19 +91,43 @@
     ]
    }
   ],
-  "4": [
+  "7": [
    {
-    "title": "بين معاوية والرهاوي",
+    "title": "آداب البطانة مع الملوك",
     "kind": "palace",
     "mood": "",
-    "description": "التاج في أخلاق الملوك: بين معاوية والرهاوي.",
+    "description": "التاج في أخلاق الملوك: آداب البطانة مع الملوك.",
     "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
     "moods": [
      "wisdom"
     ]
    }
   ],
-  "5": [
+  "8": [
+   {
+    "title": "حديث الملك",
+    "kind": "palace",
+    "mood": "",
+    "description": "التاج في أخلاق الملوك: حديث الملك.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "أقوال في حسن الاستماع",
+    "kind": "palace",
+    "mood": "",
+    "description": "التاج في أخلاق الملوك: أقوال في حسن الاستماع.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
    {
     "title": "معاقبة أنوشروان للخائن",
     "kind": "palace",
@@ -79,7 +139,7 @@
     ]
    }
   ],
-  "6": [
+  "11": [
    {
     "title": "إغضاء البصر وخفض الصوت بحضرة الملك",
     "kind": "palace",
@@ -91,96 +151,12 @@
     ]
    }
   ],
-  "7": [
-   {
-    "title": "آداب مسايرة الملك",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: آداب مسايرة الملك.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "8": [
-   {
-    "title": "عدم تسمية أو تكنية الملك",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: عدم تسمية أو تكنية الملك.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "9": [
-   {
-    "title": "غضب الملك ورضاه",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: غضب الملك ورضاه.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "10": [
-   {
-    "title": "أسرار الملك",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: أسرار الملك.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "11": [
-   {
-    "title": "حفظ حرم الملك",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: حفظ حرم الملك.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
   "12": [
    {
-    "title": "امتحان من يطعن في المملكة",
+    "title": "خلال الندماء وملاعبة الملوك",
     "kind": "palace",
     "mood": "",
-    "description": "التاج في أخلاق الملوك: امتحان من يطعن في المملكة.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "13": [
-   {
-    "title": "تقاضي الملك عن الصغائر",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: تقاضي الملك عن الصغائر.",
-    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
-    "moods": [
-     "wisdom"
-    ]
-   }
-  ],
-  "14": [
-   {
-    "title": "رد على العامة",
-    "kind": "palace",
-    "mood": "",
-    "description": "التاج في أخلاق الملوك: رد على العامة.",
+    "description": "التاج في أخلاق الملوك: خلال الندماء وملاعبة الملوك.",
     "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
     "moods": [
      "wisdom"

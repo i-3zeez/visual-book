@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "النزول إلى بيرايوس",
+    "kind": "city",
+    "mood": "",
+    "description": "الجمهورية: النزول إلى بيرايوس.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "كيفالوس والشيخوخة",
+    "kind": "city",
+    "mood": "",
+    "description": "الجمهورية: كيفالوس والشيخوخة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الثروة وما تنفع",
+    "kind": "city",
+    "mood": "",
+    "description": "الجمهورية: الثروة وما تنفع.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ما العدل؟",
+    "kind": "city",
+    "mood": "",
+    "description": "الجمهورية: ما العدل؟.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

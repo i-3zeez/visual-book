@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ما في أيدينا وما ليس في أيدينا",
+    "kind": "study",
+    "mood": "",
+    "description": "المحادثات: ما في أيدينا وما ليس في أيدينا.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "قيدك لا يبلغ إرادتك",
+    "kind": "study",
+    "mood": "",
+    "description": "المحادثات: قيدك لا يبلغ إرادتك.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كيف يحفظ المرء منزلته",
+    "kind": "study",
+    "mood": "",
+    "description": "المحادثات: كيف يحفظ المرء منزلته.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الأرجوان في الثوب",
+    "kind": "study",
+    "mood": "",
+    "description": "المحادثات: الأرجوان في الثوب.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "discourses-1",
+  "title": "المحادثات",
+  "subtitle": "الجزء الأول · ما في أيدينا وما ليس في أيدينا",
+  "author": "إبكتيتوس",
+  "authorDates": "نحو 50–135م",
+  "year": 108,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "الرواقية في العصر الروماني",
+  "description": "العبد الذي صار معلّم الرواقية يبدأ دروسه بأصلها كلّه: بعض الأشياء في أيدينا وبعضها ليس في أيدينا، فلا تشقَ بما لا تملك. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«المحادثات» دروس إبكتيتوس كما دوّنها تلميذه أريانوس، أطول من «المختصر» وأحفل بالأمثلة والحوار.",
+    "الجزء الأول: الفصلان الأوّل والثاني من الكتاب الأول: الملَكة التي تنظر في نفسها، وكيف يحفظ المرء ما يليق به في كلّ حال."
+  ],
+  "cover": {
+    "src": "/books/discourses-1/cover.svg",
+    "alt": "غلاف المحادثات",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a26",
+  "tags": [
+    "فلسفة",
+    "الرواقية",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "freedom",
+    "patience"
+  ],
+  "source": {
+    "name": "Διατριβαί — Epictetus، نص طبعة Schenkl (Teubner، لايبزيغ 1916) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0557.tlg001)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0557/tlg001",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 135، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفصلين 1–2 من الكتاب الأول. وصار خطاب زيوس «لسان الحال»، وحُذف سطر في الشنق، وصار ذكر الخصاء «يُبتر عضو من جسده». التالي: الفصل الثالث.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة: أطلال روما وحدائقها وفيلّاتها، وطرق السرو في ضوء المساء، بلا أشخاص في المقدّمة ولا تماثيل.",
+    "promptPrefix": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 135,
+    "authorDeathNote": "نيقوبوليس، نحو 135م",
+    "firstPublicationYear": 108,
+    "firstPublicationNote": "دوّنها أريانوس النيقوميدي من دروس إبكتيتوس نحو 108م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Διατριβαί — Epictetus، نص طبعة Schenkl (Teubner، لايبزيغ 1916) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0557.tlg001)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 135، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0557/tlg001",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

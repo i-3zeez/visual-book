@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بعد انتهاء العرض",
+    "kind": "palace",
+    "mood": "",
+    "description": "غورغياس: بعد انتهاء العرض.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "بولوس يتعجّل",
+    "kind": "palace",
+    "mood": "",
+    "description": "غورغياس: بولوس يتعجّل.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الخطابة فنّ الكلام",
+    "kind": "palace",
+    "mood": "",
+    "description": "غورغياس: الخطابة فنّ الكلام.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الإقناع",
+    "kind": "palace",
+    "mood": "",
+    "description": "غورغياس: الإقناع.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "إقناع بلا علم",
+    "kind": "palace",
+    "mood": "",
+    "description": "غورغياس: إقناع بلا علم.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

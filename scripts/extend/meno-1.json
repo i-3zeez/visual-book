@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أتُعلَّم الفضيلة؟",
+    "kind": "study",
+    "mood": "",
+    "description": "مينون: أتُعلَّم الفضيلة؟.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سرب من الفضائل",
+    "kind": "study",
+    "mood": "",
+    "description": "مينون: سرب من الفضائل.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصحّة واحدة والفضيلة واحدة",
+    "kind": "study",
+    "mood": "",
+    "description": "مينون: الصحّة واحدة والفضيلة واحدة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الشكل واللون",
+    "kind": "study",
+    "mood": "",
+    "description": "مينون: الشكل واللون.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

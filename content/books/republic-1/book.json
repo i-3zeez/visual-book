@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "republic-1",
+  "title": "الجمهورية",
+  "subtitle": "الجزء الأول · في بيت كيفالوس",
+  "author": "أفلاطون",
+  "authorDates": "نحو 428–348 ق.م",
+  "year": -375,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "ينزل سقراط إلى ميناء أثينا فيُستضاف في بيت الشيخ كيفالوس، فيدور الحديث عن الشيخوخة والمال، ثمّ يبدأ السؤال الكبير: ما العدل؟ بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«الجمهورية» أكبر محاورات أفلاطون وأشهرها، تبحث في العدل في النفس والمدينة، وفيها المدينة الفاضلة والفلاسفة الحكّام ومثال الكهف.",
+    "الجزء الأول: من بداية الكتاب الأول: النزول إلى البيرايوس، وحديث كيفالوس في الشيخوخة والغنى، وتعريف سيمونيدس للعدل بأنّه ردّ ما للناس عليك، وفحص بوليمارخوس له."
+  ],
+  "cover": {
+    "src": "/books/republic-1/cover.svg",
+    "alt": "غلاف الجمهورية",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3440",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "سقراط",
+    "العدل",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Πολιτεία — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg030)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg030",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة من 327a إلى 332d. وحُذفت الصلاة للإلهة والقربان فصارت «عائداً من طقوس العيد»، وصارت حكاية سوفوكليس «الشهوات»، و«هاديس» صار «الحساب بعد الموت»، وحُذف ذكر القربان المستحقّ للإله. التالي: من 332d.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -348,
+    "authorDeathNote": "أثينا، نحو 348 ق.م",
+    "firstPublicationYear": -375,
+    "firstPublicationNote": "من محاورات أفلاطون الوسطى",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Πολιτεία — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg030)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg030",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

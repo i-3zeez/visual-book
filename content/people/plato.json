@@ -62,7 +62,8 @@
     {
       "title": "الجمهورية",
       "titleOriginal": "Πολιτεία",
-      "kind": "محاورة"
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "republic-1"}
     },
     {
       "title": "دفاع سقراط",
@@ -74,7 +75,8 @@
     },
     {
       "title": "فيدون",
-      "kind": "محاورة"
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "phaedo-1"}
     },
     {
       "title": "المأدبة",
@@ -83,6 +85,26 @@
     {
       "title": "القوانين",
       "kind": "محاورة"
+    },
+    {
+      "title": "أقريطون",
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "crito-1"}
+    },
+    {
+      "title": "لاخيس",
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "laches-1"}
+    },
+    {
+      "title": "مينون",
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "meno-1"}
+    },
+    {
+      "title": "غورغياس",
+      "kind": "محاورة",
+      "ref": {"type": "book", "slug": "gorgias-1"}
     }
   ],
   "journeys": [

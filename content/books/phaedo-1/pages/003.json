@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "phaedo-1",
+  "number": 3,
+  "chapter": "اللذّة والألم",
+  "text": "فيدون: أمّا سقراط فجلس على السرير وثنى ساقه وجعل يفركها بيده، وقال وهو يفركها: ما أغرب يا رفاق هذا الذي يسمّيه الناس لذيذاً! وما أعجب صلته بما يبدو ضدّه، أي المؤلم! فهما لا يريدان أن يأتيا الإنسان معاً، لكن إن طلب أحد أحدهما فناله، اضطرّ في الغالب إلى أن ينال الآخر أيضاً، كأنّهما اثنان مشدودان إلى رأس واحد.\n\nفيدون: ثمّ قال: وأحسب أنّ إيسوب لو تنبّه إليهما لصاغ حكاية فيها أنّ قوّة أرادت أن تصلح بينهما وهما يتنازعان، فلمّا عجزت ربطت رأسيهما معاً، ولهذا من أتاه أحدهما تبعه الآخر بعده. وهكذا يبدو أنّه جرى لي أنا أيضاً: فبعد أن كان الألم في ساقي من القيد، جاءت اللذّة تتبعه.",
+  "scene": {
+    "title": "اللذّة والألم",
+    "description": "فيدون: اللذّة والألم.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/phaedo-1/images/003.svg",
+    "alt": "فيدون: اللذّة والألم.",
+    "status": "placeholder",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

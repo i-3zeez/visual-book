@@ -34,8 +34,8 @@
     { "title": "الأورغانون (كتب المنطق)", "kind": "منطق" },
     { "title": "الطبيعة", "kind": "فلسفة طبيعية" },
     { "title": "ما بعد الطبيعة", "kind": "فلسفة" },
-    { "title": "الأخلاق إلى نيقوماخوس", "kind": "أخلاق" },
-    { "title": "السياسة", "kind": "سياسة" },
+    { "title": "الأخلاق إلى نيقوماخوس", "kind": "أخلاق", "ref": {"type": "book", "slug": "nicomachean-ethics-1"} },
+    { "title": "السياسة", "kind": "سياسة", "ref": {"type": "book", "slug": "politics-1"} },
     { "title": "فن الشعر", "kind": "نقد أدبي" },
     { "title": "تاريخ الحيوان", "kind": "علم أحياء" }, {"title": "المقولات (بالترجمة العربية القديمة)", "kind": "منطق", "ref": {"type": "book", "slug": "al-maqulat-aristu-1"}}, {"title": "كتاب النفس (بالترجمة العربية القديمة)", "kind": "فلسفة", "ref": {"type": "book", "slug": "kitab-al-nafs-aristu-1"}}
   ],

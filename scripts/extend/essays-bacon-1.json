@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في الصدق",
+    "kind": "study",
+    "mood": "",
+    "description": "المقالات: في الصدق.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في الانتقام",
+    "kind": "study",
+    "mood": "",
+    "description": "المقالات: في الانتقام.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في الشدائد",
+    "kind": "study",
+    "mood": "",
+    "description": "المقالات: في الشدائد.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في الآباء والأبناء",
+    "kind": "study",
+    "mood": "",
+    "description": "المقالات: في الآباء والأبناء.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في المناصب الرفيعة",
+    "kind": "study",
+    "mood": "",
+    "description": "المقالات: في المناصب الرفيعة.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

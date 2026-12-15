@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "meditations-1",
+  "title": "التأمّلات",
+  "subtitle": "الجزء الأول · ما تعلّمته من الناس",
+  "author": "ماركوس أوريليوس",
+  "authorDates": "121–180م",
+  "year": 175,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "روما الإمبراطورية",
+  "description": "إمبراطور روما يكتب لنفسه في خيمته: ما تعلّمه من جدّه وأبيه وأمّه وأساتذته، ثمّ وصيّته لنفسه كلّ صباح. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«التأمّلات» دفاتر خاصة كتبها ماركوس أوريليوس، الإمبراطور الرواقي، بالإغريقية في حملاته، لم يقصد بها النشر، فصارت من أكثر كتب الحكمة قراءة.",
+    "الجزء الأول: الكتاب الأول كاملاً في شكر من تعلّم منهم، وأوّل الكتاب الثاني: «قل لنفسك في الصباح: سألقى اليوم الفضوليّ والجاحد…»."
+  ],
+  "cover": {
+    "src": "/books/meditations-1/cover.svg",
+    "alt": "غلاف التأمّلات",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3036",
+  "tags": [
+    "فلسفة",
+    "الرواقية",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "serenity",
+    "patience"
+  ],
+  "source": {
+    "name": "Τὰ εἰς ἑαυτόν — Marcus Aurelius، نص طبعة Leopold (أكسفورد 1908) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0562.tlg001)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0562/tlg001",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 180، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للكتاب الأول والفقرتين 1–2 من الثاني. وصار ذكر الآلهة «الله»، ولُطّفت مواضع في الجواري والأهواء («عصمت نفسي من الهوى»). التالي: الكتاب الثاني من الفقرة 3.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة: أطلال روما وحدائقها وفيلّاتها، وطرق السرو في ضوء المساء، بلا أشخاص في المقدّمة ولا تماثيل.",
+    "promptPrefix": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 180,
+    "authorDeathNote": "17 مارس 180م، على الدانوب",
+    "firstPublicationYear": 175,
+    "firstPublicationNote": "كتبها الإمبراطور لنفسه في معسكراته نحو 170–180م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Τὰ εἰς ἑαυτόν — Marcus Aurelius، نص طبعة Leopold (أكسفورد 1908) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0562.tlg001)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 180، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0562/tlg001",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-ibn-al-wardi",
+  "number": 1,
+  "chapter": "لاميّة ابن الوردي (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "اعتزل ذكر الأغاني والغزل\nوقل الفصل وجانب من هزل\n\nودع الذكر لأيام الصبا\nفلأيام الصبا نجم أفل\n\nواترك الغادة لا تحفل بها\nتمس في عز رفيع وتجل\n\nوافتكر في منتهى حسن الذي\nأنت تهواه تجد أمرا جلل\n\nواهجر الخمرة إن كنت فتى\nكيف يسعى في جنون من عقل\n\nواتق الله فتقوى الله ما\nجاورت قلب امرئ إلا وصل\n\nليس من يقطع طرقا بطلا\nإنما من يتقي الله البطل\n\nكتب الموت على الخلق فكم\nفل من جيش وأفنى من دول\n\nأين نمرود وكنعان ومن\nملك الأرض وولى وعزل\n\nأين من سادوا وشادوا وبنوا\nهلك الكل ولم تغن القلل",
+  "scene": {
+    "title": "اعتزل ذكر الأغاني والغزل",
+    "description": "شيخ يكتب وصيّته لابنه في بيت حلبي قديم.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-ibn-al-wardi/images/001.svg",
+    "alt": "اعتزل ذكر الأغاني والغزل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

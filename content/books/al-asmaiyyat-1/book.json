@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-asmaiyyat-1",
+  "title": "الأصمعيّات",
+  "subtitle": "الجزء الأول",
+  "author": "الأصمعي",
+  "authorDates": "122–216هـ / 740–831م",
+  "language": "ar",
+  "era": "العصر العبّاسي، البصرة",
+  "year": 800,
+  "category": "شعر",
+  "description": "مختارات الأصمعي من عيون الشعر الجاهلي والمخضرم، التي جمعها راوية العرب الأول. الجزء الأول: عشر قصائد لسحيم بن وثيل «أنا ابن جلا وطلّاع الثنايا» وخفاف بن ندبة وعروة بن الورد أمير الصعاليك وغيرهم.",
+  "longDescription": [
+    "الأصمعي عبد الملك بن قريب الباهلي، إمام اللغة والرواية في البصرة، روى عن الأعراب وحفظ آلاف الأراجيز، وكان هارون الرشيد يسمّيه «شيطان الشعر». والأصمعيّات اختياره من قصائد العرب، وهي أخت «المفضّليات».",
+    "في هذا الجزء فخر سحيم بن وثيل الرياحي، وقصائد خفاف بن ندبة الفارس، ولاميّة عروة بن الورد في الصعلوك الكريم «أقلّي عليّ اللوم يا ابنة منذر»، وقصيدة أسماء بن خارجة في إكرام الضيف."
+  ],
+  "cover": {
+    "src": "/books/al-asmaiyyat-1/cover.svg",
+    "alt": "غلاف الأصمعيّات",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a4a2a",
+  "tags": [
+    "شعر جاهلي",
+    "مختارات",
+    "الأصمعي",
+    "فروسية"
+  ],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ],
+  "source": {
+    "name": "«الأصمعيّات» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: جاهلي ومخضرم، والأصمعي توفي 216هـ.",
+    "fidelityNote": "الجزء الأول: القصائد 1–13 من الكتاب بلا شروح المحقّق. تركنا ثلاث مقطوعات مضطربة النص في المصدر (5 و7 و9)، فبقيت عشر قصائد (197 بيتاً). وصوّبنا الياءات والهمزات وأخطاء رقن ظاهرة. والتالي من القصيدة 15 (القصيدة 14 للمنخّل اليشكري فيها غزل فاحش فلن تُنشر). النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 17,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 831,
+    "authorDeathNote": "توفي بالبصرة سنة 216هـ / 831م",
+    "firstPublicationYear": 800,
+    "firstPublicationNote": "جُمعت في أواخر القرن الثاني الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر قديم: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الأصمعيّات في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.Asmaciyyat/0216IbnQuraybAsmaci.Asmaciyyat.Shamela0006905-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. أُسقطت ثلاث مقطوعات مضطربة، ولا حذف لمحتوى."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

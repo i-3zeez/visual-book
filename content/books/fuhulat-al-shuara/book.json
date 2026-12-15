@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "fuhulat-al-shuara",
+  "title": "فحولة الشعراء",
+  "subtitle": "سؤالات أبي حاتم للأصمعي",
+  "author": "الأصمعي",
+  "authorDates": "122–216هـ / 740–831م",
+  "language": "ar",
+  "era": "العصر العبّاسي، البصرة",
+  "year": 810,
+  "category": "نقد أدبي",
+  "section": "adab",
+  "description": "أقدم كتاب في نقد الشعر العربي وطبقاته: يسأل أبو حاتم السجستاني شيخه الأصمعي عن الشعراء واحداً واحداً «أفحلٌ هو؟»، فيجيبه بكلمة أو خبر أو بيت، من النابغة وامرئ القيس إلى جرير والفرزدق.",
+  "longDescription": [
+    "الأصمعي عبد الملك بن قريب الباهلي، إمام الرواية واللغة في البصرة. والفحل عنده الشاعر الذي له مزيّة على غيره «كمزيّة الفحل على الحِقاق». وقد رواه عنه تلميذه أبو حاتم، ورواه عن أبي حاتم ابنُ دريد.",
+    "يقدّم الأصمعي النابغة الذبياني ثم يجعل امرأ القيس أولهم، ويحكم على عشرات الشعراء الجاهليين والمخضرمين، ويروي أخبار الرجّاز والفرسان والصعاليك، في رسالة قصيرة صارت أصلاً لكتب الطبقات بعدها."
+  ],
+  "cover": {
+    "src": "/books/fuhulat-al-shuara/cover.svg",
+    "alt": "غلاف فحولة الشعراء",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a3a22",
+  "tags": [
+    "نقد أدبي",
+    "طبقات الشعراء",
+    "الأصمعي",
+    "شعر جاهلي"
+  ],
+  "moods": [
+    "wisdom",
+    "pride",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«فحولة الشعراء» للأصمعي، رواية ابن دريد عن أبي حاتم، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 831م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "الكتاب كاملاً كما في المصدر، بلا مقدّمة المحقّق. حذفنا ثلاث فقرات مكرّرة في المصدر، ووصلنا ما قطعته أرقام الصفحات، وصوّبنا أخطاء رقن ظاهرة (مثل «الفرذدق» و«ابن مب» و«زوجي أسود» ← «زنجي أسود»)، وأثبتنا الهمزات والياءات، وجعلنا الأبيات صدراً وعجزاً في سطرين. وحذفنا جملة واحدة فيها نيلٌ من عليّ رضي الله عنه."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "مجالس الرواة في البصرة القديمة، وخيام البادية وقوافلها، ومخطوطات الشعر.",
+    "promptPrefix": "orientalist painting of an old Basra scholars' gathering and Bedouin desert tents, Arabic manuscripts, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 831,
+    "authorDeathNote": "توفي بالبصرة سنة 216هـ / 831م",
+    "firstPublicationYear": 810,
+    "firstPublicationNote": "رواه أبو حاتم السجستاني (ت 255هـ) عن الأصمعي",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 831م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0216IbnQuraybAsmaci/0216IbnQuraybAsmaci.FuhulatShucara/0216IbnQuraybAsmaci.FuhulatShucara.Shamela0001597-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. المحذوف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

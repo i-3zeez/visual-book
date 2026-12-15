@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-ibn-al-wardi",
+  "number": 3,
+  "chapter": "لاميّة ابن الوردي (الأبيات ٢١–٣٠)",
+  "form": "verse",
+  "text": "فهو عنوان على الفضل وما\nأحسن الشعر إذا لم يبتذل\n\nأنا لا أختار تقبيل يد\nقطعها أجمل من تلك القبل\n\nملك كسرى عنه تغني كسرة\nوعن البحر اجتزاء بالوشل\n\nاطرح الدنيا فمن عاداتها\nتخفض العالي وتعلي من سفل\n\nعيشة الراغب في تحصيلها\nعيشة الجاهل فيها أو أقل\n\nكم جهول بات فيها مكثرا\nوعليم بات منها في علل\n\nكم شجاع لم ينل فيها المنى\nوجبان نال غايات الأمل\n\nفاترك الحيلة فيها واتكل\nإنما الحيلة في ترك الحيل\n\nلا تقل أصلي وفصلي أبدا\nإنما أصل الفتى ما قد حصل\n\nقد يسود المرء من دون أب\nوبحسن السبك قد ينفى الدغل",
+  "scene": {
+    "title": "فهو عنوان على الفضل",
+    "description": "شيخ يكتب وصيّته لابنه في بيت حلبي قديم.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-ibn-al-wardi/images/003.svg",
+    "alt": "فهو عنوان على الفضل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

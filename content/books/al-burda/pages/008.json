@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-burda",
+  "number": 8,
+  "chapter": "في معجزاته ﷺ (٣)",
+  "form": "verse",
+  "text": "فما تعد ولا تحصى عجائبها\nولا تسام على الإكثار بالسأم\n\nقرت بها عين قاريها فقلت له\nلقد ظفرت بحبل الله فاعتصم\n\nإن تتلها خيفة من حر نار لظى\nأطفأت نار لظى من وردها الشبم\n\nكأنها الحوض تبيض الوجوه به\nمن العصاة وقد جاءوه كالحمم\n\nوكالصراط وكالميزان معدلة\nفالقسط من غيرها في الناس لم يقم\n\nلا تعجبن لحسود راح ينكرها\nتجاهلا وهو عين الحاذق الفهم\n\nقد تنكر العين ضوء الشمس من رمد\nوينكر الفم طعم الماء من سقم",
+  "scene": {
+    "title": "فما تعد ولا تحصى",
+    "description": "قباب ومنارات في ليل مقمر وصحراء ممتدّة، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-burda/images/008.svg",
+    "alt": "فما تعد ولا تحصى",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "contemplation",
+    "hope"
+  ]
+}

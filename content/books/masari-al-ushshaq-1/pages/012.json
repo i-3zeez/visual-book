@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 12,
+  "chapter": "عقربا الصدغين",
+  "text": "ولي أيضا من نسيب قصيدة مدحت بها بعض الرؤساء ببغداد:\n\nيا خليلي اكشفا عن قصتي\nتجدا نضوا من الحب لقا.\nفأدال الله، يا يوم النوى،\nمنك، إذ أقلقتني يوم اللقا.\nإن في نهر المعلى فرهدا\nقمرا من فوق غصن في نقا.\nعقربا صدغيه تسري، فإذا\nلدغت قلبا تحامته الرقى.",
+  "scene": {
+    "title": "عقربا الصدغين",
+    "description": "مصارع العشّاق: عقربا الصدغين.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/012.svg",
+    "alt": "مصارع العشّاق: عقربا الصدغين.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

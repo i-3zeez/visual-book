@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 49,
+  "chapter": "مجنون المربد",
+  "text": "أخبرنا أبو القاسم علي بن المحسن إجازة قال: أخبرنا أبو عمر بن حيويه قال: حدثنا أبو بكر خلف قال: حدثني محمد بن الفضل قال: حدثني بعض أهل الأدب عن محمد بن أبي نصر الأزدي قال: رأيت بالبصرة مجنونا قاعدا على ظهر الطريق بالمربد، فكلما مر به ركب قال:\n\nألا أيها الركب اليمانون عرجوا\nعلينا، فقد أمسى هوانا يمانيا.\nنسائلكم: هل سال نعمان بعدنا\nفحب إلينا بطن نعمان واديا.\n\nقال: فسألت عنه فقيل: هذا رجل من أهل البصرة، كانت له ابنة عم، وكان يحبها فتزوجها رجل من أهل الطائف فنقلها، فتوله عليها.",
+  "scene": {
+    "title": "مجنون المربد",
+    "description": "مصارع العشّاق: مجنون المربد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/049.svg",
+    "alt": "مصارع العشّاق: مجنون المربد.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

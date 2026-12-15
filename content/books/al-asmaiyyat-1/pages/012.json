@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 12,
+  "chapter": "أسماء بن خارجة: إني لسائل كل ذي (٢)",
+  "form": "verse",
+  "text": "بل رب خرق لا أنيس به\nنابي الصوى متماحل سهب\n\nينسى الدليل به هدايته\nمن هول ما يلقى من الرعب\n\nويكاد يهلك في تنائفه\nشأو الفريغ وعقب ذي عقب\n\nوبه الصدى والعزف تحسبه\nصدح القيان عزفن للشرب\n\nكابدته بالليل أعسفه\nفي ظلمة بسواهم حدب\n\nولقد ألم بنا لنقريه\nبادي الشقاء محارف الكسب\n\nيدعو الغنى إن نال علقته\nمن مطعم غبا إلى غب\n\nفطوى ثميلته فألحقها\nبالصلب بعد لدونة الصلب\n\nيا ضل سعيك ما صنعت بما\nجمعت من شب إلى دب\n\nلو كنت ذا لب تعيش به\nلفعلت فعل المرء ذي اللب\n\nفجعلت صالح ما اخترشت وما\nجمعت من نهب إلى نهب\n\nوأظنه شغبا تدل به\nفلقد منيت بغاية الشغب",
+  "scene": {
+    "title": "بل رب خرق لا",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "storm",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/012.svg",
+    "alt": "بل رب خرق لا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 5,
+  "chapter": "سقراط والعشق",
+  "text": "أخبرنا أبو القاسم علي بن المحسن التنوخي قال: وأخبرنا أبو عمر محمد بن العباس قال: حدثنا أبو بكر بن المرزبان قال: قال سقراط الحكيم: العشق جنون، وهو ألوان كما أن الجنون ألوان.",
+  "scene": {
+    "title": "سقراط والعشق",
+    "description": "مصارع العشّاق: سقراط والعشق.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/005.svg",
+    "alt": "مصارع العشّاق: سقراط والعشق.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

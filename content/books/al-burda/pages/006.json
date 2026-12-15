@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-burda",
+  "number": 6,
+  "chapter": "في معجزاته ﷺ (١)",
+  "form": "verse",
+  "text": "جاءت لدعوته الأشجار ساجدة\nتمشي إليه على ساق بلا قدم\n\nكأنما سطرت سطرا لما كتبت\nفروعها من بديع الخط في اللقم\n\nمثل الغمامة أنى سار سائرة\nتقيه حر وطيس للهجير حمي\n\nأقسمت بالقمر المنشق إن له\nمن قلبه نسبة مبرورة القسم\n\nوما حوى الغار من خير ومن كرم\nوكل طرف من الكفار عنه عمي\n\nفالصدق في الغار والصديق لم يرما\nوهم يقولون ما بالغار من أرم\n\nظنوا الحمام وظنوا العنكبوت على\nخير البرية لم تنسج ولم تحم\n\nوقاية الله أغنت عن مضاعفة\nمن الدروع وعن عال من الأطم\n\nلا تنكر الوحي من رؤياه إن له\nقلبا إذا نامت العينان لم ينم\n\nوذاك حين بلوغ من نبوته\nفليس ينكر فيه حال محتلم\n\nتبارك الله ما وحي بمكتسب\nولا نبي على غيب بمتهم\n\nكم أبرأت وصبا باللمس راحته\nوأطلقت أربا من ربقة اللمم",
+  "scene": {
+    "title": "جاءت لدعوته الأشجار ساجدة",
+    "description": "قباب ومنارات في ليل مقمر وصحراء ممتدّة، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-burda/images/006.svg",
+    "alt": "جاءت لدعوته الأشجار ساجدة",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "contemplation",
+    "hope"
+  ]
+}

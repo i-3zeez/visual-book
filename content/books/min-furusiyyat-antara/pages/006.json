@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 6,
+  "chapter": "أظلماً ورمحي ناصري وحسامي (١)",
+  "form": "verse",
+  "text": "أظلما ورمحي ناصري وحسامي\nوذلا وعزي قائد بزمامي\n\nولي بأس مفتول الذراعين خادر\nيدافع عن أشباله ويحامي\n\nوإني عزيز الجار في كل موطن\nوأكرم نفسي أن يهون مقامي\n\nهجرت البيوت المشرفات وشاقني\nبريق المواضي تحت ظل قتام\n\nوقد خيروني كأس خمر فلم أجد\nسوى لوعة في الحرب ذات ضرام\n\nسأرحل عنكم لا أزور دياركم\nوأقصدها في كل جنح ظلام\n\nوأطلب أعدائي بكل سميذع\nوكل هزبر في اللقاء همام\n\nمنعت الكرى إن لم أقدها عوابسا\nعليها كرام في سروج كرام\n\nتهز رماحا في يديها كأنما\nسقين من اللبات صرف مدام\n\nإذا أشرعوها للطعان حسبتها\nكواكب تهديها بدور تمام\n\nوبيض سيوف في ظلال عجاجة\nكقطر عواد في سواد غمام\n\nألا غنيا لي بالصهيل فإنه\nسماعي ورقراق الدماء ندامي",
+  "scene": {
+    "title": "أظلما ورمحي ناصري وحسامي",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/006.svg",
+    "alt": "أظلما ورمحي ناصري وحسامي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

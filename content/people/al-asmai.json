@@ -56,11 +56,19 @@
   "works": [
     {
       "title": "الأصمعيات",
-      "kind": "مختارات شعرية"
+      "kind": "مختارات شعرية",
+      "ref": {
+        "type": "book",
+        "slug": "al-asmaiyyat-1"
+      }
     },
     {
       "title": "فحولة الشعراء",
-      "kind": "نقد"
+      "kind": "نقد",
+      "ref": {
+        "type": "book",
+        "slug": "fuhulat-al-shuara"
+      }
     },
     {
       "title": "كتاب الخيل",

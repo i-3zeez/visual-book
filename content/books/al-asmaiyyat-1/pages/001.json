@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 1,
+  "chapter": "سحيم بن وثيل الرياحي: أنا ابن جلا وطلاع",
+  "form": "verse",
+  "text": "أنا ابن جلا وطلاع الثنايا\nمتى أضع العمامة تعرفوني\n\nإن بداهتي وجراء حولي\nلذو شق على الحطم الحرون\n\nوإن مكاننا من حميري\nمكان الليث من وسط العرين\n\nوإني لا يعود إلى قرني\nغداة الغب إلا في قرين\n\nبذي لبد يصد الركب عنه\nولا تؤتى فريسته لحين\n\nعذرت البزل إذ هي خاطرتني\nفما بالي وبال ابني لبون\n\nوماذا يدري الشعراء مني\nوقد جاوزت رأس الأربعين\n\nأخو خمسين مجتمعا أشدي\nونجدني مداورة الشؤون\n\nفإن علالتي وجراء حولي\nلذو شق على الضرع الظنون\n\nسأحيا ما حييت وإن ظهري\nلمستند إلى نضد آمين\n\nكريم الخال من سلفي رياح\nكنصل السيف وضاح الجبين\n\nفإن قناتنا مشظ شظاها\nشديد مدها عنق القرين",
+  "scene": {
+    "title": "أنا ابن جلا وطلاع",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/001.svg",
+    "alt": "أنا ابن جلا وطلاع",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

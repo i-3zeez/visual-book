@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 11,
+  "chapter": "لحم على وضم",
+  "text": "ولي في نسيب قصيدة مدحت بها أحد بني عقيل، رحمه الله، بالشام:\n\nقالت، وقد قوضت خيامهم\nواستملوا للنوى بذي سلم.\nللسائق المستحث: رد على\nالواقف السلام واستقم.\nفصحت وجدا، والبين مبتسم،\nألقاه من مفرقي بمبتسمي.\nالله يا سلم في صريع هوى\nأبقيت منه لحما على وضم.",
+  "scene": {
+    "title": "لحم على وضم",
+    "description": "مصارع العشّاق: لحم على وضم.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/011.svg",
+    "alt": "مصارع العشّاق: لحم على وضم.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

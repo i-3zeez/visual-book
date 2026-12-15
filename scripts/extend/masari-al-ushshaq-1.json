@@ -1,0 +1,575 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المأمون يسأل ما هو العشق",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: المأمون يسأل ما هو العشق.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "العشق داء أهل الظرف",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: العشق داء أهل الظرف.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "العشق أوله لعب وآخره عطب",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: العشق أوله لعب وآخره عطب.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذنوب اضطرار",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: ذنوب اضطرار.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "سقراط والعشق",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: سقراط والعشق.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "العاشق التقي",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: العاشق التقي.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "رواية ثانية عن العاشق التقي",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: رواية ثانية عن العاشق التقي.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "عاتبوه في سفك دمي!",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: عاتبوه في سفك دمي!.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "فراقية ابن زريق",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: فراقية ابن زريق.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "مجنون على الدرب",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: مجنون على الدرب.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "لحم على وضم",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: لحم على وضم.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "عقربا الصدغين",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: عقربا الصدغين.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "قبر النديم",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: قبر النديم.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "مريض مطوح",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: مريض مطوح.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "حي على البهم",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: حي على البهم.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "موت عروة بن حزام",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: موت عروة بن حزام.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "ذو الرمة ورسيس الهوى",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: ذو الرمة ورسيس الهوى.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "ليلى العامرية ومجنونها",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: ليلى العامرية ومجنونها.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "ردوا على المشتاق قلبه الجريح",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: ردوا على المشتاق قلبه الجريح.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الرشيد وجارية زلزل",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: الرشيد وجارية زلزل.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "20": [
+   {
+    "title": "اطلبوا نفسي",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: اطلبوا نفسي.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "21": [
+   {
+    "title": "وجهك أظرف",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: وجهك أظرف.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "22": [
+   {
+    "title": "العيون الدعج",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: العيون الدعج.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "23": [
+   {
+    "title": "صريع الغواني",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: صريع الغواني.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "24": [
+   {
+    "title": "غليل ودموع",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: غليل ودموع.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "25": [
+   {
+    "title": "عبد الله بن جعفر وجاريته",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: عبد الله بن جعفر وجاريته.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "26": [
+   {
+    "title": "صريعا الحب",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: صريعا الحب.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "27": [
+   {
+    "title": "أجساد بغير قلوب",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: أجساد بغير قلوب.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "28": [
+   {
+    "title": "السل داء الحب",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: السل داء الحب.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "29": [
+   {
+    "title": "مجنون وعليلة",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: مجنون وعليلة.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "30": [
+   {
+    "title": "الحب للحبيب الأول",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: الحب للحبيب الأول.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "31": [
+   {
+    "title": "دين الغدر",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: دين الغدر.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "32": [
+   {
+    "title": "سواجع وهواتف",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: سواجع وهواتف.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "33": [
+   {
+    "title": "من الحب اليائس إلى التعبد",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: من الحب اليائس إلى التعبد.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "34": [
+   {
+    "title": "خارب بيته",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: خارب بيته.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "35": [
+   {
+    "title": "آه من البين",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: آه من البين.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "36": [
+   {
+    "title": "وفاء زوجة",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: وفاء زوجة.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "37": [
+   {
+    "title": "جميل والبنات العذريات",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: جميل والبنات العذريات.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "38": [
+   {
+    "title": "حبذا ذاك الظلوم",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: حبذا ذاك الظلوم.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "39": [
+   {
+    "title": "الظريفة العاشقة",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: الظريفة العاشقة.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "40": [
+   {
+    "title": "عليان المجنون",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: عليان المجنون.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "41": [
+   {
+    "title": "عاشق يموت كتمانا",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: عاشق يموت كتمانا.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "42": [
+   {
+    "title": "جفني كأس ودمعي الراح",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: جفني كأس ودمعي الراح.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "43": [
+   {
+    "title": "رأي سقراط في العشق",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: رأي سقراط في العشق.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "44": [
+   {
+    "title": "لا أنت تدري بي ولا أدري",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: لا أنت تدري بي ولا أدري.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "45": [
+   {
+    "title": "شكوى المحبين",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: شكوى المحبين.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "46": [
+   {
+    "title": "مجنون المربد",
+    "kind": "desert",
+    "mood": "",
+    "description": "مصارع العشّاق: مجنون المربد.",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

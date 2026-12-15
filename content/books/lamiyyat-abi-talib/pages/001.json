@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 1,
+  "chapter": "لاميّة أبي طالب (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "ولما رأيت القوم لا ود فيهم\nوقد قطعوا كل العرى والوسائل\n\nوقد صارحونا بالعداوة والأذى\nوقد طاوعوا أمر العدو المزايل\n\nوقد حالفوا قوما علينا أظنة\nيعضون غيظا خلفنا بالأنامل\n\nصبرت لهم نفسي بسمراء سمحة\nوأبيض عضب من تراث المقاول\n\nوأحضرت عند البيت رهطي وإخوتي\nوأمسكت من أثوابه بالوصائل\n\nقياما معا مستقبلين رتاجه\nلدى حيث يقضي حلفه كل نافل\n\nوحيث ينيخ الأشعرون ركابهم\nبمفضى السيول من إساف ونائل\n\nموسمة الأعضاد أو قصراتها\nمخيسة بين السديس وبازل\n\nترى الودع فيها والرخام وزينة\nبأعناقها معقودة كالعثاكل\n\nأعوذ برب الناس من كل طاعن\nعلينا بسوء أو ملح بباطل",
+  "scene": {
+    "title": "ولما رأيت القوم لا",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/001.svg",
+    "alt": "ولما رأيت القوم لا",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

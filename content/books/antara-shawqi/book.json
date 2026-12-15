@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "antara-shawqi",
+  "title": "عنترة",
+  "subtitle": "مسرحية شعرية",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932م",
+  "language": "ar",
+  "era": "بادية نجد في الجاهلية · القاهرة 1932",
+  "year": 1932,
+  "category": "مسرحية شعرية",
+  "section": "novels",
+  "description": "عنترة بن شدّاد، العبد الأسود الفارس، يحبّ ابنة عمّه عبلة ويحمي قبيلته عبساً من الغارات حتى يُعترف به سيّداً. آخر مسرحيات أمير الشعراء، في أربعة فصول.",
+  "longDescription": [
+    "كتب أحمد شوقي «عنترة» سنة 1932 قبيل وفاته، فجمع فيها حكاية الفارس العبسي وحبّه لعبلة، ومكائد صخر وناجية، وغارات القبائل، وعزّة عنترة التي ترفض الذلّ.",
+    "من خيام بني عبس وماء العين، إلى الغارة على الحيّ وأسر عبلة وفدائها، يتنقّل الحوار شعراً بين الفرسان والفتيات والعبيد والشيوخ، وفيه من الأبيات ما سار مثلاً."
+  ],
+  "cover": {
+    "src": "/books/antara-shawqi/cover.svg",
+    "alt": "غلاف عنترة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a1a",
+  "tags": [
+    "مسرح شعري",
+    "أحمد شوقي",
+    "عنترة",
+    "فروسية"
+  ],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«عنترة» لأحمد شوقي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Cantara/1359AhmadShawqi.Cantara.Hindawi053819473-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كاملاً كما في المصدر (التمهيد والفصول الأربعة) بعد حذف أرقام صفحات الطبعة الورقية؛ كل متكلّم في فقرة، وأشطاره سطراً سطراً كما في المصدر، والإرشاد المسرحي في فقرة مستقلة. وحذفنا ما فيه تعظيم للأصنام: دعاء عبلة للعزّى ومناجاتها، وقول لصّ «اللات أكبر»، والقسم باللات والعزّى، وبيت «قد كنت أنت صنمي»، وبيت «فاطلب صليب القيصرة»، وبيتاً يتمنّى فيه قائله أن يكون صنماً."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات استشراقية لبادية نجد: خيام بني عبس، وفرسان وخيل، وماء العين تحت النخيل.",
+    "promptPrefix": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "14 أكتوبر 1932، القاهرة",
+    "firstPublicationYear": 1932,
+    "firstPublicationNote": "كُتبت سنة 1932 ومُثّلت في القاهرة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Cantara/1359AhmadShawqi.Cantara.Hindawi053819473-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1932م فالنص خارج الحماية بمعياري +50 و+70. المحذوف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

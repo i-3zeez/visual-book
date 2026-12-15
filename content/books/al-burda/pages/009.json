@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-burda",
+  "number": 9,
+  "chapter": "في الإسراء والمعراج",
+  "form": "verse",
+  "text": "يا خير من يمم العافون ساحته\nسعيا وفوق متون الأينق الرسم\n\nومن هو الآية الكبرى لمعتبر\nومن هو النعمة العظمى لمغتنم\n\nسريت من حرم ليلا إلى حرم\nكما سرى البدر في داج من الظلم\n\nوبت ترقى إلى أن نلت منزلة\nمن قاب قوسين لم تدرك ولم ترم\n\nوقدمتك جميع الأنبياء بها\nوالرسل تقديم مخدوم على خدم\n\nوأنت تخترق السبع الطباق بهم\nفي موكب كنت فيه صاحب العلم\n\nحتى إذا لم تدع شأوا لمستبق\nمن الدنو ولا مرقى لمستنم\n\nخفضت كل مقام بالإضافة إذ\nنوديت بالرفع مثل المفرد العلم\n\nكيما تفوز بوصل أي مستتر\nعن العيون وسر أي مكتتم\n\nفحزت كل فخار غير مشترك\nوجزت كل مقام غير مزدحم\n\nوجل مقدار ما وليت من رتب\nوعز إدراك ما أوليت من نعم",
+  "scene": {
+    "title": "يا خير من يمم",
+    "description": "قباب ومنارات في ليل مقمر وصحراء ممتدّة، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-burda/images/009.svg",
+    "alt": "يا خير من يمم",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "contemplation",
+    "hope"
+  ]
+}

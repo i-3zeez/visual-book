@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 15,
+  "chapter": "حي على البهم",
+  "text": "أخبرنا أبو بكر الأردستاني بقراءتي عليه بمكة في المسجد الحرام قال: أخبرنا أبو عبد الرحمن السلمي قال: حدثنا أحمد بن سعيد قال: حدثنا محمد بن سعيد قال: حدثنا عباس الترقفي قال: حدثنا عبد الله بن عمرو قال: حدثنا الحسن بن علي قال: حدثنا أبو غياث البصري عن إبراهيم بن محمد الشافعي قال: بينا ابن أبي ملكية يؤذن إذ سمع الأخضر الجدي يتعنى في دار العاص بن وائل ويقول:\n\nصغيرين نرعى البهم، يا ليت أننا\nإلى الآن لم نكبر، ولم تكبر البهم.\n\nقال: فأسرع في الأذان، فأراد أن يقول: حي على الصلاة، فقال: حي على البهم، حتى سمعه أهل مكة، فجاء يعتذر إليهم.",
+  "scene": {
+    "title": "حي على البهم",
+    "description": "مصارع العشّاق: حي على البهم.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/015.svg",
+    "alt": "مصارع العشّاق: حي على البهم.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

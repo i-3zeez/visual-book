@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-kafiya-al-shafiya-1",
+  "number": 5,
+  "chapter": "في مقالة الجهميّة",
+  "form": "verse",
+  "text": "قالوا وليس لربنا سمع ولا\nبصر ولا وجه، فكيف يدان\n\nوكذاك ليس لربنا من قدرة\nوإرادة أو رحمة وحنان\n\nكلا ولا وصف يقوم به سوى\nذات مجردة بغير معان\n\nوحياته هي نفسه وكلامه\nهو غيره فاعجب لذا البهتان\n\nوكذاك قالوا ما له من خلقه\nأحد يكون خليله النفساني\n\nوخليله المحتاج عندهم وفي\nذا الوصف يدخل عابد الأوثان\n\nفالكل مفتقر إليه لذاته\nفي أسر قبضته ذليل عان\n\nولأجل ذا ضحى بجعد خالد ال\nقسري يوم ذبائح القربان\n\nإذ قال إبراهيم ليس خليله\nكلا ولا موسى الكليم الداني\n\nشكر الضحية كل صاحب سنة\nلله درك من أخي قربان",
+  "scene": {
+    "title": "قالوا وليس لربنا سمع",
+    "description": "مكتبة دمشقية قديمة ومخطوطات تحت قنديل، بلا أشخاص.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-kafiya-al-shafiya-1/images/005.svg",
+    "alt": "قالوا وليس لربنا سمع",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "revolt"
+  ]
+}

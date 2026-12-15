@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 13,
+  "chapter": "أسماء بن خارجة: إني لسائل كل ذي (٣)",
+  "form": "verse",
+  "text": "إذ ليس غير مناصل نعصابها\nورحالنا وركائب الركب\n\nفاعمد إلى أهل الوقير فإنما\nيخشى شذاك مقرمص الزرب\n\nأحسبتنا ممن تطيف به\nفاخترتنا للأمن والخصب\n\nوبغير معرفة ولا نسب\nأني وشعبك ليس من شعبي\n\nلما رأى أن ليس نافعه\nجد تهاون صادق الإرب\n\nوألح إلحاحا بحاجته\nشكوى الضرير ومزجر الكلب\n\nولوى التكلح يشتكي سغبا\nوأنا ابن قاتل شدة السغب\n\nفرأيت أن قد نلته بأذى\nمن عذم مثلبة ومن سب\n\nورأيت حقا أن أضيفه\nإذ رام سلمى واتقى حربي\n\nفوقفت معتاما أزاولها\nبمهند ذي رونق عضب\n\nفعرضته في ساق أسمنها\nفاجتاز بين الحاذ والكعب\n\nفتركتها لعياله جزرا\nعمدا وعلق رحلها صحبي",
+  "scene": {
+    "title": "إذ ليس غير مناصل",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/013.svg",
+    "alt": "إذ ليس غير مناصل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

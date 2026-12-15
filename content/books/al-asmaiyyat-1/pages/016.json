@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 16,
+  "chapter": "رجل من غني: إن العواذل قد أتعبنني (٣)",
+  "form": "verse",
+  "text": "مثلي يرد على العادي عداوته\nويعتب المرء ذا القربى إذا عتبا\n\nتحمي علي أنوف أن أذل ولا\nيحمي مناوئها أنفا ولا ذنبا\n\nأنا ابن أعصر أسمو للعلى وتري\nفيمن أقاذف عن أعراضهم نكبا\n\nإذا قتيبة مدتني حوالبها\nبالدهم تسمع في حافتها لجبا\n\nمد الخليج ترى في مده تأقا\nوفي الغوارب من آذيه حدبا\n\nلا يمنع الناس مني ما أردت ولا\nأعطيهم ما أرادوا حسن ذا أدبا\n\nلا تخفض الحرب للدنيا إذا استعرت\nولا تبوخ إذا كنا لها شهبا\n\nحتى نشد الأسارى بعد ما فزعوا\nمن بين متكئ قد فاظ أو كربا\n\nسائل بنا حي علباء فقد شربوا\nمنا بكأس فلم يستمرئوا الشربا\n\nإنا نحسهم بالمشرفي وهم\nكالهيم تغشى بأيدي الذادة الخشبا",
+  "scene": {
+    "title": "مثلي يرد على العادي",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/016.svg",
+    "alt": "مثلي يرد على العادي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

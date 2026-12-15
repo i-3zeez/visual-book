@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 23,
+  "chapter": "العيون الدعج",
+  "text": "أنبأنا أبو بكر أحمد بن علي الشروطي قال: أخبرنا علي بن أيوب القمي قال: حدثنا محمد بن عمران قال: حدثنا ابن دريد قال: حدثنا أبو عثمان سعيد بن هارون الاشنانداني قال: أخبرني التوزي قال: سمعت أبا عبيدة يقول: قال رجل من بني فزارة لرجل من عذرة: تعدون موتكم من الحب مزية، أي فضيلة، وإنما ذلك من ضعف البنية، ووهن العقيدة، وضيق الروية. فقال العذري: أما لو أنكم رأيتم المحاجر البلج ترشق بالأعين الدعج من فوقها الحواجب الزج، والشفاه السمر تفتر عن الثنايا الغر، كأنها سرد الدر، لجعلتموها اللات والعزى، ودفعتم الإسلام وراء ظهوركم.",
+  "scene": {
+    "title": "العيون الدعج",
+    "description": "مصارع العشّاق: العيون الدعج.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/023.svg",
+    "alt": "مصارع العشّاق: العيون الدعج.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

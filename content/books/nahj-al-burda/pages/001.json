@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nahj-al-burda",
+  "number": 1,
+  "chapter": "في الغزل والشكوى (١)",
+  "form": "verse",
+  "text": "ريم على القاع بين البان والعلم\nأحل سفك دمي في الأشهر الحرم\n\nرمى القضاء بعيني جؤذر أسدا\nيا ساكن القاع أدرك ساكن الأجم\n\nلما رنا حدثتني النفس قائلة\nيا ويح جنبك بالسهم المصيب رمي\n\nجحدتها وكتمت السهم في كبدي\nجرح الأحبة عندي غير ذي ألم\n\nرزقت أسمح ما في الناس من خلق\nإذا رزقت التماس العذر في الشيم\n\nيا لائمي في هواه والهوى قدر\nلو شفك الوجد لم تعذل ولم تلم\n\nلقد أنلتك أذنا غير واعية\nورب منتصت والقلب في صمم\n\nيا ناعس الطرف لا ذقت الهوى أبدا\nأسهرت مضناك في حفظ الهوى فنم\n\nأفديك إلفا ولا آلو الخيال فدى\nأغراك بالبخل من أغراه بالكرم\n\nسرى فصادف جرحا داميا فأسا\nورب فضل على العشاق للحلم\n\nمن الموائس بانا بالربا وقنا\nاللاعبات بروحي السافحات دمي\n\nالسافرات كأمثال البدور ضحى\nيغرن شمس الضحى بالحلي والعصم",
+  "scene": {
+    "title": "ريم على القاع بين",
+    "description": "منارات القاهرة القديمة والصحراء عند الفجر، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nahj-al-burda/images/001.svg",
+    "alt": "ريم على القاع بين",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ]
+}

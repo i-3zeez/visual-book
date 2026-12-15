@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 7,
+  "chapter": "لاميّة أبي طالب (الأبيات ٦١–٧٠)",
+  "form": "verse",
+  "text": "فعبد مناف أنتم خير قومكم\nفلا تشركوا في أمركم كل واغل\n\nلعمري لقد وهنتم وعجزتم\nوجئتم بأمر مخطئ للمفاصل\n\nوكنتم حديثا حطب قدر وأنتم\nالآن حطاب أقدر ومراجل\n\nليهنئ بني عبد مناف عقوقنا\nوخذلاننا وتركنا في المعاقل\n\nفإن نك قوما نتئر ما صنعتم\nوتحتلبوها لقحة غير باهل\n\nوسائط كانت في لؤي بن غالب\nنفاهم إلينا كل صقر حلاحل\n\nفأبلغ قصيا أن سينشر أمرنا\nوبشر قصيا بعدنا بالتخاذل\n\nولو طرقت ليلا قصيا عظيمة\nإذا ما لجأنا دونهم في المداخل\n\nولو صدقوا ضربا خلال بيوتهم\nلكنا أسى عند النساء المطافل\n\nفكل صديق وابن أخت نعده\nلعمري وجدنا غبه غير طائل",
+  "scene": {
+    "title": "فعبد مناف أنتم خير",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/007.svg",
+    "alt": "فعبد مناف أنتم خير",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 6,
+  "chapter": "خفاف بن ندبة: يا هند يا أخت",
+  "form": "verse",
+  "text": "يا هند يا أخت بني الصارد\nما أنا بالباقي ولا الخالد\n\nإن أمس لا أملك شيئا فقد\nأملك أمر المنسر الحارد\n\nبالضابع الضابط تقريبه\nإذ ونت الخيل وذو الشاهد\n\nعبل الذراعين سليم الشظا\nكالسيد تحت القرة الصارد\n\nيطعن في المسحل حتى إذا\nما بلغ الفارس بالساعد\n\nجد سبوحا غير ذي سقطة\nمستفرغ ميعته واعد\n\nيصيدك العير برف الندا\nيحفر في مبتكر الراعد\n\nيعقد في الجيد عليه الرقى\nمن خيفة الأنفس والحاسد",
+  "scene": {
+    "title": "يا هند يا أخت",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "storm",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/006.svg",
+    "alt": "يا هند يا أخت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

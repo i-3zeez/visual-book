@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-ushshaq",
+  "number": 11,
+  "chapter": "جميل بثينة: أرى كلّ معشوقين",
+  "form": "verse",
+  "text": "أرى كل معشوقين، غيري وغيرها\nيلذان في الدنيا ويغتبطان\n\nوأمشي، وتمشي في البلاد، كأننا\nأسيران، للأعداء، مرتهنان\n\nضمنت لها أن لا أهيم بغيرها\nوقد وثقت مني بغير ضمان\n\nألا، يا عباد الله، قوموا لتسمعوا\nخصومة معشوقين يختصمان\n\nوفي كل عام يستجدان، مرة\nعتابا وهجرا، ثم يصطلحان\n\nيعيشان في الدنيا غريبين، أينما\nأقاما، وفي الأعوام يلتقيان\n\nوما صاديات حمن، يوما وليلة\nعلى الماء، يغشين العصي، حواني\n\nلواغب، لا يصدرن عنه لوجهة\nولا هن من برد الحياض دواني\n\nيرين حباب الماء، والموت دونه\nفهن لأصوات السقاة رواني\n\nبأكثر مني غلة وصبابة\nإليك، ولكن العدو عداني",
+  "scene": {
+    "title": "أرى كل معشوقين، غيري",
+    "description": "خيام في بادية نجد تحت القمر وجبل التوباد في الأفق.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-ushshaq/images/011.svg",
+    "alt": "أرى كل معشوقين، غيري",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

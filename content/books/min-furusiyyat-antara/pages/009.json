@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 9,
+  "chapter": "إذا خصمي تقاضاني بدين",
+  "form": "verse",
+  "text": "إذا خصمي تقاضاني بدين\nقضيت الدين بالرمح الرديني\n\nوحد السيف يرضينا جميعا\nويحكم بينكم عدلا وبيني\n\nجهلتم يا بني الأنذال قدري\nوقد عرفته أهل الخافقين\n\nوما هدمت يد الحدثان ركني\nولا امتدت إلي بنان حيني\n\nعلوت بصارمي وسنان رمحي\nعلى أفق السهى والفرقدين\n\nوغادرت المبارز وسط قفر\nيعفر خده والعارضين\n\nوكم من فارس أضحى بسيفي\nهشيم الرأس مخضوب اليدين\n\nيجوم عليه عقبان المنايا\nوتحجل حوله غربان بين\n\nوآخر هارب من هول شخصي\nوقد أجرى دموع المقلتين\n\nوسوف أبيد جمعكم بصبري\nويطفا لاعجي وتقر عيني",
+  "scene": {
+    "title": "إذا خصمي تقاضاني بدين",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/009.svg",
+    "alt": "إذا خصمي تقاضاني بدين",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

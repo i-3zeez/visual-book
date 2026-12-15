@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 31,
+  "chapter": "الحب للحبيب الأول",
+  "text": "أخبرنا أبو القاسم عبد العزيز بن علي بن الفضل الأرجي قال: أخبرنا أبو الحسن علي بن عبد الله الهمذاني بمكة في المسجد الحرام قال: حدثنا محمد بن علي بن المأمون قال: حدثنا أبو محمد الرقاقي قال: خرج أبو حمزة يشيع بعض الغزاة، وكان راكبا، فسمع قائلا يقول:\n\nنقل فؤادك حيث شئت من الهوى،\nما الحب إلا للحبيب الأول.\n\nفسقط حتى خشينا عليه.",
+  "scene": {
+    "title": "الحب للحبيب الأول",
+    "description": "مصارع العشّاق: الحب للحبيب الأول.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/031.svg",
+    "alt": "مصارع العشّاق: الحب للحبيب الأول.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

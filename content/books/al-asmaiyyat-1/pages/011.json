@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 11,
+  "chapter": "أسماء بن خارجة: إني لسائل كل ذي (١)",
+  "form": "verse",
+  "text": "إني لسائل كل ذي طب:\nماذا دواء صبابة الصب؟\n\nودواء عاذلة تباكرني\nجعلت عتابي أوجب النحب\n\nأوليس من عجب أسائلكم\nما خطب عاذلتي وما خطبي\n\nأبها ذهاب العقل أم عتبت\nفأزيدها عتبا على عتب\n\nأو لم يجربني العواذل أو\nلم أبل من أمثالها حسبي\n\nما ضرها أن لا تذكرني\nعيش الخيام ليالي الخب\n\nما أصبحت في شر أخبية\nما بين شرق الأرض والغرب\n\nعرف الحسان لها جويرية\nتسعى مع الأتراب في إتب\n\nبنت الذين نبيهم نصروا\nوالحق عند مواطن الكرب\n\nوالحى من غطفان قد نزلوا\nمن عزة في شامخ صعب\n\nبذلوا لكل عمارة كفرت\nسوقين من طعن ومن ضرب\n\nحتى تحصن منهم من دونه\nما شاء من بحر ومن درب",
+  "scene": {
+    "title": "إني لسائل كل ذي",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/011.svg",
+    "alt": "إني لسائل كل ذي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

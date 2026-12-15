@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nahj-al-burda",
+  "number": 5,
+  "chapter": "في مدح النبيّ ﷺ ومبعثه (٢)",
+  "form": "verse",
+  "text": "وظللته فصارت تستظل به\nغمامة جذبتها خيرة الديم\n\nإن الشمائل إن رقت يكاد بها\nيغرى الجماد ويغرى كل ذي نسم\n\nونودي اقرأ تعالى الله قائلها\nلم تتصل قبل من قيلت له بفم\n\nهناك أذن للرحمن فامتلأت\nأسماع مكة من قدسية النغم\n\nفلا تسل عن قريش كيف حيرتها\nوكيف نفرتها في السهل والعلم\n\nتساءلوا عن عظيم قد ألم بهم\nرمى المشايخ والولدان باللمم\n\nيا جاهلين على الهادي ودعوته\nهل تجهلون مكان الصادق العلم\n\nلقبتموه أمين القوم في صغر\nوما الأمين على قول بمتهم\n\nفاق البدور وفاق الأنبياء فكم\nبالخلق والخلق من حسن ومن عظم\n\nجاء النبيون بالآيات فانصرمت\nوجئتنا بحكيم غير منصرم\n\nآياته كلما طال المدى جدد\nيزينهن جلال العتق والقدم\n\nيكاد في لفظة منه مشرفة\nيوصيك بالحق والتقوى وبالرحم",
+  "scene": {
+    "title": "وظللته فصارت تستظل به",
+    "description": "منارات القاهرة القديمة والصحراء عند الفجر، بلا أشخاص.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nahj-al-burda/images/005.svg",
+    "alt": "وظللته فصارت تستظل به",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "nuniyyat-al-qahtani-1",
+  "title": "نونيّة القحطاني",
+  "subtitle": "الجزء الأول",
+  "author": "أبو محمد القحطاني",
+  "authorDates": "القرن الرابع الهجري",
+  "language": "ar",
+  "era": "الأندلس، القرن الرابع الهجري",
+  "year": 970,
+  "category": "شعر",
+  "description": "منظومة أبي محمد القحطاني الأندلسي في العقيدة والآداب «يا منزل الآيات والفرقان»، يحفظها طلاب العلم. الجزء الأول: المناجاة، والقرآن كلام الله، وأصول الاعتقاد واليوم الآخر، والعبادات.",
+  "longDescription": [
+    "تُنسب النونيّة إلى أبي محمد عبد الله بن محمد القحطاني الأندلسي، ولا يُعرف عن صاحبها إلا القليل. نظمها على مذهب أهل السنة في نحو سبعمئة بيت، وهي من المتون التي تُشرح في حلق العلم.",
+    "يبدأ الجزء الأول بمناجاة طويلة مؤثّرة، ثم يقرّر أن القرآن كلام الله غير مخلوق، ويعرض أصول الإيمان بالقدر والبعث والميزان والحوض والرؤية، ثم يوصي بالصلاة والزكاة والصيام والحج."
+  ],
+  "cover": {
+    "src": "/books/nuniyyat-al-qahtani-1/cover.svg",
+    "alt": "غلاف نونيّة القحطاني",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3f4a",
+  "tags": [
+    "شعر أندلسي",
+    "العقيدة",
+    "متون",
+    "نونيّات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«القصيدة النونيّة» للقحطاني كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0400AH/blob/master/data/0378IbnSalihQahtani/0378IbnSalihQahtani.QasidaNuniyya/0378IbnSalihQahtani.QasidaNuniyya.ShamAY0033880-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: من القرن الرابع الهجري.",
+    "fidelityNote": "الجزء الأول: الأبيات 1–130 من المنظومة، بعد حذف أرقام الصفحات. حذفنا بيتاً في ذمّ أهل الكتاب (123). وصوّبنا همزات قليلة. والتالي من الحديث عن الصحابة (البيت 131). النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للحرمين والصحراء والمخطوطات: قباب وأروقة ومشكاوات وخطّ عربي، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1000,
+    "authorDeathNote": "القرن الرابع الهجري على الأرجح",
+    "firstPublicationYear": 970,
+    "firstPublicationNote": "نُظمت في الأندلس في القرن الرابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر قديم: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نونيّة القحطاني في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0400AH/blob/master/data/0378IbnSalihQahtani/0378IbnSalihQahtani.QasidaNuniyya/0378IbnSalihQahtani.QasidaNuniyya.ShamAY0033880-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذف بيت واحد وسُجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

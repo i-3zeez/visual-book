@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-al-samawal",
+  "number": 1,
+  "chapter": "لاميّة السموأل (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "إذا المرء لم يدنس من اللؤم عرضه\nفكل رداء يرتديه جميل\n\nإذا المرء لم يحمل على النفس ضيمها\nفليس إلى حسن الثناء سبيل\n\nتعيرنا أنا قليل عديدنا\nفقلت لها إن الكرام قليل\n\nوما قل من كانت بقاياه مثلنا\nشباب تسامى للعلا وكهول\n\nوما ضرنا أنا قليل وجارنا\nعزيز وجار الأكثرين ذليل\n\nلنا جبل يحتله من نجيره\nمنيع يرد الطرف وهو كليل\n\nرسا أصله تحت الثرى وسما به\nإلى النجم فرع لا يرام طويل\n\nوإنا لقوم ما نرى القتل سبة\nإذا ما رأته عامر وسلول\n\nيقرب حب الموت آجالنا لنا\nوتكرهه آجالهم فتطول\n\nوما مات منا سيد حتف أنفه\nولا طل منا حيث كان قتيل",
+  "scene": {
+    "title": "إذا المرء لم يدنس",
+    "description": "حصن على صخرة في واحة تيماء تحت سماء الصحراء.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-al-samawal/images/001.svg",
+    "alt": "إذا المرء لم يدنس",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "loyalty",
+    "generosity"
+  ]
+}

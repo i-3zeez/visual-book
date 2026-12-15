@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-qahtani-1",
+  "number": 1,
+  "chapter": "مناجاة (١)",
+  "form": "verse",
+  "text": "يا منزل الآيات والفرقان\nبيني وبينك حرمة القرآن\n\nاشرح به صدري لمعرفة الهدى\nواعصم به قلبي من الشيطان\n\nيسر به أمري واقض مآربي\nوأجر به جسدي من النيران\n\nواحطط به وزري وأخلص نيتي\nواشدد به أزري وأصلح شاني\n\nواكشف به ضري وحقق توبتي\nواربح به بيعي بلا خسراني\n\nطهر به قلبي وصف سريرتي\nأجمل به ذكري واعل مكاني\n\nواقطع به طمعي وشرف همتي\nكثر به ورعي واحي جناني\n\nأسهر به ليلي وأظم جوارحي\nأسبل بفيض دموعها أجفاني\n\nامزجه يا رب بلحمي مع دمي\nواغسل به قلبي من الأضغاني\n\nأنت الذي صورتني وخلقتني\nوهديتني لشرائع الإيمان\n\nأنت الذي علمتني ورحمتني\nوجعلت صدري واعي القرآن\n\nأنت الذي أطعمتني وسقيتني\nمن غير كسب يد ولا دكان",
+  "scene": {
+    "title": "يا منزل الآيات والفرقان",
+    "description": "مخطوطة مفتوحة تحت قنديل في مسجد أندلسي، بلا أشخاص.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nuniyyat-al-qahtani-1/images/001.svg",
+    "alt": "يا منزل الآيات والفرقان",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "hope"
+  ]
+}

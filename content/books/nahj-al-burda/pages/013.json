@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nahj-al-burda",
+  "number": 13,
+  "chapter": "في الصلاة والدعاء",
+  "form": "verse",
+  "text": "يا رب صل وسلم ما أردت على\nنزيل عرشك خير الرسل كلهم\n\nمحيي الليالي صلاة لا يقطعها\nإلا بدمع من الإشفاق منسجم\n\nمسبحا لك جنح الليل محتملا\nضرا من السهد أو ضرا من الورم\n\nرضية نفسه لا تشتكي سأما\nوما مع الحب إن أخلصت من سأم\n\nوصل ربي على آل له نخب\nجعلت فيهم لواء البيت والحرم\n\nبيض الوجوه ووجه الدهر ذو حلك\nشم الأنوف وأنف الحادثات حمي\n\nوأهد خير صلاة منك أربعة\nفي الصحب صحبتهم مرعية الحرم\n\nالراكبين إذا نادى النبي بهم\nما هال من جلل واشتد من عمم\n\nالصابرين ونفس الأرض واجفة\nالضاحكين إلى الأخطار والقحم\n\nيا رب هبت شعوب من منيتها\nواستيقظت أمم من رقدة العدم\n\nسعد ونحس وملك أنت مالكه\nتديل من نعم فيه ومن نقم\n\nرأى قضاؤك فينا رأي حكمته\nأكرم بوجهك من قاض ومنتقم\n\nيا رب أحسنت بدء المسلمين به\nفتمم الفضل وامنح حسن مختتم",
+  "scene": {
+    "title": "يا رب صل وسلم",
+    "description": "منارات القاهرة القديمة والصحراء عند الفجر، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nahj-al-burda/images/013.svg",
+    "alt": "يا رب صل وسلم",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ]
+}

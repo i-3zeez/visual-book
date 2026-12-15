@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-burda",
+  "title": "البُردة",
+  "subtitle": "الكواكب الدرّية في مدح خير البرية",
+  "author": "البوصيري",
+  "authorDates": "608–696هـ / 1212–1296م",
+  "language": "ar",
+  "era": "العصر المملوكي، مصر",
+  "year": 1270,
+  "category": "شعر",
+  "description": "ميميّة شرف الدين البوصيري في مدح النبيّ ﷺ «أمِن تذكّر جيرانٍ بذي سلمِ»، أشهر قصيدة في المديح النبوي، تبدأ بالغزل وتحذير النفس من الهوى ثم تمدح النبيّ ﷺ وتذكر مولده ومعجزاته والإسراء وجهاده.",
+  "longDescription": [
+    "البوصيري محمد بن سعيد الصنهاجي، شاعر مصري من أصل مغربي، نُسب إلى بوصير في صعيد مصر. اشتهر بالمدائح النبوية، وأشهرها البردة التي عارضها الشعراء قروناً وشرحها العلماء.",
+    "تمضي القصيدة في فصول: الغزل والشكوى، ثم التحذير من هوى النفس، ثم مدح النبيّ ﷺ ومولده ومعجزاته والقرآن والإسراء والمعراج والجهاد، وتختم بالندم والدعاء والصلاة على النبيّ ﷺ."
+  ],
+  "cover": {
+    "src": "/books/al-burda/cover.svg",
+    "alt": "غلاف البُردة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a5a",
+  "tags": [
+    "شعر مملوكي",
+    "المديح النبوي",
+    "البردة"
+  ],
+  "moods": [
+    "love",
+    "contemplation",
+    "hope"
+  ],
+  "source": {
+    "name": "«ديوان البوصيري» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0700AH/blob/master/data/0696SharafDinBusiri/0696SharafDinBusiri.Diwan/0696SharafDinBusiri.Diwan.ShamAY0037846-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 696هـ.",
+    "fidelityNote": "النص من الديوان (160 بيتاً)، وصوّبنا أخطاء رقن ظاهرة وأكملنا ثلاثة أشطار ناقصة في المصدر من رواية القصيدة المشهورة. وحذفنا اثنين وعشرين بيتاً فيها استغاثة بالنبيّ ﷺ أو غلوّ في وصفه لا يصحّ شرعاً، منها «لولاه لم تخرج الدنيا من العدم» و«يا أكرم الخلق ما لي من ألوذ به سواك» و«فإنّ من جودك الدنيا وضرّتها ومن علومك علم اللوح والقلم» و«إن لم يكن في معادي آخذاً بيدي» و«دع ما ادّعته النصارى في نبيّهم واحكم بما شئت مدحاً فيه» والبيت بعده، وما اتّصل بها من أبيات، فبقي 138 بيتاً. عناوين الفصول من وضعنا. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 12,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للحرمين والصحراء والمخطوطات: قباب وأروقة ومشكاوات وخطّ عربي، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1296,
+    "authorDeathNote": "توفي بالإسكندرية سنة 696هـ / 1296م",
+    "firstPublicationYear": 1270,
+    "firstPublicationNote": "نُظمت في القرن السابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر من القرن السابع الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان البوصيري في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0700AH/blob/master/data/0696SharafDinBusiri/0696SharafDinBusiri.Diwan/0696SharafDinBusiri.Diwan.ShamAY0037846-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذفت أبيات الاستغاثة والغلوّ (22 بيتاً) وسُجّلت في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

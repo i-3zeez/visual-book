@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-furusiyyat-antara",
+  "title": "من فروسيّات عنترة",
+  "subtitle": "مختارات من ديوانه في الشجاعة والحرب",
+  "author": "عنترة بن شدّاد",
+  "authorDates": "ت نحو 608م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "year": 600,
+  "category": "شعر",
+  "description": "عشر قصائد من ديوان عنترة بن شدّاد العبسي في الفروسية والفخر وعزّة النفس، منها «حكّم سيوفك في رقاب العذّل» و«لا يحمل الحقد من تعلو به الرتب» و«إذا كشف الزمان لك القناعا».",
+  "longDescription": [
+    "عنترة بن شدّاد فارس بني عبس وشاعرهم، وُلد لأمَة حبشية فعاش عبداً حتى حرّره أبوه حين احتاج قومه إلى سيفه في الغارات. صار رمز الشجاعة والوفاء عند العرب، وحبّه لابنة عمّه عبلة حكاية تُروى.",
+    "في هذه المختارات يفخر بسيفه ورمحه وفرسه، ويردّ على من عيّره بسواده «لئن يعيبوا سوادي فهو لي نسب يوم النزال إذا ما فاتني النسب»، ويوصي بالإقدام والعزّة. معلّقته موجودة في المنصّة كتاباً مستقلاً."
+  ],
+  "cover": {
+    "src": "/books/min-furusiyyat-antara/cover.svg",
+    "alt": "غلاف من فروسيّات عنترة",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a1f",
+  "tags": [
+    "شعر جاهلي",
+    "فروسية",
+    "عنترة",
+    "فخر"
+  ],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ],
+  "source": {
+    "name": "«ديوان عنترة بن شدّاد» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001CantaraIbnShaddad/0001CantaraIbnShaddad.Diwan/0001CantaraIbnShaddad.Diwan.JK007526-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: جاهلي.",
+    "fidelityNote": "عشر قصائد اخترناها من الديوان كاملة (134 بيتاً)، وحذفنا بيتاً واحداً في آخر «حكّم سيوفك» يفضّل فيه جهنّم على الذلّ. وفي الديوان قصائد كثيرة منحولة على عنترة، والمختار منها مشهور النسبة إليه في كتب الأدب. وصوّبنا أخطاء رقن ظاهرة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 608,
+    "authorDeathNote": "توفي قبل الهجرة بنحو أربع عشرة سنة",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "شعر جاهلي رُوي مشافهةً",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر جاهلي: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان عنترة في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001CantaraIbnShaddad/0001CantaraIbnShaddad.Diwan/0001CantaraIbnShaddad.Diwan.JK007526-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذف بيت واحد وسُجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

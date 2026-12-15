@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 28,
+  "chapter": "أجساد بغير قلوب",
+  "text": "أخبرنا أبو الحسين أحمد بن علي التوزي قال: أخبرنا أبو محمد بن الجرادي الكاتب قال: حدثنا أبو بكر بن دريد قال: أنشدنا العكلي عن أبيه لداود بن سلم التميمي:\n\nما ذر قرن الشمس إلا ذكرتها،\nويذكرنيها ما دنت لغروب.\nواذكرها ما بين ذاك وبعده،\nوبالليل أحلامي، وعند هبوب.\nوبليتها شوقا، وبلاني الهوى،\nوأعيا الذي بي طب كل طبيب.\nوأعجب أني لا أموت صبابة،\nوما كمد من عاشق بعجيب.\nوكم لام فيها من مؤد نصيحة،\nفقلت له: أقصر، فغير مصيب.\nأتأمر إنسانا بفرقة قلبه؟\nأتصلح أجسادا بغير قلوب؟\nوكل محب قد سلا، غير أنني\nغريب! ألا يا ويح كل غريب.",
+  "scene": {
+    "title": "أجساد بغير قلوب",
+    "description": "مصارع العشّاق: أجساد بغير قلوب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/028.svg",
+    "alt": "مصارع العشّاق: أجساد بغير قلوب.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

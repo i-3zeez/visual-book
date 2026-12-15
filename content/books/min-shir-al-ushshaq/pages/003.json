@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-ushshaq",
+  "number": 3,
+  "chapter": "قيس بن الملوّح: ذكرت عشيّة الصدفين ليلى",
+  "form": "verse",
+  "text": "ذكرت عشية الصدفين ليلى\nوكل الدهر ذكراها جديد\n\nإذا حال الغراب الجون دوني\nفمنقلبي إلى ليلى بعيد\n\nعلي ألية إن كنت أدري\nأينقص حب ليلى أم يزيد\n\nلها في طرفها لحظات حتف\nتميت بها وتحيي من تريد\n\nوإن غضبت رأيت الناس هلكى\nوإن رضيت فأرواح تعود\n\nفقلن لقد بكيت فقلت كلا\nوهل يبكي من الطرب الجليد\n\nولكن قد أصاب سواد عيني\nعويد ندى له طرف حديد\n\nفقلن فما لدمعهما سواء\nأكلتا مقلتيك أصاب عود؟",
+  "scene": {
+    "title": "ذكرت عشية الصدفين ليلى",
+    "description": "خيام في بادية نجد تحت القمر وجبل التوباد في الأفق.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-ushshaq/images/003.svg",
+    "alt": "ذكرت عشية الصدفين ليلى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

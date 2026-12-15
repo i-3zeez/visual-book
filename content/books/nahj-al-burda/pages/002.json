@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nahj-al-burda",
+  "number": 2,
+  "chapter": "في الغزل والشكوى (٢)",
+  "form": "verse",
+  "text": "القاتلات بأجفان بها سقم\nوللمنية أسباب من السقم\n\nالعاثرات بألباب الرجال وما\nأقلن من عثرات الدل في الرسم\n\nالمضرمات خدودا أسفرت وجلت\nعن فتنة تسلم الأكباد للضرم\n\nالحاملات لواء الحسن مختلفا\nأشكاله وهو فرد غير منقسم\n\nمن كل بيضاء أو سمراء زينتا\nللعين والحسن في الآرام كالعصم\n\nيرعن للبصر السامي ومن عجب\nإذا أشرن أسرن الليث بالعنم\n\nوضعت خدي وقسمت الفؤاد ربا\nيرتعن في كنس منه وفي أكم\n\nيا بنت ذي اللبد المحمي جانبه\nألقاك في الغاب أم ألقاك في الأطم\n\nما كنت أعلم حتى عن مسكنه\nأن المنى والمنايا مضرب الخيم\n\nمن أنبت الغصن من صمصامة ذكر\nوأخرج الريم من ضرغامة قرم\n\nبيني وبينك من سمر القنا حجب\nومثلها عفة عذرية العصم\n\nلم أغش مغناك إلا في غضون كرى\nمغناك أبعد للمشتاق من إرم",
+  "scene": {
+    "title": "القاتلات بأجفان بها سقم",
+    "description": "منارات القاهرة القديمة والصحراء عند الفجر، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nahj-al-burda/images/002.svg",
+    "alt": "القاتلات بأجفان بها سقم",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ]
+}

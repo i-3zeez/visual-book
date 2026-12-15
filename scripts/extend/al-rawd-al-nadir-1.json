@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "city",
+    "mood": "",
+    "description": "الروض النضر في ترجمة أدباء العصر: مقدمة المؤلف.",
+    "prompt": "Mosul old city on the Tigris, minarets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "بيت العمرية",
+    "kind": "city",
+    "mood": "",
+    "description": "الروض النضر في ترجمة أدباء العصر: بيت العمرية.",
+    "prompt": "Mosul old city on the Tigris, minarets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مراد العمري",
+    "kind": "city",
+    "mood": "",
+    "description": "الروض النضر في ترجمة أدباء العصر: مراد العمري.",
+    "prompt": "Mosul old city on the Tigris, minarets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "علي العمري أبو الفضائل",
+    "kind": "city",
+    "mood": "",
+    "description": "الروض النضر في ترجمة أدباء العصر: علي العمري أبو الفضائل.",
+    "prompt": "Mosul old city on the Tigris, minarets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "عبد الباقي بن مراد العمري",
+    "kind": "city",
+    "mood": "",
+    "description": "الروض النضر في ترجمة أدباء العصر: عبد الباقي بن مراد العمري.",
+    "prompt": "Mosul old city on the Tigris, minarets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: مقدّمة المؤلّف.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول في ذكر منشئه، وصفة أحواله وأفعاله",
+    "kind": "study",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: الفصل الأول في ذكر منشئه، وصفة أحواله وأفعاله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني فيما أورده من الآداب ومكارم الأخلاق",
+    "kind": "study",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: الفصل الثاني فيما أورده من الآداب ومكارم الأخلاق.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث فيما أورده من الحكم والمواعظ مختصرا على جهة",
+    "kind": "study",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: الفصل الثالث فيما أورده من الحكم والمواعظ مختصرا على جهة.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الرابع في ذم الدنيا ونهيه عن التعلق بها",
+    "kind": "study",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: الفصل الرابع في ذم الدنيا ونهيه عن التعلق بها.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ما روي عنه -رضي الله عنه- في قصر الأمل",
+    "kind": "palace",
+    "mood": "",
+    "description": "آداب الحسن البصري وزهده ومواعظه: ما روي عنه -رضي الله عنه- في قصر الأمل.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

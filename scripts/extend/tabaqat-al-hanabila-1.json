@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: المقدمة.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الطبقة الأولى",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: الطبقة الأولى.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أحمد بن جعفر بن يعقوب بن عبد الله أبو العباس الفارسي الأصطخري",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: أحمد بن جعفر بن يعقوب بن عبد الله أبو العباس الفارسي الأصطخري.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أحمد بن الحسن بن عبد الجبار بن راشد أبو عبد الله الصوفي",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: أحمد بن الحسن بن عبد الجبار بن راشد أبو عبد الله الصوفي.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أحمد بن الحسن أبو الحسن الترمذي",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: أحمد بن الحسن أبو الحسن الترمذي.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أحمد بن حميد أبو طالب المشكاني",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: أحمد بن حميد أبو طالب المشكاني.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "أحمد بن داود أبو سعيد الحداد الواسطي",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الحنابلة: أحمد بن داود أبو سعيد الحداد الواسطي.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

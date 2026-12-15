@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "plutarch-alexander-1",
+  "title": "سيرة الإسكندر",
+  "subtitle": "الجزء الأول: من المولد إلى مقتل فيليب",
+  "author": "بلوتارخ",
+  "authorDates": "نحو 46–120م",
+  "year": 110,
+  "category": "سيرة",
+  "section": "biography",
+  "language": "ar",
+  "era": "اليونان في العصر الروماني",
+  "description": "الإسكندر المقدوني كما رآه بلوتارخ: فتى يسأل رسل الفرس عن طول الطرق، ويروّض الفرس الجامح بوكيفالوس، ويتعلّم على أرسطو، ثم يشهد خيرونيا ويخاصم أباه حتى مقتله. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "كتب بلوتارخ «السِّيَر المتوازية» في أوائل القرن الثاني الميلادي، يقرن فيها كل عظيم من اليونان بعظيم من الرومان، فقرن الإسكندر بقيصر. وهو يقول في أوّلها إنه يكتب سِيَراً لا تواريخ، يطلب فيها علامات النفس قبل المعارك.",
+    "يضمّ هذا الجزء الفصول العشرة الأولى: مقدّمة بلوتارخ، ونسب الإسكندر ومولده، وصفته وطبعه، وخبره مع رسل الفرس، وترويضه بوكيفالوس، وتعلّمه على أرسطو، ووصايته على مقدونيا ومعركة خيرونيا، وخلافه مع أبيه، ومقتل فيليب."
+  ],
+  "cover": {
+    "src": "/books/plutarch-alexander-1/cover.svg",
+    "alt": "غلاف سيرة الإسكندر",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a4a2a",
+  "tags": [
+    "سيرة",
+    "الإسكندر المقدوني",
+    "مقدونيا",
+    "أرسطو",
+    "بلوتارخ",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "ambition",
+    "pride",
+    "wonder"
+  ],
+  "source": {
+    "name": "Ἀλέξανδρος — Plutarch، «السِّيَر المتوازية»، نص طبعة Perrin (لوب 1919) كما في مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit، tlg0007.tlg047.perseus-grc2)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/tlg0007.tlg047.perseus-grc2.xml",
+    "retrieved": "2026-12-15",
+    "license": "الأصل اليوناني ملك عام؛ نص Perseus برخصة CC BY-SA وأُخذ للترجمة عنه وحده.",
+    "fidelityNote": "ترجمة مَرقوم عن اليونانية للفصول 1–10 على ترتيب الأصل، والعناوين الفرعية من وضع المنصّة. حذفنا ما يخالف منهج المنصّة في العقيدة: خبر الحيّة إلى جانب أوليمبياس وما زعموه من أن أباه الحقيقي إلهٌ تشكّل حيّة، ووصف طقوس ديونيسوس وأورفيوس، ونبوءة أبولون بتقديم القرابين لآمون، وسرّ مولده الذي أفضت به أمّه إليه، ونكتة هيجيسياس عن انشغال أرطميس بولادته. وخفّفنا ذكر الخمر في الفصلين 4 و9 (ميله إلى الشراب، وسُكر أتالوس وفيليب في الوليمة)، وذكر غراميات فيليب، وطبيعة الإهانة التي لقيها بوسانياس.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026. النص المترجم في content/books/plutarch-alexander-1/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات كلاسيكية للعالم القديم: قصور وسهول وخيل وبحر وأطلال، بألوان دافئة هادئة.",
+    "promptPrefix": "Classical landscape painting, ancient Greek and Roman ruins, columns, horses, sea, calm muted colours, no text",
+    "negativePrompt": "nudity, idols, temples rites, cartoon, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "rights": {
+    "authorDeathYear": 120,
+    "authorDeathNote": "نحو 120م، خيرونيا",
+    "firstPublicationYear": 110,
+    "firstPublicationNote": "كتب «السِّيَر المتوازية» في أوائل القرن الثاني الميلادي",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص اليوناني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون في كل الدول، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Ἀλέξανδρος — النص اليوناني (Perseus)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg047/tlg0007.tlg047.perseus-grc2.xml",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (بلوتارخ ت نحو 120م)، والترجمة من عمل المنصة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

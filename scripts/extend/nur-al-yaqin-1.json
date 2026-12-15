@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بسم الله الرحمن الرحيم",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: بسم الله الرحمن الرحيم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "النسب الشريف",
+    "kind": "garden",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: النسب الشريف.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حادثة شق الصدر",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: حادثة شق الصدر.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "حرب الفجار",
+    "kind": "field",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: حرب الفجار.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بناء البيت",
+    "kind": "city",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: بناء البيت.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "معيشته عليه الصلاة والسلام قبل البعثة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: معيشته عليه الصلاة والسلام قبل البعثة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "سيرته في قومه قبل البعثة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: سيرته في قومه قبل البعثة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ما أكرمه الله به قبل النبوة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: ما أكرمه الله به قبل النبوة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "تبشير التوراة به",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: تبشير التوراة به.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "حركة الأفكار قبل البعثة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: حركة الأفكار قبل البعثة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "بدء الوحي",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: بدء الوحي.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "الدعوة سرا",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: الدعوة سرا.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الجهر بالتبليغ",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: الجهر بالتبليغ.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الإيذاء",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: الإيذاء.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "إسلام حمزة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نور اليقين في سيرة سيّد المرسلين: إسلام حمزة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

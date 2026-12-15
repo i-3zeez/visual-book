@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: مقدّمة المؤلّف.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذکر خروجه للعربان",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر خروجه للعربان.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر ما فعله السلطان مع الملك المعز، وما فعله الملك المعز في حقه",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر ما فعله السلطان مع الملك المعز، وما فعله الملك المعز في حقه.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذکر وصول السلطان إلى الشام",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر وصول السلطان إلى الشام.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذکر خروج السلطان إلى الكرك، وانفصاله عن الشام، وقصد الديار المصرية مرتين ورجوعه",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر خروج السلطان إلى الكرك، وانفصاله عن الشام، وقصد الديار المصرية مرتين ورجوعه.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر الخروج لغزاة التتار - خذلهم الله!",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر الخروج لغزاة التتار - خذلهم الله!.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر ما اعتمده السلطان عند ملکه الديار المصرية",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر ما اعتمده السلطان عند ملکه الديار المصرية.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ذكر انصافه",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر انصافه.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ذکر فصل يدل على كافا هذه الدولة ومبارها",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر فصل يدل على كافا هذه الدولة ومبارها.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "عمارة الحرم الشريف النبوي",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: عمارة الحرم الشريف النبوي.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذکر عناية الله به في ظفره بكل من ينوي له سوءة",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر عناية الله به في ظفره بكل من ينوي له سوءة.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر أحوال حلب في الأيام الظاهرية",
+    "kind": "field",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر أحوال حلب في الأيام الظاهرية.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ذکر حضور مولانا الخليفة إلى الديار المصرية، وأخذ البيعة له، وما جرى له في العشر الآخر من جمادى الآخرة سنة تسع وخمسين وستمائة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذکر حضور مولانا الخليفة إلى الديار المصرية، وأخذ البيعة له، وما جرى له في العشر الآخر من جمادى الآخرة سنة تسع وخمسين وستمائة.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ذكر ما اعتمده السلطان في حركته إلى الشام سنة تسع وخمسين وستمائة، وصلح الفرنج",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: ذكر ما اعتمده السلطان في حركته إلى الشام سنة تسع وخمسين وستمائة، وصلح الفرنج.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "الملك الصالح صاحب الموصل",
+    "kind": "palace",
+    "mood": "",
+    "description": "الروض الزاهر في سيرة الملك الظاهر: الملك الصالح صاحب الموصل.",
+    "prompt": "Mamluk cavalry and Cairo citadel, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

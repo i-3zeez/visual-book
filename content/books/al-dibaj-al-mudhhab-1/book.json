@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-dibaj-al-mudhhab-1",
+  "title": "الديباج المذهب في معرفة أعيان علماء المذهب",
+  "subtitle": "الجزء الأول: ترجيح مذهب مالك وسيرته",
+  "author": "ابن فرحون",
+  "authorDates": "ت 799هـ / 1397م",
+  "language": "ar",
+  "era": "المدينة المنورة، القرن الثامن الهجري",
+  "year": 1380,
+  "category": "طبقات الفقهاء",
+  "section": "biography",
+  "description": "تراجم علماء المالكية مرتّبة على الحروف، اختصر فيها ابن فرحون «ترتيب المدارك» وزاد عليه من جاء بعده.",
+  "longDescription": [
+    "برهان الدين إبراهيم بن علي ابن فرحون، قاضي المالكية بالمدينة المنوّرة، صاحب «تبصرة الحكّام».",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وبابه في ترجيح مذهب الإمام مالك، ثم سيرة الإمام: نسبه وآله ولباسه، وطلبه العلم وتوقيره الحديث، وشهادة العلماء له، وتأليفه الموطّأ، وأخباره مع الملوك ومحنته، ووفاته."
+  ],
+  "cover": {
+    "src": "/books/al-dibaj-al-mudhhab-1/cover.svg",
+    "alt": "غلاف الديباج المذهب في معرفة أعيان علماء المذهب",
+    "overlayTitle": true
+  },
+  "accentColor": "#352a5f",
+  "tags": [
+    "المالكية",
+    "ابن فرحون"
+  ],
+  "moods": [
+    "wisdom"
+  ],
+  "source": {
+    "name": "«الديباج المذهب في معرفة أعيان علماء المذهب» لـابن فرحون، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0800AH/blob/master/data/0799IbnFarhun/0799IbnFarhun.DibajMudhahhab/0799IbnFarhun.DibajMudhahhab.Shamela0006730-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1397م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وتركنا فهرس أسماء المترجَمين الذي تصدّر الطبعة."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1397,
+    "authorDeathNote": "10 ذو الحجة 799هـ / 1397م، المدينة المنورة",
+    "firstPublicationYear": 1380,
+    "firstPublicationNote": "ألّفه في المدينة في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1397م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0800AH/blob/master/data/0799IbnFarhun/0799IbnFarhun.DibajMudhahhab/0799IbnFarhun.DibajMudhahhab.Shamela0006730-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "adab-al-shafii-wa-manaqibuh",
+  "title": "آداب الشافعي ومناقبه",
+  "author": "ابن أبي حاتم الرازي",
+  "authorDates": "240–327هـ / 854–938م",
+  "language": "ar",
+  "era": "الري، القرن الرابع الهجري",
+  "year": 920,
+  "category": "سيرة إمام",
+  "section": "biography",
+  "description": "أقدم ما وصل إلينا في سيرة الإمام الشافعي: مولده وطلبه العلم، وفقهه وتواضعه وورعه وسخاؤه وفراسته، ومناظراته، بأسانيد تلاميذه الذين رأوه.",
+  "longDescription": [
+    "عبد الرحمن بن أبي حاتم الرازي، الحافظ ابن الحافظ، روى عن الربيع بن سليمان والمزني وغيرهما من أصحاب الشافعي، فجاء كتابه شهادة قريبة العهد بالإمام.",
+    "الكتاب كاملاً: ولادة الشافعي وبدء طلبه، وعلمه وفقهه، وتواضعه وورعه وسخاؤه، وفراسته ومعرفته باللغة، ومناظراته، ومذهبه في أهل الكلام والخلافة والإيمان والقرآن."
+  ],
+  "cover": {
+    "src": "/books/adab-al-shafii-wa-manaqibuh/cover.svg",
+    "alt": "غلاف آداب الشافعي ومناقبه",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a565f",
+  "tags": [
+    "الإمام الشافعي",
+    "الفقه",
+    "ابن أبي حاتم"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition"
+  ],
+  "source": {
+    "name": "«آداب الشافعي ومناقبه» لـابن أبي حاتم الرازي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0350AH/blob/master/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.AdabShafici/0327IbnAbiHatimRazi.AdabShafici.Shamela0001485-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 938م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كاملاً."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 938,
+    "authorDeathNote": "محرّم 327هـ / 938م، الري",
+    "firstPublicationYear": 920,
+    "firstPublicationNote": "ألّفه في الري في أوائل القرن الرابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 938م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0350AH/blob/master/data/0327IbnAbiHatimRazi/0327IbnAbiHatimRazi.AdabShafici/0327IbnAbiHatimRazi.AdabShafici.Shamela0001485-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

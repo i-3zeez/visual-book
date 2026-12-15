@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "palace",
+    "mood": "",
+    "description": "طبقات الشعراء: مقدّمة المؤلّف.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أخبار سديف",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار سديف.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أخبار مروان بن أبي حفصة",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار مروان بن أبي حفصة.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أخبار أبي نخلية",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار أبي نخلية.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أخبار الحمادين",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار الحمادين.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أخبار أبي الشيص",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار أبي الشيص.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "أخبار صالح بن عبد القدوس",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار صالح بن عبد القدوس.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "أخبار الخليل بن أحمد",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار الخليل بن أحمد.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أخبار سلم الخاسر",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار سلم الخاسر.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "أخبار ابن ميادة",
+    "kind": "desert",
+    "mood": "",
+    "description": "طبقات الشعراء: أخبار ابن ميادة.",
+    "prompt": "Abbasid Baghdad palace and poets gathering, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "inbah-al-ruwat-1",
+  "title": "إنباه الرواة على أنباه النحاة",
+  "subtitle": "الجزء الأول: أوّل من وضع النحو وأوائل حرف الألف",
+  "author": "جمال الدين القفطي",
+  "authorDates": "568–646هـ / 1172–1248م",
+  "language": "ar",
+  "era": "حلب، القرن السابع الهجري",
+  "year": 1235,
+  "category": "تراجم النحاة",
+  "section": "biography",
+  "description": "تراجم النحاة واللغويين مرتّبة على الحروف، بدأها القفطي بخبر وضع النحو وأخبار علي بن أبي طالب وأبي الأسود الدؤلي.",
+  "longDescription": [
+    "علي بن يوسف القفطي، وزير حلب ومحبّ الكتب، جمع خزانة عظيمة، وألّف منها هذا الكتاب و«أخبار العلماء بأخبار الحكماء».",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وذكر أوّل من وضع النحو، وأخبار أبي الأسود الدؤلي، ثم أوائل التراجم في حرف الألف."
+  ],
+  "cover": {
+    "src": "/books/inbah-al-ruwat-1/cover.svg",
+    "alt": "غلاف إنباه الرواة على أنباه النحاة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f2a5f",
+  "tags": [
+    "النحو",
+    "القفطي",
+    "تراجم"
+  ],
+  "moods": [
+    "wisdom",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«إنباه الرواة على أنباه النحاة» لـجمال الدين القفطي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0650AH/blob/master/data/0646IbnQifti/0646IbnQifti.InbahRuwat/0646IbnQifti.InbahRuwat.Shamela0010525-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1248م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وتركنا ترجمة أبي العلاء المعرّي لما فيها من أشعار تطعن في الدين. وحذفنا 1 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 17,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1248,
+    "authorDeathNote": "رمضان 646هـ / 1248م، حلب",
+    "firstPublicationYear": 1235,
+    "firstPublicationNote": "ألّفه في حلب في القرن السابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1248م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0650AH/blob/master/data/0646IbnQifti/0646IbnQifti.InbahRuwat/0646IbnQifti.InbahRuwat.Shamela0010525-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

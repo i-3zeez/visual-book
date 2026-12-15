@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "usd-al-ghaba-1",
+  "title": "أسد الغابة في معرفة الصحابة",
+  "subtitle": "الجزء الأول: أوائل حرف الهمزة",
+  "author": "عز الدين ابن الأثير",
+  "authorDates": "555–630هـ / 1160–1233م",
+  "language": "ar",
+  "era": "الموصل، القرن السابع الهجري",
+  "year": 1225,
+  "category": "تراجم الصحابة",
+  "section": "biography",
+  "description": "معجم الصحابة الأشهر: نحو سبعة آلاف وخمسمئة ترجمة مرتّبة على الحروف، جمع فيه ابن الأثير كتب من سبقه وزاد عليها ونقدها.",
+  "longDescription": [
+    "عز الدين علي بن محمد ابن الأثير الجزري، مؤرّخ «الكامل في التاريخ»، جمع في «أسد الغابة» تراجم الصحابة من أربعة كتب كبيرة، وأسند أخبارهم.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وأوائل حرف الهمزة: أبان بن سعيد، وإبراهيم ابن النبي ﷺ، وأبرهة، وأُبيّ بن كعب، والأحوص بن مسعود، وأربد بن مخشي، وغيرهم."
+  ],
+  "cover": {
+    "src": "/books/usd-al-ghaba-1/cover.svg",
+    "alt": "غلاف أسد الغابة في معرفة الصحابة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a5c",
+  "tags": [
+    "الصحابة",
+    "ابن الأثير",
+    "تراجم"
+  ],
+  "moods": [
+    "loyalty",
+    "pride"
+  ],
+  "source": {
+    "name": "«أسد الغابة في معرفة الصحابة» لـعز الدين ابن الأثير، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0650AH/blob/master/data/0630IbnAthirCizzDin/0630IbnAthirCizzDin.UsdGhaba/0630IbnAthirCizzDin.UsdGhaba.Shamela0001110-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1233م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1233,
+    "authorDeathNote": "شعبان 630هـ / 1233م، الموصل",
+    "firstPublicationYear": 1225,
+    "firstPublicationNote": "ألّفه في الموصل في أوائل القرن السابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1233م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0650AH/blob/master/data/0630IbnAthirCizzDin/0630IbnAthirCizzDin.UsdGhaba/0630IbnAthirCizzDin.UsdGhaba.Shamela0001110-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

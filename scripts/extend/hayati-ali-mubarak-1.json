@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "حياتي",
+    "kind": "city",
+    "mood": "",
+    "description": "حياتي: حياتي.",
+    "prompt": "nineteenth century Cairo and Nile village, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

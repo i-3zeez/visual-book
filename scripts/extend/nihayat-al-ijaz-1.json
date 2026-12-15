@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "آباؤه",
+    "kind": "desert",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: آباؤه.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "طهارة نسبه صلى الله عليه وسلم",
+    "kind": "garden",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: طهارة نسبه صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مولده",
+    "kind": "garden",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: مولده.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أسماؤه صلى الله عليه وسلم",
+    "kind": "desert",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: أسماؤه صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "طهارة مولده وشرفه",
+    "kind": "garden",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: طهارة مولده وشرفه.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "زواج أبيه بأمه",
+    "kind": "desert",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: زواج أبيه بأمه.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "تعبده صلى الله عليه وسلم قبل البعثة",
+    "kind": "desert",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: تعبده صلى الله عليه وسلم قبل البعثة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "رضاعه",
+    "kind": "desert",
+    "mood": "",
+    "description": "نهاية الإيجاز في سيرة ساكن الحجاز: رضاعه.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

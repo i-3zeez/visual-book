@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ذكر سرد النسب الزكي من محمد صلى الله عليه وآله وسلم، إلى آدم عليه السلام",
+    "kind": "garden",
+    "mood": "",
+    "description": "السيرة النبوية: ذكر سرد النسب الزكي من محمد صلى الله عليه وآله وسلم، إلى آدم عليه السلام.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أولاد عدنان",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: أولاد عدنان.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أمر عمرو بن عامر في خروجه من اليمن وقصة سد مأرب",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: أمر عمرو بن عامر في خروجه من اليمن وقصة سد مأرب.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "هجرة ربيعة بن نصر إلى العراق",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: هجرة ربيعة بن نصر إلى العراق.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "انصراف تبان عن إهلاك المدينة، وشعر خالد في ذلك",
+    "kind": "city",
+    "mood": "",
+    "description": "السيرة النبوية: انصراف تبان عن إهلاك المدينة، وشعر خالد في ذلك.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "اعتناق تبان النصرانية، وكسوته البيت وتعظيمه وشعر سبيعة في ذلك",
+    "kind": "city",
+    "mood": "",
+    "description": "السيرة النبوية: اعتناق تبان النصرانية، وكسوته البيت وتعظيمه وشعر سبيعة في ذلك.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "سبب قتله",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: سبب قتله.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "فيميون وصالح ونشر النصرانية بنجران",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: فيميون وصالح ونشر النصرانية بنجران.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ابن الثامر ودعوته إلى النصرانية بنجران",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: ابن الثامر ودعوته إلى النصرانية بنجران.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "نسب زبيد",
+    "kind": "garden",
+    "mood": "",
+    "description": "السيرة النبوية: نسب زبيد.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "إحداث الكناني في القليس، وحملة أبرهة على الكعبة",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: إحداث الكناني في القليس، وحملة أبرهة على الكعبة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "عبد المطلب وحناطة وخويلد بين يدي أبرهة",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: عبد المطلب وحناطة وخويلد بين يدي أبرهة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "دخول أبرهة مكة، وما وقع له ولفيله، وشعر نفيل في ذلك",
+    "kind": "city",
+    "mood": "",
+    "description": "السيرة النبوية: دخول أبرهة مكة، وما وقع له ولفيله، وشعر نفيل في ذلك.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ما ذكر في القرآن عن قصة الفيل، وشرح ابن هشام لمفرداته",
+    "kind": "desert",
+    "mood": "",
+    "description": "السيرة النبوية: ما ذكر في القرآن عن قصة الفيل، وشرح ابن هشام لمفرداته.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "شعر طالب في وقعة الفيل",
+    "kind": "field",
+    "mood": "",
+    "description": "السيرة النبوية: شعر طالب في وقعة الفيل.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

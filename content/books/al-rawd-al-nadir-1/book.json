@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-rawd-al-nadir-1",
+  "title": "الروض النضر في ترجمة أدباء العصر",
+  "subtitle": "الجزء الأول: بيت العمري",
+  "author": "عصام الدين العمري",
+  "authorDates": "ت 1184هـ / 1770م",
+  "language": "ar",
+  "era": "الموصل، القرن الثاني عشر الهجري",
+  "year": 1760,
+  "category": "تراجم الأدباء",
+  "section": "biography",
+  "description": "تراجم أدباء العراق والموصل في القرن الثاني عشر الهجري مع مختارات من رسائلهم وأشعارهم، يبدأها المؤلّف ببيت العمري أسرته.",
+  "longDescription": [
+    "عثمان بن علي العمري الموصلي، أديب وشاعر، جمع أخبار أدباء عصره بعبارة مسجوعة على طريقة الكتّاب.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف وتراجم آل العمري: مراد العمري، وعلي العمري، وعبد الباقي بن مراد. وتركنا ما فيه من الخمريات والغزل."
+  ],
+  "cover": {
+    "src": "/books/al-rawd-al-nadir-1/cover.svg",
+    "alt": "غلاف الروض النضر في ترجمة أدباء العصر",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f342a",
+  "tags": [
+    "الأدب",
+    "الموصل",
+    "تراجم"
+  ],
+  "moods": [
+    "nostalgia",
+    "pride"
+  ],
+  "source": {
+    "name": "«الروض النضر في ترجمة أدباء العصر» لـعصام الدين العمري، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1200AH/blob/master/data/1184CisamDinCumari/1184CisamDinCumari.RawdNadir/1184CisamDinCumari.RawdNadir.Sham19Y0013226-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1770م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 16 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 22,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1770,
+    "authorDeathNote": "1184هـ / 1770م، الموصل",
+    "firstPublicationYear": 1760,
+    "firstPublicationNote": "ألّفه في الموصل في القرن الثاني عشر الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1770م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1200AH/blob/master/data/1184CisamDinCumari/1184CisamDinCumari.RawdNadir/1184CisamDinCumari.RawdNadir.Sham19Y0013226-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

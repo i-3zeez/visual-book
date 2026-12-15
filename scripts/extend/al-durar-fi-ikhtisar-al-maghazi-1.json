@@ -1,0 +1,215 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: خطبة الكتاب.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب من خبر مبعثه صلى الله عليه وسلم",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: باب من خبر مبعثه صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "دعوة الرسول قومه وغيرهم إلى الإسلام",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: دعوة الرسول قومه وغيرهم إلى الإسلام.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أول الناس إيمانا بالله ورسوله",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: أول الناس إيمانا بالله ورسوله.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "تتمة السابقين إلى الإيمان برسول الله صلى الله عليه وسلم",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: تتمة السابقين إلى الإيمان برسول الله صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر بعض ما لقي الرسول وأصحابه من أذى قومه وصبرهم على ذلك",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: ذكر بعض ما لقي الرسول وأصحابه من أذى قومه وصبرهم على ذلك.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "المجاهرون بالظلم لرسول الله صلى الله عليه وسلم ولكل من آمن به",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: المجاهرون بالظلم لرسول الله صلى الله عليه وسلم ولكل من آمن به.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب ذكر الهجرة إلى أرض الحبشة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: باب ذكر الهجرة إلى أرض الحبشة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "باب ذكر دخول بني هاشم بن عبد مناف وبني المطلب بن عبد مناف في الشعب ١ وما لقوا من سائر قريش في ذلك",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: باب ذكر دخول بني هاشم بن عبد مناف وبني المطلب بن عبد مناف في الشعب ١ وما لقوا من سائر قريش في ذلك.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ذكر من انصرف من أرض الحبشة إلى مكة",
+    "kind": "city",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: ذكر من انصرف من أرض الحبشة إلى مكة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر إسلام الجن",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: ذكر إسلام الجن.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر خروج الرسول إلى الطائف وعودته إلى مكة",
+    "kind": "city",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: ذكر خروج الرسول إلى الطائف وعودته إلى مكة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "العقبة الأولى",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: العقبة الأولى.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "العقبة الثانية",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: العقبة الثانية.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "العقبة الثالثة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: العقبة الثالثة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "وهذه تسمية من شهد العقبة من الأنصار ١ مع ٢ الاثني عشر النقباء",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: وهذه تسمية من شهد العقبة من الأنصار ١ مع ٢ الاثني عشر النقباء.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "باب ذكر الهجرة ١ إلى المدينة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الدرر في اختصار المغازي والسير: باب ذكر الهجرة ١ إلى المدينة.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

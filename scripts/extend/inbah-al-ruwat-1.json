@@ -1,0 +1,119 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "study",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: مقدمة المؤلف.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر أول من وضع النحو وما قاله الرواة فى ذلك",
+    "kind": "study",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: ذكر أول من وضع النحو وما قاله الرواة فى ذلك.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر أخبار أمير المؤمنين على كرم الله وجهه",
+    "kind": "desert",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: ذكر أخبار أمير المؤمنين على كرم الله وجهه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أخبار أبى الأسود الدؤلى رحمه الله",
+    "kind": "desert",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أخبار أبى الأسود الدؤلى رحمه الله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أخبار منثورة من أخبار أبى الأسود",
+    "kind": "desert",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أخبار منثورة من أخبار أبى الأسود.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أحمد بن إبراهيم السيارى",
+    "kind": "study",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أحمد بن إبراهيم السيارى.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "أحمد بن أبى الأسود النحوى القيروانى الإفريقى",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أحمد بن أبى الأسود النحوى القيروانى الإفريقى.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "أحمد بن عبد العزيز بن فرج بن أبى الحباب أبو عمر القرطبى النحوى",
+    "kind": "study",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أحمد بن عبد العزيز بن فرج بن أبى الحباب أبو عمر القرطبى النحوى.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أحمد بن سليمان المعبدى",
+    "kind": "study",
+    "mood": "",
+    "description": "إنباه الرواة على أنباه النحاة: أحمد بن سليمان المعبدى.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-rawd-al-zahir-1",
+  "title": "الروض الزاهر في سيرة الملك الظاهر",
+  "subtitle": "الجزء الأول: من المنصورة إلى السلطنة",
+  "author": "محيي الدين ابن عبد الظاهر",
+  "authorDates": "620–692هـ / 1223–1293م",
+  "language": "ar",
+  "era": "مصر المملوكية، القرن السابع الهجري",
+  "year": 1270,
+  "category": "سيرة سلطان",
+  "section": "biography",
+  "description": "سيرة السلطان الظاهر بيبرس بقلم كاتب سرّه ابن عبد الظاهر: من وقعة المنصورة وخروجه إلى الشام، إلى عين جالوت وتولّيه السلطنة.",
+  "longDescription": [
+    "محيي الدين عبد الله ابن عبد الظاهر، رئيس ديوان الإنشاء في عهد بيبرس، كتب سيرته في حياته فجاءت شهادة من قلب البلاط.",
+    "يضمّ هذا الجزء أوّل ما وصل من الكتاب (وأوّله مفقود): خروجه بعد المنصورة، ووصوله إلى الشام والكرك، والخروج لقتال التتار، ووفاة الملك المظفر، وتفويض السلطنة إليه."
+  ],
+  "cover": {
+    "src": "/books/al-rawd-al-zahir-1/cover.svg",
+    "alt": "غلاف الروض الزاهر في سيرة الملك الظاهر",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f3d2a",
+  "tags": [
+    "الظاهر بيبرس",
+    "المماليك",
+    "عين جالوت"
+  ],
+  "moods": [
+    "pride",
+    "ambition",
+    "revolt"
+  ],
+  "source": {
+    "name": "«الروض الزاهر في سيرة الملك الظاهر» لـمحيي الدين ابن عبد الظاهر، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0700AH/blob/master/data/0692IbnCabdZahir/0692IbnCabdZahir.RawdZahir/0692IbnCabdZahir.RawdZahir.GVDB20200120-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1293م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1293,
+    "authorDeathNote": "4 رجب 692هـ / 1293م، القاهرة",
+    "firstPublicationYear": 1270,
+    "firstPublicationNote": "كتبه في حياة السلطان بيبرس",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1293م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0700AH/blob/master/data/0692IbnCabdZahir/0692IbnCabdZahir.RawdZahir/0692IbnCabdZahir.RawdZahir.GVDB20200120-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

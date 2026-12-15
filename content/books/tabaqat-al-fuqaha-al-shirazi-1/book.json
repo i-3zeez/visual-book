@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "tabaqat-al-fuqaha-al-shirazi-1",
+  "title": "طبقات الفقهاء",
+  "subtitle": "الجزء الأول: فقهاء الصحابة والتابعين",
+  "author": "أبو إسحاق الشيرازي",
+  "authorDates": "393–476هـ / 1003–1083م",
+  "language": "ar",
+  "era": "بغداد، القرن الخامس الهجري",
+  "year": 1060,
+  "category": "طبقات الفقهاء",
+  "section": "biography",
+  "description": "تراجم الفقهاء من الصحابة إلى أصحاب المذاهب الأربعة وتلاميذهم، كتبها أبو إسحاق الشيرازي شيخ المدرسة النظامية ببغداد.",
+  "longDescription": [
+    "أبو إسحاق إبراهيم بن علي الشيرازي، صاحب «المهذّب» و«التنبيه»، أول من درّس في نظامية بغداد، رتّب الفقهاء على الأمصار والطبقات.",
+    "يضمّ هذا الجزء مقدّمته، وفقهاء الصحابة رضي الله عنهم، وفقهاء التابعين في المدينة ومكة واليمن والشام ومصر والكوفة والبصرة."
+  ],
+  "cover": {
+    "src": "/books/tabaqat-al-fuqaha-al-shirazi-1/cover.svg",
+    "alt": "غلاف طبقات الفقهاء",
+    "overlayTitle": true
+  },
+  "accentColor": "#442a5f",
+  "tags": [
+    "الفقه",
+    "الصحابة",
+    "التابعون",
+    "الشيرازي"
+  ],
+  "moods": [
+    "wisdom",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«طبقات الفقهاء» لـأبو إسحاق الشيرازي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0500AH/blob/master/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabaqatFuqaha/0476AbuIshaqShirazi.TabaqatFuqaha.Shamela0001031-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1083م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1083,
+    "authorDeathNote": "21 جمادى الآخرة 476هـ / 1083م، بغداد",
+    "firstPublicationYear": 1060,
+    "firstPublicationNote": "ألّفه في بغداد في القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1083م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0500AH/blob/master/data/0476AbuIshaqShirazi/0476AbuIshaqShirazi.TabaqatFuqaha/0476AbuIshaqShirazi.TabaqatFuqaha.Shamela0001031-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

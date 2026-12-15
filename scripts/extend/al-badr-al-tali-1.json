@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "بسم الله الرحمن الرحيم",
+    "kind": "city",
+    "mood": "",
+    "description": "البدر الطالع بمحاسن من بعد القرن السابع: بسم الله الرحمن الرحيم.",
+    "prompt": "Old Sanaa city tower houses and mountains, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر من اسمه أحمد",
+    "kind": "city",
+    "mood": "",
+    "description": "البدر الطالع بمحاسن من بعد القرن السابع: ذكر من اسمه أحمد.",
+    "prompt": "Old Sanaa city tower houses and mountains, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر من اسمه أحمد",
+    "kind": "city",
+    "mood": "",
+    "description": "البدر الطالع بمحاسن من بعد القرن السابع: ذكر من اسمه أحمد.",
+    "prompt": "Old Sanaa city tower houses and mountains, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

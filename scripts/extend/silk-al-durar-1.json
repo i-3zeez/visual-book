@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: مقدمة.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إبراهيم الخلوتي",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم الخلوتي.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إبراهيم بن صاري حيدر",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم بن صاري حيدر.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "إبراهيم بن طوقان",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم بن طوقان.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "إبراهيم الأطلسي",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم الأطلسي.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "إبراهي الدكدكجي",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهي الدكدكجي.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "إبراهيم النحشي",
+    "kind": "city",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم النحشي.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "إبراهيم بن سفر",
+    "kind": "desert",
+    "mood": "",
+    "description": "سلك الدرر في أعيان القرن الثاني عشر: إبراهيم بن سفر.",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

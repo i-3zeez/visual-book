@@ -1,0 +1,119 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المقدمة",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: المقدمة.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب ما ورد من الآثار في فضل المدينة ودعاء النبي صلى الله عليه وسلم (لها)",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: باب ما ورد من الآثار في فضل المدينة ودعاء النبي صلى الله عليه وسلم (لها).",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "باب فضل علم أهل المدينة وترجيحه على علم غيرهم واقتداء السلف بهم",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: باب فضل علم أهل المدينة وترجيحه على علم غيرهم واقتداء السلف بهم.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "رسالة مالك إلى الليث بن سعد في هذا",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: رسالة مالك إلى الليث بن سعد في هذا.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "باب ما جاء عن السلف والعلماء في الرجوع إلى عمل أهل المدينة وكونه حجة عندهم وإن خالف الأكثر",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: باب ما جاء عن السلف والعلماء في الرجوع إلى عمل أهل المدينة وكونه حجة عندهم وإن خالف الأكثر.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أولها",
+    "kind": "city",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: أولها.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "النوع الثاني: إجماعهم على عمل من طريق الاجتهاد والاستدلال",
+    "kind": "desert",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: النوع الثاني: إجماعهم على عمل من طريق الاجتهاد والاستدلال.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب ترجيح مذهب مالك والحجة في وجوب تقليده وتقديمه على غيره من الأئمة",
+    "kind": "desert",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: باب ترجيح مذهب مالك والحجة في وجوب تقليده وتقديمه على غيره من الأئمة.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الفصل الأول في ترجيحه من طريق النقل",
+    "kind": "desert",
+    "mood": "",
+    "description": "ترتيب المدارك وتقريب المسالك: الفصل الأول في ترجيحه من طريق النقل.",
+    "prompt": "Medina old city with palm groves, mosque domes, warm orientalist painting, no people",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

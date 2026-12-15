@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "عونك اللهم وعفوك",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: عونك اللهم وعفوك.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: المقدمة.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أقدم التواريخ التي بأيدي الناس",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: أقدم التواريخ التي بأيدي الناس.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: الفصل الثاني.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الثالث - في كيفية كتابة التاريخ",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: الفصل الثالث - في كيفية كتابة التاريخ.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل الرابع - النسب مما يضطر إليه المورخ",
+    "kind": "garden",
+    "mood": "",
+    "description": "الوافي بالوفيات: الفصل الرابع - النسب مما يضطر إليه المورخ.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفصل الخامس - في بيان العلم والكنية واللقب",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: الفصل الخامس - في بيان العلم والكنية واللقب.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الفصل السادس - في الهجاء",
+    "kind": "study",
+    "mood": "",
+    "description": "الوافي بالوفيات: الفصل السادس - في الهجاء.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

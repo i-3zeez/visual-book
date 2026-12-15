@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-kawakib-al-saira-1",
+  "number": 1,
+  "chapter": "الطبقة الأولى",
+  "text": "في ذكر من وقعت وفاته من المتعينين من افتتاح سنة إحدى وتسعمائة إلى ختام سنة ثلاث وثلاثين:",
+  "scene": {
+    "title": "الطبقة الأولى",
+    "description": "الكواكب السائرة بأعيان المئة العاشرة: الطبقة الأولى.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-kawakib-al-saira-1/images/001.svg",
+    "alt": "الكواكب السائرة بأعيان المئة العاشرة: الطبقة الأولى.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic city with minarets and markets, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

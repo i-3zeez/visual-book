@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة الطبعة الأولى",
+    "kind": "study",
+    "mood": "",
+    "description": "تراجم مشاهير الشرق في القرن التاسع عشر: مقدمة الطبعة الأولى.",
+    "prompt": "nineteenth century Cairo citadel and Nile, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "محمد علي باشا",
+    "kind": "palace",
+    "mood": "",
+    "description": "تراجم مشاهير الشرق في القرن التاسع عشر: محمد علي باشا.",
+    "prompt": "nineteenth century Cairo citadel and Nile, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إبراهيم باشا",
+    "kind": "palace",
+    "mood": "",
+    "description": "تراجم مشاهير الشرق في القرن التاسع عشر: إبراهيم باشا.",
+    "prompt": "nineteenth century Cairo citadel and Nile, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "عباس باشا الأول",
+    "kind": "palace",
+    "mood": "",
+    "description": "تراجم مشاهير الشرق في القرن التاسع عشر: عباس باشا الأول.",
+    "prompt": "nineteenth century Cairo citadel and Nile, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

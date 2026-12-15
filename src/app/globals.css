@@ -1384,7 +1384,7 @@ html, body { overflow-x: clip; }
 @media (hover: hover) and (pointer: fine) {
   :is(.btn, .icon-btn:not(:disabled), .shelf-nav a, .subshelf-nav a, .shelf-subs a, .book-parts a,
       .site-nav > a, .nav-trigger, .nav-menu a, .nav-sheet-item, .nav-sheet-subs a, .toc a,
-      .cast-item, .upcoming-card, .subshelf-panel, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
+      .cast-item, .upcoming-card, .vs-note-card a, .player .rate, .player .play, .pp-player-btn, .cmap-zoom button,
       .segmented button, .sort-options button, .subshelf-head a.more, .weekly-more a, .featured, .vs-invite):hover::after,
   .art-nav a:hover .art-nav-name::after,
   .art-card:hover .art-frame::after, .art-frame:hover::after,

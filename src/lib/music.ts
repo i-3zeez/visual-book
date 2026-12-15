@@ -43,6 +43,9 @@ function cameFromInsideSite() {
   try {
     const nav = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
     if (nav && nav.type === "reload") return false;
+    // الرجوع والتقدّم: Safari الجوّال يُبقي مُحيل الصفحة الأصلي (قد يكون فارغاً أو خارجياً)، والموضع
+    // المحفوظ قبل ثوانٍ في هذا التبويب نفسه دليل كافٍ على أنه تنقّل داخل الموقع
+    if (nav && nav.type === "back_forward") return true;
     return !!document.referrer && new URL(document.referrer).origin === location.origin;
   } catch { return false; }
 }
@@ -282,6 +285,11 @@ export function startMusic() {
   if (!state.muted) {
     void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });
   }
+}
+
+/** هل الموسيقى مسموعة الآن؟ (VersionWatch لا يفرض تحميلاً كاملاً يقطعها) */
+export function isMusicAudible() {
+  return !!audio && !audio.paused && !audio.muted && shouldPlay();
 }
 
 export function toggleMusic() {

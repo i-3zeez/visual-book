@@ -9,7 +9,7 @@ import { FONT_SCALES, saveProgress, usePreferences } from "@/lib/preferences";
 import { arabicNumber } from "@/lib/text";
 import { PageText } from "./PageText";
 import { SettingsSheet } from "./SettingsSheet";
-import { ImageIcon, NextIcon, PrevIcon, SettingsIcon } from "./Icons";
+import { ImageIcon, MoreIcon, NextIcon, PrevIcon, SettingsIcon } from "./Icons";
 import { ThemeToggle } from "./ThemeToggle";
 import { SiteNav } from "./SiteNav";
 import { MusicToggle } from "./BackgroundMusic";
@@ -40,6 +40,21 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
   const router = useRouter();
   const [prefs, update] = usePreferences();
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const toolsRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!moreOpen) return;
+    const away = (e: Event) => { if (!toolsRef.current?.contains(e.target as Node)) setMoreOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setMoreOpen(false); };
+    document.addEventListener("pointerdown", away);
+    document.addEventListener("keydown", esc);
+    window.addEventListener("scroll", away as EventListener, { passive: true });
+    return () => {
+      document.removeEventListener("pointerdown", away);
+      document.removeEventListener("keydown", esc);
+      window.removeEventListener("scroll", away as EventListener);
+    };
+  }, [moreOpen]);
 
   const hasImage = !!page.image?.src && prefs.showImages;
   const href = useCallback((id: string) => `/books/${slug}/read/${id}`, [slug]);
@@ -151,12 +166,17 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
             ? <Link href={href(nextId)} className="icon-btn bar-arrow" aria-label="الصفحة التالية" title="الصفحة التالية"><NextIcon /></Link>
             : <span className="icon-btn bar-arrow is-empty" aria-hidden />}
         </div>
-        <div className="tools">
-          <button className="icon-btn hide-sm" aria-pressed={prefs.showImages} onClick={() => update({ showImages: !prefs.showImages })}
-            aria-label={prefs.showImages ? "إخفاء اللوحات" : "إظهار اللوحات"} title="اللوحات"><ImageIcon /></button>
-          <MusicToggle />
-          <ThemeToggle />
-          <button className="icon-btn" onClick={() => setSettingsOpen(true)} aria-label="إعدادات القراءة" title="الإعدادات"><SettingsIcon /></button>
+        {/* الجوال: الأدوات داخل زرّ ⋯ تنفتح منه قائمة صغيرة (اختيار المالك 15 ديسمبر)؛ الشاشات الأوسع كما هي */}
+        <div className="tools" ref={toolsRef} data-open={moreOpen || undefined}>
+          <button type="button" className="icon-btn tools-more" aria-expanded={moreOpen} aria-label="المزيد" title="المزيد"
+            onClick={() => setMoreOpen((o) => !o)}><MoreIcon /></button>
+          <div className="tools-menu" onClick={(e) => { if ((e.target as Element).closest("button")) setMoreOpen(false); }}>
+            <button className="icon-btn hide-sm" aria-pressed={prefs.showImages} onClick={() => update({ showImages: !prefs.showImages })}
+              aria-label={prefs.showImages ? "إخفاء اللوحات" : "إظهار اللوحات"} title="اللوحات"><ImageIcon /></button>
+            <MusicToggle />
+            <ThemeToggle />
+            <button className="icon-btn" onClick={() => setSettingsOpen(true)} aria-label="إعدادات القراءة" title="إعدادات القراءة"><SettingsIcon /></button>
+          </div>
         </div>
       </header>
 

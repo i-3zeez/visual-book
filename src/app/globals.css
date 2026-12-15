@@ -145,6 +145,14 @@ button { font: inherit; color: inherit; }
   .site-header .site-nav { justify-self: center; }
   .site-header .header-end { justify-self: end; }
 }
+/* الجوال (طلبه 15 ديسمبر، بالعربي والإنجليزي): الترويسة مثبّتة أعلى الشاشة تلحق القارئ أينما مرّر،
+   و☰ ينفتح لوحه تحتها من أيّ موضع. fixed بدل sticky لأنّ قفل التمرير (nav-locked) يُفقد sticky مكانه
+   فيرجع الشريط ولوحه إلى أعلى الصفحة خارج الشاشة، وبعض متصفّحات الجوال لا تُلصقه مع overflow-x: clip. */
+@media (max-width: 1180px) {
+  .site-header { position: fixed; inset-inline: 0; top: 0; }
+  body:has(> .site-header) { padding-top: var(--header-h); }
+  .nav-sheet { position: fixed; top: var(--header-h); }
+}
 .brand { display: flex; align-items: baseline; gap: 0.6rem; }
 .brand-mark { font-family: var(--font-display); font-size: 1.6rem; color: var(--accent); line-height: 1; }
 .brand-sub { font-size: 0.8rem; color: var(--muted); letter-spacing: 0.08em; font-family: Georgia, serif; }

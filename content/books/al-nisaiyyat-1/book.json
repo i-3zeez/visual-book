@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-nisaiyyat-1",
+  "title": "النسائيّات",
+  "subtitle": "الجزء الأول",
+  "author": "ملك حفني ناصف (باحثة البادية)",
+  "authorDates": "1886–1918م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1918,
+  "category": "خواطر",
+  "description": "مقالات باحثة البادية ملك حفني ناصف وخطبها في تربية البنات وتعليمهنّ والحجاب والزواج وحقوق المرأة في الأسرة.",
+  "longDescription": [
+    "ملك حفني ناصف أديبة مصرية، أول فتاة تنال الشهادة الابتدائية في مصر، كتبت باسم «باحثة البادية».",
+    "يضمّ هذا الجزء: آراء."
+  ],
+  "cover": {
+    "src": "/books/al-nisaiyyat-1/cover.svg",
+    "alt": "غلاف النسائيّات",
+    "overlayTitle": true
+  },
+  "accentColor": "#4d5f2a",
+  "tags": [
+    "مقالات",
+    "المرأة"
+  ],
+  "moods": [
+    "hope",
+    "contemplation",
+    "freedom"
+  ],
+  "source": {
+    "name": "«النسائيّات» لـملك حفني ناصف (باحثة البادية)، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1336MalakHifniNasif/1336MalakHifniNasif.Nisaiyyat/1336MalakHifniNasif.Nisaiyyat.Hindawi015197275-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1918م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. ولم ننقل مقدّمة الطبعة التي كتبها غير المؤلّفة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 18,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1918,
+    "authorDeathNote": "توفيت بالقاهرة سنة 1918م",
+    "firstPublicationYear": 1918,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1918م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1336MalakHifniNasif/1336MalakHifniNasif.Nisaiyyat/1336MalakHifniNasif.Nisaiyyat.Hindawi015197275-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1918م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: مقدمة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أعياد الأمة",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: أعياد الأمة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أثر الراديو في الموسيقى والتمثيل والأدب",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: أثر الراديو في الموسيقى والتمثيل والأدب.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الأدب والجمهور",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: الأدب والجمهور.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في الاتجاهات الحديثة",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: في الاتجاهات الحديثة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "حديث عن الهجرة",
+    "kind": "study",
+    "mood": "",
+    "description": "أحاديث المازني: حديث عن الهجرة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

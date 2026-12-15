@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: مقدّمة المؤلّف.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب في الإخلاص وإحضار النية في جميع الأعمال الظاهرة والباطنة",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: باب في الإخلاص وإحضار النية في جميع الأعمال الظاهرة والباطنة.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل في حقيقة الإخلاص والصدق",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: فصل في حقيقة الإخلاص والصدق.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في وجوب استحضار النية",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: فصل في وجوب استحضار النية.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل في صفات أخلاق مطلوبة",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: فصل في صفات أخلاق مطلوبة.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "باب في نفائس مأثورة",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان العارفين: باب في نفائس مأثورة.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

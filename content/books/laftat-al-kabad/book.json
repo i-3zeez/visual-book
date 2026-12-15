@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "slug": "laftat-al-kabad",
+  "title": "لفتة الكبد",
+  "subtitle": "في نصيحة الولد",
+  "author": "ابن الجوزي",
+  "authorDates": "510–597هـ / 1116–1201م",
+  "language": "ar",
+  "era": "العصر العباسي، بغداد",
+  "year": 1201,
+  "category": "خواطر",
+  "description": "رسالة كتبها ابن الجوزي لابنه أبي القاسم، يوصيه فيها بالعلم والعمل وحفظ الوقت وتقوى الله.",
+  "longDescription": [
+    "ابن الجوزي واعظ ومحدّث ومؤرّخ بغدادي، من أكثر العلماء تأليفاً، وكان يحضر مجالس وعظه الآلاف.",
+    "النص كاملاً."
+  ],
+  "cover": {
+    "src": "/books/laftat-al-kabad/cover.svg",
+    "alt": "غلاف لفتة الكبد",
+    "overlayTitle": true
+  },
+  "accentColor": "#4d2a5f",
+  "tags": [
+    "وصايا",
+    "ابن الجوزي"
+  ],
+  "moods": [
+    "tenderness",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«لفتة الكبد» لـابن الجوزي، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.LaftatKabad/0597IbnJawzi.LaftatKabad.ShamAY0034818-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. الكتاب كامل إلا ما ذُكر."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1201,
+    "authorDeathNote": "توفي ببغداد سنة 597هـ / 1201م",
+    "firstPublicationYear": 1201,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (510–597هـ / 1116–1201م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.LaftatKabad/0597IbnJawzi.LaftatKabad.ShamAY0034818-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

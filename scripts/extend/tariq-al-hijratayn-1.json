@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "طريق الهجرتين: مقدّمة المؤلّف.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل في أن الله هو الغني المطلق والخلق فقراء محتاجون إليه",
+    "kind": "study",
+    "mood": "",
+    "description": "طريق الهجرتين: فصل في أن الله هو الغني المطلق والخلق فقراء محتاجون إليه.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل في تفسير الفقر ودرجاته",
+    "kind": "study",
+    "mood": "",
+    "description": "طريق الهجرتين: فصل في تفسير الفقر ودرجاته.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في أن حقيقة الفقر توجه العبد بجميع أحواله إلى الله",
+    "kind": "study",
+    "mood": "",
+    "description": "طريق الهجرتين: فصل في أن حقيقة الفقر توجه العبد بجميع أحواله إلى الله.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

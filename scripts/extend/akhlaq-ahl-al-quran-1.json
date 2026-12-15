@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق أهل القرآن: القسم الأول.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق أهل القرآن: القسم الثاني.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "باب ذكر أخلاق أهل القرآن",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق أهل القرآن: باب ذكر أخلاق أهل القرآن.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "باب أخلاق من قرأ القرآن لا يريد به الله عز وجل",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق أهل القرآن: باب أخلاق من قرأ القرآن لا يريد به الله عز وجل.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "باب أخلاق المقرئ إذا جلس يقرئ ويلقن لله عز وجل ماذا ينبغي له أن يتخلق به",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق أهل القرآن: باب أخلاق المقرئ إذا جلس يقرئ ويلقن لله عز وجل ماذا ينبغي له أن يتخلق به.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

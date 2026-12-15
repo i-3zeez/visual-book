@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مجلس في فضل التذكير بالله تعالى ومجالس الوعظ",
+    "kind": "study",
+    "mood": "",
+    "description": "لطائف المعارف: مجلس في فضل التذكير بالله تعالى ومجالس الوعظ.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول: في أفضل التطوع بالصيام",
+    "kind": "study",
+    "mood": "",
+    "description": "لطائف المعارف: الفصل الأول: في أفضل التطوع بالصيام.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني: في فضل قيام الليل",
+    "kind": "study",
+    "mood": "",
+    "description": "لطائف المعارف: الفصل الثاني: في فضل قيام الليل.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

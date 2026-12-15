@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-hamm-wal-huzn",
+  "number": 8,
+  "chapter": "هل البكاء مسلاة؟",
+  "text": "حدثنا عبد الله قال وأخبرني محمد، عن يزيد الخمري، حدثني بحر أبو يحيى، قال: \" سمعت عابدا ببيت المقدس، يقول:\n\nالبكاء مسلاة ونفرح، وإنما الأمر في احتجاب الكمد والأحزان، ثم بكى \"\n\nحدثنا عبد الله حدثني بعض أصحابنا، عن يوسف بن عبد الصمد، عن ثور بن يزيد، قال: «قرأت في بعض الكتب إن المؤمن يحزن حتى ينسى الحزن في قلبه»\n\nحدثنا عبد الله حدثني شيخ يكنى بأبي يعقوب، قال: قال: بعض الحكماء:\n\n«الحزن انكسار القلب، فإذا علا الحزن قلبا أبهته وحيره، فانهدت منه القوة، فسمي الكمد»",
+  "scene": {
+    "title": "هل البكاء مسلاة؟",
+    "description": "الهمّ والحزن: هل البكاء مسلاة؟.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-hamm-wal-huzn/images/008.svg",
+    "alt": "الهمّ والحزن: هل البكاء مسلاة؟.",
+    "status": "placeholder",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

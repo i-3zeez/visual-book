@@ -32,7 +32,7 @@
   },
   "works": [
     { "title": "النظرات", "date": "1910–1921", "kind": "مقالات (ثلاثة أجزاء)", "ref": { "type": "book", "slug": "an-nazarat" } },
-    { "title": "العبرات", "year": 1915, "kind": "قصص" },
+    { "title": "العبرات", "year": 1915, "kind": "قصص", "ref": {"type": "book", "slug": "al-abarat-1"} },
     { "title": "ماجدولين (تحت ظلال الزيزفون)", "year": 1917, "kind": "رواية معرّبة", "ref": { "type": "book", "slug": "majdulin" } },
     { "title": "الشاعر", "year": 1921, "kind": "رواية معرّبة", "ref": { "type": "book", "slug": "al-shair" } },
     { "title": "في سبيل التاج", "year": 1920, "kind": "مسرحية معرّبة", "ref": { "type": "book", "slug": "fi-sabil-al-taj" } },

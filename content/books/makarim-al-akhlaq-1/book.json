@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "makarim-al-akhlaq-1",
+  "title": "مكارم الأخلاق",
+  "subtitle": "الجزء الأول",
+  "author": "ابن أبي الدنيا",
+  "authorDates": "208–281هـ / 823–894م",
+  "language": "ar",
+  "era": "العصر العباسي، بغداد",
+  "year": 894,
+  "category": "خواطر",
+  "description": "أخبار وأقوال في مكارم الأخلاق: الكرم والحياء والصدق وحسن الخلق.",
+  "longDescription": [
+    "ابن أبي الدنيا محدّث بغدادي، أدّب أولاد الخلفاء، وألّف عشرات الرسائل الصغيرة في الأخلاق والزهد يرويها بأسانيدها.",
+    "يضمّ هذا الجزء: محبة الله لأهل الكرم، وأفضل أخلاق أهل الدنيا والآخرة، ومكارم الأخلاق عشرة، والعاقل من استفاد أنفاس عمره، وإكرام النفس بطاعة الله، وذكر الحياء وما جاء في فضله، والحياء من شمائل النبوة، وحق الحياء، والإيمان عريان ولباسه التقوى، وثلاث خصال خير من الدنيا، والوصية بالصدق، وأسباب الوصول إلى كمال الإيمان، وغيرها."
+  ],
+  "cover": {
+    "src": "/books/makarim-al-akhlaq-1/cover.svg",
+    "alt": "غلاف مكارم الأخلاق",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f35",
+  "tags": [
+    "أخلاق",
+    "ابن أبي الدنيا"
+  ],
+  "moods": [
+    "generosity",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«مكارم الأخلاق» لـابن أبي الدنيا، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0281IbnAbiDunya/0281IbnAbiDunya.MakarimAkhlaq/0281IbnAbiDunya.MakarimAkhlaq.JK000015-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 894م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. والأخبار بأسانيدها كما رواها المؤلّف. وحذفنا 1 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 23,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 894,
+    "authorDeathNote": "توفي ببغداد سنة 281هـ / 894م",
+    "firstPublicationYear": 894,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (208–281هـ / 823–894م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 894م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0281IbnAbiDunya/0281IbnAbiDunya.MakarimAkhlaq/0281IbnAbiDunya.MakarimAkhlaq.JK000015-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

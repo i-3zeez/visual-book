@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الليلة الأولى",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة الأولى.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الليلة الثانية",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة الثانية.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الليلة الثالثة",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة الثالثة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الليلة الرابعة",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة الرابعة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الليلة الخامسة",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة الخامسة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الليلة السادسة",
+    "kind": "study",
+    "mood": "",
+    "description": "ليالي الروح الحائر: الليلة السادسة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ]
+ }
+}

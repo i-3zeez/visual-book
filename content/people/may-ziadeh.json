@@ -66,15 +66,37 @@
     },
     {
       "title": "ظلمات وأشعة",
-      "kind": "مقالات"
+      "kind": "مقالات",
+      "ref": {"type": "book", "slug": "zulumat-wa-ashia-1"}
     },
     {
       "title": "سوانح فتاة",
-      "kind": "خواطر"
+      "kind": "خواطر",
+      "ref": {"type": "book", "slug": "sawanih-fatat-1"}
     },
     {
       "title": "رسائلها إلى جبران",
       "kind": "رسائل"
+    },
+    {
+      "title": "بين الجزر والمدّ",
+      "kind": "مقالات",
+      "ref": {"type": "book", "slug": "bayn-al-jazr-wal-madd-1"}
+    },
+    {
+      "title": "المساواة",
+      "kind": "مقالات",
+      "ref": {"type": "book", "slug": "al-musawat-1"}
+    },
+    {
+      "title": "غاية الحياة",
+      "kind": "محاضرة",
+      "ref": {"type": "book", "slug": "ghayat-al-hayat"}
+    },
+    {
+      "title": "رجوع الموجة",
+      "kind": "قصّة",
+      "ref": {"type": "book", "slug": "ruju-al-mawja-1"}
     }
   ],
   "journeys": [

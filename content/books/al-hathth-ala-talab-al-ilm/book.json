@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-hathth-ala-talab-al-ilm",
+  "title": "الحثّ على طلب العلم",
+  "subtitle": "والاجتهاد في جمعه",
+  "author": "أبو هلال العسكري",
+  "authorDates": "ت نحو 395هـ / 1005م",
+  "language": "ar",
+  "era": "العصر العباسي، عسكر مكرم بالأهواز",
+  "year": 1005,
+  "category": "خواطر",
+  "description": "رسالة كتبها أبو هلال العسكري إلى بعض أصحابه يحثّه فيها على طلب العلم والصبر عليه، بأخبار العلماء وأشعارهم.",
+  "longDescription": [
+    "أبو هلال العسكري أديب ولغوي، صاحب «الصناعتين» و«الفروق اللغوية» و«جمهرة الأمثال».",
+    "النص كاملاً."
+  ],
+  "cover": {
+    "src": "/books/al-hathth-ala-talab-al-ilm/cover.svg",
+    "alt": "غلاف الحثّ على طلب العلم",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a385f",
+  "tags": [
+    "العلم",
+    "أبو هلال العسكري"
+  ],
+  "moods": [
+    "ambition",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«الحثّ على طلب العلم» لـأبو هلال العسكري، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0400AH/blob/master/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1005م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. الكتاب كامل إلا ما ذُكر. وقسمنا النص أقساماً متتابعة لتيسير القراءة، والعناوين («القسم الأول»…) منّا."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1005,
+    "authorDeathNote": "توفي بعد سنة 395هـ / 1005م",
+    "firstPublicationYear": 1005,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (ت نحو 395هـ / 1005م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1005م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0400AH/blob/master/data/0390IbnCabdAllahCaskari/0390IbnCabdAllahCaskari.HaththCalaTalabCilm/0390IbnCabdAllahCaskari.HaththCalaTalabCilm.JK001096-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

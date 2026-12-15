@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "اليقظة",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: اليقظة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حياة اللغات وموتها ولماذا تبقى العربية حية!",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: حياة اللغات وموتها ولماذا تبقى العربية حية!.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "والمجمع اللغوي؟",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: والمجمع اللغوي؟.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "«الإجبشن ميل» تضحك",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: «الإجبشن ميل» تضحك.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ما زلنا في الموضوع",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: ما زلنا في الموضوع.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "«الإجبشن ميل» تناقش",
+    "kind": "study",
+    "mood": "",
+    "description": "بين الجزر والمدّ: «الإجبشن ميل» تناقش.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

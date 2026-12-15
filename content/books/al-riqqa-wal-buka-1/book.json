@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-riqqa-wal-buka-1",
+  "title": "الرقّة والبكاء",
+  "subtitle": "الجزء الأول",
+  "author": "ابن قدامة المقدسي",
+  "authorDates": "541–620هـ / 1147–1223م",
+  "language": "ar",
+  "era": "العصر الأيوبي، دمشق",
+  "year": 1223,
+  "category": "خواطر",
+  "description": "أخبار في رقّة القلب والبكاء من خشية الله، يبدأ بأحوال الأنبياء ثم الصحابة والتابعين.",
+  "longDescription": [
+    "موفّق الدين ابن قدامة المقدسي فقيه حنبلي من جمّاعيل قرب نابلس، هاجر صغيراً إلى دمشق، وصاحب «المغني» في الفقه.",
+    "يضمّ هذا الجزء: ذكر طرف من صفاتهم، وذكر طرف من أخبار الأنبياء عليهم السلام آدم عليه السلام، وإبراهيم عليه السلام، وداود عليه السلام، ويحيى عليه السلام، وزكريا عليه السلام، وأيوب عليه السلام، والذبيح عليه السلام، وعيسى عليه السلام."
+  ],
+  "cover": {
+    "src": "/books/al-riqqa-wal-buka-1/cover.svg",
+    "alt": "غلاف الرقّة والبكاء",
+    "overlayTitle": true
+  },
+  "accentColor": "#305f2a",
+  "tags": [
+    "زهد",
+    "ابن قدامة"
+  ],
+  "moods": [
+    "sorrow",
+    "tenderness",
+    "hope"
+  ],
+  "source": {
+    "name": "«الرقّة والبكاء» لـابن قدامة المقدسي، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0625AH/blob/master/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.RiqqaWaBuka/0620IbnQudamaMaqdisi.RiqqaWaBuka.Shamela0009384-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1223م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. والأخبار بأسانيدها كما رواها المؤلّف."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1223,
+    "authorDeathNote": "توفي بدمشق سنة 620هـ / 1223م",
+    "firstPublicationYear": 1223,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (541–620هـ / 1147–1223م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1223م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0625AH/blob/master/data/0620IbnQudamaMaqdisi/0620IbnQudamaMaqdisi.RiqqaWaBuka/0620IbnQudamaMaqdisi.RiqqaWaBuka.Shamela0009384-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

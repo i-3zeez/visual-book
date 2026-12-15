@@ -69,7 +69,8 @@
     },
     {
       "title": "الريحانيات",
-      "kind": "مقالات"
+      "kind": "مقالات",
+      "ref": {"type": "book", "slug": "al-rihaniyyat-1"}
     },
     {
       "title": "ملوك العرب",
@@ -80,6 +81,11 @@
       "title": "تاريخ نجد الحديث",
       "year": 1928,
       "kind": "تاريخ"
+    },
+    {
+      "title": "أنتم الشعراء",
+      "kind": "مقالة",
+      "ref": {"type": "book", "slug": "antum-al-shuara"}
     }
   ],
   "journeys": [

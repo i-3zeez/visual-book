@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المقدمة الأولى",
+    "kind": "study",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: المقدمة الأولى.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة الثانية",
+    "kind": "study",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: المقدمة الثانية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المقدمة الثالثة",
+    "kind": "study",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: المقدمة الثالثة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "جولستان أو روضة الورد",
+    "kind": "garden",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: جولستان أو روضة الورد.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "تمهيد: آداب الفرس",
+    "kind": "study",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: تمهيد: آداب الفرس.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "جولستان أو روضة الورد",
+    "kind": "garden",
+    "mood": "",
+    "description": "الحكمة المشرقيّة: جولستان أو روضة الورد.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

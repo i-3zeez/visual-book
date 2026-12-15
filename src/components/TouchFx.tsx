@@ -13,6 +13,7 @@ import { useEffect } from "react";
 export function TouchFx() {
   useEffect(() => {
     let touch = false;
+    let logoTimer = 0;
     const onDown = (e: PointerEvent) => { touch = e.pointerType === "touch" || e.pointerType === "pen"; };
     const onClick = (e: MouseEvent) => {
       if (!touch) return;
@@ -23,6 +24,15 @@ export function TouchFx() {
       // تأثير واحد مفعّل في كل مرة
       document.querySelectorAll("[data-fx-on]").forEach((x) => x.removeAttribute("data-fx-on"));
       if (on) el.setAttribute("data-fx-on", "");
+      // شعار الترويسة رابط للرئيسية: الصفحة تتبدّل فوراً وتُرسم ترويسة جديدة بلا data-fx-on،
+      // فيُعلَّم التوهّج على <html> (يبقى عبر التنقّل) لحظةً ثم يخبو (طلب المالك 15 ديسمبر)
+      if (el.matches(".brand")) {
+        el.removeAttribute("data-fx-on");
+        const html = document.documentElement;
+        html.setAttribute("data-logo-fx", "");
+        window.clearTimeout(logoTimer);
+        logoTimer = window.setTimeout(() => html.removeAttribute("data-logo-fx"), 1600);
+      }
       if (el.dataset.touchFx === "hold" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) { e.preventDefault(); e.stopPropagation(); }
       // لا يبقى التركيز على الرابط فيُبقي التأثير ظاهراً
       el.blur();
@@ -32,6 +42,7 @@ export function TouchFx() {
     return () => {
       window.removeEventListener("pointerdown", onDown, true);
       document.removeEventListener("click", onClick, true);
+      window.clearTimeout(logoTimer);
     };
   }, []);
   return null;

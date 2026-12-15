@@ -4,7 +4,7 @@ import { usePreferences, type Theme } from "@/lib/preferences";
 import { MoonIcon, SunIcon } from "./Icons";
 
 const ORDER: Theme[] = ["light", "sepia", "dark"];
-const LABEL: Record<Theme, string> = { light: "نهاري", sepia: "ورقي", dark: "ليلي" };
+const LABEL: Record<Theme, string> = { light: "الوضع النهاري", sepia: "الوضع الورقي", dark: "الوضع الليلي" };
 
 /** زر تبديل السمة: نهاري ← ورقي ← ليلي */
 export function ThemeToggle() {
@@ -16,7 +16,7 @@ export function ThemeToggle() {
       className="icon-btn theme-btn"
       onClick={() => update({ theme: next })}
       aria-label={`السمة الحالية: ${LABEL[prefs.theme]}. التبديل إلى ${LABEL[next]}`}
-      title={`الوضع ${LABEL[next]}`}
+      title={LABEL[next]}
     >
       {prefs.theme === "dark" ? <SunIcon /> : <MoonIcon />}
     </button>

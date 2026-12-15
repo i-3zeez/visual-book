@@ -27,6 +27,33 @@ export function ContinueClient({ books }: { books: AccountBook[] }) {
 
 const STATUS_LABEL: Record<MyEntry["status"], string> = { pending: "قيد المراجعة", approved: "منشورة", rejected: "لم تُقبل" };
 
+/** «كتبي» تفصل الكتب عن القصائد والخواطر (طلب أبو سعود 15 ديسمبر)، حسب رفّ المادّة */
+type ReadKind = "books" | "poetry" | "reflections";
+const readKindOf = (b: AccountBook): ReadKind => (b.shelf === "poetry" || b.shelf === "reflections" ? b.shelf : "books");
+const READ_KINDS: {
+  id: ReadKind; label: string; now: string; finished: string; want: string; favs: string;
+  emptyNow: string; emptyFinished: string; emptyWant: string;
+}[] = [
+  {
+    id: "books", label: "الكتب", now: "كتب أقرأها حاليًّا", finished: "كتب أتمَمتُ قراءتها", want: "كتب أَرغَب في قراءتها", favs: "كتبي المفضّلة",
+    emptyNow: "افتح أيّ كتاب وضع الفاصل حيث وقفت، فيظهر هنا.",
+    emptyFinished: "حين تُتمّ كتاباً اضغط «أتممت قراءته» في صفحته، أو يُضاف وحده حين تضع الفاصل على آخر صفحة.",
+    emptyWant: "اضغط «أرغب في قراءته» في صفحة أيّ كتاب لتجده هنا.",
+  },
+  {
+    id: "poetry", label: "الشعر", now: "قصائد أقرؤها حاليًّا", finished: "قصائد أتمَمتُ قراءتها", want: "قصائد أَرغَب في قراءتها", favs: "قصائدي المفضّلة",
+    emptyNow: "افتح أيّ قصيدة وضع الفاصل حيث وقفت، فتظهر هنا.",
+    emptyFinished: "حين تُتمّ قصيدة اضغط «أتممت قراءته» في صفحتها، أو تُضاف وحدها حين تضع الفاصل على آخر صفحة.",
+    emptyWant: "اضغط «أرغب في قراءته» في صفحة أيّ قصيدة لتجدها هنا.",
+  },
+  {
+    id: "reflections", label: "الخواطر", now: "خواطر أقرؤها حاليًّا", finished: "خواطر أتمَمتُ قراءتها", want: "خواطر أَرغَب في قراءتها", favs: "خواطري المفضّلة",
+    emptyNow: "افتح أيّ خاطرة وضع الفاصل حيث وقفت، فتظهر هنا.",
+    emptyFinished: "حين تُتمّ خاطرة اضغط «أتممت قراءته» في صفحتها، أو تُضاف وحدها حين تضع الفاصل على آخر صفحة.",
+    emptyWant: "اضغط «أرغب في قراءته» في صفحة أيّ خاطرة لتجدها هنا.",
+  },
+];
+
 interface ReadingRow { book: AccountBook; p: Progress; idx: number; pct: number; done: boolean }
 
 /** الكتب التي فيها موضع قراءة محفوظ، الأحدث أولاً */
@@ -87,6 +114,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
   const [quotes, setQuotes] = useState<Highlight[] | null>(null);
   const [likes, setLikes] = useState<Like[] | null>(null);
   const [entries, setEntries] = useState<MyEntry[] | null>(null);
+  const [kind, setKind] = useState<ReadKind>("books");
 
   useEffect(() => {
     listBookStatus().then(setStatus).catch(() => setStatus(new Map()));
@@ -136,6 +164,14 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
   const now = loaded ? reading.filter((r) => !finishedSet.has(r.book.slug)) : [];
   const finished = [...finishedSet].map((s) => bySlug.get(s)).filter((b): b is AccountBook => !!b);
   const want = loaded ? [...status].filter(([slug, s]) => s === "want" && !finishedSet.has(slug)).map(([slug]) => bySlug.get(slug)).filter((b): b is AccountBook => !!b) : [];
+  const favBooks = (favs ?? []).map((sl) => bySlug.get(sl)).filter((b): b is AccountBook => !!b);
+  const ofKind = (k: ReadKind) => (b: AccountBook) => readKindOf(b) === k;
+  const kindCount = (k: ReadKind) => new Set([...now.map((r) => r.book), ...finished, ...want, ...favBooks].filter(ofKind(k)).map((b) => b.slug)).size;
+  const K = READ_KINDS.find((k) => k.id === kind)!;
+  const nowK = now.filter((r) => ofKind(kind)(r.book));
+  const finishedK = finished.filter(ofKind(kind));
+  const wantK = want.filter(ofKind(kind));
+  const favsK = favBooks.filter(ofKind(kind));
   const people = likes?.filter((l) => l.kind === "person") ?? [];
   const topics = likes?.filter((l) => l.kind === "topic") ?? [];
   const reviews = entries?.filter((x) => x.kind === "review") ?? [];
@@ -152,45 +188,51 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
         <>
         {!loaded ? <p className="acc-muted">…</p> : (
           <>
-            <h3 className="acc-sub">كتب أقرأها حاليًّا</h3>
-            {now.length ? (
+            <div className="pp-chips acc-kind-chips" role="group" aria-label="نوع المقروء">
+              {READ_KINDS.map((k) => (
+                <button key={k.id} type="button" className="pp-chip" aria-pressed={kind === k.id} onClick={() => setKind(k.id)}>
+                  {k.label} <small>{arabicNumber(kindCount(k.id))}</small>
+                </button>
+              ))}
+            </div>
+
+            <h3 className="acc-sub acc-sub-row">
+              <span>{K.now}</span>
+              {!!nowK.length && <Link href={`/account/continue#continue-${kind}`} className="acc-sub-more">عرض الكل ({arabicNumber(nowK.length)}) <span aria-hidden>←</span></Link>}
+            </h3>
+            {nowK.length ? (
               <ul className="acc-tiles">
-                {now.map((r) => <BookTile key={r.book.slug} b={r.book}><ProgressLine r={r} /></BookTile>)}
+                {nowK.map((r) => <BookTile key={r.book.slug} b={r.book}><ProgressLine r={r} /></BookTile>)}
               </ul>
-            ) : <Empty>افتح أيّ كتاب أو قصيدة أو خاطرة وضع الفاصل حيث وقفت، فتظهر هنا.</Empty>}
+            ) : <Empty>{K.emptyNow}</Empty>}
 
-            <Link href="/account/continue" className="acc-continue">
-              <span><strong>استكمال القراءة</strong><small>{now.length ? `${arabicNumber(now.length)} من الكتب تنتظرك، كلٌّ من حيث توقّفت` : "الكتب التي فتحتها ولم تُكملها"}</small></span>
-              <span aria-hidden>←</span>
-            </Link>
-
-            <h3 className="acc-sub">كتب أتمَمتُ قراءتها</h3>
-            {finished.length ? (
+            <h3 className="acc-sub">{K.finished}</h3>
+            {finishedK.length ? (
               <ul className="acc-tiles">
-                {finished.map((b) => (
+                {finishedK.map((b) => (
                   <BookTile key={b.slug} b={b}>
                     {status.get(b.slug) === "finished" && <button type="button" className="acc-link acc-small" onClick={() => changeStatus(b.slug, null)}>أزِل</button>}
                   </BookTile>
                 ))}
               </ul>
-            ) : <Empty>حين تُتمّ كتاباً اضغط «أتممت قراءته» في صفحته، أو يُضاف وحده حين تضع الفاصل على آخر صفحة.</Empty>}
+            ) : <Empty>{K.emptyFinished}</Empty>}
 
-            <h3 className="acc-sub">قائمة رَغَباتي من الكتب</h3>
-            {want.length ? (
+            <h3 className="acc-sub">{K.want}</h3>
+            {wantK.length ? (
               <ul className="acc-tiles">
-                {want.map((b) => (
+                {wantK.map((b) => (
                   <BookTile key={b.slug} b={b}>
                     <button type="button" className="acc-link acc-small" onClick={() => changeStatus(b.slug, null)}>أزِل</button>
                   </BookTile>
                 ))}
               </ul>
-            ) : <Empty>اضغط «أرغب في قراءته» في صفحة أيّ كتاب لتجده هنا.</Empty>}
+            ) : <Empty>{K.emptyWant}</Empty>}
 
-            {!!favs?.length && (
+            {!!favsK.length && (
               <>
-                <h3 className="acc-sub">كتبي المفضّلة</h3>
+                <h3 className="acc-sub">{K.favs}</h3>
                 <ul className="acc-tiles">
-                  {favs.map((s) => bySlug.get(s)).filter((b): b is AccountBook => !!b).map((b) => (
+                  {favsK.map((b) => (
                     <BookTile key={b.slug} b={b}>
                       <button type="button" className="acc-link acc-small" onClick={() => unfav(b.slug)}>أزِل</button>
                     </BookTile>
@@ -358,8 +400,11 @@ function ContinueReading({ books }: { books: AccountBook[] }) {
         {list === null ? <p className="acc-muted">…</p> : list.length === 0 ? (
           <Empty>لا شيء ينتظرك الآن. ابدأ من <Link href="/shelves/books">المكتبة</Link>.</Empty>
         ) : (
+          READ_KINDS.map((k) => ({ k, rows: list.filter((r) => readKindOf(r.book) === k.id) })).filter((g) => g.rows.length).map(({ k, rows }) => (
+          <div key={k.id} id={`continue-${k.id}`} className="acc-continue-group">
+          <h2 className="acc-sub">{k.label}</h2>
           <ul className="acc-continue-list">
-            {list.map((r) => (
+            {rows.map((r) => (
               <li key={r.book.slug}>
                 <Link href={`/books/${r.book.slug}`} className="acc-continue-cover">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -375,6 +420,8 @@ function ContinueReading({ books }: { books: AccountBook[] }) {
               </li>
             ))}
           </ul>
+          </div>
+          ))
         )}
       </section>
     </div>

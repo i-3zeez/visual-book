@@ -143,17 +143,17 @@ span.acc-avatar { cursor: default; }
 .acc-tile-link small { color: var(--muted); font-size: 0.8rem; }
 .acc-tile .acc-link { justify-self: start; }
 
-.acc-continue {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.2rem; padding: 0.9rem 1.2rem;
-  border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); color: inherit; text-decoration: none;
-  background: color-mix(in srgb, var(--accent) 6%, transparent); transition: background 0.25s, transform 0.25s var(--ease);
-}
-.acc-continue > span:first-child { display: grid; gap: 0.15rem; }
-.acc-continue strong { color: var(--accent); font-size: 1.1rem; }
-.acc-continue small { color: var(--muted); }
-.acc-continue > span:last-child { color: var(--accent); font-size: 1.4rem; transition: transform 0.3s var(--ease); }
-.acc-continue:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
-.acc-continue:hover > span:last-child { transform: translateX(-5px); }
+/* «كتبي»: أزرار الفصل بين الكتب والشعر والخواطر */
+.acc-kind-chips { margin: 0.2rem 0 0.6rem; }
+.acc-continue-group { scroll-margin-top: 6rem; }
+.acc-continue-group + .acc-continue-group { margin-top: 1.6rem; }
+
+/* «كتب أقرأها حاليًّا»: رابط «عرض الكل» بجانب العنوان يفتح صفحة استكمال القراءة */
+.acc-sub-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.acc-sub-more { font-size: 0.9rem; font-weight: 400; color: var(--accent); text-decoration: none; white-space: nowrap; }
+.acc-sub-more span { display: inline-block; transition: transform 0.3s var(--ease); }
+.acc-sub-more:hover { text-decoration: underline; }
+.acc-sub-more:hover span { transform: translateX(-4px); }
 
 /* الجداول: اقتباساتي، أعلامي، مواضيعي المُفَضَّلة */
 .acc-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
@@ -345,8 +345,6 @@ span.acc-avatar { cursor: default; }
 .acs .acc-tile-link strong { font-size: 0.85rem; }
 .acs .acc-tile-link small { font-size: 0.75rem; }
 .acs .card-progress-meta { font-size: 0.72rem; }
-.acs .acc-continue { padding: 0.6rem 0.9rem; margin-top: 0.9rem; border-radius: 10px; }
-.acs .acc-continue strong { font-size: 0.98rem; }
 .acs .acc-table { font-size: 0.88rem; }
 .acs .acc-table td { padding: 0.5rem 0.5rem; }
 .acs .acc-table th { padding: 0.35rem 0.5rem; }

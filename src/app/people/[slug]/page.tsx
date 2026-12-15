@@ -144,7 +144,7 @@ export default async function PersonPage({ params }: Props) {
   const musicWorks = works.map((w, i) => ({ w, i })).filter(({ w }) => !!(w.audio || w.moreAudio?.length));
   const onsiteCount = grouped.length + myArt.length + musicWorks.length;
   const inspiredArt = (p.inspiredWorks ?? []).flatMap((w) => (w.ref?.type === "art" ? artworks.filter((a) => a.slug === w.ref!.slug) : []));
-  const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0], country: x.country }]));
+  const nodes = new Map([...peopleMap.values()].map((x) => [x.slug, { slug: x.slug, name: x.name, field: x.fields[0], country: x.country, portrait: portraitUrl(x, 160) }]));
   // معاصروه: من تداخلت حياتهم مع حياته في مجالات أخرى أو المجال نفسه
   const from = p.born?.year ?? (p.died ? p.died.year - 60 : 0), to = p.died?.year ?? from + 60;
   const contemporaries = all.filter((x) => x.slug !== p.slug && (x.born?.year ?? (x.died?.year ?? 0) - 60) <= to && (x.died?.year ?? (x.born ? x.born.year + 70 : 9999)) >= from).slice(0, 8);

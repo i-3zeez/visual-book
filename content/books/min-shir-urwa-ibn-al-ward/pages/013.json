@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 13,
+  "chapter": "تمنى غربتي قيس، وإني",
+  "form": "verse",
+  "text": "تمنى غربتي قيس، وإني\nلأخشى إن طحى بك ما تقول\n\nوصارت دارنا شحطا عليكم\nوجف السيف كنت به تصول\n\nعليك السلم فاسلمها إذا ما\nآواك له مبيت أو مقيل\n\nبأن يعيا القليل عليك، حتى\nتصير له، ويأكلك الذليل\n\nفإن الحرب لو دارت رحاها\nوفاض العز، واتبع القليل\n\nأخذت، وراءنا، بذناب عيش\nإذا ما الشمس قامت لا تزول",
+  "scene": {
+    "title": "تمنى غربتي قيس، وإني",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/013.svg",
+    "alt": "تمنى غربتي قيس، وإني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

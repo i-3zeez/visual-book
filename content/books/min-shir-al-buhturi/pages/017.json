@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 17,
+  "chapter": "قلت للائم في الجب أفق (٥)",
+  "form": "verse",
+  "text": "حازم، يجمع في تدبيره\nبدد الملك، إذا طار شقق\n\nلملوك في الذرى من مذحج\nوقعت مبعدة عنها السوق\n\nيحسب الواحد منهم فئة\nجمة، والعين أثمان الورق\n\nيتبع النهج الأشط المنتوى\nفي معالي الأمر، والفعل الأشق\n\nيتولى، دون خفاق الحشا\nصدمة الرايات زورا تختفق\n\nلا يحب الخرق، إلا في الوغى\nإن بذل النفس للموت خرق\n\nيعمل الهندي، محمر الظبى\nفيه، والخطي مصفر الخرق\n\nحصر الأعداء، في قدرته\nظفر، لو زوال النجم لحق\n\nيرتجى للصفح موتورا، ولا\nيهب السؤدد فيه للحنق\n\nمتبع كل مضيق فرجة\nممسك من كل نفس برمق",
+  "scene": {
+    "title": "حازم، يجمع في تدبيره",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/017.svg",
+    "alt": "حازم، يجمع في تدبيره",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

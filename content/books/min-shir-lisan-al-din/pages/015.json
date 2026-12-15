@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-lisan-al-din",
+  "number": 15,
+  "chapter": "سقى دارهم هام من السحب هامع (٥)",
+  "form": "verse",
+  "text": "رجعت إلى دار الخلافة والعلا\nفضاءت بنور الهدي تلك المرابع\n\nوعرضت للتقبيل كفا كريمة\nتفيض على الطلاب منها ينابع\n\nوذاعت بروض المدح فيك مدائح\nكما ذاع من أنفاس دارين ذائع\n\nفيهنيك في الأعياد أسعد قادم\nيخبر أن الفتح من بعد تابع\n\nأطل فحيانا بطل سروره\nلقد عذبت منه لدينا المواقع\n\nفدم ملجأ للدين تحمي ذماره\nإذا دهمت يوما بنيه المفازع\n\nكأن بك قد أحرزت كل ممنع\nبعيد فلم يمنعه دونك مانع\n\nوأصبح ملك الروم نهبا وأصبحت\nتحكم في غلب الرقاب الجوامع\n\nودانت لك الدنيا وأصبح شملها\nبعيد افتراق وهو بالدين جامع\n\nوإني لأرجو الله حتى كأنني\nأرى بجميل الظن ما الله صانع",
+  "scene": {
+    "title": "رجعت إلى دار الخلافة",
+    "description": "قصر الحمراء فوق غرناطة عند الأصيل.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-lisan-al-din/images/015.svg",
+    "alt": "رجعت إلى دار الخلافة",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "love"
+  ]
+}

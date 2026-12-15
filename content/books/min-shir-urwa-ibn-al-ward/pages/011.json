@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 11,
+  "chapter": "أليس ورائي أن ادب على العصا",
+  "form": "verse",
+  "text": "أليس ورائي أن ادب على العصا\nفيشمت أعدائي، ويسأمني أهلي\n\nرهينة قعر البيت، كل عشية\nيطيف بي الولدان أهدج كالرأل\n\nأقيموا بني لبنى صدور ركابكم\nفكل منايا النفس خير من الهزل\n\nفإنكم لن تبلغوا كل همتي\nولا أربي حتى تروا منبت الأثل\n\nفلو كنت مثلوج الفؤاد، إذا بدت\nبلا الأعادي لا أمر ولا أحلي\n\nرجعت على حرسين إذ قال مالك\nهلكت، وهل يلحى، على بغية، مثلي\n\nلعل انطلاقي في البلاد ورحلتي\nوشدي حيازيم المطية بالرحل\n\nسيدفعني، يوما، إلى رب هجمة\nيدافع عنها بالعقوق وبالبخل\n\nقليل تواليها، وطالب وترها\nإذا صحت فيها بالفوارس والرجل\n\nإذا ما هبطنا منهلا في مخوفة\nبعثنا ربيئا في المرابئ كالجذل\n\nيقلب في الأرض الفضاء بطرفه\nوهن مناخات ومرجلنا يغلي",
+  "scene": {
+    "title": "أليس ورائي أن ادب",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/011.svg",
+    "alt": "أليس ورائي أن ادب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 13,
+  "chapter": "هل يقين ليت شعري (٤)",
+  "form": "verse",
+  "text": "إني ابتكرت من المعادن آلة\nسميتها بالسلم الموسيقي!\n\nإني ليسعدني النجاح وحسبها\nأن توجت بالفوز والتوفيق\n\nتمشت إليها قلوب الشعوب\nوما ذاك إلا بفضل العجم\n\nلقد أبدع الفرس تصويرها\nفحازت رضاء جميع الأمم\n\nوهذبها العرب من بعدهم\nبدر المعاني ونور الحكم\n\nحديثك أنعش مني الفؤاد\nفزدني سرورا بتلك الهمم\n\nسمت وارتقت وعلا نجمها\nوثغر التهاني لها قد بسم\n\nبما نالها من يد الفاتحين\nكبار النفوس كرام الشيم\n\nتجلت على الترك روح الأغاني\nفأوحت إليها بسر النغم\n\nوكانت تفيض هبات الملوك\nعلى النابغين جزيل النعم\n\nوقد أعجز الفن في وصفه\nفصيح اللسان، وأعيا القلم",
+  "scene": {
+    "title": "إني ابتكرت من المعادن",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/013.svg",
+    "alt": "إني ابتكرت من المعادن",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

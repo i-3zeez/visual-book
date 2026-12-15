@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-hassan-ibn-thabit",
+  "title": "من شعر حسّان بن ثابت",
+  "subtitle": "شاعر النبيّ ﷺ",
+  "author": "حسّان بن ثابت الأنصاري",
+  "authorDates": "ت 54هـ / 674م",
+  "language": "ar",
+  "era": "صدر الإسلام، المدينة",
+  "year": 630,
+  "category": "شعر",
+  "description": "مختارات من ديوان حسّان بن ثابت رضي الله عنه، منها همزيّته «عفت ذات الأصابع فالجواء» التي يدافع فيها عن النبيّ ﷺ، ورثاؤه له «بطيبة رسم للرسول ومعهد»، وبائيّته في الأنصار «إنّ الذوائب من فهر وإخوتهم».",
+  "longDescription": [
+    "حسّان شاعر الخزرج في الجاهلية، مدح ملوك الغساسنة، ثم أسلم فصار شاعر النبيّ ﷺ ينافح عنه بلسانه، وقال له النبيّ ﷺ: «اهجُهم وجبريلُ معك».",
+    "في شعره صورة حيّة للمدينة في عصر النبوّة، وأبلغه رثاؤه للنبيّ ﷺ بعد وفاته."
+  ],
+  "cover": {
+    "src": "/books/min-shir-hassan-ibn-thabit/cover.svg",
+    "alt": "غلاف من شعر حسّان بن ثابت",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a3a",
+  "tags": [
+    "شعر مخضرم",
+    "المديح النبوي",
+    "صدر الإسلام"
+  ],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«ديوان حسّان بن ثابت الأنصاري» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0075AH/blob/master/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 674م.",
+    "fidelityNote": "مختارات: 6 قصائد (182 بيتاً) من «ديوان حسّان بن ثابت الأنصاري» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 17,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للمدينة المنوّرة القديمة والنخيل والجبال: بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 674,
+    "authorDeathNote": "توفي بالمدينة في خلافة معاوية",
+    "firstPublicationYear": 630,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان حسّان بن ثابت الأنصاري» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0075AH/blob/master/data/0054HassanIbnThabit/0054HassanIbnThabit.Diwan/0054HassanIbnThabit.Diwan.ShamAY0037912-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 13,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٢١–١٣٠)",
+  "form": "verse",
+  "text": "كأنما الصهباء مقطوب بها\nماء جنى ورد إذا الليل عسا\n\nيمتاحه راشف برد ريقها\nبين بياض الظلم منها واللمى\n\nسقى العقيق فالحزيز فالملا\nإلى النحيت فالقريات الدنى\n\nفالمربد الأعلى الذي تلقى به\nمصارع الأسد بألحاظ المها\n\nمحل كل مقرم سمت به\nمآثر الآباء في فرع العلى\n\nمن الألى جوهرهم إذا اعتزوا\nمن جوهر منه النبي المصطفى صلى\n\nجون أعارته الجنوب جانبا\nمنها وواصت صوبه يد الصبا\n\nنأى يمانيا فلما انتشرت\nأحضانه وامتد كسراه غطا\n\nفجلل الأفق فكل جانب\nمنها كأن من قطره المزن حيا\n\nإذا خبت بروقه عنت لها\nريح الصبا تشب منها ما خبا",
+  "scene": {
+    "title": "كأنما الصهباء مقطوب بها",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/013.svg",
+    "alt": "كأنما الصهباء مقطوب بها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 5,
+  "chapter": "ألم تلمم على الدمن الخوالي (٣)",
+  "form": "verse",
+  "text": "وولى عامدا لطيات فلج\nيراوح بين صون وابتذال\n\nتشق خمائل الدهنا يداه\nكما لعب المقامر بالفيال\n\nوأصبح يقتري الحومان فردا\nكنصل السيف حودث بالصقال\n\nأذلك أم عراقي شتيم\nأرن على نحائص كالمقالي\n\nنفى جحشانها بجماد قو\nخليط ما يلام على الزيال\n\nوأمكنها من الصلبين حتى\nتبينت المخاض من الحيال\n\nشهور الصيف واعتذرت عليه\nنطاف الشيطين من السمال\n\nوذكرها مناهل آجنات\nبحاجة لا تنزح بالدوالي\n\nوأقبلها النجاد وشيعتها\nهواديها كأنضية المغالي\n\nلورد تقلص الغيطان عنه\nيبذ مفازة الخمس الكمال\n\nيجد سحيله ويتير فيه\nويتبعها خنافا في زمال\n\nكأن سحيله شكوى رئيس\nيحاذر من سرايا واغتيال",
+  "scene": {
+    "title": "وولى عامدا لطيات فلج",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/005.svg",
+    "alt": "وولى عامدا لطيات فلج",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

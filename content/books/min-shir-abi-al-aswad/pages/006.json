@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 6,
+  "chapter": "ألا ابلغا عني حصينا رسالة",
+  "form": "verse",
+  "text": "ألا ابلغا عني حصينا رسالة\nفإنك قد قطعت أخرى خلالكا\n\nرأيت زمانا قطع الناس بينهم\nعرى الحق فيه فاقتديت بذالكا\n\nفلو كنت إذ خبرت أنك عامل\nبميسان تعطي الناس من غير مالكا\n\nسألتك أو عرضت بالود بيننا\nلقد كان حقا واجبا بعض ذالكا\n\nوخبرني من كنت أرسلت إنما\nأخذت كتابي معرضا بشمالكا\n\nنظرت إلى عنوانه فنبذته\nكنبذك نعلا أخلقت من نعالكا\n\nحسبت كتابي إذ أتاك معرضا\nلسيبك لم يذهب رجائي هنالكا\n\nنعيم بن معسود حقيق بما أتى\nوأنت بما تأتي حقيق بذالكا",
+  "scene": {
+    "title": "ألا ابلغا عني حصينا",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/006.svg",
+    "alt": "ألا ابلغا عني حصينا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

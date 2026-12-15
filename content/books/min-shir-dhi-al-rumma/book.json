@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-dhi-al-rumma",
+  "title": "من شعر ذي الرمّة",
+  "subtitle": "بائيّته الكبرى وميّة",
+  "author": "ذو الرمّة",
+  "authorDates": "ت 117هـ / 735م",
+  "language": "ar",
+  "era": "العصر الأموي، بادية الدهناء",
+  "year": 720,
+  "category": "شعر",
+  "description": "مختارات من ديوان ذي الرمّة غيلان بن عقبة، أوّلها بائيّته الطويلة «ما بال عينك منها الماء ينسكب» التي قيل إنها نصف شعره، ثم «أمنزلتي ميّ سلام عليكما».",
+  "longDescription": [
+    "ذو الرمّة من بني عديّ من مضر، عاش في بادية الدهناء واليمامة، وأحبّ ميّة بنت مقاتل فأكثر فيها. قال أبو عمرو بن العلاء: خُتم الشعر بذي الرمّة.",
+    "هو شاعر الصحراء بلا منازع: يصف الرمال والظباء والثيران والنوق والسراب والليل وصفاً لا يكاد يُجارى."
+  ],
+  "cover": {
+    "src": "/books/min-shir-dhi-al-rumma/cover.svg",
+    "alt": "غلاف من شعر ذي الرمّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a5a3a",
+  "tags": [
+    "شعر أموي",
+    "وصف",
+    "غزل"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "wonder"
+  ],
+  "source": {
+    "name": "«ديوان ذو الرمّة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0125AH/blob/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.ShamAY0037932-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 735م.",
+    "fidelityNote": "مختارات: 2 قصائد (168 بيتاً) من «ديوان ذو الرمّة» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 735,
+    "authorDeathNote": "توفي في البادية في خلافة هشام",
+    "firstPublicationYear": 720,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان ذو الرمّة» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0125AH/blob/master/data/0117DhuRumma/0117DhuRumma.Diwan/0117DhuRumma.Diwan.ShamAY0037932-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

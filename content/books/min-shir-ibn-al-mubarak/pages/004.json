@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 4,
+  "chapter": "يا جاعل العلم له بازيا",
+  "form": "verse",
+  "text": "يا جاعل العلم له بازيا\nيصطاط أموال المساكين\n\nأحتلت للدنيا ولذاتها\nبحيلة تذهب بالدين\n\nوصرت مجنونا بها بعد ما\nكنت دواء للمجانين\n\nلا تبع الدين بدنيا كما\nيفعل ضلال الرهابين\n\nأين رواياتك في سردها\nعن ابن عون وابن سيرين؟\n\nأين رواياتك والقول في\nلزوم أبواب السلاطين؟\n\nإن قلت أكرهت فماذا كذا\nزل حمار العلم في الطين الإستغناء بالله",
+  "scene": {
+    "title": "يا جاعل العلم له",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/004.svg",
+    "alt": "يا جاعل العلم له",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-farazdaq",
+  "number": 14,
+  "chapter": "أبى الحزن أن أسلى بني وسورة (٣)",
+  "form": "verse",
+  "text": "على حدث لو أن سلمى أصابها\nبمثل بني ارفض منها هضابها\n\nوما زلت أرمي الحرب حتى تركتها\nكسير الجناح ما تدف عقابها\n\nإذا ما امترها الحالبون عصبتها\nعلى الجمر حتى ما يدر عصابها\n\nوأقعت على الأذناب كل قبيلة\nعلى مضض مني، وذلت رقابها\n\nأخ لكما إن عض بالحرب أصبحت\nذلولا، وإن عضت به فل نابها",
+  "scene": {
+    "title": "على حدث لو أن",
+    "description": "البيت الحرام والطائفون حوله من بعيد، بلا وجوه.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-farazdaq/images/014.svg",
+    "alt": "على حدث لو أن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "loyalty",
+    "sorrow"
+  ]
+}

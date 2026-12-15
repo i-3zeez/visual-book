@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 6,
+  "chapter": "لو كنت أعجب من شيء لأعجبني",
+  "form": "verse",
+  "text": "لو كنت أعجب من شيء لأعجبني\nسعي الفتى وهو مخبوء له القدر\n\nيسعى الفتى لأمور ليس مدركها\nوالنفس واحدة والهم منتشر\n\nوالمرء ما عاش ممدود له أمل\nلا تنتهي العين حتى ينتهي الأثر",
+  "scene": {
+    "title": "لو كنت أعجب من",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/006.svg",
+    "alt": "لو كنت أعجب من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

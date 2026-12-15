@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-qays-lubna",
+  "title": "من شعر قيس بن ذريح",
+  "subtitle": "قيس لبنى",
+  "author": "قيس بن ذريح",
+  "authorDates": "ت نحو 68هـ / 688م",
+  "language": "ar",
+  "era": "العصر الأموي، الحجاز",
+  "year": 670,
+  "category": "شعر",
+  "description": "مختارات من شعر قيس بن ذريح الكناني الذي تزوّج لبنى ثم أكرهه أبوه على طلاقها فعاش يبكيها، منها «تكاد بلاد الله يا أمّ معمر بما رحبت يوماً عليّ تضيق» و«تعلّق روحي روحها قبل خلقنا».",
+  "longDescription": [
+    "قيس من كنانة من أهل الحجاز، كان رضيع الحسين بن علي رضي الله عنهما فيما يروى. وقصّته مع لبنى من أشهر قصص الحبّ العذري في «الأغاني».",
+    "شعره كلّه في لبنى: ندم على الطلاق، وحنين إلى ديارها، وشكوى إلى الله."
+  ],
+  "cover": {
+    "src": "/books/min-shir-qays-lubna/cover.svg",
+    "alt": "غلاف من شعر قيس بن ذريح",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a4a",
+  "tags": [
+    "شعر أموي",
+    "الغزل العذري",
+    "العشّاق"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ],
+  "source": {
+    "name": "«ديوان قيس بن ذريح» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0075AH/blob/master/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 688م.",
+    "fidelityNote": "مختارات: 11 قصائد (154 بيتاً) من «ديوان قيس بن ذريح» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 688,
+    "authorDeathNote": "توفي في أوائل العصر الأموي",
+    "firstPublicationYear": 670,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان قيس بن ذريح» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0075AH/blob/master/data/0068QaysIbnDharihLubna/0068QaysIbnDharihLubna.Diwan/0068QaysIbnDharihLubna.Diwan.ShamAY0037908-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 2,
+  "chapter": "أعيني جودا ولا تجمدا",
+  "form": "verse",
+  "text": "أعيني جودا ولا تجمدا\nألا تبكيان لصخر الندى؟\n\nألا تبكيان الجريء الجميل\nألا تبكيان الفتى السيدا؟\n\nطويل النجاد رفيع العما\nساد عشيرته أمردا\n\nإذا القوم مدوا بأيديهم\nإلى المجد مد إليه يدا\n\nفنال الذي فوق أيديهم\nمن المجد ثم مضى مصعدا\n\nيكلفه القوم ما عالهم\nوإن كان أصغرهم مولدا\n\nترى المجد يهوي إلى بيته\nيرى افضل الكسب ان يحمدا\n\nوان ذكر المجد الفيته\nتأزر بالمجد ثم ارتدى",
+  "scene": {
+    "title": "أعيني جودا ولا تجمدا",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/002.svg",
+    "alt": "أعيني جودا ولا تجمدا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

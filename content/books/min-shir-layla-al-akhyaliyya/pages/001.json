@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-layla-al-akhyaliyya",
+  "number": 1,
+  "chapter": "طربت وما هذا بساعة مطرب (١)",
+  "form": "verse",
+  "text": "طربت وما هذا بساعة مطرب\nإلى الحي حلوا بين عاذ فجبجب\n\nقديمافأمست دارهم قد تلعبت\nبها خرقات الريح من كل ملعب\n\nوكم قد رأى رائيهم ورأيته\nبها لي من عم كريم ومن أب\n\nفوارس من آل النفاضة سادة\nومن آل كعب سؤدد غير معقب\n\nوحي حريد قد صبحنا بغارة\nفلم يمس بيت منهم تحت كوكب\n\nسننا عليهم، كل جرداء شطبة\nلجوج تباري كل أجرد شرجب\n\nأجش هزيم في الخبارإذا انتحى\nهوادي عطفيه العنان مقرب\n\nلوحشيها من جانبي زفيانها\nحفيف كخذروف الوليد المنقب\n\nإذا جاش بالماء الحميم سجالها\nنضخن به نضح البمزاد المسرب\n\nفذر ذا، ولكن تمنيت راكبا\nإذا قال قولا صادقا لم يكذب\n\nله ناقة عندي وساع وكورها\nكلا مرفقيها عن رحاها بمجذب\n\nإذا حركتها رحلة جنحت به\nجنوح القطاة تنتحي كل سبسب",
+  "scene": {
+    "title": "طربت وما هذا بساعة",
+    "description": "فارس وحيد يعبر بادية عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/images/001.svg",
+    "alt": "طربت وما هذا بساعة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 5,
+  "chapter": "أنكرت سقم مذاب الجسد (٥)",
+  "form": "verse",
+  "text": "سمهري أحرقت شعلته\nكل روح في غدير الزرد\n\nأنت ذاك الأسد الورد فهل\nكان في رمحك سم الأسود\n\nأعناق البهم استحسنته\nوهو برد أم عتاق الجرد\n\nدمت في الملك لمعنى مادح\nينظم الفخر، وجدوى مجتد\n\nوبنات من فضيح مفلق\nيشهد الفضل له في المشهد\n\nفهو بالإحسان في ألفاظها\nمحسن صيد المعاني الشرد\n\nفي بيوت أذنت فيها العلى\nلك بالتقريظ في كل ند\n\nقد تناهى في عروض فهي لا\nيعرض الهدم لها في المسند\n\nفإذا أثنت عليكم فتقت\nلكم مسك الثناء الأبدي\n\nوإذا استحيت من المجد أتى\nمعربا عنها لسان المنشد",
+  "scene": {
+    "title": "سمهري أحرقت شعلته",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/005.svg",
+    "alt": "سمهري أحرقت شعلته",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

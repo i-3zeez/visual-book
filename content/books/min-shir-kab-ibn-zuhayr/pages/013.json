@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 13,
+  "chapter": "وهاجرة لا تستريد ظباؤها (٣)",
+  "form": "verse",
+  "text": "لطيف كصداد الصفا لاتغره\nبمرتقب وحشية وهو حازم\n\nأخو قترات لا يزال كأنه\nإذا لم يصب صيدا من الوحش غارم\n\nيقلب حشرات ويختار نابل\nمن الريش ما التفت عليه القوادم\n\nصدرن رواء عن أسنة صلب\nيقئن ويقطرن السمام سلاجم\n\nوصفراء شكتها الاسرة عودها\nعلى الطل والأنداء أحمر كاتم\n\nإذا أطر المربوع منها ترنمت\nكما أرزمت بكر على البو رائم\n\nفاوردها في عكوة الليلي جوشنا\nلأكفالها حتى أتى الماء لازم\n\nفلما أراد الصوت يوما وأشرعت\nزوى سهمه عاو من الجن صارم\n\nفمر على ملس النواشر قلما\nتثبطهن بالخبار الجراثم\n\nومر بأكناف اليدين نضيه\nوللحتف أحيانا عن النفس عاجم\n\nيعض بإبهام اليدين تندما\nولهف سرا أمه وهو نادم\n\nوقال ألا في خيبة أنت من يد\nوجذ بذي إثر بنانك جاذم",
+  "scene": {
+    "title": "لطيف كصداد الصفا لاتغره",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/013.svg",
+    "alt": "لطيف كصداد الصفا لاتغره",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

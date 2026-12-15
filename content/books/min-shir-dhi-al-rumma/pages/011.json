@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-dhi-al-rumma",
+  "number": 11,
+  "chapter": "ما بال عينك منها الماء ينسكب (١١)",
+  "form": "verse",
+  "text": "له عليهن بالخلصآء مرتعة\nإلا الدهاس وأم برة وأب\n\nكأنما فلقت عنها ببلقعة\nجماجم يبس أنو حنظل خرب\n\nمما تقيض عن عوج معطفة\nكأنها شامل أبشارها جرب\n\nأشداقها كصدوع النبع في قلل\nمثل الدحاريج لم ينبت بها الزغب\n\nكأن أعناقها كراث سآئفة\nطارت لفائفه أو هيشر سلب",
+  "scene": {
+    "title": "له عليهن بالخلصآء مرتعة",
+    "description": "رمال الدهناء الحمراء وظباء عند الأفق.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-dhi-al-rumma/images/011.svg",
+    "alt": "له عليهن بالخلصآء مرتعة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "wonder"
+  ]
+}

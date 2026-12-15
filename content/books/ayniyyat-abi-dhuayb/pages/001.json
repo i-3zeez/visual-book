@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 1,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "أمن المنون وريبها تتوجع؟\nوالدهر ليس بمعتب من يجزع\n\nقالت أميمة: ما لجسمك شاحبا\nمنذ ابتذلت ومثل مالك ينفع؟\n\nأم ما لجنبك لا يلائم مضجعا\nإلا أقض عليك ذاك المضجع\n\nفأجبتها أن ما لجسمى أنه\nأودى بني من البلاد فودعوا\n\nأودى بني وأعقبوني غصة\nبعد الرقاد وعبرة لا تقلع\n\nسبقوا هوى وأعنقوا لهواهم\nفتخرموا ولكل جنب مصرع\n\nفعبرت بعدهم بعيش ناصب\nوإخال أني لاحق مستتبع\n\nولقد حرصت بأن أدافع عنهم\nفإذا المنية أقبلت لا تدفع\n\nوإذا المنية أنشبت أظفارها\nألفيت كل تميمة لا تنفع\n\nفالعين بعدهم كأن حداقها\nسملت بشوك فهي عور تدمع",
+  "scene": {
+    "title": "أمن المنون وريبها تتوجع؟",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/001.svg",
+    "alt": "أمن المنون وريبها تتوجع؟",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 8,
+  "chapter": "أرى العنقاء، تكبر أن تصادا (٤)",
+  "form": "verse",
+  "text": "ويظهر لي مودته، مقالا؛\nويبغضني ضميرا واعتقادا\n\nفلا، وأبيك، ما أخشى انتفاضا\nولا وأبيك، ما أرجو ازديادا\n\nلي الشرف الذي يطأ الثريا\nمع الفضل الذي بهر العبادا\n\nوكم عين تؤمل أن تراني\nوتفقد عند رؤيتي السوادا\n\nطلعت عليهم واليوم طفل\nكأن على مشارقه جسادا\n\nإذا نزل الضيوف ولم يريحوا\nكرام سوامهم، عقروا الجيادا .\n\nبناة الشعر ما أكفوا رويا\nولا عرفوا الإجازة والسنادا\n\nعهدت لأحسن الحيين وجها\nوأوهبهم طريفا، أو تلادا\n\nوأطولهم، إذا ركبوا، قناة\nوأرفعهم، إذا نزلوا، عمادا\n\nفتى يهب اللجين المحض جودا\nويدخر الحديد له عتادا\n\nويلبس، من جلود عداه سبتا\nويرفع من رؤوسهم النضادا\n\nأبن الغزو مكتهلا وبدرا\nوعود أن يسود، ولا يسادا",
+  "scene": {
+    "title": "ويظهر لي مودته، مقالا؛",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/008.svg",
+    "alt": "ويظهر لي مودته، مقالا؛",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

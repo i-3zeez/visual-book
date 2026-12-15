@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ali-al-jarim",
+  "title": "من شعر علي الجارم",
+  "subtitle": "شاعر العروبة",
+  "author": "علي الجارم",
+  "authorDates": "1881–1949م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1940,
+  "category": "شعر",
+  "description": "مختارات من ديوان علي الجارم، فيها رثاؤه سعد زغلول «لا الدمع غاض ولا فؤادك سالي»، وتحيّته جزيرة العرب «يا ابنة السابقين من قحطان»، وقصائد في العروبة.",
+  "longDescription": [
+    "علي الجارم من رشيد بمصر، درس في دار العلوم وإنجلترا، وكان مفتشاً للّغة العربية وعضواً في مجمع اللغة العربية، وألّف مع مصطفى أمين «النحو الواضح».",
+    "شعره جزل محافظ على عمود الشعر، وفيه حنين إلى الأندلس وبغداد وجزيرة العرب. والنص من طبعة مؤسسة هنداوي."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ali-al-jarim/cover.svg",
+    "alt": "غلاف من شعر علي الجارم",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a2a",
+  "tags": [
+    "شعر حديث",
+    "رثاء",
+    "وطنيّات"
+  ],
+  "moods": [
+    "pride",
+    "sorrow",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«ديوان علي الجارم» (طبعة مؤسسة هنداوي) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1368CaliJarim/1368CaliJarim.DiwanCaliJarim/1368CaliJarim.DiwanCaliJarim.Hindawi048252913-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1881–1949م.",
+    "fidelityNote": "مختارات: 3 قصائد (175 بيتاً) من «ديوان علي الجارم» (طبعة مؤسسة هنداوي) كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات للنيل والقاهرة القديمة: نخيل وأشرعة ومآذن عند الغروب. بلا أشخاص بارزين.",
+    "promptPrefix": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1949,
+    "authorDeathNote": "توفي بالقاهرة",
+    "firstPublicationYear": 1940,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان علي الجارم» (طبعة مؤسسة هنداوي) في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1368CaliJarim/1368CaliJarim.DiwanCaliJarim/1368CaliJarim.DiwanCaliJarim.Hindawi048252913-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

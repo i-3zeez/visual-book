@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 10,
+  "chapter": "أرى أم حسان الغداة تلومني",
+  "form": "verse",
+  "text": "أرى أم حسان الغداة تلومني\nتخوفني الأعداء والنفس أخوف\n\nتقول سليمى لو أقمت لسرنا\nولم تدر أني للمقام أطوف\n\nلعل الذي خوفتنا من أمامنا\nيصادفه، في أهله، المتخلف\n\nإذا قلت: قد جاء الغنى، حال دونه\nأبو صبية يشكو المفاقر أعجف\n\nله خلة لا يدخل الحق دونها\nكريم أصابته خطوب تجرف\n\nفإني لمستاف البلاد بسربة\nفمبلغ نفسي عذرها أو مطوف\n\nرأيت بني لبنى عليهم غضاضة\nبيوتهم، وسط الحلول، التكنف\n\nأرى أم سرياح غدت في ظعائن\nتأمل، من شام العراق، تطوف",
+  "scene": {
+    "title": "أرى أم حسان الغداة",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/010.svg",
+    "alt": "أرى أم حسان الغداة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

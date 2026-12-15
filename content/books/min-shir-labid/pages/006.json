@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 6,
+  "chapter": "ألم تلمم على الدمن الخوالي (٤)",
+  "form": "verse",
+  "text": "تبكي شارب أسرت عليه\nعتيق البابلية في القلال\n\nتذكر شجوه وتقاذفته\nمشعشعة بمغروض زلال\n\nإذا اجتمعت وأحوذ جانبيها\nوأوردها على عوج طوال\n\nرفعن سرادقا في يوم ريح\nيصفق بين ميل واعتدال\n\nفأوردها العراك ولم يذدها\nولم يشفق على نغص الدخال\n\nيفرج بالسنابك عن شريب\nيروع قلوب أجواف غلال\n\nيرجع في الصوى بمهضمات\nيجبن الصدر، من قصب العوالي\n\nأصاح ترى بريقا هب وهنا\nكمصباح الشعيلة في الذبال\n\nأرقت له وأنجد بعد هدء\nوأصحابي على شعب الرحال\n\nيضيء ربابه في المزن حبشا\nقياما بالحراب وبالإلال\n\nكأن مصفحات في ذراه\nوأنواحا عليهن المآلي\n\nفأفرع في الرباب يقود بلقا\nمجوفة تذب عن السخال",
+  "scene": {
+    "title": "تبكي شارب أسرت عليه",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/006.svg",
+    "alt": "تبكي شارب أسرت عليه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 11,
+  "chapter": "صنت نفسي عما يدنس نفسي (٢)",
+  "form": "verse",
+  "text": "ذكرتنيهم الخطوب التوالي\nولقد تذكر الخطوب وتنسي\n\nوهم خافضون في ظل عال\nمشرف يحسر العيون ويخسي\n\nمغلق بابه على جبل القبق\nق إلى دارتي خلاط ومكس\n\nحلل لم تكن كأطلال سعدى\nفي قفار من البسابس، ملس\n\nومساع، لولا المحاباة مني\nلم تطقها مسعاة عنس وعبس\n\nليس يدرى: أصنع إنس لجن\nسكنوه أم صنع جن لإنس\n\nغير أني أراه يشهد أن لم يك\nبانيه في الملوك بنكس\n\nفكأني أرى المراتب والقوم\nم، إذا ما بلغت آخر حسي\n\nوكأن الوفود ضاحين حسرى\nمن وقوف خلف الزحام وخنس\n\nوكأن القيان، وسط المقا\nصير، يرجحن بين حو ولعس\n\nوكأن اللقاء أول من أم\nس، ووشك الفراق أول أمس\n\nوكأن الذي يريد اتباعا\nطامع في لحوقهم صبح خمس",
+  "scene": {
+    "title": "ذكرتنيهم الخطوب التوالي",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/011.svg",
+    "alt": "ذكرتنيهم الخطوب التوالي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

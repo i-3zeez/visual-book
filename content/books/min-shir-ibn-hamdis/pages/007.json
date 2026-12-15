@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 7,
+  "chapter": "قضت في الصبا النفس أوطارها (٢)",
+  "form": "verse",
+  "text": "هدانا إليها شذا قهوة\nتذيع لأنفك أسرارها\n\nفما فاز بالمسك إلا فتى\nتيمم دارين أو دارها\n\nكأن نوافجه عندها\nدنان مضمنة قارها\n\nطرحت بميزانها درهمي\nفأجرت من الدن دينارها\n\nخطبنا بنات لها أربعا\nليفترع اللهو أبكارها\n\nمن اللائي أعصار زهر النجوم\nتكاد تطاول أعمارها\n\nتريك عرائسها أيديا\nطوالا تصافح أخصارها\n\nتفرس في شمه طيبها\nمجيد الفراسة فاختارها\n\nفتى دارس الخمر حتى درى\nعصير الخمور وأعصارها\n\nيعد لما شئت من قهوة\nسنيها ويعرف خمارها\n\nوعدنا إلى هالة أطلعت\nعلى قضب البان أقمارها\n\nيرى ملك اللهو فيها الهموم\nتثور فيقتل ثوارها",
+  "scene": {
+    "title": "هدانا إليها شذا قهوة",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/007.svg",
+    "alt": "هدانا إليها شذا قهوة",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

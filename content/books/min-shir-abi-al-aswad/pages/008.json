@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 8,
+  "chapter": "إذا أنت حاولت البراءة فاجتنب",
+  "form": "verse",
+  "text": "إذا أنت حاولت البراءة فاجتنب\nحرا كل أمر تعتريه المعاذر\n\nفقد تسلم المرء المعاذير للردى\nفيردى وقد تردي البريء الجرائر\n\nوشاعر سوء غره أن ترادفت\nله المفخمون القول إنك شاعر\n\nعطفت عليه مرة فتركته\nلما كان يرضى قبلها وهو حاقر\n\nبقافية حذاء سهل رويها\nكسرد الصناع ليس فيه تواتر\n\nنطقت ولم يعجز علي رويها\nوللقول أبواب ترى ومخاصر\n\nيعدي الكرى عن عينه وهو ناعس\nإذا انتصف الليل المكل المسافر\n\nإذا ما قضاها عاد فيها كأنه\nللذته سكران أو متساكر",
+  "scene": {
+    "title": "إذا أنت حاولت البراءة",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/008.svg",
+    "alt": "إذا أنت حاولت البراءة",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

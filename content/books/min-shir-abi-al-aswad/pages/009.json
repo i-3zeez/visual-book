@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 9,
+  "chapter": "ألم تر اني والتكرم شيمتي",
+  "form": "verse",
+  "text": "ألم تر اني والتكرم شيمتي\nوكل امرىء جار على ما تعودا\n\nأطهر أثوابي من الغدر والخنا\nوأنحو إلى ما كان خيرا وأمجدا\n\nوشاعر سوء يهضم القول كله\nإذا قال أقوى ما يقول وأسندا\n\nصفحت له بعد الأناة فرعته\nبحرباء لم يعلم لها كيف أرصدا\n\nوإني لذو حلم كثير وإنني\nكثيرا لأشفي داء من كان أصيدا\n\nأجود على المولى إذا زل حلمه\nبحلمي وكان العود أبقى وأحمدا\n\nوكنت إذا المولى بدالي غشه\nتجاوزت عنه واستدمت به غدا\n\nلتحكمه الأيام أو لترده\nعلي ولم أبسط لسانا ولا يدا",
+  "scene": {
+    "title": "ألم تر اني والتكرم",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/009.svg",
+    "alt": "ألم تر اني والتكرم",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

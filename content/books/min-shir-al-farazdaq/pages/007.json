@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-farazdaq",
+  "number": 7,
+  "chapter": "زارت سكينة أطلاحا أناخ بهم (٤)",
+  "form": "verse",
+  "text": "وقد حمدت بأخلاق خبرت بها\nوإنما، يا ابن ليلى، يحمد الخبر\n\nسخاوة من ندى مروان أعرفها\nوالطعن للخيل في أكتافها زور\n\nونائل لابن ليلى لو تضمنه\nسيل الفرات لأمسى وهو محتقر\n\nوكان آل أبي العاصي إذا غضبوا\nلا ينقصون إذا ما استحصد المرر\n\nيأبى لهم طول أيديهم وأن لهم\nمجد الرهان إذا ما أعظم الخطر\n\nإن عاقبوا فالمنايا من عقوبتهم\nوإن عفوا فذوو الأحلام إن قدروا\n\nكم فرق الله من كيد وجمعه\nبهم، وأطفأ من نار لها شرر\n\nولن يزال إمام منهم ملك\nإليه يشخص فوق المنبر البصير",
+  "scene": {
+    "title": "وقد حمدت بأخلاق خبرت",
+    "description": "البيت الحرام والطائفون حوله من بعيد، بلا وجوه.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-farazdaq/images/007.svg",
+    "alt": "وقد حمدت بأخلاق خبرت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "loyalty",
+    "sorrow"
+  ]
+}

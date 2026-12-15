@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 12,
+  "chapter": "الا عللاني قبل أن يأتي الموت (٤)",
+  "form": "verse",
+  "text": "وكنت امرأ مني التصابي الذي ترى\nفقد بلغت مني النهى، فتناهيت\n\nوقلت ألا يا نفس هل بعد شيبة\nنذير، فما عذري، غذا ما تماديت\n\nوقد أبصرت عيني المنية تنتضي\nسيوف مشيبي فوق رأسي وأشفيت\n\nفخليت سلطان التصابي لأهله\nوأدبرت عم شأن الغوي، ووليت\n\nفما انا لولا الذكر ما قد علمتم\nأطعت عذولي، بعدما كنت عاصيت\n\nوقالوا: مشيب الرأس يحدو إلى الردى\nفقلت: أراني قد قربت، ودانيت\n\nتبدل قلبي ما تبدل مفرقي\nبياض تقاي، قد نزعت وأبقيت\n\nوقد طال ما أترعت كأسي من الصبا\nزمانا، فقد عطلت كأسي، وأفضيت",
+  "scene": {
+    "title": "وكنت امرأ مني التصابي",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/012.svg",
+    "alt": "وكنت امرأ مني التصابي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 2,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "وكذاك الحب ما أشجعه\nيركب الهول ويعصي من وزع\n\nفأبيت الليل ما أرقده\nوبعيني إذا نجم طلع\n\nوإذا ما قلت ليل قد مضى\nعطف الأول منه فرجع\n\nيسحب الليل نجوما ظلعا\nفتواليها بطيئات التبع\n\nويزجيها على إبطائها\nمغرب اللون إذا اللون انقشع\n\nفدعاني حب سلمى بعدما\nذهب الجدة مني والريع\n\nخبلتني ثم لما تشفني\nففؤادي كل أوب ما اجتمع\n\nودعتني برقاها إنها\nتنزل الأعصم من رأس اليفع\n\nتسمع الحداث قولا حسنا\nلو أرادوا غيره لم يستمع\n\nكم قطعنا دون سلمى مهمها\nنازح الغور إذا الآل لمع",
+  "scene": {
+    "title": "وكذاك الحب ما أشجعه",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/002.svg",
+    "alt": "وكذاك الحب ما أشجعه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

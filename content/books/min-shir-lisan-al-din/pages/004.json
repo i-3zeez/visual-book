@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-lisan-al-din",
+  "number": 4,
+  "chapter": "زارت وقد صرف العنان الغيهب (٤)",
+  "form": "verse",
+  "text": "والشرع يعتبر الظنون وسيما\nظن يكاد الحق فيه يغلب\n\nكلني لعلمي في صحابي إنني\nبهم خبير ماهر ومجرب\n\nلك ظاهر منهم حكمت به ولي\nمنهم بواطن عن عيانك غيب\n\nسيان منهم واصل أو هاجر\nأو عاذر أو عاذل ومؤنب\n\nمهما جفاني صاحب في الناس لي\nسعة وفي عرض البسيطة مذهب\n\nلا تستقر على التنافس صحبة\nومودة الأكفاء أمر يصعب\n\nوالماء إن ألف الثواء تغيرت\nأوصافه وعلا عليه الطحلب\n\nإن الصداقة لفظة مدلولها\nفي الدهر كالعنقاء بل هو أغرب\n\nكم فضة فضت وكم من ضيعة\nضاعت وكم ذهب رأينا يذهب\n\nإلا الصداقة فهي ذخر خالد\nأسمى وأسنى ما اكتسبت وتكسب\n\nوإذا رضيت وقد رضيت فليس لي\nعلم بمن يرضى ومن يغضب\n\nوإذا بقيت فلست أبكي من مضى\nلم لا وأنت الأهل عندي والأب",
+  "scene": {
+    "title": "والشرع يعتبر الظنون وسيما",
+    "description": "قصر الحمراء فوق غرناطة عند الأصيل.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-lisan-al-din/images/004.svg",
+    "alt": "والشرع يعتبر الظنون وسيما",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "love"
+  ]
+}

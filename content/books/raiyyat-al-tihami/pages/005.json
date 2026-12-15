@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 5,
+  "chapter": "رائيّة التهامي (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "واستل من أتربه ولداته\nكالمقلة استلت من الأشفار\n\nفكأن قلبي قبره وكأنه\nفي طيه سر من الأسرار\n\nإن يحتقر صغرا فرب مفخم\nيبدو ضئيل الشخص للنظار\n\nإن الكواكب في علو محلها\nلترى صغارا وهي غير صغار\n\nولد المعزى بعضه فإذا انقضى\nبعض الفتى فالكل في الآثار\n\nأبكيه ثم أقول معتذرا له\nوفقت حين تركت ألأم دار\n\nجاورت أعدائي وجاور ربه\nشتان بين جواره وجواري\n\nأشكو بعادك لي وأنت بموضع\nلولا الردى لسمعت فيه سراري\n\nوالشرق نحو الغرب أقرب شقة\nمن بعد تلك الخمسة الأشبار\n\nهيهات قد علقتك أشراك الردى\nواعتاق عمرك عائق الأعمار",
+  "scene": {
+    "title": "واستل من أتربه ولداته",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/005.svg",
+    "alt": "واستل من أتربه ولداته",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

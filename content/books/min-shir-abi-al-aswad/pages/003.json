@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 3,
+  "chapter": "يا ناعي الدين الذي ينعى التقى",
+  "form": "verse",
+  "text": "يا ناعي الدين الذي ينعى التقى\nقم فانعه والبيت ذا الأستار\n\nأبني علي آل بيت محمد\nبالطف تقتلهم جفاة نزار\n\nسبحان ذي العرش العلي مكانه\nأني يكابره ذوو الأوزار\n\nأبني قشير إنني أدعوكم\nللحق قبل ضلالة وخسار\n\nقودوا الجياد لنصر آل محمد\nليكون سهمكم مع الأنصار\n\nكونوا لهم جننا وذودوا عنهم\nأشياع كل منافق جبار\n\nوتقدموا في سهمكم من هاشم\nخير البرية في كتاب الباري",
+  "scene": {
+    "title": "يا ناعي الدين الذي",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/003.svg",
+    "alt": "يا ناعي الدين الذي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

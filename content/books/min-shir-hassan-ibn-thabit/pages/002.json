@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 2,
+  "chapter": "عفت ذات الأصابع فالجواء (٢)",
+  "form": "verse",
+  "text": "تظل جيادنا متمطرات\nتلطمهن بالخمر النساء\n\nفإما تعرضوا عنا اعتمرنا\nوكان الفتح، وانكشف الغطاء\n\nوإلا، فاصبروا لجلاد يوم\nيعز الله فيه من يشاء\n\nوجبريل أمين الله فينا\nوروح القدس ليس له كفاء\n\nوقال الله: قد أرسلت عبدا\nيقول الحق إن نفع البلاء\n\nشهدت به، فقوموا صدقوه!\nفقلتم: لا نقوم ولا نشاء\n\nوقال الله: قد يسرت جندا\nهم الأنصار، عرضتها اللقاء\n\nلنا في كل يوم من معد\nسباب، أو قتال، أو هجاء\n\nفنحكم بالقوافي من هجانا\nونضرب حين تختلط الدماء\n\nألا أبلغ أبا سفيان عني\nفأنت مجوف نخب هواء\n\nوأن سيوفنا تركتك عبدا\nوعبد الدار سادتها الإماء\n\nكأن سبيئة من بيت رأس\nتعفيها الروامس والسماء",
+  "scene": {
+    "title": "تظل جيادنا متمطرات",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/002.svg",
+    "alt": "تظل جيادنا متمطرات",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

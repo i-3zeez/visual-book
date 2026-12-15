@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 15,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٤١–١٥٠)",
+  "form": "verse",
+  "text": "نهنهتها مكظومة حتى يرى\nمخضوضعا منها الذي كان طغا\n\nولا أقول إن عرتني نكبة\nقول القنوط انقد في الجوف السلى\n\nقد مارست مني الخطوب مارسا\nيساور الهول إذا الهول علا\n\nلي التواء إن معادي التوى\nولي استواء إن موالي استوى\n\nطعمي الشري للعدو تارة\nوالراح والأري لمن ودي ابتغى\n\nلدن إذا لوينت سهل معطفي\nألوى إذا خوشنت مرهوب الشذا\n\nيعتصم الحلم بجنبي حبوتي\nإذا رياح الطيش طارت بالحبى لا\n\nوقد علت بي رتبا تجاربي\nأشفين بي منها على سبل النهى\n\nإذا امرؤ خيف لإفراط الأذى\nلم يخش مني نزق ولا أذى\n\nمن غير ما وهن ولكني امرؤ\nأصون عرضا لم يدنسه الطخا",
+  "scene": {
+    "title": "نهنهتها مكظومة حتى يرى",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/015.svg",
+    "alt": "نهنهتها مكظومة حتى يرى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 6,
+  "chapter": "أرى العنقاء، تكبر أن تصادا (٢)",
+  "form": "verse",
+  "text": "أأنكرها، ومنبتها فؤادي\nوكيف تناكر الأرض القتادا؟\n\nولو ملأ السهى عينيه مني\nأبر على مدى زحل وزادا\n\nأفل نوائب الأيام، وحدي\nإذا جمعت كتائبها احتشادا\n\nوقد أثبت رجلي في ركاب\nجعلت من الزماع له بدادا\n\nإذا أوطأتها قدمي سهيل\nفلا سقيت خناصرة العهادا .\n\nكأن ظماءهن بنات نعش\nيردن إذا وردنا بنا الثمادا\n\nستعجب من تغشمرها ليال\nتبارينا كوكبها سهادا\n\nكأن فجاجها فقدت حبيبا\nفصيرت الظلام لها حدادا\n\nوقد كتب الضريب بها سطورا\nفخلت الأرض لابسة بجادا .\n\nكأن الزبرقان بها أسير\nتجنب لا يفك ولا يفادى\n\nوبعض الظاعنين كقرن شمس\nيغيب، فإن أضاء الفجر عادا\n\nولكني الشباب إذا تولى\nفجهل إن تروم له ارتدادا",
+  "scene": {
+    "title": "أأنكرها، ومنبتها فؤادي",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/006.svg",
+    "alt": "أأنكرها، ومنبتها فؤادي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

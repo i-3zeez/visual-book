@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 9,
+  "chapter": "تائيّة الإلبيري (الأبيات ٨١–٩٠)",
+  "form": "verse",
+  "text": "تفر من الهجير وتتقيه\nفهلا عن جهنم قد فررتا\n\nولست تطيق أهونها عذابا\nولو كنت الحديد بها لذبتا\n\nفلا تكذب فإن الأمر جد\nوليس كما احتسبت ولا ظننتا\n\nأبا بكر كشف أقل عيبي\nوأكثره ومعظمه سترتا\n\nفقل ما شئت في من المخازي\nوضاعفها فإنك قد صدقتا\n\nومهما عبتني فلفرط علمي\nبباطنتي كأنك قد مدحتا\n\nفلا ترض المعايب فهي عار\nعظيم يورث الإنسان مقتا\n\nوتهوي بالوجيه من الثريا\nوتبدله مكان الفوق تحتا\n\nكما الطاعات تنعلك الدراري\nوتجعلك القريب وإن بعدتا\n\nوتنشر عنك في الدنيا جميلا\nفتلفى البر فيها حيث كنتا",
+  "scene": {
+    "title": "تفر من الهجير وتتقيه",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/009.svg",
+    "alt": "تفر من الهجير وتتقيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

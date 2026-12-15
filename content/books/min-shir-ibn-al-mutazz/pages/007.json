@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 7,
+  "chapter": "من يذود الهموم عن مكروب (٣)",
+  "form": "verse",
+  "text": "رب أعجوبة من الدهر بكر\nوعوان قد راضها تجريبي\n\nرد عني كأس المدام خليلي\nإن نفسي صارت علي حسيبي\n\nوبدت شيبتي، وتم شبابي\nوانتهى عاذلي، ونام رقيبي\n\nوتنحيت عن طريق الغواني\nوالتصابي، وقلت: يا نفس توبي\n\nولقد حث بالمدامة كفي\nشادن، حاذق بصيد القلوب\n\nجاءنا مقبلا، فأي قضيب\nثم ولى عنا، فأي كثيب\n\nولقد أغتدي على طائر العد\nوجواد مسوم يعبوب\n\nفإذا سار دكت الأرض دكا\nبعد إذ رامها بذيل عسيب\n\nقارح زانه خمار من العر\nف يفادي بالسبح والتقريب\n\nضربها زجرها إذا استعمل السو\nط، وعض المطي طول الدروب\n\nإن تريني يا شر ملقى على الفر\nش، وقد مل عائدي وطبيبي\n\nكنت ريحانة المجالس في السل\nم، وحتف الأبطال يوم الحروب",
+  "scene": {
+    "title": "رب أعجوبة من الدهر",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/007.svg",
+    "alt": "رب أعجوبة من الدهر",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

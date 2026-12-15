@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-abi-tammam",
+  "title": "من شعر أبي تمّام",
+  "subtitle": "سوى فتح عمّوريّة",
+  "author": "أبو تمّام",
+  "authorDates": "188–231هـ / 803–845م",
+  "language": "ar",
+  "era": "العصر العبّاسي، بغداد والموصل",
+  "year": 830,
+  "category": "شعر",
+  "description": "مختارات من ديوان أبي تمّام حبيب بن أوس الطائي، منها رائيّته في رثاء محمد بن حميد الطوسي «كذا فليجلّ الخطب وليفدح الأمر»، وبائيّته «على مثلها من أربع وملاعب».",
+  "longDescription": [
+    "أبو تمّام من جاسم بحوران، نشأ فقيراً ثم صار أكبر شعراء عصره، وجمع «الحماسة» أشهر مختارات الشعر العربي. واختلف فيه النقّاد بين مذهب البديع والطبع حتى ألّف الآمدي «الموازنة».",
+    "شعره عميق المعاني كثير الطباق والجناس، ورائيّته في محمد بن حميد من عيون الرثاء."
+  ],
+  "cover": {
+    "src": "/books/min-shir-abi-tammam/cover.svg",
+    "alt": "غلاف من شعر أبي تمّام",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a5a",
+  "tags": [
+    "شعر عبّاسي",
+    "رثاء",
+    "مدح"
+  ],
+  "moods": [
+    "pride",
+    "sorrow",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان أبو تمّام» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0250AH/blob/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 803–845م.",
+    "fidelityNote": "مختارات: 4 قصائد (195 بيتاً) من «ديوان أبو تمّام» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 17,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017"
+  ],
+  "artDirection": {
+    "style": "لوحات لمدن إسلامية قديمة: قباب ومآذن وأسواق ونهر وقلاع، بلا أشخاص بارزين.",
+    "promptPrefix": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 845,
+    "authorDeathNote": "توفي بالموصل",
+    "firstPublicationYear": 830,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أبو تمّام» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0250AH/blob/master/data/0231AbuTamam/0231AbuTamam.Diwan/0231AbuTamam.Diwan.ShamAY0037821-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

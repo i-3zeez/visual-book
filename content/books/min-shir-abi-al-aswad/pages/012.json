@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 12,
+  "chapter": "وساجع في فروع الأيك هيجني",
+  "form": "verse",
+  "text": "وساجع في فروع الأيك هيجني\nلم أدر لم ناح مما بي ولم سجعا\n\nأباكيا إلفه من بعد فرقته\nأم جازعا للنوى من قبل أن تقعا\n\nيدعو حمامته والطير هاجعة\nفما هجعت له ليلا ولا هجعا\n\nموشح سندسا خضر مناكبه\nترى من المسك في أذياله لمعا\n\nله من الآس طوق فوق لبته\nمن البنفسج والخيري قد جمعا\n\nكأنما عب في مسود غالية\nوحل من تحته الكافور فانتقعا\n\nكأن عينيه من حسن اصفرارهما\nفصان من حجر الياقوت قد قطعا\n\nكأن رجليه من حسن احمرارهما\nما رق من شعب المرجان فاتسعا\n\nشكا النوى فبكى خوف الأسى فرمى\nبين الجوانح من أوجاعه وجعا\n\nوالريح تخفضه طورا وترفعه\nطورا فمنخفضا يدعو ومرتفعا\n\nكأنه راهب في رأس صومعة\nيتلو الزبور ونجم الصبح قد طلعا",
+  "scene": {
+    "title": "وساجع في فروع الأيك",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/012.svg",
+    "alt": "وساجع في فروع الأيك",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

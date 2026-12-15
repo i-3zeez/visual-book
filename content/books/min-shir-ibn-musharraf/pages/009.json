@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-musharraf",
+  "number": 9,
+  "chapter": "بات ساهي الطرف والشوق يلح (٤)",
+  "form": "verse",
+  "text": "فتلوا هربا بل خيبا\nما شفوا غيظا وما للزند قدح\n\nغنم بالنطح صالت وأبى\nجبل الإسلام أن يوهيه نطح\n\nوله صحب ليوث همهم\nلدم الكفار في الهيجاء سفح\n\nلم يلاقوا أحدا إلا انثنى\nوتولى وله في العدو جمح\n\nفهم الشجعان إن جاء الضيا\nوهم الرهبان مهما جن جنح\n\nوهم القوم إذا ما عبست\nواكفهرت أوجه للحرب كلح\n\nلا ترى فخرا إذا نالوا ولا\nجزعا إن نالهم في الحرب قرح\n\nكم سقوا حزب العدى كأس الردى\nوهو في الذوق من العلقم صرح\n\nفهم الأنصار للدين لهم\nأبدا في نصرة الإسلام كدح\n\nبذلوا الأنفس والأنفس من\nما لهم لله ما ضنوا وشحوا\n\nحسبهم من مالهم سابغة\nجواد ثم صمصام وسمح\n\nبرسول الله قد نالوا العلا\nوبه تم لهم نصر وفتح",
+  "scene": {
+    "title": "فتلوا هربا بل خيبا",
+    "description": "نخيل الأحساء وعيونها عند الضحى.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-musharraf/images/009.svg",
+    "alt": "فتلوا هربا بل خيبا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "contemplation"
+  ]
+}

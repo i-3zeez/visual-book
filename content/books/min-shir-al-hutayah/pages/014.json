@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 14,
+  "chapter": "زيارات من شعر الحطيئة نأتك أمامة إلا سؤالا (٣)",
+  "form": "verse",
+  "text": "وأطولهم في الندى بسطة\nوأفضلهم حين عدوا فعالا\n\nأتتني لسان فكذبتها\nوما كنت أحذرها أن تقالا\n\nبأن الوشاة بلا جرمة\nأتوك فراموا لديك المحالا\n\nفجئتك معتذرا راجيا\nلعفوك أرهب منك النكالا\n\nفلا تسمعن بي مقال العدا\nولا توكلني هديت الرجالا\n\nفإنك خير من الزبرقان\nأشد نكالا وخير نوالا",
+  "scene": {
+    "title": "وأطولهم في الندى بسطة",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/014.svg",
+    "alt": "وأطولهم في الندى بسطة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

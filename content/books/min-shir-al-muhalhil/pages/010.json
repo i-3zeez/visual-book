@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 10,
+  "chapter": "هل عرفت الغداة من أطلال (١)",
+  "form": "verse",
+  "text": "هل عرفت الغداة من أطلال\nرهن ريح وديمة مهطال\n\nيستبين الحليم فيها رسوما\nدارسات كصنعة العمال\n\nقد رآها وأهلها أهل صدق\nلا يريدون نية الارتحال\n\nيا لقومي للوعة البلبال\nولقتل الكماة والأبطال\n\nولعين تبادر الدمع منها\nلكليب إذ فاقها بانهمال\n\nلكليب إذ الرياح عليه\nناسفات التراب بالأذيال\n\nإنني زائر جموعا لبكر\nبينهم حارث يريد نضالي\n\nقد شفيت الغليل من آل بكر\nأل شيبان بين عم وخال\n\nكيف صبري وقد قتلتم كليبا\nوشقيتم بقتله في الخوالي\n\nفلعمري لأقتلن بكليب\nكل قيل يسمى من الأقيال\n\nولعمري لقد وطئت بني بكر\nبما قد جنوه وطء النعال\n\nلم أدع غير أكلب ونساء\nوإماء حواطب وعيال",
+  "scene": {
+    "title": "هل عرفت الغداة من",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/010.svg",
+    "alt": "هل عرفت الغداة من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

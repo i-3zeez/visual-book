@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 7,
+  "chapter": "أرقت وهاجتني الهموم الحواضر",
+  "form": "verse",
+  "text": "أرقت وهاجتني الهموم الحواضر\nوهم الفتى سار عليه وباكر\n\nولي صاحب قد رابني أو ظلمته\nكذلك ما الخصمان بر وفاجر\n\nإذا قال يلحاني ويعذر نفسه\nوفي الله للمظلوم عز وناصر\n\nوإني امرؤ عندي وعمدا أقوله\nلآتي الذي يأتي امرؤ وهو خابر\n\nلسانان معسول عليه غراوة\nوآخر مذروب عليه الشراشر\n\nيبيتان عندي ثم كل إذا غدا\nبكل كلام قاله الناس ماهر\n\nوكان الذي يلقى الوعوثة منهما\nعلى سبل قد أنهجتها العيائر",
+  "scene": {
+    "title": "أرقت وهاجتني الهموم الحواضر",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/007.svg",
+    "alt": "أرقت وهاجتني الهموم الحواضر",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

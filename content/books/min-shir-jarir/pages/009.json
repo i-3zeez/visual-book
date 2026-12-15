@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 9,
+  "chapter": "ألا حي المنازل والخياما (٢)",
+  "form": "verse",
+  "text": "كأني، إن أمامة حلأتني\nأرى الأشراب آجنة سداما\n\nكصاد ظل محتما لشرب\nفلاب على شرائعه، وحاما\n\nولو شاءت أمامة قد نقعنا\nبعذب بارد يشفي السقاما\n\nفما عصماء لا تحنو لالف\nترعى في ذرى الهضب البشاما\n\nترى نبل الرماة تطيش عنها\nوان أخذ الرماة لها سهاما\n\nموقاة، إذا ترمى، صيود\nملقاة إذا ترمى الكراما\n\nبأنور من أمامة، حين ترجو\nجداها، أو تروم لها مراما\n\nكما تنأى إذا ما قلت تدنو\nشموس الخيل حاذرت اللجاما\n\nفا، سألوك عنها فاجل عنها\nبما لا شك فيه، ولا خصاما\n\nوقد حلت أمامة بطن واد\nبه نخل وقابلت الرغاما\n\nتزينها النعيم به فتمت\nكقرن الشمس زايلت الجهاما\n\nكأن المرط ذا الأنيار يكسي\nإذا اتزرت به، عقدا ركاما",
+  "scene": {
+    "title": "كأني، إن أمامة حلأتني",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/009.svg",
+    "alt": "كأني، إن أمامة حلأتني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

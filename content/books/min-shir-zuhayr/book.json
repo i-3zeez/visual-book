@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-zuhayr",
+  "title": "من شعر زهير بن أبي سلمى",
+  "subtitle": "مدائحه وحِكمه سوى المعلّقة",
+  "author": "زهير بن أبي سلمى",
+  "authorDates": "ت نحو 609م",
+  "language": "ar",
+  "era": "العصر الجاهلي، نجد",
+  "year": 600,
+  "category": "شعر",
+  "description": "مختارات من ديوان زهير بن أبي سلمى غير معلّقته، فيها مدائحه في هرم بن سنان والحارث بن عوف اللذين حملا ديات حرب داحس والغبراء، ووقفات على الديار وحِكَم في الدهر والناس.",
+  "longDescription": [
+    "زهير من مزينة، نشأ في غطفان، وكان يُسمّى شاعر الحِكمة لأنه يُنقّح قصائده حولاً كاملاً فسُمّيت «الحوليّات». وابناه كعب وبُجير شاعران أدركا الإسلام.",
+    "مدح زهير لا يقوم على المبالغة، بل على أفعال الممدوح في الصلح وحقن الدماء، وتختلط فيه الحكمة بالوصف."
+  ],
+  "cover": {
+    "src": "/books/min-shir-zuhayr/cover.svg",
+    "alt": "غلاف من شعر زهير بن أبي سلمى",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a5a2a",
+  "tags": [
+    "شعر جاهلي",
+    "حكمة",
+    "مدح"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "generosity"
+  ],
+  "source": {
+    "name": "«ديوان زهير بن أبي سلمى» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.ShamAY0037933-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر ت نحو 609م.",
+    "fidelityNote": "مختارات: 4 قصائد (161 بيتاً) من «ديوان زهير بن أبي سلمى» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 609,
+    "authorDeathNote": "توفي قبيل البعثة",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان زهير بن أبي سلمى» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001ZuhayrIbnAbiSulma/0001ZuhayrIbnAbiSulma.Diwan/0001ZuhayrIbnAbiSulma.Diwan.ShamAY0037933-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 2,
+  "chapter": "الحق أبلج واضح المنهاج (١)",
+  "form": "verse",
+  "text": "الحق أبلج واضح المنهاج\nوالبدر يشرق في الظلام الداجي\n\nوالسيف يعدل ميل كل مخالف\nعميت بصيرته عن المنهاج\n\nوإذا المعاقل أرتجت أبوابها\nفالسيف يفتح قفل كل رتاج\n\nنشر الخليفة للخلاف عزيمة\nطوت البلاد بجحفل رجراج\n\nجيش يلف كتائبا بكتائب\nويضم أفواجا إلى أفواج\n\nوتراه يأفر بالقنابل والقنا\nكالبحر عند تلاطم الأمواج\n\nمتقاذف العبرين تخفق بالصبا\nراياته، متدافع الأمواج\n\nمن كل لاحقة الأباطل شدف\nرحب الصدور أمنية الأثباج\n\nوترى الحديد فتقشعر جلودها\nخوف الطعان غداة كل نهاج\n\nدهم كأسدفةالظلام، وبعضها\nصفر المناظر كاصفرار العاج\n\nمن كل سامي الأخدعين كأنما\nنيطت شكائمه بجذع الساج\n\nلما جفلن إلى بلاي عشية\nأقوت معاهدها من الأعلاج",
+  "scene": {
+    "title": "الحق أبلج واضح المنهاج",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/002.svg",
+    "alt": "الحق أبلج واضح المنهاج",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

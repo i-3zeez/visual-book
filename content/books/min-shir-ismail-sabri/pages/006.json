@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 6,
+  "chapter": "ألا من لي بنظم كاللآلي (١)",
+  "form": "verse",
+  "text": "ألا من لي بنظم كاللآلي\nأقلد منه أجياد الليالي\n\nومن لي أن أحليه بشكر\nتضئ به فرائده الغوالي\n\nوأهدي من محاسنه عقودا\nلأهل الفضل أرباب النوال\n\nرجال الخير أشراف السجايا\nكرام العصر خطاب المعالي\n\nفمنكم كل سمح أريحي\nتحلى بالفضائل والكمال\n\nومنكم كل محترم شريف\nكريم في العطايا والخصال\n\nتجمعتم فألفتم قلوبا\nوبرهنتم على حسن اتصال\n\nوهذي ليلة أحييتموها\nلذكرى من تبدى كالهلال\n\nشريف العنصرين عريق مجد\nكريم الراحتين عزيز خال\n\nتزاحمت القلوب عليه حتى\nتشاغلت العيون عن الغزال!\n\nعلقت به فتيمني هواه\nوهمت به فأنعشني خيالي\n\nدخلت بحبه بستان وجدي\nفألفيت الطيور على الدوالي",
+  "scene": {
+    "title": "ألا من لي بنظم",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/006.svg",
+    "alt": "ألا من لي بنظم",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 6,
+  "chapter": "هو الفتح منظوما على إثره الفتح (٣)",
+  "form": "verse",
+  "text": "أقمنا عليها اللهو في يوم عيدهم\nفكم لهم فصحا به قطع الفصح\n\nألا تعست تلك الوجوه وقبحت\nفما خلقا إلا لها التعس والقبح\n\nفيا وقعة أنست وقيعة راهط\nويا عزمة من دونها البطن والنطح\n\nويا ليلة أبقت لنا العز دهرنا\nوذلا على الأعداء جل به الترح\n\nبدولة عبد الله ذي العز والتقى\nيحبر في أدنى مقاماته المدح",
+  "scene": {
+    "title": "أقمنا عليها اللهو في",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/006.svg",
+    "alt": "أقمنا عليها اللهو في",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 16,
+  "chapter": "ريحانة الفجر قد أطلت (٤)",
+  "form": "verse",
+  "text": "والخلق في عصره تملت\nغنائما ليس تحصر\n\nمولاي يا نكتة الزمان\nدار بما ترتضي الفلك\n\nحللت باليمن والأمان\nكل مليك وما ملك\n\nلم يدر وصفي ولا عياني\nأملك أنت ام ملك\n\nجنودك الغلب حيث حلت\nبالفتح والنصر تخفر\n\nوعادة الله فيك دلت\nأنك بالكفر تظفر\n\nيا آية الله في الكمال\nومخجل البدر في التمام\n\nقدمت بالعز والجلال\nوالدهر في ثغره ابتسام\n\nيختال في حلة الجمال\nوالبدر قد عاد في اختتام\n\nريحانة الفجر قد أطلت\nخضراء بالزهر تزهر\n\nوراية الصبح قد أظلت\nفي مرقب الشرق تنشر",
+  "scene": {
+    "title": "والخلق في عصره تملت",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/016.svg",
+    "alt": "والخلق في عصره تملت",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

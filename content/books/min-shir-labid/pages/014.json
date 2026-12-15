@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 14,
+  "chapter": "طلل لخولة بالرسيس قديم (٣)",
+  "form": "verse",
+  "text": "يوفي ويرتقب النجاد كأنه\nذو إربة كل المرام يروم\n\nحتى تهجر في الرواح وهاجه\nطلب المعقب جقه المظلوم\n\nقربا يشج بها الخروق عشية\nربذ كمقلاة الوليد شتيم\n\nوإذا تريد الشأو ويدرك شأوها\nمعج كأن رجيعهن عصيم\n\nشدا ومرفوعا يقرب مثله\nللورد لا نفق ولا مسؤوم\n\nفتضيفا ماء بدحل ساكنا\nيستن فوق سراته العلجوم\n\nغللا تضمنه ظلال يراعة\nغرقى ضفادعه لهن نئيم\n\nفمضى وضاحي الماء فوق لبانه\nورمى بها عرض السري يعوم\n\nفبتلك أقضي الهم، إن خلاجه\nسقم، وإني للخلاج صروم\n\nطعن إذا خفت الهوان ببلدة\nوأخو المضاعف لا يكاد يريم\n\nومسارب كالزوج رشح بقلها\nصهب دواجن صوبهن مديم\n\nقد قدت في غلس الظلام، وطيره\nعصب على فنن العضاه جثوم",
+  "scene": {
+    "title": "يوفي ويرتقب النجاد كأنه",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/014.svg",
+    "alt": "يوفي ويرتقب النجاد كأنه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

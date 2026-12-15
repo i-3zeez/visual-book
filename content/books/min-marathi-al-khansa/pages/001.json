@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 1,
+  "chapter": "يا عين جودي بدمع منك مسكوب",
+  "form": "verse",
+  "text": "يا عين جودي بدمع منك مسكوب\nكلؤلؤ جال في الأسماط مثقوب\n\nاني تذكرته والليل معتكر\nففي فؤادي صدع غير مشعوب\n\nنعم الفتى كان للأضياف إذ نزلوا\nوسائل حل بعد النوم محروب\n\nكم من مناد دعا والليل مكتنع\nنفست عنه حبال الموت مكروب\n\nومن اسير بلا شكر جزاك به\nبساعديه كلوم غير تجليب\n\nفككته، ومقال قلته حسن\nبعد المقالة لم يؤبن بتكذيب",
+  "scene": {
+    "title": "يا عين جودي بدمع",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/001.svg",
+    "alt": "يا عين جودي بدمع",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 5,
+  "chapter": "يا عين جودي بالدموع الغزار (١)",
+  "form": "verse",
+  "text": "يا عين جودي بالدموع الغزار\nوابكي على اروع حامي الذمار\n\nفرع من القوم الجدى\nأنماه منهم كل محض النجار\n\nأقول لما جاءني هلكه\nوصرح الناس بنجوى السرار\n\nأخي! إما تك ودعتنا\nفرع من القوم كريم الجدا\n\nفرب عرف كنت أسديته\nإلى عيال ويتامى صغار\n\nورب نعمى منك انعمتها\nعلى عناة غلق في الإسار\n\nأهلي فداء للذي غودرت\nأعظمه تلمع بين الخبار\n\nصريع أرماح ومشحوذة\nكالبرق يلمعن خلال الديار\n\nمن كان يوما باكيا سيدا\nفليبكه بالعبرات الحرار\n\nولتبكه الخيل إذا غودرت\nبساحة الموت غداة العثار\n\nوليبكه كل اخي كربة\nضاقت عليه ساحة المستجار\n\nربيع هلاك ومأوى ندى\nحين يخاف الناس قحط القطار",
+  "scene": {
+    "title": "يا عين جودي بالدموع",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/005.svg",
+    "alt": "يا عين جودي بالدموع",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

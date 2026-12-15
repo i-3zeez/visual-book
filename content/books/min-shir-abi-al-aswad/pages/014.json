@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 14,
+  "chapter": "يا من بمقتله دهى الدهر",
+  "form": "verse",
+  "text": "يا من بمقتله دهى الدهر\nقد كان منك ومنهم أمر\n\nزعموا قتلت وعندهم عذر\nكذبوا وقبرك مالهم عذر\n\nيا قبر سيدنا المجن سماحه\nصلى عليك الله يا قبر\n\nما ضر قبرا أنت ساكنه\nأن لا يمر بأرضه القطر\n\nفليعدلن سماح كفك قطره\nوليورقن بقربك الصخر\n\nوإذا رقدت فأنت منتبه\nوإذا انتبهت فوجهك البدر\n\nوإذا غضبت تصدعت فرقا\nمنك الجبال وخافك الذعر\n\nيا ساكن القبر السلام على\nمن حال دون لقائه القبر\n\nيا هاجري إذ جئت زائره\nما كان من عاداتك الهجر\n\nوالله لو بك لم أدع أحدا\nإلا قتلت لفاتني الوتر",
+  "scene": {
+    "title": "يا من بمقتله دهى",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/014.svg",
+    "alt": "يا من بمقتله دهى",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

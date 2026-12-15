@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-nabigha",
+  "number": 13,
+  "chapter": "أتاركة تدللها قطام (٣)",
+  "form": "verse",
+  "text": "على إثر الأدلة والبغايا\nوخفق الناجيات من الشآم\n\nفباتوا ساكنين، وبات يسري\nيقربهم له ليل التمام\n\nفصبحهم بها صهباء صرفا\nكأن رؤوسهم بيض النعام\n\nفذاق الموت من بركت عليه\nوبالناجين أظفار دوام\n\nوهن، كأنهن نعاج رمل\nيسوين الذيول على الخدام\n\nيوصين الرواة، إذا ألموا\nبشعث مكرهين على الفطام\n\nوأضحى ساطعا بجبال حمسى\nدقاق الترب، مختزم القتام\n\nفهم الطالبون ليدركوه\nوما راموا بذلك من مرام\n\nإلى صعب المقادة، ذي شريس\nنماه، في فروع المجد، نام\n\nأبوه قبله، وأبو أبيه\nبنوا مجد الحياة على إمام\n\nفدوخت العراق، فكل قصر\nيجلل خندق منه، وحام\n\nوما تنفك محلولا عراها\nعلى متناذر الأكلاء، طام",
+  "scene": {
+    "title": "على إثر الأدلة والبغايا",
+    "description": "قصر ملكي في الحيرة ليلاً وقمر فوق النهر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-nabigha/images/013.svg",
+    "alt": "على إثر الأدلة والبغايا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "pride"
+  ]
+}

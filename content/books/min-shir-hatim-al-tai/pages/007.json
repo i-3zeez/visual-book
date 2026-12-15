@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hatim-al-tai",
+  "number": 7,
+  "chapter": "أماوي! قد طال التجنب والهجر (٢)",
+  "form": "verse",
+  "text": "يفك به العاني، ويؤكل طيبا\nوما إن تعريه القداح ولا الخمر\n\nولا أظلم ابن العم، إن كان إخوتي\nشهودا، وقد أودى، بإخوته، الدهر\n\nعنينا زمانا بالتصعلك والغنى\nكما الدهر، في أيامه العسر واليسر\n\nكسينا صروف الدهر لينا وغلظة\nوكلا سقاناه بكأسيهما الدهر\n\nفما زادنا بأوا على ذي قرابة\nغنانا، ولا أزرى بأحسابنا الفقر\n\nفقدما عصيت العاذلات، وسلطت\nعلى مصطفى مالي، أناملي العشر\n\nوما ضر جارا، يا ابنة القوم، فاعلمي\nيجاورني، ألا يكون له ستر\n\nبعيني عن جارات قومي غفلة\nوفي السمع مني عن حديثهم وقر",
+  "scene": {
+    "title": "يفك به العاني، ويؤكل",
+    "description": "نار قِرى على جبل في ليل الصحراء وخيمة مفتوحة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hatim-al-tai/images/007.svg",
+    "alt": "يفك به العاني، ويؤكل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "wisdom"
+  ]
+}

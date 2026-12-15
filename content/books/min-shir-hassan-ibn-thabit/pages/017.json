@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 17,
+  "chapter": "لك الخير غضي اللوم عني فإنني (٤)",
+  "form": "verse",
+  "text": "نصرنا، وآوينا، وقوم ضربنا\nله بالسيوف ميل من كان أميلا\n\nوإنك لن تلقى لنا من معنف\nولا عائب، إلا لئيما مضللا\n\nوإلا أمرأ قد ناله من سيوفنا\nذباب، فأمسى مائل الشق أعزلا\n\nفمن يأتنا أو يلقنا عن جناية\nيجد عندنا مثوى كريما، وموئلا\n\nنجير، فلا يخشى البوادر جارنا\nولاقى الغنى في دورنا، فتمولا",
+  "scene": {
+    "title": "نصرنا، وآوينا، وقوم ضربنا",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/017.svg",
+    "alt": "نصرنا، وآوينا، وقوم ضربنا",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

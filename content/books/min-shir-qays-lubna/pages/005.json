@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 5,
+  "chapter": "ألبنى لقد جلت عليك مصيبتتي",
+  "form": "verse",
+  "text": "ألبنى لقد جلت عليك مصيبتتي\nغداة غد إذا حل ما أتوقع\n\nتمنينني نيلا وتلوينني به\nفنفسي شوقا كل يوم تقطع\n\nوقلبك قط ما يلين لما يرى\nفوا كبدي قد طال هذا التضرع\n\nألومك في شأني وأنت مليمة\nلعمري وأجفى للمحب وأقطع\n\nأخبرت أني فيك ميت حسرتي\nفما فاض من عينيك للوجد مدمع\n\nولكن لعمري قد بكيتك جاهدا\nوإن كان دائي كله منك أجمع\n\nصبيحة جاء العائدات يعدنني\nفظلت علي العائدات تفجع\n\nفقائلة: جئنا إليه وقد قضى\nوقائلة: لا، بل تركناه ينزع\n\nفما غشيت عينيك من ذاك عبرة\nوعيني على ما بي بذكراك تدمع\n\nإذا أنت تبكي علي جنازة\nلديك فلا تبكي غدا حين أرفع",
+  "scene": {
+    "title": "ألبنى لقد جلت عليك",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/005.svg",
+    "alt": "ألبنى لقد جلت عليك",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

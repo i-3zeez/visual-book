@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zaydun",
+  "number": 6,
+  "chapter": "لبيض الطلى، ولسود اللمم (١)",
+  "form": "verse",
+  "text": "لبيض الطلى، ولسود اللمم\nبعقلي، مذ بن عني، لمم\n\nففي ناظري، عن رشاد، عمى؛\nوفي أذني، عن ملام، صمم\n\nقضت بشماسي، على العاذلين\nشموس مكللة بالظلم\n\nفما سقمت لحظات العيو\nن، إلا لتغريني بالسقم\n\nيلوم الخلي على أن أجن\nوقد مزج الشوق دمعي بدم\n\nوما ذو التذكر ممن يلام؛\nولا كرم العهد مما يذم\n\nوإني أراح، إذا ما الجنو\nب راحت بريا جنوب العلم\n\nوأصبو لعرفان عرف الصبا؛\nوأهدي السلام إلى ذي سلم\n\nومن طرب عاد نحو البرو\nق، أجهشت للبرق حين ابتسم\n\nأما وزمان، مضى عهده\nحميدا، لقد جار لما حكم\n\nقضى بالصبابة، ثم انقضى؛\nوما اتصل الأنس حتى انصرم\n\nليالي نامت عيون الوشا\nة عنا، وعين الرضى لم تنم",
+  "scene": {
+    "title": "لبيض الطلى، ولسود اللمم",
+    "description": "حدائق الزهراء عند الأصيل ونهر الوادي الكبير.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zaydun/images/006.svg",
+    "alt": "لبيض الطلى، ولسود اللمم",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

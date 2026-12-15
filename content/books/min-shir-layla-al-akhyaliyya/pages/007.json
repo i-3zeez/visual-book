@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-layla-al-akhyaliyya",
+  "number": 7,
+  "chapter": "نطرت وركن من ذقانين دونه (٤)",
+  "form": "verse",
+  "text": "وكنت إذا مولاك خاف ظلامة\nدعاك ولم يهتف سواك بناصر\n\nفإن يك عبدالله آسى ابن أمه\nوآب بأسلاب الكمي المغاور\n\nوكان كذات البو تضرب عنده\nسباعا وقد ألقينه في الجراجر\n\nفإنك قد فارقته لك عاذرا\nوأنى لحي عذر من في المقابر\n\nفأقسمت أبكي بعد توبة هالكا\nواحفل من نالت صروف المقادر\n\nعلى مثل هما م ولابن مطرف\nلتبك البواكي أو لبشر بن عامر\n\nغلامان كانا استوردا كل سورة\nمن المجد ثم استوثقا في المصادر\n\nربيعي حيا كانا يفيض نداهما\nعلى كل مغمور نداه وغامر\n\nكأن سنا ناريهما كل شتوة\nسنا البرق يبدو للعيون النواظر",
+  "scene": {
+    "title": "وكنت إذا مولاك خاف",
+    "description": "فارس وحيد يعبر بادية عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/images/007.svg",
+    "alt": "وكنت إذا مولاك خاف",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ]
+}

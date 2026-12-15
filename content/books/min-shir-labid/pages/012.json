@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 12,
+  "chapter": "طلل لخولة بالرسيس قديم (١)",
+  "form": "verse",
+  "text": "طلل لخولة بالرسيس قديم\nفبعاقل فالأنعمين رسوم\n\nفكأن معروف الديار بقادم\nفبراق غول فالرجام وشوم\n\nأو مذهب جدد على ألواحه\nن الناطق المبروز والمختوم\n\nدمن تلاعبت الرياح برسمها\nحتى تنكر نؤيها المهدوم\n\nأضحت معطلة وأصبح أهلها\nظعنوا، ولكن الفؤاد سقيم\n\nفكأن ظعن الحي لما أشرفت\nبالآل، وارتفعت بهن حزوم\n\nنخل كوارع في خليج محلم\nحملت فمنها موقر مكموم\n\nسحق يمتعها الصفا وسريه\nعم نواعم بينهن كروم\n\nزجل ورفع في ظلال حدوجها\nبيض الخدود، حديثهن رخيم\n\nبقر مساكنها مسارب عازب\nوارتبهن شقائق وصريم\n\nفصرفت قصرا، والشؤون كأنها\nغرب تحث به القلوص هزيم\n\nبكرت به جرشية مقطورة\nتروي المحاجر بازل علكوم",
+  "scene": {
+    "title": "طلل لخولة بالرسيس قديم",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/012.svg",
+    "alt": "طلل لخولة بالرسيس قديم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

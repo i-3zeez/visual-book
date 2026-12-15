@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 23,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢٢١–٢٣٠)",
+  "form": "verse",
+  "text": "يجوب أجواز الفلا محتقرا\nهول دجى الليل إذا الليل انبرى\n\nسائله إن أفصح عن أنبائه\nأنى تسدى الليل أم أنى اهتدى\n\nأو كان يدري قبلها ما فارس\nوما مواميها القفار والقرى\n\nوسائلي بمزعجي عن وطن\nما ضاق بي جنابه ولا نبا\n\nقلت القضاء مالك أمر الفتى\nمن حيث لا يدري ومن حيث درى\n\nلا تسألني واسأل المقدار هل\nيعصم منه وزر ومدرى\n\nلا بد أن يلقى امرؤ ما خطه\nذو العرش مما هو لاق ووحى\n\nلا غرو أن لج زمان جائر\nفاعترق العظم الممخ وانتقى\n\nفقد يرى القاحل مخضرا وقد\nتلقى أخا الإقتار يوما قد نما\n\nيا هؤليا هل نشدتن لنا\nثاقبة البرقع عن عيني طلا",
+  "scene": {
+    "title": "يجوب أجواز الفلا محتقرا",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/023.svg",
+    "alt": "يجوب أجواز الفلا محتقرا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

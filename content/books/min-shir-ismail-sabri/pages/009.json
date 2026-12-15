@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 9,
+  "chapter": "ألا من لي بنظم كاللآلي (٤)",
+  "form": "verse",
+  "text": "فغاب لبعده عقلي وبالي\nولكني سررت لأن هذا\n\nسبيل في ارتقائك للمعالي!\nوخذ معك الفؤاد فإن هذا\n\nلخير هدية عند الرجال!\nلأنا قد وجدنا فيك شهما\n\nكمال في كمال في كمال\nأمقتبل أنا أم ذا وداع\n\nوهل فرح أنا أم غاب بالي\nإذا كان المدير أتى حديثا\n\nفمالي قد سكت عن المقال؟\nألا أهلا به من كل قلبي\n\nفنعم الشهم في أبهى مجال\nونعم الفرد رب العدل من قد\n\nأضاء قنا فحيته الأهالي\nنعم قد جاءها عطفا عليها",
+  "scene": {
+    "title": "فغاب لبعده عقلي وبالي",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/009.svg",
+    "alt": "فغاب لبعده عقلي وبالي",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

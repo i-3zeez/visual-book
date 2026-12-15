@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 12,
+  "chapter": "مقصورة ابن دريد (الأبيات ١١١–١٢٠)",
+  "form": "verse",
+  "text": "لا زال شكري لهما مواصلا\nلفظي أو يعتاقني صرف المنى\n\nإن الألى فارقت من غير قلى\nما زاغ قلبي عنهم ولا هفا\n\nلكن لي عزما إذا امتطيته\nلمبهم الخطب فآه فانفأى\n\nولو أشاء ضم قطريه الصبا\nعلي في ظلي نعيم وغنى\n\nولاعبتني غادة وهنانة\nتضني وفي ترشافها برء الضنى\n\nتفري بسيف لحظها إن نظرت\nنظرة غضبى منك أثناء الحشا\n\nفي خدها روض من الورد على ال\nننسرين بالألحاظ منها يجتنى\n\nلو ناجت الأعصم لانحط لها\nطوع القياد من شماريخ الذرى\n\nأو صابت القانت في مخلولق\nمستصعب المسلك وعر المرتقى\n\nألهاه عن تسبيحه ودينه\nتأنيسها حتى تراه قد صبا",
+  "scene": {
+    "title": "لا زال شكري لهما",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/012.svg",
+    "alt": "لا زال شكري لهما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

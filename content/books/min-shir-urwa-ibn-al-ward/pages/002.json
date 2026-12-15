@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 2,
+  "chapter": "أفي ناب منحناها فقيرا",
+  "form": "verse",
+  "text": "أفي ناب منحناها فقيرا\nله بطنابنا طنب مصيت\n\nوفضلة سمنة ذهبت إليه\nوأكثر حقه ما لا يفوت\n\nتبيت، على المرافق، أم وهب\nوقد نام العيون لها كتيت\n\nفإن حميتنا، أبدا، حرام\nوليس لجار منزلنا حميت\n\nوربت شبعة آثرت فيها\nيدا جاءت تغير لها هتيت\n\nيقول: الحق مطلبه جميل\nوقد طلبوا إليك، فلم يقيتوا\n\nفقلت له: ألا احي، وأنت حر\nستشبع في حياتك، أو تموت\n\nإذا ما فاتني لم أستقله\nحياتي والملائم لا تفوت\n\nوقد علمت سليمى أن رأيي\nورأي البخل مختلف شتيت\n\nوأني لا يريني البخل رأي\nسواء إن عطشت، وإن رويت\n\nوأني، حين تشتجر العوالي\nحوالي اللب ذو رأي زميت\n\nوأكفى، ما علمت، بفضل علم\nوأسأل ذا البيان إذا عميت",
+  "scene": {
+    "title": "أفي ناب منحناها فقيرا",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/002.svg",
+    "alt": "أفي ناب منحناها فقيرا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

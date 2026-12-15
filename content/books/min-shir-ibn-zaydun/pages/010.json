@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zaydun",
+  "number": 10,
+  "chapter": "هي الشمس، مغربها في الكلل؛ (١)",
+  "form": "verse",
+  "text": "هي الشمس، مغربها في الكلل؛\nومطلعها من جيوب الحلل\n\nوغصن، ترشف ماء الشباب\nثراه الهوى، وجناه الأمل\n\nتهادى، لطيفة طي الوشاح؛\nوترنو، ضعيفة كر المقل\n\nوتبرز خلف حجاب العفاف؛\nوتسفري تحت نقاب الخجل\n\nبدت في لدات، كزهر النجوم\nحسان التحلي ملاح العطل\n\nمشين، يهادين روض الربى\nبيانع روض الصبا المقتبل\n\nفمن قضب تتثنى بريح؛\nومن قضب تتثنى بدل\n\nومن زهرات تندى بمسك؛\nومن زهرات تندى بطل\n\nتعاهد صوب العهاد الحمى\nولا زال مربعها في ملل\n\nمراد، من الحب، غض الجنى\nلديه، من الوصل، ورد علل\n\nليالي ما انفك يهدي السرور\nحبيب سرى، ورقيب غفل\n\nزمان، كأن الفتى المسلمي\nتكنفه عدله، فاعتدل",
+  "scene": {
+    "title": "هي الشمس، مغربها في",
+    "description": "حدائق الزهراء عند الأصيل ونهر الوادي الكبير.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zaydun/images/010.svg",
+    "alt": "هي الشمس، مغربها في",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

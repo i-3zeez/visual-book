@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-safi-al-din-al-hilli",
+  "number": 3,
+  "chapter": "سلي الرماح العوالي عن معالينا (٣)",
+  "form": "verse",
+  "text": "نغشى الخطوب بأيدينا، فندفعها\nوإن دهتنا دفعناها بأيدينا\n\nملك، إذا فوقت نبل العدو لنا\nرمت عزائمه من بات يرمينا\n\nعزائم كالنجوم الشهب ثاقبة\nما زال يحرق منهن الشياطينا\n\nأعطى، فلا جوده قد كان عن غلط\nمنه، ولا أجره قد كان ممنونا\n\nكم من عدو لنا أمسى بسطوته\nيبدي الخضوع لنا ختلا وتسكينا\n\nكالصل يظهر لينا عند ملمسه\nحتى يصادف في الأعضاء تمكينا\n\nيطوي لنا الغدر في نصح يشير به\nويمزج السم في شهد ويسقينا\n\nوقد نغض ونغضي عن قبائحه\nولم يكن عجزا عنه تغاضينا\n\nلكن تركناه، إذ بتنا على ثقة\nإن الأمير يكافيه فيكفينا",
+  "scene": {
+    "title": "نغشى الخطوب بأيدينا، فندفعها",
+    "description": "رماح وسيوف تلمع في سهل الفرات.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-safi-al-din-al-hilli/images/003.svg",
+    "alt": "نغشى الخطوب بأيدينا، فندفعها",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "joy"
+  ]
+}

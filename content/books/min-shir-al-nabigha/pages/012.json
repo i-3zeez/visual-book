@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-nabigha",
+  "number": 12,
+  "chapter": "أتاركة تدللها قطام (٢)",
+  "form": "verse",
+  "text": "فأضحت في مداهن باردات\nبمنطلق الجنوب، على الجهام\n\nتلذ لطعمه، وتخال فيه\nإذا نبهتها، بعد المنام\n\nفدعها عنك، إذ شطت نواها\nولجت، من بعادك، في غرام\n\nولكن ما أتاك عن ابن هند\nمن الحزم المبين، والتمام\n\nفداء، ما تقل النعل مني\nإلى أعلى الذؤابة، للهمام\n\nومغزاه قبائل غائظات\nعلى الذهيوط، في لجب لهام\n\nيقدن مع امرىء يدع الهوينا\nويعمد للمهمات العظام\n\nأعين على العدو، بكل طرف\nوسلهبة تجلل في السمام\n\nوأسمر مارن، يلتاح، فيه\nسنان، مثل نبراس النهام\n\nوأنبأه المنبىء أن حيا\nحلولا من حرام، أو جذام\n\nوأن القوم نصرهم جميع\nفئام مجلبون إلى فئام\n\nفأوردهن بطن الأتم، شعثا\nيصن المشي كالحدإ التوام",
+  "scene": {
+    "title": "فأضحت في مداهن باردات",
+    "description": "قصر ملكي في الحيرة ليلاً وقمر فوق النهر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-nabigha/images/012.svg",
+    "alt": "فأضحت في مداهن باردات",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "pride"
+  ]
+}

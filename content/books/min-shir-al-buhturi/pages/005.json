@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 5,
+  "chapter": "زعم الغراب منبىء الأنباء (٥)",
+  "form": "verse",
+  "text": "أبناء موت يطرحون نفوسهم\nتحت المناي، كل يوم لقاء\n\nفي عارض يدق الردى، ألهبته\nبصواعق العزمات والآراء\n\nشلى على منويل أطراف القنا\nفنجا عتيق عتيقة جرداء\n\nلو أنه أبطا لهن، هنية\nلصدرن عنه، وهن غير ظماء\n\nلئن تبقاد القضاء لوقته\nفلقد عممت جنوده بفناء\n\nثكلته أشياعه، وتركته\nللموت مرتقبا صباح مساء\n\nحتى لو ارتشف الحديد، أذابه\nبالوقد من أنفاسه الصعداء",
+  "scene": {
+    "title": "أبناء موت يطرحون نفوسهم",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/005.svg",
+    "alt": "أبناء موت يطرحون نفوسهم",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

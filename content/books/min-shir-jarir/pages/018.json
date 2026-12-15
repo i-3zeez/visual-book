@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 18,
+  "chapter": "بان الخليط، ولو طوعت ما بنا (٦)",
+  "form": "verse",
+  "text": "ما عض نابي قوما أو أقول لهم\nإياكم ثم إياكم وإيانا\n\nإني امرؤ لم أرد فيمن أناوئه\nللناس ظلما ولا للحرب إدهانا\n\nأحمي حماي بأعلى المجد منزلتي\nمن خندف والذرى من قيس عيلانا\n\nقال الخليفة والخنزير منهزم\nما كنت أول عبد محلب خانا\n\nلاقى الأخيطل بالجولان فاقرة\nمثل اجتداع القوافي وبر هزانا\n\nيا خزر تغلب ماذا بال نسوتكم\nلا يستفقن إلى الديرين تحناتا\n\nلن تدركوا المجد أو تشروا باءكم\nبالخز أو تجعلوا التنوم ضمرانا",
+  "scene": {
+    "title": "ما عض نابي قوما",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/018.svg",
+    "alt": "ما عض نابي قوما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

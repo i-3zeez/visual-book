@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 13,
+  "chapter": "طلل لخولة بالرسيس قديم (٢)",
+  "form": "verse",
+  "text": "دهماء قد دجنت وأحنق صلبها\nوأحال فيها الرضح والتصريم\n\nتسنو ويعجل كرها متبذل\nشثن، به دنس الهناء، دميم\n\nبمقابل سرب المخارز، عدله\nقلق المحالة، جارن مسلوم\n\nحتى تحيرت الديار كأنها\nزلف، وألقي قتبها المحزوم\n\nلو لا تسليك اللبانة حرة\nحرج كأحناء الغبيط عقيم\n\nحرف أضر بها السفار كأنها\nبعد الكلال مسدم محجوم\n\nأو مسحل سنق عضادة سمحج\nبسرائها ندب له وكلوم\n\nجون بصارة أقفرت لمراده\nوخلا له السؤبان فالبرعوم\n\nوتصيفا بعد الربيع وأحنقا\nوعلاهما موقوده المسموم\n\nمن كل أبطح يخفيان غميره\nأو يرتعان، فبارض وجميم\n\nحتى إذا انجرد النسيل كأنه\nزغب يطير كرسف مجلوم\n\nظلت تخالجه وظل يحوطها\nطورا ويربأ فوقها ويحوم",
+  "scene": {
+    "title": "دهماء قد دجنت وأحنق",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/013.svg",
+    "alt": "دهماء قد دجنت وأحنق",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

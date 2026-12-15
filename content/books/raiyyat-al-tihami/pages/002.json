@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 2,
+  "chapter": "رائيّة التهامي (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "ليس الزمان وإن حرصت مسالما\nخلق الزمان عداوة الأحرار\n\nإني وترت بصارم ذي رونق\nأعددته لطلابة الأوتار\n\nزردا فأحكم كل موصل حلقة\nبحبابة في موضع المسمار\n\nفدحوا فويق الأرض أرضا من دم\nثم انثنوا فبنوا سماء غبار\n\nقوم إذا لبسوا الدروع حسبتها\nسحبا مزررة على أقمار\n\nوترى سيوف الدارعين كأنها\nخلج تمد بها أكف بحار\n\nلو أشرعوا أيمانهم من طولها\nطعنوا بها عوض القنا الخطار\n\nشوس إذا عدموا الوغى انتجعوا لها\nفي كل أوب نجعة الأمطار\n\nجنبوا الجياد إلى المطي وراوحوا\nبين السروج هناك والأكوار\n\nفكأنما ملؤوا عياب دروعهم\nوغمود أنصلهم سراب قفار",
+  "scene": {
+    "title": "ليس الزمان وإن حرصت",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/002.svg",
+    "alt": "ليس الزمان وإن حرصت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

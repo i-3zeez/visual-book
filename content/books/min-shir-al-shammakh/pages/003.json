@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 3,
+  "chapter": "ألا ناديا أظعان ليلى تعرج (٣)",
+  "form": "verse",
+  "text": "أبل فلا يرضى بأدنى معيشة\nولا في بيوت الحي بالمتولج\n\nوشعث نشاوى من كرى عند ضمر\nأنخن بجعجاع قليل المعرج\n\nوقعن به من أول الليل وقعة\nلدى ملقح من عود مرخ ومنتج\n\nقليلا كحسو الطير ثم تقلصت\nبنا كل فتلاء الذراعين عوهج\n\nوداوية قفر تمشى نعاجها\nكمشي النصارى في خفاف اليرندج\n\nقطعت إلى معروفها منكراتها\nإذا خب آل الأمعز المتوهج\n\nوأدماء حرجوج تعاللت موهنا\nبسوطي فارمدت فقلت لها عجي\n\nإذا عيج منها بالجديل ثنت له\nجرانا كخوط الخيزران المعوج\n\nوإن فترت بعد الهباب ذعرتها\nبأسمر شخت ذابل الصدر مدرج\n\nإذا الظبي أغضى في الكناس كأنه\nمن الحر حرج تحت لوح مفرج\n\nكأني كسوت الرحل أحقب ناشطا\nمن اللاء ما بين الجناب ويأجج\n\nقويرح أعوام كأن لسانه\nإذا صاح حلو زل عن ظهر منسج",
+  "scene": {
+    "title": "أبل فلا يرضى بأدنى",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/003.svg",
+    "alt": "أبل فلا يرضى بأدنى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

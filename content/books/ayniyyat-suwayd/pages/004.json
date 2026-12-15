@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 4,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "بسط الأيدي إذا ما سئلوا\nنفع النائل إن شيء نفع\n\nمن أناس ليس من أخلاقهم\nعاجل الفحش ولا سوء الجزع\n\nعرف للحق ما نعيا به\nعند مر الأمر ما فينا خرع\n\nوإذا هبت شمالا أطعموا\nفي قدور مشبعات لم تجع\n\nوجفان كالجوابي ملئت\nمن سمينات الذرى فيها ترع\n\nلا يخاف الغدر من جاورهم\nأبدا منهم ولا يخشى الطبع\n\nومساميح بما ضن به\nحاسروا الأنفس عن سوء الطمع\n\nحسنو الأوجه بيض سادة\nومراجيح إذا جد الفزع\n\nوزن الأحلام إن هم وازنوا\nصادقوا البأس إذا البأس نصع\n\nوليوث تتقى عرتها\nساكنو الريح إذا طار القزع",
+  "scene": {
+    "title": "بسط الأيدي إذا ما",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/004.svg",
+    "alt": "بسط الأيدي إذا ما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

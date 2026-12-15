@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 3,
+  "chapter": "بشرى، كما أسفر وجه الصباح (١)",
+  "form": "verse",
+  "text": "بشرى، كما أسفر وجه الصباح\nواستشرف الرائد برقا ألاح\n\nوارتجز الرعد يمج الندى\nريا، ويحدو بمطايا الرياح\n\nفدنر الزهر متون الربى\nودرهم القطر بطون البطاح\n\nهبت رواحا وهي نفاحة\nفطاب ريحا نشر ذاك الرواح\n\nأفصح غريد بهامطرب\nنفش، من طرس، قدامى جناح\n\nفهل ترى أسمع غصن النقا\nفهز من عطفيه هز ارتياح؟\n\nأم هل سرى ينعش ميت الربى\nفمج ريق الطل ثغر الأقاح\n\nعز تهادى بالقنا هزة\nواختال بالجرد المذاكي مراح\n\nفطاول، النجم، منار الهدى\nوأحرز الدين معلى القداح\n\nوالتأم الشعب، وما إن عدا\nرأي أمير المؤمنين الصلاح\n\nخير إمام دام في عسكري\nجد وجد، ملء صدر البراح\n\nيعطس عن أنف حمي له\nأضرع، خدي كل حي، كفاح",
+  "scene": {
+    "title": "بشرى، كما أسفر وجه",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/003.svg",
+    "alt": "بشرى، كما أسفر وجه",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

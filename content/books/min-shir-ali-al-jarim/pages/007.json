@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ali-al-jarim",
+  "number": 7,
+  "chapter": "يا ابنة السابقين من قحطان! (٢)",
+  "form": "verse",
+  "text": "وإذا نهضة تدب بمصر\nكدبيب الحياة في الأبدان\n\nوإذا اليوم باسم، والليالي\nمشرقات، والدهر ملقي العنان\n\nوإذا الضاد تستعيد جمالا\nكاد يقضي عليه ريب الزمان\n\nمن يسامي أبا المواهب والأشبال\nفي فيض جوده أو يداني؟\n\nقد أعادت عهد الأعاريب في مص\nر إلى ناعم من العيش هاني\n\nوأظلت بنت الفدافد والبي\nد بأفياء دوحها الفينان\n\nدرجت بين فتية وشيوخ\nكلهم ينتمي إلى سحبان\n\nوأطلت من الخباء عليهم\nفسبتهم بسحرها الفتان\n\nفتنوا بالعذيب والسفح والجز\nع ووادي العقيق والصمان\n\nويغنون باسمها مثل ما غن\nنى زهير بسيرة ابن سنان\n\nنثرت درها الفريد فكانوا\nأسرع الناس في التقاط الجمان\n\nمن بحوث إلى كتابة نقد\nثم من معجم إلى ديوان",
+  "scene": {
+    "title": "وإذا نهضة تدب بمصر",
+    "description": "منارة رشيد على النيل عند الفجر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ali-al-jarim/images/007.svg",
+    "alt": "وإذا نهضة تدب بمصر",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "loyalty"
+  ]
+}

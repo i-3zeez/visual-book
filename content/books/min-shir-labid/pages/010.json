@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 10,
+  "chapter": "ألا تسألان المرء ماذا يحاول (٣)",
+  "form": "verse",
+  "text": "بذي حسم قد عريت ويزينها\nدماث فليج رهوها فالمحافل\n\nوأسرع فيها قبل ذلك حقبة\nركاح فجنبا نقدة فالمغاسل\n\nفإن أمرأ يرجو الفلاح وقد رأى\nسواما وحيا بالأفاقة جاهل\n\nغداة غدوا منها وآزر سربهم\nمواكب تحدى بالغبيط وجامل\n\nويوم أجازت قلة الحزن منهم\nمواكب تعلو ذا حسى وقنابل\n\nعلى الصرصرانيات في كل رحلة\nوسوق عدال ليس فيهن مائل\n\nتساق وأطفال المصيف كأنها\nحوان على أطلائهن مطافل\n\nحقائبهم راح عتيق ودرمك\nوريط وفاثورية وسلاسل\n\nوما نسجت أسراد داود وابنه\nمضاعفة من نسجه إذ يقابل\n\nوكانت تراثا منهما لمحرق\nطحون كأن البيض فيها الأعابل\n\nإذا ما اجتلاها مأزق وتزايلت\nوأحكم أضغان القتير الغلائل\n\nأوت للشياح واهتدى لصليلها\nكتائب خضر ليس فيهن ناكل",
+  "scene": {
+    "title": "بذي حسم قد عريت",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/010.svg",
+    "alt": "بذي حسم قد عريت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

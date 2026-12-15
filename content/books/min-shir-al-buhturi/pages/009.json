@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 9,
+  "chapter": "أجدك ما ينفك يسري لزينبا (٤)",
+  "form": "verse",
+  "text": "فلم يغنه أن كر نحوك مقبلا\nولم ينجه أن حاد عنك منكبا\n\nحملت عليه السيف لا عزمك انثنى\nولا يدك ارتدت، ولا حده نبا\n\nوكنت متى تجمع يمنيك تهتك ال\nضريبة، أو لا تبق للسيف مضربا\n\nألنت لي الأيام من بعد قسوة\nوعاتبت لي دهري المسيء فأعتبا\n\nوألبستني النعمى التي غيرت أخي\nعلي، فأمسى نازح الدار، أجنبا\n\nفلا فزت من مر الليالي براحة\nإذا أنا لم أصبح بشكرك متعبا\n\nعلى أن أفواف القوافي ضوامن\nلشكرك ما أبدى دجى الليل كوكبا\n\nثناء تقصى الأرض نجدا وغائرا\nوسارت به الركبان شرقا ومغربا",
+  "scene": {
+    "title": "فلم يغنه أن كر",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/009.svg",
+    "alt": "فلم يغنه أن كر",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

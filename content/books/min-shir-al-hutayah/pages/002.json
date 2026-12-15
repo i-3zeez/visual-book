@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 2,
+  "chapter": "ولما كنت جارهم حبوني (٢)",
+  "form": "verse",
+  "text": "وإن سعاتهم لكم سعاة\nوإن نماءهم لكم نماء\n\nوثغر لا يقام به كفوكم\nولم يك دونهم لكم كفاء\n\nبجمهور يحار الطرف فيه\nيظل معضلا منه الفضاء\n\nولما أن دعوت أخي بغيضا\nأتاني حيث أسمعه الدعاء\n\nوقد قالت أمامة هل تعزى\nفقلت أميم قد غلب العزاء\n\nإذا ما العين فاض الدمع منها\nأقول بها قذى وهو البكاء\n\nلعمرك ما رأيت المرء تبقى\nطريقته وإن طال البقاء\n\nعلى ريب المنون تداولته\nفأفنته وليس لها فناء\n\nإذا ذهب الشباب فبان منه\nفليس لما مضى منه لقاء\n\nيصب إلى الحياة ويشتهيها\nوفي طول الحياة له عناء\n\nفمنها أن يقاد به بعير\nذلول حين يهترش الضراء\n\nومنها أن ينوء على يديه\nويظهر في تراقيه انحناء",
+  "scene": {
+    "title": "وإن سعاتهم لكم سعاة",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/002.svg",
+    "alt": "وإن سعاتهم لكم سعاة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

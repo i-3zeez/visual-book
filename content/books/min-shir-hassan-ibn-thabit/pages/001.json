@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 1,
+  "chapter": "عفت ذات الأصابع فالجواء (١)",
+  "form": "verse",
+  "text": "عفت ذات الأصابع فالجواء\nإلى عذراء منزلها خلاء\n\nديار من بني الحسحاس قفر\nتعفيها الروامس والسماء\n\nوكانت لا يزال بها أنيس\nخلال مروجها نعم وشاء\n\nفدع هذا، ولكن من لطيف\nيؤرقني إذا ذهب العشاء\n\nلشعثاء التي قد تيمته\nفليس لقلبه منها شفاء\n\nكأن سبيئة من بيت رأس\nيكون مزاجها عسل وماء\n\nعلى أنيابها، أو طعم غض\nمن التفاح هصره الجناء\n\nإذا ما الأسربات ذكرن يوما\nفهن لطيب الراح الفداء\n\nنوليها الملامة، إن ألمنا\nإذا ما كان مغث أو لحاء\n\nونشربها فتتركنا ملوكا\nوأسدا ما ينهنهنا اللقاء\n\nعدمنا خيلنا، إن لم تروها\nتثير النقع، موعدها كداء\n\nيبارين الأعنة مصعدات\nعلى أكتافها الأسل الظماء",
+  "scene": {
+    "title": "عفت ذات الأصابع فالجواء",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/001.svg",
+    "alt": "عفت ذات الأصابع فالجواء",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

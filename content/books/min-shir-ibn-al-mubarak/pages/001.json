@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 1,
+  "chapter": "رأيت أبا حنيفة كله يوم",
+  "form": "verse",
+  "text": "رأيت أبا حنيفة كله يوم\nيزيد نباهة ويزيد خيرا\n\nوينطق بالصواب ويصطفيه\nإذا ما قال أهل الجور جورا\n\nيقاس من يقايسه بلب\nفمن ذا يجعلون له نظيرا\n\nكفانا فقد حماد وكانت\nمصيبتنا به أمرا كبيرا\n\nفرد شماتة الأعداء عنا\nوأبدا بعده علما كثيرا\n\nرأيت أبا حنيفة حين يؤتى\nويطلب علمه بحرا عزيزا\n\nإذا ما المشكلات تدافعتها\nرجال العلم كان بها بصيرا",
+  "scene": {
+    "title": "رأيت أبا حنيفة كله",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/001.svg",
+    "alt": "رأيت أبا حنيفة كله",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 13,
+  "chapter": "هل عرفت الغداة من أطلال (٤)",
+  "form": "verse",
+  "text": "قد ملكناكم فكونوا عبيدا\nمالكم عن ملاكنا من مجال\n\nوخذوا حذركم وشدوا وجدوا\nواصبروا للنزال بعد النزال\n\nفلقد أصبحت جمائع بكر\nمثل عاد إذ مزقت في الرمال\n\nيا كليبا أجب لدعوة داع\nموجع القلب دائم البلبال\n\nفلقد كنت غير نكس لدى البأ\nس ولا واهن ولا مكسال\n\nقد ذبحنا الأطفال من آل بكر\nوقهرنا كماتهم بالنضال\n\nوكررنا عليهم وانثنينا\nبسيوف تقد في الأوصال\n\nأسلموا كل ذات بعل وأخرى\nذات خدر غراء مثل الهلال\n\nيا لبكر فأوعدوا ما أردتم\nواستطعتم فما لذا من زوال",
+  "scene": {
+    "title": "قد ملكناكم فكونوا عبيدا",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/013.svg",
+    "alt": "قد ملكناكم فكونوا عبيدا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 1,
+  "chapter": "ركضوا الجياد إلى الجلاد صباحا (١)",
+  "form": "verse",
+  "text": "ركضوا الجياد إلى الجلاد صباحا\nوستشعروا النصر العزيز سلاحا\n\nواستقبلوا أفق الشمال بجحفل\nنشر القتام، على الشمال، جناحا\n\nقد ماس في أرجاله شجر القنا\nوجرى به ماء الحديد، فساحا\n\nمطر الأعاجم منه عارض سطوة\nبرق الحديد بجانبيه، فلاحا\n\nحتى إذا قضم المهند نبوة\nواندق صدر السمهري فطاحا\n\nوتخايلت بهم الجياد، كأنما\nبسطتهم فوق البطاح بطاحا\n\nقتلى بحيث ارفض دمع المزن لا\nرحمى فأسعده الحمام فناحا\n\nقد تربت منهم صحائف أوجه\nجعلت تمزقها السيوف جراحا\n\nفلو اطلعت لما اطلعت على سوى\nسهم تشلم في قتيل طاحا\n\nفحمت حريم المسلمين مصارع\nتركت حريم المشركين مباحا\n\nمسود ساحات المنازل وحشة\nمملوء أفنية الديار نياحا\n\nتأتي صقور منهم منقضة\nقدرا على مهج العدو متاحا",
+  "scene": {
+    "title": "ركضوا الجياد إلى الجلاد",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/001.svg",
+    "alt": "ركضوا الجياد إلى الجلاد",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 16,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٥١–١٦٠)",
+  "form": "verse",
+  "text": "وصون عرض المرء أن يبذل ما\nضن به مما حواه وانتصى\n\nوالحمد خير ما اتخذت عدة\nوأنفس الأذخار من بعد التقى\n\nوكل قرن ناجم في زمن\nفهو شبيه زمن فيه بدا\n\nوالناس كالنبت فمنهم رائع\nغض نضير عوده مر الجنى\n\nومنه ما تقتحم العين فإن\nذقت جناه انساغ عذبا في اللها\n\nيقوم الشارخ من زيغانه\nفيستوي ما انعاج منه وانحنى\n\nوالشيخ إن قومته من زيغه\nلم يقم التثقيف منه ما التوى\n\nكذلك الغصن يسير عطفه\nلدنا شديد غمزه إذا عسا\n\nمن ظلم الناس تحاموا ظلمه\nوعز عنهم جانباه واحتمى\n\nوهم لمن لان لهم جانبه\nأظلم من حيات أنباث السفا",
+  "scene": {
+    "title": "وصون عرض المرء أن",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/016.svg",
+    "alt": "وصون عرض المرء أن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

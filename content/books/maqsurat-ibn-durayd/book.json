@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "maqsurat-ibn-durayd",
+  "title": "مقصورة ابن دريد",
+  "subtitle": "يا ظبية أشبه شيء بالمها",
+  "author": "ابن دريد",
+  "authorDates": "223–321هـ / 837–933م",
+  "language": "ar",
+  "era": "العصر العبّاسي، البصرة وبغداد",
+  "year": 900,
+  "category": "شعر",
+  "description": "المقصورة الشهيرة لأبي بكر محمد بن الحسن بن دريد، قافيتها ألف مقصورة، يبدأ بالشيب والزمان ثم يسوق أمثال الملوك والحكماء، وقد حفظها الطلاب وشرحها العلماء قروناً.",
+  "longDescription": [
+    "ابن دريد لغوي بصري، صاحب «جمهرة اللغة» و«الاشتقاق». مدح بالمقصورة الأمير عبد الله بن محمد بن ميكال وابنه في فارس.",
+    "القصيدة نحو مئتين وخمسين بيتاً، فيها حِكَم سائرة، ومعجم لغوي حيّ لطلاب العربية."
+  ],
+  "cover": {
+    "src": "/books/maqsurat-ibn-durayd/cover.svg",
+    "alt": "غلاف مقصورة ابن دريد",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a3a",
+  "tags": [
+    "شعر عبّاسي",
+    "مقصورات",
+    "حكمة"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«مقصورة ابن دريد» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0325AH/blob/master/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Maqsura/0321IbnDuraydAzdi.Maqsura.ShamIbadiyya0000650-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 837–933م.",
+    "fidelityNote": "القصيدة كاملة (260 بيتاً) كما في «مقصورة ابن دريد» في مدوّنة OpenITI. النص بلا تشكيل كما في المصدر، وصوّبنا أخطاء رقن ظاهرة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 933,
+    "authorDeathNote": "توفي ببغداد",
+    "firstPublicationYear": 900,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«مقصورة ابن دريد» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0325AH/blob/master/data/0321IbnDuraydAzdi/0321IbnDuraydAzdi.Maqsura/0321IbnDuraydAzdi.Maqsura.ShamIbadiyya0000650-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

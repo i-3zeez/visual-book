@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-al-maarri",
+  "title": "من شعر أبي العلاء المعرّي",
+  "subtitle": "من سقط الزند",
+  "author": "أبو العلاء المعرّي",
+  "authorDates": "363–449هـ / 973–1057م",
+  "language": "ar",
+  "era": "العصر العبّاسي، معرّة النعمان",
+  "year": 1000,
+  "category": "شعر",
+  "description": "ثلاث قصائد من «سقط الزند» ديوان شباب أبي العلاء المعرّي: داليّته في رثاء أبي حمزة الفقيه «غير مجدٍ في ملّتي واعتقادي»، ولاميّته في الفخر «ألا في سبيل المجد ما أنا فاعل»، و«أرى العنقاء تكبر أن تُصادا».",
+  "longDescription": [
+    "أبو العلاء شاعر وفيلسوف عمي في صغره، رحل إلى بغداد ثم لزم بيته في المعرّة. ديوانه الأول «سقط الزند» قاله في شبابه، ثم «اللزوميّات» في كهولته.",
+    "اخترنا من «سقط الزند» وحده، ففيه شعره قبل العزلة. والداليّة من أشهر المراثي في العربية."
+  ],
+  "cover": {
+    "src": "/books/min-shir-al-maarri/cover.svg",
+    "alt": "غلاف من شعر أبي العلاء المعرّي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2a4a",
+  "tags": [
+    "شعر عبّاسي",
+    "رثاء",
+    "فخر"
+  ],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ],
+  "source": {
+    "name": "«ديوان أبو العلاء المعرّي» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.JK007580-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 973–1057م.",
+    "fidelityNote": "مختارات: 3 قصائد (161 بيتاً) من «ديوان أبو العلاء المعرّي» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا قصيدة فيها غلوّ مذهبي، ولم نأخذ من «اللزوميّات» شيئاً."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1057,
+    "authorDeathNote": "توفي بمعرّة النعمان",
+    "firstPublicationYear": 1000,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أبو العلاء المعرّي» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0449AbuCalaMacarri/0449AbuCalaMacarri.Diwan/0449AbuCalaMacarri.Diwan.JK007580-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

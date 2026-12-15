@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-alqama-al-fahl",
+  "number": 3,
+  "chapter": "هل ما علمت وما استودعت مكتوم (٣)",
+  "form": "verse",
+  "text": "حتى تلافى وقرن الشمس مرتفع\nأدحي عرسين فيه البيض مركوم\n\nيوحي إليها بإنقاض ونقنقة\nكما تراطن في أفدانها الروم\n\nصعل كأن جناحيه وجؤجؤه\nبيت أطافت به خرقاء مهجوم\n\nتحفه هقلة سطعاء خاضعة\nتجيبه بزمار فيه ترنيم\n\nبل كل قوم، وإن عزوا وإن كثروا\nعريفهم بأثافي الشر مرجوم\n\nوالجود نافية للمال مهلكة\nوالبخل مبق لأهليه ومذموم\n\nوالمال صوف قرار يلعبون به\nعلى نقادته واف ومجلوم\n\nوالحمد لا يشترى إلا له ثمن\nمما تضن به النفوس معلوم\n\nوالجهل ذو عرض لا يستراد له\nوالحلم آونة في الناس معدوم\n\nومطعم الغنم يوم الغنم مطعمه\nأنى توجه والمحروم محروم\n\nومن تعرض للغربان يزجرها\nعلى سلامته لابد مشؤوم\n\nوكل بيت وإن طالت إقامته\nعلى دعائمه لا بد مهدوم",
+  "scene": {
+    "title": "حتى تلافى وقرن الشمس",
+    "description": "ظليم وأفراخه بين الرمال عند الفجر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-alqama-al-fahl/images/003.svg",
+    "alt": "حتى تلافى وقرن الشمس",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "wonder"
+  ]
+}

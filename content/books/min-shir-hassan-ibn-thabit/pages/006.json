@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 6,
+  "chapter": "بطيبة رسم للرسول ومعهد (٢)",
+  "form": "verse",
+  "text": "وبورك لحد منك ضمن طيبا\nعليه بناء من صفيح، منضد\n\nتهيل عليه الترب أيد وأعين\nعليه، وقد غارت بذلك أسعد\n\nلقد غيبوا حلما وعلما ورحمة\nعشية علوه الثرى، لا يوسد\n\nوراحوا بحزن ليس فيهم نبيهم\nوقد وهنت منهم ظهور، وأعضد\n\nيبكون من تبكي السموات يومه\nومن قد بكته الأرض فالناس أكمد\n\nوهل عدلت يوما رزية هالك\nرزية يوم مات فيه محمد\n\nتقطع فيه منزل الوحي عنهم\nوقد كان ذا نور، يغور وينجد\n\nيدل على الرحمن من يقتدي به\nوينقذ من هول الخزايا ويرشد\n\nإمام لهم يهديهم الحق جاهدا\nمعلم صدق، إن يطيعوه يسعدوا\n\nعفو عن الزلات، يقبل عذرهم\nوإن يحسنوا، فالله بالخير أجود\n\nوإن ناب أمر لم يقوموا بحمده\nفمن عنده تيسير ما يتشدد\n\nفبينا هم في نعمة الله بينهم\nدليل به نهج الطريقة يقصد",
+  "scene": {
+    "title": "وبورك لحد منك ضمن",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/006.svg",
+    "alt": "وبورك لحد منك ضمن",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

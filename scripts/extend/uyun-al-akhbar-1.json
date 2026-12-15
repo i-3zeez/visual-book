@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "palace",
+    "mood": "",
+    "description": "عيون الأخبار: مقدمة المؤلف.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "محل السلطان وسيرته وسياسته",
+    "kind": "palace",
+    "mood": "",
+    "description": "عيون الأخبار: محل السلطان وسيرته وسياسته.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "اختيار العمال",
+    "kind": "palace",
+    "mood": "",
+    "description": "عيون الأخبار: اختيار العمال.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "باب صحبة السلطان وآدابها وتغير السلطان وتلونه",
+    "kind": "palace",
+    "mood": "",
+    "description": "عيون الأخبار: باب صحبة السلطان وآدابها وتغير السلطان وتلونه.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المشاورة والرأي",
+    "kind": "palace",
+    "mood": "",
+    "description": "عيون الأخبار: المشاورة والرأي.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

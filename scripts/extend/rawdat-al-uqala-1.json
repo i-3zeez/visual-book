@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: مقدّمة المؤلّف.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر الحث على لزوم العقل وصفة العاقل اللبيب",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: ذكر الحث على لزوم العقل وصفة العاقل اللبيب.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر إصلاح السرائر للزوم تقوى الله",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: ذكر إصلاح السرائر للزوم تقوى الله.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر الحث على لزوم العلم والمداومة على طلبه",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: ذكر الحث على لزوم العلم والمداومة على طلبه.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر الحث على لزوم الصمت وحفظ اللسان",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: ذكر الحث على لزوم الصمت وحفظ اللسان.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر الحث على لزوم الصدق ومجانبة الكذب",
+    "kind": "garden",
+    "mood": "",
+    "description": "روضة العقلاء ونزهة الفضلاء: ذكر الحث على لزوم الصدق ومجانبة الكذب.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

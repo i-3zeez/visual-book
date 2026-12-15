@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "المنازل والديار: مقدّمة المؤلّف.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل في ذكر المنازل",
+    "kind": "desert",
+    "mood": "",
+    "description": "المنازل والديار: فصل في ذكر المنازل.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل آخر في ذكر المنال",
+    "kind": "desert",
+    "mood": "",
+    "description": "المنازل والديار: فصل آخر في ذكر المنال.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في ذكر الديار",
+    "kind": "desert",
+    "mood": "",
+    "description": "المنازل والديار: فصل في ذكر الديار.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "قتل كعب بن الأشرف",
+    "kind": "desert",
+    "mood": "",
+    "description": "المنازل والديار: قتل كعب بن الأشرف.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

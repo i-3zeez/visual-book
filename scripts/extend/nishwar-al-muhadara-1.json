@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: مقدّمة المؤلّف.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لماذا لا يكذبون على الوزير أعزه الله",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: لماذا لا يكذبون على الوزير أعزه الله.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الوزير حامد بن العباس يخبىء أربعمائة ألف دينار في بئر مستراح",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: الوزير حامد بن العباس يخبىء أربعمائة ألف دينار في بئر مستراح.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ابن الجصاص التاجر يبقى له من بعد المصادرة مليون دينار",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: ابن الجصاص التاجر يبقى له من بعد المصادرة مليون دينار.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "حكاية تدل على دهاء التاجر أبي عبد الله بن الجصاص",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: حكاية تدل على دهاء التاجر أبي عبد الله بن الجصاص.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "حكاية تدل على ذكاء التاجر أبي عبد الله بن الجصاص",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: حكاية تدل على ذكاء التاجر أبي عبد الله بن الجصاص.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ثلاثون جاما في تركة يأنس الموفقي ثمنها ثلاثة ملايين دينار",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: ثلاثون جاما في تركة يأنس الموفقي ثمنها ثلاثة ملايين دينار.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الوزير علي بن عيسى وصاحب ديوان السواد",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: الوزير علي بن عيسى وصاحب ديوان السواد.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "بين الوزير علي بن عيسى والوزير أبي علي بن مقلة",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: بين الوزير علي بن عيسى والوزير أبي علي بن مقلة.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الوزير علي بن عيسى يفرض على ملك الروم أن يحسن معاملة الأسارى المسلمين",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: الوزير علي بن عيسى يفرض على ملك الروم أن يحسن معاملة الأسارى المسلمين.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "شخص متعطل زور كتابا عن لسان الوزير ابن الفرات، إلى عامل مصر",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: شخص متعطل زور كتابا عن لسان الوزير ابن الفرات، إلى عامل مصر.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "أبو عمر القاضي يعامل بالجميل رجلا زور عنه رقعة بطلب التصرف",
+    "kind": "city",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: أبو عمر القاضي يعامل بالجميل رجلا زور عنه رقعة بطلب التصرف.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الوزير المهلبي يحسن إلى كواز",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: الوزير المهلبي يحسن إلى كواز.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "من مكارم أخلاق الوزير أبي محمد المهلبي",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: من مكارم أخلاق الوزير أبي محمد المهلبي.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "الوزير المهلبي وأبو عبد الله الأزدي الموصلي",
+    "kind": "palace",
+    "mood": "",
+    "description": "نشوار المحاضرة وأخبار المذاكرة: الوزير المهلبي وأبو عبد الله الأزدي الموصلي.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

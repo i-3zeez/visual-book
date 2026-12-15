@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "المحاضرات في اللغة والأدب: مقدّمة المؤلّف.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فوائد تسمية المؤلف",
+    "kind": "desert",
+    "mood": "",
+    "description": "المحاضرات في اللغة والأدب: فوائد تسمية المؤلف.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "تتمة",
+    "kind": "desert",
+    "mood": "",
+    "description": "المحاضرات في اللغة والأدب: تتمة.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "اسم المؤلف ونسبه",
+    "kind": "garden",
+    "mood": "",
+    "description": "المحاضرات في اللغة والأدب: اسم المؤلف ونسبه.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "تتمة أخرى في أحكام التسمية",
+    "kind": "desert",
+    "mood": "",
+    "description": "المحاضرات في اللغة والأدب: تتمة أخرى في أحكام التسمية.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

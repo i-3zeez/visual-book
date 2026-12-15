@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "الفاضل: مقدمة الكتاب.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب في فضل الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب في فضل الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "باب منه أخبار وأحاديث",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب منه أخبار وأحاديث.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "باب نوادر من غريب ولغة",
+    "kind": "study",
+    "mood": "",
+    "description": "الفاضل: باب نوادر من غريب ولغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "باب من الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب من الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "باب نذكره في الجود والكرم",
+    "kind": "study",
+    "mood": "",
+    "description": "الفاضل: باب نذكره في الجود والكرم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "باب من الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب من الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب من الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب من الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "باب أخبار وأشعار",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب أخبار وأشعار.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "باب من الأخبار المستحسنة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الفاضل: باب من الأخبار المستحسنة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "generosity"
+    ]
+   }
+  ]
+ }
+}

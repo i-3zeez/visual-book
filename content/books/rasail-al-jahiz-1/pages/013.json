@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rasail-al-jahiz-1",
+  "number": 13,
+  "chapter": "فصل في رياضة الصبي",
+  "text": "وهذان الشاعران جاهليان، بعيدان من التوليد، وبنجوة من التكليف.",
+  "scene": {
+    "title": "فصل في رياضة الصبي",
+    "description": "رسائل الجاحظ: فصل في رياضة الصبي.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rasail-al-jahiz-1/images/013.svg",
+    "alt": "رسائل الجاحظ: فصل في رياضة الصبي.",
+    "status": "placeholder",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

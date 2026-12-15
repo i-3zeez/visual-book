@@ -1,0 +1,179 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "مطلب الكلام على مادة نسأ وقوله تعالى ﴿ما ننسخ﴾ الآية. ﴿إنما النسيء زيادة﴾ الآية",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب الكلام على مادة نسأ وقوله تعالى ﴿ما ننسخ﴾ الآية. ﴿إنما النسيء زيادة﴾ الآية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مطلب الكلام على مادة لحن وقوله تعالى ﴿ولتعرفنهم في لحن القول﴾ محمد",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب الكلام على مادة لحن وقوله تعالى ﴿ولتعرفنهم في لحن القول﴾ محمد.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مطلب تفسير الغريب من حديث السحابة",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب تفسير الغريب من حديث السحابة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "مطلب الكلام على خطبة عبد الملك لما دخل الكوفة بعد قتل مصعب بن الزبير",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأمالي: مطلب الكلام على خطبة عبد الملك لما دخل الكوفة بعد قتل مصعب بن الزبير.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "مطلب خروج عبد الملك بنفسه لقتال مصعب بن الزبير",
+    "kind": "field",
+    "mood": "",
+    "description": "الأمالي: مطلب خروج عبد الملك بنفسه لقتال مصعب بن الزبير.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "مطلب تفسير ما جاء من الغريب في حديث البنات الثلاث اللاتي وصفن ما يحببن من الأزواج",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب تفسير ما جاء من الغريب في حديث البنات الثلاث اللاتي وصفن ما يحببن من الأزواج.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "مطلب أسماء الزوجة",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب أسماء الزوجة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "مطلب ترتيب أسنان الإبل وأسمائها",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب ترتيب أسنان الإبل وأسمائها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "مطلب أسماء الرجل يحب محادثة النساء",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب أسماء الرجل يحب محادثة النساء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "مطلب أسماء الشخص",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب أسماء الشخص.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "مطلب الكلام على معنى الحافرة",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب الكلام على معنى الحافرة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "مطلب تفسير ما جاء من الغريب في وصف الغلام للعنز التي كان ينشدها",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب تفسير ما جاء من الغريب في وصف الغلام للعنز التي كان ينشدها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "مطلب أسماء الألوان وأوصافها",
+    "kind": "study",
+    "mood": "",
+    "description": "الأمالي: مطلب أسماء الألوان وأوصافها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

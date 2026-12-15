@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الباب الأول فيما يقارب الإعجاز من إيجاز البلغاء وسحرة الكتاب وغيرهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: الباب الأول فيما يقارب الإعجاز من إيجاز البلغاء وسحرة الكتاب وغيرهم.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الثاني أمثال العرب والعجم والخاصة والعامة",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: الباب الثاني أمثال العرب والعجم والخاصة والعامة.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الثالث",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: الباب الثالث.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الأول من الباب الثالث في جملة أفعل من كذا منسوبة إلى أصحابها نظما ونثرا",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: القسم الأول من الباب الثالث في جملة أفعل من كذا منسوبة إلى أصحابها نظما ونثرا.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل في مدح بعض الملوك",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: فصل في مدح بعض الملوك.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل في لطائفهم فعلا",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: فصل في لطائفهم فعلا.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "فصل في لطائف الملوك والسادة",
+    "kind": "palace",
+    "mood": "",
+    "description": "خاصّ الخاصّ: فصل في لطائف الملوك والسادة.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

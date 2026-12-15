@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: مقدّمة المؤلّف.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول في تحقيق معنى المفلوك",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: الفصل الأول في تحقيق معنى المفلوك.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني في خلق الأعمال وما يتعلق به",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: الفصل الثاني في خلق الأعمال وما يتعلق به.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث في أن التوكل لا ينافي التعلق بالأسباب وأن الزهد لا ينافي كون المال في اليدين",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: الفصل الثالث في أن التوكل لا ينافي التعلق بالأسباب وأن الزهد لا ينافي كون المال في اليدين.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المقام الأول مقام التوكل",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: المقام الأول مقام التوكل.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "المقام الثاني في أن الزهد لا ينافي كون المال في اليدين",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: المقام الثاني في أن الزهد لا ينافي كون المال في اليدين.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفصل الرابع في الآفات التي تنشأ من الفلاكة وتستلزمها الفلاكة وتقتضيها",
+    "kind": "city",
+    "mood": "",
+    "description": "الفلاكة والمفلوكون: الفصل الرابع في الآفات التي تنشأ من الفلاكة وتستلزمها الفلاكة وتقتضيها.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ]
+ }
+}

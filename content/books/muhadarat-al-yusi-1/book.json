@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "muhadarat-al-yusi-1",
+  "title": "المحاضرات في اللغة والأدب",
+  "subtitle": "الجزء الأول: من فوائد التسمية وأخبار المؤلّف",
+  "author": "الحسن اليوسي",
+  "authorDates": "1040–1102هـ / 1631–1691م",
+  "language": "ar",
+  "era": "المغرب، القرن الحادي عشر الهجري",
+  "year": 1691,
+  "category": "أدب وأخبار",
+  "section": "adab",
+  "description": "فوائد وأخبار وأشعار أملاها اليوسي، يمزج فيها سيرته بالأدب والتأمّل.",
+  "longDescription": [
+    "«المحاضرات» كتاب اليوسي الذي جمع فيه خواطره وفوائده في اللغة والأدب والتصوّف السنّي والأخبار، وفيه حديث عن نسبه ونشأته.",
+    "يضمّ هذا الجزء المقدّمة وفوائد التسمية، واسم المؤلّف ونسبه، وأحكام التسمية."
+  ],
+  "cover": {
+    "src": "/books/muhadarat-al-yusi-1/cover.svg",
+    "alt": "غلاف المحاضرات في اللغة والأدب",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f57",
+  "tags": [
+    "اليوسي",
+    "المغرب",
+    "محاضرات"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«المحاضرات في اللغة والأدب» لـالحسن اليوسي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1125AH/blob/master/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1691م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 9 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل أو ذكر خمر ومجالس شراب أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1691,
+    "authorDeathNote": "1102هـ / 1691م، المغرب",
+    "firstPublicationYear": 1691,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1691م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1125AH/blob/master/data/1102NurDinYusi/1102NurDinYusi.MuhadaratFiLugha/1102NurDinYusi.MuhadaratFiLugha.Shamela0000473-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

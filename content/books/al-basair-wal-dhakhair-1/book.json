@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-basair-wal-dhakhair-1",
+  "title": "البصائر والذخائر",
+  "subtitle": "الجزء الأول: من أوائل الكتاب",
+  "author": "أبو حيّان التوحيدي",
+  "authorDates": "نحو 310–414هـ / 922–1023م",
+  "language": "ar",
+  "era": "القرن الرابع الهجري، بغداد والريّ",
+  "year": 1023,
+  "category": "موسوعة أدبية",
+  "section": "adab",
+  "description": "ذخائر جمعها التوحيدي في خمس عشرة سنة: حكم وأخبار ونوادر لغوية وأشعار.",
+  "longDescription": [
+    "جمع التوحيدي في «البصائر والذخائر» ما وقع إليه من الفوائد في قراءاته ومجالسه: كلام النبي ﷺ والصحابة والحكماء، والأعراب والأدباء، مع تعليقات تكشف ذوقه.",
+    "يضمّ هذا الجزء دعاء المؤلّف في صدر الكتاب وأوّل فوائده مقسومة على فصول."
+  ],
+  "cover": {
+    "src": "/books/al-basair-wal-dhakhair-1/cover.svg",
+    "alt": "غلاف البصائر والذخائر",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a415f",
+  "tags": [
+    "التوحيدي",
+    "حكم",
+    "أخبار",
+    "مختارات"
+  ],
+  "moods": [
+    "wisdom",
+    "wonder"
+  ],
+  "source": {
+    "name": "«البصائر والذخائر» لـأبو حيّان التوحيدي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0425AH/blob/master/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1023م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وقسمنا النص فصولاً متتابعة لتيسير القراءة، والعناوين منّا. وحذفنا 11 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل أو ذكر خمر ومجالس شراب أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 21,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1023,
+    "authorDeathNote": "نحو 414هـ / 1023م، شيراز",
+    "firstPublicationYear": 1023,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1023م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0425AH/blob/master/data/0414AbuHayyanTawhidi/0414AbuHayyanTawhidi.Basair/0414AbuHayyanTawhidi.Basair.Shamela0026423-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

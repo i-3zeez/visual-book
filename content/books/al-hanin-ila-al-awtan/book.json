@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-hanin-ila-al-awtan",
+  "title": "الحنين إلى الأوطان",
+  "subtitle": "الرسالة كاملة",
+  "author": "الجاحظ",
+  "authorDates": "159–255هـ / 776–869م",
+  "language": "ar",
+  "era": "العصر العباسي، البصرة",
+  "year": 869,
+  "category": "أدب ونثر فنّي",
+  "section": "adab",
+  "description": "رسالة لطيفة في حبّ الأوطان والحنين إليها، بأقوال العرب والعجم وأشعارهم.",
+  "longDescription": [
+    "كتب الجاحظ هذه الرسالة في الحنين إلى الديار، وجمع فيها ما قالته العرب والحكماء في حبّ الوطن، وأخبار من حنّ إلى أرضه من الأعراب والملوك.",
+    "الرسالة هنا كاملة، وفيها من الشعر في الديار والإبل والحنين قطع من أجمل ما قالته العرب."
+  ],
+  "cover": {
+    "src": "/books/al-hanin-ila-al-awtan/cover.svg",
+    "alt": "غلاف الحنين إلى الأوطان",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a365f",
+  "tags": [
+    "الجاحظ",
+    "الوطن",
+    "الحنين",
+    "نثر عباسي"
+  ],
+  "moods": [
+    "nostalgia",
+    "exile"
+  ],
+  "source": {
+    "name": "«الحنين إلى الأوطان» لـالجاحظ، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0275AH/blob/master/data/0255Jahiz/0255Jahiz.HaninIlaAwtan/0255Jahiz.HaninIlaAwtan.Shamela0010428BK19-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 869م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كامل إلا ما ذُكر. وقسمنا النص فصولاً متتابعة لتيسير القراءة، والعناوين منّا."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 869,
+    "authorDeathNote": "255هـ / 869م، البصرة",
+    "firstPublicationYear": 869,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 869م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0275AH/blob/master/data/0255Jahiz/0255Jahiz.HaninIlaAwtan/0255Jahiz.HaninIlaAwtan.Shamela0010428BK19-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

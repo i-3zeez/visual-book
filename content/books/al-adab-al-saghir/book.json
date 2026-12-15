@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-adab-al-saghir",
+  "title": "الأدب الصغير",
+  "subtitle": "الكتاب كاملاً",
+  "author": "المنسوب إلى ابن المقفّع",
+  "authorDates": "106–142هـ / 724–759م",
+  "language": "ar",
+  "era": "العصر العباسي الأول، البصرة",
+  "year": 759,
+  "category": "حكمة وأدب",
+  "section": "adab",
+  "description": "حكم قصيرة في إصلاح النفس والعقل والصحبة، يُنسب إلى ابن المقفّع صاحب «الأدب الكبير».",
+  "longDescription": [
+    "«الأدب الصغير» مجموعة من الحكم والوصايا في العقل والعمل والصديق والسلطان، تنسبه الروايات إلى ابن المقفّع، وبعض المحقّقين يشكّ في نسبته. وأسلوبه الموجز المحكم قريب من «الأدب الكبير».",
+    "الكتاب هنا كاملاً، مقسوماً على فصول متتابعة لتيسير القراءة."
+  ],
+  "cover": {
+    "src": "/books/al-adab-al-saghir/cover.svg",
+    "alt": "غلاف الأدب الصغير",
+    "overlayTitle": true
+  },
+  "accentColor": "#435f2a",
+  "tags": [
+    "ابن المقفّع",
+    "حكمة",
+    "أدب السلوك",
+    "نثر عباسي"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«الأدب الصغير» لـالمنسوب إلى ابن المقفّع، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "الكتاب منسوب إلى ابن المقفّع (ت نحو 142هـ / 759م): النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كامل إلا ما ذُكر. وقسمنا النص فصولاً متتابعة لتيسير القراءة، والعناوين منّا."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 759,
+    "authorDeathNote": "نحو 142هـ / 759م، البصرة",
+    "firstPublicationYear": 759,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الكتاب منسوب إلى ابن المقفّع (ت نحو 142هـ / 759م): النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0225PseudoIbnMuqaffac/0225PseudoIbnMuqaffac.AdabSaghir/0225PseudoIbnMuqaffac.AdabSaghir.Shamela0037540-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

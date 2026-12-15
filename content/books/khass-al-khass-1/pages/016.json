@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "khass-al-khass-1",
+  "number": 16,
+  "chapter": "الباب الثالث",
+  "text": "فيما كان أمرني به بعض الملوك من تصيير ما لا يشتمل عليه كتاب حمزة الأصفهاني في الأمثال على «أفعل من كذا» كتابا برأسه، فعملت في ذلك عجالة الوقت ثم أتممته الآن في قسمين اثنين: أحدهما في جملة منسوبة إلى أصحابها نثرا ونظما، والآخر فيما اخترعته وأبدعته منها في رسائل وفنون متفننة مقصورة عليها، بعون الله وحسن توفيقه.",
+  "scene": {
+    "title": "الباب الثالث",
+    "description": "خاصّ الخاصّ: الباب الثالث.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/khass-al-khass-1/images/016.svg",
+    "alt": "خاصّ الخاصّ: الباب الثالث.",
+    "status": "placeholder",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

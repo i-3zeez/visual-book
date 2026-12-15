@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "amthal-al-arab-1",
+  "number": 9,
+  "chapter": "إن الليل طويل وأنت مقمر",
+  "text": "فأرسلها مثلا.\n\nثم جعل الرجل يلهزه ويقول: يا خبيث استأسر استأسر، فلما آذاه بذلك أخرج السليك يده فضم الرجل ضمة إليه ضرط منها وهو فوقه فقال له السليك",
+  "scene": {
+    "title": "إن الليل طويل وأنت مقمر",
+    "description": "أمثال العرب: إن الليل طويل وأنت مقمر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/amthal-al-arab-1/images/009.svg",
+    "alt": "أمثال العرب: إن الليل طويل وأنت مقمر.",
+    "status": "placeholder",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

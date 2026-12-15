@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "desert",
+    "mood": "",
+    "description": "أوهام شعراء العرب في المعاني: تمهيد.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الأول",
+    "kind": "desert",
+    "mood": "",
+    "description": "أوهام شعراء العرب في المعاني: القسم الأول.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القسم الثاني",
+    "kind": "desert",
+    "mood": "",
+    "description": "أوهام شعراء العرب في المعاني: القسم الثاني.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الثالث",
+    "kind": "desert",
+    "mood": "",
+    "description": "أوهام شعراء العرب في المعاني: القسم الثالث.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "القسم الرابع",
+    "kind": "desert",
+    "mood": "",
+    "description": "أوهام شعراء العرب في المعاني: القسم الرابع.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "thamarat-al-awraq-1",
+  "title": "ثمرات الأوراق",
+  "subtitle": "الجزء الأول: من أخبار الأجواد والأذكياء والحمقى",
+  "author": "ابن حجّة الحموي",
+  "authorDates": "767–837هـ / 1366–1434م",
+  "language": "ar",
+  "era": "مصر والشام، القرن التاسع الهجري",
+  "year": 1434,
+  "category": "أدب وأخبار",
+  "section": "adab",
+  "description": "مختارات خفيفة من الأخبار والنوادر والأشعار، جمعها ابن حجّة من مطالعاته.",
+  "longDescription": [
+    "«ثمرات الأوراق» ما اقتطفه تقي الدين ابن حجّة الحموي من كتب الأدب والتاريخ في أثناء مطالعته، بلا ترتيب أبواب، ليكون مسامرة لطيفة.",
+    "يضمّ هذا الجزء أخبار الأجواد كمعن بن زائدة وعديّ بن حاتم، وأخبار الأذكياء من القضاة والخلفاء، ثم من أخبار الحمقى والطرف."
+  ],
+  "cover": {
+    "src": "/books/thamarat-al-awraq-1/cover.svg",
+    "alt": "غلاف ثمرات الأوراق",
+    "overlayTitle": true
+  },
+  "accentColor": "#2d5f2a",
+  "tags": [
+    "ابن حجة الحموي",
+    "أخبار",
+    "نوادر"
+  ],
+  "moods": [
+    "joy",
+    "wonder"
+  ],
+  "source": {
+    "name": "«ثمرات الأوراق» لـابن حجّة الحموي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0850AH/blob/master/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1434م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وتركنا خبر غناء جارية بين يدي الواثق، وترجمة المعتزلة. وحذفنا 10 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل أو ذكر خمر ومجالس شراب أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1434,
+    "authorDeathNote": "837هـ / 1434م، حماة",
+    "firstPublicationYear": 1434,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1434م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0850AH/blob/master/data/0837IbnHijjaHamawi/0837IbnHijjaHamawi.ThamaratAwraq/0837IbnHijjaHamawi.ThamaratAwraq.Shamela0011056BK1-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول من الكتاب في المدخل والأنموذج",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: الفصل الأول من الكتاب في المدخل والأنموذج.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "من ذلك ما يقع في الأبيات السائرة",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: من ذلك ما يقع في الأبيات السائرة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ومن أمثال العجم والعامة يتمثل في معانيها بألفاظ القرآن",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن أمثال العجم والعامة يتمثل في معانيها بألفاظ القرآن.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ما يتمثل به من قصص الأنبياء",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ما يتمثل به من قصص الأنبياء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ومن ذلك تشبيهاته وتمثيلاته",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن ذلك تشبيهاته وتمثيلاته.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ومن ذلك حسن إستعاراته",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن ذلك حسن إستعاراته.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ومن ذلك سائر أمثاله وحكمه عليه الصلاة والسلام في فنون مختلفة",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن ذلك سائر أمثاله وحكمه عليه الصلاة والسلام في فنون مختلفة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أنموذج ينخرط في سلك الأمثال من كلام الصحابة والتابعين رضي الله تعالى عنهم",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: أنموذج ينخرط في سلك الأمثال من كلام الصحابة والتابعين رضي الله تعالى عنهم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "طائفة منهم ومن التابعين رضي الله عنهم",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: طائفة منهم ومن التابعين رضي الله عنهم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "أنموذج من أمثال العرب في الجاهلية",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: أنموذج من أمثال العرب في الجاهلية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ومن الأمثال السائرة في صدر الإسلام",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن الأمثال السائرة في صدر الإسلام.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ومن أمثال أهل بغداد",
+    "kind": "city",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن أمثال أهل بغداد.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ومن أمثاله السائرة",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن أمثاله السائرة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "ومن الأبيات السائرة للمخضرمين",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن الأبيات السائرة للمخضرمين.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "ومن الأمثال الصادرة عن الأبيات السائرة للمتقدمين في صدر الإسلام",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: ومن الأمثال الصادرة عن الأبيات السائرة للمتقدمين في صدر الإسلام.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "للمحدثين",
+    "kind": "study",
+    "mood": "",
+    "description": "التمثيل والمحاضرة: للمحدثين.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

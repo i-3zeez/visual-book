@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "jawahir-al-adab-1",
+  "number": 1,
+  "chapter": "مقدمة في علم الإنشاء",
+  "text": "الإنشاء لغة الشروع والإيجاد والوضع تقول أنشأ الغلام يمشي إذا شرع في المشي وأنشأ الله العالم أوجدهم وأنشأ فلان الحديث وضعه واصطلاحا علم يعرف به كيفية استنباط المعاني وتأليفها مع التعبير عنها بلفظ لائق بالمقام وهو مستمد من جميع العلوم. وذلك لأن الكاتب لا يستثنى صنفا من الكتابة فيخوض في كل المباحث ويتعمد الإنشاء في كل المعارف البشرية.\n\nوينحصر المقصود منه في ثلاثة أبواب وخاتمة وملحق.",
+  "scene": {
+    "title": "مقدمة في علم الإنشاء",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: مقدمة في علم الإنشاء.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/jawahir-al-adab-1/images/001.svg",
+    "alt": "جواهر الأدب في أدبيات وإنشاء لغة العرب: مقدمة في علم الإنشاء.",
+    "status": "placeholder",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

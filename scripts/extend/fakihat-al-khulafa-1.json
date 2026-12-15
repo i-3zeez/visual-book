@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "garden",
+    "mood": "",
+    "description": "فاكهة الخلفاء ومفاكهة الظرفاء: مقدّمة المؤلّف.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول",
+    "kind": "garden",
+    "mood": "",
+    "description": "فاكهة الخلفاء ومفاكهة الظرفاء: الباب الأول.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

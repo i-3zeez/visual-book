@@ -222,6 +222,8 @@ export interface School {
   traits?: string[];
   /** «kalam» لمدارس علم الكلام (المعتزلة والأشاعرة…): تُعرض منفصلة عن المدارس الفلسفية (طلب المالك 13 ديسمبر) */
   tradition?: "kalam";
+  /** صورة المدرسة من ويكيميديا كومنز (لوحة أو مخطوطة أو مكان من عصرها) */
+  image?: { commons: string; caption?: string };
   sources: Source[];
 }
 

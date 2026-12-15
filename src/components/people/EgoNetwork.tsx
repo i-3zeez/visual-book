@@ -3,7 +3,7 @@ import { countryName, flagSrc } from "../Flag";
 import { personHref, type PersonField, type RelationView } from "@/lib/people-types";
 import { monogram } from "./PersonCard";
 
-interface Node { slug: string; name: string; field: PersonField; country?: string }
+interface Node { slug: string; name: string; field: PersonField; country?: string; portrait?: string }
 
 /** شبكة علاقات علَم واحد: هو في المركز، ومن ارتبط بهم حوله، وكل اسم يُفتح */
 export function EgoNetwork({ center, relations, people }: { center: Node; relations: RelationView[]; people: Map<string, Node> }) {
@@ -30,7 +30,13 @@ export function EgoNetwork({ center, relations, people }: { center: Node; relati
           <Link key={r.person} href={personHref(r.person)} className="pp-ego-node" data-field={p.field}>
             <title>{`${r.label}: ${p.name}`}</title>
             <circle cx={x} cy={y} r={30} />
-            <text x={x} y={y} dy="0.35em" className="pp-ego-mono">{monogram(p.name)}</text>
+            {p.portrait ? (
+              <>
+                <clipPath id={`ego-${r.person}`}><circle cx={x} cy={y} r={28.5} /></clipPath>
+                <image href={p.portrait} x={x - 30} y={y - 30} width={60} height={60} preserveAspectRatio="xMidYMid slice" clipPath={`url(#ego-${r.person})`} className="pp-ego-img" />
+                <circle cx={x} cy={y} r={30} className="pp-ego-ring" />
+              </>
+            ) : <text x={x} y={y} dy="0.35em" className="pp-ego-mono">{monogram(p.name)}</text>}
             <text x={x} y={y + 46} className="pp-ego-name">{p.name}</text>
             {flagSrc(p.country) && <image href={flagSrc(p.country)} x={x + 14} y={y - 32} width={18} height={13.5} className="pp-ego-flag"><title>{countryName(p.country)}</title></image>}
           </Link>

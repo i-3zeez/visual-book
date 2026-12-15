@@ -152,6 +152,12 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
 .pp-school strong { font-family: var(--font-display); font-weight: 400; font-size: 1.4rem; color: var(--accent); }
 .pp-school span { color: var(--muted); font-size: 0.9rem; }
 .pp-school p { margin: 0.3rem 0 0; color: var(--ink-soft); line-height: 1.8; }
+.pp-school > div { display: grid; gap: 0.15rem; align-content: start; }
+.pp-school.pp-school-img { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.9rem; align-items: start; }
+.pp-school-img > img { width: 6.5rem; height: 6.5rem; object-fit: cover; border-radius: calc(var(--radius) * 0.8); }
+.pp-school-figure { margin: 1.2rem auto 0; max-width: 52rem; }
+.pp-school-figure img { width: 100%; max-height: 24rem; object-fit: cover; border-radius: var(--radius); }
+.pp-school-figure figcaption { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
 
 /* ——— صفحة العلَم ——— */
 .pp-crumbs { display: flex; gap: 0.6rem; align-items: center; padding-top: 2rem; color: var(--muted); font-size: 0.95rem; }
@@ -274,6 +280,9 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-ego-center text { fill: #fffaf0; text-anchor: middle; font-family: var(--font-display); font-size: 17px; }
 .pp-ego-node circle { fill: var(--surface); stroke: var(--f, var(--accent)); stroke-width: 2.5; transition: fill 0.2s; }
 .pp-ego-node:hover circle, .pp-ego-node:focus-visible circle { fill: color-mix(in srgb, var(--f) 18%, var(--surface)); }
+.pp-ego-node .pp-ego-ring { fill: none; }
+.pp-ego-img { transition: opacity 0.2s; }
+.pp-ego-node:hover .pp-ego-img, .pp-ego-node:focus-visible .pp-ego-img { opacity: 0.85; }
 .pp-ego-mono { fill: var(--f); text-anchor: middle; font-family: var(--font-display); font-size: 22px; }
 .pp-ego-name { fill: var(--ink); text-anchor: middle; font-size: 15px; }
 .pp-rels { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }

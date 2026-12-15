@@ -382,3 +382,6 @@ html[data-lang="en"] .mag-face-back {
   html[data-lang="en"] .mag-book:hover .mag-leaf:not(.mag-leaf-base) { transform: rotateY(-180deg) translateZ(calc((var(--i) + 1) * -1px)); }
 }
 html[data-lang="en"] a.mag-cover:hover { transform: translateY(-6px) rotate(0.4deg); }
+/* السابق والتالي تحت المقال مباشرةً، والمصادر أنزل قليلاً بعدهما (طلب المالك 15 ديسمبر) */
+.mag-art-nav { margin-top: 2.5rem; }
+.mag-art-nav + .mag-sources { margin-top: 4.5rem; }

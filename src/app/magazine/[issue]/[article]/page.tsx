@@ -96,6 +96,12 @@ export default async function ArticlePage({ params }: Props) {
           )}
         </div>
 
+        {/* السابق والتالي تحت المقال مباشرةً، والمصادر بعدهما (طلب المالك 15 ديسمبر) */}
+        <nav className="art-nav mag-art-nav" aria-label="مقالات العدد">
+          {prev && <Link href={articleHref(issue.slug, prev.slug)}><small>المقال السابق</small><span className="art-nav-name">{prev.title}</span></Link>}
+          {next && <Link href={articleHref(issue.slug, next.slug)} className="next"><small>المقال التالي</small><span className="art-nav-name">{next.title}</span></Link>}
+        </nav>
+
         <section className="section mag-sources">
           <h2>المصادر</h2>
           <ol>
@@ -108,10 +114,6 @@ export default async function ArticlePage({ params }: Props) {
           </ol>
         </section>
 
-        <nav className="art-nav" aria-label="مقالات العدد">
-          {prev && <Link href={articleHref(issue.slug, prev.slug)}><small>المقال السابق</small><span className="art-nav-name">{prev.title}</span></Link>}
-          {next && <Link href={articleHref(issue.slug, next.slug)} className="next"><small>المقال التالي</small><span className="art-nav-name">{next.title}</span></Link>}
-        </nav>
       </main>
       <SiteFooter />
     </>

@@ -109,6 +109,8 @@ export function SiteNav() {
     const keys = ["/shelves/books", ...Object.keys(tree)];
     setNestOpen(keys.find((k) => !k.includes("#") && pathname.startsWith(`${k}/`)) ?? null);
   }, [pathname, tree]);
+  // كل قائمة تنفتح من جديد بلا قسم محدّد (طلب المالك 15 ديسمبر)
+  useEffect(() => { setNestOpen(null); }, [open]);
 
   /** قسم بفروعه: زرّ باسمه ووصفه، تنفتح تحته «كل…» ثم فروعه */
   const nest = (key: string, name: string, desc: string, mobile: boolean) => {

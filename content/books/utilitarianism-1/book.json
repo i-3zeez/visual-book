@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "utilitarianism-1",
+  "title": "مذهب المنفعة",
+  "subtitle": "الجزء الأول · ملاحظات عامّة",
+  "author": "جون ستيوارت مل",
+  "authorDates": "1806–1873",
+  "year": 1861,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "إنجلترا الفيكتورية",
+  "description": "بعد ألفي سنة لم يتّفق الفلاسفة على مقياس الصواب والخطأ. يمهّد مل لمذهب «أعظم سعادة» ويبيّن أيّ برهان يقبله. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "«مذهب المنفعة» رسالة جون ستيوارت مل في الأخلاق، يشرح فيها أنّ الفعل صواب بقدر ما يزيد السعادة، ويردّ الاعتراضات عليه.",
+    "الجزء الأول: الفصل الأول كاملاً: الخلاف القديم في أساس الأخلاق، والمدرستان الحدسية والاستقرائية، ونقده لقاعدة كانط، ومعنى البرهان على الغايات القصوى."
+  ],
+  "cover": {
+    "src": "/books/utilitarianism-1/cover.svg",
+    "alt": "غلاف مذهب المنفعة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e3428",
+  "tags": [
+    "فلسفة",
+    "فلسفة إنجليزية",
+    "الأخلاق",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Utilitarianism — John Stuart Mill، طبعة مشروع غوتنبرغ رقم 11224 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Utilitarianism_11224",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1873، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفصل الأول. وصار «ألغاز اللاهوت» «الألغاز». التالي: الفصل الثاني «ما مذهب المنفعة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرنين الثامن عشر والتاسع عشر: مكتبات خشبية، ومدن جامعية، وريف أخضر تحت سماء غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1873,
+    "authorDeathNote": "7 مايو 1873، أفينيون",
+    "firstPublicationYear": 1861,
+    "firstPublicationNote": "مجلّة فريزر 1861، ثمّ كتاباً 1863",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Utilitarianism — John Stuart Mill، طبعة مشروع غوتنبرغ رقم 11224 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1873، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Utilitarianism_11224",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

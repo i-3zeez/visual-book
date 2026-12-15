@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "phaedo-1",
+  "title": "فيدون",
+  "subtitle": "الجزء الأول · اليوم الأخير",
+  "author": "أفلاطون",
+  "authorDates": "نحو 428–348 ق.م",
+  "year": -385,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "فيدون يروي لأصدقائه ما جرى في يوم سقراط الأخير في السجن: سكينته، ونظمه للحكايات، وحديثه في أنّ الفيلسوف لا يخاف الموت. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«فيدون» محاورة اليوم الأخير في حياة سقراط، يرويها تلميذه فيدون في مدينة فليوس، وفيها حجج أفلاطون المشهورة في خلود النفس.",
+    "الجزء الأول: سبب تأخّر الإعدام، ودخول الأصدقاء على سقراط، واللذّة والألم المتلازمان، ونظمه حكايات إيسوب، وبدء حديثه في استعداد الفيلسوف للموت."
+  ],
+  "cover": {
+    "src": "/books/phaedo-1/cover.svg",
+    "alt": "غلاف فيدون",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303a",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "سقراط",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "serenity",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Φαίδων — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg004)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg004",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة من 57a إلى 63c. ولطّفنا ذكر الآلهة فصار «الخالق» و«ربّ خيّر»، و«نشيد أبولّون» صار «قصيدة للعيد القائم»، ووُصف نذر أبولّون بأنّه «بعثة ديلوس» دون تسمية. التالي: من 63c.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -348,
+    "authorDeathNote": "أثينا، نحو 348 ق.م",
+    "firstPublicationYear": -385,
+    "firstPublicationNote": "من محاورات أفلاطون الوسطى",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Φαίδων — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg004)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg004",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

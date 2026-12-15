@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "gorgias-1",
+  "title": "غورغياس",
+  "subtitle": "الجزء الأول · ما الخطابة؟",
+  "author": "أفلاطون",
+  "authorDates": "نحو 428–348 ق.م",
+  "year": -385,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "يصل سقراط بعد انتهاء عرض الخطيب الشهير غورغياس، فيطلب منه شيئاً أصعب: أن يقول بإيجاز ما فنّه، وما الخطابة؟ بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«غورغياس» محاورة في الخطابة والسلطة والعدل، يناظر فيها سقراط ثلاثة: غورغياس وتلميذه بولوس وكاليكليس الذي يرى الحقّ للأقوى.",
+    "الجزء الأول: لقاء غورغياس، وتحديد موضوع الخطابة خطوة خطوة، والتفريق بين الإقناع الذي يورث العلم والإقناع الذي يورث الاعتقاد."
+  ],
+  "cover": {
+    "src": "/books/gorgias-1/cover.svg",
+    "alt": "غلاف غورغياس",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a2a",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "سقراط",
+    "الخطابة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Γοργίας — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg023)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg023",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، من 447a إلى 455a. التالي: من 455a.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -348,
+    "authorDeathNote": "أثينا، نحو 348 ق.م",
+    "firstPublicationYear": -385,
+    "firstPublicationNote": "من محاورات أفلاطون",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Γοργίας — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg023)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg023",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

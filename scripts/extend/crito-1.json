@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "زيارة الفجر",
+    "kind": "room",
+    "mood": "",
+    "description": "أقريطون: زيارة الفجر.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أقريطون يلحّ على الهرب",
+    "kind": "room",
+    "mood": "",
+    "description": "أقريطون: أقريطون يلحّ على الهرب.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سقراط لا يطيع إلّا الحجّة",
+    "kind": "room",
+    "mood": "",
+    "description": "أقريطون: سقراط لا يطيع إلّا الحجّة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "رأي العارف لا رأي العامّة",
+    "kind": "room",
+    "mood": "",
+    "description": "أقريطون: رأي العارف لا رأي العامّة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إلى أتيكوس",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الشيخوخة: إلى أتيكوس.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لماذا لا يثقل عليك الكبر؟",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الشيخوخة: لماذا لا يثقل عليك الكبر؟.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الخطأ في الأخلاق لا في السنّ",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الشيخوخة: الخطأ في الأخلاق لا في السنّ.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "سلاح الشيخوخة",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الشيخوخة: سلاح الشيخوخة.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "شيخوخة هادئة",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الشيخوخة: شيخوخة هادئة.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

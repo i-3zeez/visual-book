@@ -79,7 +79,14 @@
     {
       "title": "نحو السلام الدائم",
       "year": 1795,
-      "kind": "فلسفة سياسية"
+      "kind": "فلسفة سياسية",
+      "ref": {"type": "book", "slug": "perpetual-peace-1"}
+    },
+    {
+      "title": "تأسيس ميتافيزيقا الأخلاق",
+      "year": 1785,
+      "kind": "فلسفة",
+      "ref": {"type": "book", "slug": "groundwork-metaphysics-morals-1"}
     }
   ],
   "journeys": [

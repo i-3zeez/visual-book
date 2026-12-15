@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تصدير",
+    "kind": "study",
+    "mood": "",
+    "description": "تأسيس ميتافيزيقا الأخلاق: تصدير.",
+    "prompt": "late 18th-century german painting, old baltic town, libraries and lecture halls, clear sky over rooftops, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

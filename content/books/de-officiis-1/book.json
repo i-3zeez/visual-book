@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "de-officiis-1",
+  "title": "في الواجبات",
+  "subtitle": "الجزء الأول · مصادر الواجب",
+  "author": "شيشرون",
+  "authorDates": "106–43 ق.م",
+  "year": -44,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "روما الجمهورية",
+  "description": "شيشرون يكتب لابنه الطالب في أثينا: ما الواجب، وكيف يُقسم، ومن أين تصدر الفضائل الأربع؟ آخر كتبه وأكثرها أثراً. بترجمة عربية خاصة بمَرقوم عن الأصل اللاتيني.",
+  "longDescription": [
+    "«في الواجبات» آخر ما كتب شيشرون قبل مقتله، في ثلاثة كتب لابنه، وقد بقي قروناً كتاب الأخلاق العملية الأوّل في أوروبا.",
+    "الجزء الأول: الفقرات 1–17 من الكتاب الأول: الوصيّة بالجمع بين الفلسفة والخطابة، وتعريف الواجب وقسمته، والإنسان والحيوان، ومصادر الفضيلة الأربعة."
+  ],
+  "cover": {
+    "src": "/books/de-officiis-1/cover.svg",
+    "alt": "غلاف في الواجبات",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3024",
+  "tags": [
+    "فلسفة",
+    "فلسفة رومانية",
+    "الأخلاق",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "loyalty"
+  ],
+  "source": {
+    "name": "De Officiis — Cicero، نص طبعة Miller (Loeb 1913) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، phi0474.phi055)",
+    "url": "https://github.com/PerseusDL/canonical-latinLit/tree/master/data/phi0474/phi055",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 43 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفقرات 1–17 من الكتاب الأول. التالي: الفقرة 18.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اللاتيني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة: أطلال روما وحدائقها وفيلّاتها، وطرق السرو في ضوء المساء، بلا أشخاص في المقدّمة ولا تماثيل.",
+    "promptPrefix": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -43,
+    "authorDeathNote": "فورميا، 7 ديسمبر 43 ق.م",
+    "firstPublicationYear": -44,
+    "firstPublicationNote": "كتبها شيشرون لابنه ماركوس سنة 44 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "De Officiis — Cicero، نص طبعة Miller (Loeb 1913) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، phi0474.phi055)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 43 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-latinLit/tree/master/data/phi0474/phi055",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إلى ابني ماركوس",
+    "kind": "study",
+    "mood": "",
+    "description": "في الواجبات: إلى ابني ماركوس.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لماذا الواجبات؟",
+    "kind": "study",
+    "mood": "",
+    "description": "في الواجبات: لماذا الواجبات؟.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "تعريف الواجب وأقسام التدبّر",
+    "kind": "study",
+    "mood": "",
+    "description": "في الواجبات: تعريف الواجب وأقسام التدبّر.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الإنسان والحيوان",
+    "kind": "study",
+    "mood": "",
+    "description": "في الواجبات: الإنسان والحيوان.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أركان الشرف الأربعة",
+    "kind": "study",
+    "mood": "",
+    "description": "في الواجبات: أركان الشرف الأربعة.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

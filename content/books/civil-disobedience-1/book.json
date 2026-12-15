@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "civil-disobedience-1",
+  "title": "العصيان المدني",
+  "subtitle": "الجزء الأول · الضمير قبل القانون",
+  "author": "هنري ديفيد ثورو",
+  "authorDates": "1817–1862",
+  "year": 1849,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أمريكا، منتصف القرن التاسع عشر",
+  "description": "«خير الحكومات أقلّها حكماً.» ثورو يرفض أن يُسلم ضميره للمشرّع، احتجاجاً على الرقّ والحرب على المكسيك. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "كتب هنري ديفيد ثورو هذه المقالة بعد أن سُجن ليلة لامتناعه عن دفع ضريبة تموّل حكومةً تُقرّ الرقّ وتحارب المكسيك، فصارت أصلاً لفكرة المقاومة السلمية.",
+    "الجزء الأول: الحكومة وسيلة، والأغلبية والضمير، والناس الذين يخدمون الدولة آلاتٍ، وحقّ رفض الظلم."
+  ],
+  "cover": {
+    "src": "/books/civil-disobedience-1/cover.svg",
+    "alt": "غلاف العصيان المدني",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a2e",
+  "tags": [
+    "فلسفة",
+    "فلسفة أمريكية",
+    "السياسة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "freedom",
+    "revolt"
+  ],
+  "source": {
+    "name": "On the Duty of Civil Disobedience — Henry David Thoreau، طبعة مشروع غوتنبرغ رقم 71 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/On-the-Duty-of-Civil-Disobedience_71",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1862، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة لأوّل المقالة حتى قوله إنّ الجيش الغازي جيشنا. وصار «يخدمون الشيطان كما يخدمون الله» «يخدمون الشرّ من غير قصد كما يخدمون الخير»، وتُركت أبيات رثاء الجندي. التالي: من فقرة بيلي.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرنين الثامن عشر والتاسع عشر: مكتبات خشبية، ومدن جامعية، وريف أخضر تحت سماء غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1862,
+    "authorDeathNote": "6 مايو 1862، كونكورد",
+    "firstPublicationYear": 1849,
+    "firstPublicationNote": "بوسطن 1849 بعنوان «مقاومة الحكم المدني»",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "On the Duty of Civil Disobedience — Henry David Thoreau، طبعة مشروع غوتنبرغ رقم 71 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1862، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/On-the-Duty-of-Civil-Disobedience_71",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

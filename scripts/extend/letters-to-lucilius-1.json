@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الرسالة الأولى: في الوقت",
+    "kind": "study",
+    "mood": "",
+    "description": "رسائل إلى لوكيليوس: الرسالة الأولى: في الوقت.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الرسالة الثانية: في القراءة",
+    "kind": "study",
+    "mood": "",
+    "description": "رسائل إلى لوكيليوس: الرسالة الثانية: في القراءة.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الرسالة الثالثة: في الصداقة",
+    "kind": "study",
+    "mood": "",
+    "description": "رسائل إلى لوكيليوس: الرسالة الثالثة: في الصداقة.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الرسالة الرابعة: في الخوف من الموت",
+    "kind": "study",
+    "mood": "",
+    "description": "رسائل إلى لوكيليوس: الرسالة الرابعة: في الخوف من الموت.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الرسالة الخامسة: في الاعتدال",
+    "kind": "study",
+    "mood": "",
+    "description": "رسائل إلى لوكيليوس: الرسالة الخامسة: في الاعتدال.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

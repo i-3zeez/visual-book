@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إلى أتيكوس",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الصداقة: إلى أتيكوس.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لاليوس الحكيم",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الصداقة: لاليوس الحكيم.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "موت سكيبيو",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الصداقة: موت سكيبيو.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خلود الذكر",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الصداقة: خلود الذكر.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الدعوة إلى الحديث",
+    "kind": "garden",
+    "mood": "",
+    "description": "في الصداقة: الدعوة إلى الحديث.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "friendship"
+    ]
+   }
+  ]
+ }
+}

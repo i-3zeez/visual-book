@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "meno-1",
+  "title": "مينون",
+  "subtitle": "الجزء الأول · هل تُعلَّم الفضيلة؟",
+  "author": "أفلاطون",
+  "authorDates": "نحو 428–348 ق.م",
+  "year": -385,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "يسأل الشابّ مينون سقراط: هل الفضيلة تُعلَّم أم تُكتسب بالمران أم هي طبع؟ فيجيبه سقراط بأنّه لا يعرف ما الفضيلة أصلاً. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«مينون» محاورة في الفضيلة والتعلّم، وفيها مثال العبد الذي يستخرج مسألة هندسية بالسؤال وحده، ونظرية التذكّر.",
+    "الجزء الأول: سؤال مينون، ومحاولاته في تعريف الفضيلة بتعداد الفضائل، واعتراض سقراط بأنّ المطلوب ما يجمعها، ومثالا الشكل واللون."
+  ],
+  "cover": {
+    "src": "/books/meno-1/cover.svg",
+    "alt": "غلاف مينون",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a3a",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "سقراط",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Μένων — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg024)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg024",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة من 70a إلى 77a. وصار «عشّاق جورجياس» «المعجبين بحكمته»، وحُذف ذكر الأسرار، وصارت مداعبة سقراط مينون بعشّاقه «فتى مدلّل». التالي: من 77a.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -348,
+    "authorDeathNote": "أثينا، نحو 348 ق.م",
+    "firstPublicationYear": -385,
+    "firstPublicationNote": "من محاورات أفلاطون الوسطى",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Μένων — Plato، نص طبعة Burnet (أكسفورد 1903) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0059.tlg024)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 348 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0059/tlg024",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

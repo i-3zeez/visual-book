@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبوان يطلبان المشورة",
+    "kind": "field",
+    "mood": "",
+    "description": "لاخيس: أبوان يطلبان المشورة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لاخيس يذكر سقراط",
+    "kind": "field",
+    "mood": "",
+    "description": "لاخيس: لاخيس يذكر سقراط.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "نيكياس يمدح القتال بالسلاح",
+    "kind": "field",
+    "mood": "",
+    "description": "لاخيس: نيكياس يمدح القتال بالسلاح.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "لاخيس يعترض",
+    "kind": "field",
+    "mood": "",
+    "description": "لاخيس: لاخيس يعترض.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بالعلم لا بالكثرة",
+    "kind": "field",
+    "mood": "",
+    "description": "لاخيس: بالعلم لا بالكثرة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

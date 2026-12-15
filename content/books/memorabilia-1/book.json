@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "memorabilia-1",
+  "title": "المذكّرات عن سقراط",
+  "subtitle": "الجزء الأول · سقراط وأريستيبوس، وهرقل بين الطريقين",
+  "author": "كسينوفون",
+  "authorDates": "نحو 430–354 ق.م",
+  "year": -371,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "اليونان الكلاسيكية",
+  "description": "كيف يُربّى من يصلح للحكم؟ يحاور سقراط أريستيبوس طالب الراحة، ثمّ يروي حكاية بروديكوس: هرقل الشابّ بين امرأتين، الفضيلة والرذيلة. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«المذكّرات» كتبها كسينوفون، تلميذ سقراط والقائد والمؤرّخ، يدفع بها عن أستاذه ويروي أحاديثه في الأخلاق والتدبير بلغة سهلة.",
+    "الجزء الأول: الفصل الأول من الكتاب الثاني: حوار ضبط النفس مع أريستيبوس، وحكاية هرقل عند مفترق الطريقين."
+  ],
+  "cover": {
+    "src": "/books/memorabilia-1/cover.svg",
+    "alt": "غلاف المذكّرات عن سقراط",
+    "overlayTitle": true
+  },
+  "accentColor": "#2c3a2e",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "سقراط",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition",
+    "patience"
+  ],
+  "source": {
+    "name": "Ἀπομνημονεύματα — Xenophon، نص طبعة Marchant (أكسفورد) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0032.tlg002)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0032/tlg002",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 354 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفصل الأول من الكتاب الثاني؛ وبدأنا به لأنّ الكتاب الأول دفاعٌ عن سقراط في تهمٍ تتعلّق بآلهة اليونان. وصار ذكر الزنى «يتعدّون على حرمات البيوت»، وحُذف تشبيه فاحش، وصار ذكر الآلهة «الخالق» و«ربّك». التالي: الفصل الثاني من الكتاب الثاني.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -354,
+    "authorDeathNote": "كورنثة، نحو 354 ق.م",
+    "firstPublicationYear": -371,
+    "firstPublicationNote": "كتبها كسينوفون بعد موت سقراط بسنوات",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Ἀπομνημονεύματα — Xenophon، نص طبعة Marchant (أكسفورد) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0032.tlg002)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 354 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0032/tlg002",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

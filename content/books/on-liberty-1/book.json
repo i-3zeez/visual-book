@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "on-liberty-1",
+  "title": "عن الحرّية",
+  "subtitle": "الجزء الأول · الحرّية والسلطة وطغيان الأغلبية",
+  "author": "جون ستيوارت مل",
+  "authorDates": "1806–1873",
+  "year": 1859,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "إنجلترا الفيكتورية",
+  "description": "ما الحدّ الذي يجوز للمجتمع أن يبلغه في سلطانه على الفرد؟ يبدأ مل من تاريخ الصراع بين الحرّية والسلطة، ويحذّر من طغيان الأغلبية والرأي السائد. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "«عن الحرّية» أشهر كتب جون ستيوارت مل، نشره سنة 1859، وفيه مبدأ الضرر وحرّية الفكر والتعبير والفردية.",
+    "الجزء الأول: مطلع الفصل الأول: من تقييد سلطة الحكّام إلى الحكومة المنتخبة، ثمّ اكتشاف طغيان الأغلبية، وطغيان العادة والرأي."
+  ],
+  "cover": {
+    "src": "/books/on-liberty-1/cover.svg",
+    "alt": "غلاف عن الحرّية",
+    "overlayTitle": true
+  },
+  "accentColor": "#2c2a3e",
+  "tags": [
+    "فلسفة",
+    "فلسفة إنجليزية",
+    "الحرّية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "name": "On Liberty — John Stuart Mill، طبعة مشروع غوتنبرغ رقم 34901 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/On-Liberty_34901",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1873، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة لأوّل الفصل الأول، حتى قوله إنّ العادة تُظنّ الطبيعة الأولى. التالي: من «والأثر الذي تحدثه العادة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرنين الثامن عشر والتاسع عشر: مكتبات خشبية، ومدن جامعية، وريف أخضر تحت سماء غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1873,
+    "authorDeathNote": "7 مايو 1873، أفينيون",
+    "firstPublicationYear": 1859,
+    "firstPublicationNote": "لندن 1859",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "On Liberty — John Stuart Mill، طبعة مشروع غوتنبرغ رقم 34901 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1873، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/On-Liberty_34901",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

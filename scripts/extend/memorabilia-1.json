@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "من يصلح للحكم؟",
+    "kind": "field",
+    "mood": "",
+    "description": "المذكّرات عن سقراط: من يصلح للحكم؟.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أريستيبوس يختار الراحة",
+    "kind": "field",
+    "mood": "",
+    "description": "المذكّرات عن سقراط: أريستيبوس يختار الراحة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "التعب الطوعيّ",
+    "kind": "field",
+    "mood": "",
+    "description": "المذكّرات عن سقراط: التعب الطوعيّ.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "هرقل بين طريقين",
+    "kind": "field",
+    "mood": "",
+    "description": "المذكّرات عن سقراط: هرقل بين طريقين.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خطبة الفضيلة",
+    "kind": "field",
+    "mood": "",
+    "description": "المذكّرات عن سقراط: خطبة الفضيلة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

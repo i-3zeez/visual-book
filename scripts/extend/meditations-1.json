@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ما تعلّمته من أهلي",
+    "kind": "study",
+    "mood": "",
+    "description": "التأمّلات: ما تعلّمته من أهلي.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ما تعلّمته من أساتذتي",
+    "kind": "study",
+    "mood": "",
+    "description": "التأمّلات: ما تعلّمته من أساتذتي.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ما تعلّمته من أبي بالتبنّي",
+    "kind": "study",
+    "mood": "",
+    "description": "التأمّلات: ما تعلّمته من أبي بالتبنّي.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ما وهبني الله",
+    "kind": "study",
+    "mood": "",
+    "description": "التأمّلات: ما وهبني الله.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "من الكتاب الثاني: عند الصباح",
+    "kind": "study",
+    "mood": "",
+    "description": "التأمّلات: من الكتاب الثاني: عند الصباح.",
+    "prompt": "19th-century neoclassical painting, roman ruins, villas and gardens, cypress roads in evening light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

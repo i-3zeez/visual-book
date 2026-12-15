@@ -143,6 +143,11 @@ span.acc-avatar { cursor: default; }
 .acc-tile-link small { color: var(--muted); font-size: 0.8rem; }
 .acc-tile .acc-link { justify-self: start; }
 
+/* «كتبي»: أزرار الفصل بين الكتب والشعر والخواطر */
+.acc-kind-chips { margin: 0.2rem 0 0.6rem; }
+.acc-continue-group { scroll-margin-top: 6rem; }
+.acc-continue-group + .acc-continue-group { margin-top: 1.6rem; }
+
 /* «كتب أقرأها حاليًّا»: رابط «عرض الكل» بجانب العنوان يفتح صفحة استكمال القراءة */
 .acc-sub-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .acc-sub-more { font-size: 0.9rem; font-weight: 400; color: var(--accent); text-decoration: none; white-space: nowrap; }

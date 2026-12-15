@@ -8,7 +8,7 @@ import { useSyncExternalStore } from "react";
  *
  * - المتصفحات (خصوصاً الجوال) تمنع الصوت قبل أول تفاعل؛ فإن رُفض تبدأ المقطوعة صامتة فوراً
  *   ويرتفع صوتها مع أول لمسة أو نقرة أو ضغطة مفتاح في أي مكان، ثم تبقى شغّالة طول التصفّح.
- * - إن أوقفها النظام (مكالمة، قفل الشاشة) تعود حين يرجع الزائر.
+ * - في الجوّال تتوقف فور إطفاء الشاشة أو الخروج من المتصفح، وتعود من موضعها حين يرجع الزائر.
  * - تخفت الموسيقى وتتوقف حين يبدأ أي إلقاء صوتي في القارئ، وتعود حين يتوقف.
  * - اختيار الكتم يُحفظ على الجهاز.
  * - إن حمّل المتصفح الصفحة التالية تحميلاً كاملاً عند التنقّل داخل الموقع (يحدث أحياناً على
@@ -217,6 +217,21 @@ function revive() {
   void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });
 }
 
+/** اسم المقطوعة الظاهر في شاشة القفل ومركز التحكّم في الجوّال (طلبه 15 ديسمبر) */
+const MEDIA_TITLE = "مَرقوم - إرثُ الثقافة وفضاءُ المَعرفة";
+function setMediaSession() {
+  try {
+    if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: MEDIA_TITLE,
+      artist: "مَرقوم",
+      artwork: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
+    });
+    navigator.mediaSession.setActionHandler("play", () => { if (state.muted) toggleMusic(); else void tryPlay(); });
+    navigator.mediaSession.setActionHandler("pause", () => { if (!state.muted) toggleMusic(); });
+  } catch { /* متصفح لا يدعمها */ }
+}
+
 /** يُستدعى مرة واحدة من المكوّن الجذري */
 export function startMusic() {
   if (started || typeof window === "undefined" || !MUSIC_ENABLED) return;
@@ -245,6 +260,7 @@ export function startMusic() {
     syncPlaying();
     if (!stopping && document.visibilityState === "visible") revive();
   });
+  setMediaSession();
   resumeFrom = readResumePosition();
   seekToResume(audio);
 
@@ -259,9 +275,19 @@ export function startMusic() {
   window.addEventListener("pagehide", fadeOutOnLeave);
   // عند الرجوع للصفحة من ذاكرة المتصفح (زر الرجوع) تعود الموسيقى بظهور تدريجي
   window.addEventListener("pageshow", (e) => { if (e.persisted) revive(); });
-  // عودة التبويب إلى الواجهة: إن خفت الصوت أو أوقفه النظام (الجوال) نعيده
+  // الجوّال: إطفاء الشاشة أو تصغير المتصفح أو الانتقال لتطبيق آخر يوقف الموسيقى فوراً (طلبه 15 ديسمبر)،
+  // وتعود من موضعها حين يرجع للموقع. سطح المكتب يبقى كما هو (تستمر مع تبويب آخر).
+  const isMobile = matchMedia("(pointer: coarse)").matches;
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState !== "visible" || !audio || !shouldPlay()) return;
+    if (document.visibilityState === "hidden") {
+      if (isMobile && audio && !audio.paused) {
+        if (fadeTimer) { clearInterval(fadeTimer); fadeTimer = null; }
+        audio.pause();
+      }
+      return;
+    }
+    // عودة التبويب إلى الواجهة: إن خفت الصوت أو أوقفه النظام (الجوال) نعيده
+    if (!audio || !shouldPlay()) return;
     if (audio.paused || audio.muted) revive();
     else if (audio.volume < MUSIC_VOLUME - 0.01) fadeTo(MUSIC_VOLUME);
   });

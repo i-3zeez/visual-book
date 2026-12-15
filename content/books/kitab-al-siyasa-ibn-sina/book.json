@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "kitab-al-siyasa-ibn-sina",
+  "title": "كتاب السياسة",
+  "subtitle": "الرسالة كاملة",
+  "author": "ابن سينا",
+  "authorDates": "370–428هـ / 980–1037م",
+  "language": "ar",
+  "era": "العصر العباسي، بخارى وأصفهان وهمذان",
+  "year": 1037,
+  "category": "فلسفة وأخلاق",
+  "section": "philosophy",
+  "description": "رسالة ابن سينا في سياسة الرجل نفسَه وأهلَه وولدَه وخدمَه ومالَه: كيف يدبّر المرء دخله وخرجه ويربّي ولده ويعامل من تحت يده.",
+  "longDescription": [
+    "تنتمي الرسالة إلى «تدبير المنزل» من الحكمة العملية، وفيها خلاصة تجربة ابن سينا في الناس، بعبارة سهلة وأمثلة من الحياة.",
+    "الرسالة هنا كاملة."
+  ],
+  "cover": {
+    "src": "/books/kitab-al-siyasa-ibn-sina/cover.svg",
+    "alt": "غلاف كتاب السياسة",
+    "overlayTitle": true
+  },
+  "accentColor": "#375f2a",
+  "tags": [
+    "ابن سينا",
+    "السياسة",
+    "تدبير المنزل",
+    "الأخلاق"
+  ],
+  "moods": [
+    "wisdom"
+  ],
+  "source": {
+    "name": "«كتاب السياسة» لـابن سينا، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.Shamela0007227-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كامل إلا ما ذُكر. وحذفنا 1 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل فاحش أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1037,
+    "authorDeathNote": "رمضان 428هـ / 1037م، همذان",
+    "firstPublicationYear": 1037,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.Siyasa/0428IbnSina.Siyasa.Shamela0007227-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

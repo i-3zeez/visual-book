@@ -33,11 +33,14 @@
     ]
   },
   "works": [
-    { "title": "القانون في الطب", "date": "نحو 1025", "kind": "موسوعة طبية" },
+    { "title": "القانون في الطب", "date": "نحو 1025", "kind": "موسوعة طبية", "ref": { "type": "book", "slug": "al-qanun-fi-al-tibb-1" } },
     { "title": "الشفاء", "kind": "موسوعة فلسفية وعلمية" },
     { "title": "النجاة", "kind": "مختصر فلسفي" },
     { "title": "الإشارات والتنبيهات", "kind": "فلسفة ومنطق" },
-    { "title": "الأرجوزة في الطب", "kind": "منظومة علمية" }
+    { "title": "الأرجوزة في الطب", "kind": "منظومة علمية" },
+    { "title": "رسالة في معرفة النفس الناطقة وأحوالها", "kind": "فلسفة", "ref": { "type": "book", "slug": "risalat-al-nafs-al-natiqa" } },
+    { "title": "كتاب السياسة", "kind": "فلسفة وأخلاق", "ref": { "type": "book", "slug": "kitab-al-siyasa-ibn-sina" } },
+    { "title": "فنّ الشعر من كتاب الشفاء", "kind": "نقد الشعر", "ref": { "type": "book", "slug": "fann-al-shir-min-al-shifa" } }
   ],
   "journeys": [
     { "name": "بخارى", "country": "UZ", "lat": 39.77, "lon": 64.42, "from": 980, "to": 999, "note": "نشأته ومكتبة السامانيين" },

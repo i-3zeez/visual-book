@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "رسالة في العقل",
+    "kind": "study",
+    "mood": "",
+    "description": "من رسائل الكندي: رسالة في العقل.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "رسالة في ماهية النوم والرؤيا",
+    "kind": "study",
+    "mood": "",
+    "description": "من رسائل الكندي: رسالة في ماهية النوم والرؤيا.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

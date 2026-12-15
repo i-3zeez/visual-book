@@ -1,0 +1,203 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "والنصب من الظرف",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب من الظرف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "والنصب الذي فاعله مفعول ومفعوله فاعل",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب الذي فاعله مفعول ومفعوله فاعل.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "والنصب بالمدح",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب بالمدح.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "والنصب من خلاف المضاف",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب من خلاف المضاف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "والنصب على الاستغناء وتمام الكلام",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب على الاستغناء وتمام الكلام.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "والنصب بالمواجهة وتقدم الاسم",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب بالمواجهة وتقدم الاسم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "والنصب بفقدان الخافض",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب بفقدان الخافض.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "والنصب بالبدل",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب بالبدل.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "والنصب بالقسم",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والنصب بالقسم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "فالرفع بالفاعل",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: فالرفع بالفاعل.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "واسم كان وأخواتها",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: واسم كان وأخواتها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "والرفع بخبر إن",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والرفع بخبر إن.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "والرفع بخبر الصفة",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والرفع بخبر الصفة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "والرفع بالحمل على الموضع",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والرفع بالحمل على الموضع.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "والرفع بالحكاية",
+    "kind": "study",
+    "mood": "",
+    "description": "الجمل في النحو: والرفع بالحكاية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

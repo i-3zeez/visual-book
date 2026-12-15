@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "رسالة في معرفة النفس الناطقة وأحوالها لأبي علي بن سينا",
+    "kind": "study",
+    "mood": "",
+    "description": "رسالة في معرفة النفس الناطقة وأحوالها: رسالة في معرفة النفس الناطقة وأحوالها لأبي علي بن سينا.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في إثبات أن جوهر النفس مغاير لجوهر البدن",
+    "kind": "study",
+    "mood": "",
+    "description": "رسالة في معرفة النفس الناطقة وأحوالها: في إثبات أن جوهر النفس مغاير لجوهر البدن.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في مراتب النفوس في السعادة والشقاوة بعد المفارقة عن الأبدان",
+    "kind": "study",
+    "mood": "",
+    "description": "رسالة في معرفة النفس الناطقة وأحوالها: في مراتب النفوس في السعادة والشقاوة بعد المفارقة عن الأبدان.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خاتمة الرسالة",
+    "kind": "study",
+    "mood": "",
+    "description": "رسالة في معرفة النفس الناطقة وأحوالها: خاتمة الرسالة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell, astrolabe and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

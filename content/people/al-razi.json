@@ -66,7 +66,8 @@
     },
     {
       "title": "المنصوري في الطب",
-      "kind": "طب"
+      "kind": "طب",
+      "ref": { "type": "book", "slug": "al-kitab-al-mansuri-1" }
     },
     {
       "title": "رسالة في الجدري والحصبة",
@@ -76,7 +77,8 @@
       "title": "سرّ الأسرار",
       "kind": "كيمياء"
     },
-    { "title": "الطب الروحاني", "kind": "فلسفة وأخلاق", "ref": { "type": "book", "slug": "al-tibb-al-ruhani" } }
+    { "title": "الطب الروحاني", "kind": "فلسفة وأخلاق", "ref": { "type": "book", "slug": "al-tibb-al-ruhani" } },
+    { "title": "السيرة الفلسفية", "kind": "فلسفة وأخلاق", "ref": { "type": "book", "slug": "al-sira-al-falsafiyya" } }
   ],
   "journeys": [
     {

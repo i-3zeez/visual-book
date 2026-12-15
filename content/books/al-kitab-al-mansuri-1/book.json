@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-kitab-al-mansuri-1",
+  "title": "الكتاب المنصوري في الطب",
+  "subtitle": "الجزء الأول: المقدّمة وهيئة الأعضاء",
+  "author": "أبو بكر محمد بن زكريا الرازي",
+  "authorDates": "نحو 251–313هـ / 865–925م",
+  "language": "ar",
+  "era": "العصر العباسي، الريّ وبغداد",
+  "year": 925,
+  "category": "طب",
+  "section": "philosophy",
+  "description": "كتاب الرازي الجامع الموجز في الطب، صنعه لأمير الريّ منصور بن إسحاق، في عشر مقالات من التشريح إلى العلاج.",
+  "longDescription": [
+    "أراد الرازي بالمنصوري كتاباً يحمله الطبيب ويرجع إليه، وتُرجم إلى اللاتينية فصار من كتب الطب المعتمدة في جامعات أوروبا.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف وأوّل المقالة الأولى: هيئة الأعضاء والعظام والعضل والعروق والأعضاء الباطنة."
+  ],
+  "cover": {
+    "src": "/books/al-kitab-al-mansuri-1/cover.svg",
+    "alt": "غلاف الكتاب المنصوري في الطب",
+    "overlayTitle": true
+  },
+  "accentColor": "#452a5f",
+  "tags": [
+    "الرازي",
+    "الطب",
+    "التشريح",
+    "تاريخ العلوم"
+  ],
+  "moods": [
+    "wisdom",
+    "wonder"
+  ],
+  "source": {
+    "name": "«الكتاب المنصوري في الطب» لـأبو بكر محمد بن زكريا الرازي، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0325AH/blob/master/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.MansuriFiTibb/0313IbnZakariyyaRazi.MansuriFiTibb.ALCorpus00034-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 925م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. ونسخة المدوّنة من مشروع ALCorpus. وتركنا فهرس فصول المقالات العشر الذي في صدر الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 925,
+    "authorDeathNote": "نحو 313هـ / 925م، الريّ",
+    "firstPublicationYear": 925,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 925م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0325AH/blob/master/data/0313IbnZakariyyaRazi/0313IbnZakariyyaRazi.MansuriFiTibb/0313IbnZakariyyaRazi.MansuriFiTibb.ALCorpus00034-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

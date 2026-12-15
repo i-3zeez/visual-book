@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "أقوم المسالك: خطبة الكتاب.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "أقوم المسالك: المقدمة.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

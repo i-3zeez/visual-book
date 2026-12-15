@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "أمّ القرى: مقدمة.",
+    "prompt": "Mecca in the late 19th century, old houses and minarets at dusk, warm painting, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "يوم الاثنين خامس عشر ذي العقدة سنة ١٣١٦",
+    "kind": "study",
+    "mood": "",
+    "description": "أمّ القرى: يوم الاثنين خامس عشر ذي العقدة سنة ١٣١٦.",
+    "prompt": "Mecca in the late 19th century, old houses and minarets at dusk, warm painting, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "يوم الأربعاء سابع عشر ذي القعدة سنة ١٣١٦",
+    "kind": "study",
+    "mood": "",
+    "description": "أمّ القرى: يوم الأربعاء سابع عشر ذي القعدة سنة ١٣١٦.",
+    "prompt": "Mecca in the late 19th century, old houses and minarets at dusk, warm painting, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "يوم الخميس ثامن عشر ذي القعدة سنة ١٣١٦",
+    "kind": "study",
+    "mood": "",
+    "description": "أمّ القرى: يوم الخميس ثامن عشر ذي القعدة سنة ١٣١٦.",
+    "prompt": "Mecca in the late 19th century, old houses and minarets at dusk, warm painting, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

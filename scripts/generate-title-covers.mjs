@@ -2719,6 +2719,178 @@ ${crescent(0, -160, 12)}
 <path d="M-170,140 L-170,60 L-120,60 L-120,30 L-70,30 L-70,140" stroke-width="4"/><path d="M70,140 L70,50 L120,50 L120,80 L170,80 L170,140" stroke-width="4"/>
 <line x1="-180" y1="140" x2="180" y2="140" stroke-width="5"/>` };
 
+// رفّ الفلسفة (العربية) — 15 ديسمبر 2026
+BOOKS["ara-ahl-al-madina-1"] = { bg: ["#080911", "#1e2547", "#4f5da5"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["risala-fi-al-siyasa-farabi"] = { bg: ["#08110b", "#1e472c", "#4fa56d"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["kitab-al-huruf-1"] = { bg: ["#091108", "#25471e", "#5da54f"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["al-alfaz-al-mustamala-1"] = { bg: ["#110908", "#47241e", "#a55c4f"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["risala-fi-al-aql-farabi"] = { bg: ["#0f1108", "#3e471e", "#92a54f"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["al-saada-wal-isad-1"] = { bg: ["#110810", "#471e44", "#a54f9e"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["al-muqabasat-1"] = { bg: ["#11080e", "#471e39", "#a54f87"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["al-hawamil-wal-shawamil-1"] = { bg: ["#0b0811", "#2d1e47", "#6f4fa5"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["al-najat-1"] = { bg: ["#080e11", "#1e3b47", "#4f8ba5"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["al-nafs-min-al-shifa-1"] = { bg: ["#081110", "#1e4742", "#4fa59a"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["al-ilahiyyat-min-al-shifa-1"] = { bg: ["#080e11", "#1e3b47", "#4f8ca5"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["tashil-al-nazar-1"] = { bg: ["#11080a", "#471e26", "#a54f60"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["al-taqrib-li-hadd-al-mantiq-1"] = { bg: ["#111008", "#47441e", "#a59f4f"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["tahafut-al-falasifa-1"] = { bg: ["#0d1108", "#36471e", "#81a54f"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["maqasid-al-falasifa-1"] = { bg: ["#110a08", "#472a1e", "#a5674f"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["miyar-al-ilm-1"] = { bg: ["#11080c", "#471e31", "#a54f78"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["rasail-ibn-bajja-1"] = { bg: ["#0c1108", "#33471e", "#7ca54f"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["fasl-al-maqal"] = { bg: ["#110d08", "#47381e", "#a5854f"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["tahafut-al-tahafut-1"] = { bg: ["#11080d", "#471e37", "#a54f83"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["talkhis-al-khitaba-1"] = { bg: ["#081110", "#1e4745", "#4fa5a1"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["talkhis-kitab-al-shir-1"] = { bg: ["#110810", "#471e43", "#a54f9c"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["talkhis-al-sama-wal-alam-1"] = { bg: ["#091108", "#25471e", "#5ea54f"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["talkhis-al-kawn-wal-fasad-1"] = { bg: ["#100811", "#431e47", "#9d4fa5"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["talkhis-kitab-al-nafs-1"] = { bg: ["#0f1108", "#3d471e", "#90a54f"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["al-maqulat-aristu-1"] = { bg: ["#0f1108", "#41471e", "#98a54f"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["kitab-al-nafs-aristu-1"] = { bg: ["#091108", "#26471e", "#5fa54f"], frame: "ring", art: `
+<circle cx="0" cy="0" r="120" stroke-width="5"/><circle cx="0" cy="0" r="85" stroke-width="3"/>
+<circle cx="0" cy="-135" r="14" stroke-width="4"/>
+${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return `<line x1="${(Math.cos(a)*85).toFixed(1)}" y1="${(Math.sin(a)*85).toFixed(1)}" x2="${(Math.cos(a)*120).toFixed(1)}" y2="${(Math.sin(a)*120).toFixed(1)}" stroke-width="2.5"/>`}).join("")}
+<line x1="-100" y1="60" x2="100" y2="-60" stroke-width="6"/>${star(0, 0, 14)}` };
+BOOKS["al-radd-ala-al-mantiqiyyin-1"] = { bg: ["#080c11", "#1e3047", "#4f74a5"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["siraj-al-muluk-1"] = { bg: ["#0a1108", "#2a471e", "#68a54f"], frame: "ring", art: `
+<path d="M0,-150 L0,-100" stroke-width="3"/>
+<path d="M-70,-100 L70,-100 L50,-60 L-50,-60 Z" stroke-width="5"/>
+<path d="M-50,-60 C-90,0 -60,70 0,90 C60,70 90,0 50,-60" stroke-width="5"/>
+<path d="M-30,-30 C-50,10 -30,50 0,62 C30,50 50,10 30,-30 Z" fill="url(#eg)" stroke="none" opacity=".55"/>
+<path d="M-40,90 L40,90 L25,130 L-25,130 Z" stroke-width="4"/>${star(-130, -60, 6)}${star(130, -40, 5)}` };
+BOOKS["badai-al-silk-1"] = { bg: ["#110908", "#47221e", "#a5574f"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["al-radd-ala-al-dahriyyin-1"] = { bg: ["#110e08", "#47391e", "#a5884f"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+BOOKS["tabai-al-istibdad-1"] = { bg: ["#110c08", "#472f1e", "#a5734f"], frame: "ring", art: `
+${waves(120, 3, -170, 170, 8, 40, 3)}
+<path d="M-60,120 C-55,40 -50,-20 -40,-80" stroke-width="6"/>
+${[-1.1,-0.5,0.2,0.8,1.4].map((a)=>`<path d="M-40,-80 Q${(-40+Math.cos(a)*50).toFixed(0)},${(-110+Math.sin(a)*10).toFixed(0)} ${(-40+Math.cos(a)*85).toFixed(0)},${(-80+Math.sin(a)*45).toFixed(0)}" stroke-width="4"/>`).join("")}
+<path d="M70,120 C72,60 76,10 84,-40" stroke-width="5"/>
+${[-1.1,-0.4,0.3,1].map((a)=>`<path d="M84,-40 Q${(84+Math.cos(a)*40).toFixed(0)},${(-65+Math.sin(a)*8).toFixed(0)} ${(84+Math.cos(a)*65).toFixed(0)},${(-40+Math.sin(a)*35).toFixed(0)}" stroke-width="3.5"/>`).join("")}
+${crescent(40, -140, 22, -20)}${star(-120, -130, 6)}${star(120, -100, 4)}` };
+BOOKS["umm-al-qura-1"] = { bg: ["#0f0811", "#401e47", "#974fa5"], frame: "arch", art: `
+<path d="M-110,140 L-110,-20 C-110,-110 110,-110 110,-20 L110,140" stroke-width="6"/>
+<path d="M-80,140 L-80,-10 C-80,-75 80,-75 80,-10 L80,140" stroke-width="3"/>
+<path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
+${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
+BOOKS["risalat-al-tawhid-1"] = { bg: ["#0e0811", "#391e47", "#874fa5"], frame: "ring", art: `
+<path d="M-60,140 L-80,60 L80,60 L60,140 Z" stroke-width="5"/>
+<path d="M-80,60 C-80,30 80,30 80,60" fill="url(#eg)" stroke="none" opacity=".5"/>
+<path d="M10,40 L120,-150" stroke-width="6"/><path d="M120,-150 L135,-170 L112,-158 Z" fill="url(#eg)"/>
+<path d="M-150,-120 C-110,-140 -70,-100 -30,-120 M-150,-90 C-110,-110 -70,-70 -30,-90" stroke-width="3"/>` };
+BOOKS["aqwam-al-masalik-1"] = { bg: ["#0b1108", "#2f471e", "#72a54f"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+
 const only = process.argv.slice(2);
 for (const [slug, spec] of Object.entries(BOOKS)) {
   if (only.length && !only.includes(slug)) continue;

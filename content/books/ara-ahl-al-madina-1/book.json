@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "ara-ahl-al-madina-1",
+  "title": "آراء أهل المدينة الفاضلة",
+  "subtitle": "الجزء الأول",
+  "author": "أبو نصر الفارابي",
+  "authorDates": "260–339هـ / 874–950م",
+  "language": "ar",
+  "era": "العصر العباسي، بغداد وحلب ودمشق",
+  "year": 950,
+  "category": "فلسفة",
+  "description": "أشهر كتب الفارابي: يبدأ بالموجود الأول وصفاته ومراتب الموجودات، ثم النفس الإنسانية وقواها، وينتهي بالمدينة الفاضلة ورئيسها وأضدادها من المدن.",
+  "longDescription": [
+    "أبو نصر الفارابي فيلسوف من فاراب في بلاد الترك، عاش ببغداد ثم في بلاط سيف الدولة بحلب، ولُقّب «المعلّم الثاني» بعد أرسطو لشرحه المنطق.",
+    "الجزء الأول: صدر الكتاب في الموجود الأول وصفاته ومراتب الموجودات."
+  ],
+  "cover": {
+    "src": "/books/ara-ahl-al-madina-1/cover.svg",
+    "alt": "غلاف آراء أهل المدينة الفاضلة",
+    "overlayTitle": true
+  },
+  "accentColor": "#575f2a",
+  "tags": [
+    "الفارابي",
+    "فلسفة إسلامية",
+    "السياسة"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«آراء أهل المدينة الفاضلة» لـأبو نصر الفارابي، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0350AH/blob/master/data/0339AbuNasrFarabi/0339AbuNasrFarabi.AraAhlMadina/0339AbuNasrFarabi.AraAhlMadina.EShia0010461-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 950م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في») على الرسم المعتاد."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "philosophy",
+  "pageCount": 23,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 950,
+    "authorDeathNote": "توفي بدمشق سنة 339هـ / 950م",
+    "firstPublicationYear": 950,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (260–339هـ / 874–950م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 950م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0350AH/blob/master/data/0339AbuNasrFarabi/0339AbuNasrFarabi.AraAhlMadina/0339AbuNasrFarabi.AraAhlMadina.EShia0010461-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) بعد عرض قائمة رفّ الفلسفة والفِكر (٥٨ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مذهب الفلاسفة",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: مذهب الفلاسفة.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لماذا يستحيل حدوث حادث بإرادة قديمة؟",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: لماذا يستحيل حدوث حادث بإرادة قديمة؟.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "دورات الفلك إن كان لا نهاية لأعدادها، لا يكون لها أقسام",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: دورات الفلك إن كان لا نهاية لأعدادها، لا يكون لها أقسام.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قولهم النفس واحدة",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: قولهم النفس واحدة.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "وفي حق الإنسان",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: وفي حق الإنسان.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ما سبب تباين حركات السماء؟",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: ما سبب تباين حركات السماء؟.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "قولنا هذا كلام باطل! إذ لا بد من سبب آخر",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: قولنا هذا كلام باطل! إذ لا بد من سبب آخر.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ولكن ذلك وهم",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: ولكن ذلك وهم.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أو أن يخلق قبله عالما ثانيا مثله",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: أو أن يخلق قبله عالما ثانيا مثله.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "قولهم إمكان العالم كان موجودا، فالعالم أيضا كان موجودا",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: قولهم إمكان العالم كان موجودا، فالعالم أيضا كان موجودا.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "قولهم الإمكان ليس بقضاء العقل",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: قولهم الإمكان ليس بقضاء العقل.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "قولهم قابلتم الإشكالات بالإشكالات",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: قولهم قابلتم الإشكالات بالإشكالات.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "الأول دليل جالينوس لا يظهر أن الشمس لا تقبل الانعدام",
+    "kind": "study",
+    "mood": "",
+    "description": "تهافت الفلاسفة: الأول دليل جالينوس لا يظهر أن الشمس لا تقبل الانعدام.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

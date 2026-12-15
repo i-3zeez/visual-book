@@ -62,19 +62,23 @@
   "works": [
     {
       "title": "الإمتاع والمؤانسة",
-      "kind": "أدب وفلسفة"
+      "kind": "أدب وفلسفة",
+      "ref": {"type": "book", "slug": "al-imta-wal-muanasa-1"}
     },
     {
       "title": "المقابسات",
-      "kind": "فلسفة"
+      "kind": "فلسفة",
+      "ref": {"type": "book", "slug": "al-muqabasat-1"}
     },
     {
       "title": "البصائر والذخائر",
-      "kind": "أدب"
+      "kind": "أدب",
+      "ref": {"type": "book", "slug": "al-basair-wal-dhakhair-1"}
     },
     {
       "title": "الهوامل والشوامل",
-      "kind": "أسئلة وأجوبة"
+      "kind": "أسئلة وأجوبة",
+      "ref": {"type": "book", "slug": "al-hawamil-wal-shawamil-1"}
     }
   ],
   "journeys": [

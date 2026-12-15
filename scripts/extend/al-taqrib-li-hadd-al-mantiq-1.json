@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المدخل إلى المنطق أو ايساغوجي",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: المدخل إلى المنطق أو ايساغوجي.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الكلام في انقسام الأصوات المسموعة",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: الكلام في انقسام الأصوات المسموعة.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الكلام على الأسماء التي تقع على جماعة أو اشخاص",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: الكلام على الأسماء التي تقع على جماعة أو اشخاص.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الكلام في الحد والرسم وجمل الموجودات وتفسير الوضع والحمل",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: الكلام في الحد والرسم وجمل الموجودات وتفسير الوضع والحمل.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الكلام على الجنس",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: الكلام على الجنس.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الكلام على النوع",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: الكلام على النوع.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب جامع للكلام في الأجناس والأنواع",
+    "kind": "study",
+    "mood": "",
+    "description": "التقريب لحدّ المنطق: باب جامع للكلام في الأجناس والأنواع.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

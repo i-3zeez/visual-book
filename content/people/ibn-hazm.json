@@ -33,8 +33,8 @@
   "works": [
     { "title": "طوق الحمامة في الأُلفة والأُلّاف", "year": 1022, "kind": "رسالة في الحب", "ref": { "type": "book", "slug": "tawq-al-hamama" } },
     { "title": "جمهرة أنساب العرب", "kind": "أنساب" },
-    { "title": "الأخلاق والسير في مداواة النفوس", "kind": "أخلاق وتأمّلات" },
-    { "title": "التقريب لحدّ المنطق", "kind": "منطق" }
+    { "title": "الأخلاق والسير في مداواة النفوس", "kind": "أخلاق وتأمّلات", "ref": {"type": "book", "slug": "al-akhlaq-wal-siyar"} },
+    { "title": "التقريب لحدّ المنطق", "kind": "منطق", "ref": {"type": "book", "slug": "al-taqrib-li-hadd-al-mantiq-1"} }
   ],
   "relations": [
     {"to": "al-zahrawi", "type": "wrote-about", "note": "ذكر ابن حزم الزهراوي بين كبار أطباء الأندلس في رسالته في فضل الأندلس.", "source": {"name": "Wikipedia — Al-Zahrawi", "url": "https://en.wikipedia.org/wiki/Al-Zahrawi"}}

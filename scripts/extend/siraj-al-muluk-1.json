@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم الأول.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم الثاني.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القسم الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم الثالث.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم الرابع.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "القسم الخامس",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم الخامس.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "القسم السادس",
+    "kind": "study",
+    "mood": "",
+    "description": "سراج الملوك: القسم السادس.",
+    "prompt": "Abbasid or Andalusian palace council hall with arches and lamps, scholars seated, warm orientalist painting, no people faces, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

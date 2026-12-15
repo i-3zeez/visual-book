@@ -11,7 +11,7 @@ export function EntryCards({ entries }: { entries: HistoryEntry[] }) {
         <Link key={`${c.section}/${c.slug}`} href={historyHref(c.section, c.slug)} className="hx-city-card pp-school" data-touch-fx>
           {c.image ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={commonsImage(c.image.commons, 480)} alt="" loading="lazy" decoding="async" />
+            <img src={c.image.src ?? commonsImage(c.image.commons!, 480)} alt="" loading="lazy" decoding="async" />
           ) : <span className="hx-card-mono" aria-hidden>{c.name.replace(/^ال/, "").charAt(0)}</span>}
           <div>
             <strong>{c.name}</strong>

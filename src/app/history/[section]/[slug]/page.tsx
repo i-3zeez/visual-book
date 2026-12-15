@@ -39,7 +39,7 @@ function Figure({ img, alt, note }: { img: HistoryImage; alt: string; note?: str
   return (
     <figure className="hx-city-figure">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={commonsImage(img.commons, 1200)} alt={alt} decoding="async" loading="lazy" />
+      <img src={img.src ?? commonsImage(img.commons!, 1200)} alt={alt} decoding="async" loading="lazy" />
       {(img.caption || note) && <figcaption>{img.caption}{note && <> <em>{note}</em></>}</figcaption>}
     </figure>
   );
@@ -144,7 +144,9 @@ export default async function HistoryEntryPage({ params }: Props) {
             <ul className="pp-sources">
               {e.sources.map((x, k) => <li key={k}><a href={x.url} target="_blank" rel="noopener noreferrer">{x.title}</a></li>)}
               {[e.image, e.map].filter((x): x is HistoryImage => !!x).map((img) => (
-                <li key={img.commons}>{img === e.map ? "الخريطة" : "الصورة"}: <a href={commonsPage(img.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a>{img.author ? `، ${img.author}` : ""} ({img.license ?? "ملكيّة عامة"})</li>
+                img.commons
+                  ? <li key={img.commons}>{img === e.map ? "الخريطة" : "الصورة"}: <a href={commonsPage(img.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a>{img.author ? `، ${img.author}` : ""} ({img.license ?? "ملكيّة عامة"})</li>
+                  : <li key={img.src}>الصورة: رسم توضيحي لمَرقوم</li>
               ))}
             </ul>
             <p className="source-note">النص مكتوب لمَرقوم بصياغة أصليّة اعتماداً على المصادر المذكورة. آخر مراجعة: {reviewedText(e.reviewed)}.</p>

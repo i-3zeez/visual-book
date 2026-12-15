@@ -647,35 +647,8 @@ button { font: inherit; color: inherit; }
   .brand:hover .brand-sub { letter-spacing: 0.08em; }
 }
 
-/* ==========================================================================
-   الانتقال بين الصفحات (View Transitions): تلاشٍ سريع (القديمة تخفت والجديدة تظهر).
-   المتصفحات غير الداعمة تنتقل فوراً كما كانت.
-   ========================================================================== */
-/* تلاشٍ سريع أنيق بدل الانزلاق (طلبه 14 ديسمبر: الانزلاق يبطّئ ويغطّي المحتوى):
-   القديمة تخفت والجديدة تظهر مكانها مع صعود خفيف جداً، بلا ظلّ ولا تغطية، في ربع ثانية تقريباً */
-::view-transition { position: fixed; left: 0; right: auto; width: 100vw; }
-html { --vt-ease: cubic-bezier(0.2, 0, 0, 1); }
-::view-transition-group(.page-in), ::view-transition-group(.page-out) { animation-duration: 240ms; }
-::view-transition-old(.page-out) { animation: 160ms ease-out both vb-fade-out; }
-::view-transition-new(.page-in) { animation: 240ms var(--vt-ease) 60ms both vb-fade-up; }
-@keyframes vb-fade-up { from { opacity: 0; transform: translateY(6px); } }
-/* الأشرطة الثابتة (الترويسة، شريط القارئ، شريط التنقل) لا تنزلق مع الصفحة:
-   لكلٍّ منها لقطة مستقلة تتلاشى في مكانها */
-.reader-bar { view-transition-name: reader-bar; }
-.player { view-transition-name: player; }
-::view-transition-old(site-header), ::view-transition-new(site-header) { animation: none !important; box-shadow: none !important; }
-::view-transition-group(site-header), ::view-transition-group(reader-bar), ::view-transition-group(player) { z-index: 3; animation-duration: 0.2s; }
-/* أزرار الأقسام (QuickNav يضع data-vt="none"): تبديل فوري بلا أي حركة، كأنه تبويب في الصفحة نفسها */
-html[data-vt="none"]::view-transition-old(*), html[data-vt="none"]::view-transition-new(*),
-html[data-vt="none"]::view-transition-group(*) { animation: none !important; }
-/* أثناء إعادة موضع التمرير عند الرجوع (ScrollMemory): الصفحة مخفيّة لحظةً فلا يُرى التمرير */
+/* لا تأثير انتقال بين الصفحات (أزاله المالك 15 ديسمبر). أثناء إعادة موضع التمرير عند الرجوع (ScrollMemory): الصفحة مخفيّة لحظةً فلا يُرى التمرير */
 html[data-restoring] body > :not(.site-header, .reader-bar, .player, .nav-progress) { opacity: 0 !important; transition: none !important; }
-
-@media (prefers-reduced-motion: reduce) {
-  /* تقليل الحركة: تلاشٍ قصير بدل الانزلاق */
-  ::view-transition-old(.page-out) { animation: 120ms ease both vb-fade-out; }
-  ::view-transition-new(.page-in) { animation: 120ms ease both vb-fade-in; }
-}
 @keyframes vb-fade-out { to { opacity: 0; } }
 @keyframes vb-fade-in { from { opacity: 0; } }
 
@@ -745,6 +718,11 @@ html[data-restoring] body > :not(.site-header, .reader-bar, .player, .nav-progre
 .nav-nest[data-open] .nav-nest-subs { grid-template-rows: 1fr; }
 .nav-menu .nav-nest-subs > div { margin-inline-start: 1.1rem; padding-inline-start: 0.5rem; border-inline-start: 2px solid color-mix(in srgb, var(--gold, var(--accent)) 55%, transparent); }
 .nav-menu .nav-nest-subs a { padding: 0.4rem 0.8rem; font-size: 1rem; }
+/* قائمة فروع طويلة (المدن التاريخيّة): عمودان على الشاشات الواسعة */
+.nav-menu .nav-nest-subs > div.is-long { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0.4rem; }
+.nav-menu .nav-nest-subs > div.is-long > a:first-child { grid-column: 1 / -1; }
+.nav-menu .nav-nest-subs > div.is-xlong { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nav-menu .nav-nest-subs > div.is-xlong > a { padding-block: 0.3rem; }
 
 /* الجوال: زرّ ☰ ولوح ينسدل تحت الترويسة، وفيه تنفتح الفروع باللمس */
 .nav-mobile { display: none; }
@@ -2403,7 +2381,7 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
 .nav-progress {
   position: fixed; inset-block-start: 0; inset-inline: 0; height: 2px; z-index: 1000;
   pointer-events: none; opacity: 0; transform-origin: right; transform: scaleX(0);
-  background: var(--accent); view-transition-name: nav-progress;
+  background: var(--accent);
 }
 html[data-navigating] .nav-progress {
   opacity: 1; transform: scaleX(0.85);

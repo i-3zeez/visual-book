@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-three-musketeers-1",
+  "title": "الفرسان الثلاثة",
+  "subtitle": "الجزء الأول · هدايا الأب الثلاث",
+  "author": "ألكسندر دوما",
+  "authorDates": "1802–1870",
+  "year": 1844,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "فرنسا، 1625",
+  "description": "دارتانيان، فتى من غسقونية على حصان أصفر عجوز، يخرج إلى باريس بسيف أبيه ورسالة إلى قائد الفرسان، فيلقى في بلدة مُون رجلاً غامضاً يسخر منه ويسرق رسالته. الفصل الأول من رواية دوما، بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "نشر ألكسندر دوما «الفرسان الثلاثة» مسلسلةً في صحيفة «لو سييكل» سنة 1844، عن مغامرات دارتانيان ورفاقه آتوس وبورتوس وأراميس من فرسان الملك لويس الثالث عشر حمَلة البنادق، في زمن الكاردينال ريشيليو.",
+    "الجزء الأول: الفصل الأول كاملاً: وصايا الأب لابنه، والحصان الأصفر العجيب، والشجار في نُزل «الطحّان الحرّ» مع الرجل الغامض، وأوّل لمحة من ميلادي، وضياع رسالة التوصية، ثم الوصول إلى باريس."
+  ],
+  "cover": {
+    "src": "/books/the-three-musketeers-1/cover.svg",
+    "alt": "غلاف الفرسان الثلاثة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a4a",
+  "tags": [
+    "رواية",
+    "أدب فرنسي",
+    "مغامرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "ambition",
+    "pride",
+    "friendship"
+  ],
+  "source": {
+    "name": "Les Trois Mousquetaires — Alexandre Dumas، طبعة مشروع غوتنبرغ رقم 13951 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Les-trois-mousquetaires_13951",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، عن الفصل الأول (Les trois présents de M. d'Artagnan père). وخُفّفت مواضع: «l'embrassa tendrement sur les deux joues» صار «عانقه بحنان»، واختُصر وصف جمال ميلادي الجسدي إلى «شاحبة شقراء»، والقسَم «sangdieu» صار «تبّاً لكم». والخمر في وصفة المرهم أُبقيت كما في الأصل. التالي: الفصل الثاني (L'antichambre de M. de Tréville).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسية من القرنين السابع عشر والتاسع عشر: نُزُل ريفية وطرق وخيول، وشوارع باريس القديمة وقصورها، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "17th-19th century French painting, country inns, roads and horses, old Paris streets and palaces, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1870,
+    "authorDeathNote": "5 ديسمبر 1870، بوي قرب دييب",
+    "firstPublicationYear": 1844,
+    "firstPublicationNote": "نُشرت مسلسلةً في صحيفة Le Siècle من مارس إلى يوليو 1844",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Les Trois Mousquetaires — Alexandre Dumas، طبعة مشروع غوتنبرغ رقم 13951 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نصّ الأصل وحده للترجمة عنه؛ والترجمات الإنجليزية الوسيطة (تايلور 1823، هَنت 1884) ملك عام أيضاً."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نصّ الأصل (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Les-trois-mousquetaires_13951",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُلطَّف منها."
+      }
+    ]
+  }
+}

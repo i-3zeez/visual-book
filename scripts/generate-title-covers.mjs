@@ -2045,6 +2045,28 @@ BOOKS["antara-shawqi"] = { bg: ["#081011", "#1e4547", "#4fa1a5"], frame: "arch",
 <path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
 ${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
 
+BOOKS["robinson-crusoe-1"] = { bg: ["#06121a", "#1f3a4a", "#7fb0c4"], frame: "arch", art: `
+<path d="M-150,90 C-100,60 -50,110 0,80 C50,50 100,100 150,70" stroke-width="5"/>
+<path d="M-150,125 C-100,100 -50,140 0,115 C50,90 100,135 150,110" stroke-width="3"/>
+<line x1="0" y1="70" x2="0" y2="-110" stroke-width="5"/>
+<path d="M4,-100 L70,-10 L4,-10 Z" stroke-width="4"/><path d="M-4,-90 L-55,0 L-4,0 Z" stroke-width="4"/>
+<path d="M-70,70 L70,70 L50,95 L-50,95 Z" stroke-width="5"/>` };
+BOOKS["the-three-musketeers-1"] = { bg: ["#0f0a16", "#3a2a4a", "#c9a24f"], frame: "arch", art: `
+<line x1="-100" y1="110" x2="100" y2="-110" stroke-width="5"/><line x1="100" y1="110" x2="-100" y2="-110" stroke-width="5"/>
+<path d="M-115,95 L-85,125" stroke-width="7"/><path d="M115,95 L85,125" stroke-width="7"/>
+<circle cx="0" cy="-10" r="26" stroke-width="3"/>` };
+BOOKS["sleeping-beauty"] = { bg: ["#140a10", "#4a2a3a", "#e0a3b5"], frame: "arch", art: `
+<path d="M-60,120 L-60,-20 L-40,-20 L-40,-50 L-20,-50 L-20,-20 L20,-20 L20,-50 L40,-50 L40,-20 L60,-20 L60,120" stroke-width="5"/>
+<path d="M-20,-50 L0,-100 L20,-50" stroke-width="4"/>
+<path d="M-140,120 C-120,60 -90,90 -70,40 M140,120 C120,60 90,90 70,40" stroke-width="4"/>
+<circle cx="-95" cy="65" r="9" stroke-width="3"/><circle cx="95" cy="65" r="9" stroke-width="3"/><circle cx="-75" cy="35" r="7" stroke-width="3"/><circle cx="75" cy="35" r="7" stroke-width="3"/>` };
+BOOKS["hansel-and-gretel"] = { bg: ["#0a1008", "#2a3a22", "#d9b36a"], frame: "arch", art: `
+<path d="M-50,120 L-50,10 L0,-40 L50,10 L50,120 Z" stroke-width="5"/>
+<path d="M-15,120 L-15,70 C-15,55 15,55 15,70 L15,120" stroke-width="3"/>
+<circle cx="-28" cy="25" r="7" stroke-width="3"/><circle cx="28" cy="25" r="7" stroke-width="3"/>
+<path d="M-130,120 L-100,-60 L-70,120 M130,120 L100,-60 L70,120" stroke-width="4"/>
+<circle cx="-60" cy="135" r="4" stroke-width="3"/><circle cx="-90" cy="138" r="4" stroke-width="3"/><circle cx="-120" cy="135" r="4" stroke-width="3"/>` };
+
 const only = process.argv.slice(2);
 for (const [slug, spec] of Object.entries(BOOKS)) {
   if (only.length && !only.includes(slug)) continue;

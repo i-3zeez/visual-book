@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-layla-al-akhyaliyya",
+  "number": 9,
+  "chapter": "أياعين بكي توبة ابن حمير (٢)",
+  "form": "verse",
+  "text": "فألوت باعناق طوار وراعها\nصلاصل بيض سابغ وسنور\n\nألم تر أن العبد يقتل ربه\nفيظهر جد العبد من غير مظهر\n\nقتلتم فتى لا يسقط الروع رمحه\nإذا الخيل جالت في قنا متكسر\n\nفيا توب للهيجا وياتوب للندى\nويا توب للمستنبح المتنور\n\nألا رب مكروب أجبت ونائل\nبذلت ومعروف لديك ومنكر",
+  "scene": {
+    "title": "فألوت باعناق طوار وراعها",
+    "description": "فارس وحيد يعبر بادية عند الغروب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/images/009.svg",
+    "alt": "فألوت باعناق طوار وراعها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 2,
+  "chapter": "ركضوا الجياد إلى الجلاد صباحا (٢)",
+  "form": "verse",
+  "text": "ملأوا ضلوع الليل زرق أسنة\nسالت على أعطافه أوضاحا\n\nمن كل منصور اللواء إذا سرى\nمثلت له عقبى السرى فارتاحا\n\nفانصاع يضحك وجهه عن غرة\nسالت، ويلعب في العنان مراحا\n\nيسري بأبلح ما ادلهمت روعة\nإلا تلألأ وجهه مصباحا\n\nوأقام فوقهم العجاجة كلة\nوأدار بينهم الردى أقداحا\n\nأيسار حرب كلما اشتجر القنا\nلم يعملوا، إلا الرماح، قداحا\n\nطالوا العوالي بسطة فكأنما\nركزت يد الهيجا بهم أرماحا\n\nمن كل هضبة سؤدد، هز الندى\nأعطافه طربا فسال سماحا\n\nأدمى اللقاء، من القنا، ظفرا له\nذربا ومد من اللواء جناحا\n\nفانجاب ليل الخطب عن أفق الهدى\nوتطلع الفتح المبين صباحا",
+  "scene": {
+    "title": "ملأوا ضلوع الليل زرق",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/002.svg",
+    "alt": "ملأوا ضلوع الليل زرق",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

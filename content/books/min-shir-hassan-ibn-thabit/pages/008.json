@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 8,
+  "chapter": "بطيبة رسم للرسول ومعهد (٤)",
+  "form": "verse",
+  "text": "أعف وأوفى ذمة بعد ذمة\nوأقرب منه نائلا، لا ينكد\n\nوأبذل منه للطريف وتالد\nإذا ضن معطاء بما كان يتلد\n\nوأكرم حيا في البيوت، إذا انتمى\nوأكرم جدا أبطحيا يسود\n\nوأمنع ذروات، وأثبت في العلى\nدعائم عز شاهقات تشيد\n\nوأثبت فرعا في الفروع ومنبتا\nوعودا غداة المزن، فالعود أغيد\n\nرباه وليدا، فاستتم تمامه\nعلى أكرم الخيرات، رب ممجد\n\nتناهت وصاة المسلمين بكفه\nفلا العلم محبوس، ولا الرأي يفند\n\nأقول، ولا يلفى لقولي عائب\nمن الناس، إلا عازب العقل مبعد\n\nوليس هوائي نازعا عن ثنائه\nلعلي به في جنة الخلد أخلد\n\nمع المصطفى أرجو بذاك جواره\nوفي نيل ذاك اليوم أسعى وأجهد",
+  "scene": {
+    "title": "أعف وأوفى ذمة بعد",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/008.svg",
+    "alt": "أعف وأوفى ذمة بعد",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

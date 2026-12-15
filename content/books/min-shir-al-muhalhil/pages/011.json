@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 11,
+  "chapter": "هل عرفت الغداة من أطلال (٢)",
+  "form": "verse",
+  "text": "فاشربوا ما وردتم الآن منا\nواصدروا خاسرين عن شر حال\n\nزعم القوم أننا جار سوء\nكذب القوم عندنا في المقال\n\nلم ير الناس مثلنا يوم سرنا\nنسلب الملك بالرماح الطوال\n\nيوم سرنا إلى قبائل عوف\nبجموع زهاؤها كالجبال\n\nبينهم مالك وعمرو وعوف\nوعقيل وصالح بن هلال\n\nلم يقم سيف حارث بقتال\nأسلم الوالدات في الأثقال\n\nصدق الجار إننا قد قتلنا\nبقبال النعال رهط الرجال\n\nلا تمل القتال يا ابن عباد\nصبر النفس إنني غير سال\n\nيا خليلي قربا اليوم مني\nكل ورد وأدهم صهال\n\nقربا مربط المشهر مني\nلكليب الذي أشاب قذالي\n\nقربا مربط المشههر مني\nواسألاني ولا تطيلا سؤالي\n\nقربا مربط المشهر مني\nسوف تبدو لنا ذوات الحجال",
+  "scene": {
+    "title": "فاشربوا ما وردتم الآن",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/011.svg",
+    "alt": "فاشربوا ما وردتم الآن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

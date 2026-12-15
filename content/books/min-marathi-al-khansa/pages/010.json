@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 10,
+  "chapter": "الا ما لعينك ام مالها (٣)",
+  "form": "verse",
+  "text": "تطاعنها فإذا أدبرت\nبللت من الدم اكفالها\n\nوبيض منعت غداة الصيا\nتكشف للروع أذيالها\n\nومعملة سقتها قاعدا\nفاعلمت بالسيف اغفالها\n\nوناجية كأتان الثميل\nغادرت بالخل أوصالها\n\nإلى ملك لا إلى سوقة\nوذلك ما كان اكلا لها\n\nوتمنح خيلك ارض العدى\nوتنبذ بالغزو أطفالها\n\nونوح بعثت كمثل الارا\nآنست العين أشبالها",
+  "scene": {
+    "title": "تطاعنها فإذا أدبرت",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/010.svg",
+    "alt": "تطاعنها فإذا أدبرت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

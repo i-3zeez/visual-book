@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 2,
+  "chapter": "أبلغ حصينا إذا جئته",
+  "form": "verse",
+  "text": "أبلغ حصينا إذا جئته\nجوابا وموعظة لك فيها\n\nرسولا إذا كنت ذا إربة\nبما يعتريك بصيرا فقيها\n\nومن خير ما يتعاطى الرجال\nنصيحة ذي الرأي للمجتبيها\n\nفلاتك مثل التي استخرجت\nمن أظلافها مدية أو بفيها\n\nفقام إليها بها ذابح\nومن تدع يوما شعوب يجيها\n\nفظلت بأوصالها قدرها\nتحش الوليدة أو تشتويها\n\nفإنك إن تأب لا تنتهي\nولم تر هذا بنصح شبيها\n\nأزردك صابا وكان المرا\nر والصاب قدما شرابا كريها",
+  "scene": {
+    "title": "أبلغ حصينا إذا جئته",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/002.svg",
+    "alt": "أبلغ حصينا إذا جئته",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

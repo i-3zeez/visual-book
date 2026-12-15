@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 5,
+  "chapter": "لا تؤاخ الدهر جبسا راضعا",
+  "form": "verse",
+  "text": "لا تؤاخ الدهر جبسا راضعا\nملهب الشد سريع المنزعه\n\nما ينل منك فأحلى مغنم\nويرى ظرفا به أن يمنعه\n\nيسأل الناس ولا يعطيهم\nهبلته أمه ما أجشعه\n\nحقق القول إذا ما قلته\nواحذرن مخزاته في المجمعه\n\nلا يكن برقك برقا خلبا\nان خير البرق ما الغيث معه\n\nلا تشوبن بحق باطلا\nإن في الحق لذي الحق سعه\n\nأطل الصمت إذا ما لم تسل\nإن في الصمت لأقوام دعه\n\nرب ماش بحديث قاله\nلا يضر المرء أن لا يسمعه",
+  "scene": {
+    "title": "لا تؤاخ الدهر جبسا",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/005.svg",
+    "alt": "لا تؤاخ الدهر جبسا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 13,
+  "chapter": "إن الذوائب من فهر وإخوتهم (٢)",
+  "form": "verse",
+  "text": "ما زال سيرهم حتى استقاد لهم\nأهل الصليب، ومن كانت له البيع\n\nخذ منهم ما أتى عفوا، إذا غضبوا\nولا يكن همك الأمر الذي منعوا\n\nفإن في حربهم، فاترك عداوتهم\nشرا يخاض عليه الصاب والسلع\n\nنسمو إذا الحرب نالتنا مخالبها\nإذا الزعانف من أظفارها خشعوا\n\nلا فخر إن هم أصابوا من عدوهم\nوإن أصيبوا فلا خور ولا جزع\n\nكأنهم في الوغى، والموت مكتنع\nأسد ببيشة في أرساغها فدع\n\nإذا نصبنا لقوم لا ندب لهم\nكما يدب إلى الوحشية الذرع\n\nأكرم بقوم رسول الله شيعتهم\nإذا تفرقت الأهواء والشيع\n\nأهدى لهم مدحي قوم يؤازره\nفيما يحب لسان حائك صنع\n\nفإنهم أفضل الأحياء كلهم\nإن جد بالناس جد القول أو شمعوا",
+  "scene": {
+    "title": "ما زال سيرهم حتى",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/013.svg",
+    "alt": "ما زال سيرهم حتى",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

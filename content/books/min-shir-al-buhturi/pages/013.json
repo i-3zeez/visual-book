@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 13,
+  "chapter": "قلت للائم في الجب أفق (١)",
+  "form": "verse",
+  "text": "قلت للائم في الجب أفق\nلا تهون طعم شيء لم تذق\n\nتبهش النفس إلى زور الكرى\nومتاع النفس في زور الأرق\n\nصفوة الدهر إذا الدهر صفا\nتجمع الشمل، إذا الشمل افترق\n\nأغريم الصب أدى دينه\nليلة الوعد، أم الطيف طرق\n\nلا يلذ الملتقى، إن لم يكن\nباعث الشوق لذيذ المعتنق\n\nلو أنالت كان، في تنويلها\nبلغة الثاوي، وزاد المنطلق\n\nنظرت قادرة أن ينكفي\nكل قلب، في هواها، بعلق\n\nقال بطلا، وأفال الرأي من\nلم يقل إن المنايا في الحدق\n\nإن تكن محتسبا من قد ثوى\nلحمام فاحتسب من قد عشق\n\nيملأ الواشي جناني ذعرا\nويعنيني الحديث المختلق\n\nحبها، أو فرق من هجرها\nوصريح الذل حب، أو فرق\n\nأدع الصاحب لا أعذ له\nلا يسمى بعقوق، فيعق",
+  "scene": {
+    "title": "قلت للائم في الجب",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/013.svg",
+    "alt": "قلت للائم في الجب",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

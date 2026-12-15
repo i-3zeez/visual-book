@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-laqit-ibn-yamur",
+  "number": 4,
+  "chapter": "عينيّة لقيط بن يعمر (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "لا تلهكم إبل ليست لكم إبل\nإن العدو بعظم منكم قرعا\n\nهيهات لا مال من زرع ولا إبل\nيرجى لغابركم إن أنفكم جدعا\n\nلا تثمروا المال للأعداء إنهم\nإن يظفروا يحتووكم والتلاد معا\n\nوالله ما انفكت الأموال مذ أبد\nلأهلها أن أصيبوا مرة تبعا\n\nيا قوم إن لكم من عز أولكم\nإرثا، قد أشفقت أن يودي فينقطعا\n\nومايرد عليكم عز أولكم\nأن ضاع آخره، أو ذل فاتضعا\n\nفلا تغرنكم دنيا ولا طمع\nلن تنعشوا بزماع ذلك الطمعا\n\nيا قوم بيضتكم لا تفجعن بها\nإني أخاف عليها الأزلم الجذعا\n\nيا قوم لا تأمنوا إن كنتم غيرا\nعلى نسائكم كسرى وما جمعا\n\nهو الجلاء الذي يجتث أصلكم\nفمن رأى مثل ذا رأيا ومن سمعا",
+  "scene": {
+    "title": "لا تلهكم إبل ليست",
+    "description": "رسالة مختومة تُحمل على ناقة عبر الصحراء ليلاً.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-laqit-ibn-yamur/images/004.svg",
+    "alt": "لا تلهكم إبل ليست",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "revolt"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 1,
+  "chapter": "أهاج قذاء عيني الإذكار (١)",
+  "form": "verse",
+  "text": "أهاج قذاء عيني الإذكار\nهدوا فالدموع لها انحدار\n\nوصار الليل مشتملا علينا\nكأن الليل ليس له نهار\n\nوبت أراقب الجوزاء حتى\nتقارب من أوائلهها انحدار\n\nأصرف مقلتي في إثر قوم\nتباينت البلاد بهم فغاروا\n\nوأبكي والنجوم مطلعات\nكأن لم تحوها عني البحار\n\nعلى من لو نعيت وكان حيا\nلقاد الخيل يحجبها الغبار\n\nدعوتك يا كليب فلم تجبني\nوكيف يجيبني البلد القفار\n\nأجبني يا كليب خلاك ذم\nضنينات النفوس لها مزار\n\nأجبني يا كليب خلاك ذم\nلقد فجعت بفارسها نزار\n\nسقاك الغيث إنك غيثا\nويسرا حين يلتمس اليسار\n\nأبت عيناي بعدك أن تكفا\nكأن غضا القتاد لها شفار\n\nوإنك كنت تحلم عن رجال\nوتعفو عنهم ولك اقتدار",
+  "scene": {
+    "title": "أهاج قذاء عيني الإذكار",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/001.svg",
+    "alt": "أهاج قذاء عيني الإذكار",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

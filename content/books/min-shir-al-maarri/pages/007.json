@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 7,
+  "chapter": "أرى العنقاء، تكبر أن تصادا (٣)",
+  "form": "verse",
+  "text": "وأحسب أن قلبي لو عصاني\nفعاود، ما وجدت له افتقادا .\n\nتذكرت البداوة في أناس\nتخال ربيعهم سنة جمادا\n\nيصيدون الفوارس كل يوم\nكما تتصيد الأسد النقادا\n\nفأي الناس أجعله صديقا؛\nواي الأرض أسلكه ارتيادا؟\n\nولو أن النجوم لدي مال\nنفت كفاي أكثرها انتقادا .\n\nكأني، في لسان الدهر، لفظ\nتضمن منه أغراضا بعادا\n\nيكررني ليفهمني رجال\nكما كررت معنى مستعادا .\n\nولو أني حبيب الخلد فردا\nلما أحببت بالخلد انفرادا\n\nفلا هطلت علي، ولا بأرضي\nسحائب ليس تنتظم البلادا .\n\nوكم من طالب أمدي سيلقى\nدوين مكاني السبع الشدادا\n\nيؤجج في شعاع الشمس نارا\nويقدح في تلهبها زنادا\n\nويطعن في علاي، وإن شسعي\nليأنف أن يكون له نجادا",
+  "scene": {
+    "title": "وأحسب أن قلبي لو",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/007.svg",
+    "alt": "وأحسب أن قلبي لو",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

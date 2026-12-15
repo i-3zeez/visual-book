@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 10,
+  "chapter": "ألما على قصر الخليفة فانظرا (٢)",
+  "form": "verse",
+  "text": "بموشية يهدى إليها نسيمها\nعلى مفرق الأرواح مسكا وعنبرا\n\nسداوتها من ناصع اللون أبيض\nولحمتها من فاقع اللون أصفرا\n\nتلاحظ لحظا من عيون، كأنها\nفصوص من الياقوت كللن جوهرا\n\nتفكه أمين الله وابن أمينه\nبجنة دنيا رائحا ومبكرا\n\nإمام الهدى لا زلت في ظل حبرة\nولا زلت أكسوك الثناء المحبرا",
+  "scene": {
+    "title": "بموشية يهدى إليها نسيمها",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/010.svg",
+    "alt": "بموشية يهدى إليها نسيمها",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

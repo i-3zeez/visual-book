@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 1,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "بسطت رابعة الحبل لنا\nفوصلنا الحبل منها ما اتسع\n\nحرة تجلو شتيتا واضحا\nكشعاع الشمس في الغيم سطع\n\nصقلته بقضيب ناضر\nمن أراك طيب حتى نصع\n\nأبيض اللون لذيذا طعمه\nطيب الريق إذا الريق خدع\n\nتمنح المرآة وجها واضحا\nمثل قرن الشمس في الصحو ارتفع\n\nصافي اللون وطرفا ساجيا\nأكحل العينين ما فيه قمع\n\nوقرونا سابغا أطرافها\nغللتها ريح مسك ذي فنع\n\nهيج الشوق خيال زائر\nمن حبيب خفر فيه قدع\n\nشاحط جاز إلى أرحلنا\nعصب الغاب طروقا لم يرع\n\nآنس كان إذا ما اعتادني\nحال دون النوم مني فامتنع",
+  "scene": {
+    "title": "بسطت رابعة الحبل لنا",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/001.svg",
+    "alt": "بسطت رابعة الحبل لنا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

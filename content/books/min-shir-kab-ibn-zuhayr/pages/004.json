@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 4,
+  "chapter": "إن عرسي قد آذنتني أخيرا (٤)",
+  "form": "verse",
+  "text": "سمحة سمحج القوائم حقبا\nء من الجون طمرت تطميرا\n\nفوق عوج ملس القوائم أنعل\nلن جلاميد أو حذين نسورا\n\nدأب شهرين ثم نصفا دميكا\nبأريكين يكدمان غميرا\n\nفهي ملساء كالعسيب وقد با\nن نسيل عن متنها ليطيرا\n\nقد نحاها بشره دون تسع\nكان ما رام عندهن يسيرا\n\nكالقيسي الأعطال أفرد عنها\nآتنا قرحا ووحشا ذكورا\n\nمرتجات على دعاميص عونا\nشمس قد لوين عنه حجورا\n\nترك الضرب بالسنابك منه\nن بضاحي جبينه توقيرا\n\nعلقت مخلفا جنينا وكانت\nمنحت قبله الحيال نزورا\n\nمثل درص اليربوع لم يرب عنه\nغرقا في صوانه مغمورا\n\nفإذا ما دنا لها منحته\nمضمرا يفرص الصفيح ذكيرا\n\nذكر الورد فاستمر إليه\nبعشي مهجرا تهجيرا",
+  "scene": {
+    "title": "سمحة سمحج القوائم حقبا",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/004.svg",
+    "alt": "سمحة سمحج القوائم حقبا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 8,
+  "chapter": "ألا بكرت عرسي تلوم وتعذل (٢)",
+  "form": "verse",
+  "text": "قطعت يماشيني بها متضائل\nمن الطلس أحيانا يخب ويعسل\n\nيحب دنو الإنس منه وما به\nإلى أحد يوما من الإنس منزل\n\nتقرب حتى قلت لم يدن هكذا\nمن الإنس إلا جاهل أو مضلل\n\nإذا ما عوى مستقبل الريح جاوبت\nمسامعه فاه على الزاد معول\n\nكسوب إلى أن شب من كسب واحد\nمحالفه الإقتار لا يتمول\n\nكأن دخان الرمث خالط لونه\nيغل به من باطن ويجلل\n\nبصير بأدغال الضراء إذا خدى\nيعيل ويخفى بالجهاد ويمثل\n\nتراه سمينا ما شتا وكأنه\nحمي إذا ما صاف أو هو أهزل\n\nكان نساه شرعة وكأنه\nإذا ما تمطى وجهة الريح محمل\n\nوحمش بصير المقلتين كأنه\nإذا ما مشى مستكره الريح أقزل\n\nيكاد يرى مالا ترى عين واحد\nيثير له ما غيب الترب معول\n\nإذا حضراني قلت لو تعلمانه\nألم تعلما أني من الزاد مرمل",
+  "scene": {
+    "title": "قطعت يماشيني بها متضائل",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/008.svg",
+    "alt": "قطعت يماشيني بها متضائل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

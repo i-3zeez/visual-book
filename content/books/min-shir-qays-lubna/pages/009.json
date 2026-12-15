@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 9,
+  "chapter": "ألا يا ربع لبنى ما تقول؟",
+  "form": "verse",
+  "text": "ألا يا ربع لبنى ما تقول؟\nأبن لي اليوم ما فعل الحلول\n\nفلو أن الديار تجيب صبا\nلرد جوابي الربع المحيل\n\nولو أني قدرت غداة قالت:\nغدرت وماء مقلتها يسيل\n\nنحرت النفس حين سمعت منها\nمقالتها وذاك لها قليل\n\nشفيت غليل نفسي من فعالي\nولم أغبر بلا عقل أجول\n\nكأني واله بفراق لبنى\nتهيم بفقد واحدها ثكول\n\nألا يا قلب ويحك كن جليدا\nفقد رحلت وفات بها الذميل\n\nفإنك لا تطيق رجوع لبنى\nإذا رحلت وإن كثر العويل\n\nوكم قد عشت كم بالقرب منها\nولكن الفراق هو السبيل\n\nفصبرا كل مؤتلفين يوما\nمن الأيام عيشهما يزول",
+  "scene": {
+    "title": "ألا يا ربع لبنى",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/009.svg",
+    "alt": "ألا يا ربع لبنى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

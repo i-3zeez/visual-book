@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-rumi",
+  "number": 12,
+  "chapter": "لا زلت غوثا إذا ناداك ملهوف (٤)",
+  "form": "verse",
+  "text": "يا أجبن الناس من ذم وأجرأهم\nوالجيش بالجيش في الهيجاء ملفوف\n\nيا راعيا أصبح القوم الخماص به\nفي بطنة ما لمن ضافته شرسوف\n\nوليت أمرا فلا المرعي أمانته\nفيها مخون ولا المرعي معسوف\n\nيا من إذا اختبرت يوما مذاقته\nففيه طعمان معسول ومذعوف\n\nيا من معاطفه لا الصم حاش له\nولا مكاسره الخوارة الجوف\n\nأدعوك دعوة ملهوف معولة\nوكم أجيب بغوث منك ملهوف\n\nوإنني لأرجي منك تلبية\nوذاك في قلب من يدعوك مقذوف\n\nكأنني بك قد ألبستني نعما\nكأنها الفوف لا بل دونها الفوف\n\nولان لي كل شيء بعد قسوته\nفالجذع جمارة والعظم غضروف",
+  "scene": {
+    "title": "يا أجبن الناس من",
+    "description": "بغداد القديمة على دجلة في مساء شتوي.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-rumi/images/012.svg",
+    "alt": "يا أجبن الناس من",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "anxiety"
+  ]
+}

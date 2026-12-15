@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-dhi-al-rumma",
+  "number": 9,
+  "chapter": "ما بال عينك منها الماء ينسكب (٩)",
+  "form": "verse",
+  "text": "ينحي لها حد مدري يجوف به\nحالا ويصرد حالا لهذم سلب\n\nحتى إذا كن محجوزا بنافذة\nوزاهقا وكلا روقيه مختضب\n\nولى يهز انهزاما وسطها زعلا\nجذلان قد أفرخت عن روعه الكرب\n\nكأنه كوكب في إثر عفرية\nمسوم في سواد الليل منقضب\n\nوهن من واطئ ثنيي حويته\nوناشج وعواصي الجوف تنشخب\n\nمعرسا في الصبح وقعته\nأبو ثلاثين أمسى فهو منقلب\n\nشخت الجزارة مثل البيت سائره\nمن المسوح خدب شوقب خشب\n\nكأن رجليه مسماكان من عشر\nصقبان لم يتقشر عنهما النجب\n\nألهاه آء وتنوم وعقبته\nزار الخيال لمي هاجعا لعبت\n\nيظل مختضعا يبدو فتنكره\nحالا ويسطع أحيانا فينتسب\n\nكأنه حبشي يبتغي أثرا\nأو من معاشر في آذانها الخرب\n\nهجنع راح في سودآء مخملة\nمن القطائف أعلى ثوبه الهدب",
+  "scene": {
+    "title": "ينحي لها حد مدري",
+    "description": "رمال الدهناء الحمراء وظباء عند الأفق.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-dhi-al-rumma/images/009.svg",
+    "alt": "ينحي لها حد مدري",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "wonder"
+  ]
+}

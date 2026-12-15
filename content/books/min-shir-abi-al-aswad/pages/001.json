@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 1,
+  "chapter": "بعني نسيب ولا تهب لي إنني",
+  "form": "verse",
+  "text": "بعني نسيب ولا تهب لي إنني\nلا أستثيب ولا أثيب الواهبا\n\nإن العطية خير ما وجهتها\nوحسبتها حمدا وأجرا واجبا\n\nومن العطية ما يعود غرامة\nوملامة تبقى ومنا كاذبا\n\nوبلوت أخلاق الرجال وفعلهم\nفشبعت علما منهم وتجاربا\n\nفأخذت منها ما رضيت بأخذه\nوتركت أكثر ما هنالك جانبا\n\nفإذا وعدت الوعد كنت كغارم\nدينا أقر به وأحضر كاتبا\n\nحتى أنفذه كما وجهته\nوكفى علي له بنفسي طالبا\n\nوإذا فعلت فعلت غير محاسب\nوكفى بربك جازيا ومحاسبا",
+  "scene": {
+    "title": "بعني نسيب ولا تهب",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/001.svg",
+    "alt": "بعني نسيب ولا تهب",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

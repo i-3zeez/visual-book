@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 8,
+  "chapter": "قضت في الصبا النفس أوطارها (٣)",
+  "form": "verse",
+  "text": "وقد سكنت حركات الأسى\nقيان تحرك أوتارها\n\nفهذي تعانق لي عودها\nوتلك تقبل مزمارها\n\nوراقصة لقطت رجلها\nحساب يد نقرت طارها\n\nوقضب من الشمع مصفرة\nتريك من النار نوارها\n\nكأن لها عمدا صففت\nوقد وزن العدل أقطارها\n\nتقل الدياجي على هامها\nوتهتك بالنور أستارها\n\nكأنا نسلط آجالها\nعليها فتمحق أعمارها\n\nذكرت صقلية والأسى\nيهيج للنفس تذكارها\n\nومنزلة للتصابي خلت\nوكان بنو الظرف عمارها\n\nفإن كنت أخرجت من جنة\nفإني أحدث أخبارها\n\nولولا ملوحة ماء البكا\nحسبت دموعي أنهارها\n\nضحكت ابن عشرين من صبوة\nبكيت ابن ستين أوزارها\n\nفلا تعظمن لديك الذنوب\nفما زال ربك غفارها",
+  "scene": {
+    "title": "وقد سكنت حركات الأسى",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/008.svg",
+    "alt": "وقد سكنت حركات الأسى",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

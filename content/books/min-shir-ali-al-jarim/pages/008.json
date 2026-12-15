@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ali-al-jarim",
+  "number": 8,
+  "chapter": "يا ابنة السابقين من قحطان! (٣)",
+  "form": "verse",
+  "text": "يقنص الآبدات عزت على الصي\nد، فماست بين الربا والرعان\n\nسارحات كأنها قطع الوش\nي يطرزن سندس القيعان\n\nإن تسمعن نبأة غبن في الري\nح، كسر يصان بالكتمان\n\nفإذا ما أمن يخرجن أرسا\nلا، كخيل نشطن من أرسان\n\nلم يزل صاحبي يعالج منهن\nن نفارا مستعصيا، ويعاني\n\nفي فلاة لا تحمل الريح فيها\nغير رنات قوسه المرنان\n\nكلما طار خلفهن تسربن\nهباء، في غيهب النسيان\n\nفتراه حينا كما وثب الليث\nوحينا ينساب كالأفعوان\n\nوهي تلهو به، فآنا تجافيه\nوآنا تملي له فتداني\n\nمرة في مدى يديه، وأخرى\nما له باقتناصهن يدان\n\nلم يقف نادما يقلب كفيه\nفعال المجوف الحيران\n\nثم كانت عواقب الصبر أن ذلت\nله الشاردات بعد الحران",
+  "scene": {
+    "title": "يقنص الآبدات عزت على",
+    "description": "منارة رشيد على النيل عند الفجر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ali-al-jarim/images/008.svg",
+    "alt": "يقنص الآبدات عزت على",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "loyalty"
+  ]
+}

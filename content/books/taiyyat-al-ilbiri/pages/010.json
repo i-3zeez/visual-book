@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 10,
+  "chapter": "تائيّة الإلبيري (الأبيات ٩١–١٠٠)",
+  "form": "verse",
+  "text": "وتمشي مناكبها كريما\nوتجني الحمد مما قد غرستا\n\nوأنت الآن لم تعرف بعاب\nولا دنست ثوبك مذ نشأتا\n\nولا سابقت في ميدان زور\nولا أوضعت فيه ولا خببتا\n\nفإن لم تنأ عنه نشبت فيه\nومن لك بالخلاص إذا نشبتا\n\nودنس ما تطهر منك حتى\nكأنك قبل ذلك ما طهرتا\n\nوصرت أسير ذنبك في وثاق\nوكيف لك الفكاك وقد أسرتا\n\nوخف أبناء جنسك واخش منهم\nكما تخشى الضراغم والسبنتى\n\nوخالطهم وزايلهم حذارا\nوكن كالسامري إذا لمستا\n\nوإن جهلوا عليك فقل سلاما\nلعلك سوف تسلم إن فعلتا\n\nومن لك بالسلامة في زمان\nينال العصم إلا إن عصمتا",
+  "scene": {
+    "title": "وتمشي مناكبها كريما",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/010.svg",
+    "alt": "وتمشي مناكبها كريما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

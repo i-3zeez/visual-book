@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 12,
+  "chapter": "زيارات من شعر الحطيئة نأتك أمامة إلا سؤالا (١)",
+  "form": "verse",
+  "text": "زيارات من شعر الحطيئة نأتك أمامة إلا سؤالا\nوأبصرت منها بغيب خيالا\n\nخيالا يروعك عند المنام\nويأبى مع الصبح إلا زوالا\n\nكنانية دارها غربة\nتجد وصالا وتبلي وصالا\n\nكعاطية من ظباء السليل\nحسانة الجيد تزجي غزالا\n\nتعاطى العضاه إذا طالها\nوتقرو من النبت أرطى وضالا\n\nتصيف ذروة مكنونة\nوتبدو مصاف الخريف الحبالا\n\nمجاورة مستحير السرا\nأفرغت الغر فيه السجالا\n\nكأن بحافته للطراف\nرجالا لحمير لاقت رجالا\n\nفهل تبلغنيكها عرمس\nصموت السرى لا تشكى الكلالا\n\nمفرجة الضبع موارة\nتجذ الإكام وتنفي النقالا\n\nإذا ما النواعج واكبنها\nجشمن من السير ربوا عضالا\n\nوإن غضبت خلت بالمشفرين\nسبائخ قطن وزيرا نسالا",
+  "scene": {
+    "title": "زيارات من شعر الحطيئة",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/012.svg",
+    "alt": "زيارات من شعر الحطيئة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

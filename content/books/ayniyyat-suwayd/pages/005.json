@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 5,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "فبهم ينكى عدو وبهم\nيرأب الشعب إذا الشعب انصدع\n\nعادة كانت لهم معلومة\nفي قديم الدهر ليست بالبدع\n\nوإذا ما حملوا لم يظلعوا\nوإذا حملت ذا الشق ظلع\n\nصالحو أكفائهم خلانهم\nوسراة الأصل والناس شيع\n\nأرق العين خيال لم يدع\nمن سليمى ففؤادي منتزع\n\nحل أهلي حيث لا أطلبها\nجانب الحصن وحلت بالفزع\n\nلا ألاقيها وقلبي عندها\nغير إلمام إذا الطرف هجع\n\nكالتؤامية إن باشرتها\nقرت العين وطاب المضطجع\n\nبكرت مزمعة نيتها\nوحدا الحادي بها ثم اندفع\n\nوكريم عندها مكتبل\nغلق إثر القطين المتبع",
+  "scene": {
+    "title": "فبهم ينكى عدو وبهم",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/005.svg",
+    "alt": "فبهم ينكى عدو وبهم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

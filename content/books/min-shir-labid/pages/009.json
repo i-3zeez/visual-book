@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 9,
+  "chapter": "ألا تسألان المرء ماذا يحاول (٢)",
+  "form": "verse",
+  "text": "له الملك في ضاحي معد وأسلمت\nإليه العباد كلها ما يحاول\n\nإذا مس أسآر الطيور صفت له\nمشعشعة مما تعتق بابل\n\nعتيق سلافات سبتها سفينة\nتكر عليها بالمزاج النياطل\n\nبأشهب من أبكار مزن سحابة\nوأري دبور شاره النحل عاسل\n\nتكرعليه لا يصرد شربه\nإذا ما انتشى لم تحتضره العواذل\n\nعلى ما تريه الخمر إذ جاش بحره\nوأوشم جود من نداه ووابل\n\nفيوما عناة في الحديد يفكهم\nويوما جياد ملجمات قوافل\n\nعليهن ولدان الرهان كأنها\nسعال وعقبان عليها الرحائل\n\nإذا وضعوا ألبادها عن متونها\nوقد نضحت أعطافها والكواهل\n\nيلاقون منها فرط حد وجرأة\nإذا لم تقوم درأهن المساحل\n\nويوما من الدهم الرغاب كأنها\nأشاء دنا قنوانه أو مجادل\n\nلها حجل قد قرعت من رؤوسه\nلها فوقه مما تحلب واشل",
+  "scene": {
+    "title": "له الملك في ضاحي",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/009.svg",
+    "alt": "له الملك في ضاحي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

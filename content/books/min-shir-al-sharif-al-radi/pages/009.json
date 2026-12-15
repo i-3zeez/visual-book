@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-sharif-al-radi",
+  "number": 9,
+  "chapter": "شقيت منك بالعلاء الاعادي (٤)",
+  "form": "verse",
+  "text": "كل حي يغالط العيش بالد\nهر وكل تعدو عليه العوادي\n\nلو رجعنا إلى العقول يقينا\nلرأينا الممات في الميلاد\n\nكيف لا يطلب الحمام عليل\nحكم الدهر فيه رأي المعاد\n\nلو اجتزت له العيادة يوما\nلقضى من فظاظة العواد\n\nاو تصدى لمجمع جرحته\nألسن القوم بالعيون الحداد\n\nهكذا تدرك النفوس من الأع\nداء برد القلوب والأكباد\n\nكل حبس يهون عند الليالي\nبعد حبس الارواح في الاجساد\n\nنلت بعضا وسوف تدرك كلا\nإنما السيل بعد قطر العهاد\n\nمثل ما مر لا تعيد الليالي\nوالحديث السفيه غير معاد\n\nرب يوم شهدته، والمنايا\nتطرح الطعن من رؤوس الصعاد\n\nخلق الخيل بالنخيع وكانت\nغرر الخيل معقلا للجساد\n\nيا قريع الزمان، دعوة صب\nبالاماني متيم بالمراد",
+  "scene": {
+    "title": "كل حي يغالط العيش",
+    "description": "بغداد ليلاً ونهر دجلة تحت القمر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-sharif-al-radi/images/009.svg",
+    "alt": "كل حي يغالط العيش",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "nostalgia",
+    "sorrow"
+  ]
+}

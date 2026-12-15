@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 1,
+  "chapter": "مقصورة ابن دريد (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "يا ظبية أشبه شيء بالمها\nترعى الخزامى بين أشجار النقا\n\nإما تري رأسي حاكي لونه\nطرة صبح تحت أذيال الدجى\n\nواشتعل المبيض في مسوده\nمثل اشتعال النار في جزل الغضى\n\nفكان كالليل البهيم حل في\nأرجائه ضوء صباح فانجلى\n\nوغاض ماء شرتي دهر رمى\nخواطر القلب بتبريح الجوى\n\nوآض روض اللهو يبسا ذاويا\nمن بعد ما قد كان مجاج الثرى\n\nوضرم النأي المشت جذوة\nما تأتلي تسفع أثناء الحشا\n\nواتخذ التسهيد عيني مألفا\nلما جفا أجفانها طيف الكرى\n\nفكل ما لاقيته مغتفر\nفي جنب ما أسأره شحط النوى\n\nلو لابس الصخر الأصم بعض ما\nيلقاه قلبي فض أصلاد الصفا",
+  "scene": {
+    "title": "يا ظبية أشبه شيء",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/001.svg",
+    "alt": "يا ظبية أشبه شيء",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

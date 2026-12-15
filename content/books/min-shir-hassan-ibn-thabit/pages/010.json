@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 10,
+  "chapter": "إن النضيرة ربة الخدر (٢)",
+  "form": "verse",
+  "text": "وتحول دون لكف ظلمتها\nحتى تشق على الذي يسري\n\nولقد أريت الركب أهلهم\nوهديتهم بمهامه غبر\n\nوبذلت ذا رحلي، وكنت به\nسمحا لهم في العسر واليسر\n\nفإذا الحوادث ما تضعضعني\nولا يضيق بحاجتي صدري\n\nيعيي سقاطي من يوازنني\nإني لعمرك لست بالهذر\n\nإني أكارم من يكارمني\nوعلى المكاشح ينتحي ظفري\n\nلا أسرق الشعراء ما نطقوا\nبل لا يوافق شعرهم شعري\n\nإني أبى لي ذلكم حسبي\nومقالة كمقاطع الصخر\n\nوأخي من الجن البصير، إذا\nحاك الكلام بأحسن الحبر\n\nأنضير ما بيني وبينكم\nصرم، وما أحدثت من هجر\n\nجودي فإن الجود مكرمة\nواجزي الحسام ببعض ما يفري\n\nوحلفت لا أنساكم أبدا\nما رد طرف العين ذو شفر",
+  "scene": {
+    "title": "وتحول دون لكف ظلمتها",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/010.svg",
+    "alt": "وتحول دون لكف ظلمتها",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

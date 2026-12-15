@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 3,
+  "chapter": "إن عرسي قد آذنتني أخيرا (٣)",
+  "form": "verse",
+  "text": "كمطيف الدوار حتى إذا ما\nساطع الفجر نبه العصفورا\n\nرابه نبأة وأضمر منها\nفي الصماخين والفؤاد ضميرا\n\nمن خفي الطمرين يسعى بغضف\nلم يؤيه بهن إلا صفيرا\n\nمقعيات إذا علون يفاعا\nزرقات عيونها لتغيرا\n\nكالحات معا عوارض أشدا\nق ترى في مشقها تأخيرا\n\nطافيات كأنهن يعاسي\nب عشي بارين ريحا دبورا\n\nما أرى ذائدا يزيد عليه\nغاب عنه أنصاره مكثورا\n\nبأسيل صدق يثقفه في\nهن لا نابيا ولا مأطورا\n\nفكأني كسوت ذلك رحلي\nأو ممر السراة جأبا دريرا\n\nأو أقبا تصيف البقل حتى\nطار عنه النسيل يرعى غريرا\n\nينتحي بالقنان يقرو رياضا\nفانتحى آتنا جدائد نورا\n\nألصق العذم والعذاب بقبا\nء ترى في سراتها تحسيرا",
+  "scene": {
+    "title": "كمطيف الدوار حتى إذا",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/003.svg",
+    "alt": "كمطيف الدوار حتى إذا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

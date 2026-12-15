@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 7,
+  "chapter": "انظر خليلي بأعلا ثرمداء ضحى (٥)",
+  "form": "verse",
+  "text": "قد جرب الناس قبل اليوم أنهم\nلا يفزعون إذا ما قعقع الحجف\n\nآل المهلب جذ الله دابرهم\nأمسوا رمادا فلا أصل ولا طرف\n\nقد لهفوا حين أخزى الله شيعتهم\nآل المهلب من ذل وقد لهفوا\n\nما نالت الأزد من دعوى مضلهم\nإلا المعاصم والأعناق تختطف\n\nوالأزد قد جعلوا المنتوف قائدهم\nفقتلهم جنود الله وانتتفوا\n\nتهوي بذي العقر أقحافا جماجمها\nكأنها الحنظل الخطبان ينتتقف",
+  "scene": {
+    "title": "قد جرب الناس قبل",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/007.svg",
+    "alt": "قد جرب الناس قبل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

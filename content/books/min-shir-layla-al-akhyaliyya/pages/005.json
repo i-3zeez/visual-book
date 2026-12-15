@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-layla-al-akhyaliyya",
+  "number": 5,
+  "chapter": "نطرت وركن من ذقانين دونه (٢)",
+  "form": "verse",
+  "text": "فإن تكن القتلى بواء فإنكم\nفتى ما قتلتم آل عوف بن عامر\n\nفتى لا تخطاه الرفاق ولا يرى\nلقدر عيالا دون جار مجارو\n\nولا تأخذ الكوم الجلاد رماحها\nلتوبة في نحس الشتاء الصنابر\n\nإذا ما رأته قائما بسلاحه\nتقته الخفاف بالثقال البهازر\n\nإذا لم يجد منها برسل فقصره\nذرى المرهفات والقلاص التواجر\n\nقرى سيفه منها مشاشا وضيفه\nسنام المهاريس السباط المشافر\n\nوتوبة أخيا من فتاة حيية\nوأجرأ من ليث بخفان خادر\n\nونعم الفتى إن كان توبة فاجرا\nوفوق الفتى إن كان ليس بفاجر\n\nفتى ينهل الحاجات ثم يعلها\nفيطلعها عنه ثنايا المصادر\n\nكأن فتى الفتيان توبة لم ينخ\nقلائص يفحصن الحصا بالكراكر\n\nولم يبن أبرادا عتاقا لفتية\nكرام ويرحل قبل فيء الهواجر\n\nولم يتجل الصبح عنه وبطنه\nلطيف كطي السب ليس بحادر",
+  "scene": {
+    "title": "فإن تكن القتلى بواء",
+    "description": "فارس وحيد يعبر بادية عند الغروب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/images/005.svg",
+    "alt": "فإن تكن القتلى بواء",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ]
+}

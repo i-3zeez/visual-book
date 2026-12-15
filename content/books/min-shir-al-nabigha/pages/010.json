@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-nabigha",
+  "number": 10,
+  "chapter": "عفا ذو حسا من فرتنى، فالفوارع (٣)",
+  "form": "verse",
+  "text": "لكلفتني ذنب امرئ، وتركته\nكذي العر يكوى غيره، وهو راتع\n\nفإن كنت، لا ذو الضغن عني مكذب\nولا حلفي على البراءة نافع\n\nولا أنا مأمون بشيء أقوله\nوأنت بأمر، لا محالة، واقع\n\nفإنك كالليل الذي هو مدركي\nوإن خلت أن المنتأى عنك واسع\n\nخطاطيف حجن في جبال متينة\nتمد بها أيد إليك نوازع\n\nأتوعد عبدا لم يخنك أمانة\nوتترك عبدا ظالما، وهو ظالع؟\n\nوأنت ربيع ينعش الناس سيبه\nوسيف، أعيرته المنية، قاطع\n\nأبى الله إلا عدله ووفاءه\nفلا النكر معروف ولا العرف ضائع\n\nوتسقى، إذا ما شئت، غير مصرد\nبزوراء، في حافاتها المسك كانع",
+  "scene": {
+    "title": "لكلفتني ذنب امرئ، وتركته",
+    "description": "قصر ملكي في الحيرة ليلاً وقمر فوق النهر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-nabigha/images/010.svg",
+    "alt": "لكلفتني ذنب امرئ، وتركته",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "pride"
+  ]
+}

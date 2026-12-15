@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 4,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "فوردن والعيوق مقعد رابي\nالضرباء فوق النظم لا يتتلع\n\nفشرعن في حجرات عذب بارد\nحصب البطاح تغيب فيه الأكرع\n\nفشربن ثم سمعن حسا دونه\nشرف الحجاب، وريب قرع يقرع\n\nونميمة من قانص متلبب\nفي كفه جشء أجش وأقطع\n\nفنكرنه فنفرن وامترست به\nسطعاء هادية وهاد جرشع\n\nفرى فأنفذ من نجود عائط\nسهما فخر وريشه متصمع\n\nفبدا له أقراب هذا رائغا\nعجلا فعيث في الكنانة يرجع\n\nفرمى فألحق صاعديا مطحرا\nبالكشح فاشتملت عليه الأضلع\n\nفأبدهن حتوفهن فهارب\nبذمائه أو بارك متجعجع\n\nيعثرن في حد الظبات كأنما\nكسيت برود بني يزيد الأذرع",
+  "scene": {
+    "title": "فوردن والعيوق مقعد رابي",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/004.svg",
+    "alt": "فوردن والعيوق مقعد رابي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

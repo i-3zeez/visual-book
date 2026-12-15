@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 10,
+  "chapter": "جرر ملاءة كل يوم شامس (٣)",
+  "form": "verse",
+  "text": "ترك الأعادي بين طرف خاشع\nلا يستقل وبين رأس ناكس\n\nوزكا فلم يطرف بنظرة خائن\nيوما، ولم يعرف بعهد خائس\n\nمتقلب ما بين عزم غارس\nللمكرمات، وبين حزم حارس\n\nوذكاء فهم لو تمثل صارما\nلم يأتمن، ظبتيه، عاتق فارس\n\nومقام حكم عادل لا يزدري\nفيه، المعلى خطوه بالنافس\n\nومجال حرب جر فيه لامة\nقد قام منها في غدير حامس\n\nيطأ العدى ما بين نصل ضاحك\nتحت العجاج، ووجه طرف عابس\n\nفي حيث يلعب بالقناة، شهامة\nلعب النعامى بالقضيب المائس\n\nأحسن بقرطبة وقد حملت به\nحسن الفتاة ولبس خلق العانس\n\nوتتوجت بمنار علم ساطع\nقد قام فوق قرار دين آنس\n\nوتخايلت عزا به، في عصمة\nصحت بها من كل داء ناخس\n\nيزهى بريط، للصبيحة، أبيض\nتندى وبرد للعشية وارس",
+  "scene": {
+    "title": "ترك الأعادي بين طرف",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/010.svg",
+    "alt": "ترك الأعادي بين طرف",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 6,
+  "chapter": "أتعرف رسما دارسا قد تغيرا (١)",
+  "form": "verse",
+  "text": "أتعرف رسما دارسا قد تغيرا\nبذروة أقوى بعد ليلى وأقفرا\n\nكما خط عبرانية بيمينه\nبتيماء حبر ثم عرض أسطرا\n\nأقول وقد شدت برحلي ناقتي\nونهنهت دمع العين أن يتحدرا\n\nعلى أم بيضاء السلام مضاعفا\nعديد الحصى ما بين حمص وشيزرا\n\nوقلت لها: يا أم بيضاء إنه\nكذلك بينا يعرف المرء أنكرا\n\nفقول ابنتي أصبحت شيخا ومن أكن\nله لدة يصبح من الشيب أوجرا\n\nكأن الشباب كان روحة راكب\nقضى أربا من أهل سقف لغضورا\n\nلقوم تصاببت المعيشة بعدهم\nأعز علي من عفاء تغيرا\n\nتذكرت لماأثقل الدين كاهلي\nوصان يزيد ماله وتعذرا\n\nرجالا مضوا مني فلست مقايضا\nبهم أبدا من سائر الناس معشرا\n\nولما رأيت الأمر عرش هوية\nتسليت حاجات الفؤاد بشمرا\n\nفقربت مبراة تخال ضلوعها\nمن الماسخيات القسي المؤترا",
+  "scene": {
+    "title": "أتعرف رسما دارسا قد",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/006.svg",
+    "alt": "أتعرف رسما دارسا قد",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 6,
+  "chapter": "أليلتنا بذي حسم أنيري (٣)",
+  "form": "verse",
+  "text": "على أن ليس عدلا من كليب\nإذا هتف المثوب بالعشير\n\nتسائلني أميمة عن أبيها\nوما تدري أميمة عن ضمير\n\nفلا وأبي أميمة ما أبوها\nمن النعم المؤثل والجزور\n\nولكنا طعنا القوم طعنا\nعلى الأثباج منهم والنحور\n\nنكب القوم للأذقان صرعى\nونأخذ بالترائب والصدور\n\nفلولا الريح أسمع من بحجر\nصليل البيض تقرع بالذكور\n\nفدى لبني شقيقة يوم جاءوا\nكاسد الغاب لجت في الزئير\n\nغداة كأننا وبني أبينا\nبجنب عنيزة رحيا مدير\n\nكأن الجدي جدي بنات نعش\nيكب على اليدين بمستدير\n\nوتخبو الشعريان إلى سهيل\nيلوح كقمة الجبل الكبير\n\nوكانوا قومنا فبغوا علينا\nفقد لاقاهم لفح السعير\n\nتظل الطير عاكفة عليهم\nكأن الخيل تنضح بالعبير",
+  "scene": {
+    "title": "على أن ليس عدلا",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/006.svg",
+    "alt": "على أن ليس عدلا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

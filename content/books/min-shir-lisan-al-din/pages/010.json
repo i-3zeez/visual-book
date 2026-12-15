@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-lisan-al-din",
+  "number": 10,
+  "chapter": "سرى والدجى قد آن منه رحيل (٥)",
+  "form": "verse",
+  "text": "إذا قلت غضوا أو إذا لجت أطرقوا\nوإن غبت منهم قائل وفحول\n\nعموا عن سنا فضلي فضلوا عن الهدى\nهوى النفس قدما للرجال قتول\n\nومن حسد الشمس المنيرة نورها\nورفعتها في الجو فهو جهول\n\nأبا قاسم خذها إليك كأنها\nحسام يروع الناقدين صقيل\n\nأتت كأنابيب القناة بيوتها\nلها من قوافيها الحسان نصول\n\nإذا شردت عني القوافي نوازعا\nفليس لها إلا لديك حلول\n\nوإن هطلت سحب البيان حوافلا\nفليس لها إلا عليك همول\n\nوأنت عمادي واعتدادي ومفزعي\nوذخر أماني والحديث يطول\n\nوأنت حسامي كلما جل حادث\nأذود به عن حوزتي وأصول\n\nتحامت حماك النائبات وأصبحت\nسعودك زهرا ما لهن أفول",
+  "scene": {
+    "title": "إذا قلت غضوا أو",
+    "description": "قصر الحمراء فوق غرناطة عند الأصيل.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-lisan-al-din/images/010.svg",
+    "alt": "إذا قلت غضوا أو",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "love"
+  ]
+}

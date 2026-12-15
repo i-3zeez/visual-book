@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ibn-zaydun",
+  "title": "من شعر ابن زيدون",
+  "subtitle": "سوى النونيّة",
+  "author": "ابن زيدون",
+  "authorDates": "394–463هـ / 1003–1071م",
+  "language": "ar",
+  "era": "الأندلس، قرطبة وإشبيلية",
+  "year": 1050,
+  "category": "شعر",
+  "description": "مختارات من ديوان ابن زيدون غير نونيّته المنشورة في الموقع، أوّلها قافيّته «إنّي ذكرتك بالزهراء مشتاقاً والأفق طلق ومرأى الأرض قد راقا»، وقصائد كتبها في السجن.",
+  "longDescription": [
+    "ابن زيدون وزير وشاعر قرطبي، أحبّ ولّادة بنت المستكفي، وسُجن ثم فرّ إلى إشبيلية فصار وزير المعتضد وابنه المعتمد.",
+    "في شعره رقّة الأندلس وحنين إلى قرطبة ومجالسها، ومناجاة للطبيعة."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ibn-zaydun/cover.svg",
+    "alt": "غلاف من شعر ابن زيدون",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a5a",
+  "tags": [
+    "شعر أندلسي",
+    "حنين",
+    "وصف"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«ديوان ابن زيدون» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnZaydun/0463IbnZaydun.Diwan/0463IbnZaydun.Diwan.ShamAY0037870-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1003–1071م.",
+    "fidelityNote": "مختارات: 4 قصائد (168 بيتاً) من «ديوان ابن زيدون» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات أندلسية: قصور وحدائق ونوافير وأقواس، ليل مقمر وزهر. بلا أشخاص بارزين.",
+    "promptPrefix": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1071,
+    "authorDeathNote": "توفي بإشبيلية",
+    "firstPublicationYear": 1050,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان ابن زيدون» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnZaydun/0463IbnZaydun.Diwan/0463IbnZaydun.Diwan.ShamAY0037870-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

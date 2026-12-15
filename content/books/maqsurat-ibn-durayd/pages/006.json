@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 6,
+  "chapter": "مقصورة ابن دريد (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "ينوي التي فضلها رب العلى\nلما دحا تربتها على البنى\n\nحتى إذا قابلها استعبرلا\nيملك دمع العين من حيث جرى\n\nفأوجب الحج وثنى عمرة\nمن بعد ما عج ولبى ودعا\n\nثمت طاف وانثنى مستلما\nثمت جاء المروتين فسعى\n\nثمت راح في الملبين إلى\nحيث تحجى المأزمان ومنى\n\nثم أتى التعريف يقرو مخبتا\nمواقفا بين ألال فالنقا\n\nثم أتى المشعر يدعو ربه\nتضرعا وخفية حتى همى\n\nواستأنف السبع وسبعا بعدها\nوالسبع ما بين العقاب والصوى\n\nوراح للتوديع فيمن راح قد\nأحرز أجرا وقلى هجر اللغا\n\nبذاك أم بالخيل تعدو المرطى\nناشزة أكتادها قب الكلى",
+  "scene": {
+    "title": "ينوي التي فضلها رب",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/006.svg",
+    "alt": "ينوي التي فضلها رب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

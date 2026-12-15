@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 5,
+  "chapter": "ألا ناديا أظعان ليلى تعرج (٥)",
+  "form": "verse",
+  "text": "كأن مكان الجحش منها إذا جرت\nمناط مجن أو معلق دملج\n\nفإن لا يروغاه يصيبا فؤاده\nويحرج بعجلى شطبة كل محرج\n\nبمفطوحة الأطراف جدب كأنما\nتوقدها في الصخر نيران عرفج\n\nمتى ما يسف خيشومه فوق تلعة\nمصامة أعيار من الصيف ينشج\n\nوإن يلقيا شأوا بأرض هوى له\nمفرض أطراف الذراعين أفلج\n\nيظل بأعلى ذي العشيرة صائما\nعليه، وقوف الفارسي المتوج\n\nوإن جاهدته بالخبار انبرى لها\nبذاو وإن يهبط به السهل يمعج\n\nتواصى بها العكراش في كل مشرب\nوكعب بن سعد بالجديل المضرج\n\nبزرق النواحي مرهفات كأنما\nتوقدها في الصبح نيران عرفج",
+  "scene": {
+    "title": "كأن مكان الجحش منها",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/005.svg",
+    "alt": "كأن مكان الجحش منها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

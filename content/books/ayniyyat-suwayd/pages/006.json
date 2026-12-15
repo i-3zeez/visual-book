@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 6,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "فكأني إذ الآل ضحى\nفوق ذيال بخديه سفع\n\nكف خداه على ديباجة\nوعلى المتنين لون قد سطع\n\nيبسط المشي إذا هيجته\nمثل ما يبسط في الخطو الذرع\n\nراعه من طيء ذو أسهم\nوضراء كن يبلين الشرع\n\nفرأهن ولما يستبن\nوكلاب الصيد فيهن جشع\n\nثم ولى وجنابان له\nمن غضار أكدري واتدع\n\nفتراهن على مهلته\nيختلين الأرض والشاة يلع\n\nدانيات ما تلبسن به\nواثقات بدماء إن رجع\n\nيرهب الشد إذا أرهقنه\nوإذا برز منهن ربع\n\nساكن الفقر أخو دوية\nفإذا ما آنس الصوت امصع",
+  "scene": {
+    "title": "فكأني إذ الآل ضحى",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/006.svg",
+    "alt": "فكأني إذ الآل ضحى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

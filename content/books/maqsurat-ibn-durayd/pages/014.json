@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 14,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٣١–١٤٠)",
+  "form": "verse",
+  "text": "وإن ونت رعوده حدا بها\nراعي الجنوب فحدت كما حدا\n\nكأن في أحضانه وبركه\nبركا تداعى بين سجر ووحى\n\nلم تر كالمزن سواما بهلا\nتحسبها مرعية وهي سدى\n\nفطبق الأرض فكل بقعة\nمنها تقول الغيث في هاتا ثوى\n\nيقول للأجراز لما استوسقت\nبسوقه ثقي بري وحيا\n\nفأوسع الأحداب سيبا محسبا\nوطبق البطنان بالماء الروى\n\nكأنما البيداء غب صوبه\nبحر طمى تياره ثم سجا\n\nذاك الجدا لا زال مخصوصا به\nقوم هم للأرض غيث وجدا\n\nلست إذا ما بهظتني غمرة\nممن يقول بلغ السيل الزبى\n\nوإن ثوت بين ضلوعي زفرة\nتملأ ما بين الرجا إلى الرجا",
+  "scene": {
+    "title": "وإن ونت رعوده حدا",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/014.svg",
+    "alt": "وإن ونت رعوده حدا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

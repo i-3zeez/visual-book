@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 9,
+  "chapter": "تقول: ألا أقصر من الغزو، واشتكى",
+  "form": "verse",
+  "text": "تقول: ألا أقصر من الغزو، واشتكى\nلها القول، طرف أحور العين دامع\n\nسأغنيك عن رجع الملام بمزمع\nمن الأمر، لا يعشو عليه المطاوع\n\nلبوس ثياب الموت حتى إلى الذي\nيوائم إما سائم، أو مصارع\n\nويدعونني كهلا، وقد عشت حقبة\nوهن، عن الأزواج نحوي، نوازع\n\nكأني حصان مال عنه جلاله\nأغر، كريم، حوله العوذ، راتع\n\nفما شاب رأسي من سنن تتابعت\nطوال، ولكن شيبته الوقائع",
+  "scene": {
+    "title": "تقول: ألا أقصر من",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/009.svg",
+    "alt": "تقول: ألا أقصر من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

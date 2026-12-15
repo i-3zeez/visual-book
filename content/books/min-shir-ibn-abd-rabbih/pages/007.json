@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 7,
+  "chapter": "قصد المنون له فمات فقيدا (١)",
+  "form": "verse",
+  "text": "قصد المنون له فمات فقيدا\nومضى على صوف الخطوب حميدا\n\nبأبي وأمي هالكا أفردته\nقد كان في كل العلوم فريدا\n\nسود المقابر أصبحت بيضا به\nوغدت له بيض الضمائر سودا\n\nلم نرزه لما رزينا وحده\nوإن استقل به المنون وحيدا\n\nلكن رزينا القاسم بن محمد\nفي فضله والأسود بن يزيدا\n\nوابن المبارك في الرقائق مخبرا\nوابن المسيب في الحديث سعيدا\n\nوالأخفشين فصاحة وبلاغة\nوالأعشيين رواية ونشيدا\n\nكان الوصي إذا أردت وصية\nوالمستفاد إذا طلبت مفيدا\n\nولى حفيظا في الأذمة حافظا\nومضى ودودا في الورى مودودا\n\nما كان مثلي في الرزية والدا\nظفرت يداه بمثله مولودا\n\nحتى إذا بذ السوابق في العلا\nوالعلم ضمن شلوه ملحودا\n\nيا من يفند في البكاء مولها\nما كان يسمع في البكا تفنيدا",
+  "scene": {
+    "title": "قصد المنون له فمات",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/007.svg",
+    "alt": "قصد المنون له فمات",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

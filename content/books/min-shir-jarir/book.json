@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-jarir",
+  "title": "من شعر جرير",
+  "subtitle": "الغزل والمدح",
+  "author": "جرير بن عطيّة",
+  "authorDates": "ت 110هـ / 728م",
+  "language": "ar",
+  "era": "العصر الأموي، اليمامة والبصرة",
+  "year": 700,
+  "category": "شعر",
+  "description": "مختارات من ديوان جرير، أشهرها نونيّته «بان الخليط ولو طوّعت ما بانا» وفيها «إنّ العيون التي في طرفها حَوَر قتلننا ثم لم يحيين قتلانا»، وقصائد في الغزل والمدح والحنين.",
+  "longDescription": [
+    "جرير بن عطيّة من بني كليب من تميم، أحد ثلاثة الشعراء الكبار في العصر الأموي مع الفرزدق والأخطل، وطالت نقائضه مع الفرزدق نحو خمسين سنة.",
+    "اخترنا من شعره الغزل الرقيق والحنين والمدح دون النقائض والهجاء، وحذفنا بيتاً فيه نيل من عبد الله بن الزبير رضي الله عنه."
+  ],
+  "cover": {
+    "src": "/books/min-shir-jarir/cover.svg",
+    "alt": "غلاف من شعر جرير",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a3a3a",
+  "tags": [
+    "شعر أموي",
+    "غزل",
+    "مدح"
+  ],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«ديوان جرير بن عطيّة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0125AH/blob/master/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.ShamAY0037926-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 728م.",
+    "fidelityNote": "مختارات: 4 قصائد (199 بيتاً) من «ديوان جرير بن عطيّة» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وحذفنا بيتاً واحداً فيه نيل من عبد الله بن الزبير رضي الله عنه («دعوت الملحدين أبا خبيب»)."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 18,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 728,
+    "authorDeathNote": "توفي باليمامة",
+    "firstPublicationYear": 700,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان جرير بن عطيّة» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0125AH/blob/master/data/0110JarirShacir/0110JarirShacir.Diwan/0110JarirShacir.Diwan.ShamAY0037926-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-barudi",
+  "number": 9,
+  "chapter": "رد الصبا بعد شيب اللمة الغزل (٥)",
+  "form": "verse",
+  "text": "هذا هو الأدب المأثور، فارض به\nعلما لنفسك؛ فالأخلاق تنتقل\n\nمن كل بيت إذا الإنشاد سيره\nفليس يمنعه سهل، ولا جبل\n\nلم تبن قافية فيه على خلل\nكلا، ولم تختلف في رصفها الجمل\n\nفلا سناد، ولا حشو، ولا قلق\nولا سقوط، ولا سهو، ولا علل\n\nتغايرت فيه أسماع وأفئدة\nفكل ناد ( عكاظ حين يرتجل )\n\nلا تنكر الكاعب الحسناء منطقه\nولا يعاد على قوم، فيبتذل",
+  "scene": {
+    "title": "هذا هو الأدب المأثور،",
+    "description": "جزيرة سرنديب وأمواج المحيط تحت الغيم.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-barudi/images/009.svg",
+    "alt": "هذا هو الأدب المأثور،",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "exile",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 15,
+  "chapter": "ذم الزمان لدمنة (٣)",
+  "form": "verse",
+  "text": "إن كنت جاهلة، فخلي\nمن يديك الأعرفا\n\nفغذا تبدى مقبل\nأنحى عليه، فاشتفى\n\nبل قد هديت لبارق\nهاج الفؤاد المدنفا\n\nما زال يصدع مزنة\nصدع النجاد المدلفا\n\nيقظان يلفظ نوره\nنورا تألق، واختفى\n\nوالرعد يحدو ظعنه\nفإذا تأخر عنفا\n\nكالعاذلات تأخرت\nبالسيف شمعا مترفا\n\nطورا، وطورا لا يعي\nزجرا به، . . . وتقصفا\n\nحتى حسبت سحابه\nنوقا تحامل زحفا\n\nسيقت، ولا تألو على\nأولادهن تعطفا\n\nحيران يضني ثقله\nهوج الرياح العصفا\n\nبلواحق مملوءة\nماء، وزادا عرفا",
+  "scene": {
+    "title": "إن كنت جاهلة، فخلي",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/015.svg",
+    "alt": "إن كنت جاهلة، فخلي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zaydun",
+  "number": 7,
+  "chapter": "لبيض الطلى، ولسود اللمم (٢)",
+  "form": "verse",
+  "text": "ومالت علينا غصون الهوى\nفأجنت ثمار المنى من أمم\n\nوأيامنا مذهبات البرود\nرقاق الحواشي، صوافي الأدم\n\nكأن أبا بكر الأسلمي\nأجرى عليها فرند الكرم\n\nووشح زهرة ذاك الزمان\nبما حاز من زهر تلك الشيم\n\nهو الحاجب المعتلي، للعلا\nشماريخ كل منيف أشم\n\nمليك، غذا سابقته الملوك\nحوى الخصل، أو ساهمته سهم\n\nفأطولهم، بالأيادي، يدا\nوأثبتهم، في المعالي، قدم\n\nوأروع، لا معتفي رفده\nيخيب، ولا جاره يهتضم\n\nذلول الدماثة، صعب الإباء\nثقيف العزيم، إذا ما اعتزم\n\nسما للمجرة في أفقها\nفجر عليها ذيول الهمم\n\nوناصت مساعيه زهر النجوم\nوبارت عطاياه وطف الديم\n\nنهيك، إذا جن ليل العجاج\nسرى منه، في جنحه، بدر تم",
+  "scene": {
+    "title": "ومالت علينا غصون الهوى",
+    "description": "حدائق الزهراء عند الأصيل ونهر الوادي الكبير.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zaydun/images/007.svg",
+    "alt": "ومالت علينا غصون الهوى",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

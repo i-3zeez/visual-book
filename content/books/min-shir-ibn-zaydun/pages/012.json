@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zaydun",
+  "number": 12,
+  "chapter": "هي الشمس، مغربها في الكلل؛ (٣)",
+  "form": "verse",
+  "text": "ترى، بعد بشر، يريك الغمام\nتهلل بارقه، فاستهل\n\nيصدق ما حدثتنا عسى\nبه عنه، أو أنبأتنا لعل\n\nفما وعد الظن، إلا وفى؛\nولا قالت النفس، إلا فعل\n\nفلقى مناوئه ما اتقى؛\nوأعطى مؤمله ما سأل\n\nغمام يظل، وشمس تنير\nفأقبل ينعم من ذي قبل\n\nقسيم المحيا، ضحوك السماح\nلطيف الحوار، أديب الجدل\n\nتوشى، البلاغة، أقلامه\nإذا ما الضمير عليها أمل\n\nبيان يبين، للسامعي\nن، أن من السحر ما يستحل\n\nألا هل سبيل إلى العيب فيه\nفكم عين، من قبله، من كمل\n\nلئن لبس الملك رحب الملا\nء، فاختال منه بذيل رفل\n\nفإن تزوده للمعالي؛\nوإن تأهبه للأجل\n\nفيا خير سواس هذي الأمور\nوناسك أرباب هذي الدول",
+  "scene": {
+    "title": "ترى، بعد بشر، يريك",
+    "description": "حدائق الزهراء عند الأصيل ونهر الوادي الكبير.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zaydun/images/012.svg",
+    "alt": "ترى، بعد بشر، يريك",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

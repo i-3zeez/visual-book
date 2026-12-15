@@ -2090,6 +2090,229 @@ BOOKS["lectures-history-of-philosophy-1"] = { bg: ["#0e0c14", "#2e2a3a", "#d0ae6
 <path d="M-40,-20 L-40,-80 L40,-80 L40,-20" stroke-width="4"/><line x1="-55" y1="-20" x2="55" y2="-20" stroke-width="4"/><line x1="-55" y1="-90" x2="55" y2="-90" stroke-width="4"/>
 <line x1="-15" y1="-80" x2="-15" y2="-20" stroke-width="3"/><line x1="15" y1="-80" x2="15" y2="-20" stroke-width="3"/>` };
 
+BOOKS["min-shir-hatim-al-tai"] = { bg: ["#110b07", "#482f1d", "#a6734e"], frame: "ring", art: `
+<path d="M-150,130 L-60,10 L30,130" stroke-width="5"/><path d="M-60,10 L-60,130" stroke-width="3"/>
+<path d="M90,130 C60,90 70,60 95,30 C100,60 120,60 115,20 C145,55 150,100 120,130 Z" fill="url(#eg)" stroke="none" opacity=".75"/>
+<path d="M70,130 L140,130" stroke-width="4"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-urwa-ibn-al-ward"] = { bg: ["#110e07", "#483a1d", "#a6894e"], frame: "ring", art: `
+<path d="M-60,-110 C40,-60 40,60 -60,110" stroke-width="6"/><line x1="-60" y1="-110" x2="-60" y2="110" stroke-width="2"/>
+<line x1="-90" y1="0" x2="110" y2="0" stroke-width="4"/><path d="M110,0 L90,-10 L90,10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-90,0 l-12,-10 M-90,0 l-12,10" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-zuhayr"] = { bg: ["#0f1107", "#3d481d", "#90a64e"], frame: "ring", art: `
+<path d="M-160,130 L-50,-30 L60,130" stroke-width="5"/><path d="M-50,-30 L150,130" stroke-width="4"/>
+<path d="M-70,130 L-50,50 L-30,130" fill="url(#eg)" stroke="none" opacity=".5"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-nabigha"] = { bg: ["#090711", "#241d48", "#5d4ea6"], frame: "ring", art: `
+<path d="M-150,130 L-150,-10 C-150,-70 -50,-70 -50,-10 L-50,130" stroke-width="5"/>
+<path d="M-40,130 L-40,-40 C-40,-110 60,-110 60,-40 L60,130" stroke-width="5"/>
+<path d="M70,130 L70,-10 C70,-70 160,-70 160,-10 L160,130" stroke-width="5"/>
+<path d="M-20,130 L-20,-20 C-20,-75 40,-75 40,-20 L40,130 Z" fill="url(#eg)" stroke="none" opacity=".25"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-aws-ibn-hajar"] = { bg: ["#110a07", "#48281d", "#a6644e"], frame: "ring", art: `
+<path d="M-60,-110 C40,-60 40,60 -60,110" stroke-width="6"/><line x1="-60" y1="-110" x2="-60" y2="110" stroke-width="2"/>
+<line x1="-90" y1="0" x2="110" y2="0" stroke-width="4"/><path d="M110,0 L90,-10 L90,10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-90,0 l-12,-10 M-90,0 l-12,10" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-alqama-al-fahl"] = { bg: ["#110d07", "#48361d", "#a6814e"], frame: "ring", art: `
+<path d="M-180,90 C-120,40 -60,40 0,90 C60,140 120,40 180,60" stroke-width="5"/>
+<path d="M-180,130 C-100,90 -20,100 40,130 C100,160 140,110 180,110" stroke-width="4"/>
+<path d="M-40,60 c10,-20 30,-20 40,0 l6,-14 l4,14 l20,0" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-muhalhil"] = { bg: ["#110707", "#481d1d", "#a64e4e"], frame: "ring", art: `
+<circle cx="0" cy="40" r="60" fill="url(#eg)" stroke="none" opacity=".35"/>
+<path d="M-180,110 L180,110" stroke-width="5"/><path d="M-60,110 C-60,70 60,70 60,110" stroke-width="4"/>
+<line x1="-40" y1="110" x2="-40" y2="60" stroke-width="5"/><line x1="40" y1="110" x2="40" y2="72" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["ayniyyat-laqit-ibn-yamur"] = { bg: ["#070c11", "#1d3248", "#4e7aa6"], frame: "ring", art: `
+<path d="M-180,130 L-80,-60 L-20,40 L40,-110 L180,130" stroke-width="5"/>
+<path d="M40,-110 L20,-70 L60,-70 Z" fill="url(#eg)" stroke="none" opacity=".6"/>
+<path d="M-180,150 C-90,130 -30,160 40,145 C110,130 150,155 180,145" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-hutayah"] = { bg: ["#110c07", "#48331d", "#a67a4e"], frame: "ring", art: `
+<path d="M-160,130 L-50,-30 L60,130" stroke-width="5"/><path d="M-50,-30 L150,130" stroke-width="4"/>
+<path d="M-70,130 L-50,50 L-30,130" fill="url(#eg)" stroke="none" opacity=".5"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-hassan-ibn-thabit"] = { bg: ["#07110c", "#1d4833", "#4ea67a"], frame: "ring", art: `
+<path d="M0,130 C-6,60 6,0 0,-70" stroke-width="7"/>
+<path d="M0,-70 C-40,-90 -80,-70 -100,-40 M0,-70 C40,-90 80,-70 100,-40 M0,-70 C-30,-110 -70,-110 -90,-100 M0,-70 C30,-110 70,-110 90,-100" stroke-width="4"/>
+<path d="M-180,150 C-90,125 -30,160 40,140 C110,120 150,150 180,140" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-kab-ibn-zuhayr"] = { bg: ["#110f07", "#483d1d", "#a6904e"], frame: "ring", art: `
+<path d="M-180,90 C-120,40 -60,40 0,90 C60,140 120,40 180,60" stroke-width="5"/>
+<path d="M-180,130 C-100,90 -20,100 40,130 C100,160 140,110 180,110" stroke-width="4"/>
+<path d="M-40,60 c10,-20 30,-20 40,0 l6,-14 l4,14 l20,0" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-marathi-al-khansa"] = { bg: ["#110711", "#481d48", "#a64ea6"], frame: "ring", art: `
+<circle cx="0" cy="40" r="60" fill="url(#eg)" stroke="none" opacity=".35"/>
+<path d="M-180,110 L180,110" stroke-width="5"/><path d="M-60,110 C-60,70 60,70 60,110" stroke-width="4"/>
+<line x1="-40" y1="110" x2="-40" y2="60" stroke-width="5"/><line x1="40" y1="110" x2="40" y2="72" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-labid"] = { bg: ["#070b11", "#1d2b48", "#4e6ba6"], frame: "ring", art: `
+<path d="M-180,120 C-100,70 -40,90 10,120 C70,150 130,90 180,100" stroke-width="4"/>
+<path d="M-140,120 L-140,60 L-100,60 L-100,120 M-80,120 L-80,40 L-50,40 L-50,120" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-shammakh"] = { bg: ["#111107", "#48481d", "#a6a64e"], frame: "ring", art: `
+<path d="M-180,130 L-80,-60 L-20,40 L40,-110 L180,130" stroke-width="5"/>
+<path d="M40,-110 L20,-70 L60,-70 Z" fill="url(#eg)" stroke="none" opacity=".6"/>
+<path d="M-180,150 C-90,130 -30,160 40,145 C110,130 150,155 180,145" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-layla-al-akhyaliyya"] = { bg: ["#11070c", "#481d33", "#a64e7a"], frame: "ring", art: `
+<path d="M-180,90 C-120,40 -60,40 0,90 C60,140 120,40 180,60" stroke-width="5"/>
+<path d="M-180,130 C-100,90 -20,100 40,130 C100,160 140,110 180,110" stroke-width="4"/>
+<path d="M-40,60 c10,-20 30,-20 40,0 l6,-14 l4,14 l20,0" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["ayniyyat-suwayd"] = { bg: ["#070711", "#1d1d48", "#4e4ea6"], frame: "ring", art: `
+<path d="M-160,130 L-50,-30 L60,130" stroke-width="5"/><path d="M-50,-30 L150,130" stroke-width="4"/>
+<path d="M-70,130 L-50,50 L-30,130" fill="url(#eg)" stroke="none" opacity=".5"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["ayniyyat-abi-dhuayb"] = { bg: ["#070911", "#1d2448", "#4e5da6"], frame: "ring", art: `
+<circle cx="0" cy="40" r="60" fill="url(#eg)" stroke="none" opacity=".35"/>
+<path d="M-180,110 L180,110" stroke-width="5"/><path d="M-60,110 C-60,70 60,70 60,110" stroke-width="4"/>
+<line x1="-40" y1="110" x2="-40" y2="60" stroke-width="5"/><line x1="40" y1="110" x2="40" y2="72" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-abi-al-aswad"] = { bg: ["#071110", "#1d4841", "#4ea697"], frame: "ring", art: `
+<path d="M0,130 C-6,60 6,0 0,-70" stroke-width="7"/>
+<path d="M0,-70 C-40,-90 -80,-70 -100,-40 M0,-70 C40,-90 80,-70 100,-40 M0,-70 C-30,-110 -70,-110 -90,-100 M0,-70 C30,-110 70,-110 90,-100" stroke-width="4"/>
+<path d="M-180,150 C-90,125 -30,160 40,140 C110,120 150,150 180,140" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-jarir"] = { bg: ["#110708", "#481d21", "#a64e55"], frame: "ring", art: `
+<path d="M-160,130 L-50,-30 L60,130" stroke-width="5"/><path d="M-50,-30 L150,130" stroke-width="4"/>
+<path d="M-70,130 L-50,50 L-30,130" fill="url(#eg)" stroke="none" opacity=".5"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-farazdaq"] = { bg: ["#110e07", "#483a1d", "#a6894e"], frame: "ring", art: `
+<path d="M-160,130 L-160,40 C-160,-10 -80,-10 -80,40 L-80,130" stroke-width="4"/>
+<path d="M-60,130 L-60,0 C-60,-80 60,-80 60,0 L60,130" stroke-width="5"/><line x1="0" y1="-62" x2="0" y2="-95" stroke-width="3"/>
+<path d="M100,130 L100,-80 L120,-80 L120,130" stroke-width="4"/><path d="M95,-80 C100,-105 120,-105 125,-80" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-dhi-al-rumma"] = { bg: ["#110b07", "#482b1d", "#a66b4e"], frame: "ring", art: `
+<path d="M-180,90 C-120,40 -60,40 0,90 C60,140 120,40 180,60" stroke-width="5"/>
+<path d="M-180,130 C-100,90 -20,100 40,130 C100,160 140,110 180,110" stroke-width="4"/>
+<path d="M-40,60 c10,-20 30,-20 40,0 l6,-14 l4,14 l20,0" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-qays-lubna"] = { bg: ["#100711", "#411d48", "#974ea6"], frame: "ring", art: `
+<circle cx="0" cy="-30" r="34" stroke-width="4"/><circle cx="0" cy="-30" r="12" fill="url(#eg)" stroke="none"/>
+<path d="M0,4 C-4,50 4,90 0,130" stroke-width="4"/><path d="M0,60 C-40,40 -70,50 -80,70 C-50,80 -20,75 0,60 M0,90 C40,70 70,80 80,100 C50,110 20,105 0,90" stroke-width="3"/>
+<path d="M-34,-30 C-60,-60 -40,-90 -10,-62 M34,-30 C60,-60 40,-90 10,-62 M-24,-4 C-50,10 -60,-20 -34,-30 M24,-4 C50,10 60,-20 34,-30" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-al-mubarak"] = { bg: ["#071111", "#1d4848", "#4ea6a6"], frame: "ring", art: `
+<path d="M-130,60 L0,90 L130,60 L130,-60 L0,-30 L-130,-60 Z" stroke-width="5"/><line x1="0" y1="-30" x2="0" y2="90" stroke-width="4"/>
+<path d="M-110,-30 L-20,-10 M-110,0 L-20,20 M-110,30 L-20,50 M20,-10 L110,-30 M20,20 L110,0 M20,50 L110,30" stroke-width="2"/>
+<path d="M60,-60 C90,-120 130,-140 150,-150 C130,-120 110,-90 70,-60 Z" fill="url(#eg)" stroke="none" opacity=".7"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-abi-tammam"] = { bg: ["#0b0711", "#2f1d48", "#734ea6"], frame: "ring", art: `
+<path d="M-160,130 L-160,40 C-160,-10 -80,-10 -80,40 L-80,130" stroke-width="4"/>
+<path d="M-60,130 L-60,0 C-60,-80 60,-80 60,0 L60,130" stroke-width="5"/><line x1="0" y1="-62" x2="0" y2="-95" stroke-width="3"/>
+<path d="M100,130 L100,-80 L120,-80 L120,130" stroke-width="4"/><path d="M95,-80 C100,-105 120,-105 125,-80" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-buhturi"] = { bg: ["#070e11", "#1d3a48", "#4e89a6"], frame: "ring", art: `
+<path d="M-150,130 L-150,-10 C-150,-70 -50,-70 -50,-10 L-50,130" stroke-width="5"/>
+<path d="M-40,130 L-40,-40 C-40,-110 60,-110 60,-40 L60,130" stroke-width="5"/>
+<path d="M70,130 L70,-10 C70,-70 160,-70 160,-10 L160,130" stroke-width="5"/>
+<path d="M-20,130 L-20,-20 C-20,-75 40,-75 40,-20 L40,130 Z" fill="url(#eg)" stroke="none" opacity=".25"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-al-rumi"] = { bg: ["#0e0711", "#3a1d48", "#894ea6"], frame: "ring", art: `
+<circle cx="0" cy="40" r="60" fill="url(#eg)" stroke="none" opacity=".35"/>
+<path d="M-180,110 L180,110" stroke-width="5"/><path d="M-60,110 C-60,70 60,70 60,110" stroke-width="4"/>
+<line x1="-40" y1="110" x2="-40" y2="60" stroke-width="5"/><line x1="40" y1="110" x2="40" y2="72" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-al-mutazz"] = { bg: ["#0b0711", "#2b1d48", "#6b4ea6"], frame: "ring", art: `
+<circle cx="0" cy="-30" r="34" stroke-width="4"/><circle cx="0" cy="-30" r="12" fill="url(#eg)" stroke="none"/>
+<path d="M0,4 C-4,50 4,90 0,130" stroke-width="4"/><path d="M0,60 C-40,40 -70,50 -80,70 C-50,80 -20,75 0,60 M0,90 C40,70 70,80 80,100 C50,110 20,105 0,90" stroke-width="3"/>
+<path d="M-34,-30 C-60,-60 -40,-90 -10,-62 M34,-30 C60,-60 40,-90 10,-62 M-24,-4 C-50,10 -60,-20 -34,-30 M24,-4 C50,10 60,-20 34,-30" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["maqsurat-ibn-durayd"] = { bg: ["#071011", "#1d4148", "#4e97a6"], frame: "ring", art: `
+<path d="M-180,120 C-100,70 -40,90 10,120 C70,150 130,90 180,100" stroke-width="4"/>
+<path d="M-140,120 L-140,60 L-100,60 L-100,120 M-80,120 L-80,40 L-50,40 L-50,120" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-maarri"] = { bg: ["#080711", "#211d48", "#554ea6"], frame: "ring", art: `
+<path d="M-180,120 C-100,70 -40,90 10,120 C70,150 130,90 180,100" stroke-width="4"/>
+<path d="M-140,120 L-140,60 L-100,60 L-100,120 M-80,120 L-80,40 L-50,40 L-50,120" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["raiyyat-al-tihami"] = { bg: ["#070c11", "#1d3248", "#4e7aa6"], frame: "ring", art: `
+<circle cx="0" cy="40" r="60" fill="url(#eg)" stroke="none" opacity=".35"/>
+<path d="M-180,110 L180,110" stroke-width="5"/><path d="M-60,110 C-60,70 60,70 60,110" stroke-width="4"/>
+<line x1="-40" y1="110" x2="-40" y2="60" stroke-width="5"/><line x1="40" y1="110" x2="40" y2="72" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-abi-firas"] = { bg: ["#11070a", "#481d28", "#a64e64"], frame: "ring", art: `
+<path d="M-60,-110 C40,-60 40,60 -60,110" stroke-width="6"/><line x1="-60" y1="-110" x2="-60" y2="110" stroke-width="2"/>
+<line x1="-90" y1="0" x2="110" y2="0" stroke-width="4"/><path d="M110,0 L90,-10 L90,10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-90,0 l-12,-10 M-90,0 l-12,10" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-sharif-al-radi"] = { bg: ["#111107", "#48441d", "#a69f4e"], frame: "ring", art: `
+<path d="M-160,130 L-160,40 C-160,-10 -80,-10 -80,40 L-80,130" stroke-width="4"/>
+<path d="M-60,130 L-60,0 C-60,-80 60,-80 60,0 L60,130" stroke-width="5"/><line x1="0" y1="-62" x2="0" y2="-95" stroke-width="3"/>
+<path d="M100,130 L100,-80 L120,-80 L120,130" stroke-width="4"/><path d="M95,-80 C100,-105 120,-105 125,-80" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-abd-rabbih"] = { bg: ["#07110b", "#1d482b", "#4ea66b"], frame: "ring", art: `
+<path d="M-150,130 L-150,-10 C-150,-70 -50,-70 -50,-10 L-50,130" stroke-width="5"/>
+<path d="M-40,130 L-40,-40 C-40,-110 60,-110 60,-40 L60,130" stroke-width="5"/>
+<path d="M70,130 L70,-10 C70,-70 160,-70 160,-10 L160,130" stroke-width="5"/>
+<path d="M-20,130 L-20,-20 C-20,-75 40,-75 40,-20 L40,130 Z" fill="url(#eg)" stroke="none" opacity=".25"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-zaydun"] = { bg: ["#070b11", "#1d2f48", "#4e73a6"], frame: "ring", art: `
+<circle cx="0" cy="-30" r="34" stroke-width="4"/><circle cx="0" cy="-30" r="12" fill="url(#eg)" stroke="none"/>
+<path d="M0,4 C-4,50 4,90 0,130" stroke-width="4"/><path d="M0,60 C-40,40 -70,50 -80,70 C-50,80 -20,75 0,60 M0,90 C40,70 70,80 80,100 C50,110 20,105 0,90" stroke-width="3"/>
+<path d="M-34,-30 C-60,-60 -40,-90 -10,-62 M34,-30 C60,-60 40,-90 10,-62 M-24,-4 C-50,10 -60,-20 -34,-30 M24,-4 C50,10 60,-20 34,-30" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-khafaja"] = { bg: ["#071109", "#1d4824", "#4ea65d"], frame: "ring", art: `
+<path d="M-180,130 L-80,-60 L-20,40 L40,-110 L180,130" stroke-width="5"/>
+<path d="M40,-110 L20,-70 L60,-70 Z" fill="url(#eg)" stroke="none" opacity=".6"/>
+<path d="M-180,150 C-90,130 -30,160 40,145 C110,130 150,155 180,145" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-hamdis"] = { bg: ["#070e11", "#1d3a48", "#4e89a6"], frame: "ring", art: `
+<path d="M-180,100 C-120,80 -60,120 0,100 C60,80 120,120 180,100" stroke-width="4"/>
+<path d="M-70,70 L70,70 L50,95 L-50,95 Z" stroke-width="4"/><line x1="0" y1="70" x2="0" y2="-80" stroke-width="4"/>
+<path d="M0,-75 L70,40 L0,40 Z" fill="url(#eg)" stroke="none" opacity=".6"/><path d="M110,40 L160,40 L170,10 L120,-20 Z" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-lisan-al-din"] = { bg: ["#0d0711", "#361d48", "#814ea6"], frame: "ring", art: `
+<path d="M-150,130 L-150,-10 C-150,-70 -50,-70 -50,-10 L-50,130" stroke-width="5"/>
+<path d="M-40,130 L-40,-40 C-40,-110 60,-110 60,-40 L60,130" stroke-width="5"/>
+<path d="M70,130 L70,-10 C70,-70 160,-70 160,-10 L160,130" stroke-width="5"/>
+<path d="M-20,130 L-20,-20 C-20,-75 40,-75 40,-20 L40,130 Z" fill="url(#eg)" stroke="none" opacity=".25"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-zamrak"] = { bg: ["#071110", "#1d4841", "#4ea697"], frame: "ring", art: `
+<circle cx="0" cy="-30" r="34" stroke-width="4"/><circle cx="0" cy="-30" r="12" fill="url(#eg)" stroke="none"/>
+<path d="M0,4 C-4,50 4,90 0,130" stroke-width="4"/><path d="M0,60 C-40,40 -70,50 -80,70 C-50,80 -20,75 0,60 M0,90 C40,70 70,80 80,100 C50,110 20,105 0,90" stroke-width="3"/>
+<path d="M-34,-30 C-60,-60 -40,-90 -10,-62 M34,-30 C60,-60 40,-90 10,-62 M-24,-4 C-50,10 -60,-20 -34,-30 M24,-4 C50,10 60,-20 34,-30" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["taiyyat-al-ilbiri"] = { bg: ["#0b1107", "#2b481d", "#6ba64e"], frame: "ring", art: `
+<path d="M-130,60 L0,90 L130,60 L130,-60 L0,-30 L-130,-60 Z" stroke-width="5"/><line x1="0" y1="-30" x2="0" y2="90" stroke-width="4"/>
+<path d="M-110,-30 L-20,-10 M-110,0 L-20,20 M-110,30 L-20,50 M20,-10 L110,-30 M20,20 L110,0 M20,50 L110,30" stroke-width="2"/>
+<path d="M60,-60 C90,-120 130,-140 150,-150 C130,-120 110,-90 70,-60 Z" fill="url(#eg)" stroke="none" opacity=".7"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-baha-al-din-zuhayr"] = { bg: ["#071011", "#1d4148", "#4e97a6"], frame: "ring", art: `
+<path d="M-180,70 C-100,50 -40,90 40,70 C110,52 150,80 180,70" stroke-width="4"/>
+<path d="M-180,110 C-100,92 -40,130 40,110 C110,92 150,120 180,110" stroke-width="3"/>
+<path d="M-20,60 L-20,-80 L60,50 Z" fill="url(#eg)" stroke="none" opacity=".6"/><path d="M-60,62 L60,62 L40,80 L-40,80 Z" stroke-width="4"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-safi-al-din-al-hilli"] = { bg: ["#110807", "#48211d", "#a6554e"], frame: "ring", art: `
+<path d="M-60,-110 C40,-60 40,60 -60,110" stroke-width="6"/><line x1="-60" y1="-110" x2="-60" y2="110" stroke-width="2"/>
+<line x1="-90" y1="0" x2="110" y2="0" stroke-width="4"/><path d="M110,0 L90,-10 L90,10 Z" fill="url(#eg)" stroke="none"/>
+<path d="M-90,0 l-12,-10 M-90,0 l-12,10" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ibn-musharraf"] = { bg: ["#0c1107", "#33481d", "#7aa64e"], frame: "ring", art: `
+<path d="M0,130 C-6,60 6,0 0,-70" stroke-width="7"/>
+<path d="M0,-70 C-40,-90 -80,-70 -100,-40 M0,-70 C40,-90 80,-70 100,-40 M0,-70 C-30,-110 -70,-110 -90,-100 M0,-70 C30,-110 70,-110 90,-100" stroke-width="4"/>
+<path d="M-180,150 C-90,125 -30,160 40,140 C110,120 150,150 180,140" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-al-barudi"] = { bg: ["#070a11", "#1d2848", "#4e64a6"], frame: "ring", art: `
+<path d="M-180,100 C-120,80 -60,120 0,100 C60,80 120,120 180,100" stroke-width="4"/>
+<path d="M-70,70 L70,70 L50,95 L-50,95 Z" stroke-width="4"/><line x1="0" y1="70" x2="0" y2="-80" stroke-width="4"/>
+<path d="M0,-75 L70,40 L0,40 Z" fill="url(#eg)" stroke="none" opacity=".6"/><path d="M110,40 L160,40 L170,10 L120,-20 Z" stroke-width="3"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ismail-sabri"] = { bg: ["#071111", "#1d4448", "#4e9fa6"], frame: "ring", art: `
+<path d="M-180,70 C-100,50 -40,90 40,70 C110,52 150,80 180,70" stroke-width="4"/>
+<path d="M-180,110 C-100,92 -40,130 40,110 C110,92 150,120 180,110" stroke-width="3"/>
+<path d="M-20,60 L-20,-80 L60,50 Z" fill="url(#eg)" stroke="none" opacity=".6"/><path d="M-60,62 L60,62 L40,80 L-40,80 Z" stroke-width="4"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+BOOKS["min-shir-ali-al-jarim"] = { bg: ["#110c07", "#48331d", "#a67a4e"], frame: "ring", art: `
+<path d="M0,130 C-6,60 6,0 0,-70" stroke-width="7"/>
+<path d="M0,-70 C-40,-90 -80,-70 -100,-40 M0,-70 C40,-90 80,-70 100,-40 M0,-70 C-30,-110 -70,-110 -90,-100 M0,-70 C30,-110 70,-110 90,-100" stroke-width="4"/>
+<path d="M-180,150 C-90,125 -30,160 40,140 C110,120 150,150 180,140" stroke-width="3"/><line x1="-180" y1="130" x2="180" y2="130" stroke-width="5"/>
+${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(-110, -100, 16, 20)}` };
+
 const only = process.argv.slice(2);
 for (const [slug, spec] of Object.entries(BOOKS)) {
   if (only.length && !only.includes(slug)) continue;

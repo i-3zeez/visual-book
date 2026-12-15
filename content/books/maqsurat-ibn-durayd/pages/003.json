@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 3,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢١–٣٠)",
+  "form": "verse",
+  "text": "رفه علي طالما أنصبتني\nواستبق بعض ماء غصن ملتحى\n\nلا تحسبن يا دهر أني جازع\nلنكبة تعرقني عرق المدى\n\nمارست من لو هوت الأفلاك من\nجوانب الجو عليه ما شكا\n\nوعد لو كانت له الدنيا بمافيها\nفزالت عنه دنياه سوا\n\nلكنها نفثة مصدور إذا\nجاش لغام من نواحيها عمى\n\nرضيت قسرا وعلى القسر رضى\nمن كان ذا سخط على صرف القضا\n\nإن الجديدين إذا ما استوليا\nعلى جديد أدنياه للبلى\n\nما كنت أدري والزمان مولع\nبشت ملموم وتنكيث قوى\n\nأن القضاء قاذفي في هوة\nلا تستبل نفس من فيها هوى\n\nفإن عثرت بعدها إن وألت\nنفسي من هاتا فقولا لا لعا",
+  "scene": {
+    "title": "رفه علي طالما أنصبتني",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/003.svg",
+    "alt": "رفه علي طالما أنصبتني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hatim-al-tai",
+  "number": 2,
+  "chapter": "هل الدهر إلا اليوم، أو أمس أو غد (٢)",
+  "form": "verse",
+  "text": "ولا أشتري مالا بغدر علمته\nألا كل مال، خالط الغدر، أنكد\n\nإذا كان بعض المال ربا لأهله\nفإني، بحمد الله، مالي معبد\n\nيفك به العاني، ويؤكل طيبا\nويعطى، إذا من البخيل المطرد\n\nإذا ما البجيل الخب أخمد ناره\nأقول لمن يصلى بناري أوقدوا\n\nتوسع قليلا، أو يكن ثم حسبنا\nوموقدها الباري أعف وأحمد\n\nكذاك أمور الناس راض دنية\nوسام إلى فرع العلا، متورد\n\nفمنهم جواد قد تلفت حوله\nومنهم لئيم دائم الطرف، أقود\n\nوداع دعاني دعوة، فأجبته\nوهل يدع الداعين إلا المبلد؟",
+  "scene": {
+    "title": "ولا أشتري مالا بغدر",
+    "description": "نار قِرى على جبل في ليل الصحراء وخيمة مفتوحة.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hatim-al-tai/images/002.svg",
+    "alt": "ولا أشتري مالا بغدر",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "wisdom"
+  ]
+}

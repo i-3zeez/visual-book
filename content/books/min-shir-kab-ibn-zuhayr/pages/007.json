@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 7,
+  "chapter": "ألا بكرت عرسي تلوم وتعذل (١)",
+  "form": "verse",
+  "text": "ألا بكرت عرسي تلوم وتعذل\nوغير الذي قالت أعف وأجمل\n\nولما رأت رأسي تبدل لونه\nبياضا عن اللون الذي كان أول\n\nأرنت من الشيب العجيب الذي رأت\nوهل أنت مني ويب غيرك أمثل\n\nوقد أشهد الكأس الروية لاهيا\nأعل قبيل الصبح منها وأنهل\n\nينازعنيها لين غير فاحش\nمبادر غايات التجار معذل\n\nإذا غلبته الكأس لا متعبس\nحصور ولا من دونها يتبسل\n\nوليس خليلي بالملول ولا الذي\nيلوم على البخل البخيل ويبخل\n\nلنا حاجة في صرحة الحي بعدما\nبدا لهم أن يظعنوا فتحملوا\n\nنشاوى نديم الكأس منا مرنح\nوعيس مناخات عليهن أرحل\n\nوحجل سليم قد كشفنا جلاله\nوآخر في أنضاء مسح مسربل\n\nوصرماء مذكار كأن دويها\nبيعد جنان اليل مما يخيل\n\nحديث أناسي فلما سمعته\nإذا ليس فيه ما أبين فأعقل",
+  "scene": {
+    "title": "ألا بكرت عرسي تلوم",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/007.svg",
+    "alt": "ألا بكرت عرسي تلوم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

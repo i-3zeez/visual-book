@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-rumi",
+  "number": 8,
+  "chapter": "أناديك يا من ليس في سمعه وقر (٤)",
+  "form": "verse",
+  "text": "لقد حزر الحزار منكم لعبدكم\nوفاء وإفضالا فلا يخطىء الحزر\n\nوماأهلوا بذري لذاك وإن زكا\nولكن لكم خيم يريع به البذر\n\nوبايع بعد الفتح قوم سبقتهم\nفلم أنا في نعماك ردفوهم صدر\n\nولم يصف من شيء صفاء طويتي\nفلم شربهم صفو ولم مشربي كدر\n\nوما جاش مد مثل مدحي فيكم\nفلم كسبهم مد ولم مكسبي جزر\n\nومالي لا أنفك أبغي مسندا\nولي مثلكم ظهر وما مثلكم ظهر\n\nعفاء على الدنيا تفاحش عكسها\nفخاب بها مثليوفاز بها عمرو\n\nألا إنها من صورة لقبيحة\nمن اللائي لا يرضى بها وجهك النضر\n\nوما بي إلا أن يراها مميز\nفيتبعها من رأيه نظر شزر",
+  "scene": {
+    "title": "لقد حزر الحزار منكم",
+    "description": "بغداد القديمة على دجلة في مساء شتوي.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-rumi/images/008.svg",
+    "alt": "لقد حزر الحزار منكم",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "anxiety"
+  ]
+}

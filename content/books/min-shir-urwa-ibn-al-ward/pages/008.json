@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 8,
+  "chapter": "أتجعل إقدامي إذا الخيل أحجمت",
+  "form": "verse",
+  "text": "أتجعل إقدامي إذا الخيل أحجمت\nوكري، إذا لم يمنع الدبر مانع\n\nسواء ومن لا يقدم المهر في الوغى\nومن دبره، عند الهزاهز، ضائع\n\nإذا قيل يا ابن الورد أقدم إلى الوغى\nأجبت فلاقاني كمي مقارع\n\nبكفي من المأثور كالملح لونه\nحديث بإخلاص الذكورة قاطع\n\nفأتركه بالقاع، رهنا ببلدة\nتعاوره فيها الضباع الخوامع\n\nمحالف قاع كان عنه بمعزل\nولكن حين المرء لا بد واقع\n\nفلا أنا مما جرت الحرب مشتك\nولا أنا مما أحدث الدهر جازع\n\nولا بصري عند الهياج بطامح\nكأني بعير فارق الشول نازع",
+  "scene": {
+    "title": "أتجعل إقدامي إذا الخيل",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/008.svg",
+    "alt": "أتجعل إقدامي إذا الخيل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

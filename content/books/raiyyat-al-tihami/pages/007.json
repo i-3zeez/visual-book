@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 7,
+  "chapter": "رائيّة التهامي (الأبيات ٦١–٧٠)",
+  "form": "verse",
+  "text": "أحيي ليالي التم وهي تميتني\nويميتهن تبلج الأنوار\n\nحتى رأيت الصبح يرفع كفه\nبالضوء رفرف خيمة من قار\n\nوالصبح قد غمر النجوم كأنه\nسيل طغى فطما على النوار\n\nلو كنت تمنع خاض دونك فتية\nمنا بحار عوامل وشفار\n\nوتلهب الأحشاء شيب مفرقي\nهذا الضياء شواظ تلك النار\n\nشاب القذال وكل غصن صائر\nفينانه الأحوى إلى الإزهار\n\nوالشبه منجذب فلم بيض الدمى\nعن بيض مفرقه ذوات نفار\n\nوتود لو جعلت سواد قلوبها\nوسواد أعينها خضاب عذاري\n\nلا تنفر الظبيات عنه فقد رأت\nكيف اختلاف النبت في الأطوار\n\nشيئان ينقشعان أول وهلة\nشرخ الشباب وخلة الأشرار",
+  "scene": {
+    "title": "أحيي ليالي التم وهي",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/007.svg",
+    "alt": "أحيي ليالي التم وهي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

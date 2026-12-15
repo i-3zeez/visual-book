@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 1,
+  "chapter": "أضوء سنا برق بدا لك لمعه (١)",
+  "form": "verse",
+  "text": "أضوء سنا برق بدا لك لمعه\nبذي الأثل من أجراع بيشة ترقب\n\nنعم إنني صب هناك موكل\nبمن ليس يدنيني ولا يتقرب\n\nومن أشتكي منه الجفاء وحبه\nطرائف كانت زو من يتحبب\n\nعفا الله عن أم الوليد أما ترى\nمساقط حبي كيف بي تتلعب\n\nفتأوي لمن كادت تغيظ حياته\nغداة سمت نحوي سوائر تنعب\n\nومن سقمي من نية الحب كلما\nأتى راكب من نحو أرضك يضرب\n\nمرضت فجاؤوا بالمعالج والرقى\nوقالوا: بصير بالدواء مجرب\n\nأتاني فداواني وطال ختلافه\nإلي فأعياه الرقى والتطبب\n\nولم يغن عني ما يعقد طائلا\nولا ما يمنيني الطبيب المجرب\n\nولا نشرات بات يغسلني بها\nإذا ما بدا لي الكوكب المتصوب\n\nوبانوا وقد زالت بلبناك جسرة\nسبوح وموار الملاطين أصهب\n\nتظن من الظن المكذب أنه\nوراكبه دارا بمكة يطلب",
+  "scene": {
+    "title": "أضوء سنا برق بدا",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/001.svg",
+    "alt": "أضوء سنا برق بدا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

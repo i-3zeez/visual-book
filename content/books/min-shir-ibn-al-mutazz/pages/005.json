@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 5,
+  "chapter": "من يذود الهموم عن مكروب (١)",
+  "form": "verse",
+  "text": "من يذود الهموم عن مكروب\nمستكين لحادثات الخطوب\n\nحولته الدنيا إلى طول حزن\nمن سرور وطيب عيش خصيب\n\nفهو في جفوة المقادير لا يأ\nخذ يوما من دولة بنصيب\n\nخادم للمنى قد استعبدته\nبمطال، وخلف وعد كذوب\n\nوجفاه الإخوان حتى، وحتى\nسم من شئت من حبيب قريب\n\nشغلتهم دنياء تأكل من در\nت عليه بالحرص والترغيب\n\nوأرى ودهم كلمع سراب\nغر قوما عطشى بقاع جدوب\n\nطالما صعروا الخدود وهزوا ال\nأرض في يوم محفل وركوب\n\nثم أمسوا وفد القبور وسكا\nن الثرى تحت جندل منصوب\n\nآه من ذكر آخرين رماهم\nقدر الموت من شباب وشيب\n\nبدع من مكارم الفعل والقو\nل وإخوان محضر ومغيب\n\nلست من بعدهم أرى صورة الإن\nس يقينا إلا خلائق ذيب",
+  "scene": {
+    "title": "من يذود الهموم عن",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/005.svg",
+    "alt": "من يذود الهموم عن",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

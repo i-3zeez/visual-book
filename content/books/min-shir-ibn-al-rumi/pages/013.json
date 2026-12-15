@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-rumi",
+  "number": 13,
+  "chapter": "دع الأجمال مرتجله (١)",
+  "form": "verse",
+  "text": "دع الأجمال مرتجله\nتخب بركبها عجله\n\nوعاط أخاك عاتقة\nبقار الدن مشتمله\n\nتراها حين تبذلها\nكجمر النار مشتعله\n\nإذا ما الدن أسبلها\nلنا من عينه الهمله\n\nحسبت سبائك العقبان\nتجري منه منتزله\n\nيطوف بكأسها رشأ\nكغصن البانة الخضله\n\nوما للغصن نضرته\nولا حركاته الشكله\n\nوما للغصن مقلته\nولا ألحاظه الثمله\n\nوما للغصن غرته\nولا وجناته الخجله\n\nوما للغصن طرته\nولا أصداغهالزجله\n\nقوائمه بما حملت\nه من أردافه وحله\n\nإذا ما قابل الأبصا\nر ظلت فيه منتضله",
+  "scene": {
+    "title": "دع الأجمال مرتجله",
+    "description": "بغداد القديمة على دجلة في مساء شتوي.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-rumi/images/013.svg",
+    "alt": "دع الأجمال مرتجله",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "anxiety"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 13,
+  "chapter": "العيش لا عيش إلا ما اقتصدت فإن",
+  "form": "verse",
+  "text": "العيش لا عيش إلا ما اقتصدت فإن\nتسرف وتبذر لقيت الضر والعطبا\n\nالعلم زين وتشريف لصاحبه\nفاطلب هديت فنون العلم والأدبا\n\nلا خير فيمن له أصل بلا أدب\nحتى يكون على ما زانه حدبا\n\nكم من حسيب أخي عي وطمطمة\nفدم لدى القوم معروق إذا انتسبا\n\nفي بيت مكرمة آباؤه نجب\nكانوا رؤوسا فأمسى بعدهم ذنبا\n\nوخامل مقرف الآباء ذي أدب\nنال المعالي بالآداب والرتبا\n\nأضحى عزيزا عظيم الشأن مشتهرا\nفي خده صعر قد ظل محتجبا\n\nالعلم كنز وذخر لا نفاد له\nنعم القرين إذا ما صاحب صحبا\n\nقد يجمع المرء مالا ثم يسلبه\nعما قليل فيلقى الذل والحربا\n\nوجامع العلم مغبوط به أبدا\nولا يحاذر منه الفوت والسلبا\n\nيا جامع العلم نعم الذخر تجمعه\nلا تعدلن به درا ولا ذهبا",
+  "scene": {
+    "title": "العيش لا عيش إلا",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/013.svg",
+    "alt": "العيش لا عيش إلا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

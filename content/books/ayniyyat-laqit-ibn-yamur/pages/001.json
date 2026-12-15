@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-laqit-ibn-yamur",
+  "number": 1,
+  "chapter": "عينيّة لقيط بن يعمر (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "يا دار عمرة من محتلها الجرعا\nهاجت لي الهم والأحزان والوجعا\n\nفهم سراع إليكم، بين ملتقط\nشوكا وآخر يجني الصاب والسلعا\n\nتامت فادي بذات الجزع خرعبة\nمرت تريد بذات العذبة البيعا\n\nفما أزال على شحط يؤرقني\nطيف تعمد رحلي حيث ما وضعا\n\nوقد أظلكم من شطر ثغركم\nهول له ظلم تغشاكم قطعا\n\nوتلبسون ثياب الأمن ضاحية\nلا تجمعون، وهذا الليث قد جمعا\n\nألا تخافون قوما لا أبا لكم\nأمسوا إليكم كأمثال الدبا سرعا\n\nمالي أراكم نياما في بلهنية\nوقد ترون شهاب الحرب قد سطعا\n\nأنتم فريقان هذا لا يقوم له\nهصر الليوث وهذا هالك صقعا\n\nلو أن جمعهم راموا بهدته\nشم الشماريخ من ثهلان لانصدعا",
+  "scene": {
+    "title": "يا دار عمرة من",
+    "description": "رسالة مختومة تُحمل على ناقة عبر الصحراء ليلاً.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-laqit-ibn-yamur/images/001.svg",
+    "alt": "يا دار عمرة من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "revolt"
+  ]
+}

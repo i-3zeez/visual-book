@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-dhi-al-rumma",
+  "number": 1,
+  "chapter": "ما بال عينك منها الماء ينسكب (١)",
+  "form": "verse",
+  "text": "ما بال عينك منها الماء ينسكب\nكأنه من كلى مفرية سرب\n\nوفراء غرفية أثأى خوارزها\nمشلشل ضيعته بينها الكتب\n\nأستحدث الركب عن أشياعهم خبرا\nأم راجع القلب من أطرابه طرب\n\nمن دمنة نسفت عنها الصبا سفعا\nكما تنشر بعد الطية الكتب\n\nسيلا من الدعص أغشته معارفها\nنكبآء تسحب أعلاه فينسحب\n\nلا بل هو الشوق من دار تخونها\nمرا سحاب ومرا بارح ترب\n\nيبدو لعينيك منها وهي مزمنة\nنؤي ومستوقد بال ومحتطب\n\nإلى لوائح من أطلال أحوية\nكأنها خلل موشية قشب\n\nبجانب الزرق لم تطمس معالمها\nدوارج المور والأمطار والحقب\n\nديار مية إذ مي تساعفنا\nولا يرى مثلها عجم ولا عرب\n\nبراقة الجيد واللبات واضحة\nكأنها ظبية أفضى بها لبب\n\nبين النهار وبين الليل من عقد\nعلى جوانبه الأسباط والهدب",
+  "scene": {
+    "title": "ما بال عينك منها",
+    "description": "رمال الدهناء الحمراء وظباء عند الأفق.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-dhi-al-rumma/images/001.svg",
+    "alt": "ما بال عينك منها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "wonder"
+  ]
+}

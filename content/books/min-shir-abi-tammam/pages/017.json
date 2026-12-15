@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-tammam",
+  "number": 17,
+  "chapter": "كذا فليجل الخطب وليفدح الأمر (٣)",
+  "form": "verse",
+  "text": "كذلك ما ننفك نفقد هالكا\nيشاركنا في فقده البدو والحضر\n\nسقى الغيث غيثا وارت الأرض سخصه\nوإن لم يكن فيه سحاب ولا قطر\n\nوكيف احتمالي للسحاب صنيعة\nبإسقائها قبرا وفي لحده البحر!\n\nمضى طاهر الأثواب لم تبق روضة\nغداة ثوى إلا اشتهت أنها قبر\n\nثوى في الثرى من كان يحيا به الثرى\nويغمر صرف الدهر نائله الغمر\n\nعليك سلام الله وقفا فإنني\nرأيت الكريم الحر ليس له عمر",
+  "scene": {
+    "title": "كذلك ما ننفك نفقد",
+    "description": "قلعة على نهر دجلة وسماء غائمة.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-tammam/images/017.svg",
+    "alt": "كذلك ما ننفك نفقد",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "contemplation"
+  ]
+}

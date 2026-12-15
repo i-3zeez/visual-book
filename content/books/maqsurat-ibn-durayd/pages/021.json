@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 21,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢٠١–٢١٠)",
+  "form": "verse",
+  "text": "إذا الأحاديث اقتضت أنباءهم\nكانت كنشر الروض غاداه السدى\n\nلا يسمع السامع في مجلسهم\nهجرا إذا جالسهم ولا خنا\n\nما أنعم العيشة لو أن الفتى\nيقبل منه موته أسنى الرشا\n\nأو لو تحلى بالشباب عمره\nلم يستلبه الشيب هاتيك الحلى\n\nهيهات مهما يستعر مسترجع\nوفي خطوب الدهر للناس أسى\n\nوفتية سامرهم طيف الكرى\nفسامروا النوم وهم غيد الطلى\n\nوالليل ملق بالموامي بركه\nوالعيس ينبثن أفاحيص القطا\n\nبحيث لا تهدي لسمع نبأة\nإلا نئيم البوم أو صوت الصدى\n\nشايعتهم على السرى حتى إذا\nمالت أداة الرحل بالجبس الدوى\n\nقلت لهم إن الهوينا غبها\nوهن فجدوا تحمدوا غب السرى وموحش",
+  "scene": {
+    "title": "إذا الأحاديث اقتضت أنباءهم",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/021.svg",
+    "alt": "إذا الأحاديث اقتضت أنباءهم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 1,
+  "chapter": "إن عرسي قد آذنتني أخيرا (١)",
+  "form": "verse",
+  "text": "إن عرسي قد آذنتني أخيرا\nلم تعرج ولم تؤامر أميرا\n\nأجهازا جاهزت لا عتب فيه\nأم أرادت خيانة وفجورا\n\nما صلاح الزوجين عاشا جميعا\nبعد أن يصرم الكبير الكبيرا\n\nفاصبري مثل ما صبرت فإني\nلا إخال الكريم إلا صبورا\n\nأي حين وقد دببت ودبت\nولبسنا من بعد دهر دهورا\n\nما أرانا نقول إلا رجيعا\nومعادا من قولنا مكرورا\n\nعذلتني فقلت لا تعذليني\nقد أغادي المعذل المخمورا\n\nذا صباح فلم أواف لديه\nغير عذالة تهر هريرا\n\nعذلته حتى إذا قال إني\n- فذريني - سأعقل التفكيرا\n\nغفلت غفلة فلم تر إلا\nذات نفس منها تكوس عقيرا\n\nفذريني من الملامة حسبي\nربما أنتحي موارد زورا\n\nتتأوى إلى الثنايا كما شك\nت صناع من العسيب حصيرا",
+  "scene": {
+    "title": "إن عرسي قد آذنتني",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/001.svg",
+    "alt": "إن عرسي قد آذنتني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

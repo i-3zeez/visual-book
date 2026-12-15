@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 1,
+  "chapter": "أنكرت سقم مذاب الجسد (١)",
+  "form": "verse",
+  "text": "أنكرت سقم مذاب الجسد\nوهو من جنس عيون الخرد\n\nوبكت فالدمع في وجنتها\nكجمان الطل في الورد الندي\n\nما الذي يبكي بحزن ظبية\nفتكت مقلتها بالأسد\n\nوالظباء الحور، إما قتلت\nلحظات العين منها، لا تدي\n\nغادة إن نيط منها موعد\nبغد فر إلى بعد غد\n\nهكذا عندي يجري مطلها\nبخلاف عندها مطرد\n\nوهي من عجب ومن تيه لها\nكبد ترحم منها كبدي\n\nذات عين بالهوى نابعة\nضل في الحب بها من يهتدي\n\nوهي نجلاء حكاها سعة\nربيت في حجره كالولد\n\nلا يذوق الميل فيها إثمدا\nما لأحداق المها والإثمد\n\nقذفت حبة قلبي في يالهوى\nهل رأيت الجمر في المفتأد\n\nسحرها وحي بنجوى ناظر\nذو نفاث للنهى في عقد",
+  "scene": {
+    "title": "أنكرت سقم مذاب الجسد",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/001.svg",
+    "alt": "أنكرت سقم مذاب الجسد",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

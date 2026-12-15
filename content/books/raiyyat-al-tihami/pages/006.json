@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 6,
+  "chapter": "رائيّة التهامي (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "ولقد جريت كما جريت لغاية\nفبلغتها وأبوك في المضمار\n\nفإذا نطقت فأنت أول منطقي\nوإذا سكت فأنت في إضماري\n\nأخفي من البرحاء نارا مثل ما\nيخفي من النار الزناد الواري\n\nوأخفض الزفرات وهي صواعد\nوأكفكف العبرات وهي جوار\n\nوشهاب زند الحزن إن طاوعته\nوار وإن عاصيته متوار\n\nوأكف نيران الأسى ولربما\nغلب التصبر فارتمت بشرار\n\nثوب الرياء يشف عما تحته\nفإذا التحفت به فإنك عار\n\nقصرت جفوني أم تباعد بينها\nأم صورت عيني بلا أشفار\n\nجفت الكرى حتى كأن غرارها\nعند اغتماض العين حد غرار\n\nولو استزارت رقدة لرمى بها\nما بين أجفاني إلى التيار",
+  "scene": {
+    "title": "ولقد جريت كما جريت",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/006.svg",
+    "alt": "ولقد جريت كما جريت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 10,
+  "chapter": "ألا حي المنازل والخياما (٣)",
+  "form": "verse",
+  "text": "ترى القصب المسور والمبري\nخدالا تم منها فاستقاما\n\nفلولا أنها تمشي الهوينا\nكمشي مواعس وعثا هياما\n\nإذا لتقصم الحجلان عنها\nوظنا في مكانهما رثاما\n\nولو خرجت أمامة يوم عيد\nلمد الناس أيديهم قياما\n\nترى السود الهباج يلذن منها\nوان ألبسن كتانا وخاما\n\nكلا يوم آيتها فاني\nكأن المزن تمطرني رهاما\n\nفإنك، يا أمام، ورب موسى\nأحب إلي من صلى وصاما\n\nمتى ما تنجل الغمرات يعلم\nهريم وابن أحوز ما ألاما\n\nهما ذادا لخندف عن حماها\nونار الحرب تضطرم اضطراما\n\nإذا غدرت ربيعة، واستقادوا\nلطاغية دعا بشرا طغاما\n\nفمناهم متى لم تغن شيئا\nغلام الأزد واتبعوا الغلاما\n\nفولوه الظهور، وأسلموه\nبملحمة إذا ما النكس خاما",
+  "scene": {
+    "title": "ترى القصب المسور والمبري",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/010.svg",
+    "alt": "ترى القصب المسور والمبري",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

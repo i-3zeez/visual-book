@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 18,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٧١–١٨٠)",
+  "form": "verse",
+  "text": "من لم يقف عند انتهاء قدره\nتقاصرت عنه فسيحات الخطا\n\nمن ضيع الحزم جنى لنفسه\nندامة ألذع من سفع الذكا\n\nمن ناط بالعجب عرى أخلاقه\nنيطت عرى المقت إلى تلك العرى\n\nمن طال فوق منتهى بسطته\nأعجزه نيل الدنى بله القصا\n\nمن رام ما يعجز عنه طوقه\nم العبء يوما آض مجزول المطا\n\nوالناس ألف منهم كواحد\nوواحد كالألف إن أمر عنا\n\nوللفتى من ماله ما قدمت\nيداه قبل موته لا ما اقتنى\n\nوإنما المرء حديث بعده\nفكن حديثا حسنا لمن وعى\n\nإني حلبت الدهر شطريه فقد\nأمر لي حينا وأحيانا حلا\n\nوفر عن تجربة نابي فقل\nفي بازل راض الخطوب وامتطى",
+  "scene": {
+    "title": "من لم يقف عند",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/018.svg",
+    "alt": "من لم يقف عند",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

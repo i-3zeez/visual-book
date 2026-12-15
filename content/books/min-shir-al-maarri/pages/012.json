@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 12,
+  "chapter": "غير مجد في ملتي واعتقادي (٣)",
+  "form": "verse",
+  "text": "وخطيبا لو قام بين وحوش\nعلم الضاريات بر النقاد\n\nراويا للحديث، لم يحوج المع\nمن صدقه إلى الإسناد\n\nأنفق العمر ناسكا يطلب العلم\nم بكشف عن أصله، وانتقاد\n\nمستقى الكف من قليب زجاج\nبغروب اليراع، ماء مداد\n\nذا بنان، لا تلمس الذهب الأح\nزهدا في العسجد المستفاد\n\nواغسلاه بالدمع، إن كان طهرا\nوادفناه بين الحشى والفؤاد\n\nواحبواه الاكفان مع ورق المصحف\nكبرا عن أنفس الأبراد\n\nواتلوا النعش بالقراءة والتس\nبيح، لا بالنحيب والتعداد\n\nأسف غير نافع، واجتهاد\nلا يودي إلى غناء اجتهاد .\n\nطالما أخرج الحزين جوى الحز\nن إلى غير لائق بالسداد\n\nمثل ما فاتت الصلاة سليما\nن فانحنى على رقاب الجياد\n\nوهو من سحرت له الإنس والجن\nن، بما صح من شهادة صاد",
+  "scene": {
+    "title": "وخطيبا لو قام بين",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/012.svg",
+    "alt": "وخطيبا لو قام بين",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

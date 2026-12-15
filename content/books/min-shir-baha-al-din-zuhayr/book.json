@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-baha-al-din-zuhayr",
+  "title": "من شعر بهاء الدين زهير",
+  "subtitle": "شاعر الأيّوبيّين",
+  "author": "بهاء الدين زهير",
+  "authorDates": "581–656هـ / 1186–1258م",
+  "language": "ar",
+  "era": "العصر الأيّوبي، مصر",
+  "year": 1240,
+  "category": "شعر",
+  "description": "مختارات من ديوان بهاء الدين زهير المهلّبي، كاتب الملك الصالح أيّوب، فيها رائيّته في نصر دمياط على الصليبيّين، ومدائح وغزل رقيق سهل.",
+  "longDescription": [
+    "ولد بمكّة ونشأ بقوص، واتّصل بالملك الصالح نجم الدين أيّوب فكان كاتب إنشائه. وشعره سهل قريب من لغة الناس.",
+    "اشتهر بالرقّة والسهولة، حتى غُنّي كثير من شعره."
+  ],
+  "cover": {
+    "src": "/books/min-shir-baha-al-din-zuhayr/cover.svg",
+    "alt": "غلاف من شعر بهاء الدين زهير",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3a5a",
+  "tags": [
+    "شعر أيّوبي",
+    "مدح",
+    "غزل"
+  ],
+  "moods": [
+    "love",
+    "pride",
+    "joy"
+  ],
+  "source": {
+    "name": "«ديوان بهاء الدين زهير» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0675AH/blob/master/data/0656BahaDinZuhayr/0656BahaDinZuhayr.Diwan/0656BahaDinZuhayr.Diwan.ShamAY0037942-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1186–1258م.",
+    "fidelityNote": "مختارات: 3 قصائد (159 بيتاً) من «ديوان بهاء الدين زهير» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات للنيل والقاهرة القديمة: نخيل وأشرعة ومآذن عند الغروب. بلا أشخاص بارزين.",
+    "promptPrefix": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1258,
+    "authorDeathNote": "توفي بالقاهرة",
+    "firstPublicationYear": 1240,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان بهاء الدين زهير» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0675AH/blob/master/data/0656BahaDinZuhayr/0656BahaDinZuhayr.Diwan/0656BahaDinZuhayr.Diwan.ShamAY0037942-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

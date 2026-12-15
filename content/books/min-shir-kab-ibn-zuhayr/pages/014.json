@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 14,
+  "chapter": "وهاجرة لا تستريد ظباؤها (٤)",
+  "form": "verse",
+  "text": "وأصبح يبغي نصله ونضيه\nفريقين شتى وهو أسفان واجم\n\nوصاح بها جأب كأن نسوره\nنوى عضه من تمر قران عاجم\n\nوقفى فأضحى يالستار كأنه\nخليع رجال فوق علياء صائم\n\nقليل التأني مستتب كأنه\nلها واسق ينجو بها الليل غانم\n\nفورك قدرا بالشمال وضلفعا\nوحاذته أعلام لها ومخارم\n\nوأم بها ماء الرسيس فصوبت\nللينة وانقض النجوم العوائم\n\nفلم أر موسوقا أقل وتيرة\nولا واسقا ما لم تخنه القوائم",
+  "scene": {
+    "title": "وأصبح يبغي نصله ونضيه",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/014.svg",
+    "alt": "وأصبح يبغي نصله ونضيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

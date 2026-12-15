@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-abi-firas",
+  "title": "من شعر أبي فراس الحمداني",
+  "subtitle": "سوى الروميّات",
+  "author": "أبو فراس الحمداني",
+  "authorDates": "320–357هـ / 932–968م",
+  "language": "ar",
+  "era": "العصر العبّاسي، حلب ومنبج",
+  "year": 960,
+  "category": "شعر",
+  "description": "مختارات من ديوان أبي فراس الحمداني غير «الروميّات» المنشورة في الموقع، فيها فخره بغزوات ابن عمّه سيف الدولة «أبت عبراته إلّا انسكابا»، ونونيّته في الجهاد مع الروم.",
+  "longDescription": [
+    "أبو فراس الحارث بن سعيد ابن عمّ سيف الدولة، فارس شاعر ولي منبج، وأسره الروم سنوات.",
+    "شعره فروسيّة صادقة لأنّ صاحبه عاشها، وفيه فخر بالقوم والسيف."
+  ],
+  "cover": {
+    "src": "/books/min-shir-abi-firas/cover.svg",
+    "alt": "غلاف من شعر أبي فراس الحمداني",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2a3a",
+  "tags": [
+    "شعر عبّاسي",
+    "فخر",
+    "فروسيّة"
+  ],
+  "moods": [
+    "pride",
+    "loyalty",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«ديوان أبو فراس الحمداني» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0375AH/blob/master/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 932–968م.",
+    "fidelityNote": "مختارات: 3 قصائد (150 بيتاً) من «ديوان أبو فراس الحمداني» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا «الشافية» لأنها في الطعن المذهبي."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 12,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012"
+  ],
+  "artDirection": {
+    "style": "لوحات لمدن إسلامية قديمة: قباب ومآذن وأسواق ونهر وقلاع، بلا أشخاص بارزين.",
+    "promptPrefix": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 968,
+    "authorDeathNote": "قُتل قرب حمص",
+    "firstPublicationYear": 960,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أبو فراس الحمداني» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0375AH/blob/master/data/0357AbuFirasHamdani/0357AbuFirasHamdani.Diwan/0357AbuFirasHamdani.Diwan.ShamAY0037823-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 4,
+  "chapter": "ألم تلمم على الدمن الخوالي (٢)",
+  "form": "verse",
+  "text": "عذافرة تقمص بالردافى\nتخونها نزولي وارتحالي\n\nكعقر الهاجري إذا ابتناه\nبأشباه حذين على مثال\n\nكأخنس ناشط جادت عليه\nببرقة واحف إحدى الليالي\n\nأضل صواره وتضيفته\nنطوف أمرها بيد الشمال\n\nفبات كأنه قاضي نذور\nيلوذ بغرقد خضل وضال\n\nإذا وكف الغصون على قراه\nأدار الروق حالا بعد حال\n\nجنوح الهالكي على يديه\nمكبا يجتلي نقب النصال\n\nفباكره مع الإشراق غضف\nضواريها تخب مع الرجال\n\nفجال، ولم يجل جبنا، ولكن\nتعرض ذي الحفيظة للقتال\n\nفغادر ملحما وعدلن عنه\nوقد خضب الفرائص من طحال\n\nيشك صفاحها بالروق شزرا\nكما خرج السراد من النقال\n\nوولى تحسر الغمرات عنه\nكما مر المراهن ذو الجلال",
+  "scene": {
+    "title": "عذافرة تقمص بالردافى",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/004.svg",
+    "alt": "عذافرة تقمص بالردافى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

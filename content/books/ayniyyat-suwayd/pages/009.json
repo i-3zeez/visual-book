@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 9,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٨١–٩٠)",
+  "form": "verse",
+  "text": "كم مر لي حقدا قلبه\nفإذا قابله شخصي ركع\n\nفسعى مسعاتهم في قومه\nثم لم يظفر ولا عجزا ودع\n\nزرع الداء ولم يدرك به\nترة فاتت ولا وهيا رقع\n\nمقعيا يردي صفاة لم ترم\nفي ذرى أعيط وعر المطلع\n\nمعقل يأمن من كان به\nغلبت من قبله أن تقتلع\n\nغلبت عادا ومن بعدهم\nفأبت بعد فليست تتضع\n\nلا يراها الناس إلا فوقهم\nفهي تأتي كيف شاءت وتدع\n\nوهو يرميها ولن يبلغها\nرعة الجاهل يرضى ما صنع\n\nكمهت عيناه حتى ابيضتا\nفهو يلحى نفسه لما نزع\n\nإذ رأى أن لم يضرها جهده\nورأى خلقاء ما فيها طمع",
+  "scene": {
+    "title": "كم مر لي حقدا",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/009.svg",
+    "alt": "كم مر لي حقدا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

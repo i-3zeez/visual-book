@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 17,
+  "chapter": "مقصورة ابن دريد (الأبيات ١٦١–١٧٠)",
+  "form": "verse",
+  "text": "والناس كلا إن فحصت عنهم\nجميع أقطار البلاد والقرى\n\nعبيد ذي المال وإن لم يطمعوا\nمن غمره في جرعة تشفي الصدى\n\nوهم لمن أملق أعداء وإن\nشاركهم فيها أفاد وحوى\n\nعاجمت أيامي وما الغر كمن\nتأزر الدهر عليه وارتدى\n\nلا ينفع اللب بلا جد ولا\nيحطك الجهل إذا الجد علا\n\nمن لم تفده عبرا أيامه\nكان العمى أولى به من الهدى\n\nمن لم يعظه الدهر لم ينفعه ما\nراح به الواعظ يوما أو غدا\n\nمن قاس ما لم يره بما يرى\nأراه ما يدنو إليه ما نأى من ملك\n\nمن عارض الأطماع باليأس دنت\nإليه عين العز من حيث رنا\n\nمن عطف النفس على مكروهها\nكان الغنى قرينه حيث انتوى",
+  "scene": {
+    "title": "والناس كلا إن فحصت",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/017.svg",
+    "alt": "والناس كلا إن فحصت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

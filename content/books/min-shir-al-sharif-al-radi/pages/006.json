@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-sharif-al-radi",
+  "number": 6,
+  "chapter": "شقيت منك بالعلاء الاعادي (١)",
+  "form": "verse",
+  "text": "شقيت منك بالعلاء الأعادي\nوالمعالي ضرائر الحساد\n\nواستقاد الزمان بعد التداني\nمن رجال تفاءلوا بالبعاد\n\nورعيت الإياب غضا جديدا\nوتبدلت مطمحا بالقياد\n\nوإذا ما الشجاع شمر برديه\nه، فلله أي يوم جلاد\n\nأمرعت أرضنا بكل مكان\nواستجابت لنا بروق الغوادي\n\nوحبانا بوبله كل أفق\nواتانا بسيله كل واد\n\nاترى آن للمنى ان تقاضى\nحاجة طال مطلها في الفؤاد\n\nبين هم تحت المناسم مطرو\nح وعزم على ظهور الجياد\n\nومهار يكدها كل يوم\nطرد، أو قوارح في الطراد\n\nمن قلوب لها التقلب في العز\nم وايد طليقة بالايادي\n\nما يبالي الهمام اين ترقى\nوخباء العلى امين العباد\n\nيا حياة يشجى بها كل حي\nوالتوالي شجية بالهوادي",
+  "scene": {
+    "title": "شقيت منك بالعلاء الاعادي",
+    "description": "بغداد ليلاً ونهر دجلة تحت القمر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-sharif-al-radi/images/006.svg",
+    "alt": "شقيت منك بالعلاء الاعادي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "nostalgia",
+    "sorrow"
+  ]
+}

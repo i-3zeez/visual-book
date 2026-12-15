@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-alqama-al-fahl",
+  "number": 1,
+  "chapter": "هل ما علمت وما استودعت مكتوم (١)",
+  "form": "verse",
+  "text": "هل ما علمت وما استودعت مكتوم\nأم حبلها إذ نأتك اليوم مصروم\n\nأم هل كبير بكى لم يقض عبرته\nإثر الأحبة يوم البين مشكوم\n\nلم أدر بالبين حتى أزمعوا ظعنا\nكل الجمال، قبيل الصبح مزموم\n\nرد الإماء جمال الحي فاحتملوا\nفكلها بالتزيديات معكوم\n\nعقلا ورقما تظل الطير تتبعه\nكأنه من دم الأجواف مدموم\n\nيحملن أترجة نضج العبير بها\nكأن تطيابها في الأنف مشموم\n\nكأن فارة مسك في مفارقها\nللباسط المتعاطي وهو مزكوم\n\nفالعين مني كأن غرب تحط به\nدهماء حاركها بالقتب مخزوم\n\nقد عريت حقبة حتى استطف لها\nكتر كحافة كير القين ملموم\n\nكأن غسلة خطمي بمشفرها\nفي الخد منها وفي اللحيين تلغيم\n\nقد أدبر العر عنها وهي شاملها\nمن ناصع القطران الصرف تدسيم\n\nتسقي مذانب قد زالت عصيفتها\nحدورها من أتي الماء مطموم",
+  "scene": {
+    "title": "هل ما علمت وما",
+    "description": "ظليم وأفراخه بين الرمال عند الفجر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-alqama-al-fahl/images/001.svg",
+    "alt": "هل ما علمت وما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "wonder"
+  ]
+}

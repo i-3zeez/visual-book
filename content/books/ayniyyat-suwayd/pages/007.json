@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 7,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٦١–٧٠)",
+  "form": "verse",
+  "text": "كتب الرحمن والحمد له\nسعة الأخلاق فينا والضلع\n\nوإباء للدنيات إذا\nأعطي المكثور ضيما فكنع\n\nوبناء للمعالي إنما\nيرفع الله ومن شاء وضع\n\nنعم لله فينا ربها\nوصنيع الله والله صنع\n\nكيف باستقرار حر شاحط\nببلاد ليس فيها متسع\n\nلا يريد الدهر عنها حولا\nجرع الموت وللموت جرع\n\nرب من أنضجت غيظا قلبه\nقد تمنى لي موتا لم يطع\n\nويراني كالشجا في حلقه\nعسرا مخرجه ما ينتزع\n\nمزبد يخطر ما لم يرني\nفإذا أسمعته صوتي انقمع\n\nقد كفاني الله ما في نفسه\nومتى ما يكف شيئا لا يضع",
+  "scene": {
+    "title": "كتب الرحمن والحمد له",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/007.svg",
+    "alt": "كتب الرحمن والحمد له",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

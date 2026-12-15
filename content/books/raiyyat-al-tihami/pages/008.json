@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 8,
+  "chapter": "رائيّة التهامي (الأبيات ٧١–٨٠)",
+  "form": "verse",
+  "text": "لا حبذا الشيب الوفي وحبذا\nظل الشباب الخائن الغدار\n\nوطري من الدنيا الشباب وروقه\nفإذا انقضى فقد انقضت أوطاري\n\nقصرت مسافته وما حسناته\nعندي ولا آلاؤه بقصار\n\nنزداد هما كلما ازددنا غنى\nوالفقر كل الفقر في الإكثار\n\nما زاد فوق الزاد خلف ضائعا\nفي حادث أو وارث أو عار\n\nإني لأرحم حاسدي لحر ما\nضمت صدورهم من الأوغار\n\nنظروا صنيع الله بي فعيونهم\nفي جنة وقلوبهم في نار\n\nلا ذنب لي كم رمت كتم فضائلي\nفكأنما برقعت وجه نهار\n\nوسترتها بتواضعي فتطلعت\nأعناقها تعلو على الأستار\n\nومن الرجال معالم ومجاهل\nومن النجوم غوامض ودراري",
+  "scene": {
+    "title": "لا حبذا الشيب الوفي",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/008.svg",
+    "alt": "لا حبذا الشيب الوفي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

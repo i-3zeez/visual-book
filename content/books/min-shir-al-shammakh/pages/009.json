@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 9,
+  "chapter": "أتعرف رسما دارسا قد تغيرا (٤)",
+  "form": "verse",
+  "text": "تحن على شط الفرات وقد بدا\nسهيل لها من دونه سرو حميرا\n\nففاءت إلى قوم تريح رعاؤهم\nعليها ابن عرس والإوز المكفرا\n\nإذا ناهبت ورد البراذين حظها\nمن القت لم ينظرنها أن تحدرا\n\nكأن على أنيابها حين تنتحي\nصياح الدجاج غدوة حين بشرا\n\nإذا ارتدفاها بعد طول هبابها\nأبسابها من خشية ثم قرقرا\n\nوقد لبست عند الإلهة ساطعا\nمن الفجر لما صاح بالليل بقرا\n\nفلما تدلت من أجارد أرقلت\nوجاءت بماء كالعنية أصفرا\n\nفكل بعير أحسن الناس نعته\nوآخر لم ينعت، فداء لضمزرا",
+  "scene": {
+    "title": "تحن على شط الفرات",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/009.svg",
+    "alt": "تحن على شط الفرات",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 4,
+  "chapter": "هو الفتح منظوما على إثره الفتح (١)",
+  "form": "verse",
+  "text": "هو الفتح منظوما على إثره الفتح\nوما فيهما عهد ولا فيهما صلح\n\nسوى أن صفحا كان من بعد قدرة\nوأحسن مقرون إلى قدرة صفح\n\nسل السيف والرمح الرديني عنهما\nفتسمع ما ينبي به السيف والرمح\n\nلقد شفعت يوم العروبة عندها\nبعيد لنا فيه السلامة والنجح\n\nذبائح راحت يوم عيد لحومها\nوما ازدان عيد لا يكون به ذبح\n\nقريناهم سجلا من الحرب مرة\nعشرا ركيكا ليس في طعمه ملح\n\nومقربة يشقر في النقع كمتها\nوتخضر حينا كلما بلها الرشح\n\nتراهن في نضح الدماء كأنما\nكساها عقيقا أحمرا ذلك النضح\n\nتطير بلا ريش إلى كل صيحة\nوتسبح في البر الذي مابه سبح\n\nعليها من الأبطال كل ممارس\nيرى أن جد الحرب من بأسه مزح\n\nيعدونه الأعداء كربا عليهم\nعلى أنه طلق لنا وجهه سمح\n\nوكان ابن حفصون يعد جياده\nسراحين قبل اليوم فهي لنا سرح",
+  "scene": {
+    "title": "هو الفتح منظوما على",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/004.svg",
+    "alt": "هو الفتح منظوما على",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

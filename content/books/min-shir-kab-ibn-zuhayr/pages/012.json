@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 12,
+  "chapter": "وهاجرة لا تستريد ظباؤها (٢)",
+  "form": "verse",
+  "text": "وغائرة في الحنو دار حجاجها\nلها بصر ترمي به الغيب ساهم\n\nورأسا كدن التجر جأبا كأنما\nرمى حاجبيه بالجلاميد راجم\n\nوفوه كشرخ الكور خان بأسره\nمساميره فحنوه متفاقم\n\nكلا منخريه سائفا ومعشرا\nبما انصب من ماء الخياشيم راذم\n\nفهن قيام ينتظرن قضاءه\nوهن هواد للركي نواظم\n\nوفي جانب الماء الذي كان يبتغي\nبه الري دباب إلى الصيد عالم\n\nومن خلفه ذو قترة متسمع\nطويل الطوى خف بها متعالم\n\nرفيق بتنضيد الصفا ما تفوته\nبمرتصد وحشية وهو نائم\n\nفلما ارتدى جلا من الليل هاجها\nإلأى الحائر المسجون فيه العلاجم\n\nفلما دنا للماء ساف حياضه\nوخاف الجبان حتفه وهو قائم\n\nفوافينه حتى إذا ما تصوبت\nأكارعه أهوى له وهو سادم\n\nطليح من التسعاء حتى كأنه\nحديث بحمى أسأرتها سلالم",
+  "scene": {
+    "title": "وغائرة في الحنو دار",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/012.svg",
+    "alt": "وغائرة في الحنو دار",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

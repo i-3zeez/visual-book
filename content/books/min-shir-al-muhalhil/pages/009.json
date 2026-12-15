@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 9,
+  "chapter": "جارت بنو بكر ولم يعدلوا (٣)",
+  "form": "verse",
+  "text": "لا يرقأ الدهر لها عاتك\nإلا على أنفاس نجلا تفوق\n\nستحمل الراكب منها على\nسيساء حدبير من الشرنوق\n\nأي امريء ضرجتم ثوبه\nبعاتك من دمه كالخلوق\n\nسيد سادات إذا ضمهم\nمعظم أمر يوم بؤس وضيق\n\nلم يك كالسيد في قومه\nبل ملك دين له بالحقوق\n\nتنفرج الظلماء عن وجهه\nكالليل ولى عن صديح أنيق\n\nإن نحن لم نثأر به فاشحذوا\nشفاركم منا لحز الحلوق\n\nذبحا كذبح الشاة لا تتقي\nذابحها إلا بشخب العروق\n\nأصبح ما بين بني وائل\nمنقطع الحبل بعيد الصديق\n\nغدا نساقي فاعلموا بيننا\nأرماحنا من عاتك كالرحيق\n\nمن كل مغوار الضحى بهمة\nشمردل من فوق طرف عتيق\n\nسعاليا تحمل من تغلب\nأشباه جن كليوث الطريق\n\nليس أخوكم تاركا وتره\nدون تقضي وتره بالمفيق",
+  "scene": {
+    "title": "لا يرقأ الدهر لها",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/009.svg",
+    "alt": "لا يرقأ الدهر لها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

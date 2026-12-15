@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ibn-musharraf",
+  "title": "من شعر ابن مشرّف",
+  "subtitle": "شاعر الأحساء ونجد",
+  "author": "أحمد بن علي بن مشرّف",
+  "authorDates": "ت 1285هـ / 1868م",
+  "language": "ar",
+  "era": "الأحساء ونجد، القرن الثالث عشر الهجري",
+  "year": 1850,
+  "category": "شعر",
+  "description": "مختارات من ديوان الشيخ أحمد بن علي بن مشرّف الأحسائي، شاعر الدعوة في نجد والأحساء، في النصح والمديح النبوي ورثاء العلماء ومدح الإمام فيصل بن تركي.",
+  "longDescription": [
+    "ابن مشرّف فقيه وشاعر من الأحساء، من آل مشرّف من الوهبة من تميم، عاصر الدولة السعودية الثانية، ونظم في الفقه والعقيدة والتاريخ.",
+    "شعره صورة للحياة العلمية والسياسية في نجد والأحساء في القرن الثالث عشر الهجري."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ibn-musharraf/cover.svg",
+    "alt": "غلاف من شعر ابن مشرّف",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a4a2a",
+  "tags": [
+    "شعر نجدي",
+    "نصح",
+    "مدح"
+  ],
+  "moods": [
+    "wisdom",
+    "pride",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان أحمد بن علي بن مشرّف» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1300AH/blob/master/data/1285IbnMushrifShacir/1285IbnMushrifShacir.Diwan/1285IbnMushrifShacir.Diwan.ShamAY0037876-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1868م.",
+    "fidelityNote": "مختارات: 3 قصائد (178 بيتاً) من «ديوان أحمد بن علي بن مشرّف» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1868,
+    "authorDeathNote": "توفي في الأحساء",
+    "firstPublicationYear": 1850,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أحمد بن علي بن مشرّف» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1300AH/blob/master/data/1285IbnMushrifShacir/1285IbnMushrifShacir.Diwan/1285IbnMushrifShacir.Diwan.ShamAY0037876-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

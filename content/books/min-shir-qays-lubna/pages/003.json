@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 3,
+  "chapter": "أيا كبدا طارت صدوعا نوافذا",
+  "form": "verse",
+  "text": "أيا كبدا طارت صدوعا نوافذا\nويا حسرتا، ماذا يغلغل في القلب؟\n\nفأقسم ما عمش العيون شوارف\nروائم بو حائمات على سقب\n\nتشممنه لو يستطعن ارتشفنه\nإذا سفنه يزددن نكبا على نكب\n\nرئمن فما تنحاش منهن شارف\nوحالفن حبسا في المحول وفي الجدب\n\nبأوجد مني يوم ولت حمولها\nوقد طلعت أولى الركاب من النقب\n\nوكل ملمات الزمان وجدتها\nسوى فرقة الأحباب هينة الخطب\n\nإذا فتلتت منك النوى ذا مودة\nحبيبا بتصداع من البين ذي شعب\n\nأذاقتك مر العيش أو مت حسرة\nكما مات مسقي الضياح على ألب\n\nوقلت لقلبي حين لج بي الهوى\nوكلفني ما لا يطيق من الحب:\n\nألا أيها القلب الذي قاده الهوى\nأفق لا أقر الله عينك من قلب",
+  "scene": {
+    "title": "أيا كبدا طارت صدوعا",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/003.svg",
+    "alt": "أيا كبدا طارت صدوعا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

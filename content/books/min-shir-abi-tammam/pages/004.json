@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-tammam",
+  "number": 4,
+  "chapter": "على مثلها من أربع وملاعب (٤)",
+  "form": "verse",
+  "text": "فذكرك في قلب الخليفة بعدها\nخليفتك المقفى بأعلى المراتب\n\nفإن تنس يذكر أو يقل فيك حاسد\nيفل قوله أو تنأ دار تصاقب\n\nفأنت لديه حاضر غير حاضر\nجميعا وعنه غائب غير غائب\n\nإليك أرحنا عازب الشعر بعدما\nتمهل في روض المعاني العجائب\n\nغرائب لاقت في فنائك أنسها\nمن المجد فهي الآن غير غرائب\n\nولو كان يفنى الشعر أفناه ما قرت\nحياضك منه في العصور الذواهب\n\nولكنه صوب العقول إذا انجلت\nسحائب منه أعقبت بسحائب\n\nأقول لأصحابي هو القاسم الذي\nبه شرح الجود التباس المذاهب\n\nوإني لأرجو أن ترد ركائبي\nمواهبه بحرا ترجى مواهبي",
+  "scene": {
+    "title": "فذكرك في قلب الخليفة",
+    "description": "قلعة على نهر دجلة وسماء غائمة.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-tammam/images/004.svg",
+    "alt": "فذكرك في قلب الخليفة",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "contemplation"
+  ]
+}

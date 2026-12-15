@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 2,
+  "chapter": "أضوء سنا برق بدا لك لمعه (٢)",
+  "form": "verse",
+  "text": "فلا والذي مسحت أركان بيته\nأطوف به فيمن يطوف ويحصب\n\nنسيتك ما أرسى ثبير مكانه\nوما دام جارا للحجون المحصب\n\nوما سجعت ورقاء تهتف بالضحى\nتصعد في أفنانها وتصوب\n\nوما أمطرت يوما بنجد سحابة\nوما اخضر بالأجراع طلح وتنضب\n\nألا إن في اليأس المفرق راحة\nسيسليك عمن نفعه عنك يعزب\n\nفكل الذي قالوا بلوت فلم أجد\nلذي الشجو أشفى من هوى حين يقرب\n\nعليها سلام الله ما هبت الصبا\nوما لاح وهنا في دجى الليل كوكب\n\nفلست بمبتاع وصالا بوصلها\nولست بمفش سرها حين أغضب",
+  "scene": {
+    "title": "فلا والذي مسحت أركان",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/002.svg",
+    "alt": "فلا والذي مسحت أركان",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

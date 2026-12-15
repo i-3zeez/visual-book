@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 1,
+  "chapter": "إذا المرء لم يبعث سواما ولم يرح",
+  "form": "verse",
+  "text": "إذا المرء لم يبعث سواما ولم يرح\nعليه ولم تعطف عليه أقاربه\n\nفللموت خير للفتى من حياته\nفقيرا، ومن مولى تدب عقاربه\n\nوسائلة: أين الرحيل؟ وسائل\nومت يسأل الصعلوك أين مذاهبه\n\nمذاهبه أن الفجاج عريضة\nإذا ضن عنه، بالفعال، أقاربه\n\nفلا أترك الإخوان ما عشت للردى\nكما أنه لا يترك الماء شاربه\n\nولا يستضام، الدهر، جاري، ولا أرى\nكمن بات تسري للصديق عقاربه\n\nوإن جارتي ألوت رياح ببيتها\nتغافلت حتى يستر البيت جانبه",
+  "scene": {
+    "title": "إذا المرء لم يبعث",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/001.svg",
+    "alt": "إذا المرء لم يبعث",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-aws-ibn-hajar",
+  "number": 1,
+  "chapter": "أيتها النفس أجملي جزعا",
+  "form": "verse",
+  "text": "أيتها النفس أجملي جزعا\nإن الذي تحذرين قد وقعا\n\nإن الذي جمع السماحة والن\nجدة والحزم والقوى جمعا\n\nالألمعي الذي يظن لك الظ\nن كأن قد رأى وقد سمعا\n\nوالمخلف المتلف المرزأ لم\nيمتع بضعف ولم يمت طبعا\n\nوالحافظ الناس في تحوط إذا\nلم يرسلوا تحت عائذ ربعا\n\nوازدحمت حلقتا البطان بأق\nوام وطارت نفوسهم جزعا\n\nوعزت الشمأل الرياح وقد\nأمسى كميع الفتاة ملتفعا\n\nوشبه الهيدب العبام من ال\nأقوام سقبا ملبسا فرعا\n\nوكانت الكاعب الممنعة ال\nحسناء في زاد أهلها سبعا\n\nأودى وهل تنفع الإشاحة من\nشيء لمن قد يحاول البدعا\n\nليبكك الشرب والمدامة وال\nفتيان طرا وطامع طمعا\n\nوذات هدم عار نواشرها\nتصمت بالماء تولبا جدعا\n\nوالحي إذ حاذروا الصباح وقد\nخافوا مغيرا وسائرا تلعا",
+  "scene": {
+    "title": "أيتها النفس أجملي جزعا",
+    "description": "قوس وسهام معلّقة في خيمة والصحراء خلفها.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-aws-ibn-hajar/images/001.svg",
+    "alt": "أيتها النفس أجملي جزعا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "pride"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 1,
+  "chapter": "ولما كنت جارهم حبوني (١)",
+  "form": "verse",
+  "text": "ولما كنت جارهم حبوني\nوفيكم كان - لو شئتم - حباء\n\nولما أن مدحت القوم قلتم\nهجوت ولا يحل لك الهجاء\n\nألم أك مسلما فيكون بيني\nوبينكم المودة والإخاء\n\nفلم أشتم لكم حسبا ولكن\nحدوت بحيث يستمع الحداء\n\nولا وأبيك ما ظلمت قريع\nولا برموا بذاك ولا أساءوا\n\nفيبني مجدهم ويقيم فيها\nويمشي إن أريد له المشاء\n\nهم المتضمنون على المنايا\nبمال الجار ذلكم الوفاء\n\nهم الآسون أم الرأس لما\nتواكلهم الأطبة والإساء\n\nوإن بلاءهم ما قد علمتم\nلدى الذاعي إذا رفع اللواء\n\nإذا نزل الشتاء بجار قوم\nتجنب جار بيتهم الشتاء\n\nفأبقوا لاأبالكم عليهم\nفإن ملامة المولى شقاء\n\nوإن أباكم الأدنى أبوهم\nوإن صدورهم لكم براء",
+  "scene": {
+    "title": "ولما كنت جارهم حبوني",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/001.svg",
+    "alt": "ولما كنت جارهم حبوني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-sharif-al-radi",
+  "number": 7,
+  "chapter": "شقيت منك بالعلاء الاعادي (٢)",
+  "form": "verse",
+  "text": "إن سما بالنفاق غيرك، فالأو\nعال ملوية على الأطواد\n\nاو تعاطى مداك فالمرء مسبو\nق إذا كف من عنان الجواد\n\nحركت عزمة المعالي، ولكن\nيحدث السيل خفة في الجماد\n\nكيف يستعمل السماح وبذل ال\nالمال غير المعلم المستفاد\n\nنحن في عصبة ترى الجور عدلا\nوتسمي الضلال دار رشاد\n\nلو أجيزت له العيادة يوما\nوديار تسطو على الوراد\n\nإنما أنت نعمة الله في الأر\nض، إذا كان نقمة للعباد\n\nلك طبع تعرفته الليالي\nوامترى فيه كل قار وبادي\n\nجاعل قسوة الوعيد على الأيام\nعبدا لرقة النيعاد\n\nايكون البخيل غير بخيل\nأم يكون الجواد غير جواد\n\nلأجار الزمان من كل بؤس\nظاهر الجد طاهر الأجداد\n\nفرحات به العيون كما تف\nرح بالعشب اعين الرواد",
+  "scene": {
+    "title": "إن سما بالنفاق غيرك،",
+    "description": "بغداد ليلاً ونهر دجلة تحت القمر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-sharif-al-radi/images/007.svg",
+    "alt": "إن سما بالنفاق غيرك،",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "nostalgia",
+    "sorrow"
+  ]
+}

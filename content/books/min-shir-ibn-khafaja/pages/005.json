@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 5,
+  "chapter": "بشرى، كما أسفر وجه الصباح (٣)",
+  "form": "verse",
+  "text": "وأين من بحر، طما، أخضر\nما سال من أوشال بيض الصفاح\n\nحمت ومن يقعد يه جده\nفكل زند في يديه شحاح\n\nفلا تنم عننكمن حاسد\nغض حرانا من عنان الجماح\n\nأمضه جرح دخيل به\nإن الرزايا من أمض الجراح\n\nفرقرق العبرة في خجلة\nوربما يمزج بالماء راح\n\nما ص بالدمعة إلا هفا\nفانظر تجد ثم السوار الوشاح",
+  "scene": {
+    "title": "وأين من بحر، طما،",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/005.svg",
+    "alt": "وأين من بحر، طما،",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

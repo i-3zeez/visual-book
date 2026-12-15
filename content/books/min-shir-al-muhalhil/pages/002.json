@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 2,
+  "chapter": "أهاج قذاء عيني الإذكار (٢)",
+  "form": "verse",
+  "text": "وتمنع أن يمسهم لسان\nمخافة من يجير ولا يجار\n\nوكنت أعد قربي منك ربحا\nإذا ما عدت الربح التجار\n\nفلا تبعد فكل سوف يلقى\nشعوبا يستدير بها المدار\n\nيعيش المرء عند بني أبيه\nويوشك أن يصير بحيث صاروا\n\nأرى طول الحياة وقد تولى\nكما قد يسلب الشيء المعار\n\nكأني إذ نعى الناعي كليبا\nتطاير بين جنبي الشرار\n\nفدرت وقد عشي بصري عليه\nكما دارت بشاربها العقار\n\nسألت الحي أين دفنتموه\nفقالوا لي بسفح الحي دار\n\nفسرت إليه من بلدي حثيثا\nوطار النوم وامتنع القرار\n\nوحادت ناقتي عن ظل قبر\nثوى فيه المكارم والفخار\n\nلدى أوطان أروع لم يشنه\nولم يحدث له في الناس عار\n\nأتغدوا يا كليب معي إذا ما\nجبان القوم أنجاه الفرار",
+  "scene": {
+    "title": "وتمنع أن يمسهم لسان",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/002.svg",
+    "alt": "وتمنع أن يمسهم لسان",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

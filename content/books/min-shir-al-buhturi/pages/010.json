@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-buhturi",
+  "number": 10,
+  "chapter": "صنت نفسي عما يدنس نفسي (١)",
+  "form": "verse",
+  "text": "صنت نفسي عما يدنس نفسي\nوترفعت عن جدا كل جبس\n\nوتماسكت حيث زعزعني الده\nرالتماسا منه لتعسي، ونكسي\n\nبلغ من صبابة العيش عندي\nطففتها الأيام تطفيف بخس\n\nوبعيد ما بين وارد رفه\nعلل شربه، ووارد خمس\n\nوكأن الزمان أصبح محمو\nلا هواه مع الأخس الأخس\n\nواشترائي العراق خطة غبن\nبعد بيعي الشآم بيعة وكس\n\nلا تزرني مزاولا لاختباري\nعند هذي البلوى، فتنكر مسي\n\nوقديما عهدتني ذا هنات\nآبيات، على الدنيئات، شمس\n\nولقد رابني نبو ابن عمي\nبعد لين من جانبيه، وأنس\n\nوإذا ما جفيت كنت حريا\nأن أرى غير مصبح حيث أمسي\n\nحضرت رحلي الهموم فوجه\nت إلى أبيض المدائن عنسي\n\nأتسلى عن الحظوظ، وآسى\nلمحل من آل ساسان، درس",
+  "scene": {
+    "title": "صنت نفسي عما يدنس",
+    "description": "إيوان كسرى في المدائن تحت ضوء القمر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-buhturi/images/010.svg",
+    "alt": "صنت نفسي عما يدنس",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "contemplation",
+    "wonder"
+  ]
+}

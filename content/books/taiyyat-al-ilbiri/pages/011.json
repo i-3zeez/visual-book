@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 11,
+  "chapter": "تائيّة الإلبيري (الأبيات ١٠١–١٠٩)",
+  "form": "verse",
+  "text": "ولا تلبث بحي فيه ضيم\nيميت القلب إلا إن كبلتا\n\nوغرب فالغريب له نفاق\nوشرق إن بريقك قد شرقتا\n\nولو فوق الأمير تكون فيها\nسموا وافتخارا كنت أنتا\n\nوإن فارقتها وخرجت منها\nإلى دار السلام فقد سلمتا\n\nوإن أكرمتها ونظرت فيها\nبإجلال فنفسك قد أهنتا\n\nجمعت لك النصائح فامتثلها\nحياتك فهي أفضل ما امتثلتا\n\nوطولت العتاب وزدت فيه\nلأنك في البطالة قد أطلتا\n\nفلا تأخذ بتقصيري وسهوي\nوخذ بوصيتي لك إن رشدتا\n\nوقد أردفتها ستا حسانا\nوكانت قبل ذا مئة وستا",
+  "scene": {
+    "title": "ولا تلبث بحي فيه",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/011.svg",
+    "alt": "ولا تلبث بحي فيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

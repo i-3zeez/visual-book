@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-zuhayr",
+  "number": 14,
+  "chapter": "غشيت ديارا بالبقيع فثهمد (٤)",
+  "form": "verse",
+  "text": "سبقت إليها كل طلق مبرز\nسبوق إلى الغايات غير مجلد\n\nكفعل جواد يسبق الخيل عفوه\nسراع وإن يجهدن يجهد ويبعد\n\nتقي، نقي، لم يكثر غنيمة\nبنكهة ذي قربى، ولا بحقلد\n\nسوى ربع، لم يأت فيها مخانة\nولا رهقا من عائذ متهود\n\nيطيب له، أو افتراص بسيفه\nعلى دهش في عارض متوقد\n\nفلو كان حمد يخلد الناس لم يمت\nولكن حمد الناس ليس بمخلد\n\nتزود إلى يوم الممات فإنه\nولو كرهته النفس، آخر موعد",
+  "scene": {
+    "title": "سبقت إليها كل طلق",
+    "description": "وادٍ نجدي فيه ديار دارسة وأثافٍ سود.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-zuhayr/images/014.svg",
+    "alt": "سبقت إليها كل طلق",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "generosity"
+  ]
+}

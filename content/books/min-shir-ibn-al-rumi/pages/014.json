@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-rumi",
+  "number": 14,
+  "chapter": "دع الأجمال مرتجله (٢)",
+  "form": "verse",
+  "text": "يعذب قلب من يهوا\nهبين قطيعة وصله\n\nوتشفع ذاك مسمعة\nلنا بالسحر مكتحله\n\nقد اكتهلت صناعتها\nلرود غير مكتهله\n\nتجيد الشدو موقعة\nوضاربة ومرتجله\n\nإذا غنتك ذقت العي\nش من نغماتها الصحله\n\nمخففة ولم تبلغ\nمقالة قائل نحله\n\nمثقلة ولم تبلغ\nمقالة قائل رهله\n\nولكن بين ذلكم\nقواما فهي معتدله\n\nيود الصب لو أمست\nبسالفتيه منتعله\n\nمحاسن كل مخلوق\nلها في الحسن ممتثله\n\nكأن علي روادفها\nستور الليل منسدله\n\nولكن لا وفاء لها\nفنفس محبها وجله",
+  "scene": {
+    "title": "يعذب قلب من يهوا",
+    "description": "بغداد القديمة على دجلة في مساء شتوي.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-rumi/images/014.svg",
+    "alt": "يعذب قلب من يهوا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "anxiety"
+  ]
+}

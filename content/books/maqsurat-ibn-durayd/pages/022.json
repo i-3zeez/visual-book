@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 22,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢١١–٢٢٠)",
+  "form": "verse",
+  "text": "كأنما الريش على أرجائه\nزرق نصال أرهفت لتمتهى\n\nوردته والذئب يعوي حوله\nمستك سم السمع من طول الطوى\n\nومنتج أم أبيه أمه\nلم يتخون جسمه مس الضوى\n\nأفرشته بنت أخيه فانثنت\nعن ولد يورى به ويشتوى\n\nومرقب مخلولق أرجاؤه\nمستصعب الأقذاف وعر المرتقى\n\nوالشخص في الآل يرى لناظر\nترمقه حينا وحينا لا يرى\n\nأوفيت والشمس تمج ريقها\nوالظل من تحت الحذاء محتذى\n\nوطارق يؤنسه الذئب إذا\nتضور الذئب عشاء وعوى\n\nآوى إلى ناري وهي مألف\nيدعو العفاة ضوؤها إلى القرى\n\nلله ما طيف خيال زائر\nتزفه للقلب أحلام الرؤى",
+  "scene": {
+    "title": "كأنما الريش على أرجائه",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/022.svg",
+    "alt": "كأنما الريش على أرجائه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

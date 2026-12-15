@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 2,
+  "chapter": "أنكرت سقم مذاب الجسد (٢)",
+  "form": "verse",
+  "text": "ما لآس في محب عمل\nغير داء الروح داء الجسد\n\nخفي البرء على ألطافه\nوهو في بعض ثنايا العود\n\nإن في ظلم ظلوم لجنى\nشهد، واها لذاك الشهد\n\nذاب لي بالراح منها برد\nهل يكون الراح ذوب البرد\n\nهاتها صفراء ما اخترت لها\nأفق الشمس على أفق يدي\n\nخارج في راحتي مقتنص\nكل هم كامن في خلدي\n\nجرد المزج عليها صارما\nفاتقه بدموع الزبد\n\nعتقت ما عتقت في خزف\nبرداء القار فيه ترتدي\n\nحيث أبلى جسمها لا روحها\nمر أيام الزمان الجدد\n\nما أطاق الدهر أن يسلبها\nأرج المسك ولون العسجد\n\nفاقض أوطار اللذاذات على\nنقر أوتار الغزال الغرد\n\nفلحون العود والكاس لنا\nوالندى والبأس للمعتمد",
+  "scene": {
+    "title": "ما لآس في محب",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/002.svg",
+    "alt": "ما لآس في محب",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

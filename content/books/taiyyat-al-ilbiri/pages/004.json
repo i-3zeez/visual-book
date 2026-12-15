@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 4,
+  "chapter": "تائيّة الإلبيري (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "وليس لجاهل في الناس معنى\nولو ملك العراق له تأتى\n\nسينطق عنك علمك في ندي\nويكتب عنك يوما إن كتبتا\n\nوما يغنيك تشييد المباني\nإذا بالجهل نفسك قد هدمتا\n\nجعلت المال فوق العلم جهلا\nلعمرك في القضية ما عدلتا\n\nوبينهما بنص الوحي بون\nستعلمه إذا طه قرأتا\n\nلئن رفع الغنى لواء مال\nلأنت لواء علمك قد رفعتا\n\nوإن جلس الغنى على الحشايا\nلأنت على الكواكب قد جلستا\n\nوإن ركب الجياد مسومات\nلأنت مناهج التقوى ركبتا\n\nومهما افتض أبكار الغواني\nفكم بكر من الحكم افتضضتا\n\nوليس يضرك الإقتار شيئا\nإذا ما أنت ربك قد عرفتا",
+  "scene": {
+    "title": "وليس لجاهل في الناس",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/004.svg",
+    "alt": "وليس لجاهل في الناس",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

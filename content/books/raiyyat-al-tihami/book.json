@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slug": "raiyyat-al-tihami",
+  "title": "رائيّة التهامي",
+  "subtitle": "حكم المنيّة في البريّة جاري",
+  "author": "أبو الحسن التهامي",
+  "authorDates": "ت 416هـ / 1025م",
+  "language": "ar",
+  "era": "العصر الفاطمي، الشام ومصر",
+  "year": 1020,
+  "category": "شعر",
+  "description": "رائيّة علي بن محمد التهامي في رثاء ابنه الصغير، ومطلعها «حكم المنيّة في البريّة جارِ ما هذه الدنيا بدار قرار»، من أشهر قصائد الحكمة والرثاء، ومنها «طُبعت على كدر وأنت تريدها صفواً من الأقذار والأكدار».",
+  "longDescription": [
+    "التهامي شاعر من تهامة، تنقّل بين الحجاز والشام والعراق، ثم قُبض عليه في القاهرة وقُتل في سجنها سنة 416هـ.",
+    "تجمع القصيدة الحزن الشخصي إلى التأمّل في طبيعة الدنيا، وكثير من أبياتها جرى مجرى الأمثال."
+  ],
+  "cover": {
+    "src": "/books/raiyyat-al-tihami/cover.svg",
+    "alt": "غلاف رائيّة التهامي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a4a",
+  "tags": [
+    "شعر عبّاسي",
+    "رثاء",
+    "حكمة"
+  ],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ],
+  "source": {
+    "name": "«ديوان أبو الحسن التهامي» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0425AH/blob/master/data/0416CaliIbnMuhammadTihami/0416CaliIbnMuhammadTihami.Diwan/0416CaliIbnMuhammadTihami.Diwan.JK007623-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1025م.",
+    "fidelityNote": "القصيدة كاملة (87 بيتاً) كما في «ديوان أبو الحسن التهامي» في مدوّنة OpenITI. النص بلا تشكيل كما في المصدر، وصوّبنا أخطاء رقن ظاهرة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1025,
+    "authorDeathNote": "توفي في سجن القاهرة",
+    "firstPublicationYear": 1020,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أبو الحسن التهامي» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0425AH/blob/master/data/0416CaliIbnMuhammadTihami/0416CaliIbnMuhammadTihami.Diwan/0416CaliIbnMuhammadTihami.Diwan.JK007623-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 26,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢٥١–٢٦٠)",
+  "form": "verse",
+  "text": "قد صانها الخمار لما اختارها\nضنا بها على سواها\n\nفهي ترى من طول عهد إن بدت\nفي كأسها لأعين الناس كلا\n\nكأن قرن الشمس في ذرورها\nبفعلها في الصحن والكأس\n\nنازعتها أروع لا تسطو على\nنديمه شرته إذا انتشى\n\nكأن نور الروض نظم لفظه\nمرتجلا أو منشدا أو إن شدا\n\nمن كل ما نال الفتى قد نلته\nوالمرء يبقى بعده حسن الثنا\n\nفإن أمت فقد تناهت لذتي\nوكل شيء بلغ الحد\n\nوإن أعش صاحبت دهري عالما\nبما انطوى من صرفه وما انسرى\n\nحاشا لما أسأره في الحجا\nوالحلم أن أنبع رواد الخنا\n\nأو أن أرى لنكبة مختضعا\nأو لابتهاج فرحا ومزدهى",
+  "scene": {
+    "title": "قد صانها الخمار لما",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/026.svg",
+    "alt": "قد صانها الخمار لما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

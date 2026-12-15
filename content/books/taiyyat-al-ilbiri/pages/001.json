@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 1,
+  "chapter": "تائيّة الإلبيري (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "تفت فؤادك الأيام فتا\nوتنحت جسمك الساعات نحتا\n\nوتدعوك المنون دعاء صدق\nألا يا صاح أنت أريد أنتا\n\nأراك تحب عرسا ذات غدر\nأبت طلاقها الأكياس بتا\n\nتنام الدهر ويحك في غطيط\nبها حتى إذا مت انتبهتا\n\nفكم ذا أنت مخدوع وحتى\nمتى لا ترعوي عنها وحتى\n\nأبا بكر دعوتك لو أجبتا\nإلى ما فيه حظك إن عقلتا\n\nإلى علم تكون به إماما\nمطاعا إن نهيت وإن أمرتا\n\nوتجلو ما بعينك من عشاها\nوتهديك السبيل إذا ضللتا\n\nوتحمل منه في ناديك تاجا\nويكسوك الجمال إذا اغتربتا\n\nينالك نفعه ما دمت حيا\nويبقى ذخره لك إن ذهبتا",
+  "scene": {
+    "title": "تفت فؤادك الأيام فتا",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/001.svg",
+    "alt": "تفت فؤادك الأيام فتا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

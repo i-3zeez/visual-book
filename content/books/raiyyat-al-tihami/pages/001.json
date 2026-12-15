@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 1,
+  "chapter": "رائيّة التهامي (الأبيات ١–١٠)",
+  "form": "verse",
+  "text": "حكم المنية في البرية جار\nما هذه الدنيا بدار قرار\n\nبينا يرى الإنسان فيها مخبرا\nحتى يرى خبرا من الأخبار\n\nطبعت على كدر وأنت تريدها\nصفوا من الأقذاء والأكدار\n\nومكلف الأيام ضد طباعها\nمتطلب في الماء جذوة نار\n\nوإذا رجوت المستحيل فإنما\nتبني الرجاء على شفير هار\n\nفالعيش نوم والمنية يقظة\nوالمرء بينهما خيال سار\n\nوالنفس إن رضيت بذلك أو أبت\nمنقادة بأزمة المقدار\n\nفاقضوا مآربكم عجالا إنما\nأعماركم سفر من الأسفار\n\nوتراكضوا خيل الشباب وبادروا\nأن تسترد فإنهن عوار\n\nفالدهر يخدع بالمنى ويغص إن\nهنا ويهدم ما بنى ببوار",
+  "scene": {
+    "title": "حكم المنية في البرية",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/001.svg",
+    "alt": "حكم المنية في البرية",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

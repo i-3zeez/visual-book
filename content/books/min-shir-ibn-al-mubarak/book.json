@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ibn-al-mubarak",
+  "title": "من شعر عبد الله بن المبارك",
+  "subtitle": "الزهد والجهاد والعلم",
+  "author": "عبد الله بن المبارك",
+  "authorDates": "118–181هـ / 736–797م",
+  "language": "ar",
+  "era": "العصر العبّاسي، مرو والثغور",
+  "year": 780,
+  "category": "شعر",
+  "description": "مختارات من شعر الإمام عبد الله بن المبارك المحدّث المجاهد، في ذمّ من يتّخذ العلم وسيلة للدنيا «يا جاعل العلم له بازياً»، وفي الزهد والعلماء والإمام أبي حنيفة.",
+  "longDescription": [
+    "ابن المبارك من مرو، جمع الحديث والفقه والأدب والتجارة والجهاد والزهد، وكان يحجّ عاماً ويغزو عاماً.",
+    "شعره قليل، كله في الحكمة والنصح، صادر عن عالم عامل."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ibn-al-mubarak/cover.svg",
+    "alt": "غلاف من شعر عبد الله بن المبارك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a4a",
+  "tags": [
+    "شعر عبّاسي",
+    "زهد",
+    "علم"
+  ],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان عبد الله بن المبارك» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0200AH/blob/master/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 736–797م.",
+    "fidelityNote": "مختارات: 9 قصائد (75 بيتاً) من «ديوان عبد الله بن المبارك» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة لمساجد وحصون على الثغور ومخطوطات، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 797,
+    "authorDeathNote": "توفي بهيت على الفرات عائداً من الغزو",
+    "firstPublicationYear": 780,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان عبد الله بن المبارك» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0200AH/blob/master/data/0181IbnMubarak/0181IbnMubarak.Diwan/0181IbnMubarak.Diwan.ShamAY0037919-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

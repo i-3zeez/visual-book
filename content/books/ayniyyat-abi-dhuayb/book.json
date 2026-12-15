@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "slug": "ayniyyat-abi-dhuayb",
+  "title": "عينيّة أبي ذؤيب الهذلي",
+  "subtitle": "أمن المنون وريبها تتوجّع: في رثاء بنيه",
+  "author": "أبو ذؤيب الهذلي",
+  "authorDates": "ت نحو 27هـ / 648م",
+  "language": "ar",
+  "era": "مخضرم، هذيل",
+  "year": 640,
+  "category": "شعر",
+  "description": "عينيّة أبي ذؤيب خويلد بن خالد الهذلي في رثاء بنيه الخمسة الذين ماتوا في عام واحد بالطاعون، ومطلعها «أمن المنون وريبها تتوجّع والدهر ليس بمعتب من يجزع»، ومنها «وإذا المنيّة أنشبت أظفارها ألفيت كلّ تميمة لا تنفع».",
+  "longDescription": [
+    "أبو ذؤيب شاعر هذيل الأكبر، أدرك الإسلام وقدم المدينة يوم وفاة النبيّ ﷺ، وشهد الفتوح، وعينيّته من أشهر المراثي في العربية.",
+    "تمضي القصيدة من حزن الأب إلى أمثلة من الطبيعة: الحمار الوحشي والثور والفارسان، وكلّها يدركها الموت، فتصير تأمّلاً في الدهر."
+  ],
+  "cover": {
+    "src": "/books/ayniyyat-abi-dhuayb/cover.svg",
+    "alt": "غلاف عينيّة أبي ذؤيب الهذلي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2a3a",
+  "tags": [
+    "شعر مخضرم",
+    "رثاء",
+    "عينيّات"
+  ],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان الهذليين» (شعر أبي ذؤيب) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0725AH/blob/master/data/0725Anonymous/0725Anonymous.DiwanHudhaliyyin/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 648م.",
+    "fidelityNote": "القصيدة كاملة (69 بيتاً) كما في «ديوان الهذليين» (شعر أبي ذؤيب) في مدوّنة OpenITI. النص بلا تشكيل كما في المصدر، وصوّبنا أخطاء رقن ظاهرة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 648,
+    "authorDeathNote": "توفي في خلافة عثمان رضي الله عنه في غزوة إفريقية أو بعدها",
+    "firstPublicationYear": 640,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان الهذليين» (شعر أبي ذؤيب) في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0725AH/blob/master/data/0725Anonymous/0725Anonymous.DiwanHudhaliyyin/0725Anonymous.DiwanHudhaliyyin.Sham19Y0017904-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

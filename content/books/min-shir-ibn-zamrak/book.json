@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ibn-zamrak",
+  "title": "من شعر ابن زمرك",
+  "subtitle": "شاعر الحمراء",
+  "author": "ابن زمرك",
+  "authorDates": "733–795هـ / 1333–1393م",
+  "language": "ar",
+  "era": "الأندلس، غرناطة",
+  "year": 1380,
+  "category": "شعر",
+  "description": "مختارات من ديوان ابن زمرك، تلميذ لسان الدين ابن الخطيب، في وصف الحدائق والزهر والنسيم ومدح سلاطين غرناطة، وكثير من شعره منقوش على جدران قصر الحمراء.",
+  "longDescription": [
+    "محمد بن يوسف الصريحي، ولي الوزارة بعد أستاذه، وكتب أبياتاً نُقشت على جدران الحمراء ونافورة الأسود، ثم قُتل.",
+    "في شعره رقّة الموشّحات وصفاء الطبيعة الأندلسية."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ibn-zamrak/cover.svg",
+    "alt": "غلاف من شعر ابن زمرك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4a4a",
+  "tags": [
+    "شعر أندلسي",
+    "غرناطة",
+    "وصف"
+  ],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ],
+  "source": {
+    "name": "«ديوان ابن زمرك» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0800AH/blob/master/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1333–1393م.",
+    "fidelityNote": "مختارات: 4 قصائد (186 بيتاً) من «ديوان ابن زمرك» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا قصيدة فيها توسّل بالسلطان."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 16,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "artDirection": {
+    "style": "لوحات أندلسية: قصور وحدائق ونوافير وأقواس، ليل مقمر وزهر. بلا أشخاص بارزين.",
+    "promptPrefix": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1393,
+    "authorDeathNote": "قُتل في غرناطة",
+    "firstPublicationYear": 1380,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان ابن زمرك» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0800AH/blob/master/data/0795IbnZumruq/0795IbnZumruq.Diwan/0795IbnZumruq.Diwan.ShamAY0037869-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

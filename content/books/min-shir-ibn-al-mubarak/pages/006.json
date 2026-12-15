@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 6,
+  "chapter": "ذهب الرجال المقتدى بفعالهم",
+  "form": "verse",
+  "text": "ذهب الرجال المقتدى بفعالهم\nوالمنكرون لكل أمر منكر\n\nوبقيت في خلف يزين بعضهم\nبعضا ليأخذ معور من معور\n\nركبوا ثنيات الطريق فأصبحوا\nمتنكبين عن الطريق الأكبر\n\nما أقرب الأشياء حين يسوقها\nقدر وأبعدها إذا لم تقدر\n\nالعلم زين للرجال مروءة\nوالعلم أنفع من كنوز الجوهر\n\nأأخي إن من الرجال بهيمة\nفي صورة الرجل السميع المبصر\n\nفطن لكل مصيبة في ماله\nوإذا يصاب بدينه لم يشعر",
+  "scene": {
+    "title": "ذهب الرجال المقتدى بفعالهم",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/006.svg",
+    "alt": "ذهب الرجال المقتدى بفعالهم",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

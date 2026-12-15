@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 5,
+  "chapter": "هو الفتح منظوما على إثره الفتح (٢)",
+  "form": "verse",
+  "text": "نجا مستكنا تحت جنح من الدجى\nوليس يؤدي شكر ما أنعم الجنح\n\nدعته منى كانت عليه منية\nفترحا له منها وقل له الترح\n\nتسربل ثوب الليل خامس خمسة\nفكلهم في كل جارحة جرح\n\nيودون أن الصبح ليل عليهم\nونحن نود الليل لو أنه صبح\n\nأقادح نار كان طعم وقودها\nبعينيك فانظر ماأضاء لك القدح\n\nمحا السيف ما زخرفت أول وهلة\nودونك فانظر بعد ذلك ما يمحو\n\nفكم شارب منكم صحا بعد سكره\nوما كان لولا السيف من سكره يصحو\n\nكأن ( بلايا ) والخنازير حولها\nمقطعة الأوصال أنيابها كلح\n\nديار الذين كذبوا رسل ربهم\nفلاقوا عذابا كان موعده الصبح\n\nفلو نطق السفح الذي قتلوا به\nإذن لبكى من نتن قتلاهم السفح\n\nدماء شفت منها الرماح غليلها\nفود قضيب البان لو أنه رمح\n\nولله ما أزكى تجارة صفقة\nيكون لهم خسرانها ولنا الربح!",
+  "scene": {
+    "title": "نجا مستكنا تحت جنح",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/005.svg",
+    "alt": "نجا مستكنا تحت جنح",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

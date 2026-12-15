@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 2,
+  "chapter": "إن عرسي قد آذنتني أخيرا (٢)",
+  "form": "verse",
+  "text": "خلجا من معبد مسبطر\nفقر الأكم والصوى تفقيرا\n\nواضح اللون كالمجرة لا يع\nدم يوما من الأهابي مورا\n\nوذئابا تعوي وأصوات هام\nموفيات مع الظلام قبورا\n\nغير ذي صاحب زجرت عليه\nحرة رسلة اليدين سعورا\n\nأخرج السير والهواجر منها\nقطرانا ولو رب عصيرا\n\nيوم صوم من الظهيرة أو يو\nم حرور يلوح اليعفورا\n\nوإذا ما أشاء أبعث منها\nمطلع الشمس ناشطا مذعورا\n\nذا وشوم كأن جلد شواه\nفي ديابيج أو كسين نمورا\n\nأخرجته من الليالي رجوس\nليلة هاجها السماك درورا\n\nغسلته حتى تخال فريدا\nوجمانا عن متنه محدورا\n\nفي أصول الأرطى ويبدي عروقا\nثئدات مثل الأعنة خورا\n\nواشجات حمرا كأن بأظلا\nف يديه من مائهن عبيرا",
+  "scene": {
+    "title": "خلجا من معبد مسبطر",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/002.svg",
+    "alt": "خلجا من معبد مسبطر",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

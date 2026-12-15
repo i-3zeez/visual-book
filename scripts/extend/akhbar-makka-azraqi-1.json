@@ -1,0 +1,155 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ذكر ما كانت الكعبة الشريفة عليه فوق الماء قبل أن يخلق الله السموات والأرض وما جاء في ذلك",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ذكر ما كانت الكعبة الشريفة عليه فوق الماء قبل أن يخلق الله السموات والأرض وما جاء في ذلك.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر بناء الملائكة الكعبة قبل خلق آدم ومبتدأ الطواف كيف كان",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ذكر بناء الملائكة الكعبة قبل خلق آدم ومبتدأ الطواف كيف كان.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر هبوط آدم إلى الأرض وبنائه الكعبة وحجه وطوافه بالبيت",
+    "kind": "desert",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ذكر هبوط آدم إلى الأرض وبنائه الكعبة وحجه وطوافه بالبيت.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ما جاء في حج آدم عليه السلام ودعائه لذريته",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ما جاء في حج آدم عليه السلام ودعائه لذريته.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر وحشة آدم في الأرض حين نزلها وفضل البيت الحرام والحرم",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ذكر وحشة آدم في الأرض حين نزلها وفضل البيت الحرام والحرم.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ما جاء في البيت المعمور",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ما جاء في البيت المعمور.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ما ذكر من تخير إبراهيم عليه السلام موضع البيت الحرام من الأرض",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ما ذكر من تخير إبراهيم عليه السلام موضع البيت الحرام من الأرض.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب ما جاء في إسكان إبراهيم ابنه إسماعيل وأمه هاجر في بدء أمره عند البيت الحرام كيف كان",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: باب ما جاء في إسكان إبراهيم ابنه إسماعيل وأمه هاجر في بدء أمره عند البيت الحرام كيف كان.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ما ذكر من نزول جرهم مع أم إسماعيل في الحرم",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ما ذكر من نزول جرهم مع أم إسماعيل في الحرم.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ما ذكر من بناء إبراهيم عليه السلام",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ما ذكر من بناء إبراهيم عليه السلام.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر حج إبراهيم عليه السلام",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: ذكر حج إبراهيم عليه السلام.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "قوله عز وجل إن أول بيت وضع للناس وما جاء في ذلك",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار مكة وما جاء فيها من الآثار: قوله عز وجل إن أول بيت وضع للناس وما جاء في ذلك.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "zubdat-al-halab-1",
+  "number": 6,
+  "chapter": "خالد بن الوليد",
+  "text": "ولما بلغ عمر بن الخطاب رضي الله عنه ما فعل خالد في فتح قنسرين وحلب، قال: أمر خالد نفسه، يرحم الله أبا بكر، هو كان أعلم بالرجال مني. يعني أن خالدا كان أمير المسلمين من جهة أبي بكر رضي الله عنه على الشام، فلما ولي عمر عزله وولى أبا عبيدة.\n\nثم ولاه عمر رضي الله عنه على قنسرين فأدرب خالد وعياض بن غنم أول مدربة كانت في الإسلام، سنة ست عشرة.",
+  "scene": {
+    "title": "خالد بن الوليد",
+    "description": "زبدة الحلب من تاريخ حلب: خالد بن الوليد.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/zubdat-al-halab-1/images/006.svg",
+    "alt": "زبدة الحلب من تاريخ حلب: خالد بن الوليد.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

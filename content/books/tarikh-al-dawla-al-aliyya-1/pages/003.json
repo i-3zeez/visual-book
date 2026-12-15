@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-al-dawla-al-aliyya-1",
+  "number": 3,
+  "chapter": "الخلفاء الأمويون",
+  "text": "معاوية بن أبي سفيان ٦٦١ ٦٨٠ م\n\nيزيد بن معاوية ٦٨٠ ٦٨٣ م\n\nمعاوية بن يزيد ٦٨٣ ٦٨٣ م\n\nمروان بن الحكم ٦٨٣ ٦٨٥ م\n\nعبد الملك بن مروان ٦٨٥ ٧٠٥ م\n\nالوليد بن عبد الملك ٧٠٥ ٧١٥ م\n\nسليمان بن عبد الملك ٧١٥ ٧١٨ م\n\nعمر بن عبد العزيز ٧١٨ ٧٢٠ م\n\nيزيد بن عبد الملك ٧٢٠ ٧٢٤ م\n\nهشام بن عبد الملك ٧٢٤ ٧٤٣ م\n\nالوليد بن يزيد ٧٤٣ ٧٤٤ م\n\nيزيد بن الوليد ٧٤٤ ٧٤٤ م\n\nإبراهيم بن الوليد ٧٤٤ ٧٤٤ م\n\nمروان بن محمد ابن مروان بن الحكم ٧٤٤ ٧٥٠ م",
+  "scene": {
+    "title": "الخلفاء الأمويون",
+    "description": "تاريخ الدولة العليّة العثمانية: الخلفاء الأمويون.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-al-dawla-al-aliyya-1/images/003.svg",
+    "alt": "تاريخ الدولة العليّة العثمانية: الخلفاء الأمويون.",
+    "status": "placeholder",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

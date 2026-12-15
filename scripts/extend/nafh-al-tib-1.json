@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "desert",
+    "mood": "",
+    "description": "نفح الطيب من غصن الأندلس الرطيب: خطبة الكتاب.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ركوب البحر وبلوغ مصر",
+    "kind": "river",
+    "mood": "",
+    "description": "نفح الطيب من غصن الأندلس الرطيب: ركوب البحر وبلوغ مصر.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "زيارة مكة والمدينة",
+    "kind": "city",
+    "mood": "",
+    "description": "نفح الطيب من غصن الأندلس الرطيب: زيارة مكة والمدينة.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "زيارة بيت المقدس",
+    "kind": "desert",
+    "mood": "",
+    "description": "نفح الطيب من غصن الأندلس الرطيب: زيارة بيت المقدس.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

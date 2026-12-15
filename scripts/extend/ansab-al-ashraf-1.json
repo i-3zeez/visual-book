@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "نسب نوح وأولاده",
+    "kind": "garden",
+    "mood": "",
+    "description": "أنساب الأشراف: نسب نوح وأولاده.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أول من تكلم بالعربية",
+    "kind": "desert",
+    "mood": "",
+    "description": "أنساب الأشراف: أول من تكلم بالعربية.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إبراهيم وإسماعيل عليهما السلام",
+    "kind": "desert",
+    "mood": "",
+    "description": "أنساب الأشراف: إبراهيم وإسماعيل عليهما السلام.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "نسب ولد عدنان بن أدد",
+    "kind": "garden",
+    "mood": "",
+    "description": "أنساب الأشراف: نسب ولد عدنان بن أدد.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "وفاة نزار",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "أنساب الأشراف: وفاة نزار.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "مضر",
+    "kind": "desert",
+    "mood": "",
+    "description": "أنساب الأشراف: مضر.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

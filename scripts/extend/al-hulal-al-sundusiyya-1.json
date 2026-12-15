@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "لمحة عامة عن شبه الجزيرة الأيبيرية",
+    "kind": "garden",
+    "mood": "",
+    "description": "الحلل السندسية في الأخبار والآثار الأندلسية: لمحة عامة عن شبه الجزيرة الأيبيرية.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أقوال العرب عن جغرافية الأندلس",
+    "kind": "garden",
+    "mood": "",
+    "description": "الحلل السندسية في الأخبار والآثار الأندلسية: أقوال العرب عن جغرافية الأندلس.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

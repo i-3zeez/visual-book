@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الكتاب الثاني: أخبار العرب وأجيالهم ودولهم منذ مبدأ الخليقة",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: الكتاب الثاني: أخبار العرب وأجيالهم ودولهم منذ مبدأ الخليقة.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة الأولى في أمم العالم واختلاف أجيالهم والكلام على الجملة في أنسابهم",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: المقدمة الأولى في أمم العالم واختلاف أجيالهم والكلام على الجملة في أنسابهم.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المقدمة الثانية في كيفية وضع الأنساب في كتابنا لأهل الدول وغيرهم",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: المقدمة الثانية في كيفية وضع الأنساب في كتابنا لأهل الدول وغيرهم.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القول في أجيال العرب وأوليتها واختلاف طبقاتهم وتعاقبها وأنساب كل طبقة منها",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: القول في أجيال العرب وأوليتها واختلاف طبقاتهم وتعاقبها وأنساب كل طبقة منها.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "برنامج بما تضمنه الكتاب من الدول في هذه الطبقات الأربع على ترتيبها والدول المعاصرين من العجم في كل طبقة منها",
+    "kind": "study",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: برنامج بما تضمنه الكتاب من الدول في هذه الطبقات الأربع على ترتيبها والدول المعاصرين من العجم في كل طبقة منها.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الطبقة الأولى من العرب وهم العرب العاربة وذكر نسبهم والإمام بملكهم ودولهم على الجملة",
+    "kind": "study",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: الطبقة الأولى من العرب وهم العرب العاربة وذكر نسبهم والإمام بملكهم ودولهم على الجملة.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الخبر عن إبراهيم أبي الأنبياء عليهم السلام ونسبه إلى فالغ بن عابر وذكر أولاده صلوات الله عليهم وأحوالهم",
+    "kind": "garden",
+    "mood": "",
+    "description": "تاريخ ابن خلدون: الخبر عن إبراهيم أبي الأنبياء عليهم السلام ونسبه إلى فالغ بن عابر وذكر أولاده صلوات الله عليهم وأحوالهم.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "khitat-al-sham-1",
+  "title": "خطط الشام",
+  "subtitle": "الجزء الأول: تقويم الشام وأقوامها القديمة",
+  "author": "محمد كرد علي",
+  "authorDates": "1876–1953م",
+  "language": "ar",
+  "era": "العصر الحديث",
+  "year": 1925,
+  "category": "تاريخ الشام",
+  "section": "history",
+  "description": "موسوعة بلاد الشام: جغرافيتها وتاريخها وعمرانها وأقوامها من أقدم العصور إلى العصر الحديث.",
+  "longDescription": [
+    "محمد كرد علي، مؤسّس المجمع العلمي العربي بدمشق، أفنى سنين في جمع «خطط الشام»، فجاء في ستة مجلدات على طريقة خطط المقريزي.",
+    "يضمّ هذا الجزء صدر الخطط، وتعريف الشام عند الأقدمين وحدوده ومساحته وخيراته، ثم العناصر القديمة والعرب في الشام: التنوخيون وقضاعة وإياد وطيّئ وكندة."
+  ],
+  "cover": {
+    "src": "/books/khitat-al-sham-1/cover.svg",
+    "alt": "غلاف خطط الشام",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a48",
+  "tags": [
+    "محمد كرد علي",
+    "الشام",
+    "العرب"
+  ],
+  "moods": [
+    "pride",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«خطط الشام» لـمحمد كرد علي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1372KurdCali/1372KurdCali.KhitatSham/1372KurdCali.KhitatSham.Shamela0037063-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1953م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1953,
+    "authorDeathNote": "2 أبريل 1953م، دمشق",
+    "firstPublicationYear": 1925,
+    "firstPublicationNote": "صدر بين 1925 و1928م",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1953م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1372KurdCali/1372KurdCali.KhitatSham/1372KurdCali.KhitatSham.Shamela0037063-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1953م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

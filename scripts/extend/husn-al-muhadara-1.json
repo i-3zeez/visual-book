@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "river",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: مقدمة المؤلف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر المواضع التي وقع فيها ذكر مصر في القرآن صريحا أو كناية",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر المواضع التي وقع فيها ذكر مصر في القرآن صريحا أو كناية.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "لطيفةعن الكندي في أمر يوسف عليه السلام",
+    "kind": "river",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: لطيفةعن الكندي في أمر يوسف عليه السلام.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر الآثار التي ورد فيها ذكر مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر الآثار التي ورد فيها ذكر مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل: في آثار موقوفة",
+    "kind": "river",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: فصل: في آثار موقوفة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل: في آثار أوردها المؤلفون في أخبار مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: فصل: في آثار أوردها المؤلفون في أخبار مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر إقليم مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر إقليم مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ذكر من نزل مصر من أولاد آدم عليه الصلاة والسلام",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر من نزل مصر من أولاد آدم عليه الصلاة والسلام.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ذكر من ملك مصر قبل الطوفان",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر من ملك مصر قبل الطوفان.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ذكر من ملك مصر بعد الطوفان",
+    "kind": "city",
+    "mood": "",
+    "description": "حسن المحاضرة في تاريخ مصر والقاهرة: ذكر من ملك مصر بعد الطوفان.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

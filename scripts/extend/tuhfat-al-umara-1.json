@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "علي بن محمد بن موسى بن الفرات",
+    "kind": "palace",
+    "mood": "",
+    "description": "تحفة الأمراء في تاريخ الوزراء: علي بن محمد بن موسى بن الفرات.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "وزارة أبي الحسن الأولى",
+    "kind": "palace",
+    "mood": "",
+    "description": "تحفة الأمراء في تاريخ الوزراء: وزارة أبي الحسن الأولى.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "وزارة أبي الحسن الثانية",
+    "kind": "palace",
+    "mood": "",
+    "description": "تحفة الأمراء في تاريخ الوزراء: وزارة أبي الحسن الثانية.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ثم وزر الوزارة الثالثة",
+    "kind": "palace",
+    "mood": "",
+    "description": "تحفة الأمراء في تاريخ الوزراء: ثم وزر الوزارة الثالثة.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أسماء القوم الذين قبض المحسن بن أبي الحسن بن الفرات عليهم ونكبهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "تحفة الأمراء في تاريخ الوزراء: أسماء القوم الذين قبض المحسن بن أبي الحسن بن الفرات عليهم ونكبهم.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

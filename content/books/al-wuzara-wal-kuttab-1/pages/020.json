@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-wuzara-wal-kuttab-1",
+  "number": 20,
+  "chapter": "أيام الوليد بن عبد الملك",
+  "text": "وكان يكتب للوليد القعقاع بن خليد العبسي. وكان الوليد أول من كتب من الخلفاء في الطوامير، وأمر بأن تعظم كتبه ويجلل الخط الذي يكاتب به. وكان يقول: تكون كتبي والكتب إلى خلاف كتب الناس بعضهم إلى بعض. وكان يكتب له على ديوان الخراج سليمان بن سعد الخشني، وعلى ديوان الخاتم، شعيب الصابي، مولاه، ويكتب له على المستغلات بدمشق: نفيع بن ذؤيب، مولاه، واسمه مكتوب في لوح في سوق السراجين بدمشق.",
+  "scene": {
+    "title": "أيام الوليد بن عبد الملك",
+    "description": "الوزراء والكتّاب: أيام الوليد بن عبد الملك.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-wuzara-wal-kuttab-1/images/020.svg",
+    "alt": "الوزراء والكتّاب: أيام الوليد بن عبد الملك.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

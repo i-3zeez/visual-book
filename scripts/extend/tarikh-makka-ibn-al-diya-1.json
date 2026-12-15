@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: مقدّمة المؤلّف.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل: ذكر ما كانت الكعبة عليه فوق الماء قبل خلق السموات والأرض",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل: ذكر ما كانت الكعبة عليه فوق الماء قبل خلق السموات والأرض.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل: ذكر بناء الملائكة الكعبة قبل آدم ومبتدأ الطواف",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل: ذكر بناء الملائكة الكعبة قبل آدم ومبتدأ الطواف.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل: ذكر هبوط آدم عليه السلام إلى الأرض وبنائه الكعبة وحجه وطوافه بالبيت",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل: ذكر هبوط آدم عليه السلام إلى الأرض وبنائه الكعبة وحجه وطوافه بالبيت.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل ما جاء في رفع البيت المعمور من الغرق وبناء ولد آدم البيت بعده وطواف سفينة نوح بالبيت، وأثر الكعبة بين نوح وإبراهيم واختيار إبراهيم عليه السلام موضع البيت",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ما جاء في رفع البيت المعمور من الغرق وبناء ولد آدم البيت بعده وطواف سفينة نوح بالبيت، وأثر الكعبة بين نوح وإبراهيم واختيار إبراهيم عليه السلام موضع البيت.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل ما جاء في نزول جرهم مع أم إسماعيل الحرم",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ما جاء في نزول جرهم مع أم إسماعيل الحرم.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "فصل ما جاء في بناء إبراهيم الكعبة",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ما جاء في بناء إبراهيم الكعبة.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "فصل ما جاء في حج إبراهيم وطوافه وأذانه في الحج",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ما جاء في حج إبراهيم وطوافه وأذانه في الحج.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "فصل ذكر ولاية بني إسماعيل الكعبة من بعده وأمر جرهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ذكر ولاية بني إسماعيل الكعبة من بعده وأمر جرهم.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "فصل ذكر ولاية خزاعة الكعبة بعد جرهم وأمر مكة",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ مكة المشرفة والمسجد الحرام: فصل ذكر ولاية خزاعة الكعبة بعد جرهم وأمر مكة.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

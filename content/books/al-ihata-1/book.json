@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-ihata-1",
+  "title": "الإحاطة في أخبار غرناطة",
+  "subtitle": "الجزء الأول: في حُلى مدينة غرناطة",
+  "author": "لسان الدين بن الخطيب",
+  "authorDates": "713–776هـ / 1313–1374م",
+  "language": "ar",
+  "era": "القرن الثامن الهجري",
+  "year": 1369,
+  "category": "تاريخ المغرب والأندلس",
+  "section": "history",
+  "description": "تاريخ غرناطة ووصفها وتراجم من نزلها، بقلم وزيرها وأديبها الأكبر.",
+  "longDescription": [
+    "محمد بن عبد الله لسان الدين بن الخطيب، وزير بني الأحمر وشاعرهم، كتب «الإحاطة» في مدينته غرناطة، فوصف أرضها وبساتينها وأهلها.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، واسم غرناطة وموضعها، وفتحها ونزول العرب بها، وما آل إليه حال المسلمين فيها، وما خارج المدينة من البساتين والقرى."
+  ],
+  "cover": {
+    "src": "/books/al-ihata-1/cover.svg",
+    "alt": "غلاف الإحاطة في أخبار غرناطة",
+    "overlayTitle": true
+  },
+  "accentColor": "#302a5f",
+  "tags": [
+    "لسان الدين ابن الخطيب",
+    "غرناطة",
+    "الأندلس"
+  ],
+  "moods": [
+    "nostalgia",
+    "pride"
+  ],
+  "source": {
+    "name": "«الإحاطة في أخبار غرناطة» لـلسان الدين بن الخطيب، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0800AH/blob/master/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1374م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 5 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1374,
+    "authorDeathNote": "776هـ / 1374م، فاس",
+    "firstPublicationYear": 1369,
+    "firstPublicationNote": "ألّفه في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1374م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0800AH/blob/master/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Ihata/0776LisanDinIbnKhatib.Ihata.Shamela0011682-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

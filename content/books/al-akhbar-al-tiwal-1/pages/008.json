@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-akhbar-al-tiwal-1",
+  "number": 8,
+  "chapter": "إفريقيس واليمن",
+  "text": "قالوا: وكان ملك كيخسرو وملك إفريقيس بن أبرهة في عصر واحد، وإن إفريقيس تجهز يريد المغرب، حتى أوغل في أرض طنجة والأندلس، فرأى بلادا واسعة، فابتنى هناك مدينة، وسماها إفريقية اشتق اسمها من اسمه، ونقل إليها سكانا، وهي المدينة التي ينزلها اليوم سلطان ذلك البلد وعظماؤها، ثم انصرف إلى وطنه، وفي ذلك العصر نشأ معد بن عدنان، وفيه انقرض ولد إرم من جميع أرض العرب إلا بقايا من طسم وجديس، غبروا بعمان والبحرين واليمامة.",
+  "scene": {
+    "title": "إفريقيس واليمن",
+    "description": "الأخبار الطوال: إفريقيس واليمن.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-akhbar-al-tiwal-1/images/008.svg",
+    "alt": "الأخبار الطوال: إفريقيس واليمن.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

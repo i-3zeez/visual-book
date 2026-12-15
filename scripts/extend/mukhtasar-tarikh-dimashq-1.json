@@ -1,0 +1,203 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "باب اشتقاق اسم التاريخ والفائدة بالعناية به",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: باب اشتقاق اسم التاريخ والفائدة بالعناية به.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب في مبتدأ التاريخ واصطلاح الأمم عليه",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: باب في مبتدأ التاريخ واصطلاح الأمم عليه.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر اختلاف الصحابة في التاريخ وما نقل فيه من الاتفاق منهم",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ذكر اختلاف الصحابة في التاريخ وما نقل فيه من الاتفاق منهم.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "السبب الذي حمل الأئمة على أن قيدوا المواليد وأرخوا التواريخ",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: السبب الذي حمل الأئمة على أن قيدوا المواليد وأرخوا التواريخ.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر أصل اشتقاق تسمية الشام",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ذكر أصل اشتقاق تسمية الشام.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر تاريخ مدينة دمشق ومعرفة من بناها",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ذكر تاريخ مدينة دمشق ومعرفة من بناها.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "اشتقاق تسمية دمشق",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: اشتقاق تسمية دمشق.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "حث النبي أمته على سكنى الشام وأخباره بتكفل الله عز وجل لمن سكنه من أهل الإسلام",
+    "kind": "desert",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: حث النبي أمته على سكنى الشام وأخباره بتكفل الله عز وجل لمن سكنه من أهل الإسلام.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "بيان أن الإيمان يكون بالشام عند وقوع الفتن والملاحم",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: بيان أن الإيمان يكون بالشام عند وقوع الفتن والملاحم.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ما جاء في أن الشام صفوة الله من بلاده وإليها يجتبي خيرته من عباده",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ما جاء في أن الشام صفوة الله من بلاده وإليها يجتبي خيرته من عباده.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "دعاء النبي للشام بالبركة",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: دعاء النبي للشام بالبركة.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "بيان أن الشام أرض مباركة",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: بيان أن الشام أرض مباركة.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ما جاء في أن الشام الأرض المقدسة المذكورة في القرآن",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ما جاء في أن الشام الأرض المقدسة المذكورة في القرآن.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ما جاء في أن الشام مهاجر إبراهيم الخليل وأنه من المواضع المختارة لإنزال التنزيل",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ما جاء في أن الشام مهاجر إبراهيم الخليل وأنه من المواضع المختارة لإنزال التنزيل.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "اختصاص الشام بالإضاءة عند مولد النبي صلى الله عليه وسلم",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: اختصاص الشام بالإضاءة عند مولد النبي صلى الله عليه وسلم.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "ما جاء في أن الشام أرض المحشر المنشر",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر تاريخ دمشق: ما جاء في أن الشام أرض المحشر المنشر.",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

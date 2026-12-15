@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: مقدمة المؤلف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل ذكر ما كان عليه الكافة قبل قيام ملة الإسلام",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: فصل ذكر ما كان عليه الكافة قبل قيام ملة الإسلام.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل ذكر القائمين بالملة الإسلامية من الخلفاء",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: فصل ذكر القائمين بالملة الإسلامية من الخلفاء.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر دولة بني بويه الديلم",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: ذكر دولة بني بويه الديلم.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر دولة السلجوقية",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: ذكر دولة السلجوقية.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "السلطان الملك الناصر صلاح الدين",
+    "kind": "palace",
+    "mood": "",
+    "description": "السلوك لمعرفة دول الملوك: السلطان الملك الناصر صلاح الدين.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الخلفاء الراشدون",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: الخلفاء الراشدون.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الخلفاء الأمويون",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: الخلفاء الأمويون.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "دولة بني أمية",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: دولة بني أمية.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ظهور دولة العباسيين",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: ظهور دولة العباسيين.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بنو طولون بمصر",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: بنو طولون بمصر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الاخشيديون بمصر",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: الاخشيديون بمصر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفاطميون بمصر",
+    "kind": "city",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: الفاطميون بمصر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "السلجوقيون",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: السلجوقيون.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الحروب الصليبية",
+    "kind": "palace",
+    "mood": "",
+    "description": "تاريخ الدولة العليّة العثمانية: الحروب الصليبية.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "ittiaz-al-hunafa-1",
+  "title": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا",
+  "subtitle": "الجزء الأول: أنساب الفاطميين وابتداء دولتهم",
+  "author": "المقريزي",
+  "authorDates": "766–845هـ / 1364–1442م",
+  "language": "ar",
+  "era": "القرن التاسع الهجري",
+  "year": 1430,
+  "category": "تاريخ مصر",
+  "section": "history",
+  "description": "تاريخ الدولة الفاطمية من نشأتها في المغرب إلى سقوطها في مصر، بقلم المقريزي.",
+  "longDescription": [
+    "خصّ المقريزي الدولة الفاطمية بهذا الكتاب، فجمع ما قيل في أنسابهم ودعوتهم، وأخبار خلفائهم من عبيد الله المهدي إلى العاضد.",
+    "يضمّ هذا الجزء ذكر أولاد علي بن أبي طالب، وما قيل في أنساب خلفاء الفاطميين، وابتداء الدولة بإفريقية، وخروج عبيد الله المهدي إلى المغرب."
+  ],
+  "cover": {
+    "src": "/books/ittiaz-al-hunafa-1/cover.svg",
+    "alt": "غلاف اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a54",
+  "tags": [
+    "المقريزي",
+    "الفاطميون",
+    "المغرب"
+  ],
+  "moods": [
+    "ambition",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا» لـالمقريزي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0850AH/blob/master/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.Shamela0000176-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1442م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 1 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1442,
+    "authorDeathNote": "845هـ / 1442م، القاهرة",
+    "firstPublicationYear": 1430,
+    "firstPublicationNote": "ألّفه في القرن التاسع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1442م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0850AH/blob/master/data/0845Maqrizi/0845Maqrizi.ItticazHunafa/0845Maqrizi.ItticazHunafa.Shamela0000176-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "هجرة النبي صلى الله عليه وسلم من مكة إلى المدينة المنورة",
+    "kind": "desert",
+    "mood": "",
+    "description": "فتوح البلدان: هجرة النبي صلى الله عليه وسلم من مكة إلى المدينة المنورة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أموال بني النضير",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: أموال بني النضير.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أموال بني قريظة",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: أموال بني قريظة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "غزوة خيبر",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: غزوة خيبر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فتح فدك",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: فتح فدك.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أمر وادي القرى وتيماء",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: أمر وادي القرى وتيماء.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "فتح مكة المكرمة",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح البلدان: فتح مكة المكرمة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

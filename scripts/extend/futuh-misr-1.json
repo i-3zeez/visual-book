@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة ابن عبد الحكم",
+    "kind": "river",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: مقدمة ابن عبد الحكم.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر وصية رسول الله صلى الله عليه وسلم بالقبط",
+    "kind": "river",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر وصية رسول الله صلى الله عليه وسلم بالقبط.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر بعض فضائل مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر بعض فضائل مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر نزول القبط بمصر وسكناهم بها",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر نزول القبط بمصر وسكناهم بها.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر دخول إبراهيم مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر دخول إبراهيم مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر ظفر العمالقة بمصر وأمر يوسف",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر ظفر العمالقة بمصر وأمر يوسف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر استنباط الفيوم",
+    "kind": "river",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر استنباط الفيوم.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ذكر دخول أهل يوسف مصر ووفاة يعقوب ودفنه",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر دخول أهل يوسف مصر ووفاة يعقوب ودفنه.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ذكر ملوك مصر بعد زمان يوسف",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر ملوك مصر بعد زمان يوسف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ذكر حمل عظام يوسف إلى الشام",
+    "kind": "river",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر حمل عظام يوسف إلى الشام.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر خروج بني إسرائيل من مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر خروج بني إسرائيل من مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر الملكة دلوكة",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر الملكة دلوكة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ذكر ملوك مصر بعد العجوز دلوكة",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر ملوك مصر بعد العجوز دلوكة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ذكر دخول بخت نصر مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر دخول بخت نصر مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "ذكر ظهور الروم وفارس على مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "فتوح مصر والمغرب: ذكر ظهور الروم وفارس على مصر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

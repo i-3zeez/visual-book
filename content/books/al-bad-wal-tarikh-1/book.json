@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-bad-wal-tarikh-1",
+  "title": "البدء والتاريخ",
+  "subtitle": "الجزء الأول: في النظر والعلم وإثبات الصانع",
+  "author": "المطهّر بن طاهر المقدسي",
+  "authorDates": "ت بعد 355هـ / 966م",
+  "language": "ar",
+  "era": "القرن الرابع الهجري",
+  "year": 966,
+  "category": "تاريخ عام",
+  "section": "history",
+  "description": "موسوعة تبدأ بأصول النظر والعلم، ثم بدء الخلق وتواريخ الأمم وأديانها، إلى الدولة العباسية.",
+  "longDescription": [
+    "المطهّر بن طاهر المقدسي، عالم من سجستان، أراد أن يقيم التاريخ على البرهان، فقدّم له بفصول في العقل والدليل قبل أن يسرد الأخبار.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وتثبيت النظر، وكمية العلوم ومراتبها، والعقل والمعقول، والحدّ والدليل، ثم إثبات الباري وتوحيده."
+  ],
+  "cover": {
+    "src": "/books/al-bad-wal-tarikh-1/cover.svg",
+    "alt": "غلاف البدء والتاريخ",
+    "overlayTitle": true
+  },
+  "accentColor": "#512a5f",
+  "tags": [
+    "المقدسي",
+    "بدء الخلق",
+    "الفكر"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«البدء والتاريخ» لـالمطهّر بن طاهر المقدسي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0400AH/blob/master/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 966م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في» و«الأرض») على الرسم المعتاد. وحذفنا 1 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 966,
+    "authorDeathNote": "بعد 355هـ / 966م، بُست",
+    "firstPublicationYear": 966,
+    "firstPublicationNote": "ألّفه سنة 355هـ",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 966م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0400AH/blob/master/data/0400IbnTahirMaqdisi/0400IbnTahirMaqdisi.BadWaTarikh/0400IbnTahirMaqdisi.BadWaTarikh.Shamela0012318-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

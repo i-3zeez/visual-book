@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-wasit-1",
+  "number": 13,
+  "chapter": "من روى عن أوس بن أبي أوس من أهل واسط",
+  "text": "حدثنا أسلم، قال: ثنا نصير بن إبراهيم المقرئ، قال: ثنا هشيم عن يعلى بن عطاء عن أبيه عن أوس بن أبي أوس أنه رأى رسول الله صلى الله عليه وسلم توضأ ومسح على نعليه وقدميه.\n\nحدثنا أسلم، قال: ثنا تميم، قال: ثنا إسحاق قال: أنا شريك عن يعلى بن عطاء عن أوس بن أبي أوس عن أبيه أنه رأى رسول الله صلى الله عليه وسلم توضأ ومسح على نعليه وقدميه.\n\nقال أبو الحسن: هذا غلط، وحديث هشيم أصحهما.",
+  "scene": {
+    "title": "من روى عن أوس بن أبي أوس من أهل واسط",
+    "description": "تاريخ واسط: من روى عن أوس بن أبي أوس من أهل واسط.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-wasit-1/images/013.svg",
+    "alt": "تاريخ واسط: من روى عن أوس بن أبي أوس من أهل واسط.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

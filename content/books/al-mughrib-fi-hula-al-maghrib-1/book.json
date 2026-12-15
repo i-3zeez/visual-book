@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-mughrib-fi-hula-al-maghrib-1",
+  "title": "المغرب في حلى المغرب",
+  "subtitle": "الجزء الأول: ملوك قرطبة من بني أمية وبيوتها",
+  "author": "ابن سعيد المغربي",
+  "authorDates": "610–685هـ / 1213–1286م",
+  "language": "ar",
+  "era": "القرن السابع الهجري",
+  "year": 1250,
+  "category": "تاريخ المغرب والأندلس",
+  "section": "history",
+  "description": "تاريخ أدبيّ للأندلس على البلدان والبيوتات، اشترك في تأليفه ستة من آل سعيد عبر مئة عام.",
+  "longDescription": [
+    "علي بن موسى بن سعيد المغربي، الرحّالة الأديب، أكمل كتاباً بدأه جدّ جدّه، فقسّمه على الأقاليم والمدن، ولكل مدينة ملوكها وأعيانها وشعراؤها.",
+    "يضمّ هذا الجزء تراجم أمراء قرطبة من بني أمية: الحكم الربضي وعبد الرحمن الأوسط ومحمد، ثم بيوت قريش وبني مخزوم وغيرهم من أهل قرطبة."
+  ],
+  "cover": {
+    "src": "/books/al-mughrib-fi-hula-al-maghrib-1/cover.svg",
+    "alt": "غلاف المغرب في حلى المغرب",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a335f",
+  "tags": [
+    "ابن سعيد",
+    "قرطبة",
+    "بنو أمية"
+  ],
+  "moods": [
+    "nostalgia",
+    "pride"
+  ],
+  "source": {
+    "name": "«المغرب في حلى المغرب» لـابن سعيد المغربي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0700AH/blob/master/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1286م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 16 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1286,
+    "authorDeathNote": "685هـ / 1286م، تونس",
+    "firstPublicationYear": 1250,
+    "firstPublicationNote": "أكمله ابن سعيد بعد خمسة من أسلافه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1286م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0700AH/blob/master/data/0685IbnSacidMaghribi/0685IbnSacidMaghribi.Mughrib/0685IbnSacidMaghribi.Mughrib.Shamela0006633-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

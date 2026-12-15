@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "tarikh-al-madina-1",
+  "title": "تاريخ المدينة",
+  "subtitle": "الجزء الأول: من المسجد النبوي ومواضعه",
+  "author": "ابن شبّة النميري",
+  "authorDates": "173–262هـ / 789–876م",
+  "language": "ar",
+  "era": "القرن الثالث الهجري",
+  "year": 870,
+  "category": "تاريخ مكة والمدينة",
+  "section": "history",
+  "description": "أقدم تاريخ للمدينة المنورة وصل إلينا، بروايات مسندة عن مساجدها ومعالمها وأهلها. (أوّل الكتاب مفقود في الأصل.)",
+  "longDescription": [
+    "عمر بن شبّة النميري البصري، المحدّث الإخباري، روى أخبار المدينة بأسانيدها، فحفظ صورة دقيقة لها في عهد النبوّة والخلافة.",
+    "يبدأ هذا الجزء من أوّل ما وصلنا من الكتاب: الصلاة على الجنائز في المسجد، والقصص فيه، وآداب المسجد، والمساجد والمواضع التي صلّى فيها رسول الله ﷺ."
+  ],
+  "cover": {
+    "src": "/books/tarikh-al-madina-1/cover.svg",
+    "alt": "غلاف تاريخ المدينة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f33",
+  "tags": [
+    "ابن شبة",
+    "المدينة المنورة",
+    "المسجد النبوي"
+  ],
+  "moods": [
+    "serenity",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«تاريخ المدينة» لـابن شبّة النميري، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0275AH/blob/master/data/0262CumarIbnShabba/0262CumarIbnShabba.TarikhMadina/0262CumarIbnShabba.TarikhMadina.Shia003461Vols-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 876م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأوّل الكتاب مفقود في الأصل، فيبدأ النص من أثناء الكلام."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 876,
+    "authorDeathNote": "262هـ / 876م، سامرّاء",
+    "firstPublicationYear": 870,
+    "firstPublicationNote": "ألّفه في القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 876م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0275AH/blob/master/data/0262CumarIbnShabba/0262CumarIbnShabba.TarikhMadina/0262CumarIbnShabba.TarikhMadina.Shia003461Vols-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

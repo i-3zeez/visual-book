@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: المقدمة.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول في صفة الأرض وما فيها من الجبال والبحار وغير ذلك",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الباب الأول في صفة الأرض وما فيها من الجبال والبحار وغير ذلك.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الثاني في ذكر الأقاليم السبعة واشتقاقها والاختلاف في كيفيتها",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الباب الثاني في ذكر الأقاليم السبعة واشتقاقها والاختلاف في كيفيتها.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الاصطلاح الرابع: وعليه اعتماد أهل الرياضة والحكمة والتنجيم، وهو عندهم",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الاصطلاح الرابع: وعليه اعتماد أهل الرياضة والحكمة والتنجيم، وهو عندهم.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الإقليم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الإقليم الثاني.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الإقليم الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الإقليم الثالث.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الإقليم الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم البلدان: الإقليم الرابع.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

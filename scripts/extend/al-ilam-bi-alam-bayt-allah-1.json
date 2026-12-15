@@ -1,0 +1,143 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمه المؤلف",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: مقدمه المؤلف.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة في ذكر سندنا فيما ننقله في كتابنا هذا من أخبار بلد الله الحرام إلى من ينقل عنه الوقوف والاعتماد",
+    "kind": "desert",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: المقدمة في ذكر سندنا فيما ننقله في كتابنا هذا من أخبار بلد الله الحرام إلى من ينقل عنه الوقوف والاعتماد.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الأول في ذكر وضع مكة المشرفة شرفها الله تعالى وحكم بيع دورها. وإجارتها، وحكم المجاورة بها",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: الباب الأول في ذكر وضع مكة المشرفة شرفها الله تعالى وحكم بيع دورها. وإجارتها، وحكم المجاورة بها.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "وأما حكم بيع دور مكة وإجارتها",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: وأما حكم بيع دور مكة وإجارتها.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "وأما أسماء مكة المشرفة",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: وأما أسماء مكة المشرفة.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "وأما فضل مكة (شرفها الله تعالى)",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: وأما فضل مكة (شرفها الله تعالى).",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "وأما حكم المجاورة بمكة شرفها الله تعالى",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: وأما حكم المجاورة بمكة شرفها الله تعالى.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الباب الثاني في بناء الكعبة المشرفة (زادها الله تشريفا وتعظيما ومهابة وتكريما)",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: الباب الثاني في بناء الكعبة المشرفة (زادها الله تشريفا وتعظيما ومهابة وتكريما).",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الأول في بناء الملائكة",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: الأول في بناء الملائكة.",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الثاني: في بناء آدم (عليه السلام)",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: الثاني: في بناء آدم (عليه السلام).",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "الرابع: بناء إبراهيم الخليل (عليه السلام)",
+    "kind": "city",
+    "mood": "",
+    "description": "الإعلام بأعلام بيت الله الحرام: الرابع: بناء إبراهيم الخليل (عليه السلام).",
+    "prompt": "Mecca valley with mountains and caravans in the medieval era, no people faces, warm painting",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

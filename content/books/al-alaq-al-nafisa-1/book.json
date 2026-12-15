@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-alaq-al-nafisa-1",
+  "title": "الأعلاق النفيسة",
+  "subtitle": "الجزء الأول: في الفلك وصفة الأرض ومكة",
+  "author": "ابن رسته",
+  "authorDates": "ت نحو 300هـ / 913م",
+  "language": "ar",
+  "era": "القرن الثالث الهجري",
+  "year": 903,
+  "category": "جغرافيا وبلدان",
+  "section": "history",
+  "description": "الجزء السابع الباقي من موسوعة ابن رسته: الفلك وهيئة الأرض والبلدان، يبدأ بمكة والمدينة.",
+  "longDescription": [
+    "أحمد بن عمر بن رسته، عالم من أصفهان، صنّف موسوعة «الأعلاق النفيسة»، لم يبق منها إلا جزؤها السابع في الفلك والجغرافيا.",
+    "يضمّ هذا الجزء ما جاء في الفلك وحركته، وكرويّة الأرض وثباتها في وسط الفلك، والأقاليم، ثم صفة مكة والمسجد الحرام وزمزم."
+  ],
+  "cover": {
+    "src": "/books/al-alaq-al-nafisa-1/cover.svg",
+    "alt": "غلاف الأعلاق النفيسة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2b2a",
+  "tags": [
+    "ابن رسته",
+    "الفلك",
+    "مكة"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«الأعلاق النفيسة» لـابن رسته، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0300IbnRusta/0300IbnRusta.AclaqNafisa/0300IbnRusta.AclaqNafisa.Masaha004394-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 913م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في» و«الأرض») على الرسم المعتاد."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 28,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 913,
+    "authorDeathNote": "نحو 300هـ / 913م",
+    "firstPublicationYear": 903,
+    "firstPublicationNote": "ألّفه نحو سنة 290هـ",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 913م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0300IbnRusta/0300IbnRusta.AclaqNafisa/0300IbnRusta.AclaqNafisa.Masaha004394-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

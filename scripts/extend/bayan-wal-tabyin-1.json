@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "العي",
+    "kind": "study",
+    "mood": "",
+    "description": "البيان والتبيين: العي.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لثغة واصل بن عطاء وأخباره",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان والتبيين: لثغة واصل بن عطاء وأخباره.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حروف اللثغة",
+    "kind": "study",
+    "mood": "",
+    "description": "البيان والتبيين: حروف اللثغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "اللفف",
+    "kind": "study",
+    "mood": "",
+    "description": "البيان والتبيين: اللفف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الخطباء الشعراء",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان والتبيين: الخطباء الشعراء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أثر الأسنان في البيان",
+    "kind": "study",
+    "mood": "",
+    "description": "البيان والتبيين: أثر الأسنان في البيان.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "تنافر الألفاظ والحروف",
+    "kind": "study",
+    "mood": "",
+    "description": "البيان والتبيين: تنافر الألفاظ والحروف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

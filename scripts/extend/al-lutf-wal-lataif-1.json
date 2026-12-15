@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: مقدمة.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول لطائف الصحابة والتابعين",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب الأول لطائف الصحابة والتابعين.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الثالث لطائف ملوك الإسلام",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب الثالث لطائف ملوك الإسلام.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الباب الرابع لطائف الوزراء والكبراء",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب الرابع لطائف الوزراء والكبراء.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الباب الخامس لطائف الأدباء والبلغاء",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب الخامس لطائف الأدباء والبلغاء.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الباب السادس لطائف القضاة والعلماء",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب السادس لطائف القضاة والعلماء.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الباب السابع لطائف الفلاسفة والأطباء",
+    "kind": "study",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب السابع لطائف الفلاسفة والأطباء.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الباب العاشر لطائف الفضلاء والظرفاء من كل فن وطبقة",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب العاشر لطائف الفضلاء والظرفاء من كل فن وطبقة.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الباب الحادي عشر لطائف الشعراء نثرا",
+    "kind": "desert",
+    "mood": "",
+    "description": "اللطف واللطائف: الباب الحادي عشر لطائف الشعراء نثرا.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "فصل في الذين حصروا أشعارهم على الغزل وجعلوه في نهاية الظرف لا يشوبونه بغيره",
+    "kind": "palace",
+    "mood": "",
+    "description": "اللطف واللطائف: فصل في الذين حصروا أشعارهم على الغزل وجعلوه في نهاية الظرف لا يشوبونه بغيره.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ]
+ }
+}

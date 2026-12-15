@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: مقدمة.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول في ذكر الحماقة ومعناها",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: الباب الأول في ذكر الحماقة ومعناها.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الخامس في ذكر صفات الأحمق",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: الباب الخامس في ذكر صفات الأحمق.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الباب السادس في التحذير من صحبة الأحمق",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: الباب السادس في التحذير من صحبة الأحمق.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ومنهم أزهر الحمار",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: ومنهم أزهر الحمار.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ومنهم أبو عبد الله الجصاص",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: ومنهم أبو عبد الله الجصاص.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "فصل فأما النساء المنسوبات إلى التغفيل فمنهن التي نقضت غزلها",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الحمقى والمغفّلين: فصل فأما النساء المنسوبات إلى التغفيل فمنهن التي نقضت غزلها.",
+    "prompt": "medieval Baghdad street and booksellers' market, warm orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ]
+ }
+}

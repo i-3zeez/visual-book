@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "فضل علم البلاغة",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: فضل علم البلاغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "تقسيم الكتاب وأبوابه",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: تقسيم الكتاب وأبوابه.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "البلاغة",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: البلاغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفرق بين الفصاحة والبلاغة",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: الفرق بين الفصاحة والبلاغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الثاني في الإبانة عن حد البلاغة",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: الفصل الثاني في الإبانة عن حد البلاغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "طلل الجميع لقد عفوت حميدا",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: طلل الجميع لقد عفوت حميدا.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفصل الثالث وهو القول في تفسير ما جاء عن الحكماء والعلماء في حدود البلاغة",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الصناعتين: الكتابة والشعر: الفصل الثالث وهو القول في تفسير ما جاء عن الحكماء والعلماء في حدود البلاغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

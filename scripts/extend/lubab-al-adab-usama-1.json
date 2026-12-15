@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "باب الوصايا",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: باب الوصايا.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فمما ورد في الكتاب العزيز",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: فمما ورد في الكتاب العزيز.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ومن الأحاديث في ذلك",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: ومن الأحاديث في ذلك.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ومن الأحاديث في ذلك",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: ومن الأحاديث في ذلك.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "باب السياسة",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: باب السياسة.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ومن الأحاديث",
+    "kind": "palace",
+    "mood": "",
+    "description": "لباب الآداب: ومن الأحاديث.",
+    "prompt": "Abbasid court majlis with poets and scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

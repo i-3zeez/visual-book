@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: خطبة الكتاب.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني: في آلات علم البيان وأدواته",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: الفصل الثاني: في آلات علم البيان وأدواته.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "النوع الأول: معرفة علم العربية من النحو والتصريف",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: النوع الأول: معرفة علم العربية من النحو والتصريف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "النوع الثاني: معرفة ما يحتاج إليه من اللغة",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: النوع الثاني: معرفة ما يحتاج إليه من اللغة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "النوع الثالث: معرفة أمثال العرب وأيامهم",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: النوع الثالث: معرفة أمثال العرب وأيامهم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "النوع الرابع: الاطلاع على المنظوم والمنثور",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: النوع الرابع: الاطلاع على المنظوم والمنثور.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفصل الثالث: في الحكم على المعاني",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: الفصل الثالث: في الحكم على المعاني.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الفصل الرابع: في الترجيح بين المعاني",
+    "kind": "study",
+    "mood": "",
+    "description": "المثل السائر في أدب الكاتب والشاعر: الفصل الرابع: في الترجيح بين المعاني.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

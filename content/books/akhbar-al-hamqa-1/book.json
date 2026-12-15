@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "akhbar-al-hamqa-1",
+  "title": "أخبار الحمقى والمغفّلين",
+  "subtitle": "الجزء الأول: في الحمق وصفات الأحمق وأخبار المشهورين به",
+  "author": "ابن الجوزي",
+  "authorDates": "508–597هـ / 1114–1201م",
+  "language": "ar",
+  "era": "القرن السادس الهجري، بغداد",
+  "year": 1201,
+  "category": "نوادر وطرائف",
+  "section": "adab",
+  "description": "نوادر الحمقى والمغفّلين، ليعتبر العاقل ويحمد الله على العقل ويروّح عن نفسه.",
+  "longDescription": [
+    "جعل ابن الجوزي «أخبار الحمقى» قريناً لكتاب «الأذكياء»، وذكر في مقدّمته أن النفوس تملّ فتحتاج إلى ما يروّحها، فجمع أخبار المغفّلين من كل طبقة.",
+    "يضمّ هذا الجزء المقدّمة وأبواب معنى الحمق، وصفات الأحمق، والتحذير من صحبته، وأخبار المشهورين بالحمق كجحا وأبي عبد الله الجصّاص."
+  ],
+  "cover": {
+    "src": "/books/akhbar-al-hamqa-1/cover.svg",
+    "alt": "غلاف أخبار الحمقى والمغفّلين",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f412a",
+  "tags": [
+    "ابن الجوزي",
+    "الحمق",
+    "نوادر",
+    "فكاهة"
+  ],
+  "moods": [
+    "joy",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«أخبار الحمقى والمغفّلين» لـابن الجوزي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.AkhbarHamqaWaMughaffalin/0597IbnJawzi.AkhbarHamqaWaMughaffalin.JK000004-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في» و«الأرض») على الرسم المعتاد. وحذفنا 6 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل أو ذكر خمر ومجالس شراب أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1201,
+    "authorDeathNote": "597هـ / 1201م، بغداد",
+    "firstPublicationYear": 1201,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.AkhbarHamqaWaMughaffalin/0597IbnJawzi.AkhbarHamqaWaMughaffalin.JK000004-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

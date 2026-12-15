@@ -1,0 +1,167 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "معاني الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "نقد الشعر: معاني الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "النعوت",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: النعوت.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "نعت اللفظ",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت اللفظ.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الترصيع",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: الترصيع.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "نعت القوافي",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت القوافي.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الغلو والاقتصار",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: الغلو والاقتصار.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "نعت المدح",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت المدح.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "أقسام المدح",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: أقسام المدح.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "مدح السوقة",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: مدح السوقة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "نعت الهجاء",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت الهجاء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "نعت المراثي",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت المراثي.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "نعت التشبيه",
+    "kind": "study",
+    "mood": "",
+    "description": "نقد الشعر: نعت التشبيه.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

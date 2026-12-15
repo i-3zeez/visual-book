@@ -1,0 +1,119 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: مقدمة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أغاليط الشعراء",
+    "kind": "desert",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: أغاليط الشعراء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "السهل الممتنع من شعر البحتري",
+    "kind": "study",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: السهل الممتنع من شعر البحتري.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الحشو في الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: الحشو في الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "بدء الوساطة",
+    "kind": "study",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: بدء الوساطة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "تفاوت شعر أبي نواس",
+    "kind": "study",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: تفاوت شعر أبي نواس.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "تفاوت شعر أبي تمام",
+    "kind": "study",
+    "mood": "",
+    "description": "الوساطة بين المتنبي وخصومه: تفاوت شعر أبي تمام.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

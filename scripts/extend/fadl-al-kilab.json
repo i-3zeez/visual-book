@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل الأول.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل الثاني.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل الثالث.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الرابع",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل الرابع.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الخامس",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل الخامس.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل السادس",
+    "kind": "desert",
+    "mood": "",
+    "description": "فضل الكلاب على كثير ممّن لبس الثياب: الفصل السادس.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

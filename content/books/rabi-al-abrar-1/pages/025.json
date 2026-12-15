@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rabi-al-abrar-1",
+  "number": 25,
+  "chapter": "الباب الثاني السماء والكواكب وذكر العرش والكرسي",
+  "text": "تبع بن الأقرن من ملوك اليمن.\n\nالبقاء تقلب الشمس\nوطلوعها من حيث لا تمسي\nوطلوعها بيضاء صافية\nوغروبها صفراء كالورس\nتجري على كبد السماء كما\nيجري حمام الموت بالنس",
+  "scene": {
+    "title": "الباب الثاني السماء والكواكب وذكر العرش والكرسي",
+    "description": "ربيع الأبرار ونصوص الأخيار: الباب الثاني السماء والكواكب وذكر العرش والكرسي.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rabi-al-abrar-1/images/025.svg",
+    "alt": "ربيع الأبرار ونصوص الأخيار: الباب الثاني السماء والكواكب وذكر العرش والكرسي.",
+    "status": "placeholder",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

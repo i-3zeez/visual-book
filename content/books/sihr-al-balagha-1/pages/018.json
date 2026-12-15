@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sihr-al-balagha-1",
+  "number": 18,
+  "chapter": "في سرعة الكتابة",
+  "text": "يده ضرة البرق، وقلمه فلكي الجري. يده ظئر البلاغة، وأم الكتابة، وضرة الريح، وينبوع الفضل. كان يده على القرطاس جناح طائر في سراب مائر. فلان أنامله الرياح، وخواطره البحار. فلان سريع البنان، بديع البيان. لا يحبس عنان قلمه، أو ينثر الدر في كلمه. قلمه يهيم على وجهه، غادرا رأسه في درجه. أخف من حسوة طائر، ولمعة بارق، وخلسة سارق.",
+  "scene": {
+    "title": "في سرعة الكتابة",
+    "description": "سحر البلاغة وسرّ البراعة: في سرعة الكتابة.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/sihr-al-balagha-1/images/018.svg",
+    "alt": "سحر البلاغة وسرّ البراعة: في سرعة الكتابة.",
+    "status": "placeholder",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول",
+    "kind": "desert",
+    "mood": "",
+    "description": "الحنين إلى الأوطان: الفصل الأول.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "desert",
+    "mood": "",
+    "description": "الحنين إلى الأوطان: الفصل الثاني.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "desert",
+    "mood": "",
+    "description": "الحنين إلى الأوطان: الفصل الثالث.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الرابع",
+    "kind": "desert",
+    "mood": "",
+    "description": "الحنين إلى الأوطان: الفصل الرابع.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

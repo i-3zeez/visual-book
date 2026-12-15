@@ -1,0 +1,203 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة في علم الإنشاء",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: مقدمة في علم الإنشاء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول في أصول الإنشاء",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: الباب الأول في أصول الإنشاء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كيفية الشروع في عمل مواضيع الإنشاء",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: كيفية الشروع في عمل مواضيع الإنشاء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أركان الكتابة",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: أركان الكتابة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "كيفية نظم الكلام",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: كيفية نظم الكلام.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "كيفية تهذيب الكلام وأوقات تأليفه",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: كيفية تهذيب الكلام وأوقات تأليفه.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "حقيقة الفصاحة",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: حقيقة الفصاحة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "حل الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: حل الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "التخلص والاقتضاب في مواضيع الإنشاء",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: التخلص والاقتضاب في مواضيع الإنشاء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "كيفية افتتاح مواضيع الإنشاء وختامها",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: كيفية افتتاح مواضيع الإنشاء وختامها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "كيفية عمل الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: كيفية عمل الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "وكتب في تشبيه الشوق",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: وكتب في تشبيه الشوق.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "وكتب الشيخ إبراهيم اليازجي المتوفي سنة ١٩٠٦م",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: وكتب الشيخ إبراهيم اليازجي المتوفي سنة ١٩٠٦م.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "وكتب مؤلف هذا الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: وكتب مؤلف هذا الكتاب.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "وكتب الشيخ حمزة فتح الله المتوفي سنة ١٣٣٥هـ",
+    "kind": "field",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: وكتب الشيخ حمزة فتح الله المتوفي سنة ١٣٣٥هـ.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "وكتب الشيخ طه محمود المتوفي سنة ١٣٢٥هـ",
+    "kind": "study",
+    "mood": "",
+    "description": "جواهر الأدب في أدبيات وإنشاء لغة العرب: وكتب الشيخ طه محمود المتوفي سنة ١٣٢٥هـ.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

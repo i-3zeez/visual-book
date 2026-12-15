@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tarikh-adab-al-arab-1",
+  "number": 20,
+  "chapter": "الفصل الثاني: العرب",
+  "text": "بقايا إبل وبار، فلما أهلكهم الله تعالى",
+  "scene": {
+    "title": "الفصل الثاني: العرب",
+    "description": "تاريخ آداب العرب: الفصل الثاني: العرب.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tarikh-adab-al-arab-1/images/020.svg",
+    "alt": "تاريخ آداب العرب: الفصل الثاني: العرب.",
+    "status": "placeholder",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride"
+  ]
+}

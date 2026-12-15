@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "زهر الأكم في الأمثال والحِكم: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأمثال وما يلتحق بها",
+    "kind": "study",
+    "mood": "",
+    "description": "زهر الأكم في الأمثال والحِكم: الأمثال وما يلتحق بها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "معنى المثل والحكمة",
+    "kind": "study",
+    "mood": "",
+    "description": "زهر الأكم في الأمثال والحِكم: معنى المثل والحكمة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فائدة المثل والحكمة وفضلهما",
+    "kind": "study",
+    "mood": "",
+    "description": "زهر الأكم في الأمثال والحِكم: فائدة المثل والحكمة وفضلهما.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فضل الشعر",
+    "kind": "desert",
+    "mood": "",
+    "description": "زهر الأكم في الأمثال والحِكم: فضل الشعر.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

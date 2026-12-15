@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "study",
+    "mood": "",
+    "description": "التذكرة الحمدونية: مقدمة المؤلف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول في المواعظ والآداب الدينية وسيرة السلف الأول والصالحين",
+    "kind": "study",
+    "mood": "",
+    "description": "التذكرة الحمدونية: الباب الأول في المواعظ والآداب الدينية وسيرة السلف الأول والصالحين.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الأول من كلام الرسول صلى الله عليه وسلم",
+    "kind": "study",
+    "mood": "",
+    "description": "التذكرة الحمدونية: الفصل الأول من كلام الرسول صلى الله عليه وسلم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثاني كلام القرابة رضي الله عنهم وآدابهم وآثارهم ومواعظهم",
+    "kind": "study",
+    "mood": "",
+    "description": "التذكرة الحمدونية: الفصل الثاني كلام القرابة رضي الله عنهم وآدابهم وآثارهم ومواعظهم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

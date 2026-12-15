@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "rabi-al-abrar-1",
+  "title": "ربيع الأبرار ونصوص الأخيار",
+  "subtitle": "الجزء الأول: في الأوقات والدنيا والآخرة، والسماء والكواكب",
+  "author": "الزمخشري",
+  "authorDates": "467–538هـ / 1075–1144م",
+  "language": "ar",
+  "era": "القرن السادس الهجري، خوارزم",
+  "year": 1144,
+  "category": "موسوعة أدبية",
+  "section": "adab",
+  "description": "مختارات الزمخشري من الأخبار والأشعار والحكم، في أبواب كثيرة متنوّعة.",
+  "longDescription": [
+    "جمع الزمخشري في «ربيع الأبرار» ما استحسنه من كلام الناس وأخبارهم وأشعارهم، في ثمانية وتسعين باباً، فصار من كتب المحاضرات المتداولة.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف والبابين الأول والثاني: الأوقات وذكر الدنيا والآخرة، ثم السماء والكواكب."
+  ],
+  "cover": {
+    "src": "/books/rabi-al-abrar-1/cover.svg",
+    "alt": "غلاف ربيع الأبرار ونصوص الأخيار",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f31",
+  "tags": [
+    "الزمخشري",
+    "أخبار",
+    "حكم",
+    "مختارات"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ربيع الأبرار ونصوص الأخيار» لـالزمخشري، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0550AH/blob/master/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.RabicAbrar/0538JarAllahZamakhshari.RabicAbrar.Shamela0010668-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1144م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وبدأنا من مقدّمة المؤلّف تاركين ترجمته التي كتبها المحقّق. وحذفنا 11 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل أو ذكر خمر ومجالس شراب أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1144,
+    "authorDeathNote": "538هـ / 1144م، جرجانية خوارزم",
+    "firstPublicationYear": 1144,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1144م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0550AH/blob/master/data/0538JarAllahZamakhshari/0538JarAllahZamakhshari.RabicAbrar/0538JarAllahZamakhshari.RabicAbrar.Shamela0010668-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٢ كلها» (2026-12-15 19:57Z) بعد عرض قائمة كتب الأدب والحِكمة الاثنين والسبعين ومصادرها."
+      }
+    ]
+  }
+}

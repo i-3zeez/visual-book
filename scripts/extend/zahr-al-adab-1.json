@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: مقدمة المؤلف.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الزبرقان بن بدر وعمرو بن الأهتم بين يدي رسول الله",
+    "kind": "field",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: الزبرقان بن بدر وعمرو بن الأهتم بين يدي رسول الله.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "من وصف الكلام بالسحر",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: من وصف الكلام بالسحر.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ما يستملح مما قيل في حسن الحديث",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: ما يستملح مما قيل في حسن الحديث.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بنو العجلان والنجاشي الحارثي",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: بنو العجلان والنجاشي الحارثي.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "شذور من كلام الرسول",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: شذور من كلام الرسول.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "النضر بن الحارث",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: النضر بن الحارث.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "خطبة أبي بكر يوم موت الرسول",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: خطبة أبي بكر يوم موت الرسول.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "عود إلى المختار من كلام أبي بكر",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: عود إلى المختار من كلام أبي بكر.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "من شعر عمر يوم فتح مكة",
+    "kind": "field",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: من شعر عمر يوم فتح مكة.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ومن كلام عثمان بن عفان رضي الله عنه",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: ومن كلام عثمان بن عفان رضي الله عنه.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ومن كلام على بن أبي طالب رضي الله عنه",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: ومن كلام على بن أبي طالب رضي الله عنه.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "وصف ضرار الصدائي لمعاوية عليا",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: وصف ضرار الصدائي لمعاوية عليا.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "من شعر علي",
+    "kind": "garden",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: من شعر علي.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "رجع إلى كلام أهل البيت",
+    "kind": "city",
+    "mood": "",
+    "description": "زهر الآداب وثمر الألباب: رجع إلى كلام أهل البيت.",
+    "prompt": "Andalusian garden with fountain and arches, roses and cypress, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

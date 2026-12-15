@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "باب المثل في حفظ اللسان وما يؤمر به منه للتقوى وسلامة الدين مع الموعظة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب المثل في حفظ اللسان وما يؤمر به منه للتقوى وسلامة الدين مع الموعظة.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب حفظ اللسان لما يخاف على أهله من عقوبات الدنيا",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب حفظ اللسان لما يخاف على أهله من عقوبات الدنيا.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "باب الرجل يعرف بالكذب حتى يرد صدقه لذلك",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الرجل يعرف بالكذب حتى يرد صدقه لذلك.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "باب إصابة الرجل في منطقه مرة وأخطائه مرة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب إصابة الرجل في منطقه مرة وأخطائه مرة.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "باب سوء المسألة والإجابة في المنطق",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب سوء المسألة والإجابة في المنطق.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "باب إعلان السر وإبداؤه بعد كتمانه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب إعلان السر وإبداؤه بعد كتمانه.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "باب الحديث يستذكر به حديث غيره",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الحديث يستذكر به حديث غيره.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "باب الامتنان بالصنيعة التي قد انتفع بها الممتن",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الامتنان بالصنيعة التي قد انتفع بها الممتن.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "الوفاء من الله بمكان",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: الوفاء من الله بمكان.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "باب الملاحاة والتشاتم",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الملاحاة والتشاتم.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "باب الخلف في المواعيد",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الخلف في المواعيد.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "باب الرجل العزيز المنيع الذي يعز به الذليل ويذل به العزيز",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الرجل العزيز المنيع الذي يعز به الذليل ويذل به العزيز.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "باب الرجل تكون له نباهة الذكر ولا منظر عنده، أو يكون لا قديم له",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الرجل تكون له نباهة الذكر ولا منظر عنده، أو يكون لا قديم له.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "باب الرجل المصيب بالمظنون حتى كأنه يرى الظن عيانا",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: باب الرجل المصيب بالمظنون حتى كأنه يرى الظن عيانا.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "ما فجر غيور قط",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأمثال: ما فجر غيور قط.",
+    "prompt": "Bedouin encampment in the Arabian desert at dusk, camels and tents, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

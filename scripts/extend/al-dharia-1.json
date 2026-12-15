@@ -1,0 +1,251 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: مقدمة المؤلف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول: في أحوال الإنسان وقواه وفضيلته وأخلاقه",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: الفصل الأول: في أحوال الإنسان وقواه وفضيلته وأخلاقه.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مثل أهل الدنيا وما رشحوا له",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: مثل أهل الدنيا وما رشحوا له.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ماهية الإنسان وكيفية تركيبه",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: ماهية الإنسان وكيفية تركيبه.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في قوى الإنسان",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: في قوى الإنسان.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "تعاون القوى الروحانية وحيفية إدراكها",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: تعاون القوى الروحانية وحيفية إدراكها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "بيان فضيلة الإنسان على سائر الحيوانات",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: بيان فضيلة الإنسان على سائر الحيوانات.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "بيان ما به يفضل الإنسان",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: بيان ما به يفضل الإنسان.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ما لأجله أوجد الإنسان",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: ما لأجله أوجد الإنسان.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الفرق بين محارم الشريعة وبين العبادة وعمارة الأرض",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: الفرق بين محارم الشريعة وبين العبادة وعمارة الأرض.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "كون طهارة النفس شرطا في صحة خلافة الله تعالى وكمال عبادته",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: كون طهارة النفس شرطا في صحة خلافة الله تعالى وكمال عبادته.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "فيما يفنى إليه في طهارة النفس",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: فيما يفنى إليه في طهارة النفس.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "بيان منازعة الهوى للعقل",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: بيان منازعة الهوى للعقل.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الفرق بين ما يسومه العقل وبين ما يسومه الهوى",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: الفرق بين ما يسومه العقل وبين ما يسومه الهوى.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "حصول الخلق المحمود بطهارة النفس",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: حصول الخلق المحمود بطهارة النفس.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "الفرق بين الطبع والسجية والخلق والعادة",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: الفرق بين الطبع والسجية والخلق والعادة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "إمكان تغيير الخلق",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: إمكان تغيير الخلق.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "17": [
+   {
+    "title": "صعوبة إصلاح القوة الشهوية وما في هذه التوة من المنفعة والمضرة",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: صعوبة إصلاح القوة الشهوية وما في هذه التوة من المنفعة والمضرة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "18": [
+   {
+    "title": "في ازدياد الإنسان في الفضائل والرذائل بتعاطيها",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: في ازدياد الإنسان في الفضائل والرذائل بتعاطيها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "19": [
+   {
+    "title": "الفرق بين ما يحمد ويذم من التخلق",
+    "kind": "study",
+    "mood": "",
+    "description": "الذريعة إلى مكارم الشريعة: الفرق بين ما يحمد ويذم من التخلق.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

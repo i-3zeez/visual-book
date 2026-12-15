@@ -1,5 +1,5 @@
 import { IntentLink as Link } from "./IntentLink";
-import { ViewTransition, type ReactElement } from "react";
+import type { ReactElement } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { LogoMark, LogoRays } from "./Logo";
 import { MusicToggle } from "./BackgroundMusic";
@@ -54,8 +54,7 @@ function SocialStrip() {
 
 export function SiteHeader() {
   return (
-    // الترويسة لا تنزلق مع الصفحة (انظر globals.css)
-    <ViewTransition name="site-header">
+    <>
       <header className="site-header">
         <div className="container">
           <Link href="/" className="brand" data-touch-fx="" aria-label="منصّة مَرقوم — المكتبة">
@@ -72,7 +71,7 @@ export function SiteHeader() {
           </div>
         </div>
       </header>
-    </ViewTransition>
+    </>
   );
 }
 

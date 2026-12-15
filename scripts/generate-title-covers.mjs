@@ -1919,6 +1919,11 @@ BOOKS["zahr-al-akam-1"] = { bg: ["#08110d", "#1e4736", "#4fa582"], frame: "ring"
 <line x1="-170" y1="120" x2="170" y2="120" stroke-width="5"/>
 ${sky([[-120,-130,6],[100,-140,5],[140,-80,4],[40,-160,3],[-160,-60,3]])}${crescent(60, -100, 18, 30)}` };
 
+BOOKS["al-sila-1"] = { bg: ["#080b11", "#1e2e47", "#4f71a5"], frame: "ring", art: `
+<path d="M0,-90 C-50,-120 -120,-115 -160,-95 L-160,110 C-120,90 -50,90 0,120 C50,90 120,90 160,110 L160,-95 C120,-115 50,-120 0,-90 Z" stroke-width="5"/>
+<line x1="0" y1="-90" x2="0" y2="120" stroke-width="4"/>
+${[-55, -25, 5, 35, 65].map((y) => `<line x1="-135" y1="${y}" x2="-30" y2="${y - 6}" stroke-width="3"/><line x1="30" y1="${y - 6}" x2="135" y2="${y}" stroke-width="3"/>`).join("")}${star(0, -140, 9)}` };
+
 const only = process.argv.slice(2);
 for (const [slug, spec] of Object.entries(BOOKS)) {
   if (only.length && !only.includes(slug)) continue;

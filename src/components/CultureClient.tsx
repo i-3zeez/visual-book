@@ -152,17 +152,15 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
         <>
         {!loaded ? <p className="acc-muted">…</p> : (
           <>
-            <h3 className="acc-sub">كتب أقرأها حاليًّا</h3>
+            <h3 className="acc-sub acc-sub-row">
+              <span>كتب أقرأها حاليًّا</span>
+              {!!now.length && <Link href="/account/continue" className="acc-sub-more">عرض الكل ({arabicNumber(now.length)}) <span aria-hidden>←</span></Link>}
+            </h3>
             {now.length ? (
               <ul className="acc-tiles">
                 {now.map((r) => <BookTile key={r.book.slug} b={r.book}><ProgressLine r={r} /></BookTile>)}
               </ul>
             ) : <Empty>افتح أيّ كتاب أو قصيدة أو خاطرة وضع الفاصل حيث وقفت، فتظهر هنا.</Empty>}
-
-            <Link href="/account/continue" className="acc-continue">
-              <span><strong>استكمال القراءة</strong><small>{now.length ? `${arabicNumber(now.length)} من الكتب تنتظرك، كلٌّ من حيث توقّفت` : "الكتب التي فتحتها ولم تُكملها"}</small></span>
-              <span aria-hidden>←</span>
-            </Link>
 
             <h3 className="acc-sub">كتب أتمَمتُ قراءتها</h3>
             {finished.length ? (
@@ -175,7 +173,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
               </ul>
             ) : <Empty>حين تُتمّ كتاباً اضغط «أتممت قراءته» في صفحته، أو يُضاف وحده حين تضع الفاصل على آخر صفحة.</Empty>}
 
-            <h3 className="acc-sub">قائمة رَغَباتي من الكتب</h3>
+            <h3 className="acc-sub">كتب أَرغَب في قراءتها</h3>
             {want.length ? (
               <ul className="acc-tiles">
                 {want.map((b) => (

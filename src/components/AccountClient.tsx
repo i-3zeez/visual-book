@@ -514,9 +514,18 @@ function PersonalIdentity({ profile, setProfile, email, userId }: MemberCtx) {
           <p className="acs-meta">بريدك الحالي: <bdi dir="ltr">{email}</bdi></p>
           {emailChanged && <p className="acc-sent" role="status">تمّ تأكيد بريدك ✓</p>}
           {emailState.sent ? (
-            <p className="acc-sent" role="status">
-              أرسلنا رابط تأكيد إلى <bdi dir="ltr">{emailState.sent}</bdi>. لن يتغيّر بريدك حتى تضغط الرابط في الرسالة (وقد يصلك تأكيد على بريدك الحالي أيضاً).
-            </p>
+            <div className="acc-verify" role="status">
+              <p className="acc-verify-title">الرجاء التحقُّق من البريد الجديد المُدخَل</p>
+              <p className="acc-sent">
+                أرسلنا رابط تأكيد إلى <bdi dir="ltr">{emailState.sent}</bdi>. لن يتغيّر بريدك حتى تضغط الرابط في الرسالة (وقد يصلك تأكيد على بريدك الحالي أيضاً).
+              </p>
+              <p className="acc-muted acc-small">
+                ما لقيت الرسالة في الوارد؟ تفقّد مجلّد البريد الغير هام (Junk / Spam).
+              </p>
+              <button className="acc-link" type="button" onClick={() => setEmailState({})}>
+                غيّر البريد المُدخَل أو أعد الإرسال
+              </button>
+            </div>
           ) : (
             <form className="acs-inline" onSubmit={onEmail} noValidate>
               <input type="email" dir="ltr" autoComplete="email" inputMode="email" value={newEmail} aria-label="البريد الجديد"

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { ArtGallery } from "@/components/Art";
-import { getAllArtworks } from "@/lib/art";
+import { commonsImage, commonsPage, getAllArtworks } from "@/lib/art";
 import { FIELD_LABELS, getSchool, getSchoolMembers, getSchoolSlugs } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import { getPersonLinker } from "@/lib/person-links";
@@ -54,6 +54,13 @@ export default async function SchoolPage({ params }: Props) {
           <p>{linkPeople(s.summary, { linker })}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        {s.image && (
+          <figure className="pp-school-figure">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={commonsImage(s.image.commons, 1200)} alt={s.image.caption ?? s.name} decoding="async" />
+            <figcaption>{s.image.caption && <>{s.image.caption} · </>}<a href={commonsPage(s.image.commons)} target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a></figcaption>
+          </figure>
+        )}
         <nav className="pp-toc pp-toc-center" aria-label="أقسام المدرسة">
           {toc.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
         </nav>

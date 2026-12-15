@@ -61,7 +61,8 @@
   "works": [
     {
       "title": "كتاب العين",
-      "kind": "معجم"
+      "kind": "معجم",
+      "ref": { "type": "book", "slug": "kitab-al-ayn-1" }
     },
     {
       "title": "علم العروض",
@@ -70,7 +71,8 @@
     {
       "title": "علامات الشكل",
       "kind": "ابتكار في الكتابة"
-    }
+    },
+    { "title": "الجمل في النحو", "kind": "نحو", "ref": { "type": "book", "slug": "al-jumal-fi-al-nahw-1" } }
   ],
   "journeys": [
     {

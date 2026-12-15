@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب المقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: خطبة الكتاب المقدمة.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الأول.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الأول: المزاج",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الأول: المزاج.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثاني أمزجة الأعضاء",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الثاني أمزجة الأعضاء.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الثالث أمزجة الأسنان والأجناس",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الثالث أمزجة الأسنان والأجناس.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل الأول ماهية الخلط وأقسامه",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الأول ماهية الخلط وأقسامه.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الفصل الثاني كيفية تولد الأخلاط",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: الفصل الثاني كيفية تولد الأخلاط.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ماهية العضو وأقسامه",
+    "kind": "study",
+    "mood": "",
+    "description": "القانون في الطب: ماهية العضو وأقسامه.",
+    "prompt": "medieval Islamic physicians in a bimaristan with herbs, jars and manuscripts, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

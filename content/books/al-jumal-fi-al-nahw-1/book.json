@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-jumal-fi-al-nahw-1",
+  "title": "الجمل في النحو",
+  "subtitle": "الجزء الأول: وجوه النصب والرفع",
+  "author": "الخليل بن أحمد الفراهيدي",
+  "authorDates": "100–170هـ / 718–786م",
+  "language": "ar",
+  "era": "العصر العباسي، البصرة",
+  "year": 786,
+  "category": "نحو",
+  "section": "adab",
+  "description": "كتاب في جمل الإعراب: وجوه الرفع والنصب والجرّ والجزم، وأحكام الألفات واللامات والهاءات، بالشواهد من الشعر والقرآن.",
+  "longDescription": [
+    "نُسب الكتاب إلى الخليل بن أحمد، وفي نسبته إليه خلاف بين الباحثين، وهو على كل حال من كتب النحو المتقدّمة.",
+    "يضمّ هذا الجزء وجوه النصب ووجوه الرفع."
+  ],
+  "cover": {
+    "src": "/books/al-jumal-fi-al-nahw-1/cover.svg",
+    "alt": "غلاف الجمل في النحو",
+    "overlayTitle": true
+  },
+  "accentColor": "#5d2a5f",
+  "tags": [
+    "الخليل",
+    "النحو",
+    "الإعراب"
+  ],
+  "moods": [
+    "wisdom"
+  ],
+  "source": {
+    "name": "«الجمل في النحو» لـالخليل بن أحمد الفراهيدي، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0175AH/blob/master/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الكتاب منسوب إلى الخليل بن أحمد (ت نحو 170هـ / 786م)، ومؤلّفه على كل حال من المتقدّمين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. والكتاب منسوب إلى الخليل، وفي نسبته خلاف. وحذفنا 5 من المواضع (بيتاً أو جملة أو خبراً قصيراً) فيها غزل فاحش أو فحش في القول أو طعن لا يليق، لا تناسب منهج المنصّة، دون مساس ببقية الكتاب."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 786,
+    "authorDeathNote": "نحو 170هـ / 786م، البصرة",
+    "firstPublicationYear": 786,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الكتاب منسوب إلى الخليل بن أحمد (ت نحو 170هـ / 786م)، ومؤلّفه على كل حال من المتقدّمين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0175AH/blob/master/data/0170KhalilFarahidi/0170KhalilFarahidi.JumalFiNahw/0170KhalilFarahidi.JumalFiNahw.Shamela0006961-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: مقدّمة المؤلّف.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "وجوب السياسة",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: وجوب السياسة.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحاجة إلى السياسة",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: الحاجة إلى السياسة.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قرناء السوء وأثرهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: قرناء السوء وأثرهم.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "السيرة العادلة",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: السيرة العادلة.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "في دور التمييز",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: في دور التمييز.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "واجب السيد نحو الخدم",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: واجب السيد نحو الخدم.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الخادم شريك سيده في النعمة",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب السياسة: الخادم شريك سيده في النعمة.",
+    "prompt": "Abbasid court majlis with scholars on carpets, lanterns, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

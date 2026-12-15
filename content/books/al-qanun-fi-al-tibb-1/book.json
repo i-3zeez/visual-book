@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-qanun-fi-al-tibb-1",
+  "title": "القانون في الطب",
+  "subtitle": "الجزء الأول: خطبة الكتاب وأوّل الكلّيات",
+  "author": "ابن سينا",
+  "authorDates": "370–428هـ / 980–1037م",
+  "language": "ar",
+  "era": "العصر العباسي، بخارى وأصفهان وهمذان",
+  "year": 1037,
+  "category": "طب",
+  "section": "philosophy",
+  "description": "موسوعة ابن سينا الطبية التي دُرّست في الشرق والغرب قروناً، تبدأ بالكلّيات: حدّ الطب وموضوعه، والأركان والأمزجة والأخلاط والأعضاء.",
+  "longDescription": [
+    "قسّم ابن سينا «القانون» خمسة كتب: الكلّيات، والأدوية المفردة، والأمراض الخاصة بعضو عضو، والأمراض العامة، والأدوية المركّبة. وتُرجم إلى اللاتينية في القرن الثاني عشر وظلّ عمدة الطب في أوروبا إلى القرن السابع عشر.",
+    "يضمّ هذا الجزء خطبة الكتاب وأوائل الكتاب الأول: حدّ الطب، والأمزجة، والأخلاط، وأوّل الكلام في الأعضاء."
+  ],
+  "cover": {
+    "src": "/books/al-qanun-fi-al-tibb-1/cover.svg",
+    "alt": "غلاف القانون في الطب",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a435f",
+  "tags": [
+    "ابن سينا",
+    "الطب",
+    "تاريخ العلوم"
+  ],
+  "moods": [
+    "wisdom",
+    "wonder"
+  ],
+  "source": {
+    "name": "«القانون في الطب» لـابن سينا، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا الأقواس التي وضعتها الطبعة حول العناوين."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 28,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1037,
+    "authorDeathNote": "رمضان 428هـ / 1037م، همذان",
+    "firstPublicationYear": 1037,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.QanunFiTibb/0428IbnSina.QanunFiTibb.Shamela0010706-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

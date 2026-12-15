@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-rasail-al-kindi",
+  "title": "من رسائل الكندي",
+  "subtitle": "رسالتان: في العقل، وفي ماهية النوم والرؤيا",
+  "author": "الكندي",
+  "authorDates": "نحو 185–260هـ / 801–873م",
+  "language": "ar",
+  "era": "العصر العباسي، الكوفة وبغداد",
+  "year": 873,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "description": "رسالتان لفيلسوف العرب الكندي: الأولى في أنواع العقل على رأي أفلاطون وأرسطو، والثانية في حقيقة النوم والرؤيا وقوى النفس.",
+  "longDescription": [
+    "الكندي أوّل فلاسفة الإسلام، كتب رسائله لتلامذته وللخلفاء بعبارة موجزة، فوضع كثيراً من مصطلحات الفلسفة العربية.",
+    "الرسالتان هنا كاملتان."
+  ],
+  "cover": {
+    "src": "/books/min-rasail-al-kindi/cover.svg",
+    "alt": "غلاف من رسائل الكندي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f55",
+  "tags": [
+    "الكندي",
+    "العقل",
+    "النوم",
+    "فلسفة إسلامية"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "«من رسائل الكندي» لـالكندي، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0275AH/blob/master/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiCaql/0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 873م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كامل إلا ما ذُكر. ونسختا الرسالتين من مشروع ALCorpus (رسالة في العقل، ورسالة في ماهية النوم والرؤيا). وأثبتنا الياء المنقوطة في أواخر مثل «في» و«هي» و«الذي»."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 873,
+    "authorDeathNote": "نحو 260هـ / 873م، بغداد",
+    "firstPublicationYear": 873,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 873م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0275AH/blob/master/data/0256IbnIshaqKindi/0256IbnIshaqKindi.FiCaql/0256IbnIshaqKindi.FiCaql.ALCorpus00008-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

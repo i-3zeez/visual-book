@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "slug": "risalat-al-nafs-al-natiqa",
+  "title": "رسالة في معرفة النفس الناطقة وأحوالها",
+  "subtitle": "الرسالة كاملة",
+  "author": "ابن سينا",
+  "authorDates": "370–428هـ / 980–1037م",
+  "language": "ar",
+  "era": "العصر العباسي، بخارى وأصفهان وهمذان",
+  "year": 1037,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "description": "رسالة قصيرة يثبت فيها ابن سينا أن جوهر النفس غير جوهر البدن، ويتكلّم في بقائها بعد الموت ومراتب النفوس في السعادة والشقاوة.",
+  "longDescription": [
+    "كتب ابن سينا هذه الرسالة بالعربية في أواخر حياته موجزةً لما فصّله في «الشفاء» و«النجاة» من علم النفس، بعبارة قريبة لغير المتخصّصين.",
+    "الرسالة هنا كاملة في فصولها الثلاثة وخاتمتها."
+  ],
+  "cover": {
+    "src": "/books/risalat-al-nafs-al-natiqa/cover.svg",
+    "alt": "غلاف رسالة في معرفة النفس الناطقة وأحوالها",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a4e",
+  "tags": [
+    "ابن سينا",
+    "النفس",
+    "فلسفة إسلامية"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«رسالة في معرفة النفس الناطقة وأحوالها» لـابن سينا، كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.MacrifatNafsNatiq/0428IbnSina.MacrifatNafsNatiq.Hindawi018403864-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كامل إلا ما ذُكر. ونسخة المدوّنة من مؤسسة هنداوي، أخذنا منها نص الرسالة وحده."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، مجالس الأدب والبادية والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Arabic manuscript miniature style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1037,
+    "authorDeathNote": "رمضان 428هـ / 1037م، همذان",
+    "firstPublicationYear": 1037,
+    "firstPublicationNote": "أُلّف في حياة مؤلّفه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1037م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0428IbnSina/0428IbnSina.MacrifatNafsNatiq/0428IbnSina.MacrifatNafsNatiq.Hindawi018403864-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٣ كلها» (2026-12-15 21:01Z) بعد عرض قائمة مؤلّفات ابن سينا والرازي والخليل والكندي ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "كلمة الإخلاص: مقدّمة المؤلّف.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "كلمة الإخلاص: القسم الأول.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القسم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "كلمة الإخلاص: القسم الثاني.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "كلمة الإخلاص: القسم الثالث.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "القسم الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "كلمة الإخلاص: القسم الرابع.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

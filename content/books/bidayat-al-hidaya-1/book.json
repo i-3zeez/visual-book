@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "slug": "bidayat-al-hidaya-1",
+  "title": "بداية الهداية",
+  "subtitle": "الجزء الأول",
+  "author": "أبو حامد الغزالي",
+  "authorDates": "450–505هـ / 1058–1111م",
+  "language": "ar",
+  "era": "العصر العباسي السلجوقي، بغداد وطوس",
+  "year": 1111,
+  "category": "خواطر",
+  "description": "رسالة الغزالي في آداب اليوم والليلة من الاستيقاظ إلى النوم، ثم في اجتناب المعاصي وآداب الصحبة، كتبها مدخلاً لطالب الهداية.",
+  "longDescription": [
+    "أبو حامد الغزالي فقيه ومتكلّم من طوس، درّس في النظامية ببغداد ثم اعتزل للعبادة والتأليف، وصاحب «إحياء علوم الدين».",
+    "الجزء الأول: المقدّمة وآداب الطاعات."
+  ],
+  "cover": {
+    "src": "/books/bidayat-al-hidaya-1/cover.svg",
+    "alt": "غلاف بداية الهداية",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a365f",
+  "tags": [
+    "مواعظ",
+    "الغزالي",
+    "آداب"
+  ],
+  "moods": [
+    "serenity",
+    "wisdom",
+    "hope"
+  ],
+  "source": {
+    "name": "«بداية الهداية» لـأبو حامد الغزالي، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0525AH/blob/master/data/0505Ghazali/0505Ghazali.BidayatHidaya/0505Ghazali.BidayatHidaya.Shamela0012718-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1111م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في») على الرسم المعتاد. وحذفنا 1 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 21,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1111,
+    "authorDeathNote": "توفي بطوس سنة 505هـ / 1111م",
+    "firstPublicationYear": 1111,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (450–505هـ / 1058–1111م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1111م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0525AH/blob/master/data/0505Ghazali/0505Ghazali.BidayatHidaya/0505Ghazali.BidayatHidaya.Shamela0012718-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "الثبات عند الممات: مقدّمة المؤلّف.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل وأما ثواب الصابر على فقد الأولاد",
+    "kind": "study",
+    "mood": "",
+    "description": "الثبات عند الممات: فصل وأما ثواب الصابر على فقد الأولاد.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر ما نقل من ذلك عن إدريس عليه السلام",
+    "kind": "study",
+    "mood": "",
+    "description": "الثبات عند الممات: ذكر ما نقل من ذلك عن إدريس عليه السلام.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-dumu",
+  "title": "الدموع",
+  "author": "محمد السباعي",
+  "authorDates": "1881–1931م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1931,
+  "category": "خواطر",
+  "description": "قصّة قصيرة حزينة عرّبها محمد السباعي عن أصل أوروبي، وقدّم لها بكلمة في الدموع وحكمتها، بأسلوبه البليغ.",
+  "longDescription": [
+    "محمد السباعي أديب ومترجم مصري، نقل كثيراً من الأدب الإنجليزي إلى العربية بلغة بليغة.",
+    "النص كاملاً."
+  ],
+  "cover": {
+    "src": "/books/al-dumu/cover.svg",
+    "alt": "غلاف الدموع",
+    "overlayTitle": true
+  },
+  "accentColor": "#355f2a",
+  "tags": [
+    "خواطر",
+    "محمد السباعي"
+  ],
+  "moods": [
+    "sorrow",
+    "contemplation",
+    "tenderness"
+  ],
+  "source": {
+    "name": "«الدموع» لـمحمد السباعي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1350MuhammadSibaci/1350MuhammadSibaci.Dumuc/1350MuhammadSibaci.Dumuc.Hindawi036246180-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المعرّب محمد السباعي توفي سنة 1931م، والأصل الأوروبي أقدم منه: النص ملك عام بمعياري الخمسين والسبعين سنة.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. الكتاب كامل إلا ما ذُكر. والكتاب تعريب محمد السباعي (توفي 1931) ولم يُذكر فيه اسم مؤلّف الأصل الأوروبي."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 20,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1931,
+    "authorDeathNote": "توفي بالقاهرة سنة 1931م",
+    "firstPublicationYear": 1931,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المعرّب محمد السباعي توفي سنة 1931م، والأصل الأوروبي أقدم منه: النص ملك عام بمعياري الخمسين والسبعين سنة.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1350MuhammadSibaci/1350MuhammadSibaci.Dumuc/1350MuhammadSibaci.Dumuc.Hindawi036246180-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1931م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

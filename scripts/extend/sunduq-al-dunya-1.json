@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: مقدمة.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "شذوذ الأدباء",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: شذوذ الأدباء.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصغار والكبار",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: الصغار والكبار.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الحقائق البارزة في حياتي",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: الحقائق البارزة في حياتي.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "اللغة العربية بلا معلم",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: اللغة العربية بلا معلم.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أشق المحادثات",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: أشق المحادثات.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "من ذكريات الصبا: بين رجال الليل",
+    "kind": "study",
+    "mood": "",
+    "description": "صندوق الدنيا: من ذكريات الصبا: بين رجال الليل.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ]
+ }
+}

@@ -35,7 +35,7 @@
   "works": [
     { "title": "الموسيقى", "year": 1905, "kind": "مقالة" },
     { "title": "الأرواح المتمرّدة", "year": 1908, "kind": "قصص" },
-    { "title": "الأجنحة المتكسّرة", "year": 1912, "kind": "رواية قصيرة" },
+    { "title": "الأجنحة المتكسّرة", "year": 1912, "kind": "رواية قصيرة", "ref": {"type": "book", "slug": "al-ajniha-al-mutakassira-1"} },
     { "title": "دمعة وابتسامة", "year": 1914, "kind": "خواطر", "ref": { "type": "book", "slug": "damaa-wa-ibtisama" } },
     { "title": "المواكب", "year": 1919, "kind": "قصيدة" },
     { "title": "العواصف", "year": 1920, "kind": "مقالات وقصص" },

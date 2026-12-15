@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "الحثّ على طلب العلم: القسم الأول.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "الحثّ على طلب العلم: القسم الثاني.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القسم الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "الحثّ على طلب العلم: القسم الثالث.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "الحثّ على طلب العلم: القسم الرابع.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

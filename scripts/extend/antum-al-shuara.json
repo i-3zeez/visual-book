@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ربة الشعر",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: ربة الشعر.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الشاعر والوطن",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: الشاعر والوطن.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشاعر والفيلسوف",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: الشاعر والفيلسوف.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الألم الشخصي والقومي",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: الألم الشخصي والقومي.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الدموع",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: الدموع.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "دموع الشاعر",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: دموع الشاعر.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ندب وانتداب",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: ندب وانتداب.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "خمس عشرة وصية أخرى للشعراء",
+    "kind": "study",
+    "mood": "",
+    "description": "أنتم الشعراء: خمس عشرة وصية أخرى للشعراء.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

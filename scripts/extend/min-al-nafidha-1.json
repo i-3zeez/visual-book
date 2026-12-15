@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم الأول.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم الثاني.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القسم الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم الثالث.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القسم الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم الرابع.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "القسم الخامس",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم الخامس.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "القسم السادس",
+    "kind": "study",
+    "mood": "",
+    "description": "من النافذة: القسم السادس.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

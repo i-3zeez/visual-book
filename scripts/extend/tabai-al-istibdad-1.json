@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "فاتحة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "طبائع الاستبداد: فاتحة الكتاب.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "مقدمة",
+    "kind": "study",
+    "mood": "",
+    "description": "طبائع الاستبداد: مقدمة.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ما هو الاستبداد",
+    "kind": "study",
+    "mood": "",
+    "description": "طبائع الاستبداد: ما هو الاستبداد.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الاستبداد والدين",
+    "kind": "study",
+    "mood": "",
+    "description": "طبائع الاستبداد: الاستبداد والدين.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الاستبداد والعلم",
+    "kind": "study",
+    "mood": "",
+    "description": "طبائع الاستبداد: الاستبداد والعلم.",
+    "prompt": "19th century Ottoman-era study with books, window over Cairo or Istanbul rooftops, warm painting, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ]
+ }
+}

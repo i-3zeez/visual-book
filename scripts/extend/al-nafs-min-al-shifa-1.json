@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "صدر الكتاب: الفنّ السادس من الطبيعيات",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: صدر الكتاب: الفنّ السادس من الطبيعيات.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول: في إثبات النفس وتحديدها من حيث هي نفس",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: الفصل الأول: في إثبات النفس وتحديدها من حيث هي نفس.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني: في ذكر ما قاله القدماء في النفس وجوهرها ونقضه",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: الفصل الثاني: في ذكر ما قاله القدماء في النفس وجوهرها ونقضه.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث: في أن النفس داخلة في مقولة الجوهر",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: الفصل الثالث: في أن النفس داخلة في مقولة الجوهر.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الرابع: في تبيين أن اختلاف أفاعيل النفس لاختلاف قواها",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: الفصل الرابع: في تبيين أن اختلاف أفاعيل النفس لاختلاف قواها.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الفصل الخامس: في تعديد قوى النفس على سبيل التصنيف",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب النفس: الفصل الخامس: في تعديد قوى النفس على سبيل التصنيف.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

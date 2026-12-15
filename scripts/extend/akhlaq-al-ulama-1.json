@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "باب ذكر ما جاءت به السنن والآثار من فضل العلماء في الدنيا والآخرة",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: باب ذكر ما جاءت به السنن والآثار من فضل العلماء في الدنيا والآخرة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر صفته في مشيه إلى العلماء",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: ذكر صفته في مشيه إلى العلماء.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "صفته إذا عرف بالعلم",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: صفته إذا عرف بالعلم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر صفة مناظرة هذا العالم",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: ذكر صفة مناظرة هذا العالم.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر أخلاق هذا العالم ومعاشرته لمن عاشره من سائر الخلق",
+    "kind": "study",
+    "mood": "",
+    "description": "أخلاق العلماء: ذكر أخلاق هذا العالم ومعاشرته لمن عاشره من سائر الخلق.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: خطبة الكتاب.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المنطق",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: المنطق.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "لا يمكن لفرد واحد إدراك كل العلوم",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: لا يمكن لفرد واحد إدراك كل العلوم.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "موافقة الشريعة لمناهج الفلسفة",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: موافقة الشريعة لمناهج الفلسفة.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "استحالة الإجماع العام",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: استحالة الإجماع العام.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "تكفير الغزالي لفلاسفة الإسلام",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: تكفير الغزالي لفلاسفة الإسلام.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "تأويل بعض الآيات: ويدل ظاهرها على وجود قبل وجود العالم",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: تأويل بعض الآيات: ويدل ظاهرها على وجود قبل وجود العالم.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "خطأ الحاكم وخطأ العالم أي خطأ معذور",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: خطأ الحاكم وخطأ العالم أي خطأ معذور.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "تأويل ظاهر الآيات والأحاديث: أهل البرهان وأهل القياس",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: تأويل ظاهر الآيات والأحاديث: أهل البرهان وأهل القياس.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "اختلاف العلماء في أحوال المعاد",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: اختلاف العلماء في أحوال المعاد.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "تقسيم المنطق والبرهان",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: تقسيم المنطق والبرهان.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "لا يجوز أن يكتب للعامة ما لا يدركونه: أباح التأويل للجمهور فقد أفسده",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: لا يجوز أن يكتب للعامة ما لا يدركونه: أباح التأويل للجمهور فقد أفسده.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ما أخطأ فيه الأشعريون",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: ما أخطأ فيه الأشعريون.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "كيفية التوفيق بين الحكمة والشريعة",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: كيفية التوفيق بين الحكمة والشريعة.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "المسألة التي ذكرها الشيخ أبو الوليد: في فضل المقال رضي الله عنه",
+    "kind": "study",
+    "mood": "",
+    "description": "فصل المقال: المسألة التي ذكرها الشيخ أبو الوليد: في فضل المقال رضي الله عنه.",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

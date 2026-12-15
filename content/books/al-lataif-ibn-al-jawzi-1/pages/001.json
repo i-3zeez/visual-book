@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-lataif-ibn-al-jawzi-1",
+  "number": 1,
+  "chapter": "مقدّمة المؤلّف",
+  "text": "بسم الله الرحمن الرحيم\n\nقال الشيخ الإمام العالم الحافظ، إمام وقته، وفريد عصره، وعلامة دهره، جمال الدين أبو الفرج عبد الرحمن بن علي بن الجوزي: الحمد لله على ما يوليه، حمدا يرضيه، وصلى الله على من اجتمعت كل المعالم فيه، وقرن اسمه باسم الحق عند الذكر ويكفيه، وعلى آله وأصحابه وتابعيه.\n\nهذا الكتاب رقت عباراته، ودقت إشارته، نثرته عند الإملاء نثرا من فنون، فهو نصيب أكف لا تلتقط الدون، جعلته طرازا على ثوب الوعظ، وفصا لخاتم اللفظ، يعمل في القلب قبل السمع، وغلى الله الرغبة في النفع.",
+  "scene": {
+    "title": "مقدّمة المؤلّف",
+    "description": "اللطائف: مقدّمة المؤلّف.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-lataif-ibn-al-jawzi-1/images/001.svg",
+    "alt": "اللطائف: مقدّمة المؤلّف.",
+    "status": "placeholder",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

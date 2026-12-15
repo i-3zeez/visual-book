@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "تلبيس إبليس: خطبة الكتاب.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول: الأمر بلزوم السنة والجماعة",
+    "kind": "study",
+    "mood": "",
+    "description": "تلبيس إبليس: الباب الأول: الأمر بلزوم السنة والجماعة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الثاني: في ذم البدع والمبتدعين",
+    "kind": "study",
+    "mood": "",
+    "description": "تلبيس إبليس: الباب الثاني: في ذم البدع والمبتدعين.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الباب الثالث: في التحذير من فتن إبليس ومكايده",
+    "kind": "study",
+    "mood": "",
+    "description": "تلبيس إبليس: الباب الثالث: في التحذير من فتن إبليس ومكايده.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

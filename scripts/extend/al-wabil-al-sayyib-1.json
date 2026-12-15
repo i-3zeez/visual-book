@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "الوابل الصيّب: مقدّمة المؤلّف.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل استقامة القلب وإنما يستقيم له هذا باستقامة قلبه وجواره فاستقامة",
+    "kind": "study",
+    "mood": "",
+    "description": "الوابل الصيّب: فصل استقامة القلب وإنما يستقيم له هذا باستقامة قلبه وجواره فاستقامة.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل دلائل تعظيم الأمر والنهي",
+    "kind": "study",
+    "mood": "",
+    "description": "الوابل الصيّب: فصل دلائل تعظيم الأمر والنهي.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل أنواع القلوب وإنما يقوي العبد على حضوره في الصلاة واشتغاله فيها",
+    "kind": "study",
+    "mood": "",
+    "description": "الوابل الصيّب: فصل أنواع القلوب وإنما يقوي العبد على حضوره في الصلاة واشتغاله فيها.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

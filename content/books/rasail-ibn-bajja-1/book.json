@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slug": "rasail-ibn-bajja-1",
+  "title": "رسائل فلسفية",
+  "subtitle": "الجزء الأول",
+  "author": "ابن باجّة",
+  "authorDates": "ت 533هـ / 1139م",
+  "language": "ar",
+  "era": "الأندلس والمغرب، عصر المرابطين",
+  "year": 1139,
+  "category": "فلسفة",
+  "description": "رسائل ابن باجّة في البرهان والشوق الطبيعي والنفس النزوعية والألحان، ورسائله إلى أصحابه.",
+  "longDescription": [
+    "أبو بكر ابن باجّة فيلسوف وطبيب وموسيقي من سرقسطة، أوّل فلاسفة الأندلس الكبار، وأستاذ غير مباشر لابن طفيل وابن رشد.",
+    "يضمّ هذا الجزء: ومن كلامه ما بعث به لأبي جعفر يوسف بن حسداي، ومن كلامه في الألحان رضي الله عنه، ومن كلامه على إبانة فضل عبد الرحمن بن سيد المهندس، وكتب رضي الله عنه إلى الوزير أبي الحسن بن الإمام، واكتساب البراهين، ومن كلامه رضي الله عنه في ماهية الشوق الطبيعي، وكلامه في النيلوفر، ومن كلامه في البحث عن النفس النزوعية ولم تنزع وبماذا تنزع، ومن كلامه فيما يتعلق النزوعية."
+  ],
+  "cover": {
+    "src": "/books/rasail-ibn-bajja-1/cover.svg",
+    "alt": "غلاف رسائل فلسفية",
+    "overlayTitle": true
+  },
+  "accentColor": "#4e5f2a",
+  "tags": [
+    "ابن باجة",
+    "فلسفة أندلسية"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder"
+  ],
+  "source": {
+    "name": "«رسائل فلسفية» لـابن باجّة، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0550AH/blob/master/data/0533IbnBajja/0533IbnBajja.RasailFalsafiyya/0533IbnBajja.RasailFalsafiyya.Shamela0008301-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1139م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "philosophy",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1139,
+    "authorDeathNote": "توفي بفاس سنة 533هـ / 1139م",
+    "firstPublicationYear": 1139,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (ت 533هـ / 1139م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1139م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0550AH/blob/master/data/0533IbnBajja/0533IbnBajja.RasailFalsafiyya/0533IbnBajja.RasailFalsafiyya.Shamela0008301-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) بعد عرض قائمة رفّ الفلسفة والفِكر (٥٨ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "توطئة",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: توطئة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الكآبة الخرساء",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: الكآبة الخرساء.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "يد القضاء",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: يد القضاء.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في باب الهيكل",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: في باب الهيكل.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الشعلة البيضاء",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: الشعلة البيضاء.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "العاصفة",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: العاصفة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "بحيرة النار",
+    "kind": "garden",
+    "mood": "",
+    "description": "الأجنحة المتكسّرة: بحيرة النار.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

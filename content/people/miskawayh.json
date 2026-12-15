@@ -64,7 +64,8 @@
   "works": [
     {
       "title": "تهذيب الأخلاق",
-      "kind": "أخلاق"
+      "kind": "أخلاق",
+      "ref": {"type": "book", "slug": "tahdhib-al-akhlaq-1"}
     },
     {
       "title": "تجارب الأمم",
@@ -73,7 +74,8 @@
     {
       "title": "الهوامل والشوامل",
       "kind": "أسئلة وأجوبة",
-      "note": "مع التوحيدي"
+      "note": "مع التوحيدي",
+      "ref": {"type": "book", "slug": "al-hawamil-wal-shawamil-1"}
     }
   ],
   "journeys": [

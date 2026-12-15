@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "من جحيم الظلم في القاهرة إلى سعير الوجد في بغداد",
+    "kind": "city",
+    "mood": "",
+    "description": "وحي بغداد: من جحيم الظلم في القاهرة إلى سعير الوجد في بغداد.",
+    "prompt": "Baghdad on the Tigris at dusk, old houses with wooden balconies, palms, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "بغداد: كما تصورتها وكما رأيتها",
+    "kind": "city",
+    "mood": "",
+    "description": "وحي بغداد: بغداد: كما تصورتها وكما رأيتها.",
+    "prompt": "Baghdad on the Tigris at dusk, old houses with wooden balconies, palms, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المذاهب الأدبية في مصر",
+    "kind": "study",
+    "mood": "",
+    "description": "وحي بغداد: المذاهب الأدبية في مصر.",
+    "prompt": "Baghdad on the Tigris at dusk, old houses with wooden balconies, palms, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القلب الغريب",
+    "kind": "study",
+    "mood": "",
+    "description": "وحي بغداد: القلب الغريب.",
+    "prompt": "Baghdad on the Tigris at dusk, old houses with wooden balconies, palms, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "العروبة في مصر",
+    "kind": "study",
+    "mood": "",
+    "description": "وحي بغداد: العروبة في مصر.",
+    "prompt": "Baghdad on the Tigris at dusk, old houses with wooden balconies, palms, warm painting, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

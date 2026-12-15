@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-sahab-al-ahmar-1",
+  "title": "السحاب الأحمر",
+  "subtitle": "الجزء الأول: القمر الطالع، وهوامش، والنجمة الهاوية",
+  "author": "مصطفى صادق الرافعي",
+  "authorDates": "1880–1937م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1924,
+  "category": "خواطر",
+  "description": "خواطر الرافعي في البغض والحبّ والجمال بعد القطيعة، كتبها مقالات قصيرة مثل «القمر الطالع» و«النجمة الهاوية» و«السجين».",
+  "longDescription": [
+    "مصطفى صادق الرافعي صاحب «وحي القلم» و«تاريخ آداب العرب»، وأحد أعلام البيان في العصر الحديث.",
+    "يكمل الكتاب «رسائل الأحزان»: الحبّ وقد صار جرحاً. يضمّ هذا الجزء: القمر الطالع، وهوامش، والنجمة الهاوية، والسجين، والربيطة."
+  ],
+  "cover": {
+    "src": "/books/al-sahab-al-ahmar-1/cover.svg",
+    "alt": "غلاف السحاب الأحمر",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f3e",
+  "tags": [
+    "خواطر",
+    "الرافعي"
+  ],
+  "moods": [
+    "sorrow",
+    "love",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«السحاب الأحمر» لـمصطفى صادق الرافعي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.SihabAhmar/1356MustafaSadiqRafici.SihabAhmar.Hindawi064285973-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1937م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 28,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1937,
+    "authorDeathNote": "توفي بطنطا سنة 1937م",
+    "firstPublicationYear": 1924,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1937م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1356MustafaSadiqRafici/1356MustafaSadiqRafici.SihabAhmar/1356MustafaSadiqRafici.SihabAhmar.Hindawi064285973-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1937م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

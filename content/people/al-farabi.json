@@ -67,7 +67,8 @@
   "works": [
     {
       "title": "آراء أهل المدينة الفاضلة",
-      "kind": "فلسفة سياسية"
+      "kind": "فلسفة سياسية",
+      "ref": {"type": "book", "slug": "ara-ahl-al-madina-1"}
     },
     {
       "title": "كتاب الموسيقى الكبير",
@@ -79,7 +80,23 @@
     },
     {
       "title": "كتاب الحروف",
-      "kind": "لغة وفلسفة"
+      "kind": "لغة وفلسفة",
+      "ref": {"type": "book", "slug": "kitab-al-huruf-1"}
+    },
+    {
+      "title": "الألفاظ المستعملة في المنطق",
+      "kind": "منطق",
+      "ref": {"type": "book", "slug": "al-alfaz-al-mustamala-1"}
+    },
+    {
+      "title": "رسالة في العقل",
+      "kind": "فلسفة",
+      "ref": {"type": "book", "slug": "risala-fi-al-aql-farabi"}
+    },
+    {
+      "title": "رسالة في السياسة",
+      "kind": "رسالة",
+      "ref": {"type": "book", "slug": "risala-fi-al-siyasa-farabi"}
     }
   ],
   "journeys": [

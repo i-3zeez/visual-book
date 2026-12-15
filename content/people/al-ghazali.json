@@ -61,12 +61,14 @@
   "works": [
     {
       "title": "مقاصد الفلاسفة",
-      "kind": "فلسفة"
+      "kind": "فلسفة",
+      "ref": {"type": "book", "slug": "maqasid-al-falasifa-1"}
     },
     {
       "title": "تهافت الفلاسفة",
       "date": "نحو 1095",
-      "kind": "فلسفة وكلام"
+      "kind": "فلسفة وكلام",
+      "ref": {"type": "book", "slug": "tahafut-al-falasifa-1"}
     },
     {
       "title": "إحياء علوم الدين",
@@ -74,7 +76,23 @@
     },
     {
       "title": "المنقذ من الضلال",
-      "kind": "سيرة فكرية"
+      "kind": "سيرة فكرية",
+      "ref": {"type": "book", "slug": "al-munqidh-min-al-dalal"}
+    },
+    {
+      "title": "بداية الهداية",
+      "kind": "آداب",
+      "ref": {"type": "book", "slug": "bidayat-al-hidaya-1"}
+    },
+    {
+      "title": "ميزان العمل",
+      "kind": "أخلاق",
+      "ref": {"type": "book", "slug": "mizan-al-amal-1"}
+    },
+    {
+      "title": "معيار العلم",
+      "kind": "منطق",
+      "ref": {"type": "book", "slug": "miyar-al-ilm-1"}
     }
   ],
   "journeys": [

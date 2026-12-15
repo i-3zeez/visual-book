@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "hadith-isa-ibn-hisham-1",
+  "title": "حديث عيسى بن هشام",
+  "subtitle": "الجزء الأول: العبرة، والشرطة أو البوليس، والنيابة",
+  "author": "محمد المويلحي",
+  "authorDates": "1858–1930م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1907,
+  "category": "خواطر",
+  "description": "حكاية الباشا الذي يقوم من قبره في القاهرة أواخر القرن التاسع عشر فيرافقه الراوي عيسى بن هشام بين الشرطة والنيابة والمحاكم، نقداً لأحوال العصر بأسلوب المقامة.",
+  "longDescription": [
+    "محمد المويلحي كاتب وصحفي مصري، نشر فصول الكتاب في جريدة أبيه «مصباح الشرق».",
+    "يُعدّ الكتاب جسراً بين المقامة والرواية الحديثة. يضمّ هذا الجزء: العبرة، والشرطة أو البوليس، والنيابة، والمحامي الأهلي، والمحكمة الأهلية، ولجنة المراقبة، ومحكمة الاستئناف."
+  ],
+  "cover": {
+    "src": "/books/hadith-isa-ibn-hisham-1/cover.svg",
+    "alt": "غلاف حديث عيسى بن هشام",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a59",
+  "tags": [
+    "نقد اجتماعي",
+    "المويلحي",
+    "مقامات"
+  ],
+  "moods": [
+    "contemplation",
+    "revolt",
+    "joy"
+  ],
+  "source": {
+    "name": "«حديث عيسى بن هشام» لـمحمد المويلحي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1349MuhammadMuwaylihi/1349MuhammadMuwaylihi.HadithCisaIbnHisham/1349MuhammadMuwaylihi.HadithCisaIbnHisham.Hindawi063950852-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1930م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 4 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 22,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1930,
+    "authorDeathNote": "توفي بحلوان سنة 1930م",
+    "firstPublicationYear": 1907,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1930م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1349MuhammadMuwaylihi/1349MuhammadMuwaylihi.HadithCisaIbnHisham/1349MuhammadMuwaylihi.HadithCisaIbnHisham.Hindawi063950852-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1930م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

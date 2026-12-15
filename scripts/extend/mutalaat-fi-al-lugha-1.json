@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أدلة البيان في اللغة العربية",
+    "kind": "study",
+    "mood": "",
+    "description": "مطالعات في اللغة والأدب: أدلة البيان في اللغة العربية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأفعال في اللغة العربية",
+    "kind": "study",
+    "mood": "",
+    "description": "مطالعات في اللغة والأدب: الأفعال في اللغة العربية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحروف الهجائية",
+    "kind": "study",
+    "mood": "",
+    "description": "مطالعات في اللغة والأدب: الحروف الهجائية.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

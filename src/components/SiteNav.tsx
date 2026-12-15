@@ -2,7 +2,7 @@
 
 import { IntentLink as Link } from "./IntentLink";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, type MouseEvent } from "react";
 import { LIBRARY_SHELVES, SHELVES, subHref, type ShelfDef } from "@/lib/shelves";
 import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
@@ -115,7 +115,7 @@ export function SiteNav() {
     const n = nestOf(key)!;
     const isOpen = nestOpen === key;
     return (
-      <div key={key} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={isOpen || undefined}>
+      <div key={key} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={isOpen || undefined} data-nest={mobile ? undefined : key}>
         <button type="button" className="nav-nest-toggle" aria-expanded={isOpen} onClick={() => setNestOpen(isOpen ? null : key)}>
           <span className="nav-nest-text">
             <span className="nav-menu-name">{name}</span>
@@ -133,6 +133,34 @@ export function SiteNav() {
         </div>
       </div>
     );
+  };
+
+  // اللوحة الجانبيّة لا تخرج عن الشاشة: إن تجاوزت الحافّة تُزاح للداخل
+  useEffect(() => {
+    const el = navRef.current?.querySelector<HTMLElement>(".nav-group[data-open] .nav-nest[data-open] > .nav-nest-subs");
+    if (!el) return;
+    el.style.setProperty("--fly-shift", "0px");
+    delete el.dataset.flip;
+    const pad = 8;
+    let r = el.getBoundingClientRect();
+    // لا مكان لها في جهتها؟ تنقلب للجهة الأخرى من القائمة
+    if (r.left < pad || r.right > window.innerWidth - pad) {
+      el.dataset.flip = "";
+      const f = el.getBoundingClientRect();
+      const over = (x: DOMRect) => Math.max(0, pad - x.left) + Math.max(0, x.right - (window.innerWidth - pad));
+      if (over(f) < over(r)) r = f; else delete el.dataset.flip;
+    }
+    const shift = r.left < pad ? pad - r.left : r.right > window.innerWidth - pad ? window.innerWidth - pad - r.right : 0;
+    el.style.setProperty("--fly-shift", `${Math.round(shift)}px`);
+  }, [nestOpen, open]);
+
+  /** الحاسب: الفروع لوحة جانبيّة تنفتح بالتأشير على القسم (طلب المالك 15 ديسمبر)، والتأشير على رابط عادي يطويها */
+  const onMenuHover = (e: MouseEvent<HTMLDivElement>) => {
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    const t = e.target as HTMLElement;
+    const n = t.closest<HTMLElement>("[data-nest]");
+    if (n) setNestOpen(n.dataset.nest!);
+    else if (t.closest("a")) setNestOpen(null);
   };
 
   /** قائمة «المكتبة»: الكتب (زرّ تنفتح منه أقسامها) ثم الشعر والخواطر */
@@ -172,7 +200,7 @@ export function SiteNav() {
         {label}
         <ChevronDownIcon className="nav-chev" />
       </button>
-      <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id}>
+      <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id} onMouseOver={onMenuHover}>
         {links.map((e) => nestOf(e.href) ? nest(e.href, e.name, e.description, false) : (
           <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
             <span className="nav-menu-name">{e.name}</span>
@@ -217,7 +245,7 @@ export function SiteNav() {
             المكتبة
             <ChevronDownIcon className="nav-chev" />
           </button>
-          <div className="nav-menu" id={`${uid}-library`} inert={open !== "library"}>{libraryItems(false)}</div>
+          <div className="nav-menu" id={`${uid}-library`} inert={open !== "library"} onMouseOver={onMenuHover}>{libraryItems(false)}</div>
         </div>
         {shelves.filter((s) => !GROUPED.has(s.id)).map((s) =>
           s.subs ? (

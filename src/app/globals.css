@@ -368,29 +368,40 @@ button { font: inherit; color: inherit; }
   .reader-bar .title-nav .title { line-height: 1.08; }
   .reader-bar .title-nav .title strong { font-size: 0.8rem; }
 }
-/* الجوال (طلبه 15 ديسمبر، عربي وإنجليزي): الأيقونات كانت تتراكب في سطر واحد.
-   الشريط سطران: الشعار و☰ والأدوات فوق، واسم الكتاب بين سهمَيه تحتها كاملاً. */
+/* أدوات القارئ: الشاشات الواسعة صفّ أيقونات كما كانت، وزرّ ⋯ مخفيّ */
+.reader-bar .tools-menu { display: contents; }
+.reader-bar .tools-more { display: none; }
+/* الجوال (اختيار المالك 15 ديسمبر، عربي وإنجليزي): سطر واحد بلا تراكب: الشعار و☰، اسم الكتاب بين سهمَيه،
+   وزرّ ⋯ تنفتح منه قائمة صغيرة: الموسيقى، الوضع، إعدادات القراءة (أسماؤها من title فتُترجم مع الصفحة) */
 @media (max-width: 640px) {
-  .reader-bar {
-    --reader-row2: 46px;
-    display: grid; height: calc(var(--header-h) + var(--reader-row2));
-    grid-template-columns: auto auto 1fr auto; grid-template-rows: var(--header-h) var(--reader-row2);
-    grid-template-areas: "brand nav . tools" "title title title title";
-    align-items: center; column-gap: 0.25rem; row-gap: 0;
+  .reader-bar { gap: 0.3rem; }
+  .reader-bar .site-nav { margin: 0; }
+  .reader-bar .title-nav { flex: 1 1 auto; min-width: 0; gap: 0.3rem; }
+  .reader-bar .title-nav .title { flex: 1 1 auto; min-width: 0; padding-inline: 0; line-height: 1.2; }
+  .reader-bar .title-nav .title strong { font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .reader-bar .title-nav .title span { display: block; font-size: 0.68rem; white-space: nowrap; }
+  .reader-bar .title-nav .title::before { inset-inline: -0.4rem; height: 46px; }
+  .reader-bar .bar-arrow { width: 28px; height: 28px; }
+  .reader-bar .tools { position: relative; flex: none; }
+  .reader-bar .tools .tools-more { display: inline-flex; width: 40px; }
+  .reader-bar .tools .tools-more svg { width: 22px; height: 22px; }
+  .reader-bar .tools[data-open] .tools-more { color: var(--accent); }
+  .reader-bar .tools-menu {
+    display: grid; position: absolute; top: calc(100% + 0.45rem); inset-inline-end: 0; z-index: 45; min-width: 190px;
+    padding: 0.35rem; gap: 0.1rem; border-radius: 12px;
+    background: var(--surface); border: 1px solid var(--line); box-shadow: 0 14px 32px -14px rgba(17, 24, 39, 0.45);
+    opacity: 0; visibility: hidden; transform: translateY(-6px);
+    transition: opacity 0.18s var(--ease), transform 0.22s var(--ease), visibility 0s linear 0.22s;
   }
-  .reader-bar .reader-brand { grid-area: brand; }
-  .reader-bar .site-nav { grid-area: nav; margin: 0; }
-  .reader-bar .tools { grid-area: tools; }
-  .reader-bar .title-nav {
-    grid-area: title; align-self: stretch; justify-content: space-between; gap: 0.75rem;
-    border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); padding-inline: 0.15rem;
+  .reader-bar .tools[data-open] .tools-menu { opacity: 1; visibility: visible; transform: none; transition: opacity 0.18s var(--ease), transform 0.22s var(--ease), visibility 0s; }
+  .reader-bar .tools-menu .icon-btn {
+    display: flex; align-items: center; width: 100%; height: 46px; border: 0; border-radius: 9px; justify-content: flex-start; gap: 0.75rem; padding-inline: 0.7rem;
+    color: var(--accent); background: none;
   }
-  .reader-bar .title-nav .title { flex: 1 1 auto; min-width: 0; line-height: 1.2; }
-  .reader-bar .title-nav .title strong { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .reader-bar .title-nav .title span { display: block; font-size: 0.72rem; }
-  .reader-bar .title-nav .title::before { inset-inline: 0; height: 44px; }
-  .reader-bar .bar-arrow { width: 32px; height: 32px; }
-  .reader-bar .nav-sheet { top: calc(var(--header-h) + var(--reader-row2)); max-height: calc(100dvh - var(--header-h) - var(--reader-row2)); }
+  .reader-bar .tools-menu .icon-btn::after { content: attr(title); position: static; inset: auto; opacity: 1; background: none; color: var(--ink); font-size: 1rem; font-family: var(--font-body, inherit); white-space: nowrap; }
+  .reader-bar .tools-menu .icon-btn.hide-sm { display: flex; }
+  .reader-bar .tools-menu .icon-btn svg { width: 22px; height: 22px; flex: none; }
+  .reader-bar .tools-menu .icon-btn:active { background: color-mix(in srgb, var(--accent) 10%, transparent); }
 }
 
 .reader-main {

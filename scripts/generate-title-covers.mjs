@@ -2067,6 +2067,29 @@ BOOKS["hansel-and-gretel"] = { bg: ["#0a1008", "#2a3a22", "#d9b36a"], frame: "ar
 <path d="M-130,120 L-100,-60 L-70,120 M130,120 L100,-60 L70,120" stroke-width="4"/>
 <circle cx="-60" cy="135" r="4" stroke-width="3"/><circle cx="-90" cy="138" r="4" stroke-width="3"/><circle cx="-120" cy="135" r="4" stroke-width="3"/>` };
 
+BOOKS["wisdom-of-life-1"] = { bg: ["#0c1016", "#2a3440", "#c9a86a"], frame: "ring", art: `
+<circle cx="0" cy="-10" r="70" stroke-width="4"/><circle cx="0" cy="-10" r="40" stroke-width="3"/><circle cx="0" cy="-10" r="12" stroke-width="3"/>
+<line x1="-120" y1="110" x2="120" y2="110" stroke-width="4"/>` };
+BOOKS["thinking-for-oneself"] = { bg: ["#0e0c16", "#2c2a3e", "#d6b46e"], frame: "ring", art: `
+<path d="M-60,100 L-60,-40 C-60,-110 60,-110 60,-40 L60,100" stroke-width="4"/>
+<path d="M0,-70 C18,-45 14,-20 0,-10 C-14,-20 -18,-45 0,-70 Z" stroke-width="3"/><path d="M-22,0 L22,0 L16,40 L-16,40 Z" stroke-width="3"/>
+<path d="M-100,100 L100,100" stroke-width="4"/>` };
+BOOKS["on-authorship"] = { bg: ["#120e0a", "#3a2e24", "#d9b36a"], frame: "ring", art: `
+<path d="M-90,90 L-90,-70 L0,-50 L90,-70 L90,90 L0,110 L-90,90 Z" stroke-width="4"/><line x1="0" y1="-50" x2="0" y2="110" stroke-width="3"/>
+<path d="M40,-110 L-10,20 L5,25 L55,-105 Z" stroke-width="3"/>` };
+BOOKS["art-of-controversy-1"] = { bg: ["#120c0c", "#3a2a2a", "#d4a865"], frame: "ring", art: `
+<line x1="0" y1="-110" x2="0" y2="100" stroke-width="4"/><line x1="-100" y1="-70" x2="100" y2="-70" stroke-width="4"/>
+<path d="M-100,-70 L-130,10 L-70,10 Z" stroke-width="3"/><path d="M100,-70 L70,30 L130,30 Z" stroke-width="3"/>
+<line x1="-50" y1="100" x2="50" y2="100" stroke-width="5"/>` };
+BOOKS["phenomenology-of-spirit-1"] = { bg: ["#0a0e12", "#24303a", "#c8b07a"], frame: "ring", art: `
+<path d="M-110,90 C-60,90 -60,30 -20,30 C20,30 20,-30 60,-30 C90,-30 95,-80 110,-90" stroke-width="4"/>
+<circle cx="-20" cy="30" r="8" stroke-width="3"/><circle cx="60" cy="-30" r="8" stroke-width="3"/><circle cx="110" cy="-90" r="12" stroke-width="3"/>
+<circle cx="-110" cy="90" r="6" stroke-width="3"/>` };
+BOOKS["lectures-history-of-philosophy-1"] = { bg: ["#0e0c14", "#2e2a3a", "#d0ae6e"], frame: "ring", art: `
+<path d="M-120,40 C-80,10 -40,70 0,40 C40,10 80,70 120,40" stroke-width="4"/><path d="M-120,80 C-80,50 -40,110 0,80 C40,50 80,110 120,80" stroke-width="3"/>
+<path d="M-40,-20 L-40,-80 L40,-80 L40,-20" stroke-width="4"/><line x1="-55" y1="-20" x2="55" y2="-20" stroke-width="4"/><line x1="-55" y1="-90" x2="55" y2="-90" stroke-width="4"/>
+<line x1="-15" y1="-80" x2="-15" y2="-20" stroke-width="3"/><line x1="15" y1="-80" x2="15" y2="-20" stroke-width="3"/>` };
+
 const only = process.argv.slice(2);
 for (const [slug, spec] of Object.entries(BOOKS)) {
   if (only.length && !only.includes(slug)) continue;

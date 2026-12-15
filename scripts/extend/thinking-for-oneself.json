@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في التفكير بالنفس",
+    "kind": "study",
+    "mood": "",
+    "description": "في التفكير بالنفس: في التفكير بالنفس.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في الكتابة",
+    "kind": "study",
+    "mood": "",
+    "description": "في الكتابة: في الكتابة.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

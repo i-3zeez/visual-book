@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المقدّمة",
+    "kind": "study",
+    "mood": "",
+    "description": "حكمة الحياة: المقدّمة.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول: القسمة الأساسية",
+    "kind": "study",
+    "mood": "",
+    "description": "حكمة الحياة: الفصل الأول: القسمة الأساسية.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

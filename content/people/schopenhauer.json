@@ -1,0 +1,192 @@
+{
+  "slug": "schopenhauer",
+  "name": "آرثر شوبنهاور",
+  "fullName": "آرثر شوبنهاور",
+  "nameLatin": "Arthur Schopenhauer",
+  "fields": [
+    "philosophy"
+  ],
+  "roles": [
+    "فيلسوف"
+  ],
+  "country": "DE",
+  "era": "الفلسفة الألمانية في القرن التاسع عشر",
+  "born": {
+    "year": 1788,
+    "date": "1788-02-22",
+    "place": {
+      "name": "دانتسيغ",
+      "country": "PL",
+      "lat": 54.35,
+      "lon": 18.65
+    }
+  },
+  "died": {
+    "year": 1860,
+    "date": "1860-09-21",
+    "place": {
+      "name": "فرانكفورت",
+      "country": "DE",
+      "lat": 50.11,
+      "lon": 8.68
+    }
+  },
+  "summary": "فيلسوف ألماني، صاحب «العالم إرادةً وتمثّلاً»، رأى في الإرادة العمياء جوهر العالم، وكتب في حكمة الحياة والقراءة والكتابة بأسلوب صافٍ لاذع.",
+  "portrait": {
+    "commons": "Arthur Schopenhauer by J Schäfer, 1859b.jpg",
+    "alt": "صورة آرثر شوبنهاور في شيخوخته"
+  },
+  "bio": {
+    "early": [
+      "وُلد في دانتسيغ لتاجر ثريّ أراده تاجراً مثله، فطاف معه صبيّاً في فرنسا وإنجلترا، ثم ترك التجارة بعد وفاة أبيه ليدرس في غوتنغن وبرلين."
+    ],
+    "life": [
+      "نال الدكتوراه من جامعة يينا سنة 1813 برسالة «في الجذر الرباعي لمبدأ العلّة الكافية»، ثم أقام في درسدن حيث أتمّ كتابه الأكبر «العالم إرادةً وتمثّلاً» (1818).",
+      "درّس في جامعة برلين، وجعل محاضراته في ساعة محاضرات هيغل نفسها، فلم يحضره إلّا قليل.",
+      "ترك برلين سنة 1831 فراراً من وباء الكوليرا، واستقرّ في فرانكفورت منذ 1833 يعيش وحيداً منقطعاً للكتابة.",
+      "جاءته الشهرة متأخّرة بكتاب «الحواشي والملحقات» (1851)، وفيه «حكمة الحياة» ومقالاته في القراءة والكتابة والتفكير بالنفس."
+    ],
+    "death": [
+      "توفي في فرانكفورت في 21 سبتمبر 1860."
+    ],
+    "distinction": [
+      "الإرادة: قوّة عمياء هي جوهر الأشياء كلّها.",
+      "الفنّ: لحظة ينعتق فيها الإنسان من رغباته، وأسماها الموسيقى.",
+      "الأثر: تأثّر به نيتشه وفاغنر وتولستوي وتوماس مان وفرويد."
+    ]
+  },
+  "works": [
+    {
+      "title": "العالم إرادةً وتمثّلاً",
+      "titleOriginal": "Die Welt als Wille und Vorstellung",
+      "year": 1818,
+      "kind": "فلسفة"
+    },
+    {
+      "title": "حكمة الحياة",
+      "titleOriginal": "Aphorismen zur Lebensweisheit",
+      "year": 1851,
+      "kind": "فلسفة",
+      "ref": {
+        "type": "book",
+        "slug": "wisdom-of-life-1"
+      }
+    },
+    {
+      "title": "في التفكير بالنفس",
+      "titleOriginal": "Selbstdenken",
+      "year": 1851,
+      "kind": "مقالة",
+      "ref": {
+        "type": "book",
+        "slug": "thinking-for-oneself"
+      }
+    },
+    {
+      "title": "في الكتابة",
+      "titleOriginal": "Über Schriftstellerei und Stil",
+      "year": 1851,
+      "kind": "مقالة",
+      "ref": {
+        "type": "book",
+        "slug": "on-authorship"
+      }
+    },
+    {
+      "title": "فنّ الجدل",
+      "titleOriginal": "Eristische Dialektik",
+      "year": 1831,
+      "kind": "فلسفة",
+      "ref": {
+        "type": "book",
+        "slug": "art-of-controversy-1"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "name": "دانتسيغ",
+      "country": "PL",
+      "lat": 54.35,
+      "lon": 18.65,
+      "from": 1788,
+      "to": 1793,
+      "note": "مولده"
+    },
+    {
+      "name": "هامبورغ",
+      "country": "DE",
+      "lat": 53.55,
+      "lon": 9.99,
+      "from": 1793,
+      "to": 1807,
+      "note": "صباه وتدرّبه على التجارة"
+    },
+    {
+      "name": "غوتنغن",
+      "country": "DE",
+      "lat": 51.54,
+      "lon": 9.93,
+      "from": 1809,
+      "to": 1811,
+      "note": "الدراسة"
+    },
+    {
+      "name": "درسدن",
+      "country": "DE",
+      "lat": 51.05,
+      "lon": 13.74,
+      "from": 1814,
+      "to": 1818,
+      "note": "«العالم إرادةً وتمثّلاً»"
+    },
+    {
+      "name": "برلين",
+      "country": "DE",
+      "lat": 52.52,
+      "lon": 13.4,
+      "from": 1820,
+      "to": 1831,
+      "note": "التدريس في الجامعة"
+    },
+    {
+      "name": "فرانكفورت",
+      "country": "DE",
+      "lat": 50.11,
+      "lon": 8.68,
+      "from": 1833,
+      "to": 1860,
+      "note": "إقامته ووفاته"
+    }
+  ],
+  "relations": [
+    {
+      "to": "hegel",
+      "type": "wrote-about",
+      "note": "خاصم شوبنهاور هيغل خصومة شديدة، وجعل محاضراته في برلين في ساعة محاضراته نفسها.",
+      "source": {
+        "name": "Stanford Encyclopedia of Philosophy — Arthur Schopenhauer",
+        "url": "https://plato.stanford.edu/entries/schopenhauer/"
+      }
+    },
+    {
+      "to": "kant",
+      "type": "wrote-about",
+      "note": "عدّ شوبنهاور فلسفته امتداداً لفلسفة كانط، وكتب نقداً مطوّلاً لها ملحقاً بكتابه الأكبر.",
+      "source": {
+        "name": "Stanford Encyclopedia of Philosophy — Arthur Schopenhauer",
+        "url": "https://plato.stanford.edu/entries/schopenhauer/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stanford Encyclopedia of Philosophy — Arthur Schopenhauer",
+      "url": "https://plato.stanford.edu/entries/schopenhauer/"
+    },
+    {
+      "name": "Encyclopaedia Britannica — Arthur Schopenhauer",
+      "url": "https://www.britannica.com/biography/Arthur-Schopenhauer"
+    }
+  ]
+}

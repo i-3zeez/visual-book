@@ -58,6 +58,10 @@
   "works": [
     {
       "title": "فينومينولوجيا الروح",
+      "ref": {
+        "type": "book",
+        "slug": "phenomenology-of-spirit-1"
+      },
       "titleOriginal": "Phänomenologie des Geistes",
       "year": 1807,
       "kind": "فلسفة"
@@ -77,6 +81,16 @@
       "title": "مبادئ فلسفة الحق",
       "year": 1820,
       "kind": "فلسفة"
+    },
+    {
+      "title": "محاضرات في تاريخ الفلسفة",
+      "titleOriginal": "Vorlesungen über die Geschichte der Philosophie",
+      "year": 1833,
+      "kind": "فلسفة",
+      "ref": {
+        "type": "book",
+        "slug": "lectures-history-of-philosophy-1"
+      }
     }
   ],
   "journeys": [

@@ -368,6 +368,30 @@ button { font: inherit; color: inherit; }
   .reader-bar .title-nav .title { line-height: 1.08; }
   .reader-bar .title-nav .title strong { font-size: 0.8rem; }
 }
+/* الجوال (طلبه 15 ديسمبر، عربي وإنجليزي): الأيقونات كانت تتراكب في سطر واحد.
+   الشريط سطران: الشعار و☰ والأدوات فوق، واسم الكتاب بين سهمَيه تحتها كاملاً. */
+@media (max-width: 640px) {
+  .reader-bar {
+    --reader-row2: 46px;
+    display: grid; height: calc(var(--header-h) + var(--reader-row2));
+    grid-template-columns: auto auto 1fr auto; grid-template-rows: var(--header-h) var(--reader-row2);
+    grid-template-areas: "brand nav . tools" "title title title title";
+    align-items: center; column-gap: 0.25rem; row-gap: 0;
+  }
+  .reader-bar .reader-brand { grid-area: brand; }
+  .reader-bar .site-nav { grid-area: nav; margin: 0; }
+  .reader-bar .tools { grid-area: tools; }
+  .reader-bar .title-nav {
+    grid-area: title; align-self: stretch; justify-content: space-between; gap: 0.75rem;
+    border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); padding-inline: 0.15rem;
+  }
+  .reader-bar .title-nav .title { flex: 1 1 auto; min-width: 0; line-height: 1.2; }
+  .reader-bar .title-nav .title strong { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .reader-bar .title-nav .title span { display: block; font-size: 0.72rem; }
+  .reader-bar .title-nav .title::before { inset-inline: 0; height: 44px; }
+  .reader-bar .bar-arrow { width: 32px; height: 32px; }
+  .reader-bar .nav-sheet { top: calc(var(--header-h) + var(--reader-row2)); max-height: calc(100dvh - var(--header-h) - var(--reader-row2)); }
+}
 
 .reader-main {
   flex: 1; display: grid; gap: clamp(1.5rem, 4vw, 4rem);
@@ -771,7 +795,8 @@ html[dir="ltr"] .nav-menu .nav-nest > .nav-nest-toggle .nav-chev { transform: ro
   transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s linear 0.3s;
 }
 /* اللوح مفتوح: الصفحة الرئيسية خلفه ثابتة لا تتمرّر (SiteNav) */
-html.nav-locked, html.nav-locked body { overflow: hidden; overscroll-behavior: none; }
+/* القفل على html وحده: لو قُفل body معه صار حاوية تمرير فيفقد كل ما هو sticky (شريط القارئ) مكانه */
+html.nav-locked { overflow: hidden; overscroll-behavior: none; }
 .nav-sheet[data-open] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.22s var(--ease), transform 0.3s var(--ease), visibility 0s; }
 .nav-sheet > nav { display: grid; padding: 0.5rem 1rem 1rem; }
 .nav-sheet-item {

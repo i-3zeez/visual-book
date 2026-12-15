@@ -7,6 +7,7 @@ import { LIBRARY_SHELVES, SHELVES, subHref, type ShelfDef } from "@/lib/shelves"
 import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIENCE_LINKS, type ExploreLink } from "@/lib/explore";
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
 import { authEnabled, useMe } from "@/lib/auth";
+import type { NavLeaf, NavTreeData } from "./NavTree";
 
 const shelves = SHELVES as readonly ShelfDef[];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
@@ -93,33 +94,51 @@ export function SiteNav() {
   const mainActive = (m: readonly string[]) => m.some((x) => pathname === x || pathname.startsWith(`${x}/`));
   const active = (id: string) => pathname === `/shelves/${id}` || pathname.startsWith(`/shelves/${id}/`);
   const libraryActive = LIBRARY_SHELVES.some(active);
-  // «الكتب» داخل «المكتبة»: أقسامها تنفتح تحتها بالضغط (مفتوحة سلفاً إن كنّا في أحد أقسامها)
-  const [booksOpen, setBooksOpen] = useState(false);
-  useEffect(() => { setBooksOpen(pathname.startsWith("/shelves/books/")); }, [pathname]);
+  // قسم تنفتح تحته فروعه داخل القائمة (طلب المالك: «الكتب» 13 ديسمبر، ثم أقسام العلوم والتاريخ 14 ديسمبر).
+  // واحد فقط مفتوح في كل مرّة، ومفتوح سلفاً إن كنّا داخله
+  const [nestOpen, setNestOpen] = useState<string | null>(null);
+  // فروع العلوم والتاريخ تُقرأ من <script id="nav-tree"> (NavTree في layout) لأن بياناتها على الخادم
+  const [tree, setTree] = useState<NavTreeData>({});
+  useEffect(() => {
+    try { setTree(JSON.parse(document.getElementById("nav-tree")?.textContent || "{}")); } catch { /* بلا فروع */ }
+  }, []);
+  const booksSubs: NavLeaf[] = (shelves.find((x) => x.id === "books")?.subs ?? []).map((sub) => ({ name: sub.name, href: subHref("books", sub.id) }));
+  const nestOf = (href: string): { all: string; subs: NavLeaf[] } | null =>
+    href === "/shelves/books" ? { all: "كل الكتب", subs: booksSubs } : tree[href] ?? null;
+  useEffect(() => {
+    const keys = ["/shelves/books", ...Object.keys(tree)];
+    setNestOpen(keys.find((k) => !k.includes("#") && pathname.startsWith(`${k}/`)) ?? null);
+  }, [pathname, tree]);
 
-  /** قائمة «المكتبة»: الكتب (زرّ تنفتح منه أقسامها) ثم الشعر والخواطر */
-  const libraryItems = (mobile: boolean) => library.map((s) =>
-    s.subs && s.id === "books" ? (
-      <div key={s.id} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={booksOpen || undefined}>
-        <button type="button" className="nav-nest-toggle" aria-expanded={booksOpen} onClick={() => setBooksOpen((v) => !v)}>
+  /** قسم بفروعه: زرّ باسمه ووصفه، تنفتح تحته «كل…» ثم فروعه */
+  const nest = (key: string, name: string, desc: string, mobile: boolean) => {
+    const n = nestOf(key)!;
+    const isOpen = nestOpen === key;
+    return (
+      <div key={key} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={isOpen || undefined}>
+        <button type="button" className="nav-nest-toggle" aria-expanded={isOpen} onClick={() => setNestOpen(isOpen ? null : key)}>
           <span className="nav-nest-text">
-            <span className="nav-menu-name">{s.short}</span>
-            <span className={mobile ? "nav-sheet-desc" : "nav-menu-desc"}>{s.description.split(":")[0]}</span>
+            <span className="nav-menu-name">{name}</span>
+            <span className={mobile ? "nav-sheet-desc" : "nav-menu-desc"}>{desc}</span>
           </span>
           <ChevronDownIcon className="nav-chev" />
         </button>
-        <div className="nav-nest-subs" inert={!booksOpen}>
-          <div>
-            <Link href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>كل الكتب</Link>
-            {s.subs.map((sub) => (
-              <Link key={sub.id} href={subHref(s.id, sub.id)} onClick={closeAll} aria-current={pathname === subHref(s.id, sub.id) ? "page" : undefined}>
-                {sub.name}
-              </Link>
+        <div className="nav-nest-subs" inert={!isOpen}>
+          <div className={n.subs.length > 24 ? "is-long is-xlong" : n.subs.length > 12 ? "is-long" : undefined}>
+            <Link href={key} onClick={closeAll} aria-current={pathname === key ? "page" : undefined}>{n.all}</Link>
+            {n.subs.map((sub) => (
+              <Link key={sub.href} href={sub.href} onClick={closeAll} aria-current={pathname === sub.href ? "page" : undefined}>{sub.name}</Link>
             ))}
           </div>
         </div>
       </div>
-    ) : mobile ? (
+    );
+  };
+
+  /** قائمة «المكتبة»: الكتب (زرّ تنفتح منه أقسامها) ثم الشعر والخواطر */
+  const libraryItems = (mobile: boolean) => library.map((s) =>
+    s.id === "books" ? nest("/shelves/books", s.short, s.description.split(":")[0], mobile)
+    : mobile ? (
       <Link key={s.id} href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>
         {s.short}
         <span className="nav-sheet-desc">{s.description}</span>
@@ -154,7 +173,7 @@ export function SiteNav() {
         <ChevronDownIcon className="nav-chev" />
       </button>
       <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id}>
-        {links.map((e) => (
+        {links.map((e) => nestOf(e.href) ? nest(e.href, e.name, e.description, false) : (
           <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
             <span className="nav-menu-name">{e.name}</span>
             {/* وصف بسطر واحد تحت كل قسم (نصوص المالك 12 ديسمبر) */}
@@ -177,7 +196,7 @@ export function SiteNav() {
       </button>
       <div className="nav-sheet-subs" inert={open !== id}>
         <div>
-          {links.map((e) => (
+          {links.map((e) => nestOf(e.href) ? nest(e.href, e.name, e.description, true) : (
             <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
               {e.name}
               {id !== "explore" && <span className={`nav-sheet-desc${e.description.length > 73 ? " is-long" : ""}`}>{e.description}</span>}

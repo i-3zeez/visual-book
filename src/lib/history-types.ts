@@ -111,7 +111,8 @@ export const HISTORY_SECTIONS: readonly { id: HistorySectionId; name: string; on
 export const historySection = (id: string) => HISTORY_SECTIONS.find((s) => s.id === id);
 export const historyHref = (section: string, slug?: string) => (slug ? `/history/${section}/${slug}` : `/history/${section}`);
 
-export interface HistoryImage { commons: string; caption?: string; license?: string; author?: string }
+/** صورة من كومنز، أو رسم توضيحي محلّي (src) حين لا تناسب صورة حقيقيّة (مثل مدن صورها كنائس) */
+export interface HistoryImage { commons?: string; src?: string; caption?: string; license?: string; author?: string }
 
 /** مدخل في content/history/<قسم>/<slug>.json (حضارة، مدينة، دولة، حرب…) */
 export interface HistoryEntry {

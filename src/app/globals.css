@@ -2083,7 +2083,8 @@ html a.icon-btn.social-btn[target="_blank"][href^="http"]:is(:hover, :focus-visi
   opacity: 0; transform: translate(-50%, -50%) scale(0.6) rotate(-20deg);
   transition: opacity 0.5s var(--ease), transform 0.8s var(--ease);
 }
-.brand:is(:focus-visible, [data-fx-on]) .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
+/* اللمس: يتوهّج ما دام الإصبع عليه، ثم لحظةً بعد اللمسة حتى عبر الانتقال للرئيسية (TouchFx ← html[data-logo-fx]) */
+.brand:is(:focus-visible, [data-fx-on], :active) .logo-rays, html[data-logo-fx] :is(.site-header, .reader-bar) .brand .logo-rays { opacity: 0.75; transform: translate(-50%, -50%) scale(1) rotate(0); }
 @media (prefers-reduced-motion: reduce) { .hero-logo-fx-layer, .logo-rays { transition: none; } }
 
 /* داخل الفقرات: سهم اسم العلَم يرتفع فوق نهاية الاسم بدل أن يغطّي الكلمة التالية */

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "phenomenology-of-spirit-1",
+  "title": "فينومينولوجيا الروح",
+  "subtitle": "الجزء الأول · المدخل",
+  "author": "غيورغ فيلهلم فريدريش هيغل",
+  "authorDates": "1770–1831",
+  "year": 1807,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "يينا، 1807",
+  "description": "هل يجب أن نفحص أداة المعرفة قبل أن نعرف؟ يجيب هيغل بأنّ الخوف من الخطأ قد يكون هو الخطأ نفسه، ويرسم طريق الوعي من أبسط صوره إلى المعرفة المطلقة. «المدخل» كاملاً بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "أتمّ هيغل «فينومينولوجيا الروح» في يينا سنة 1806 والجيش الفرنسي يدخل المدينة، ونُشرت سنة 1807، فكانت أوّل كتبه الكبرى وأصعبها، وأثّرت في الفلسفة بعده كلّها.",
+    "الجزء الأول: «المدخل»، وفيه نقد تصوّر المعرفة أداةً أو وسطاً، وطريق الشكّ أو اليأس، والنفي المحدَّد الذي يولّد صورة جديدة من كلّ صورة تبطل، والوعي الذي يحمل معياره في نفسه، والتجربة بوصفها حركة جدلية."
+  ],
+  "cover": {
+    "src": "/books/phenomenology-of-spirit-1/cover.svg",
+    "alt": "غلاف فينومينولوجيا الروح",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303a",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "هيغل",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "perplexity",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Phänomenologie des Geistes — G. W. F. Hegel، طبعة مشروع غوتنبرغ رقم 6698 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Ph-nomenologie-des-Geistes_6698",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1831، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، عن «المدخل» (Einleitung). وجعلنا لمصطلحاته مقابلات ثابتة: «المعرفة» لـWissen وErkennen، و«الذي في ذاته» لـAn-sich، و«النفي المحدَّد» لـbestimmte Negation، و«الروح» لـGeist. التالي: الفصل الأول «اليقين الحسّي». ولن نترجم فصل الدين.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات ألمانية من أوائل القرن التاسع عشر: مدن جامعية قديمة، وقاعات درس، وأنهار وتلال في ضوء الفجر، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "early 19th-century German painting, old university towns, lecture halls, rivers and hills at dawn, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1831,
+    "authorDeathNote": "14 نوفمبر 1831، برلين",
+    "firstPublicationYear": 1807,
+    "firstPublicationNote": "بامبرغ وفورتسبورغ، 1807",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Phänomenologie des Geistes — G. W. F. Hegel، طبعة مشروع غوتنبرغ رقم 6698 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1831، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Ph-nomenologie-des-Geistes_6698",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة كلها» (2026-12-15 21:45Z) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

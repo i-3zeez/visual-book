@@ -1903,7 +1903,7 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
   overflow-x: auto; overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory; scroll-behavior: smooth;
   scrollbar-width: none;
-  padding: 1rem var(--rail-pad) 1.4rem; scroll-padding-inline: var(--rail-pad); /* حاشية صغيرة كي لا يُقصّ ظل البطاقة الطرفية */
+  padding: 1rem var(--rail-pad) 0.8rem; scroll-padding-inline: var(--rail-pad); /* حاشية صغيرة كي لا يُقصّ ظل البطاقة الطرفية */
 }
 .rail .rail-track::-webkit-scrollbar { display: none; }
 /* عدد البطاقات الظاهرة ثابت (--rail-n) وعرضها يُحسب ليملأ الشريط تماماً، فكل نقلة تعرض مجموعة كاملة بلا أطراف */
@@ -1939,6 +1939,24 @@ p + .otd-works, .otd-who + .otd-works { display: flex; margin: 0.35rem 0 0; }
   .rail { --rail-n: 2; --rail-gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .rail .rail-track { scroll-behavior: auto; } }
+/* شريط التمرير السفلي لكل شريط أفقي: مجرى كحلي خفيف ومقبض ذهبي، ظاهر دائماً على الحاسب والجوال وبالاتجاهين */
+.rail-bar {
+  position: relative; height: 6px; margin: 0.2rem var(--rail-pad) 0; border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  cursor: pointer; touch-action: none; user-select: none;
+}
+.rail-bar::before { content: ""; position: absolute; inset: -9px 0; } /* مساحة لمس أوسع من الخط الرفيع */
+.rail-bar-thumb {
+  position: absolute; top: 0; bottom: 0; border-radius: inherit; cursor: grab;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--gold) 80%, var(--accent)), var(--gold));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold) 35%, transparent);
+  transition: background 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+.rail-bar-thumb:active { cursor: grabbing; }
+@media (hover: hover) {
+  .rail-bar:hover .rail-bar-thumb { background: var(--gold); box-shadow: 0 0 8px color-mix(in srgb, var(--gold) 60%, transparent); }
+}
+.pp-body .rail-bar { margin-top: 0; }
 
 /* ===== «تواصل معنا»: أيقونات دائرية أسفل الصفحة على اليسار فوق التذييل ===== */
 .social-strip { margin-top: 3rem; }

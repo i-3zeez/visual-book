@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المصنف رحمه الله",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: مقدمة المصنف رحمه الله.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل في خلق السماوات والأرض",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: فصل في خلق السماوات والأرض.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل فيما ورد في صفة خلق العرش والكرسي",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: فصل فيما ورد في صفة خلق العرش والكرسي.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في ذكر اللوح المحفوظ",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: فصل في ذكر اللوح المحفوظ.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ابتداء خلق السماوات والأرض",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: ابتداء خلق السماوات والأرض.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل في البحار والأنهار",
+    "kind": "study",
+    "mood": "",
+    "description": "البداية والنهاية: فصل في البحار والأنهار.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

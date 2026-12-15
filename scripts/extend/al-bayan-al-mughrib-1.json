@@ -1,0 +1,167 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "field",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: مقدّمة المؤلّف.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر حد المغرب وأفريقية وما اتصل بهما وعد معهما",
+    "kind": "field",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر حد المغرب وأفريقية وما اتصل بهما وعد معهما.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر فضل المغرب وما ورد من الأخبار والآثار",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر فضل المغرب وما ورد من الأخبار والآثار.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "بعض أخبار عبد الله بن سعد وأمرته",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: بعض أخبار عبد الله بن سعد وأمرته.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر قتل عبد الله بن الزبير لجرجير ملك أفريقية والمغرب كله",
+    "kind": "field",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر قتل عبد الله بن الزبير لجرجير ملك أفريقية والمغرب كله.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أخبار معاوية بن حديج الكندي بأفريقية",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: أخبار معاوية بن حديج الكندي بأفريقية.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر ولاية عقبة بن نافع أفريقية وغزواته فيها واختطاطه مدينة القيروان",
+    "kind": "palace",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر ولاية عقبة بن نافع أفريقية وغزواته فيها واختطاطه مدينة القيروان.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ولاية أبي المهاجر أفريقية وعزل عقبة",
+    "kind": "palace",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ولاية أبي المهاجر أفريقية وعزل عقبة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "بعض أخبار حسان بن النعمان",
+    "kind": "desert",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: بعض أخبار حسان بن النعمان.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "خبر حسان مع الملكة الكاهنة وهزيمتها له",
+    "kind": "palace",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: خبر حسان مع الملكة الكاهنة وهزيمتها له.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر مقتل الكاهنة الملكة",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر مقتل الكاهنة الملكة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر ولاية أبي عبد الرحمن موسى بن نصير أفريقية والمغرب وبعض أخباره رحمة الله عليه",
+    "kind": "palace",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ذكر ولاية أبي عبد الرحمن موسى بن نصير أفريقية والمغرب وبعض أخباره رحمة الله عليه.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ولاية محمد بن يزيد أفريقية والمغرب",
+    "kind": "palace",
+    "mood": "",
+    "description": "البيان المغرب في أخبار الأندلس والمغرب: ولاية محمد بن يزيد أفريقية والمغرب.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

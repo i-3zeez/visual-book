@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب الروضتين في أخبار الدولتين النورية والصلاحية: مقدّمة المؤلّف.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الدولة النورية",
+    "kind": "palace",
+    "mood": "",
+    "description": "كتاب الروضتين في أخبار الدولتين النورية والصلاحية: الدولة النورية.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

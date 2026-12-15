@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-suluk-1",
+  "title": "السلوك لمعرفة دول الملوك",
+  "subtitle": "الجزء الأول: من الدول قبل الأيوبيين إلى صلاح الدين",
+  "author": "المقريزي",
+  "authorDates": "766–845هـ / 1364–1442م",
+  "language": "ar",
+  "era": "القرن التاسع الهجري",
+  "year": 1440,
+  "category": "تاريخ مصر",
+  "section": "history",
+  "description": "تاريخ مصر في عهد الأيوبيين والمماليك على السنين، من أهمّ مصادر تلك الحقبة.",
+  "longDescription": [
+    "صنّف المقريزي «السلوك» حوليات لمصر من قيام الدولة الأيوبية إلى زمانه، يذكر فيها السلاطين والأسعار والأوبئة وأحوال الناس.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وما كان عليه الناس قبل الإسلام، والقائمين بالملّة الإسلامية، ثم دول بني بويه والسلاجقة، وقيام السلطان صلاح الدين."
+  ],
+  "cover": {
+    "src": "/books/al-suluk-1/cover.svg",
+    "alt": "غلاف السلوك لمعرفة دول الملوك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2f5f",
+  "tags": [
+    "المقريزي",
+    "الأيوبيون",
+    "المماليك"
+  ],
+  "moods": [
+    "pride",
+    "ambition"
+  ],
+  "source": {
+    "name": "«السلوك لمعرفة دول الملوك» لـالمقريزي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0850AH/blob/master/data/0845Maqrizi/0845Maqrizi.Suluk/0845Maqrizi.Suluk.Shamela0006667-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1442م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 31,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1442,
+    "authorDeathNote": "845هـ / 1442م، القاهرة",
+    "firstPublicationYear": 1440,
+    "firstPublicationNote": "ألّفه في القرن التاسع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1442م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0850AH/blob/master/data/0845Maqrizi/0845Maqrizi.Suluk/0845Maqrizi.Suluk.Shamela0006667-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

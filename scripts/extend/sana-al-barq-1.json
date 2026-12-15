@@ -1,0 +1,179 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: مقدمة المؤلف.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "مقدمة العماد الأصفهاني",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: مقدمة العماد الأصفهاني.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر الوصول إلى الشام في سنة اثنتين وستين وخمسمائة",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر الوصول إلى الشام في سنة اثنتين وستين وخمسمائة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر سبب وصولي إلى دمشق",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر سبب وصولي إلى دمشق.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر سبب وصولي إلى دمشق",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر سبب وصولي إلى دمشق.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر دخولي في خدمة نور الدين",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر دخولي في خدمة نور الدين.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر توجه فخر الدين شمس الدولة تورانشاه بن أيوب من مصر إلى بلاد اليمن مستهل رجب سنة تسع وستين",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر توجه فخر الدين شمس الدولة تورانشاه بن أيوب من مصر إلى بلاد اليمن مستهل رجب سنة تسع وستين.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ذكر تفويض شحنكية دمشق إلى القاضي كمال الدين الشهرزوري رحمه الله",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر تفويض شحنكية دمشق إلى القاضي كمال الدين الشهرزوري رحمه الله.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "ذكر وفاة الملك العادل نور الدين محمود بن زنكي بن آقسنقر رحمه الله بقلعة دمشق",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر وفاة الملك العادل نور الدين محمود بن زنكي بن آقسنقر رحمه الله بقلعة دمشق.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "ذكر تيسير فتح قلعة جعبر",
+    "kind": "field",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر تيسير فتح قلعة جعبر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر مسير الفرنج إلى مصر",
+    "kind": "city",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر مسير الفرنج إلى مصر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر وفاة أسد الدين يوم الأحد الثاني والعشرين من جمادى الآخرة وولاية صلاح الدين في الخامس والعشرين منها",
+    "kind": "field",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر وفاة أسد الدين يوم الأحد الثاني والعشرين من جمادى الآخرة وولاية صلاح الدين في الخامس والعشرين منها.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ذكر الزلزالة التي عمت بلاد الشام",
+    "kind": "palace",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر الزلزالة التي عمت بلاد الشام.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "ذكر توجه نور الدين إلى الموصل بعد وفاة أخيه قطب الدين",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "مختصر سنا البرق الشامي: ذكر توجه نور الدين إلى الموصل بعد وفاة أخيه قطب الدين.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

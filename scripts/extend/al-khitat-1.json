@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "river",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: مقدمة المؤلف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر الرءوس الثمانية",
+    "kind": "river",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: ذكر الرءوس الثمانية.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر طرف من هيئة الأفلاك",
+    "kind": "river",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: ذكر طرف من هيئة الأفلاك.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر صورة الأرض وموضع الأقاليم منها",
+    "kind": "river",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: ذكر صورة الأرض وموضع الأقاليم منها.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر محل مصر من الأرض وموضعها من الأقاليم السبعة",
+    "kind": "city",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: ذكر محل مصر من الأرض وموضعها من الأقاليم السبعة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر حدود مصر وجهاتها",
+    "kind": "city",
+    "mood": "",
+    "description": "المواعظ والاعتبار بذكر الخطط والآثار: ذكر حدود مصر وجهاتها.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

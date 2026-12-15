@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "tarikh-ibn-khaldun-1",
+  "title": "تاريخ ابن خلدون",
+  "subtitle": "الجزء الأول: أخبار العرب وأجيالهم",
+  "author": "عبد الرحمن بن خلدون",
+  "authorDates": "732–808هـ / 1332–1406م",
+  "language": "ar",
+  "era": "القرن الثامن الهجري",
+  "year": 1382,
+  "category": "تاريخ عام",
+  "section": "history",
+  "description": "«كتاب العِبَر» بعد المقدّمة: تاريخ العرب والعجم والبربر ودولهم، كتبه صاحب علم العمران.",
+  "longDescription": [
+    "عبد الرحمن بن خلدون، المؤرّخ التونسي الذي وضع في «المقدّمة» أصول علم الاجتماع، ثم ساق في «العبر» أخبار الأمم مرتّبة على الأجيال والدول.",
+    "يبدأ هذا الجزء من الكتاب الثاني: مقدّمتان في أمم العالم وكيفية وضع الأنساب، ثم أجيال العرب وأوّليتهم، والطبقة الأولى من العرب البائدة، وخبر إبراهيم الخليل."
+  ],
+  "cover": {
+    "src": "/books/tarikh-ibn-khaldun-1/cover.svg",
+    "alt": "غلاف تاريخ ابن خلدون",
+    "overlayTitle": true
+  },
+  "accentColor": "#4c5f2a",
+  "tags": [
+    "ابن خلدون",
+    "العرب",
+    "الأنساب"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«تاريخ ابن خلدون» لـعبد الرحمن بن خلدون، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0825AH/blob/master/data/0808IbnKhaldun/0808IbnKhaldun.Tarikh/0808IbnKhaldun.Tarikh.Shamela0012320-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1406م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وبدأنا من الكتاب الثاني تاركين «المقدّمة» المشهورة، فهي كتاب مستقلّ."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 28,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1406,
+    "authorDeathNote": "808هـ / 1406م، القاهرة",
+    "firstPublicationYear": 1382,
+    "firstPublicationNote": "كتب «العِبَر» بعد مقدّمته المشهورة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1406م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0825AH/blob/master/data/0808IbnKhaldun/0808IbnKhaldun.Tarikh/0808IbnKhaldun.Tarikh.Shamela0012320-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

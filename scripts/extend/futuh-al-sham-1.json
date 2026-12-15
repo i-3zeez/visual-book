@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إقبال الجند",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: إقبال الجند.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "وصية أبي بكر",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: وصية أبي بكر.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "وصية الصديق لعمرو بن العاص",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: وصية الصديق لعمرو بن العاص.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "عمرو بن العاص في فلسطين",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: عمرو بن العاص في فلسطين.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "كتاب عمرو بن العاص إلى أبي عبيدة",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: كتاب عمرو بن العاص إلى أبي عبيدة.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "خالد بن الوليد في الشام",
+    "kind": "field",
+    "mood": "",
+    "description": "فتوح الشام: خالد بن الوليد في الشام.",
+    "prompt": "medieval Muslim cavalry and banners before a fortress, dust and sunset, orientalist painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

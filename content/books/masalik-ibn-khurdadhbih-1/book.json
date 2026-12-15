@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "masalik-ibn-khurdadhbih-1",
+  "title": "المسالك والممالك",
+  "subtitle": "الجزء الأول: السواد وطرق خراسان والمشرق",
+  "author": "ابن خرداذبه",
+  "authorDates": "ت نحو 300هـ / 912م",
+  "language": "ar",
+  "era": "القرن الثالث الهجري",
+  "year": 885,
+  "category": "جغرافيا وبلدان",
+  "section": "history",
+  "description": "أقدم كتاب عربي في المسالك وصل إلينا: الطرق والمسافات والخراج، كتبه صاحب البريد في دولة بني العباس.",
+  "longDescription": [
+    "عبيد الله بن عبد الله بن خرداذبه، صاحب البريد والخبر في الجبال، جمع من دواوين الدولة طرق المملكة ومراحلها وخراج كوَرها.",
+    "يضمّ هذا الجزء صفة الأرض، وقبلة أهل كل بلد، وكور السواد وطساسيجه، والطريق من مدينة السلام إلى أقاصي خراسان، وألقاب ملوك المشرق، وخراج حمص."
+  ],
+  "cover": {
+    "src": "/books/masalik-ibn-khurdadhbih-1/cover.svg",
+    "alt": "غلاف المسالك والممالك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a555f",
+  "tags": [
+    "ابن خرداذبه",
+    "البريد",
+    "الخراج"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«المسالك والممالك» لـابن خرداذبه، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.Shamela0011800BK1-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 912م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في» و«الأرض») على الرسم المعتاد. وحذفنا 4 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 912,
+    "authorDeathNote": "نحو 300هـ / 912م",
+    "firstPublicationYear": 885,
+    "firstPublicationNote": "ألّفه في القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 912م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0300IbnKhurdadhbih/0300IbnKhurdadhbih.MasalikWaMamalik/0300IbnKhurdadhbih.MasalikWaMamalik.Shamela0011800BK1-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "رسالة ابن فضلان: مقدّمة المؤلّف.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "العجم والأتراك",
+    "kind": "desert",
+    "mood": "",
+    "description": "رسالة ابن فضلان: العجم والأتراك.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصقالبة",
+    "kind": "desert",
+    "mood": "",
+    "description": "رسالة ابن فضلان: الصقالبة.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الخزر",
+    "kind": "desert",
+    "mood": "",
+    "description": "رسالة ابن فضلان: الخزر.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

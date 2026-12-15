@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: مقدّمة المؤلّف.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "مقدمة في فضل علم التاريخ",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: مقدمة في فضل علم التاريخ.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر رسول الله صلى الله عليه وسلم وخلفائه الأربعة رضي الله عنهم",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: ذكر رسول الله صلى الله عليه وسلم وخلفائه الأربعة رضي الله عنهم.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خلافة أبي بكر الصديق رضي الله عنه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: خلافة أبي بكر الصديق رضي الله عنه.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خلافة أمير المؤمنين عمر بن الخطاب رضي الله عنه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: خلافة أمير المؤمنين عمر بن الخطاب رضي الله عنه.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "خلافة أمير المؤمنين عثمان بن عفان رضي الله عنه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الاستقصا لأخبار دول المغرب الأقصى: خلافة أمير المؤمنين عثمان بن عفان رضي الله عنه.",
+    "prompt": "Andalusian palace courtyard, horseshoe arches and gardens, Granada and Cordoba, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

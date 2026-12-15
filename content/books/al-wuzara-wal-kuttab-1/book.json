@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-wuzara-wal-kuttab-1",
+  "title": "الوزراء والكتّاب",
+  "subtitle": "الجزء الأول: من كتّاب الفرس إلى أيام هشام بن عبد الملك",
+  "author": "الجهشياري",
+  "authorDates": "ت 331هـ / 942م",
+  "language": "ar",
+  "era": "القرن الرابع الهجري",
+  "year": 935,
+  "category": "تاريخ الدول",
+  "section": "history",
+  "description": "تاريخ الكتابة والوزارة من الفرس إلى العباسيين: أخبار الكتّاب ومجالسهم ورسائلهم.",
+  "longDescription": [
+    "محمد بن عبدوس الجهشياري، صاحب ديوان، يُنسب إليه البدء بجمع «ألف ليلة»، وكتب «الوزراء والكتّاب» في أخبار أهل صنعته.",
+    "يضمّ هذا الجزء الكتابة عند الفرس وأوائل الكتّاب، ثم كتّاب رسول الله ﷺ، وكتّاب الخلفاء الراشدين وبني أمية إلى أيام هشام بن عبد الملك."
+  ],
+  "cover": {
+    "src": "/books/al-wuzara-wal-kuttab-1/cover.svg",
+    "alt": "غلاف الوزراء والكتّاب",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f572a",
+  "tags": [
+    "الجهشياري",
+    "الوزراء",
+    "الكتابة"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition"
+  ],
+  "source": {
+    "name": "«الوزراء والكتّاب» لـالجهشياري، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0350AH/blob/master/data/0331Jahshiyari/0331Jahshiyari.Wuzara/0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 942م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وعناوين الأقسام من نصّ الكتاب («أيام فلان»)، والقسم الأول عنوانه منّا."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 29,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 942,
+    "authorDeathNote": "331هـ / 942م، بغداد",
+    "firstPublicationYear": 935,
+    "firstPublicationNote": "ألّفه في القرن الرابع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 942م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0350AH/blob/master/data/0331Jahshiyari/0331Jahshiyari.Wuzara/0331Jahshiyari.Wuzara.ShamAY0035858-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "عونك اللهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: عونك اللهم.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر أولاد أمير المؤمنين علي بن أبي طالب كرم الله وجهه",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: ذكر أولاد أمير المؤمنين علي بن أبي طالب كرم الله وجهه.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر ما قيل في أنساب خلفاء الفاطميين",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: ذكر ما قيل في أنساب خلفاء الفاطميين.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر ابتداء الدولة العلوية بافريقية",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: ذكر ابتداء الدولة العلوية بافريقية.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر ما كان من ابتداء الدولة الفاطمية إلى أن بنيت القاهرة",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: ذكر ما كان من ابتداء الدولة الفاطمية إلى أن بنيت القاهرة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر خروج عبيد الله المهدي إلى المغرب",
+    "kind": "palace",
+    "mood": "",
+    "description": "اتّعاظ الحنفا بأخبار الأئمة الفاطميين الخلفا: ذكر خروج عبيد الله المهدي إلى المغرب.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

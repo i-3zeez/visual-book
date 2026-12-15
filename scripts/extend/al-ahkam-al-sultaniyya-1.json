@@ -1,0 +1,179 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: مقدمة المؤلف.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل: «الشروط التي ينبغي توافرها في الخليفة»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «الشروط التي ينبغي توافرها في الخليفة».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل: «في وجوب اختيار الأصلح»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في وجوب اختيار الأصلح».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل: «في البيعة لخليفتين في وقت واحد»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في البيعة لخليفتين في وقت واحد».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل: «هل تنعقد الخلافة بولاية العهد»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «هل تنعقد الخلافة بولاية العهد».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل: «في عهد الخليفة بالخلافة إلى من يلي بعده»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في عهد الخليفة بالخلافة إلى من يلي بعده».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "فصل: «في تعدي عهد الخليفة إلى من بعده»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في تعدي عهد الخليفة إلى من بعده».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "فصل: «في وجوب معرفة الأمة لمن تولى أمرها»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في وجوب معرفة الأمة لمن تولى أمرها».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "مهام الخليفة ومسئولياته ",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: مهام الخليفة ومسئولياته .",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "فصل: «واجبات الأمة نحو الخليفة»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «واجبات الأمة نحو الخليفة».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "فصل: «في نقصان حرية التصرف»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في نقصان حرية التصرف».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "فصل: «في نقصان حرية التصرف»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في نقصان حرية التصرف».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "فصل: «في الفرق بين وزارة التفويض ووزارة التنفيذ»",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: فصل: «في الفرق بين وزارة التفويض ووزارة التنفيذ».",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "الباب الثالث: في تقليد الإمارة على البلاد",
+    "kind": "palace",
+    "mood": "",
+    "description": "الأحكام السلطانية والولايات الدينية: الباب الثالث: في تقليد الإمارة على البلاد.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

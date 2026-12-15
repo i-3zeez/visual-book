@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "tajarib-al-umam-1",
+  "title": "تجارب الأمم وتعاقب الهمم",
+  "subtitle": "الجزء الأول: ملوك الفرس الأوائل إلى الإسكندر",
+  "author": "مسكويه",
+  "authorDates": "ت 421هـ / 1030م",
+  "language": "ar",
+  "era": "القرن الخامس الهجري",
+  "year": 1020,
+  "category": "تاريخ عام",
+  "section": "history",
+  "description": "تاريخ يقصد العبرة: يختار من أخبار الأمم ما فيه تجربة للحكّام والوزراء، بقلم فيلسوف عمل في دواوين بني بويه.",
+  "longDescription": [
+    "أحمد بن محمد مسكويه، المؤرّخ والفيلسوف الأخلاقي، كتب «تجارب الأمم» لينتفع القارئ بتجارب من سبقه في السياسة والتدبير، فترك الخوارق واهتمّ بالأسباب.",
+    "يروي هذا الجزء أخبار ملوك الفرس الأوائل من أوشهنج وطهومرت وجم شيذ إلى أفريذون ومنوشهر وكيخسرو، ثم أخبار الإسكندر وملك الصين."
+  ],
+  "cover": {
+    "src": "/books/tajarib-al-umam-1/cover.svg",
+    "alt": "غلاف تجارب الأمم وتعاقب الهمم",
+    "overlayTitle": true
+  },
+  "accentColor": "#2b5f2a",
+  "tags": [
+    "مسكويه",
+    "الفرس",
+    "الإسكندر"
+  ],
+  "moods": [
+    "wisdom",
+    "ambition"
+  ],
+  "source": {
+    "name": "«تجارب الأمم وتعاقب الهمم» لـمسكويه، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0425AH/blob/master/data/0421Miskawayh/0421Miskawayh.Tajarib/0421Miskawayh.Tajarib.Shamela0012396BK1-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1030م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في» و«الأرض») على الرسم المعتاد."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1030,
+    "authorDeathNote": "421هـ / 1030م، أصفهان",
+    "firstPublicationYear": 1020,
+    "firstPublicationNote": "ألّفه في أوائل القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1030م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0425AH/blob/master/data/0421Miskawayh/0421Miskawayh.Tajarib/0421Miskawayh.Tajarib.Shamela0012396BK1-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

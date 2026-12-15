@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "tuhfat-al-umara-1",
+  "title": "تحفة الأمراء في تاريخ الوزراء",
+  "subtitle": "الجزء الأول: وزارات ابن الفرات",
+  "author": "هلال بن المحسّن الصابئ",
+  "authorDates": "359–448هـ / 970–1056م",
+  "language": "ar",
+  "era": "القرن الخامس الهجري",
+  "year": 1040,
+  "category": "تاريخ الدول",
+  "section": "history",
+  "description": "تاريخ وزراء الخلافة العباسية في عصر المقتدر، بقلم كاتب بغدادي من بيت الصابئة أسلم في كهولته.",
+  "longDescription": [
+    "هلال بن المحسّن الصابئ، من بيت كتّاب ومترجمين ببغداد، أسلم وكتب في تاريخ الوزراء ورسوم دار الخلافة، فحفظ دقائق الإدارة العباسية.",
+    "يروي هذا الجزء سيرة الوزير علي بن محمد بن الفرات، ووزاراته الثلاث للمقتدر، ومصادرات ابنه المحسّن."
+  ],
+  "cover": {
+    "src": "/books/tuhfat-al-umara-1/cover.svg",
+    "alt": "غلاف تحفة الأمراء في تاريخ الوزراء",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f33",
+  "tags": [
+    "هلال الصابئ",
+    "الوزراء",
+    "ابن الفرات"
+  ],
+  "moods": [
+    "ambition",
+    "loss"
+  ],
+  "source": {
+    "name": "«تحفة الأمراء في تاريخ الوزراء» لـهلال بن المحسّن الصابئ، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0448HilalSabi/0448HilalSabi.TuhfatUmara/0448HilalSabi.TuhfatUmara.Shamela0026106-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1056م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1056,
+    "authorDeathNote": "448هـ / 1056م، بغداد",
+    "firstPublicationYear": 1040,
+    "firstPublicationNote": "ألّفه في القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1056م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0448HilalSabi/0448HilalSabi.TuhfatUmara/0448HilalSabi.TuhfatUmara.Shamela0026106-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

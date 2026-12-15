@@ -1,0 +1,119 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: مقدّمة المؤلّف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ولاية عبد الله بن سعد",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: ولاية عبد الله بن سعد.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ولاية قيس بن سعد",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: ولاية قيس بن سعد.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "محمد بن أبي بكر الصديق",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: محمد بن أبي بكر الصديق.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "عمرو بن العاص",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: عمرو بن العاص.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "عقبة بن عامر",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: عقبة بن عامر.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "عبد الرحمن بن عتبة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: عبد الرحمن بن عتبة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "عبد العزيز بن مروان",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: عبد العزيز بن مروان.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "عبد الله بن عبد الملك",
+    "kind": "palace",
+    "mood": "",
+    "description": "الولاة والقضاة: كتاب ولاة مصر: عبد الله بن عبد الملك.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

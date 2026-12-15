@@ -1,0 +1,167 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: مقدّمة المؤلّف.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "كورة استان بهقباذ الأوسط",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: كورة استان بهقباذ الأوسط.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "طسوج نهر بوق",
+    "kind": "river",
+    "mood": "",
+    "description": "المسالك والممالك: طسوج نهر بوق.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الطريق من مدينة السلام إلى أقاصي خراسان",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: الطريق من مدينة السلام إلى أقاصي خراسان.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بخارا",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: بخارا.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "من مرو إلى بلخ",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: من مرو إلى بلخ.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الذي وظف على أبي العباس عبد الله بن طاهر من خراج خراسان والأعمال المضمومة إليه لسنتى إحدى واثنتي عشرة ومائتين",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: الذي وظف على أبي العباس عبد الله بن طاهر من خراج خراسان والأعمال المضمومة إليه لسنتى إحدى واثنتي عشرة ومائتين.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ألقاب ملوك خراسان والمشرق",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: ألقاب ملوك خراسان والمشرق.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "زموم الأكراد بفارس",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: زموم الأكراد بفارس.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "الطريق من الفهرج إلى السند",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: الطريق من الفهرج إلى السند.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "وهذا البحر هو البحر الشرقي الكبير",
+    "kind": "river",
+    "mood": "",
+    "description": "المسالك والممالك: وهذا البحر هو البحر الشرقي الكبير.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "والطريق إلى الصين",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: والطريق إلى الصين.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "وخراج حمص",
+    "kind": "desert",
+    "mood": "",
+    "description": "المسالك والممالك: وخراج حمص.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "موت العباس بن عبد المطلب رضي الله عنه",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: موت العباس بن عبد المطلب رضي الله عنه.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أخبار عبد الله بن العباس ودعاء النبي صلى الله عليه وسلم له",
+    "kind": "desert",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: أخبار عبد الله بن العباس ودعاء النبي صلى الله عليه وسلم له.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "علم عبد الله",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: علم عبد الله.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خبر عبد الله بن عباس يوم الحكمين",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: خبر عبد الله بن عباس يوم الحكمين.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خبر عبد الله يوم الخوارج",
+    "kind": "city",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: خبر عبد الله يوم الخوارج.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "أخبار عبد الله مع معاوية",
+    "kind": "desert",
+    "mood": "",
+    "description": "أخبار الدولة العباسية: أخبار عبد الله مع معاوية.",
+    "prompt": "medieval Islamic chronicle scene, caliphal court, scholars and horsemen, warm orientalist painting",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

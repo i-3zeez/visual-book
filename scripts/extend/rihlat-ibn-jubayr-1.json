@@ -1,0 +1,143 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: مقدّمة المؤلّف.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "شهر ذي الحجة من السنة المذكورة",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر ذي الحجة من السنة المذكورة.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر بعض أخبار الإسكندرية وآثارها",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: ذكر بعض أخبار الإسكندرية وآثارها.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر مصر والقاهرة وبعض آثارها العجيبة",
+    "kind": "city",
+    "mood": "",
+    "description": "رحلة ابن جبير: ذكر مصر والقاهرة وبعض آثارها العجيبة.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "شهر المحرم سنة تسع وسبعين عرفنا الله يمنها وبركتها",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر المحرم سنة تسع وسبعين عرفنا الله يمنها وبركتها.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر ما استدرك خبره مما كان غفل",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: ذكر ما استدرك خبره مما كان غفل.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "شهر صفر عرفنا الله يمنه وبركته",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر صفر عرفنا الله يمنه وبركته.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "شهر ربيع الأول عرفنا الله بركته",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر ربيع الأول عرفنا الله بركته.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "شهر ربيع الآخر عرفنا الله بركته",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر ربيع الآخر عرفنا الله بركته.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "شهر جمادى الأولى عرفنا الله بركته",
+    "kind": "desert",
+    "mood": "",
+    "description": "رحلة ابن جبير: شهر جمادى الأولى عرفنا الله بركته.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر المسجد الحرام والبيت العتيق كرمه الله وشرفه",
+    "kind": "city",
+    "mood": "",
+    "description": "رحلة ابن جبير: ذكر المسجد الحرام والبيت العتيق كرمه الله وشرفه.",
+    "prompt": "medieval caravan and sailing ship on a long journey, distant cities, warm orientalist painting",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

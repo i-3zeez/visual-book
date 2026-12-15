@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slug": "mukhtasar-tarikh-dimashq-1",
+  "title": "مختصر تاريخ دمشق",
+  "subtitle": "الجزء الأول: في التاريخ واشتقاق اسم الشام ودمشق",
+  "author": "ابن منظور",
+  "authorDates": "630–711هـ / 1233–1311م",
+  "language": "ar",
+  "era": "القرن السابع الهجري",
+  "year": 1290,
+  "category": "تاريخ الشام",
+  "section": "history",
+  "description": "اختصار صاحب «لسان العرب» لتاريخ دمشق الكبير لابن عساكر، بلا أسانيد.",
+  "longDescription": [
+    "محمد بن مكرم بن منظور، صاحب «لسان العرب»، اختصر كتباً كبيرة كثيرة، منها «تاريخ مدينة دمشق» لابن عساكر الذي يقع في ثمانين مجلداً.",
+    "يضمّ هذا الجزء أبواب التاريخ واشتقاقه وفائدته، واختلاف الصحابة في التأريخ، واشتقاق اسم الشام، وتاريخ دمشق ومن بناها، وأن الشام أرض المحشر."
+  ],
+  "cover": {
+    "src": "/books/mukhtasar-tarikh-dimashq-1/cover.svg",
+    "alt": "غلاف مختصر تاريخ دمشق",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2c2a",
+  "tags": [
+    "ابن منظور",
+    "ابن عساكر",
+    "دمشق"
+  ],
+  "moods": [
+    "nostalgia",
+    "pride"
+  ],
+  "source": {
+    "name": "«مختصر تاريخ دمشق» لـابن منظور، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0725AH/blob/master/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.MukhtasarTarikhDimashq/0711IbnManzurIfriqi.MukhtasarTarikhDimashq.Shamela0003118-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1311م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 23,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1311,
+    "authorDeathNote": "711هـ / 1311م، القاهرة",
+    "firstPublicationYear": 1290,
+    "firstPublicationNote": "اختصره من تاريخ ابن عساكر",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1311م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0725AH/blob/master/data/0711IbnManzurIfriqi/0711IbnManzurIfriqi.MukhtasarTarikhDimashq/0711IbnManzurIfriqi.MukhtasarTarikhDimashq.Shamela0003118-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

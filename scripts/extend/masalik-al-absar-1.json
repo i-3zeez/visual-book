@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "النوع الثاني في ذكر ممالك الإسلام جملة",
+    "kind": "palace",
+    "mood": "",
+    "description": "مسالك الأبصار في ممالك الأمصار: النوع الثاني في ذكر ممالك الإسلام جملة.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الباب الأول في مملكة الهند والسند",
+    "kind": "palace",
+    "mood": "",
+    "description": "مسالك الأبصار في ممالك الأمصار: الباب الأول في مملكة الهند والسند.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

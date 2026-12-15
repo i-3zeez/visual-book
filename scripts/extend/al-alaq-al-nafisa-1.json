@@ -1,0 +1,215 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ما جاء في ذكر الفلك وعجيبه وحركته وكيفيته وظهور لطيف حكمة الله تعالى وعجيب قدرته في صنعته وتركيبه",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ما جاء في ذكر الفلك وعجيبه وحركته وكيفيته وظهور لطيف حكمة الله تعالى وعجيب قدرته في صنعته وتركيبه.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أنشد للمأمون",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: أنشد للمأمون.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "وفصل في ان الأرض أيضا بجميع أجزائها من البر والبحر على مثال الكرة",
+    "kind": "river",
+    "mood": "",
+    "description": "الأعلاق النفيسة: وفصل في ان الأرض أيضا بجميع أجزائها من البر والبحر على مثال الكرة.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في ان كرة الأرض مثبتة في وسط كرة السماء كالمركز وقدرها عند قدر السماء كقدر النقطة من الدائرة صغرا",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: فصل في ان كرة الأرض مثبتة في وسط كرة السماء كالمركز وقدرها عند قدر السماء كقدر النقطة من الدائرة صغرا.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "وهذا فصل في الحركتين الاولتين من حركات السماء اللتين احديهما حركة الكل التي بها يكون الليل والنهار من المشرق إلى المغرب والأخرى حركة الكواكب التي ترى لها في فلك البروج من المغرب إلى المشرق",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: وهذا فصل في الحركتين الاولتين من حركات السماء اللتين احديهما حركة الكل التي بها يكون الليل والنهار من المشرق إلى المغرب والأخرى حركة الكواكب التي ترى لها في فلك البروج من المغرب إلى المشرق.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "القول الأول على الابعاد",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: القول الأول على الابعاد.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "القول الثاني في الاجرام",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: القول الثاني في الاجرام.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "اختلاف أهل الملل في هيئة الأرض",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: اختلاف أهل الملل في هيئة الأرض.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "مكة وأحوالها وأسبابها وذكر الكعبة وبنائها وصفتها على اختصار وايجاز",
+    "kind": "city",
+    "mood": "",
+    "description": "الأعلاق النفيسة: مكة وأحوالها وأسبابها وذكر الكعبة وبنائها وصفتها على اختصار وايجاز.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "بناء الكعبة المرة الثالثة",
+    "kind": "city",
+    "mood": "",
+    "description": "الأعلاق النفيسة: بناء الكعبة المرة الثالثة.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "ذكر ما كانت عليه الكعبة في عهد إبراهيم عم ثم إلى يومنا من داخل وخارج ووصف طولها وعرضها",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ذكر ما كانت عليه الكعبة في عهد إبراهيم عم ثم إلى يومنا من داخل وخارج ووصف طولها وعرضها.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "ذكر ذرع الكعبة من داخل",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ذكر ذرع الكعبة من داخل.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "ذرع ما بين الأساطين",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ذرع ما بين الأساطين.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "صفة الشاذروان",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: صفة الشاذروان.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "صفة الحجر وذرعه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الأعلاق النفيسة: صفة الحجر وذرعه.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "ذكر حفر عبد المطلب بن هاشم زمزم",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ذكر حفر عبد المطلب بن هاشم زمزم.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "16": [
+   {
+    "title": "ذكر غور زمزم",
+    "kind": "study",
+    "mood": "",
+    "description": "الأعلاق النفيسة: ذكر غور زمزم.",
+    "prompt": "medieval Islamic world map on parchment, astrolabe, ships and caravans, warm manuscript style",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

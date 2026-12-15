@@ -1,0 +1,131 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: مقدمة المؤلف.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حوادث سنة ٧٧٣",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: حوادث سنة ٧٧٣.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أحمد بن إسماعيل بن أحمد بن عمرو بن الشيخ أبي عمر بن قدامة الصالحي شهاب الدين المعروف بابن النجم، الحنبلي، ولد سنة اثنتين وثمانين وستمائة وأحضر على الفخر على أمالي ابن شمعون وغيرها على التقى الواسطي الأربعين للحاكم وغير ذلك وحدث، سمع منه القدماء وجماعة من أكابر رفقتنا وأصاغر شيوخنا، مات في ثالث جمادى الآخرة، وهو ممن أجاز عاما لكن لم أدخل في عموم إجازته",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: أحمد بن إسماعيل بن أحمد بن عمرو بن الشيخ أبي عمر بن قدامة الصالحي شهاب الدين المعروف بابن النجم، الحنبلي، ولد سنة اثنتين وثمانين وستمائة وأحضر على الفخر على أمالي ابن شمعون وغيرها على التقى الواسطي الأربعين للحاكم وغير ذلك وحدث، سمع منه القدماء وجماعة من أكابر رفقتنا وأصاغر شيوخنا، مات في ثالث جمادى الآخرة، وهو ممن أجاز عاما لكن لم أدخل في عموم إجازته.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "عبيد الله بالتصغير بن محمد بن عبد الله بن أبي عمر المقدسي شمس الدين أبو محمد، قرأ الروايات وسمع التقى سليمان وطبقته، وكان ينظم، ودرس وأفتى، ومات في جمادى الآخرة، وكانت جنازته حافلة",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: عبيد الله بالتصغير بن محمد بن عبد الله بن أبي عمر المقدسي شمس الدين أبو محمد، قرأ الروايات وسمع التقى سليمان وطبقته، وكان ينظم، ودرس وأفتى، ومات في جمادى الآخرة، وكانت جنازته حافلة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "محمد بن فيروز بن كامل بن فيروز الحوارني شمس الدين قاضي القدس، مات به في ربيع الأول، وكان قد ولي قضاء حلب وغيرها",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: محمد بن فيروز بن كامل بن فيروز الحوارني شمس الدين قاضي القدس، مات به في ربيع الأول، وكان قد ولي قضاء حلب وغيرها.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "حوادث سنة ٧٧٤",
+    "kind": "city",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: حوادث سنة ٧٧٤.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "وفيات سنة ٧٧٤",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: وفيات سنة ٧٧٤.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "بهادر قلقاس. وكيل السلطان بدمشق، كان من أكابر الظلمة ففرح الناس بموته",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: بهادر قلقاس. وكيل السلطان بدمشق، كان من أكابر الظلمة ففرح الناس بموته.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "علي بن إبراهيم بن سعد الأنصاري، أبو الحسن بن معاذ، كان يذكر أنه من ذرية سعد بن معاذ الأوسي، وكان فاضلا مشاركا في عدة علوم، متظاهرا بمذهب أهل الظاهر يناضل عنه ويجادل مع شدة بأس وقوة جنان ومعاشرة لأهل الدولة خصوصا القبط، وكتب بخطه شيئا كثيرا خصوصا من كتب الكيمياء، وقد سمع من ابن سيد الناس ولازمه مدة طويلة، وسمع منه البرهان محدث حلب، ومات بمصر في رابع شوال. أخذ عنه الشيخ أحمد القصير مذهب الظاهر وكان يذكر لنا عنه فوائد ونوادر وعجائب والله يسامحه",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: علي بن إبراهيم بن سعد الأنصاري، أبو الحسن بن معاذ، كان يذكر أنه من ذرية سعد بن معاذ الأوسي، وكان فاضلا مشاركا في عدة علوم، متظاهرا بمذهب أهل الظاهر يناضل عنه ويجادل مع شدة بأس وقوة جنان ومعاشرة لأهل الدولة خصوصا القبط، وكتب بخطه شيئا كثيرا خصوصا من كتب الكيمياء، وقد سمع من ابن سيد الناس ولازمه مدة طويلة، وسمع منه البرهان محدث حلب، ومات بمصر في رابع شوال. أخذ عنه الشيخ أحمد القصير مذهب الظاهر وكان يذكر لنا عنه فوائد ونوادر وعجائب والله يسامحه.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "محمد بن عبد الرحمن بن أبي بكر بن السراج الزبيدي الحنفي، أحد الفضلاء، يكنى أبا يزيد، مات عن ثلاث وخمسين سنة",
+    "kind": "field",
+    "mood": "",
+    "description": "إنباء الغمر بأبناء العمر: محمد بن عبد الرحمن بن أبي بكر بن السراج الزبيدي الحنفي، أحد الفضلاء، يكنى أبا يزيد، مات عن ثلاث وخمسين سنة.",
+    "prompt": "the Nile with feluccas, Cairo minarets and pyramids in the distance, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

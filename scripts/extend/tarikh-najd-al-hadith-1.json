@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تقدمة الكتاب",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ نجد الحديث: تقدمة الكتاب.",
+    "prompt": "Najd desert with mud-brick town of Diriyah, palm groves and horsemen, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "النبذة الأولى: نواحي نجد",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ نجد الحديث: النبذة الأولى: نواحي نجد.",
+    "prompt": "Najd desert with mud-brick town of Diriyah, palm groves and horsemen, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "النبذة الثانية: محمد بن عبد الوهاب والوهابية",
+    "kind": "desert",
+    "mood": "",
+    "description": "تاريخ نجد الحديث: النبذة الثانية: محمد بن عبد الوهاب والوهابية.",
+    "prompt": "Najd desert with mud-brick town of Diriyah, palm groves and horsemen, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "النبذة الثالثة: آل سعود منذ نشأتهم إلى حين استيلاء محمد بن الرشيد على نجد",
+    "kind": "garden",
+    "mood": "",
+    "description": "تاريخ نجد الحديث: النبذة الثالثة: آل سعود منذ نشأتهم إلى حين استيلاء محمد بن الرشيد على نجد.",
+    "prompt": "Najd desert with mud-brick town of Diriyah, palm groves and horsemen, warm painting",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

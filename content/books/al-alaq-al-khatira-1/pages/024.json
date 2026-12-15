@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-alaq-al-khatira-1",
+  "number": 24,
+  "chapter": "ذكر ما بظاهر حلب من الجوامع",
+  "text": "الجامع الذي بالحاضر السليماني أنشأه أسد الدين شيركوه بن شادي بن مروان بن يعقوب صاحب حمص ووسع بناءه الأمير سيف الدين علي بن علم الدين سليمان لن جندر وبنى إلى جانبه مدرسة وتربة ودفن بها تقام به الخطبة.\n\nوفي الرمادة جامع تقام به الخطبة يعرف بالبختي.\n\nوفي بانقوسا جامع تقام فيه الخطبة يعرف بعيسى الكردي الهكاري كان شحنة الشرطة بحلب.",
+  "scene": {
+    "title": "ذكر ما بظاهر حلب من الجوامع",
+    "description": "الأعلاق الخطيرة في ذكر أمراء الشام والجزيرة: ذكر ما بظاهر حلب من الجوامع.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-alaq-al-khatira-1/images/024.svg",
+    "alt": "الأعلاق الخطيرة في ذكر أمراء الشام والجزيرة: ذكر ما بظاهر حلب من الجوامع.",
+    "status": "placeholder",
+    "prompt": "medieval Islamic city with minarets, walls and markets, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

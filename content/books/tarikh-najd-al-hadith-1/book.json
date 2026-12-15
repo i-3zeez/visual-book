@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "tarikh-najd-al-hadith-1",
+  "title": "تاريخ نجد الحديث",
+  "subtitle": "الجزء الأول: نواحي نجد والشيخ محمد بن عبد الوهاب وآل سعود",
+  "author": "أمين الريحاني",
+  "authorDates": "1876–1940م",
+  "language": "ar",
+  "era": "العصر الحديث",
+  "year": 1928,
+  "category": "تاريخ الدول",
+  "section": "history",
+  "description": "تاريخ نجد من الدعوة الإصلاحية إلى توحيد البلاد على يد الملك عبد العزيز، بقلم رحّالة عرف الملك وجالسه.",
+  "longDescription": [
+    "أمين الريحاني أديب ورحّالة لبناني زار الجزيرة العربية سنة 1922م وصحب الملك عبد العزيز آل سعود، فكتب «ملوك العرب» ثم «تاريخ نجد الحديث».",
+    "يضمّ هذا الجزء تقدمة الكتاب، ثم النبذة الأولى في نواحي نجد وبلدانها، والثانية في الشيخ محمد بن عبد الوهاب ودعوته، والثالثة في آل سعود منذ نشأتهم."
+  ],
+  "cover": {
+    "src": "/books/tarikh-najd-al-hadith-1/cover.svg",
+    "alt": "غلاف تاريخ نجد الحديث",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2e2a",
+  "tags": [
+    "أمين الريحاني",
+    "نجد",
+    "آل سعود",
+    "محمد بن عبد الوهاب"
+  ],
+  "moods": [
+    "pride",
+    "ambition"
+  ],
+  "source": {
+    "name": "«تاريخ نجد الحديث» لـأمين الريحاني، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AminRihani/1359AminRihani.TarikhNajdHadith/1359AminRihani.TarikhNajdHadith.Hindawi093039714-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1940م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وتركنا ثبت المراجع الذي تصدّر الطبعة، وحواشي الطبعة."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والخرائط والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1940,
+    "authorDeathNote": "13 سبتمبر 1940م، الفريكة",
+    "firstPublicationYear": 1928,
+    "firstPublicationNote": "صدر سنة 1928م",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1940م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AminRihani/1359AminRihani.TarikhNajdHadith/1359AminRihani.TarikhNajdHadith.Hindawi093039714-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1940م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٦ كلها» (2026-12-15 01:36Z) بعد عرض قائمة كتب التاريخ الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

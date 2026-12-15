@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "slug": "robinson-crusoe-1",
+  "title": "روبنسون كروزو",
+  "subtitle": "الجزء الأول · بداية الحياة",
+  "author": "دانيال ديفو",
+  "authorDates": "1660–1731",
+  "year": 1719,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "إنجلترا، القرن السابع عشر",
+  "description": "فتى من يورك يأبى نصيحة أبيه بالعيش الوسط الهادئ، ويفرّ إلى البحر، فتستقبله أوّل رحلة بعاصفتين وغرق سفينة. الفصل الأول من رواية ديفو الشهيرة، بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "نشر دانيال ديفو «روبنسون كروزو» سنة 1719 في صورة مذكّرات يكتبها بحّار عاش ثماني وعشرين سنة وحيداً على جزيرة، فعُدّت من أوائل الروايات الإنجليزية، وتُرجمت إلى أكثر لغات العالم.",
+    "الجزء الأول: الفصل الأول كاملاً: نصيحة الأب الطويلة في «الحال الوسطى»، وفرار روبنسون سنة 1651، وعاصفة الخروج من الهَمبر، ثم عاصفة مرسى يارموث وغرق السفينة ونجاة البحّارة، وتحذير صاحب السفينة له."
+  ],
+  "cover": {
+    "src": "/books/robinson-crusoe-1/cover.svg",
+    "alt": "غلاف روبنسون كروزو",
+    "overlayTitle": true
+  },
+  "accentColor": "#1f3a4a",
+  "tags": [
+    "رواية",
+    "أدب إنجليزي",
+    "مغامرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "ambition",
+    "anxiety",
+    "freedom"
+  ],
+  "source": {
+    "name": "The Life and Adventures of Robinson Crusoe — Daniel Defoe، طبعة مشروع غوتنبرغ رقم 521 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/The-Life-and-Adventures-of-Robinson-Crusoe_521/blob/master/521.txt",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1731، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، عن الفصل الأول (START IN LIFE). وصار قول الأب «Wise man… prayed to have neither poverty nor riches» «دعا ألّا يُرزق فقراً ولا غنى» بلا نسبة إلى سفر بعينه، وقول الراوي «as in our blessed Saviour's parable» صار «كما يُستقبل الابن الضالّ العائد في المَثَل»، وتشبيه صاحب السفينة له بـ«Jonah in the ship of Tarshish» صار «كما جرى حين ركب يونس عليه السلام الفُلك المشحون». وشراب البَنْش (punch) أُبقي كما في الأصل. التالي: الفصل الثاني (SLAVERY AND ESCAPE).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات بحرية رومانسية من القرنين الثامن عشر والتاسع عشر: سفن شراعية وعواصف وسواحل إنجلترا، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th century romantic marine painting, sailing ships in storms, English coast, dramatic skies, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1731,
+    "authorDeathNote": "24 أبريل 1731، لندن",
+    "firstPublicationYear": 1719,
+    "firstPublicationNote": "نُشرت في لندن في أبريل 1719",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Life and Adventures of Robinson Crusoe — Daniel Defoe، طبعة مشروع غوتنبرغ رقم 521 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نصّ الأصل وحده للترجمة عنه؛ والترجمات الإنجليزية الوسيطة (تايلور 1823، هَنت 1884) ملك عام أيضاً."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1731، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نصّ الأصل (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Life-and-Adventures-of-Robinson-Crusoe_521/blob/master/521.txt",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُلطَّف منها."
+      }
+    ]
+  }
+}

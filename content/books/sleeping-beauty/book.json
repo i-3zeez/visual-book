@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "sleeping-beauty",
+  "title": "الجميلة النائمة",
+  "subtitle": "حكاية من حكايات الأخوين غريم",
+  "author": "الأخوان غريم",
+  "authorDates": "1785–1863",
+  "year": 1812,
+  "category": "حكاية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "ألمانيا، حكايات شعبية",
+  "description": "أميرة تنال من الجنّيات اثنتي عشرة هبة، وتتوعّدها الجنّية الثالثة عشرة بمغزل، فتنام مئة عام هي وقصرها كلّه خلف سياج من الشوك، حتى يأتي أمير. الحكاية كاملة بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "جمع الأخوان ياكوب وفيلهلم غريم حكايات الشعب الألماني ونشراها سنة 1812، ومنها «وردة الشوك» التي عُرفت في العالم باسم «الجميلة النائمة».",
+    "ترجمناها عن الترجمة الإنجليزية لإدغار تايلور، أقدم ترجمات غريم الإنجليزية (1823)."
+  ],
+  "cover": {
+    "src": "/books/sleeping-beauty/cover.svg",
+    "alt": "غلاف الجميلة النائمة",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a3a",
+  "tags": [
+    "حكاية",
+    "حكايات غريم",
+    "أدب الأطفال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "innocence",
+    "hope"
+  ],
+  "source": {
+    "name": "Grimms' Fairy Tales، ترجمة Edgar Taylor وMarian Edwardes، طبعة مشروع غوتنبرغ رقم 2591 كما في مستودع GITenberg على GitHub (حكاية Briar Rose)",
+    "url": "https://github.com/GITenberg/Grimms-Fairy-Tales_2591/blob/master/2591.txt",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1863، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة عن نصّ Briar Rose في ترجمة تايلور. وحُذفت قُبلة الأمير، فصار «فما إن وقف عندها حتى فتحت عينيها». والطاهي في الأصل يتراوح بين المذكّر والمؤنّث، فتبعنا الأصل.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الترجمة الإنجليزية القديمة، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات حكايات من القرن التاسع عشر: قلعة يحيط بها سياج من الورد البرّي والشوك، وحدائق وغابات، بلا أشخاص.",
+    "promptPrefix": "19th century fairy tale painting, castle surrounded by wild rose briars, gardens and forest, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1863,
+    "authorDeathNote": "فيلهلم غريم ت 1859، وياكوب غريم ت 20 سبتمبر 1863، برلين",
+    "firstPublicationYear": 1812,
+    "firstPublicationNote": "«Dornröschen» في الجزء الأول من حكايات الأطفال والبيوت، 1812؛ وترجمة تايلور الإنجليزية 1823",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Grimms' Fairy Tales، ترجمة Edgar Taylor وMarian Edwardes، طبعة مشروع غوتنبرغ رقم 2591 كما في مستودع GITenberg على GitHub (حكاية Briar Rose)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نصّ الأصل وحده للترجمة عنه؛ والترجمات الإنجليزية الوسيطة (تايلور 1823، هَنت 1884) ملك عام أيضاً."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1863، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نصّ الأصل (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Grimms-Fairy-Tales_2591/blob/master/2591.txt",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُلطَّف منها."
+      }
+    ]
+  }
+}

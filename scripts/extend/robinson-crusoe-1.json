@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: بداية الحياة",
+    "kind": "sea",
+    "mood": "",
+    "description": "روبنسون كروزو: الفصل الأول: بداية الحياة.",
+    "prompt": "18th century romantic marine painting, sailing ships in storms, English coast, dramatic skies, no people in foreground, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

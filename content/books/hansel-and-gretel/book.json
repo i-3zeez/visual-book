@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "hansel-and-gretel",
+  "title": "هانسل وغريتل",
+  "subtitle": "حكاية من حكايات الأخوين غريم",
+  "author": "الأخوان غريم",
+  "authorDates": "1785–1863",
+  "year": 1812,
+  "category": "حكاية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "ألمانيا، حكايات شعبية",
+  "description": "أخ وأخته يتركهما أبوهما الحطّاب الفقير في الغابة، فيهتديان بالحصى ثم يضلّان، حتى يبلغا بيتاً من الخبز والحلوى تسكنه ساحرة. الحكاية كاملة بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "من أشهر حكايات الأخوين غريم، نُشرت أوّل مرّة سنة 1812، عن الجوع والخوف وذكاء الصغار وتعاضد الإخوة.",
+    "ترجمناها عن الترجمة الإنجليزية لمارغريت هَنت (1884)، وهي أتمّ ترجمات غريم الإنجليزية القديمة."
+  ],
+  "cover": {
+    "src": "/books/hansel-and-gretel/cover.svg",
+    "alt": "غلاف هانسل وغريتل",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a22",
+  "tags": [
+    "حكاية",
+    "حكايات غريم",
+    "أدب الأطفال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "innocence",
+    "friendship",
+    "hope"
+  ],
+  "source": {
+    "name": "Household Tales by Brothers Grimm، ترجمة Margaret Hunt (1884)، حكاية Hansel and Gretel",
+    "url": "https://github.com/GITenberg/Grimms-Fairy-Tales_2591",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1863، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة عن نصّ مارغريت هَنت. وصار «قبّل كلٌّ منهما الآخر» «تعانقا».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الترجمة الإنجليزية القديمة، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات حكايات من القرن التاسع عشر: غابات ألمانية كثيفة، وكوخ حطّاب، وبيت عجيب في الغابة، بلا أشخاص.",
+    "promptPrefix": "19th century fairy tale painting, dense German forest, woodcutter's cottage, gingerbread house in the woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1863,
+    "authorDeathNote": "فيلهلم غريم ت 1859، وياكوب غريم ت 20 سبتمبر 1863، برلين",
+    "firstPublicationYear": 1812,
+    "firstPublicationNote": "«Hänsel und Gretel» في الجزء الأول من حكايات الأطفال والبيوت، 1812؛ وترجمة هَنت الإنجليزية 1884",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Household Tales by Brothers Grimm، ترجمة Margaret Hunt (1884)، حكاية Hansel and Gretel",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ نصّ الأصل وحده للترجمة عنه؛ والترجمات الإنجليزية الوسيطة (تايلور 1823، هَنت 1884) ملك عام أيضاً."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1863، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "نصّ الأصل (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Grimms-Fairy-Tales_2591",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُلطَّف منها."
+      }
+    ]
+  }
+}

@@ -352,3 +352,33 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-mini-toc a:active { background: color-mix(in srgb, var(--accent) 10%, transparent); }
 html[data-lang="en"] .mag-section { min-width: 7.2rem; }
+
+/* ——— النسخة الإنجليزية (طلبه 14 ديسمبر): المجلّة تنفتح كالمجلّة الإنجليزية، من اليسار إلى اليمين ———
+   الكعب يسار الغلاف، فينقلب الغلاف إلى اليسار ويصير باطنه الصفحة اليسرى، وتتقلّب الأوراق نحو اليسار،
+   والمشهد ينزاح يميناً ليتوسّط مكان الغلاف */
+html[data-lang="en"] :is(.mag-spread, .mag-flap, .mag-leaf) { transform-origin: left center; }
+html[data-lang="en"] .mag-leaf { inset: 1.2% 1.5% 1.2% 0; }
+html[data-lang="en"] .mag-inside { border-radius: 3px 6px 6px 3px; background: linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%); }
+html[data-lang="en"] .mag-face {
+  border-radius: 6px 3px 3px 6px;
+  background:
+    linear-gradient(245deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
+    linear-gradient(to right, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
+}
+html[data-lang="en"] .mag-face-back {
+  border-radius: 3px 6px 6px 3px;
+  background:
+    linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
+    linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-lang="en"] .mag-book:is(:focus-visible, [data-fx-on]) .mag-spread { transform: translateX(50%) scale(var(--spread-s)); }
+  html[data-lang="en"] .mag-book:is(:focus-visible, [data-fx-on]) .mag-flap { transform: rotateY(-180deg); }
+  html[data-lang="en"] .mag-book:is(:focus-visible, [data-fx-on]) .mag-leaf:not(.mag-leaf-base) { transform: rotateY(-180deg) translateZ(calc((var(--i) + 1) * -1px)); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html[data-lang="en"] .mag-book:hover .mag-spread { transform: translateX(50%) scale(var(--spread-s)); }
+  html[data-lang="en"] .mag-book:hover .mag-flap { transform: rotateY(-180deg); }
+  html[data-lang="en"] .mag-book:hover .mag-leaf:not(.mag-leaf-base) { transform: rotateY(-180deg) translateZ(calc((var(--i) + 1) * -1px)); }
+}
+html[data-lang="en"] a.mag-cover:hover { transform: translateY(-6px) rotate(0.4deg); }

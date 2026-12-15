@@ -121,3 +121,5 @@
   .art-facts { position: static; order: -1; }
   .art-stage { padding: 1rem; }
 }
+/* الإنجليزي: «التالي» يميناً بمحاذاة يمنى */
+html[data-lang="en"] .art-nav .next { text-align: right; }

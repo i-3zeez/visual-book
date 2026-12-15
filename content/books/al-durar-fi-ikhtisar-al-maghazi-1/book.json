@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-durar-fi-ikhtisar-al-maghazi-1",
+  "title": "الدرر في اختصار المغازي والسير",
+  "subtitle": "الجزء الأول: من المبعث إلى الهجرة",
+  "author": "ابن عبد البر",
+  "authorDates": "368–463هـ / 978–1071م",
+  "language": "ar",
+  "era": "الأندلس، القرن الخامس الهجري",
+  "year": 1050,
+  "category": "سيرة نبوية",
+  "section": "biography",
+  "description": "مختصر محكم للسيرة النبوية كتبه حافظ المغرب ابن عبد البر القرطبي: المبعث والدعوة والسابقون إلى الإسلام وما لقوه، والهجرة إلى الحبشة ثم المدينة، والمغازي.",
+  "longDescription": [
+    "أبو عمر يوسف بن عبد البر النمري القرطبي، صاحب «التمهيد» و«الاستيعاب»، اختصر السيرة اختصاراً حسناً اعتمد فيه ابن إسحاق وموسى بن عقبة.",
+    "يضمّ هذا الجزء خطبة الكتاب، وخبر المبعث ونزول الوحي، ودعوة قريش، وأول الناس إيماناً، وما لقيه الرسول ﷺ وأصحابه من الأذى، والهجرتين إلى الحبشة، وحصار الشِّعب، وعرضه نفسه على القبائل، وبيعتَي العقبة."
+  ],
+  "cover": {
+    "src": "/books/al-durar-fi-ikhtisar-al-maghazi-1/cover.svg",
+    "alt": "غلاف الدرر في اختصار المغازي والسير",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5e5f",
+  "tags": [
+    "السيرة النبوية",
+    "المغازي",
+    "ابن عبد البر",
+    "الأندلس"
+  ],
+  "moods": [
+    "loyalty",
+    "patience",
+    "hope"
+  ],
+  "source": {
+    "name": "«الدرر في اختصار المغازي والسير» لـابن عبد البر، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnCabdBarr/0463IbnCabdBarr.Durar/0463IbnCabdBarr.Durar.Shamela0010695-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1071م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1071,
+    "authorDeathNote": "ربيع الآخر 463هـ / 1071م، شاطبة",
+    "firstPublicationYear": 1050,
+    "firstPublicationNote": "ألّفه في الأندلس في القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1071م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463IbnCabdBarr/0463IbnCabdBarr.Durar/0463IbnCabdBarr.Durar.Shamela0010695-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

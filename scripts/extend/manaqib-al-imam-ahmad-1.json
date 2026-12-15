@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: مقدمة المؤلف.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "تراجم الأبواب",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: تراجم الأبواب.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الباب الأول",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: الباب الأول.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الباب الثاني",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: الباب الثاني.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الباب الثالث",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: الباب الثالث.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الباب الرابع",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: الباب الرابع.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الباب الخامس",
+    "kind": "study",
+    "mood": "",
+    "description": "مناقب الإمام أحمد: الباب الخامس.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

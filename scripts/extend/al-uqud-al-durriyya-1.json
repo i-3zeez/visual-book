@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "حسبي الله ونعم الوكيل",
+    "kind": "study",
+    "mood": "",
+    "description": "العقود الدرّية في مناقب شيخ الإسلام ابن تيمية: حسبي الله ونعم الوكيل.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "مصنفات الشيخ رحمه الله",
+    "kind": "study",
+    "mood": "",
+    "description": "العقود الدرّية في مناقب شيخ الإسلام ابن تيمية: مصنفات الشيخ رحمه الله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "patience"
+    ]
+   }
+  ]
+ }
+}

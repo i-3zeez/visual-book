@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "slug": "hayati-ali-mubarak-1",
+  "title": "حياتي",
+  "subtitle": "الجزء الأول",
+  "author": "علي باشا مبارك",
+  "authorDates": "1239–1311هـ / 1823–1893م",
+  "language": "ar",
+  "era": "مصر في القرن التاسع عشر",
+  "year": 1888,
+  "category": "سيرة ذاتية",
+  "section": "biography",
+  "description": "سيرة علي مبارك بقلمه: فتى من قرية فقيرة في الدقهلية يهرب من الكتّاب ويكافح حتى يتعلّم الهندسة في فرنسا، ثم يصير وزير المعارف وباني مدارس مصر.",
+  "longDescription": [
+    "علي مبارك أبو التعليم في مصر الحديثة وصاحب «الخطط التوفيقية»، كتب سيرته في الخطط عند ذكر قريته برنبال، فجاءت قصّة كفاح نادرة.",
+    "يضمّ هذا الجزء طفولته وتعليمه الأول وهربه ودخوله المدارس حتى سفره إلى فرنسا."
+  ],
+  "cover": {
+    "src": "/books/hayati-ali-mubarak-1/cover.svg",
+    "alt": "غلاف حياتي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a365f",
+  "tags": [
+    "علي مبارك",
+    "مصر",
+    "التعليم",
+    "سيرة ذاتية"
+  ],
+  "moods": [
+    "ambition",
+    "patience",
+    "hope"
+  ],
+  "source": {
+    "name": "«حياتي» لـعلي باشا مبارك، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1325AH/blob/master/data/1310CaliMubarak/1310CaliMubarak.Hayati/1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1893م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1893,
+    "authorDeathNote": "14 نوفمبر 1893م، القاهرة",
+    "firstPublicationYear": 1888,
+    "firstPublicationNote": "سيرته الذاتية في «الخطط التوفيقية»",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1893م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1325AH/blob/master/data/1310CaliMubarak/1310CaliMubarak.Hayati/1310CaliMubarak.Hayati.Hindawi090971751-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

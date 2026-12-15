@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "sirat-umar-ibn-abd-al-aziz-1",
+  "title": "سيرة عمر بن عبد العزيز",
+  "subtitle": "الجزء الأول",
+  "author": "ابن عبد الحكم",
+  "authorDates": "155–214هـ / 772–829م",
+  "language": "ar",
+  "era": "مصر، القرن الثالث الهجري",
+  "year": 820,
+  "category": "سيرة",
+  "section": "biography",
+  "description": "سيرة الخليفة العادل عمر بن عبد العزيز كما رواها عبد الله بن عبد الحكم الفقيه المالكي: نشأته وتحوّله من النعيم إلى الزهد، وخلافته وعدله ورسائله.",
+  "longDescription": [
+    "عبد الله بن عبد الحكم فقيه مصر وصاحب الإمام مالك، جمع أخبار عمر بن عبد العزيز في حكايات قصيرة حيّة تنقل الخليفة في بيته ومجلسه وديوانه.",
+    "يضمّ هذا الجزء أصله من قصّة عمر بن الخطاب مع بائعة اللبن، ونشأة عمر بن عبد العزيز في المدينة، ومشيته العمرية وترفه قبل الخلافة، وصلته بسعيد بن المسيب، ثم ولايته الخلافة وأولى قراراته."
+  ],
+  "cover": {
+    "src": "/books/sirat-umar-ibn-abd-al-aziz-1/cover.svg",
+    "alt": "غلاف سيرة عمر بن عبد العزيز",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f47",
+  "tags": [
+    "عمر بن عبد العزيز",
+    "الدولة الأموية",
+    "العدل"
+  ],
+  "moods": [
+    "wisdom",
+    "hope",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«سيرة عمر بن عبد العزيز» لـابن عبد الحكم، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 829م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 27,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 829,
+    "authorDeathNote": "214هـ / 829م، مصر",
+    "firstPublicationYear": 820,
+    "firstPublicationNote": "رواها عن الإمام مالك وغيره في أوائل القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 829م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0214IbnCabdHakamMisri/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz/0214IbnCabdHakamMisri.SiratCumarIbnCabdCaziz.Shamela0006656-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

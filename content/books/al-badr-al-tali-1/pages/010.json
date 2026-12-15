@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-badr-al-tali-1",
+  "number": 10,
+  "chapter": "ذكر من اسمه أحمد",
+  "text": "(يا موجدي من العدم\nأقل فقد زل القدم)\n(واغفر ذنوبا قد مضى\nوقوعها من القدم)\n(لا عذر في اكتسابها\nإلا الخضوع والندم)\n(إن الجواد شأنه\nغفران زلات الخدم)\n\nمات رحمه الله في خامس عشر جمادى الآخرة سنة ٧٨٣ ثلاث وثمانين وسبعمائة",
+  "scene": {
+    "title": "ذكر من اسمه أحمد",
+    "description": "البدر الطالع بمحاسن من بعد القرن السابع: ذكر من اسمه أحمد.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-badr-al-tali-1/images/010.svg",
+    "alt": "البدر الطالع بمحاسن من بعد القرن السابع: ذكر من اسمه أحمد.",
+    "status": "placeholder",
+    "prompt": "Old Sanaa city tower houses and mountains, warm orientalist painting",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

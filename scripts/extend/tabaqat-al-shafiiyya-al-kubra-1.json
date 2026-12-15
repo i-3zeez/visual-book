@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "طبقات الشافعية الكبرى: مقدّمة المؤلّف.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

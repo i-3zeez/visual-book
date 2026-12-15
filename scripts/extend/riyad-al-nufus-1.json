@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: مقدمة المؤلف.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ما جاء في فضل إفريقية والمنستير",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: ما جاء في فضل إفريقية والمنستير.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر فضل القيروان",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: ذكر فضل القيروان.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "بناء المسجد",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: بناء المسجد.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "سبب غزو إفريقية",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: سبب غزو إفريقية.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ولاية معاوية بن حديج مصر وإفريقية",
+    "kind": "palace",
+    "mood": "",
+    "description": "رياض النفوس: ولاية معاوية بن حديج مصر وإفريقية.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ولاية مسلمة مصر والقيروان",
+    "kind": "palace",
+    "mood": "",
+    "description": "رياض النفوس: ولاية مسلمة مصر والقيروان.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الطبقات ذكر من دخل إفريقية من أصحاب النبي صلى الله عليه وسلم",
+    "kind": "city",
+    "mood": "",
+    "description": "رياض النفوس: الطبقات ذكر من دخل إفريقية من أصحاب النبي صلى الله عليه وسلم.",
+    "prompt": "Kairouan great mosque and medieval North African city, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

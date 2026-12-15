@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "tabaqat-al-shafiiyya-al-isnawi-1",
+  "title": "طبقات الشافعية",
+  "subtitle": "الجزء الأول",
+  "author": "جمال الدين الإسنوي",
+  "authorDates": "704–772هـ / 1305–1370م",
+  "language": "ar",
+  "era": "القاهرة، القرن الثامن الهجري",
+  "year": 1360,
+  "category": "طبقات الفقهاء",
+  "section": "biography",
+  "description": "تراجم علماء الشافعية مرتّبة على الحروف، كتبها الإسنوي شيخ الشافعية بمصر، مقدّماً من وردت أسماؤهم في كتابَي الرافعي والنووي.",
+  "longDescription": [
+    "عبد الرحيم بن الحسن الإسنوي فقيه أصولي كثير التصنيف، رتّب كتابه ترتيباً يخدم دارس الفقه الشافعي.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وترجمة الإمام الشافعي وأصحابه، ثم أوائل باب الهمزة."
+  ],
+  "cover": {
+    "src": "/books/tabaqat-al-shafiiyya-al-isnawi-1/cover.svg",
+    "alt": "غلاف طبقات الشافعية",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f342a",
+  "tags": [
+    "الشافعية",
+    "الإسنوي"
+  ],
+  "moods": [
+    "wisdom"
+  ],
+  "source": {
+    "name": "«طبقات الشافعية» لـجمال الدين الإسنوي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0775AH/blob/master/data/0772IbnHasanJamalDinIsnawi/0772IbnHasanJamalDinIsnawi.TabaqatShaficiyya/0772IbnHasanJamalDinIsnawi.TabaqatShaficiyya.ShamAY0034637-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1370م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 2 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1370,
+    "authorDeathNote": "18 جمادى الآخرة 772هـ / 1370م، القاهرة",
+    "firstPublicationYear": 1360,
+    "firstPublicationNote": "ألّفه في القاهرة في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1370م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0775AH/blob/master/data/0772IbnHasanJamalDinIsnawi/0772IbnHasanJamalDinIsnawi.TabaqatShaficiyya/0772IbnHasanJamalDinIsnawi.TabaqatShaficiyya.ShamAY0034637-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

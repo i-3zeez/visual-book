@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-kawakib-al-saira-1",
+  "title": "الكواكب السائرة بأعيان المئة العاشرة",
+  "subtitle": "الجزء الأول: الطبقة الأولى، المحمّدون",
+  "author": "نجم الدين الغزّي",
+  "authorDates": "977–1061هـ / 1570–1651م",
+  "language": "ar",
+  "era": "دمشق، القرن الحادي عشر الهجري",
+  "year": 1630,
+  "category": "تراجم",
+  "section": "biography",
+  "description": "تراجم أعيان القرن العاشر الهجري مرتّبة في ثلاث طبقات، وداخل كل طبقة على الحروف مبتدئاً بالمحمّدين.",
+  "longDescription": [
+    "محمد بن محمد نجم الدين الغزّي العامري الدمشقي، جمع أعيان قرن شهد انتقال الشام ومصر من المماليك إلى العثمانيين.",
+    "يضمّ هذا الجزء أوائل الطبقة الأولى: من توفي من سنة 901 إلى 933هـ ممن اسمه محمد."
+  ],
+  "cover": {
+    "src": "/books/al-kawakib-al-saira-1/cover.svg",
+    "alt": "غلاف الكواكب السائرة بأعيان المئة العاشرة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a575f",
+  "tags": [
+    "تراجم",
+    "دمشق",
+    "القرن العاشر"
+  ],
+  "moods": [
+    "wisdom",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "«الكواكب السائرة بأعيان المئة العاشرة» لـنجم الدين الغزّي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1075AH/blob/master/data/1061NajmDinGhazzi/1061NajmDinGhazzi.KawakibSaira/1061NajmDinGhazzi.KawakibSaira.Shamela0010912-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1651م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 6 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1651,
+    "authorDeathNote": "18 جمادى الآخرة 1061هـ / 1651م، دمشق",
+    "firstPublicationYear": 1630,
+    "firstPublicationNote": "ألّفه في دمشق في القرن الحادي عشر الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1651م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1075AH/blob/master/data/1061NajmDinGhazzi/1061NajmDinGhazzi.KawakibSaira/1061NajmDinGhazzi.KawakibSaira.Shamela0010912-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

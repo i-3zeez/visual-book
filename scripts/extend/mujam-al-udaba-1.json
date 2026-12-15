@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خطبة الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم الأدباء: خطبة الكتاب.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول في فضل الأدب وأهله وذم الجهل وحمله",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم الأدباء: الفصل الأول في فضل الأدب وأهله وذم الجهل وحمله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل ثان في فضيلة علم الأخبار",
+    "kind": "desert",
+    "mood": "",
+    "description": "معجم الأدباء: فصل ثان في فضيلة علم الأخبار.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "١ آدم بن أحمد بن أسد الهروي أبو سعد النحوي اللغوي",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم الأدباء: ١ آدم بن أحمد بن أسد الهروي أبو سعد النحوي اللغوي.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "٥ إبراهيم بن أحمد بن الليث الأزدي اللغوي الكاتب",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم الأدباء: ٥ إبراهيم بن أحمد بن الليث الأزدي اللغوي الكاتب.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "٧ إبراهيم بن إسحاق الأديب اللغوي أبو إسحاق الضرير البارع",
+    "kind": "study",
+    "mood": "",
+    "description": "معجم الأدباء: ٧ إبراهيم بن إسحاق الأديب اللغوي أبو إسحاق الضرير البارع.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

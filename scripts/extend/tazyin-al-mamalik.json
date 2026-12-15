@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ذكر نسبه",
+    "kind": "garden",
+    "mood": "",
+    "description": "تزيين الممالك بمناقب الإمام مالك: ذكر نسبه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر نسبه",
+    "kind": "garden",
+    "mood": "",
+    "description": "تزيين الممالك بمناقب الإمام مالك: ذكر نسبه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر نسبه",
+    "kind": "garden",
+    "mood": "",
+    "description": "تزيين الممالك بمناقب الإمام مالك: ذكر نسبه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في جمل من أخباره",
+    "kind": "desert",
+    "mood": "",
+    "description": "تزيين الممالك بمناقب الإمام مالك: في جمل من أخباره.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

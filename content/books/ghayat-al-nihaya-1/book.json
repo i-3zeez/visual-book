@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "ghayat-al-nihaya-1",
+  "title": "غاية النهاية في طبقات القرّاء",
+  "subtitle": "الجزء الأول: أوائل باب الألف",
+  "author": "ابن الجزري",
+  "authorDates": "751–833هـ / 1350–1429م",
+  "language": "ar",
+  "era": "دمشق وشيراز، القرن التاسع الهجري",
+  "year": 1420,
+  "category": "طبقات القرّاء",
+  "section": "biography",
+  "description": "أوسع كتاب في تراجم القرّاء، فيه نحو أربعة آلاف ترجمة مرتّبة على الحروف، لإمام القراءات شمس الدين ابن الجزري.",
+  "longDescription": [
+    "محمد بن محمد ابن الجزري، صاحب «النشر في القراءات العشر» و«المقدّمة الجزرية»، جمع فيه رجال أسانيد القراءات.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف وأوائل باب الألف."
+  ],
+  "cover": {
+    "src": "/books/ghayat-al-nihaya-1/cover.svg",
+    "alt": "غلاف غاية النهاية في طبقات القرّاء",
+    "overlayTitle": true
+  },
+  "accentColor": "#435f2a",
+  "tags": [
+    "القراءات",
+    "القرآن",
+    "ابن الجزري"
+  ],
+  "moods": [
+    "serenity"
+  ],
+  "source": {
+    "name": "«غاية النهاية في طبقات القرّاء» لـابن الجزري، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0850AH/blob/master/data/0833IbnJazari/0833IbnJazari.GhayatNihaya/0833IbnJazari.GhayatNihaya.Shamela0012040-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1429م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1429,
+    "authorDeathNote": "5 ربيع الأول 833هـ / 1429م، شيراز",
+    "firstPublicationYear": 1420,
+    "firstPublicationNote": "ألّفه في أواخر حياته",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1429م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0850AH/blob/master/data/0833IbnJazari/0833IbnJazari.GhayatNihaya/0833IbnJazari.GhayatNihaya.Shamela0012040-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

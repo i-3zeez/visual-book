@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-shamail-al-muhammadiyya-1",
+  "title": "الشمائل المحمدية",
+  "subtitle": "الجزء الأول: من خَلق رسول الله ﷺ إلى طعامه",
+  "author": "الإمام الترمذي",
+  "authorDates": "209–279هـ / 824–892م",
+  "language": "ar",
+  "era": "القرن الثالث الهجري",
+  "year": 880,
+  "category": "شمائل نبوية",
+  "section": "biography",
+  "description": "أشهر كتاب في صفة النبي ﷺ وأخلاقه: خَلقه وخاتم النبوة وشعره وشيبه ولباسه وعيشه وطعامه، بالأحاديث المسندة كما رواها الإمام الترمذي صاحب السنن.",
+  "longDescription": [
+    "جمع الإمام أبو عيسى الترمذي في «الشمائل» أحاديث صفة النبي ﷺ الخَلقية والخُلقية في أبواب قصيرة، فصار الكتاب أصلاً شرحه العلماء قروناً.",
+    "يضمّ هذا الجزء الأبواب الأولى: خَلق رسول الله ﷺ، وخاتم النبوة، وشعره وترجّله وشيبه وخضابه وكحله، ولباسه وخفّه ونعله وخاتمه وسيفه ودرعه ومغفره وعمامته، ومشيته وجلسته، وما جاء في عيشه وطعامه."
+  ],
+  "cover": {
+    "src": "/books/al-shamail-al-muhammadiyya-1/cover.svg",
+    "alt": "غلاف الشمائل المحمدية",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f4b2a",
+  "tags": [
+    "الشمائل",
+    "السنة النبوية",
+    "الترمذي"
+  ],
+  "moods": [
+    "love",
+    "serenity",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«الشمائل المحمدية» لـالإمام الترمذي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0279Tirmidhi/0279Tirmidhi.ShamailMuhammadiyya/0279Tirmidhi.ShamailMuhammadiyya.Shamela0013037-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 892م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 27,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 892,
+    "authorDeathNote": "13 رجب 279هـ / 892م، ترمذ",
+    "firstPublicationYear": 880,
+    "firstPublicationNote": "صنّفه في القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 892م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0279Tirmidhi/0279Tirmidhi.ShamailMuhammadiyya/0279Tirmidhi.ShamailMuhammadiyya.Shamela0013037-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

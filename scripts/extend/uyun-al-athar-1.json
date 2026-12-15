@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدمة المؤلف",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: مقدمة المؤلف.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ذكر الكلام في محمد بن إسحاق والطعن عليه",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر الكلام في محمد بن إسحاق والطعن عليه.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "ذكر الأجوبة عما رمي به",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر الأجوبة عما رمي به.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذكر نسب سيدنا ونبينا رسول الله صلى الله عليه وسلم",
+    "kind": "garden",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر نسب سيدنا ونبينا رسول الله صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكر تزويج عبد الله بن عبد المطلب",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر تزويج عبد الله بن عبد المطلب.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر مولد رسول الله صلى الله عليه وسلم",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر مولد رسول الله صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "ذكر تسميته محمدا وأحمد صلى الله عليه وسلم",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر تسميته محمدا وأحمد صلى الله عليه وسلم.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "ذكر الخبر عن رضاعة صلى الله عليه وسلم وما يتصل بذلك من شق الصدر",
+    "kind": "desert",
+    "mood": "",
+    "description": "عيون الأثر في فنون المغازي والشمائل والسير: ذكر الخبر عن رضاعة صلى الله عليه وسلم وما يتصل بذلك من شق الصدر.",
+    "prompt": "Arabian desert landscape near Mecca and Medina, palm trees, mountains, no people, warm painting",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

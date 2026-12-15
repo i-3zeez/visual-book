@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "sifat-al-safwa-1",
+  "title": "صفة الصفوة",
+  "subtitle": "الجزء الأول: فضل الأولياء وسيرة النبي ﷺ",
+  "author": "ابن الجوزي",
+  "authorDates": "510–597هـ / 1116–1201م",
+  "language": "ar",
+  "era": "بغداد، القرن السادس الهجري",
+  "year": 1185,
+  "category": "تراجم الزهّاد",
+  "section": "biography",
+  "description": "تراجم الصالحين والعبّاد من الصحابة إلى زمن المؤلّف، مرتّبة على البلدان، هذّب فيها ابن الجوزي «حلية الأولياء» وحذف ما لا يصحّ.",
+  "longDescription": [
+    "اختصر ابن الجوزي كتاب أبي نعيم وانتقده، فاشترط ألا يذكر إلا أخبار السلف الصحيحة، وبدأ بسيرة النبي ﷺ ثم الصحابة.",
+    "يضمّ هذا الجزء مقدّمة الكتاب ومنهجه، وباب فضل الصالحين، ثم سيرة النبي ﷺ: نسبه ومولده وصفته وأخلاقه، وأوائل الصحابة."
+  ],
+  "cover": {
+    "src": "/books/sifat-al-safwa-1/cover.svg",
+    "alt": "غلاف صفة الصفوة",
+    "overlayTitle": true
+  },
+  "accentColor": "#4b2a5f",
+  "tags": [
+    "الزهد",
+    "الصالحون",
+    "ابن الجوزي"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "patience"
+  ],
+  "source": {
+    "name": "«صفة الصفوة» لـابن الجوزي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.SifatSafwa/0597IbnJawzi.SifatSafwa.Shamela0012031-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 25,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1201,
+    "authorDeathNote": "12 رمضان 597هـ / 1201م، بغداد",
+    "firstPublicationYear": 1185,
+    "firstPublicationNote": "ألّفه في بغداد في القرن السادس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.SifatSafwa/0597IbnJawzi.SifatSafwa.Shamela0012031-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

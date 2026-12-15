@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "tabaqat-al-fuqaha-al-shafiiyyin-1",
+  "title": "طبقات الفقهاء الشافعيين",
+  "subtitle": "الجزء الأول: ترجمة الإمام الشافعي",
+  "author": "ابن كثير",
+  "authorDates": "701–774هـ / 1301–1373م",
+  "language": "ar",
+  "era": "دمشق، القرن الثامن الهجري",
+  "year": 1350,
+  "category": "طبقات الفقهاء",
+  "section": "biography",
+  "description": "تراجم فقهاء الشافعية بقلم ابن كثير، افتتحها بترجمة مبسوطة للإمام الشافعي: مولده وطلبه ورحلته وشيوخه وفضائله ومعرفته بالكتاب والسنة.",
+  "longDescription": [
+    "جمع ابن كثير في هذا الكتاب أصحاب الشافعي ومن بعدهم على الطبقات، بأسلوبه المعروف في «البداية والنهاية».",
+    "يضمّ هذا الجزء مقدّمة المؤلّف وترجمة الإمام الشافعي بفصولها."
+  ],
+  "cover": {
+    "src": "/books/tabaqat-al-fuqaha-al-shafiiyyin-1/cover.svg",
+    "alt": "غلاف طبقات الفقهاء الشافعيين",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f40",
+  "tags": [
+    "الشافعية",
+    "الإمام الشافعي",
+    "ابن كثير"
+  ],
+  "moods": [
+    "wisdom",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«طبقات الفقهاء الشافعيين» لـابن كثير، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0775AH/blob/master/data/0774IbnKathir/0774IbnKathir.TabaqatFuqahaShaficiyyin/0774IbnKathir.TabaqatFuqahaShaficiyyin.Shamela0012860-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1373م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 1 من المواضع القصيرة (بيتاً أو جملة) فيها غزل أو ذكر خمر أو فحش في القول أو أخبار كرامات وتبرّك بالقبور، لا تناسب منهج المنصّة، دون مساس ببقية الخبر."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1373,
+    "authorDeathNote": "26 شعبان 774هـ / 1373م، دمشق",
+    "firstPublicationYear": 1350,
+    "firstPublicationNote": "ألّفه في دمشق في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1373م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0775AH/blob/master/data/0774IbnKathir/0774IbnKathir.TabaqatFuqahaShaficiyyin/0774IbnKathir.TabaqatFuqahaShaficiyyin.Shamela0012860-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

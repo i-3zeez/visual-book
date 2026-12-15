@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-isaba-1",
+  "title": "الإصابة في تمييز الصحابة",
+  "subtitle": "الجزء الأول: المقدّمة وأوائل حرف الألف",
+  "author": "ابن حجر العسقلاني",
+  "authorDates": "773–852هـ / 1372–1449م",
+  "language": "ar",
+  "era": "القاهرة، القرن التاسع الهجري",
+  "year": 1440,
+  "category": "تراجم الصحابة",
+  "section": "biography",
+  "description": "أجمع كتاب في الصحابة وأدقّه: صنّفهم ابن حجر أقساماً بين من ثبتت صحبته ومن أدرك النبي ﷺ ومن ذُكر غلطاً، وحرّر أسماءهم وأخبارهم.",
+  "longDescription": [
+    "شيخ الإسلام ابن حجر العسقلاني، صاحب «فتح الباري»، أفنى سنوات في «الإصابة» حتى صار المرجع الأول في معرفة الصحابة.",
+    "يضمّ هذا الجزء مقدّمة المؤلّف، وفصوله في تعريف الصحابي، وطريق معرفة الصحبة، وعدالة الصحابة، ثم أوائل تراجم حرف الألف."
+  ],
+  "cover": {
+    "src": "/books/al-isaba-1/cover.svg",
+    "alt": "غلاف الإصابة في تمييز الصحابة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2d2a",
+  "tags": [
+    "الصحابة",
+    "ابن حجر",
+    "تراجم"
+  ],
+  "moods": [
+    "loyalty",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«الإصابة في تمييز الصحابة» لـابن حجر العسقلاني، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0875AH/blob/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IsabaFiTamyiz/0852IbnHajarCasqalani.IsabaFiTamyiz.JK000533-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1449م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1449,
+    "authorDeathNote": "28 ذو الحجة 852هـ / 1449م، القاهرة",
+    "firstPublicationYear": 1440,
+    "firstPublicationNote": "ألّفه في القاهرة في النصف الأول من القرن التاسع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1449م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0875AH/blob/master/data/0852IbnHajarCasqalani/0852IbnHajarCasqalani.IsabaFiTamyiz/0852IbnHajarCasqalani.IsabaFiTamyiz.JK000533-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

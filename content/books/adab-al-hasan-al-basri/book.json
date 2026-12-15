@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "slug": "adab-al-hasan-al-basri",
+  "title": "آداب الحسن البصري وزهده ومواعظه",
+  "author": "ابن الجوزي",
+  "authorDates": "510–597هـ / 1116–1201م",
+  "language": "ar",
+  "era": "بغداد، القرن السادس الهجري",
+  "year": 1180,
+  "category": "سيرة ومواعظ",
+  "section": "biography",
+  "description": "سيرة إمام التابعين الحسن البصري وأقواله: منشؤه وأحواله، ثم آدابه في مكارم الأخلاق، وحكمه ومواعظه في ذمّ الدنيا وقصر الأمل والإخلاص.",
+  "longDescription": [
+    "جمع أبو الفرج ابن الجوزي، الواعظ البغدادي الشهير، كلام الحسن البصري في فصول، فجاء الكتاب من أنفس ما كُتب في الموعظة بلسان سيد التابعين.",
+    "الكتاب كاملاً تقريباً: منشأ الحسن وصفة أحواله، وآدابه، وحكمه ومواعظه، وذمّه الدنيا، وقصر الأمل، ودعاؤه، ونهيه عن الرياء، وما قاله عند تلاوة القرآن."
+  ],
+  "cover": {
+    "src": "/books/adab-al-hasan-al-basri/cover.svg",
+    "alt": "غلاف آداب الحسن البصري وزهده ومواعظه",
+    "overlayTitle": true
+  },
+  "accentColor": "#402a5f",
+  "tags": [
+    "الحسن البصري",
+    "الزهد",
+    "المواعظ",
+    "ابن الجوزي"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ],
+  "source": {
+    "name": "«آداب الحسن البصري وزهده ومواعظه» لـابن الجوزي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.AdabHasanBasri/0597IbnJawzi.AdabHasanBasri.ShamAY0034570-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كاملاً."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1201,
+    "authorDeathNote": "12 رمضان 597هـ / 1201م، بغداد",
+    "firstPublicationYear": 1180,
+    "firstPublicationNote": "ألّفه في بغداد في القرن السادس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1201م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0600AH/blob/master/data/0597IbnJawzi/0597IbnJawzi.AdabHasanBasri/0597IbnJawzi.AdabHasanBasri.ShamAY0034570-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

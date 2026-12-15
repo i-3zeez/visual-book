@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "slug": "tarikh-baghdad-1",
+  "title": "تاريخ بغداد",
+  "subtitle": "الجزء الأول: خطط بغداد وأرض السواد",
+  "author": "الخطيب البغدادي",
+  "authorDates": "392–463هـ / 1002–1071م",
+  "language": "ar",
+  "era": "بغداد، القرن الخامس الهجري",
+  "year": 1060,
+  "category": "تاريخ وتراجم",
+  "section": "biography",
+  "description": "موسوعة أعلام مدينة السلام: يبدأها الخطيب بوصف بغداد وأرضها وخططها وأنهارها، ثم يترجم لنحو ثمانية آلاف ممن سكنها أو مرّ بها.",
+  "longDescription": [
+    "أبو بكر أحمد بن علي الخطيب البغدادي، حافظ المشرق، أفنى عمره في «تاريخ بغداد» فصار نموذجاً لكتب تواريخ المدن.",
+    "يضمّ هذا الجزء أبواب حكم أرض بغداد والسواد، وأقاليم الأرض، ومعنى اسم العراق، وأوائل وصف المدينة."
+  ],
+  "cover": {
+    "src": "/books/tarikh-baghdad-1/cover.svg",
+    "alt": "غلاف تاريخ بغداد",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f5a2a",
+  "tags": [
+    "بغداد",
+    "الخطيب البغدادي",
+    "تراجم"
+  ],
+  "moods": [
+    "pride",
+    "nostalgia",
+    "wonder"
+  ],
+  "source": {
+    "name": "«تاريخ بغداد» لـالخطيب البغدادي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TarikhBaghdad/0463KhatibBaghdadi.TarikhBaghdad.Shamela0000736-ara2.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1071م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 30,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1071,
+    "authorDeathNote": "7 ذو الحجة 463هـ / 1071م، بغداد",
+    "firstPublicationYear": 1060,
+    "firstPublicationNote": "ألّفه في بغداد في القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1071م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0475AH/blob/master/data/0463KhatibBaghdadi/0463KhatibBaghdadi.TarikhBaghdad/0463KhatibBaghdadi.TarikhBaghdad.Shamela0000736-ara2.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

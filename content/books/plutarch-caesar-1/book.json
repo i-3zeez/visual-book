@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "plutarch-caesar-1",
+  "title": "سيرة يوليوس قيصر",
+  "subtitle": "الجزء الأول: من الهرب من سولا إلى مؤامرة كاتيلينا",
+  "author": "بلوتارخ",
+  "authorDates": "نحو 46–120م",
+  "year": 110,
+  "category": "سيرة",
+  "section": "biography",
+  "language": "ar",
+  "era": "اليونان في العصر الروماني",
+  "description": "يوليوس قيصر شابّاً كما رواه بلوتارخ: يهرب من سولا، ويقع في أسر القراصنة فيهدّدهم ضاحكاً ثم يصلبهم، ويتعلّم الخطابة في رودس، ويشتري حبّ الشعب بالسخاء حتى يصير الكاهن الأعظم ويقف وحده في وجه مجلس الشيوخ يوم مؤامرة كاتيلينا. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "قرن بلوتارخ في «السِّيَر المتوازية» قيصر بالإسكندر. وسيرة قيصر عنده سيرة طموح لا يهدأ: شابّ من بيت عريق يطارده الطاغية سولا، فيصعد بالبلاغة والكرم ومودّة العامّة حتى يخافه الأشراف وشيشرون.",
+    "يضمّ هذا الجزء الفصول الثمانية الأولى: هربه من سولا، وأسره عند القراصنة، ودراسته في رودس، ومحاماته في روما، وتأبينه عمّته يوليا وإحياؤه تماثيل ماريوس، وانتخابه كاهناً أعظم، وخطبته في مجلس الشيوخ يوم الحكم على أصحاب كاتيلينا، وما لقيه بعدها."
+  ],
+  "cover": {
+    "src": "/books/plutarch-caesar-1/cover.svg",
+    "alt": "غلاف سيرة يوليوس قيصر",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a2e2e",
+  "tags": [
+    "سيرة",
+    "يوليوس قيصر",
+    "روما",
+    "شيشرون",
+    "بلوتارخ",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "ambition",
+    "pride",
+    "anxiety"
+  ],
+  "source": {
+    "name": "Καῖσαρ — Plutarch، «السِّيَر المتوازية»، نص طبعة Perrin (لوب 1919) كما في مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit، tlg0007.tlg048.perseus-grc2)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg048/tlg0007.tlg048.perseus-grc2.xml",
+    "retrieved": "2026-12-15",
+    "license": "الأصل اليوناني ملك عام؛ نص Perseus برخصة CC BY-SA وأُخذ للترجمة عنه وحده.",
+    "fidelityNote": "ترجمة مَرقوم عن اليونانية للفصول 1–8 كاملة على ترتيب الأصل، بلا حذف، والعناوين الفرعية من وضع المنصّة. وجعلنا «من هاديس» «من القبر».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026. النص المترجم في content/books/plutarch-caesar-1/translation/."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "artDirection": {
+    "style": "لوحات كلاسيكية للعالم القديم: قصور وسهول وخيل وبحر وأطلال، بألوان دافئة هادئة.",
+    "promptPrefix": "Classical landscape painting, ancient Greek and Roman ruins, columns, horses, sea, calm muted colours, no text",
+    "negativePrompt": "nudity, idols, temples rites, cartoon, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "rights": {
+    "authorDeathYear": 120,
+    "authorDeathNote": "نحو 120م، خيرونيا",
+    "firstPublicationYear": 110,
+    "firstPublicationNote": "كتب «السِّيَر المتوازية» في أوائل القرن الثاني الميلادي",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "مكتبة Perseus الرقمية (PerseusDL/canonical-greekLit)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص اليوناني وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "الأصل ملك عام منذ قرون في كل الدول، والترجمة عمل المنصة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "Καῖσαρ — النص اليوناني (Perseus)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg048/tlg0007.tlg048.perseus-grc2.xml",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ (بلوتارخ ت نحو 120م)، والترجمة من عمل المنصة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

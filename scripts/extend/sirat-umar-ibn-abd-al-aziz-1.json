@@ -1,0 +1,203 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: مقدّمة المؤلّف.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "خلاصة سيرة عمر بن عبد العزيز قبل الخلافة",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: خلاصة سيرة عمر بن عبد العزيز قبل الخلافة.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "تخلص عمر من تعزية الوليد بالحجاج",
+    "kind": "desert",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: تخلص عمر من تعزية الوليد بالحجاج.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "موافقة صلاة عمر صلاة النبي",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: موافقة صلاة عمر صلاة النبي.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "استخلاف عمر وكراهيته ذلك وحيلة رجاء في إبرام البيعة",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: استخلاف عمر وكراهيته ذلك وحيلة رجاء في إبرام البيعة.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "عزله أسامة عن مصر وحبسه إياه",
+    "kind": "city",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: عزله أسامة عن مصر وحبسه إياه.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "عزله يزيد بن أبي مسلم عن إفريقية",
+    "kind": "city",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: عزله يزيد بن أبي مسلم عن إفريقية.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "انصراف عمر عن مظاهر الخلافة وإقباله على إحياء الكتاب والسنة",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: انصراف عمر عن مظاهر الخلافة وإقباله على إحياء الكتاب والسنة.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "خطبته في الوعظ وتسميته الإمام الظالم عاصيا",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: خطبته في الوعظ وتسميته الإمام الظالم عاصيا.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "خروج عمر من ماله ورده من مال المسلمين",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: خروج عمر من ماله ورده من مال المسلمين.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "تركه الضحك",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: تركه الضحك.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "نهيه عن ركض الفرس",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: نهيه عن ركض الفرس.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "رد عمر المظالم وما كان بينه وبين عنبسة بن سعيد وكان سليمان أمر له بصلة فمات قبل قبضها",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: رد عمر المظالم وما كان بينه وبين عنبسة بن سعيد وكان سليمان أمر له بصلة فمات قبل قبضها.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "وضعه حلي زوجته في بيت المال",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: وضعه حلي زوجته في بيت المال.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "عمر وفرتونة السوداء وما كتبه اليها وإلى عامله على مصر بشأنها",
+    "kind": "city",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: عمر وفرتونة السوداء وما كتبه اليها وإلى عامله على مصر بشأنها.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "15": [
+   {
+    "title": "كتاب عمر في صفة ما كان المسلمون عليه وما صاروا إليه وبيان سياسته لهم",
+    "kind": "palace",
+    "mood": "",
+    "description": "سيرة عمر بن عبد العزيز: كتاب عمر في صفة ما كان المسلمون عليه وما صاروا إليه وبيان سياسته لهم.",
+    "prompt": "Umayyad era Damascus palace courtyard, simple and austere, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

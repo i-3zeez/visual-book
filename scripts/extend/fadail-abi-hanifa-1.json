@@ -1,0 +1,191 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: مقدّمة المؤلّف.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "معرفة أبي حنيفة رحمه الله",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: معرفة أبي حنيفة رحمه الله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "صفة أخلاق أبي حنيفة وإكرامه لمجالسيه",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: صفة أخلاق أبي حنيفة وإكرامه لمجالسيه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "رؤيا أبي حنيفة التي رآها",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: رؤيا أبي حنيفة التي رآها.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في ورع أبي حنيفة وشهادة العلماء بذلك له",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في ورع أبي حنيفة وشهادة العلماء بذلك له.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ذكر زهد أبي حنيفة رحمه الله وعبادته",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: ذكر زهد أبي حنيفة رحمه الله وعبادته.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "في شدة خشيته من ربه عز وجل",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في شدة خشيته من ربه عز وجل.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "حلمه واحتماله",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: حلمه واحتماله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "title": "فيما ابتلي به أبو حنيفة من الضرب والحبس على ولاية القضاء",
+    "kind": "palace",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: فيما ابتلي به أبو حنيفة من الضرب والحبس على ولاية القضاء.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "title": "في وصيته أصحابه ونهيه إياهم عن ولاية القضاء وأنه من ظهرت منه",
+    "kind": "palace",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في وصيته أصحابه ونهيه إياهم عن ولاية القضاء وأنه من ظهرت منه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "title": "في التشنيع عليه وأذيته رحمه الله",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في التشنيع عليه وأذيته رحمه الله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "11": [
+   {
+    "title": "في حسده وتنقصه لفهمه وعلمه",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في حسده وتنقصه لفهمه وعلمه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "12": [
+   {
+    "title": "في شهادة الفقهاء والعلماء لأبي حنيفة بالفقه رحمه الله",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في شهادة الفقهاء والعلماء لأبي حنيفة بالفقه رحمه الله.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "13": [
+   {
+    "title": "في فطنته في الفتوى وسرعة جوابه وصوابه، واستحسان الفقهاء ذلك منه",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: في فطنته في الفتوى وسرعة جوابه وصوابه، واستحسان الفقهاء ذلك منه.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "14": [
+   {
+    "title": "آخر الجزء الأول من أجزاء شيخنا",
+    "kind": "study",
+    "mood": "",
+    "description": "فضائل أبي حنيفة وأخباره ومناقبه: آخر الجزء الأول من أجزاء شيخنا.",
+    "prompt": "medieval Islamic library and scholars with manuscripts, warm orientalist painting",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "tazyin-al-mamalik",
+  "title": "تزيين الممالك بمناقب الإمام مالك",
+  "author": "جلال الدين السيوطي",
+  "authorDates": "849–911هـ / 1445–1505م",
+  "language": "ar",
+  "era": "القاهرة، القرن التاسع الهجري",
+  "year": 1490,
+  "category": "سيرة إمام",
+  "section": "biography",
+  "description": "رسالة السيوطي في مناقب إمام دار الهجرة مالك بن أنس: الأحاديث في عالم المدينة، ومولده وصفته، وثناء العلماء عليه، وعلمه وتثبّته وهيبة مجلسه.",
+  "longDescription": [
+    "جمع السيوطي، على عادته في الرسائل الجامعة، ما تفرّق في كتب المتقدّمين من أخبار الإمام مالك، في عبارة مختصرة.",
+    "الكتاب كاملاً: نسب الإمام مالك ومولده وطلبه العلم، وثناء العلماء عليه، وجمل من أخباره وأقواله. وتركنا فصله الأخير في أسماء الرواة عنه (نحو ألف اسم)."
+  ],
+  "cover": {
+    "src": "/books/tazyin-al-mamalik/cover.svg",
+    "alt": "غلاف تزيين الممالك بمناقب الإمام مالك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a4c5f",
+  "tags": [
+    "الإمام مالك",
+    "المدينة",
+    "السيوطي"
+  ],
+  "moods": [
+    "wisdom",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«تزيين الممالك بمناقب الإمام مالك» لـجلال الدين السيوطي، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0925AH/blob/master/data/0911Suyuti/0911Suyuti.TazyinMamalik/0911Suyuti.TazyinMamalik.ShamAY0034223-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1505م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. الكتاب كاملاً. وبدأنا من «ذكر نسبه» تاركين تقديم الناشر، وتركنا الفصل الأخير في أسماء الرواة عن مالك (نحو ألف اسم)."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1505,
+    "authorDeathNote": "19 جمادى الأولى 911هـ / 1505م، القاهرة",
+    "firstPublicationYear": 1490,
+    "firstPublicationNote": "ألّفه في القاهرة في أواخر القرن التاسع الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1505م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0925AH/blob/master/data/0911Suyuti/0911Suyuti.TazyinMamalik/0911Suyuti.TazyinMamalik.ShamAY0034223-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

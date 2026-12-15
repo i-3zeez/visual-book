@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "slug": "tartib-al-madarik-1",
+  "title": "ترتيب المدارك وتقريب المسالك",
+  "subtitle": "الجزء الأول: فضل المدينة وعلمها",
+  "author": "القاضي عياض",
+  "authorDates": "476–544هـ / 1083–1149م",
+  "language": "ar",
+  "era": "المغرب، القرن السادس الهجري",
+  "year": 1140,
+  "category": "طبقات الفقهاء",
+  "section": "biography",
+  "description": "أعظم كتب تراجم المالكية: ترجمة الإمام مالك وأصحابه وعلماء مذهبه في المدينة ومصر والعراق والمغرب والأندلس.",
+  "longDescription": [
+    "القاضي عياض بن موسى اليحصبي السبتي، صاحب «الشفا»، افتتح كتابه بأبواب في فضل المدينة وعلم أهلها وحجّية عملهم.",
+    "يضمّ هذا الجزء مقدّمة القاضي عياض، والأبواب في فضل المدينة واختصاصها بالعلم، ورسالة مالك إلى الليث بن سعد، وبيان الحجّة بإجماع أهل المدينة."
+  ],
+  "cover": {
+    "src": "/books/tartib-al-madarik-1/cover.svg",
+    "alt": "غلاف ترتيب المدارك وتقريب المسالك",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f3f",
+  "tags": [
+    "المالكية",
+    "الإمام مالك",
+    "المدينة",
+    "القاضي عياض"
+  ],
+  "moods": [
+    "wisdom",
+    "loyalty"
+  ],
+  "source": {
+    "name": "«ترتيب المدارك وتقريب المسالك» لـالقاضي عياض، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0550AH/blob/master/data/0544QadiCiyad/0544QadiCiyad.TartibMadarik/0544QadiCiyad.TartibMadarik.Shamela0031215-ara1.mARkdown",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1149م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وما أضافته الطبعة من رموز وإحالات الآيات، وجعلنا البيت صدراً وعجزاً في سطرين، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 29,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين والمخطوطات الإسلامية، ألوان دافئة وذهب.",
+    "promptPrefix": "orientalist painting and Islamic manuscript style, warm colours and gold, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1149,
+    "authorDeathNote": "جمادى الآخرة 544هـ / 1149م، مراكش",
+    "firstPublicationYear": 1140,
+    "firstPublicationNote": "ألّفه في المغرب في القرن السادس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "المكتبة الشاملة عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1149م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0550AH/blob/master/data/0544QadiCiyad/0544QadiCiyad.TartibMadarik/0544QadiCiyad.TartibMadarik.Shamela0031215-ara1.mARkdown",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٥ كلها» (2026-12-15 00:57Z) بعد عرض قائمة الكتب الخمسة والسبعين ومصادرها."
+      }
+    ]
+  }
+}

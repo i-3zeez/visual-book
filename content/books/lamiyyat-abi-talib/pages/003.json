@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 3,
+  "chapter": "لاميّة أبي طالب (الأبيات ٢١–٣٠)",
+  "form": "verse",
+  "text": "وجمع إذ ما المقربات أجزنه\nسراعا كما يخرجن من وقع وابل\n\nوبالجمرة الكبرى إذا صمدوا لها\nيؤمون قذفا رأسها بالجنادل\n\nوكندة إذا هم بالحصاب عشية\nتجيز بهم حجاج بكر بن وائل\n\nحليفان شدا عقد ما احتلفا له\nوردا عليه عاطفات الوسائل\n\nفهل بعد هذا من معاذ لعائذ\nوهل من معيذ يتقي الله عاذل\n\nيطاع بنا العدى وودوا لو أننا\nتسد بنا أبواب ترك وكابل\n\nكذبتم وبيت الله نترك مكة\nونظعن إلا أمركم في بلابل\n\nكذبتم وبيت الله نبزى محمدا\nولما نطاعن دونه ونناضل\n\nونسلمه حتى نصرع حوله\nونذهل عن أبنائنا والحلائل\n\nوينهض قوم في الحديد إليكم\nنهوض الروايا تحت ذات الصلاصل",
+  "scene": {
+    "title": "وجمع إذ ما المقربات",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/003.svg",
+    "alt": "وجمع إذ ما المقربات",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

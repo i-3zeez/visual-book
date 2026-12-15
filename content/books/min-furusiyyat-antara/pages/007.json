@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 7,
+  "chapter": "أظلماً ورمحي ناصري وحسامي (٢)",
+  "form": "verse",
+  "text": "وحطا على الرمضاء رحلي فإنها\nمقيلي وإخفاق البنود خيامي\n\nولا تذكرا لي طيب عيش فإنما\nبلوغ الأماني صحتي وسقامي\n\nوفي الغزو ألقى أرغد العيش لذة\nوفي المجد لا في مشرب وطعام\n\nفمالي أرضى الذل حظا وصارمي\nجريء على الأعناق غير كهام\n\nولي فرس يحكي الرياح إذا جرى\nلأبعد شأو من بعيد مرام\n\nيجيب إشارات الضمير حساسة\nويغنيك عن سوط له ولجام",
+  "scene": {
+    "title": "وحطا على الرمضاء رحلي",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/007.svg",
+    "alt": "وحطا على الرمضاء رحلي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

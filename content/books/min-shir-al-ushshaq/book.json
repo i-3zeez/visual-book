@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-al-ushshaq",
+  "title": "من شعر العشّاق",
+  "subtitle": "مجنون ليلى وجميل بثينة وكثيّر عزّة",
+  "author": "قيس بن الملوّح وجميل وكثيّر",
+  "authorDates": "القرن الأول الهجري",
+  "language": "ar",
+  "era": "العصر الأموي، نجد والحجاز",
+  "year": 690,
+  "category": "شعر",
+  "description": "مختارات من الغزل العذري لثلاثة من أشهر عشّاق العرب: قيس بن الملوّح «يقولون ليلى بالعراق مريضة»، وجميل بثينة «ألا ليت ريعان الشباب جديد»، وكثيّر عزّة في تائيّته «خليليّ هذا ربع عزّة».",
+  "longDescription": [
+    "في بوادي نجد والحجاز في العصر الأموي نشأ الغزل العذري: حبّ عفيف لامرأة واحدة يُحرم منها الشاعر فيبقى وفيّاً لها طول عمره، حتى صار اسمه مقروناً باسمها: مجنون ليلى، وجميل بثينة، وكثيّر عزّة.",
+    "اخترنا ست قصائد للمجنون، وثلاثاً لجميل، وتائيّة كثيّر الشهيرة، من الدواوين كما في مدوّنة OpenITI. وفي المنصّة مسرحية «مجنون ليلى» لشوقي."
+  ],
+  "cover": {
+    "src": "/books/min-shir-al-ushshaq/cover.svg",
+    "alt": "غلاف من شعر العشّاق",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a3a3a",
+  "tags": [
+    "شعر أموي",
+    "الحب العذري",
+    "مجنون ليلى",
+    "جميل بثينة"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "دواوين قيس بن الملوّح وجميل بثينة وكثيّر عزّة كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0075AH/blob/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: من القرن الأول الهجري.",
+    "fidelityNote": "عشر قصائد مختارة (154 بيتاً). حذفنا ما خالط فيه الغزلُ العبادة: بيت جميل «أصلّي فأبكي في الصلاة لذكرها»، وبيتيه «يقولون جاهد يا جميل بغزوة وأيّ جهاد غيرهنّ أريد» وما بعده، وبيت كثيّر «ولا تيأسا أن يمحو الله عنكما ذنوباً إذا صلّيتما حيث صلّت» والبيت قبله «ومسّا تراباً كان قد مسّ جلدها»، وثلاثة أبيات له في القسم بالحجّ، وبيتاً فيه شتم، وبيتاً لجميل في الوصف الحسّي. وتركنا «المؤنسة» لاضطراب نصّها في المصدر. وصوّبنا أخطاء رقن ظاهرة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 14,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 723,
+    "authorDeathNote": "توفي المجنون نحو 68هـ، وجميل 82هـ، وكثيّر 105هـ / 723م",
+    "firstPublicationYear": 690,
+    "firstPublicationNote": "شعر أموي رُوي في كتب الأدب",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر من القرن الأول الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "ديوان مجنون ليلى في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0075AH/blob/master/data/0068QaysMajnunLayla/0068QaysMajnunLayla.Diwan/0068QaysMajnunLayla.Diwan.ShamAY0037853-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذفت أبيات خالط فيها الغزل العبادة وسُجّلت في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 4,
+  "chapter": "لاميّة أبي طالب (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "وحتى ترى ذا الضغن يركب ردعه\nمن الطعن فعل الأنكب المتحامل\n\nوإنا لعمر الله إن جد ما أرى\nلتلتبسن أسيافنا بالأماثل\n\nبكفي فتى مثل الشهاب سميدع\nأخي ثقة حامي الحقيقة باسل\n\nشهورا وأياما وحولا مجرما\nعلينا وتأتي حجة بعد قابل\n\nوما ترك قوم، لا أبا لك، سيدا\nيحوط الذمار غير ذرب مواكل\n\nوأبيض يستسقى الغمام بوجهه\nثمال اليتامى عصمة للأرامل\n\nيلوذ به الهلاف من آل هاشم\nفهم عنده في رحمة وفواضل\n\nلعمري لقد أجرى أسيد وبكره\nإلى بغضنا وجزآنا لآكل\n\nوعثمان لم يربع علينا وقنفذ\nولكن أطاعا أمر تلك القبائل\n\nأطاعا أبيا وابن عبد يغوثهم\nولم يرقبا فينا مقالة قائل",
+  "scene": {
+    "title": "وحتى ترى ذا الضغن",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/004.svg",
+    "alt": "وحتى ترى ذا الضغن",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

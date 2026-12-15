@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-kafiya-al-shafiya-1",
+  "number": 6,
+  "chapter": "في الجبر وأفعال العباد",
+  "form": "verse",
+  "text": "والعبد عندهم فليس بفاعل\nبل فعله كتحرك الرجفان\n\nوهبوب ريح أو تحرك نائم\nوتحرك الأشجار للميلان\n\nوالله يصليه على ما ليس من\nأفعاله حر الحميم الآن\n\nلكن يعاقبه على أفعاله\nفيه تعالى الله ذو الإحسان\n\nوالظلم عندهم المحال لذاته\nأنى ينزه عنه ذو السلطان\n\nويكون مدحا ذلك التنزيه ما\nهذا بمقبول لدى الأذهان",
+  "scene": {
+    "title": "والعبد عندهم فليس بفاعل",
+    "description": "مكتبة دمشقية قديمة ومخطوطات تحت قنديل، بلا أشخاص.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-kafiya-al-shafiya-1/images/006.svg",
+    "alt": "والعبد عندهم فليس بفاعل",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "revolt"
+  ]
+}

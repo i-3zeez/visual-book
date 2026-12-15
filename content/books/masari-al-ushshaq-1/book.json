@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "slug": "masari-al-ushshaq-1",
+  "title": "مصارع العشّاق",
+  "subtitle": "الجزء الأول",
+  "author": "جعفر بن أحمد السرّاج",
+  "authorDates": "417–500هـ / 1026–1106م",
+  "language": "ar",
+  "era": "العصر العبّاسي، بغداد",
+  "year": 1100,
+  "category": "أخبار وأدب",
+  "section": "adab",
+  "description": "أخبار العشّاق الذين أضناهم الحبّ أو قتلهم، جمعها أبو محمد السرّاج البغدادي بأسانيدها: مجنون ليلى، وعروة بن حزام، وذو الرمّة، وفراقيّة ابن زريق، وعشّاق مجهولون في البوادي والأسواق والمارستانات.",
+  "longDescription": [
+    "السرّاج جعفر بن أحمد البغدادي محدّث وأديب، شيخ ابن الجوزي وغيره. جمع في «مصارع العشّاق» مئات الأخبار والأشعار في الحبّ العذري وآلامه، يرويها بأسانيدها كما يروي المحدّثون.",
+    "يبدأ الجزء الأول بتعريف العشق في مجلس المأمون، ثم يسوق أخبار العشّاق: من مات كتماناً، ومن جُنّ، ومن رثى حبيبته، مع أشعار رقيقة في الشوق والفراق والوفاء."
+  ],
+  "cover": {
+    "src": "/books/masari-al-ushshaq-1/cover.svg",
+    "alt": "غلاف مصارع العشّاق",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a2a3a",
+  "tags": [
+    "الحب العذري",
+    "أخبار",
+    "شعر",
+    "العصر العبّاسي"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ],
+  "source": {
+    "name": "«مصارع العشّاق» للسرّاج، نسخة «المكتبة الشاملة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0525AH/blob/master/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.MasaricCushshaq/0500IbnAhmadSarrajBaghdadi.MasaricCushshaq.Shamela0026549-ara1",
+    "retrieved": "2026-12-15",
+    "license": "المؤلّف توفي سنة 1106م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "الجزء الأول: أوائل الكتاب (47 خبراً) بعناوين الطبعة، بلا حواشي المحقّق. تركنا ستة أخبار: حديثاً موضوعاً في «العاشق الشهيد» وخبراً بمعناه، وخبرين في التعلّق بالغلمان، وخبرين عن دير وعن مُحرِمة في الحجّ. وأثبتنا الهمزات والياءات وجعلنا الأبيات صدراً وعجزاً. التالي من خبر «إبراهيم بن المهدي والشعر»."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 49,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049"
+  ],
+  "artDirection": {
+    "style": "بوادي نجد والحجاز، وبغداد العبّاسية، وخيام تحت القمر، بأسلوب المستشرقين.",
+    "promptPrefix": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1106,
+    "authorDeathNote": "توفي ببغداد سنة 500هـ / 1106م",
+    "firstPublicationYear": 1100,
+    "firstPublicationNote": "أُلّف في أواخر القرن الخامس الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "المؤلّف توفي سنة 1106م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0525AH/blob/master/data/0500IbnAhmadSarrajBaghdadi/0500IbnAhmadSarrajBaghdadi.MasaricCushshaq/0500IbnAhmadSarrajBaghdadi.MasaricCushshaq.Shamela0026549-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. المحذوف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

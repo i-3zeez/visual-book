@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-burda",
+  "number": 1,
+  "chapter": "في الغزل وشكوى الغرام",
+  "form": "verse",
+  "text": "أمن تذكر جيران بذي سلم\nمزجت دمعا جرى من مقلة بدم\n\nأم هبت الريح من تلقاء كاظمة\nوأومض البرق في الظلماء من إضم\n\nفما لعينيك إن قلت اكففا همتا\nوما لقلبك إن قلت استفق يهم\n\nأيحسب الصب أن الحب منكتم\nما بين منسجم منه ومضطرم\n\nلولا الهوى لم ترق دمعا على طلل\nولا أرقت لذكر البان والعلم\n\nفكيف تنكر حبا بعد  ما شهدت\nبه عليك عدول الدمع والسقم\n\nوأثبت الوجد خطي عبرة وضنى\nمثل البهار على خديك والعنم\n\nنعم سرى طيف من أهوى فأرقني\nوالحب يعترض اللذات بالألم\n\nيا لائمي في الهوى العذري معذرة\nمني إليك ولو أنصفت لم تلم\n\nعدتك حالي لا سري بمستتر\nعن الوشاة ولا دائي بمنحسم\n\nمحضتني النصح لكن لست أسمعه\nإن المحب عن العذال في صمم\n\nإني اتهمت نصيح الشيب في عذل\nوالشيب أبعد في نصح عن التهم",
+  "scene": {
+    "title": "أمن تذكر جيران بذي",
+    "description": "قباب ومنارات في ليل مقمر وصحراء ممتدّة، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-burda/images/001.svg",
+    "alt": "أمن تذكر جيران بذي",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "contemplation",
+    "hope"
+  ]
+}

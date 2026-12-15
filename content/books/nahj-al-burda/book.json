@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "nahj-al-burda",
+  "title": "نهج البُردة",
+  "subtitle": "معارضة شوقي لبردة البوصيري",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932م",
+  "language": "ar",
+  "era": "مصر الحديثة، 1910",
+  "year": 1910,
+  "category": "شعر",
+  "description": "ميميّة أمير الشعراء أحمد شوقي «ريمٌ على القاع بين البان والعلمِ» التي عارض بها بردة البوصيري سنة 1910، في مدح النبيّ ﷺ وسيرته ودولة الإسلام وخلفائها.",
+  "longDescription": [
+    "نظمها شوقي في مطلع القرن العشرين على وزن البردة وقافيتها، فجاءت من أجمل المعارضات، وغنّت أم كلثوم مختارات منها. وشرحها الشيخ سليم البشري شيخ الأزهر.",
+    "تبدأ بالغزل والشكوى، ثم تتأمّل النفس والدنيا، ثم تمدح النبيّ ﷺ ومبعثه والإسراء والهجرة وشمائله وجهاده، وتفخر بالشريعة ودولة الإسلام والخلفاء الراشدين، وتختم بالصلاة والدعاء."
+  ],
+  "cover": {
+    "src": "/books/nahj-al-burda/cover.svg",
+    "alt": "غلاف نهج البُردة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a5a",
+  "tags": [
+    "شعر حديث",
+    "المديح النبوي",
+    "أحمد شوقي",
+    "معارضات"
+  ],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«الشوقيّات» لأحمد شوقي، نسخة مؤسسة هنداوي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1351AhmadShawqi/1351AhmadShawqi.Shawqiyyat/1351AhmadShawqi.Shawqiyyat.Hindawi070706142-ara1",
+    "retrieved": "2026-12-15",
+    "license": "النص ملك عام: توفي أحمد شوقي 1932 (مرّ أكثر من 50 و70 سنة).",
+    "fidelityNote": "القصيدة كاملة كما في «الشوقيّات» (190 بيتاً) بعد حذف أرقام الأبيات. وحذفنا 24 بيتاً: أبيات التوسّل والغلوّ («ألقي رجائي إذا عزّ المجير على مفرّج الكرب»، «لزمت باب أمير الأنبياء»، «يا محمد هذا العرش فاستلم»، «يا قارئ اللوح»، «يا أحمد الخير لي جاه بتسميتي»، «فالطف لأجل رسول العالمين بنا») وما اتّصل بها من أبيات في معارضة البوصيري، وأبيات في المسيحية والصلب ورهبان الأديرة، فبقي 166 بيتاً. عناوين الفصول من وضعنا."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للحرمين والصحراء والمخطوطات: قباب وأروقة ومشكاوات وخطّ عربي، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "14 أكتوبر 1932، القاهرة",
+    "firstPublicationYear": 1910,
+    "firstPublicationNote": "نظمها سنة 1910 ونُشرت في «الشوقيّات»",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "أحمد شوقي توفي 1932: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الشوقيّات في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1351AhmadShawqi/1351AhmadShawqi.Shawqiyyat/1351AhmadShawqi.Shawqiyyat.Hindawi070706142-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذفت أبيات التوسّل والغلوّ والإشارات الكنسية (24 بيتاً) وسُجّلت في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

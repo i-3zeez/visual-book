@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-ushshaq",
+  "number": 6,
+  "chapter": "قيس بن الملوّح: أيا جبلي نعمان",
+  "form": "verse",
+  "text": "أيا جبلي نعمان بالله خليا\nسبيل الصبا يخلص إلي نسيمها\n\nأجد بردها أو يشف مني حرارة\nعلى كبد لم يبق إلا صميمها\n\nفإن الصبا ريح إذا ما تنسمت\nعلى نفس محزون تجلت همومها\n\nليالي أهلونا بنعمان جيرة\nوإذ نحن نرضيها بدار نقيمها\n\nألا إن أدوائي بليلى قديمة\nقذاها وقد يأتي على العين شومها\n\nتذكرت وصل الناعجيات بالضحى\nولذة عيش قد تولى نعيمها\n\nوأنت التي هيجت عيني بالبكا\nفأسجم غرباها فطال سجومها\n\nوقد قذيت عيني بليلى وأتبعت\nقذاها وقد يأتي على العين شومها\n\nخليلي قوما بالعصابة فاعصبا\nعلى كبد لم يبق إلا رميمها",
+  "scene": {
+    "title": "أيا جبلي نعمان بالله",
+    "description": "خيام في بادية نجد تحت القمر وجبل التوباد في الأفق.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-ushshaq/images/006.svg",
+    "alt": "أيا جبلي نعمان بالله",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 35,
+  "chapter": "خارب بيته",
+  "text": "أخبرني القاضي أبو القاسم التنوخي إجازة وحدثني أحمد بن ثابت الحافظ عنه قال: أنشدني أبو عبد الله بن الحجاج لنفسه:\n\nيا سيدي! عبدك لم تقتله؟\nرأيت من يفعل ما تفعله؟\nنزلت في قلبي، فيا سيدي\nلم تخرب البيت الذي تنزله؟",
+  "scene": {
+    "title": "خارب بيته",
+    "description": "مصارع العشّاق: خارب بيته.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/035.svg",
+    "alt": "مصارع العشّاق: خارب بيته.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

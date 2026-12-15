@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 2,
+  "chapter": "لاميّة أبي طالب (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "ومن كاشح يسعى لنا بمعيبة\nومن ملحق في الدين ما لم نحاول\n\nوثور ومن أرسى ثبيرا مكانه\nوراق ليرقى في حراء ونازل\n\nوبالبيت، حق البيت، من بطن مكة\nوبالله إن الله ليس بغافل\n\nوبالحجر المسود إذ يمسحونه\nإذا اكتنفوه بالضحى والأصائل\n\nوموطئ إبراهيم في الصخر رطبة\nعلى قدميه حافيا غير ناعل\n\nوأشواط بين المروتين إلى الصفا\nوما فيهما من صورة وتماثل\n\nومن حج بيت الله من كل راكب\nومن كل ذي نذر ومن كل راجل\n\nوبالمشعر الأقصى إذا عمدوا له\nإلال إلى مفضى الشراج القوابل\n\nوتوقافهم فوق الجبال عشية\nيقيمون بالأيدي صدور الرواحل\n\nوليلة جمع والمنازل من منى\nوهل فوقها من حرمة ومنازل",
+  "scene": {
+    "title": "ومن كاشح يسعى لنا",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/002.svg",
+    "alt": "ومن كاشح يسعى لنا",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamiyyat-ibn-al-wardi",
+  "title": "لاميّة ابن الوردي",
+  "subtitle": "نصيحة الإخوان ومرشدة الخِلّان",
+  "author": "ابن الوردي",
+  "authorDates": "691–749هـ / 1292–1349م",
+  "language": "ar",
+  "era": "العصر المملوكي، حلب",
+  "year": 1340,
+  "category": "شعر",
+  "description": "قصيدة زين الدين عمر ابن الوردي في الحِكمة والنصح «اعتزل ذكر الأغاني والغزل»، وصايا أبٍ لابنه في طلب العلم والقناعة وحفظ اللسان ومعاشرة الناس، وفيها «اطلب العلم ولا تكسل فما أبعد الخير على أهل الكسل».",
+  "longDescription": [
+    "ابن الوردي فقيه شافعي وأديب ومؤرّخ من معرّة النعمان، عاش في حلب وتوفي بالطاعون سنة 749هـ. له تاريخ «تتمّة المختصر» ومنظومات في الفقه والنحو، وأشهر ما بقي له هذه اللاميّة التي حفظها الطلاب قروناً.",
+    "تبدأ القصيدة بترك اللهو والغزل، ثم تنتقل إلى الوصيّة بالعلم والعمل والكسب الحلال وحفظ اللسان، وتمضي في أمثال سائرة مثل «لا تقل أصلي وفصلي أبداً إنما أصل الفتى ما قد حصل»."
+  ],
+  "cover": {
+    "src": "/books/lamiyyat-ibn-al-wardi/cover.svg",
+    "alt": "غلاف لاميّة ابن الوردي",
+    "overlayTitle": true
+  },
+  "accentColor": "#3f4a2a",
+  "tags": [
+    "شعر مملوكي",
+    "لاميّات",
+    "حكمة",
+    "وصايا"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ],
+  "source": {
+    "name": "«جواهر الأدب» لأحمد الهاشمي (أورد اللاميّة كاملة) كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1362AhmadHashimi/1362AhmadHashimi.JawahirAdab/1362AhmadHashimi.JawahirAdab.Sham19Y0021505-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 749هـ، والهاشمي 1943م.",
+    "fidelityNote": "الأبيات الأربعة والأربعون كما أوردها الهاشمي في «جواهر الأدب»، وصوّبنا أخطاء رقن ظاهرة في نسخة المدوّنة بمقابلتها بروايات القصيدة المشهورة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1349,
+    "authorDeathNote": "توفي بحلب في طاعون 749هـ / 1349م",
+    "firstPublicationYear": 1340,
+    "firstPublicationNote": "نُظمت في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "أحمد الهاشمي (أورد القصيدة في «جواهر الأدب»، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 1943م.",
+        "deathYear": 1943
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر من القرن الثامن الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "جواهر الأدب للهاشمي في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1362AhmadHashimi/1362AhmadHashimi.JawahirAdab/1362AhmadHashimi.JawahirAdab.Sham19Y0021505-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر قديم ملك عام، لا حذف فيه."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

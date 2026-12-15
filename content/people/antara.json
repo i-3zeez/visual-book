@@ -65,7 +65,11 @@
     },
     {
       "title": "ديوان عنترة",
-      "kind": "ديوان"
+      "kind": "ديوان",
+      "ref": {
+        "type": "book",
+        "slug": "min-furusiyyat-antara"
+      }
     }
   ],
   "journeys": [

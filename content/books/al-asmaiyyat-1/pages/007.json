@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 7,
+  "chapter": "الحكم الخضري: إلى ابن بلال جوبي",
+  "form": "verse",
+  "text": "إلى ابن بلال جوبي البيد والدجى\nبزيافة إن تسمع الزجر تغضب\n\nإذا غضبت أن يزجر العيس خلفها\nكست خطمها من كسوة لم تهدب\n\nزورة أسفار كأن ضلوعها\nتناطح من مسمار ساج مضبب\n\nمحنبة الرجلين حرف كأنها\nقطاة متى يتمم لها الخمس تقرب\n\nإذا استودعت فرخين بيداء قلصت\nسماوية الممسى نجاة التقلب\n\nفجاءت مع الإشراق كدراء رادة\nفحامت قليلا في معان ومشرب\n\nفلما استقت طارت وقد تلع الضحى\nبشرب قرته في زهيد محبب\n\nفكرت فأمت حيث جاءت كأنها\nدلاة هوت من كف ساق ومكرب\n\nإذا استقبلتها الريح صدت بخطمها\nقليلا وحثت من نجاء منحب",
+  "scene": {
+    "title": "إلى ابن بلال جوبي",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/007.svg",
+    "alt": "إلى ابن بلال جوبي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

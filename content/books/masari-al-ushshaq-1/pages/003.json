@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 3,
+  "chapter": "العشق أوله لعب وآخره عطب",
+  "text": "أنبأنا أبو بكر أحمد علي بن الحافظ إن لم يكن حدثنا قال: أخبرني أبو الحسن علي بن أيوب القمي الكاتب بقراءتي عليه قال: أخبرنا أبو عبيد الله محمد بن عمران قال: أخبرني المظفر بن يحيى قال: قال بعض الفلاسفة: لم أر حقا أشبه بباطل ولا باطلا أشبه بحق من العشق، هزله جد وجده هزل، وأوله لعب وآخره عطب.",
+  "scene": {
+    "title": "العشق أوله لعب وآخره عطب",
+    "description": "مصارع العشّاق: العشق أوله لعب وآخره عطب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/003.svg",
+    "alt": "مصارع العشّاق: العشق أوله لعب وآخره عطب.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

@@ -90,11 +90,19 @@
     {
       "title": "عنترة",
       "year": 1932,
-      "kind": "مسرحية شعرية"
+      "kind": "مسرحية شعرية",
+      "ref": {
+        "type": "book",
+        "slug": "antara-shawqi"
+      }
     },
     {
       "title": "نهج البردة",
-      "kind": "قصيدة"
+      "kind": "قصيدة",
+      "ref": {
+        "type": "book",
+        "slug": "nahj-al-burda"
+      }
     }
   ],
   "journeys": [

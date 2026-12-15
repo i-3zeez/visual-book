@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "desert",
+    "mood": "",
+    "description": "عنترة: تمهيد.",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول",
+    "kind": "desert",
+    "mood": "",
+    "description": "عنترة: الفصل الأول.",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "desert",
+    "mood": "",
+    "description": "عنترة: الفصل الثاني.",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "desert",
+    "mood": "",
+    "description": "عنترة: الفصل الثالث.",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الرابع",
+    "kind": "desert",
+    "mood": "",
+    "description": "عنترة: الفصل الرابع.",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

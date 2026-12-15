@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 3,
+  "chapter": "حكّم سيوفك في رقاب العذّل (١)",
+  "form": "verse",
+  "text": "حكم سيوفك في رقاب العذل\nوإذا نزلت بدار ذل فارحل\n\nوإذا بليت بظالم كن ظالما\nوإذا لقيت ذوي الجهالة فاجهل\n\nوإذا الجبان نهاك يوم كريهة\nخوفا عليك من ازدحام الجحفل\n\nفاعص مقالته ولا تحفل بها\nواقدم إذا حق اللقا في الأول\n\nواختر لنفسك منزلا تعلو به\nأو مت كريما تحت ظل القسطل\n\nفالموت لا ينجيك من آفاته\nحصن ولو شيدته بالجندل\n\nموت الفتى في عزه خير له\nمن أن يبيت أسير طرف أكحل\n\nإن كنت في عدد العبيد فهمتي\nفوق الثريا والسماك الأعزل\n\nأو أنكرت فرسان عبس نسبتي\nفسنان رمحي والحسام يقر لي\n\nوبذابلي ومهندي نلت العلا\nلا بالقرابة والعديد الأجزل\n\nورميت مهري في العجاج فخاضه\nوالنار تقدح من شفار الأنصل\n\nخاض العجاج محجلا حتى إذا\nشهد الوقيعة عاد غير محجل",
+  "scene": {
+    "title": "حكم سيوفك في رقاب",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/003.svg",
+    "alt": "حكم سيوفك في رقاب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

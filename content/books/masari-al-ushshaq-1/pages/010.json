@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 10,
+  "chapter": "مجنون على الدرب",
+  "text": "أخبرنا أبو بكر محمد بن أحمد الأردستاني في المسجد الحرام بباب الندوة بقراءتي عليه قال: حدثنا الحسن بن محمد بن حبيب المذكر قال: سمعت أبا الفرج أحمد بن محمد بن بيان النهاوندي يقول: مررت بدرب أبي خلف، فإذا جماعة وقوف على مجنون فوقفت، فهش إلي وقال:\n\nسقني قبل تباريح العطش!\nإن يومي يوم طش بعد رش.\nحب من أهواه قد أدهشني،\nلا خلوت الدهر من ذاك الدهش.",
+  "scene": {
+    "title": "مجنون على الدرب",
+    "description": "مصارع العشّاق: مجنون على الدرب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/010.svg",
+    "alt": "مصارع العشّاق: مجنون على الدرب.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamiyyat-abi-talib",
+  "title": "لاميّة أبي طالب",
+  "subtitle": "في نصرة النبيّ ﷺ",
+  "author": "أبو طالب بن عبد المطّلب",
+  "authorDates": "ت 3 ق.هـ / 619م",
+  "language": "ar",
+  "era": "مكّة قبل الهجرة",
+  "year": 616,
+  "category": "شعر",
+  "description": "قصيدة أبي طالب عمّ النبيّ ﷺ حين تحالفت قريش على مقاطعة بني هاشم، يعلن فيها أنه لن يُسلم ابن أخيه أبداً، ومنها «وأبيض يُستسقى الغمام بوجهه ثِمال اليتامى عصمة للأرامل».",
+  "longDescription": [
+    "أبو طالب عبد مناف بن عبد المطّلب، كفل النبيّ ﷺ صغيراً بعد جدّه، وحماه من أذى قريش حتى توفي قبل الهجرة بثلاث سنين في عام الحزن.",
+    "قالها لما رأى قريشاً تجمع على عداوة بني هاشم، فعاتبهم وذكّرهم الأرحام، وأقسم بالبيت لا يخذل محمداً ﷺ حتى يُصرع حوله. قال ابن كثير إنها «أفحل من المعلّقات السبع وأبلغ في تأدية المعنى»."
+  ],
+  "cover": {
+    "src": "/books/lamiyyat-abi-talib/cover.svg",
+    "alt": "غلاف لاميّة أبي طالب",
+    "overlayTitle": true
+  },
+  "accentColor": "#2f4a3a",
+  "tags": [
+    "شعر مكّي",
+    "لاميّات",
+    "السيرة النبويّة",
+    "وفاء"
+  ],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ],
+  "source": {
+    "name": "«السيرة النبويّة» لابن هشام كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0225AH/blob/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر قبل الهجرة، وابن هشام 218هـ.",
+    "fidelityNote": "الأبيات كما أوردها ابن هشام في السيرة (91 بيتاً). حذفنا بيتين فيهما هجاء لقبائل بعينها («ورهط نفيل…» و«بني أمة محبوبة…»)، وتركنا بيتاً فاسد الرواية في المصدر لم نجد ضبطه. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للحرمين والصحراء والمخطوطات: قباب وأروقة ومشكاوات وخطّ عربي، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 619,
+    "authorDeathNote": "توفي في مكّة سنة 3 قبل الهجرة، عام الحزن",
+    "firstPublicationYear": 616,
+    "firstPublicationNote": "قالها في سنوات المقاطعة بمكّة",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "ابن هشام (أوردها في «السيرة النبويّة»، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 218هـ / 833م.",
+        "deathYear": 833
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر من صدر الدعوة: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "السيرة النبويّة لابن هشام في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0225AH/blob/master/data/0213IbnHisham/0213IbnHisham.SiraNabawiyya/0213IbnHisham.SiraNabawiyya.Shamela0023833-ara1.completed",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذف بيتان في هجاء قبائل وسُجّلا في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

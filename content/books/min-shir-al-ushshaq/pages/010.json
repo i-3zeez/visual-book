@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-ushshaq",
+  "number": 10,
+  "chapter": "جميل بثينة: سقى منزلينا يا بثين",
+  "form": "verse",
+  "text": "سقى منزلينا، يا بثين، بحاجر\nعلى الهجر منا، صيف وربيع\n\nودورك، يا ليلى، وإن كن بعدنا\nبلين بلى، لم تبلهن ربوع\n\nوخيماتك اللاتي بمنعرج اللوى\nلقمريها، بالمشرقين، سجيع\n\nيزعزع فيها الريح، كل عشية\nهزيم، بسلاف الرياح، رجيع\n\nوإني إن يعلى بك اللوم، أو تري\nبدار أذى، من شامت لجزوع\n\nوإني على الشيء الذي يلتوي به\nوإن زجرتني زجرة، لوريع\n\nفقدتك من نفس شعاع!، فإنني\nنهيتك عن هذا، وأنت جميع\n\nفقربت لي غير القريب، وأشرفت\nهناك ثنايا، ما لهن طلوع\n\nيقولون: صب بالغواني موكل\nوهل ذاك، من فعل الرجال، بديع؟",
+  "scene": {
+    "title": "سقى منزلينا، يا بثين،",
+    "description": "خيام في بادية نجد تحت القمر وجبل التوباد في الأفق.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-ushshaq/images/010.svg",
+    "alt": "سقى منزلينا، يا بثين،",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

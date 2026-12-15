@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "antara-shawqi",
+  "number": 1,
+  "chapter": "تمهيد",
+  "text": "زمن الرواية:\nحوالي منتصف القرن الأول قبل الهجرة.\nمكان الرواية:\nبادية نجد؛ أحياء عبس وعامر وما بينهما.\nأشخاص الرواية:\nعنترة:\nفارس بني عبس، أسود لأمه.\nعبلة:\nمحبوبة عنترة وابنة عمه.\nمالك:\nأبو عبلة، وعم عنترة، وهو سري من سراة عبس.\nزهير:\nأخو عبلة.\nعمرو:\nأخو عبلة.\nصخر:\nسري من سراة عامر يحب عبلة ويتردد على حيها ويخطبها.\nضرغام:\nفارس شاب من فرسان عبس يحب عبلة ويخطبها كذلك.\nناجية:\nفتاة من عبس تحب صخرا.\nشداد:\nأبو عنترة.\nداحس:\nرفيق عنترة.\nمارد\nغضبان\nعبدان\nرستم:\nقائد الفرس.\nسعاد:\nخادم عبلة.\nنكرات:\nرجال وخدم وفتيات من عبس وعامر، راقصات ومغنيات وزامرون، ولصوص ...",
+  "scene": {
+    "title": "تمهيد",
+    "description": "عنترة: تمهيد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/antara-shawqi/images/001.svg",
+    "alt": "عنترة: تمهيد.",
+    "status": "placeholder",
+    "prompt": "Romantic orientalist painting of Arabian desert, Bedouin tents, horsemen and horses, palm oasis, golden sand, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 8,
+  "chapter": "دعني أجدّ إلى العلياء",
+  "form": "verse",
+  "text": "دعني أجد إلى العلياء في الطلب\nوأبلغ الغاية القصوى من الرتب\n\nلعل عبلة تضحى وهي راضية\nعلى سوادي وتمحو صورة الغضب\n\nإذا رأت سائر السادات سائرة\nتزور شعري بركن البيت في رجب\n\nيا عبل قومي انظري فعلي ولا تسلي\nعني الحسود الذي ينبيك بالكذب\n\nإن أقبلت حدق الفرسان ترمقني\nوكل مقدام حرب مال للهرب\n\nفما تركت لهم وجها لمنهزم\nولا طريقا ينجيهم من العطب\n\nفبادري وانظري طعنا إذا نظرت\nعين الوليد إليه شاب وهو صبي\n\nخلقت للحرب أحميها إذا بردت\nوأصطلي نارها في شدة اللهب\n\nبصارم حيثما جردته سجدت\nله جبابرة الأعجام والعرب\n\nوقد طلبت من العلياء منزلة\nبصارمي لا بأمي لا ولا بأبي\n\nفمن أجاب نجا مما يحاذره\nومن أبى طعم الحرب والحرب",
+  "scene": {
+    "title": "دعني أجد إلى العلياء",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "storm",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/008.svg",
+    "alt": "دعني أجد إلى العلياء",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

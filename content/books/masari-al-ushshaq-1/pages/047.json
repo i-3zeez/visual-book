@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 47,
+  "chapter": "لا أنت تدري بي ولا أدري",
+  "text": "أنبأنا أبو الحسن أحمد بن محمد العتيقي قال: أنشدنا أبو عمر بن العباس قال: أنشدنا أبو عبد الله بن عرفة لبعضهم:\n\nينظر في عمري فإن كان في\nعمرك نقص زيد من عمري.\nحتى نوافي البعث في ساعة\nلا أنت تدري بي ولا أدري.\nأخاف أن أطفأ، فيدعوك من\nيهواك من بعدي إلى غدري.",
+  "scene": {
+    "title": "لا أنت تدري بي ولا أدري",
+    "description": "مصارع العشّاق: لا أنت تدري بي ولا أدري.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/047.svg",
+    "alt": "مصارع العشّاق: لا أنت تدري بي ولا أدري.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

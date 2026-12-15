@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 9,
+  "chapter": "لاميّة أبي طالب (الأبيات ٨١–٩١)",
+  "form": "verse",
+  "text": "فلا زال في الدنيا جمالا لأهلها\nوزينا لمن والاه رب المشاكل\n\nفمن مثله في الناس أي مؤمل\nإذا قاسه الحكام عند التفاضل\n\nحليم رشيد عادل غير طائش\nيوالي إلها ليس عنه بغافل\n\nفوالله لولا أن أجيء بسنة\nتجر على أشياخنا في المحافل\n\nلكنا اتبعناه على كل حالة\nمن الدهر جدا غير قول التهازل\n\nلقد علموا أن ابننا لا مكذب\nلدينا ولا يعنى بقول الأباطل\n\nفأصبح فينا أحمد في أرومة\nتقصر عنه سورة المتطاول\n\nحدبت بنفسي دونه وحميته\nودافعت عنه بالذرى والكلاكل\n\nفأيده رب العباد بنصره\nوأظهر دينا حقه غير باطل\n\nرجال كرام غير ميل نماهم\nإلى الخير آباء كرام المحاصل\n\nفإن تك كعب من لؤي صقيبة\nفلا بد يوما مرة من تزايل",
+  "scene": {
+    "title": "فلا زال في الدنيا",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/009.svg",
+    "alt": "فلا زال في الدنيا",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

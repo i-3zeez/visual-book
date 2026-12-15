@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "فحولة الشعراء",
+    "kind": "desert",
+    "mood": "",
+    "description": "فحولة الشعراء: فحولة الشعراء.",
+    "prompt": "orientalist painting of an old Basra scholars' gathering and Bedouin desert tents, Arabic manuscripts, warm colours and gold, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamiyyat-al-samawal",
+  "title": "لاميّة السموأل",
+  "subtitle": "إذا المرء لم يدنس من اللؤم عرضه",
+  "author": "السموأل بن عادياء",
+  "authorDates": "ت نحو 560م",
+  "language": "ar",
+  "era": "العصر الجاهلي، تيماء",
+  "year": 550,
+  "category": "شعر",
+  "description": "قصيدة الفخر بالكرم والوفاء والشجاعة التي تُنسب إلى السموأل صاحب حصن الأبلق في تيماء، ومطلعها «إذا المرء لم يدنس من اللؤم عرضه فكل رداء يرتديه جميل»، ومنها «تعيّرنا أنّا قليل عديدنا فقلت لها إنّ الكرام قليل».",
+  "longDescription": [
+    "السموأل بن عادياء شاعر جاهلي من أهل تيماء في شمال الحجاز، ضُرب به المثل في الوفاء فقيل «أوفى من السموأل»، لأنه أبى أن يسلّم دروع امرئ القيس التي استودعه إياها ولو قُتل ابنه.",
+    "القصيدة من عيون الحماسة: فخر بقوم قليلي العدد كثيري المكارم، لا يموت منهم سيّد حتف أنفه، ولا يعرفون الغدر. وقد اختارها أبو تمّام في «الحماسة» وأوردها القالي في «الأمالي»."
+  ],
+  "cover": {
+    "src": "/books/lamiyyat-al-samawal/cover.svg",
+    "alt": "غلاف لاميّة السموأل",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a3b22",
+  "tags": [
+    "شعر جاهلي",
+    "لاميّات",
+    "فخر",
+    "وفاء"
+  ],
+  "moods": [
+    "pride",
+    "loyalty",
+    "generosity"
+  ],
+  "source": {
+    "name": "«الأمالي» لأبي علي القالي كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0375AH/blob/master/data/0356AbuCaliQali/0356AbuCaliQali.AmaliFiLugha/0356AbuCaliQali.AmaliFiLugha.JK000919BK1-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: جاهلي، والقالي توفي 356هـ.",
+    "fidelityNote": "الأبيات الاثنان والعشرون كما رواها القالي في «الأمالي»، لأن نسخة الديوان في المدوّنة فاسدة. وصوّبنا أخطاء رقن قليلة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 2,
+  "pages": [
+    "001",
+    "002"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 560,
+    "authorDeathNote": "توفي قبل الإسلام بنحو نصف قرن",
+    "firstPublicationYear": 550,
+    "firstPublicationNote": "قصيدة جاهلية رُويت مشافهةً ثم دُوّنت في القرن الثالث الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "editor",
+        "name": "أبو علي القالي (رواها في «الأمالي»، أُخذت منه الأبيات وحدها)",
+        "rightsStatus": "public-domain",
+        "note": "توفي 356هـ / 967م.",
+        "deathYear": 967
+      },
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر جاهلي: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الأمالي للقالي في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0375AH/blob/master/data/0356AbuCaliQali/0356AbuCaliQali.AmaliFiLugha/0356AbuCaliQali.AmaliFiLugha.JK000919BK1-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. شعر جاهلي ملك عام، لا حذف فيه."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

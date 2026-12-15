@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-qahtani-1",
+  "number": 4,
+  "chapter": "في القرآن وكلام الله (١)",
+  "form": "verse",
+  "text": "أنت الذي يا رب قلت حروفه\nووصفته بالوعظ والتبيان\n\nونظمته ببلاغة أزلية\nتكييفها يخفى على الأذهان\n\nوكتبت في اللوح الحفيظ حروفه\nمن قبل خلق الخلق في أزمان\n\nفالله ربي لم يزل متكلما\nحقا إذا ما شاء ذو إحسان\n\nنادى بصوت حين كلم عبده\nموسى فأسمعه بلا كتمان\n\nوكذا ينادي في القيامة ربنا\nجهرا فيسمع صوته الثقلان\n\nأن يا عبادي أنصتوا لي واسمعوا\nقول الإله المالك الديان\n\nهذا حديث نبينا عن ربه\nصدقا بلا كذب ولا بهتان\n\nلسنا نشبه صوته بكلامنا\nإذ ليس يدرك وصفه بعيان\n\nلا تحصر الأوهام مبلغ ذاته\nأبدا ولا يحويه قطر مكان\n\nوهو المحيط بكل شيء علمه\nمن غير إغفال ولا نسيان\n\nمن ذا يكيف ذاته وصفاته\nوهو القديم مكون الأكوان",
+  "scene": {
+    "title": "أنت الذي يا رب",
+    "description": "مخطوطة مفتوحة تحت قنديل في مسجد أندلسي، بلا أشخاص.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nuniyyat-al-qahtani-1/images/004.svg",
+    "alt": "أنت الذي يا رب",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "hope"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 6,
+  "chapter": "لاميّة أبي طالب (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "يفر إلى نجد وبرد مياهه\nويزعم أني لست عنكم بغافل\n\nويخبرنا فعل المناصح أنه\nشفيق ويخفي عارمات الدواخل\n\nأمطعم لم أخذلك في يوم نجدة\nولا معظم عند الأمور الجلائل\n\nولا يوم خصم إذا أتوك ألدة\nأولي جدل من الخصوم المساجل\n\nأمطعم إن القوم ساموك خطة\nوإني متى أوكل فلست بوائل\n\nجزى الله عنا عبد شمس ونوفلا\nعقوبة شر عاجلا غير آجل\n\nبميزان قسط لا يخس شعيرة\nله شاهد من نفسه غير عائل\n\nلقد سفهت أحلام قوم تبدلوا\nبني خلف قيضا بنا والغياطل\n\nونحن الصميم من ذؤابة هاشم\nوآل قصي في الخطوب الأوائل\n\nوسهم ومخزوم تمالوا وألبوا\nعلينا العدا من كل طمل وخامل",
+  "scene": {
+    "title": "يفر إلى نجد وبرد",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/006.svg",
+    "alt": "يفر إلى نجد وبرد",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nahj-al-burda",
+  "number": 6,
+  "chapter": "في مدح النبيّ ﷺ ومبعثه (٣)",
+  "form": "verse",
+  "text": "يا أفصح الناطقين الضاد قاطبة\nحديثك الشهد عند الذائق الفهم\n\nحليت من عطل جيد البيان به\nفي كل منتثر في حسن منتظم\n\nبكل قول كريم أنت قائله\nتحيي القلوب وتحيي ميت الهمم\n\nسرت بشائر بالهادي ومولده\nفي الشرق والغرب مسرى النور في الظلم\n\nتخطفت مهج الطاغين من عرب\nوطيرت أنفس الباغين من عجم\n\nريعت لها شرف الإيوان فانصدعت\nمن صدمة الحق لا من صدمة القدم\n\nأتيت والناس فوضى لا تمر بهم\nإلا على صنم قد هام في صنم\n\nوالأرض مملوءة جورا مسخرة\nلكل طاغية في الخلق محتكم\n\nمسيطر الفرس يبغي في رعيته\nوقيصر الروم من كبر أصم عم\n\nيعذبان عباد الله في شبه\nويذبحان كما ضحيت بالغنم\n\nوالخلق يفتك أقواهم بأضعفهم\nكالليث بالبهم أو كالحوت بالبلم",
+  "scene": {
+    "title": "يا أفصح الناطقين الضاد",
+    "description": "منارات القاهرة القديمة والصحراء عند الفجر، بلا أشخاص.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nahj-al-burda/images/006.svg",
+    "alt": "يا أفصح الناطقين الضاد",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "contemplation"
+  ]
+}

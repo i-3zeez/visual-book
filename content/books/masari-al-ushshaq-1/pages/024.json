@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 24,
+  "chapter": "صريع الغواني",
+  "text": "أنبأنا أحمد بن علي قال: حدثنا علي بن أيوب قال: حدثنا محمد بن عمران قال: حدثنا إبراهيم بن محمد بن عرفة عن أبي العباس محمد بن يزيد المبرد: أن مسلم بن الوليد الأنصاري لما وصل الرشيد في أول يوم لقيه أنشده قصيدته التي يصف فيها الخمر، وأولها:\n\nأديرا علي الكأس لا تشربا قبلي،\nولا تطلبا من عند قاتلي ذحلي.\n\nفاستحسن ما حكاه من وصف الشراب واللهو والغزل وسماه يومئذ صريع الغواني بآخر بيت منها وهو:\n\nهل العيش إلا أن تروح مع الصبا،\nوتغدو صريع الكأس والأعين النجل.",
+  "scene": {
+    "title": "صريع الغواني",
+    "description": "مصارع العشّاق: صريع الغواني.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/024.svg",
+    "alt": "مصارع العشّاق: صريع الغواني.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

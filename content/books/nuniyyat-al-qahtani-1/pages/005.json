@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "nuniyyat-al-qahtani-1",
+  "number": 5,
+  "chapter": "في القرآن وكلام الله (٢)",
+  "form": "verse",
+  "text": "سبحانه ملكا على العرش استوى\nوحوى جميع الملك والسلطان\n\nوكلامه القرآن أنزل آيه\nوحيا على المبعوث من عدنان\n\nصلى عليه الله خير صلاته\nما لاح في فلكيهما القمران\n\nهو جاء بالقرآن من عند الذي\nلا تعتريه نوائب الحدثان\n\nتنزيل رب العالمين ووحيه\nبشهادة الأحبار والرهبان\n\nوكلام ربي لا يجيء بمثله\nأحد ولو جمعت له الثقلان\n\nوهو المصون من الأباطل كلها\nومن الزيادة فيه والنقصان\n\nمن كان يزعم أن يباري نظمه\nويراه مثل الشعر والهذيان\n\nفليأت منه بسورة أو آية\nفإذا رأى النظمين يشتبهان\n\nفلينفرد باسم الألوهية وليكن\nرب البرية وليقل سبحاني\n\nفإذا تناقض نظمه فليلبسن\nثوب النقيصة صاغرا بهوان\n\nأو فليقر بأنه تنزيل من\nسماه في نص الكتاب مثاني",
+  "scene": {
+    "title": "سبحانه ملكا على العرش",
+    "description": "مخطوطة مفتوحة تحت قنديل في مسجد أندلسي، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/nuniyyat-al-qahtani-1/images/005.svg",
+    "alt": "سبحانه ملكا على العرش",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "hope"
+  ]
+}

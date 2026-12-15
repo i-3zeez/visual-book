@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 4,
+  "chapter": "حكّم سيوفك في رقاب العذّل (٢)",
+  "form": "verse",
+  "text": "ولقد نكبت بني حريقة نكبة\nلما طعنت صميم قلب الأخيل\n\nوقتلت فارسهم ربيعة عنوة\nوالهيذبان وجابر بن مهلهل\n\nوابني ربيعة والحريس ومالكا\nوالزبرقان غدا طريح الجندل\n\nوأنا ابن سوداء الجبين كأنها\nضبع ترعرع في رسوم المنزل\n\nالساق منها مثل ساق نعامة\nوالشعر منها مثل حب الفلفل\n\nوالثغر من تحت اللثام كأنه\nبرق تلألأ في الظلام المسدل\n\nيا نازلين على الحمى ودياره\nهلا رأيتم في الديار تقلقلي\n\nقد طال عزكم وذلي في الهوى\nومن العجائب عزكم وتذللي\n\nلا تسقيني ماء الحياة بذلة\nبل فاسقني بالعز كأس الحنظل",
+  "scene": {
+    "title": "ولقد نكبت بني حريقة",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/004.svg",
+    "alt": "ولقد نكبت بني حريقة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

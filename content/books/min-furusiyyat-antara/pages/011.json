@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 11,
+  "chapter": "أنا في الحرب العوان (٢)",
+  "form": "verse",
+  "text": "فاسقياني لا بكأس\nمن دم كالأرجوان\n\nواسمعاني نغمة الأس\nياف حتى تطرباني\n\nأطيب الأصوات عندي\nحسن صوت الهندواني\n\nوصرير الرمح جهرا\nفي الوغى يوم الطعان\n\nوصياح القوم فيه\nوهو للأبطال داني",
+  "scene": {
+    "title": "فاسقياني لا بكأس",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/011.svg",
+    "alt": "فاسقياني لا بكأس",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

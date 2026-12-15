@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 22,
+  "chapter": "وجهك أظرف",
+  "text": "أخبرنا أبو الحسن محمد بن أحمد بن حسنون النرسي بقراءتي عليه قال: أخبرنا أبو حاتم محمد بن عبد الواحد بن محمد اللبان الرازي قال: حدثنا أبو محمد بيان بن يزداد القمي إجازة قال: أنشدني أحمد بن محمد القمي المؤدب:\n\nيراك الفؤاد بعين الهوى،\nوعين المحبة لا تخلف.\nإذا غبت عن ناظر المقلتي\nفقلبي يراك وما يطرف.\nتمكن في القلب من حبكم\nعيون من الحب ما تنزف.\nفمن يك من حبه ساليا،\nفإني من حبكم مدنف.\nكلام رخيم ودل مليح،\nووجهك من كل ذا أظرف.",
+  "scene": {
+    "title": "وجهك أظرف",
+    "description": "مصارع العشّاق: وجهك أظرف.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/022.svg",
+    "alt": "مصارع العشّاق: وجهك أظرف.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

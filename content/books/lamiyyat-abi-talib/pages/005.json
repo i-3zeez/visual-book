@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 5,
+  "chapter": "لاميّة أبي طالب (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "كما قد لقينا من سبيع ونوفل\nوكل تولى معرضا لم يجامل\n\nفإن يلقيا أو يمكن الله منهما\nنكل لهما صاعا بصاع المكايل\n\nوذاك أبو عمرو أبى غير بغضنا\nليظعننا في أهل شاء وجامل\n\nيناجي بنا في كل ممسى ومصبح\nفناج أبا عمرو بنا ثم خاتل\n\nويؤلى لنا بالله ما إن يغشنا\nبلى قد نراه جهرة غير حائل\n\nأضاق عليه بغضنا كل تلعة\nمن الأرض بين أخشب فمجادل\n\nوسائل أبا الوليد ماذا حبوتنا\nبسعيك فينا معرضا كالمخاتل\n\nوكنت امرأ ممن يعاش برأيه\nورحمته فينا ولست بجاهل\n\nفعتبة لا تسمع بنا قول كاشح\nحسود كذوب مبغض ذي دغاول\n\nومر أبو سفيان عني معرضا\nكما مر قيل من عظام المقاول",
+  "scene": {
+    "title": "كما قد لقينا من",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/005.svg",
+    "alt": "كما قد لقينا من",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

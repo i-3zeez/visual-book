@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-ushshaq",
+  "number": 5,
+  "chapter": "قيس بن الملوّح: ألا هل إلى شمّ الخزامى",
+  "form": "verse",
+  "text": "ألا هل إلى شم الخزامى ونظرة\nإلى قرقرى قبل الممات سبيل\n\nفأشرب من ماء الحجيلاء شربة\nيداوى بها قبل الممات عليل\n\nفيا أثلات القاع قد مل صحبتي\nمسيري فهل في ظلكن مقيل\n\nويا أثلات القاع ظاهر ما بدا\nبجسمي على ما في الفؤاد دليل\n\nويا أثلات القاع من بين توضح\nحنيني إلى أفيائكن طويل\n\nويا أثلات القاع قلبي موكل\nبكن وجدوى خيركن قليل\n\nأروم انحدارا نحوها فيردني\nويمنعني دين علي ثقيل\n\nأحدث عنك النفس إذ لست راجعا\nإليك فحزني في الفؤاد دخيل",
+  "scene": {
+    "title": "ألا هل إلى شم",
+    "description": "خيام في بادية نجد تحت القمر وجبل التوباد في الأفق.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-ushshaq/images/005.svg",
+    "alt": "ألا هل إلى شم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-kafiya-al-shafiya-1",
+  "title": "الكافية الشافية",
+  "subtitle": "نونيّة ابن القيّم، الجزء الأول",
+  "author": "ابن قيّم الجوزيّة",
+  "authorDates": "691–751هـ / 1292–1350م",
+  "language": "ar",
+  "era": "العصر المملوكي، دمشق",
+  "year": 1340,
+  "category": "شعر",
+  "description": "المنظومة الكبرى لابن قيّم الجوزيّة في الانتصار لعقيدة أهل السنّة، المعروفة بالنونيّة، في نحو ستّة آلاف بيت. الجزء الأول: المطلع في المحبّة، ثم الردّ على مقالات الجهميّة، ثم «مقدّمة نافعة قبل التحكيم» في الوصيّة بالكتاب والسنّة.",
+  "longDescription": [
+    "ابن قيّم الجوزيّة محمد بن أبي بكر الدمشقي، تلميذ ابن تيمية وناشر علمه، صاحب «زاد المعاد» و«مدارج السالكين» و«إعلام الموقّعين». نظم الكافية الشافية في الانتصار للفرقة الناجية فصارت أشهر منظومات العقيدة.",
+    "يفتتحها بمطلع رمزي في المحبّة والوصال، ثم يحكي مقالات الجهم بن صفوان وأتباعه في الصفات والقدر والفناء ويردّ عليها بالقرآن، ثم يوصي القارئ بالثبات على الوحي والهجرتين إلى الله ورسوله ﷺ."
+  ],
+  "cover": {
+    "src": "/books/al-kafiya-al-shafiya-1/cover.svg",
+    "alt": "غلاف الكافية الشافية",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3a2a",
+  "tags": [
+    "شعر مملوكي",
+    "العقيدة",
+    "ابن القيّم",
+    "نونيّات"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "revolt"
+  ],
+  "source": {
+    "name": "«الكافية الشافية» لابن القيّم كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0775AH/blob/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.KafiyaShafiya/0751IbnQayyimJawziyya.KafiyaShafiya.ShamAY0034419-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي ابن القيّم 751هـ.",
+    "fidelityNote": "الجزء الأول: من المطلع إلى آخر «مقدّمة نافعة قبل التحكيم» (259 بيتاً)، بعد حذف أرقام الصفحات. حذفنا بيتاً فيه لفظ فاحش، وصوّبنا أخطاء رقن ظاهرة. والتالي من «فصل: وهذا أول عقد مجلس التحكيم». عناوين الفصول من المصدر وبعضها من وضعنا. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 22,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022"
+  ],
+  "artDirection": {
+    "style": "لوحات هادئة للحرمين والصحراء والمخطوطات: قباب وأروقة ومشكاوات وخطّ عربي، بلا أشخاص ولا وجوه.",
+    "promptPrefix": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1350,
+    "authorDeathNote": "توفي بدمشق سنة 751هـ / 1350م",
+    "firstPublicationYear": 1340,
+    "firstPublicationNote": "نُظمت في القرن الثامن الهجري",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر من القرن الثامن الهجري: ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الكافية الشافية في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0775AH/blob/master/data/0751IbnQayyimJawziyya/0751IbnQayyimJawziyya.KafiyaShafiya/0751IbnQayyimJawziyya.KafiyaShafiya.ShamAY0034419-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. حُذف بيت فيه لفظ فاحش وسُجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ١٨ كلها» (2026-12-15 21:15Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-furusiyyat-antara",
+  "number": 13,
+  "chapter": "كم يبعد الدهر من أرجو أقاربه",
+  "form": "verse",
+  "text": "كم يبعد الدهر من أرجو أقاربه\nعني ويبعث شيطانا أحاربه\n\nفيا له من زمان كلما انصرفت\nصروفه فتكت فينا عواقبه\n\nدهر يرى الغدر من إحدى طبائعه\nفكيف يهنا به حر يصاحبه\n\nجربته وأنا غر فهذبني\nمن بعدما شيبت رأسي تجاربه\n\nوكيف أخشى من الأيام نائبة\nوالدهر أهون ما عندي نوائبه\n\nكم ليلة سرت في البيداء منفردا\nوالليل للغرب قد مالت كواكبه\n\nسيفي أنيسي ورمحي كلما نهمت\nأسد الدحال إليها مال جانبه\n\nوكم غدير مزجت الماء فيه دما\nعند الصباح وراح الوحش طالبه\n\nيا طامعا في هلاكي عد بلا طمع\nولا ترد كأس حتف أنت شاربه",
+  "scene": {
+    "title": "كم يبعد الدهر من",
+    "description": "فارس أسمر على فرس أدهم في غبار المعركة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-furusiyyat-antara/images/013.svg",
+    "alt": "كم يبعد الدهر من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "ambition",
+    "freedom"
+  ]
+}

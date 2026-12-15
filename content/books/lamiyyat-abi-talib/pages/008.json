@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-abi-talib",
+  "number": 8,
+  "chapter": "لاميّة أبي طالب (الأبيات ٧١–٨٠)",
+  "form": "verse",
+  "text": "سوى أن رهطا من كلاب بن مرة\nبراء إلينا من معقة خاذل\n\nوهنا لهم حتى تبدد جمعهم\nويحسر عنا كل باغ وجاهل\n\nوكان لنا حوض السقاية فيهم\nونحن الكدى من غالب والكواهل\n\nشباب من المطيبين وهاشم\nكبيض السيوف بين أيدي الصياقل\n\nفما أدركوا ذحلا ولا سفكوا دما\nولا حالفوا إلا شرار القبائل\n\nبضرب ترى الفتيان فيه كأنهم\nضواري أسود فوق لحم خرادل\n\nولكننا نسل كرام لسادة\nبهم نعي الأقوام عند البواطل\n\nونعم ابن أخت القوم غير مكذب\nزهير حساما مفردا من حمائل\n\nأشم من الشم البهاليل ينتمي\nإلى حسب في حومة المجد فاضل\n\nلعمري لقد كلفت وجدا بأحمد\nوإخوته دأب المحب المواصل",
+  "scene": {
+    "title": "سوى أن رهطا من",
+    "description": "مكّة القديمة بين الجبال والكعبة في وسطها، بلا أشخاص.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-abi-talib/images/008.svg",
+    "alt": "سوى أن رهطا من",
+    "status": "placeholder",
+    "prompt": "serene painting of Islamic architecture, arches and lamps, desert at dawn, illuminated manuscript ornament, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty",
+    "pride",
+    "revolt"
+  ]
+}

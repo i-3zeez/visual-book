@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "al-asmaiyyat-1",
+  "number": 8,
+  "chapter": "عبد الله بن عنمة: لأم الأرض ويل ما",
+  "form": "verse",
+  "text": "لأم الأرض ويل ما أجنت\nغداة أضر بالحسن السبيل\n\nنقسم ماله فينا وندعو\nأبا الصهباء إذ جنح الأصيل\n\nأجدك لن تراه ولن تراه\nتخب به عذافرة ذمول\n\nحقيبة رحله بدن وسرج\nتعارضه مرببة ذوول\n\nإلى ميعاد أرعن مكفهر\nتضمر في طوابقه الخيول\n\nلك المرباع منها والصفايا\nوحكمك والنشيطة والفضول\n\nلقد ضمنت بنو بدر بن عمرو\nولا يوفي ببسطام قتيل\n\nوخر على الألاءة لم يوسد\nكأن جبينه سيف صقيل\n\nفإن تجزع عليه بنو أبيه\nلقد فجعوا وفاتهم خليل\n\nبمطعام إذا الأشوال راحت\nإلى الحجرات ليس لها فصيل\n\nومقدام إذا الأبطال خامت\nوعرد عن حليلته الحليل",
+  "scene": {
+    "title": "لأم الأرض ويل ما",
+    "description": "فارس على فرسه فوق كثيب في صحراء نجد عند الغروب.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-asmaiyyat-1/images/008.svg",
+    "alt": "لأم الأرض ويل ما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "generosity",
+    "freedom"
+  ]
+}

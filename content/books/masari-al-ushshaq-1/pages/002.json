@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 2,
+  "chapter": "العشق داء أهل الظرف",
+  "text": "أخبرنا أبو طاهر محمد بن علي العلاف بقراءتي عليه قال: حدثنا أبو حفص عمر بن أحمد بن عثمان المروروذي قال: حدثنا جعفر بن محمد الخالدي قال: حدثنا أحمد بن محمد الطوسي قال: حدثني علي بن عبد الله القمي قال: قال لي عبد الله بن جعفر المديني قلت لأبي زهير المديني: ما العشق؟ قال: الجنون والذل، وهو داء أهل الظرف.",
+  "scene": {
+    "title": "العشق داء أهل الظرف",
+    "description": "مصارع العشّاق: العشق داء أهل الظرف.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/002.svg",
+    "alt": "مصارع العشّاق: العشق داء أهل الظرف.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

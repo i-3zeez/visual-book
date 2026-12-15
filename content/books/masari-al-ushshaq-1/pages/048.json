@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "masari-al-ushshaq-1",
+  "number": 48,
+  "chapter": "شكوى المحبين",
+  "text": "ولي ابتداء قصيدة كتبت بها من دمشق إلى الشيخ الفقير أبي الحسن مروان بن عثمان النحوي الإسكندراني، وهو بصور:\n\nوحق مصارع أهل الهوى\nلروعة صوت غراب النوى.\nوشكوى المحبين يوم الفرا\nما في قلوبهم من جوى.\nوقد لف أعناقهم موقف\nوقد رفع البين فيهم لوا.\nعشية أجروا عيون العيو\nبين العقيق وبين اللوى.\nدموعا كثرن فلو أنه\nأتاهن وفد مني لارتوى.\nلقد أتمنى زمانا يضم\nبك الشمل وهو لقلبي هوى.",
+  "scene": {
+    "title": "شكوى المحبين",
+    "description": "مصارع العشّاق: شكوى المحبين.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/masari-al-ushshaq-1/images/048.svg",
+    "alt": "مصارع العشّاق: شكوى المحبين.",
+    "status": "placeholder",
+    "prompt": "orientalist painting, Arabian desert tents under the moon and Abbasid Baghdad, melancholic warm tones, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

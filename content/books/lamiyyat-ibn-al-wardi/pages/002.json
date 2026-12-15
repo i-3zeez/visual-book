@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "lamiyyat-ibn-al-wardi",
+  "number": 2,
+  "chapter": "لاميّة ابن الوردي (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "أين أرباب الحجى أهل النهى\nأين أهل العلم والقوم الأول\n\nسيعيد الله كلا منهم\nوسيجزي فاعلا ما قد فعل\n\nيا بني اسمع وصايا جمعت\nحكما خصت بها خير الملل\n\nاطلب العلم ولا تكسل فما\nأبعد الخير على أهل الكسل\n\nواحتفل للفقه في الدين ولا\nتشتغل عنه بمال وخول\n\nواهجر النوم وحصله فمن\nيعرف المطلوب يحقر ما بذل\n\nلا تقل قد ذهبت أربابه\nكل من سار على الدرب وصل\n\nفي ازدياد العلم إرغام العدا\nوجمال العلم إصلاح العمل\n\nجمل المنطق بالنحو فمن\nيحرم الإعراب بالنطق اختبل\n\nانظم الشعر ولازم مذهبي\nفي اطراح الرفد لا تبغ النحل",
+  "scene": {
+    "title": "أين أرباب الحجى أهل",
+    "description": "شيخ يكتب وصيّته لابنه في بيت حلبي قديم.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lamiyyat-ibn-al-wardi/images/002.svg",
+    "alt": "أين أرباب الحجى أهل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "patience"
+  ]
+}

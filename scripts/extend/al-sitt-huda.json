@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "room",
+    "mood": "",
+    "description": "الستّ هدى: تمهيد.",
+    "prompt": "an old Cairo salon with lamps and wooden lattice windows, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول",
+    "kind": "room",
+    "mood": "",
+    "description": "الستّ هدى: الفصل الأول.",
+    "prompt": "an old Cairo salon with lamps and wooden lattice windows, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "room",
+    "mood": "",
+    "description": "الستّ هدى: الفصل الثاني.",
+    "prompt": "an old Cairo salon with lamps and wooden lattice windows, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "room",
+    "mood": "",
+    "description": "الستّ هدى: الفصل الثالث.",
+    "prompt": "an old Cairo salon with lamps and wooden lattice windows, warm painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ]
+ }
+}

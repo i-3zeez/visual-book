@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-bakhila",
+  "title": "البخيلة",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1932,
+  "category": "مسرحية شعرية",
+  "description": "حسنى الشابّة وعمّها البخيل، والخاطب الذي يحتال ليفوز بها. ملهاة شوقي الشعرية القصيرة.",
+  "longDescription": [
+    "ملهاة شعرية قصيرة لشوقي تجري في القاهرة الحديثة، بين المقهى والبيت.",
+    "المسرحية كاملة في ثلاثة فصول."
+  ],
+  "cover": {
+    "src": "/books/al-bakhila/cover.svg",
+    "alt": "غلاف البخيلة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f2a41",
+  "tags": [
+    "مسرح شعري",
+    "أحمد شوقي",
+    "ملهاة"
+  ],
+  "moods": [
+    "joy",
+    "wonder"
+  ],
+  "source": {
+    "name": "«البخيلة» لـأحمد شوقي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Bakhila/1359AhmadShawqi.Bakhila.Hindawi086085746-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في طبعة مؤسسة هنداوي بعد حذف صفحة العنوان والفهرس وأرقام الصفحات والحواشي. العمل كامل. ولطّفنا 3 من المواضع (قُبلة أو عناق أو إشارة كنسية أو وصف غير لائق) بحذف اللفظ أو إبداله بما يؤدّي المعنى."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "novels",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين الواقعية الدافئة للقصور والأسواق والصحارى، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "توفي بالقاهرة في 14 أكتوبر 1932م",
+    "firstPublicationYear": 1932,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Bakhila/1359AhmadShawqi.Bakhila.Hindawi086085746-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1932م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15T23:58:38Z) بعد عرض قائمة رفّ الروايات والمسرح (٥٧ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

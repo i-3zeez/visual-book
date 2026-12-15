@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "city",
+    "mood": "",
+    "description": "استبداد المماليك: أبطال الرواية.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في وكالة الصابون",
+    "kind": "city",
+    "mood": "",
+    "description": "استبداد المماليك: في وكالة الصابون.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في قلعة القاهرة",
+    "kind": "city",
+    "mood": "",
+    "description": "استبداد المماليك: في قلعة القاهرة.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "revolt"
+    ]
+   }
+  ]
+ }
+}

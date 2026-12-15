@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول",
+    "kind": "palace",
+    "mood": "",
+    "description": "فارس بني حمدان: الفصل الأول.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "palace",
+    "mood": "",
+    "description": "فارس بني حمدان: الفصل الثاني.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "pride"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "palace",
+    "mood": "",
+    "description": "فارس بني حمدان: الفصل الثالث.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "pride"
+    ]
+   }
+  ]
+ }
+}

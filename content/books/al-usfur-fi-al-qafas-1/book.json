@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-usfur-fi-al-qafas-1",
+  "title": "العصفور في القفص",
+  "subtitle": "الجزء الأول · الفصل الأوّل",
+  "author": "محمد تيمور",
+  "authorDates": "1892–1921",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1918,
+  "category": "مسرحية",
+  "description": "باشا بخيل متسلّط يحبس ابنه في البيت كالعصفور في القفص. ملهاة محمد تيمور بالعامية المصرية.",
+  "longDescription": [
+    "من أوائل المسرحيات المصرية الحديثة، كتبها محمد تيمور (1918) بالعامية في نقد الآباء المتسلّطين.",
+    "يضمّ هذا الجزء: أشخاص الرواية والفصل الأوّل."
+  ],
+  "cover": {
+    "src": "/books/al-usfur-fi-al-qafas-1/cover.svg",
+    "alt": "غلاف العصفور في القفص",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f45",
+  "tags": [
+    "ملهاة",
+    "محمد تيمور",
+    "مسرح"
+  ],
+  "moods": [
+    "joy",
+    "freedom"
+  ],
+  "source": {
+    "name": "«العصفور في القفص» لـمحمد تيمور، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1339MuhammadTaymur/1339MuhammadTaymur.CusfurFiQafas/1339MuhammadTaymur.CusfurFiQafas.Hindawi014948082-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1921م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في طبعة مؤسسة هنداوي بعد حذف صفحة العنوان والفهرس وأرقام الصفحات والحواشي. هذا الجزء من أوّل العمل، وتتبعه أجزاء. ولطّفنا 5 من المواضع (قُبلة أو عناق أو إشارة كنسية أو وصف غير لائق) بحذف اللفظ أو إبداله بما يؤدّي المعنى."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "novels",
+  "pageCount": 10,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين الواقعية الدافئة للقصور والأسواق والصحارى، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1921,
+    "authorDeathNote": "توفي بالقاهرة سنة 1921م",
+    "firstPublicationYear": 1918,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1921م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1339MuhammadTaymur/1339MuhammadTaymur.CusfurFiQafas/1339MuhammadTaymur.CusfurFiQafas.Hindawi014948082-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1921م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15T23:58:38Z) بعد عرض قائمة رفّ الروايات والمسرح (٥٧ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "qalb-al-asad-1",
+  "title": "قلب الأسد",
+  "subtitle": "الجزء الأول",
+  "author": "يعقوب صرّوف",
+  "authorDates": "1852–1927",
+  "language": "ar",
+  "era": "النهضة العربية",
+  "year": 1905,
+  "category": "رواية تاريخية",
+  "description": "فارس إفرنجي يضلّ في غور الأردن فيلقى أميراً عربياً، ويبدأ لقاء صلاح الدين وريتشارد قلب الأسد.",
+  "longDescription": [
+    "رواية يعقوب صرّوف عن الحملة الصليبية الثالثة، مقتبسة من «الطلسم» لوالتر سكوت.",
+    "يضمّ هذا الجزء: الفصول الأربعة الأولى."
+  ],
+  "cover": {
+    "src": "/books/qalb-al-asad-1/cover.svg",
+    "alt": "غلاف قلب الأسد",
+    "overlayTitle": true
+  },
+  "accentColor": "#555f2a",
+  "tags": [
+    "رواية تاريخية",
+    "يعقوب صرّوف",
+    "الحروب الصليبية",
+    "صلاح الدين"
+  ],
+  "moods": [
+    "loyalty",
+    "wonder"
+  ],
+  "source": {
+    "name": "«قلب الأسد» لـيعقوب صرّوف، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1345YacqubSarruf/1345YacqubSarruf.QalbAsad/1345YacqubSarruf.QalbAsad.Hindawi020579040-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1927م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. والرواية الإنجليزية التي أخذ عنها («الطلسم» لوالتر سكوت، 1825) ملك عام كذلك.",
+    "fidelityNote": "النص كما في طبعة مؤسسة هنداوي بعد حذف صفحة العنوان والفهرس وأرقام الصفحات والحواشي. هذا الجزء من أوّل العمل، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "novels",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين الواقعية الدافئة للقصور والأسواق والصحارى، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1927,
+    "authorDeathNote": "توفي بالقاهرة في 9 يوليو 1927م",
+    "firstPublicationYear": 1905,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1927م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام. والرواية الإنجليزية التي أخذ عنها («الطلسم» لوالتر سكوت، 1825) ملك عام كذلك.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1345YacqubSarruf/1345YacqubSarruf.QalbAsad/1345YacqubSarruf.QalbAsad.Hindawi020579040-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1927م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15T23:58:38Z) بعد عرض قائمة رفّ الروايات والمسرح (٥٧ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

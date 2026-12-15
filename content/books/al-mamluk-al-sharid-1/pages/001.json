@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-mamluk-al-sharid-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "محمد علي باشا الكبير:\n\nوالي مصر.\n\nإبراهيم باشا:\n\nابن محمد علي وخليفته.\n\nإسماعيل باشا:\n\nابن محمد علي.\n\nالملك النمر:\n\nملك شندي في السودان.\n\nالأمير بشير الشهابي:\n\nحاكم لبنان.\n\nأمين بك:\n\nمن أمراء المماليك.\n\nغريب:\n\nابن أمين بك.\n\nالأميران أمين وخليل:\n\nأبناء الأمير بشير.\n\nعبد الله باشا الجزار:\n\nوالي عكا.\n\nجميلة:\n\nزوجة أمين بك.\n\nسالم أغا:\n\nمن ضباط جيش إبراهيم.\n\nسعيد:\n\nخادم أمين بك.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "المملوك الشارد: أبطال الرواية.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-mamluk-al-sharid-1/images/001.svg",
+    "alt": "المملوك الشارد: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "Arabian desert with riders and dunes at sunset, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loss"
+  ]
+}

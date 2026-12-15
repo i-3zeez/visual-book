@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "amirat-al-andalus-1",
+  "number": 1,
+  "chapter": "تمهيد",
+  "text": "زمن الرواية:\n\nعصر ملوك الطوائف.\n\nمكان الرواية:\n\nإشبيلية، أغمات.\n\nأشخاص الرواية:\n\nالمعتمد بن عباد:\n\nملك إشبيلية.\n\nالرميكية:\n\nالملكة.\n\nالعبادية:\n\nأم المعتمد.\n\nبثينة:\n\nبنته.\n\nالقاضي ابن أدهم:\n\nقاضي القضاة.\n\nالأمير حريز:\n\nمن أبطال الأندلس.\n\nالأمير بولس:\n\nشقيق ملك الأسبان.\n\nأبو الحسن:\n\nتاجر بإشبيلية.\n\nحسون:\n\nابنه.\n\nابن حيون:\n\nمن الأدباء.\n\nأبو القاسم:\n\nمن الأدباء.\n\nمقلاص:\n\nمضحك الملك.\n\nلؤلؤ:\n\nمن حجاب الملك.\n\nجوهر:\n\nمن حجاب الملك.\n\nابن شاليب:\n\nرسول ملك الأسبان.\n\nالباز بن الأشهب:\n\nلص شهير.\n\nأمراء .\n\nجند .\n\nإلخ..",
+  "scene": {
+    "title": "تمهيد",
+    "description": "أميرة الأندلس: تمهيد.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/amirat-al-andalus-1/images/001.svg",
+    "alt": "أميرة الأندلس: تمهيد.",
+    "status": "placeholder",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

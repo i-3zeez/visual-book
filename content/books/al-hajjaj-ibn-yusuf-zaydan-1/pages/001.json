@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-hajjaj-ibn-yusuf-zaydan-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "عبد الله بن الزبير:\n\nابن الزبير بن العوام.\n\nعبد الملك بن مروان:\n\nأحد ملوك بني أمية.\n\nالحجاج بن يوسف الثقفي:\n\nعامل عبد الملك على العراق.\n\nسكينة بنت الحسين:\n\nبنت الحسين بن علي.\n\nليلى الأخيلية:\n\nالشاعرة المشهورة.\n\nعزة الميلاء:\n\nزعيمة الغناء بالمدينة.\n\nسمية بنت عرفجة الثقفي:\n\nمن فتيات المدينة.\n\nحسن خطيب سمية:\n\nمن أهل العراق.\n\nمحمد بن الحنفية:\n\nأخو الحسين بن علي.\n\nعبد الله بن صفوان:\n\nمن أتباع ابن الزبير.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "الحجّاج بن يوسف: أبطال الرواية.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-hajjaj-ibn-yusuf-zaydan-1/images/001.svg",
+    "alt": "الحجّاج بن يوسف: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "Arabian desert with riders and dunes at sunset, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

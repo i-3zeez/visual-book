@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أسماء الممثلين",
+    "kind": "field",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: أسماء الممثلين.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المقدمة",
+    "kind": "field",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: المقدمة.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الأول",
+    "kind": "field",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: الفصل الأول.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "field",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: الفصل الثاني.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

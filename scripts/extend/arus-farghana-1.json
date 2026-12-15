@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "palace",
+    "mood": "",
+    "description": "عروس فرغانة: أبطال الرواية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فذلكة تاريخية",
+    "kind": "palace",
+    "mood": "",
+    "description": "عروس فرغانة: فذلكة تاريخية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "جهان عروس فرغانة",
+    "kind": "palace",
+    "mood": "",
+    "description": "عروس فرغانة: جهان عروس فرغانة.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "كتاب ضرغام",
+    "kind": "palace",
+    "mood": "",
+    "description": "عروس فرغانة: كتاب ضرغام.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

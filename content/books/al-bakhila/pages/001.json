@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-bakhila",
+  "number": 1,
+  "chapter": "تمهيد",
+  "text": "زمن الرواية:\n\nسنة 1907\n\nمكان الرواية:\n\nالقاهرة\n\nأشخاص الرواية:\n\nالست نظيفة: (البخيلة).\n\nجمال:\n\nحفيدها.\n\nحسنى:\n\nخادمتها.\n\nعبد السلام:\n\nطبيب.\n\nرشاد:\n\nسمسار.\n\nعزيز:\n\nمن أبناء الذوات.",
+  "scene": {
+    "title": "تمهيد",
+    "description": "البخيلة: تمهيد.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-bakhila/images/001.svg",
+    "alt": "البخيلة: تمهيد.",
+    "status": "placeholder",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

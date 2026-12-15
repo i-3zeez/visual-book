@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "armanusa-al-misriyya-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "هرقل:\n\nإمبراطور الرومانيين.\n\nعمرو بن العاص:\n\nفاتح مصر.\n\nالمقوقس:\n\nوالي مصر عندما فتحها العرب.\n\nأرمانوسة:\n\nابنة المقوقس.\n\nقسطنطين:\n\nابن هرقل وخاطب أرمانوسة.\n\nبربارة المصرية:\n\nمربية أرمانوسة.\n\nأركاديوس:\n\nابن الأعيرج القائد الروماني.\n\nأرسطوليس:\n\nابن المقوقس.\n\nزياد العربي:\n\nصاحب يحيى النحوي.\n\nوردان:\n\nمولى عمرو بن العاص.\n\nعبادة بن الصامت:\n\nأحد قواد العرب.\n\nالمندقور الأعيرج:\n\nقائد جند الروم.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "أرمانوسة المصرية: أبطال الرواية.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/armanusa-al-misriyya-1/images/001.svg",
+    "alt": "أرمانوسة المصرية: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

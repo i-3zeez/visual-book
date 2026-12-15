@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "charles-wa-abd-al-rahman-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "عبد الرحمن:\n\nقائد الجيوش الإسلامية.\n\nهانئ:\n\nقائد الفرسان.\n\nشارل (قارله):\n\nقائد جيوش الإفرنج وحاكم أوستراسيا.\n\nبسطام:\n\nقائد البربر.\n\nمريم:\n\nحبيبة هانئ وابنة عبد العزيز بن موسى.\n\nسالمة (أجيلا):\n\nوالدة مريم زوجة رودريك ملك الإسبان.\n\nلمباجة:\n\nبنت الدوق أود وزوجة القائد البربري.\n\nأود:\n\nحاكم أكتانيا ووالد لمباجة.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "شارل وعبد الرحمن: أبطال الرواية.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/charles-wa-abd-al-rahman-1/images/001.svg",
+    "alt": "شارل وعبد الرحمن: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

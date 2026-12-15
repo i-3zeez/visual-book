@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "river",
+    "mood": "",
+    "description": "أحمد بن طولون: أبطال الرواية.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "دميانة",
+    "kind": "river",
+    "mood": "",
+    "description": "أحمد بن طولون: دميانة.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سعيد",
+    "kind": "river",
+    "mood": "",
+    "description": "أحمد بن طولون: سعيد.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

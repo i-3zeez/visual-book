@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "palace",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: أبطال الرواية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فذلكة تاريخية",
+    "kind": "palace",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: فذلكة تاريخية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الخليفة العاضد وصلاح الدين",
+    "kind": "palace",
+    "mood": "",
+    "description": "صلاح الدين الأيوبي: الخليفة العاضد وصلاح الدين.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

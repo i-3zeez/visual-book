@@ -12,7 +12,7 @@ export const SEARCH_SCOPES = [
   { id: "all", name: "الكل" },
   { id: "books", name: "الكتب" },
   { id: "poetry", name: "الشعر" },
-  { id: "reflections", name: "الخواطر" },
+  { id: "essays", name: "الخواطر والمقالات" },
   { id: "art", name: "اللوحات الفنية" },
   { id: "people", name: "الأعلام" },
   { id: "music", name: "الموسيقى" },
@@ -312,7 +312,8 @@ export function scopeForPath(pathname: string): SearchScope {
   const seg = pathname.split("/").filter(Boolean);
   switch (seg[0]) {
     case "shelves":
-      return (["books", "poetry", "reflections", "art"] as const).find((s) => s === seg[1]) ?? "all";
+      if (seg[1] === "books" && seg[2] === "essays") return "essays";
+      return (["books", "poetry", "art"] as const).find((s) => s === seg[1]) ?? "all";
     case "art": return "art";
     case "people": case "museum": case "network": case "atlas": case "on-this-day": return "people";
     case "music": return "music";

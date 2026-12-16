@@ -49,7 +49,8 @@ export async function buildSearchIndex(): Promise<SearchEntry[]> {
 
   // الكتب وأبوابها
   for (const b of await getAllBooks()) {
-    const shelf = b.shelf as Scope;
+    // كتب الخواطر والمقالات لها رقاقتها في البحث وإن كانت تحت الكتب
+    const shelf = (b.section === "essays" ? "essays" : b.shelf) as Scope;
     out.push({
       t: b.title, d: b.author, h: `/books/${b.slug}`, k: "book", s: [shelf],
       x: [b.subtitle, b.category, ...(b.tags ?? [])].filter(Boolean).join(" "), w: 5,

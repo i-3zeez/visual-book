@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Fragment } from "react";
 import { getAllBooks } from "@/lib/books";
 import { LiveFilter } from "@/components/LiveFilter";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -28,11 +29,17 @@ import { BookFairBanner } from "@/components/BookFairBanner";
 
 /** عدد المواد في كل شريط من أشرطة الرئيسية (طلب أبو سعود: ٨ موحّدة) */
 const HOME_ITEMS = 8;
+const ESSAYS_DESC = "بوحُ القلوب وتأمّلاتُ النفوس، ورسائلُ ومقالاتٌ من أعلام النثر العربي الحديث.";
 
 export default async function LibraryPage() {
   const books = await getAllBooks();
   const artworks = await getAllArtworks();
   const hasWorks = (id: string) => books.some((b) => b.shelf === id) || (id === "art" && artworks.length > 0);
+  // «أقلام الأعضاء» لا صفّ لها في الرئيسية حتى يكثر المنشور (طلب المالك 16 ديسمبر)
+  const homeShelves = SHELVES.filter((s) => s.id !== "members");
+  // كتب الخواطر والمقالات (قسم تحت الكتب) لها صفّها «مختارات الخواطر والمقالات» بعد الشعر، فلا تتكرّر في صفّ الكتب
+  const rowBooks = (id: string) => books.filter((b) => b.shelf === id && !(id === "books" && b.section === "essays"));
+  const essays = books.filter((b) => b.section === "essays");
   // كتاب هذا الأسبوع والأسابيع الثمانية التالية (يختار المتصفح منها بلا إعادة بناء)
   const bySlug = new Map(books.map((b) => [b.slug, b]));
   const thisWeek = weekIndex();
@@ -80,8 +87,9 @@ export default async function LibraryPage() {
           </section>
         )}
 
-        {SHELVES.filter((s) => hasWorks(s.id)).map((s) => (
-          <div key={s.id} id={s.id} className="shelf-block">
+        {homeShelves.filter((s) => hasWorks(s.id)).map((s) => (
+          <Fragment key={s.id}>
+          <div id={s.id} className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title"><Link href={`/shelves/${s.id}`}>{s.name}</Link></h2>
               {/* رفّ الكتب في الرئيسية: أزرار أقسامه فقط بلا وصف (طلب المالك 12 ديسمبر) */}
@@ -100,22 +108,37 @@ export default async function LibraryPage() {
               </Rail>
             ) : (
               <Rail label={s.name}>
-                <ShelfGrid books={books.filter((b) => b.shelf === s.id)} label={s.name} limit={HOME_ITEMS}
-                  more={<RailMore href={`/shelves/${s.id}`} label={`عرض الكل (${arabicNumber(groupParts(books.filter((b) => b.shelf === s.id)).length)})`} />} />
+                <ShelfGrid books={rowBooks(s.id)} label={s.name} limit={HOME_ITEMS}
+                  more={<RailMore href={`/shelves/${s.id}`} label={`عرض الكل (${arabicNumber(groupParts(rowBooks(s.id)).length)})`} />} />
               </Rail>
             )}
           </div>
+          {/* «مختارات الخواطر والمقالات» مكان «رفّ الخواطر» السابق، بعد الشعر (طلب المالك 16 ديسمبر) */}
+          {s.id === "poetry" && essays.length > 0 && (
+            <div id="essays" className="shelf-block">
+              <div className="shelf-head">
+                <h2 className="shelf-title"><Link href={subHref("books", "essays")}>مختارات الخواطر والمقالات</Link></h2>
+                <p>{ESSAYS_DESC}</p>
+                <ShelfSortBar className="sort-bar-inline" shelf="books" />
+              </div>
+              <Rail label="مختارات الخواطر والمقالات">
+                <ShelfGrid books={essays} label="مختارات الخواطر والمقالات" limit={HOME_ITEMS}
+                  more={<RailMore href={subHref("books", "essays")} label={`عرض الكل (${arabicNumber(groupParts(essays).length)})`} />} />
+              </Rail>
+            </div>
+          )}
+          </Fragment>
         ))}
 
         {/* الرفوف التي لم تُملأ بعد تُجمع في صفّ واحد بدل أن يأخذ كلّ منها مساحة كاملة */}
-        {SHELVES.some((s) => !hasWorks(s.id)) && (
+        {homeShelves.some((s) => !hasWorks(s.id)) && (
           <div className="shelf-block">
             <div className="shelf-head">
               <h2 className="shelf-title">رفوف قيد الإعداد</h2>
               <p>أقسام تُجهَّز أعمالها الآن، وتُفتح تباعاً.</p>
             </div>
             <div className="upcoming">
-              {SHELVES.filter((s) => !hasWorks(s.id)).map((s) => (
+              {homeShelves.filter((s) => !hasWorks(s.id)).map((s) => (
                 <Link key={s.id} id={s.id} href={`/shelves/${s.id}`} className="upcoming-card">
                   <span className="upcoming-name">{s.name}</span>
                   <span className="upcoming-desc">{s.description}</span>

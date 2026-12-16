@@ -99,6 +99,11 @@ export function AccountButton() {
           <span className="nav-menu-name">الهوية الثقافية</span>
           <span className="nav-menu-desc">كتبي، اقتباساتي، أعلامي، مواضيعي، مشاركاتي</span>
         </Link>
+        {/* «اكتب» (طلب المالك 16 ديسمبر): خاطرة أو مقال أو قصيدة تُنشر في «أقلام الأعضاء» بعد المراجعة */}
+        <Link role="menuitem" href="/write" aria-current={pathname === "/write" ? "page" : undefined}>
+          <span className="nav-menu-name">اكتب</span>
+          <span className="nav-menu-desc">خاطرة أو مقال أو قصيدة في «أقلام الأعضاء»</span>
+        </Link>
         <button role="menuitem" type="button" className="acc-menu-out" onClick={signOut}>تسجيل الخروج</button>
       </div>
     </div>

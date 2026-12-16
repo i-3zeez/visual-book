@@ -10,6 +10,7 @@
  *  - "poets": بطاقات شعراء العربية المحدثين من content/people (أعمالهم محفوظة الحقوق غالباً: سيرة ودواوين ومقتطفات)
  */
 
+/** «visitors»: مشاركات الأعضاء المعتمدة (خواطر، مقالات، قصائد، رسومات) */
 export type SubShelfSource = "books" | "artworks" | "visitors" | "poets";
 
 export interface SubShelf {
@@ -17,7 +18,7 @@ export interface SubShelf {
   name: string;
   description: string;
   source: SubShelfSource;
-  visitorKind?: "reflection" | "art" | "poem";
+  visitorKind?: "reflection" | "article" | "art" | "poem";
 }
 
 export interface ShelfDef {
@@ -40,25 +41,29 @@ export const SHELVES = [
       { id: "philosophy", name: "كتب الفَلسفة والفِكِر", source: "books", description: "تأمُّلاتٌ في الوجود، وتساؤلاتٌ في المَعرفة، ورؤًى في ماهيَّة الإنسان." },
       { id: "novels", name: "كتب الروايات والمَسرَح", source: "books", description: "عوالمُ من الخيال، وحكاياتٌ تُجسِّدُ التجربةَ الإنسانيَّةَ في شتّى صورها." },
       { id: "adab", name: "كتب الأدب والحِكمَة", source: "books", description: "نفائسُ البيان، وروائعُ النَّثر، وخُلاصاتٌ من حِكمةِ العصور." },
+      // كانت «رفّ الخواطر» مستقلّاً، ونُقلت تحت الكتب قسماً سادساً (طلب المالك 16 ديسمبر)
+      { id: "essays", name: "كتب الخواطر والمقالات", source: "books", description: "تأمّلاتٌ ورسائلُ ومقالاتٌ من أعلام النثر العربي الحديث، كجبران والمنفلوطي والمازني." },
     ],
   },
   {
     id: "poetry", name: "رفّ الشعر", short: "الشعر",
-    description: "روائعُ القصائدِ من مُختلفِ العصور، ومساحة لقَريحة أعضاء مَرقوم.",
+    description: "روائعُ القصائدِ من مُختلفِ العصور، قديمِها وحديثِها، عربيِّها وعالميِّها.",
     subs: [
       { id: "classics", name: "الشعر العربي", source: "books", description: "المعلّقات وعيون الشعر العربي القديم، بنصّها الكامل مضبوطاً بالشكل." },
       { id: "modern", name: "شعر الحَداثة", source: "poets", description: "بطاقات شعراء العصر الحديث: سيرهم وعناوين دواوينهم ومقتطفات قصيرة من أشعارهم، فقصائدهم ما زالت محفوظة الحقوق." },
       // الشعر العالمي (طلب المالك 12 ديسمبر): ملاحم الإغريق وأشعار الغرب التي أسّست مدارس أو ألهمت الفلاسفة، بترجمة مَرقوم. section: "world" في book.json
       { id: "world", name: "الشعر العالمي", source: "books", description: "ملاحم الإغريق وروائع الشعر الغربي التي أسّست مدارس وألهمت الفلاسفة والمفكّرين، بترجمة عربية خاصة بمَرقوم." },
-      { id: "creators", name: "من أشعار أعضاء مَرقوم", source: "visitors", visitorKind: "poem", description: "قصائد كتبها أعضاء مَرقوم: فصيحاً وتفعيلةً ونبطياً، تُنشر بعد مراجعتها." },
     ],
   },
   {
-    id: "reflections", name: "رفّ الخواطر", short: "الخواطر",
-    description: "بوحُ القلوبِ وتأمُّلاتُ النُّفوس، ومساحةٌ لأقلام أعضاء مَرقوم.",
+    // «أقلام الأعضاء» (طلب المالك 16 ديسمبر): مكان «الخواطر» في قائمة المكتبة، تُجمع فيه كتابات الأعضاء
+    // (خواطرهم ومقالاتهم وقصائدهم) وتُنشر بعد مراجعة المالك في /admin. كتب الخواطر انتقلت إلى /shelves/books/essays
+    id: "members", name: "أقلام الأعضاء", short: "أقلام الأعضاء",
+    description: "مساحةٌ يكتب فيها أعضاء مَرقوم خواطرهم ومقالاتهم وقصائدهم، وتُنشر بعد مراجعتها.",
     subs: [
-      { id: "classics", name: "خواطر الأدباء", source: "books", description: "تأمّلات ورسائل أدبية من أعلام النثر العربي الحديث، كجبران والمنفلوطي." },
-      { id: "creators", name: "من أقلام أعضاء مَرقوم", source: "visitors", visitorKind: "reflection", description: "خواطر كتبها أعضاء مَرقوم بأقلامهم، تُنشر بعد مراجعتها." },
+      { id: "reflections", name: "خواطر الأعضاء", source: "visitors", visitorKind: "reflection", description: "بوحُ القلوب وتأمّلاتُ النفوس، بأقلام أعضاء مَرقوم." },
+      { id: "articles", name: "مقالات الأعضاء", source: "visitors", visitorKind: "article", description: "آراءٌ وأفكارٌ في الأدب والفكر والحياة، كتبها أعضاء مَرقوم." },
+      { id: "poems", name: "قصائد الأعضاء", source: "visitors", visitorKind: "poem", description: "قصائد نظمها أعضاء مَرقوم: فصيحاً وتفعيلةً ونبطياً." },
     ],
   },
   {
@@ -95,11 +100,11 @@ export function getSubShelf(shelfId: string, subId: string) {
 
 export const subHref = (shelfId: string, subId: string) => `/shelves/${shelfId}/${subId}`;
 
-/** قائمة «المكتبة» العلوية: الكتب (وأقسامها داخلها) ثم الشعر ثم الخواطر (طلب المالك 13 ديسمبر) */
-export const LIBRARY_SHELVES = ["books", "poetry", "reflections"] as const;
+/** قائمة «المكتبة» العلوية: الكتب (وأقسامها داخلها) ثم الشعر ثم أقلام الأعضاء (طلب المالك 13 و16 ديسمبر) */
+export const LIBRARY_SHELVES = ["books", "poetry", "members"] as const;
 
 /** الرفّ الفرعي الذي تُنشر فيه مشاركات الزوّار من نوع معيّن */
-export function visitorShelf(kind: "reflection" | "art" | "poem") {
+export function visitorShelf(kind: "reflection" | "article" | "art" | "poem") {
   for (const shelf of SHELVES as readonly ShelfDef[]) {
     const sub = shelf.subs?.find((s) => s.visitorKind === kind);
     if (sub) return { href: subHref(shelf.id, sub.id), name: sub.name };
@@ -108,4 +113,4 @@ export function visitorShelf(kind: "reflection" | "art" | "poem") {
 }
 
 /** رفوف لا تلاحق فيها أزرار الأقسام الفرعية القارئ عند النزول (طلب المالك 12 ديسمبر)؛ «ترتيب حسب» تبقى لاصقة */
-export const STATIC_TABS: ReadonlySet<string> = new Set(["books", "poetry", "reflections"]);
+export const STATIC_TABS: ReadonlySet<string> = new Set(["books", "poetry", "members"]);

@@ -130,6 +130,11 @@ const nextConfig: NextConfig = {
             // «مخارج الحروف» انتقلت إلى فرع «علم الأصوات» الجديد (13 ديسمبر 2026)
             { source: "/sciences/linguistics/makharij", destination: "/sciences/phonetics/makharij", permanent: true },
             { source: "/sciences/psychology/ibn-khaldun-asabiyya", destination: "/sciences/sociology/asabiyya", permanent: true },
+            // «رفّ الخواطر» صار قسماً تحت الكتب، ومشاركات الأعضاء انتقلت إلى «أقلام الأعضاء» (16 ديسمبر 2026)
+            { source: "/shelves/reflections", destination: "/shelves/books/essays", permanent: true },
+            { source: "/shelves/reflections/classics", destination: "/shelves/books/essays", permanent: true },
+            { source: "/shelves/reflections/creators", destination: "/shelves/members/reflections", permanent: true },
+            { source: "/shelves/poetry/creators", destination: "/shelves/members/poems", permanent: true },
           ];
         },
         async rewrites() {

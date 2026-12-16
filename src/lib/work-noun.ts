@@ -20,6 +20,5 @@ const RULES: [RegExp, WorkNoun][] = [
 export function workNoun(category?: string, shelf?: string): WorkNoun {
   for (const [re, n] of RULES) if (category && re.test(category)) return n;
   if (shelf === "poetry") return { noun: "الديوان", demo: "هذا" };
-  if (shelf === "reflections") return { noun: "الخواطر", demo: "هذه" };
-  return { noun: "الكتاب", demo: "هذا" };
+    return { noun: "الكتاب", demo: "هذا" };
 }

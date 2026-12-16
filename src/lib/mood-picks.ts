@@ -16,7 +16,7 @@ import { workTitle } from "@/lib/work-title";
  * الكتب غير المعتمدة الحقوق لا تمرّ أصلاً (getBook يعيد null لها)، ولا المخفيّة.
  */
 
-const SLOT_OF_SHELF: Record<string, MoodSlot> = { books: "book", poetry: "poem", reflections: "reflection" };
+const SLOT_OF_SHELF: Record<string, MoodSlot> = { books: "book", poetry: "poem" };
 
 /** مقتطف نثري قصير يُقطع عند حدّ كلمة */
 export function proseExcerpt(text: string, max = 230) {
@@ -69,7 +69,8 @@ export const getMoodPools = cache(async (): Promise<MoodPools> => {
     (b): b is Book => !!b && b.status !== "hidden",
   );
   for (const book of books) {
-    const slot = SLOT_OF_SHELF[book.shelf ?? DEFAULT_SHELF];
+    // كتب الخواطر والمقالات (قسم تحت الكتب منذ 16 ديسمبر) تبقى في خانة «خاطرة»
+    const slot = book.section === "essays" ? "reflection" : SLOT_OF_SHELF[book.shelf ?? DEFAULT_SHELF];
     if (!slot) continue;
     const tagged = new Set<MoodId>();
     for (const id of book.pages) {

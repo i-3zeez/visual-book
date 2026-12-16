@@ -32,11 +32,11 @@ for (const slug of await listBooks()) {
   catch (e) { errors.push(where(`book.json غير صالح (${e.message})`)); continue; }
   if (book.slug !== slug) errors.push(where(`slug في book.json (${book.slug}) لا يطابق اسم المجلد`));
   for (const f of ["title", "author", "description", "cover"]) if (!book[f]) errors.push(where(`الحقل ${f} مفقود`));
-  const SHELF_IDS = ["books", "poetry", "reflections", "art"]; // يطابق src/lib/shelves.ts
+  const SHELF_IDS = ["books", "poetry", "art"]; // يطابق src/lib/shelves.ts
   if (book.shelf && !SHELF_IDS.includes(book.shelf)) errors.push(where(`الرفّ غير معروف: ${book.shelf}`));
   {
     // أقسام رفّ الكتب (src/lib/shelves.ts): كل كتاب في رفّ الكتب له قسم معروف
-    const BOOK_SECTIONS = ["biography", "history", "philosophy", "novels", "adab"];
+    const BOOK_SECTIONS = ["biography", "history", "philosophy", "novels", "adab", "essays"];
     if ((book.shelf ?? "books") === "books" && !BOOK_SECTIONS.includes(book.section)) errors.push(where(`قسم رفّ الكتب مفقود أو غير معروف (section): ${book.section ?? "—"}`));
     // رفّ الشعر: بلا section = «الشعر العربي»، و"world" = «الشعر العالمي»
     if (book.shelf === "poetry" && book.section !== undefined && !["classics", "world"].includes(book.section)) errors.push(where(`قسم رفّ الشعر غير معروف (section): ${book.section}`));

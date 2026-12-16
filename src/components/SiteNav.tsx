@@ -354,6 +354,9 @@ export function SiteNav() {
                 <Link className="nav-sheet-item nav-sheet-account" href="/account/culture" onClick={closeAll}>
                   <span><UserIcon className="nav-sheet-icon" /> الهوية الثقافية</span>
                 </Link>
+                <Link className="nav-sheet-item nav-sheet-account" href="/write" onClick={closeAll}>
+                  <span><UserIcon className="nav-sheet-icon" /> اكتب</span>
+                </Link>
               </>
             ) : (
               <Link className="nav-sheet-item nav-sheet-account" href="/account" onClick={closeAll}>

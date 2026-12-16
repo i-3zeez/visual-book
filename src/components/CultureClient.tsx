@@ -29,7 +29,8 @@ const STATUS_LABEL: Record<MyEntry["status"], string> = { pending: "قيد ال�
 
 /** «كتبي» تفصل الكتب عن القصائد والخواطر (طلب أبو سعود 15 ديسمبر)، حسب رفّ المادّة */
 type ReadKind = "books" | "poetry" | "reflections";
-const readKindOf = (b: AccountBook): ReadKind => (b.shelf === "poetry" || b.shelf === "reflections" ? b.shelf : "books");
+// كتب الخواطر والمقالات صارت قسماً تحت الكتب (16 ديسمبر) وتبقى لها خانتها هنا
+const readKindOf = (b: AccountBook): ReadKind => (b.shelf === "poetry" ? "poetry" : b.section === "essays" ? "reflections" : "books");
 const READ_KINDS: {
   id: ReadKind; label: string; now: string; finished: string; want: string; favs: string;
   emptyNow: string; emptyFinished: string; emptyWant: string;
@@ -47,7 +48,7 @@ const READ_KINDS: {
     emptyWant: "اضغط «أرغب في قراءته» في صفحة أيّ قصيدة لتجدها هنا.",
   },
   {
-    id: "reflections", label: "الخواطر", now: "خواطر أقرؤها حاليًّا", finished: "خواطر أتمَمتُ قراءتها", want: "خواطر أَرغَب في قراءتها", favs: "خواطري المفضّلة",
+    id: "reflections", label: "الخواطر والمقالات", now: "خواطر أقرؤها حاليًّا", finished: "خواطر أتمَمتُ قراءتها", want: "خواطر أَرغَب في قراءتها", favs: "خواطري المفضّلة",
     emptyNow: "افتح أيّ خاطرة وضع الفاصل حيث وقفت، فتظهر هنا.",
     emptyFinished: "حين تُتمّ خاطرة اضغط «أتممت قراءته» في صفحتها، أو تُضاف وحدها حين تضع الفاصل على آخر صفحة.",
     emptyWant: "اضغط «أرغب في قراءته» في صفحة أيّ خاطرة لتجدها هنا.",
@@ -178,6 +179,7 @@ function Culture({ books, ctx }: { books: AccountBook[]; ctx: MemberCtx }) {
   const GROUPS: { kind: SubmissionKind; title: string }[] = [
     { kind: "poem", title: "الشعر" },
     { kind: "reflection", title: "الخواطر" },
+    { kind: "article", title: "المقالات" },
     { kind: "art", title: "اللوحات الفنية" },
   ];
 

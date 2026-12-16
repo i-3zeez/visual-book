@@ -7,6 +7,7 @@ import { ShelfGrid } from "@/components/Shelf";
 import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
 import { ShelfSortBar } from "@/components/ShelfSort";
+import { WriteInvite } from "@/components/WriteInvite";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -33,6 +34,7 @@ export default async function ShelfPage({ params }: Props) {
           <p>{shelf.description}</p>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        {shelf.id === "members" && <WriteInvite />}
         <LiveFilter placeholder={`ابحث في ${shelf.name}…`} label={`بحث في ${shelf.name}`} />
         <ShelfBrowser current={shelf.id}>
         {!shelf.subs && <ShelfSortBar shelf={shelf.id} />}

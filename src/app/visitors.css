@@ -245,3 +245,12 @@
 .rv-item p { margin: 0; color: var(--ink-soft); line-height: 2; white-space: pre-line; }
 .adm-facts .rv-stars { font-size: 1.15rem; }
 .vs-consent a { color: var(--gold, var(--accent)); text-underline-offset: 4px; }
+
+/* ——— «اكتب»: ثلاثة أزرار (خاطرة، مقال، قصيدة) داخل لوح الدعوة ——— */
+.vs-write-ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.vs-write-ctas .vs-cta.btn-primary { min-width: 9rem; justify-content: center; }
+.vs-page > .vs-center { text-align: center; margin: 0 0 3rem; }
+@media (max-width: 640px) {
+  .vs-write-ctas { width: 100%; }
+  .vs-write-ctas .vs-cta.btn-primary { flex: 1 1 100%; }
+}

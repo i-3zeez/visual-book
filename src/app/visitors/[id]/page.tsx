@@ -53,7 +53,7 @@ export default async function VisitorPage({ params }: Props) {
   // اسم صاحب المشاركة بلون شارته إن كان عضواً
   const badge = s.userId ? (await memberBadges([s.userId])).get(s.userId) : undefined;
   const name = badge ? <span className={nameColor(badge.id, badge.plain)}>{s.name}</span> : s.name;
-  const share = { art: { href: "/share/drawing", label: "انشر رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" } }[s.kind];
+  const share = { art: { href: "/share/drawing", label: "انشر رسمتك" }, poem: { href: "/share/poem", label: "شارك قصيدتك" }, reflection: { href: "/share/reflection", label: "اكتب خاطرتك" }, article: { href: "/share/article", label: "اكتب مقالك" } }[s.kind];
 
   return (
     <>
@@ -100,8 +100,8 @@ export default async function VisitorPage({ params }: Props) {
         ) : (
           <article className="vs-reading">
             <header>
-              <div className="vs-eyebrow">خاطرة</div>
-              <h1>{s.title || "خاطرة"}</h1>
+              <div className="vs-eyebrow">{KIND_LABEL[s.kind]}</div>
+              <h1>{s.title || KIND_LABEL[s.kind]}</h1>
               <div className="vs-by">{name} · {formatDate(s.reviewedAt ?? s.createdAt)}</div>
             </header>
             <div className="vs-prose">{s.text}</div>

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "kalevala-1",
+  "title": "الكاليفالا",
+  "subtitle": "الجزء الأول · النشيد الأوّل",
+  "author": "إلياس لونروت (جامع الأغاني الشعبيّة)",
+  "authorDates": "1802–1884",
+  "year": 1849,
+  "category": "شعر ملحمي",
+  "section": "world",
+  "language": "ar",
+  "era": "فنلندا، أغانٍ شعبيّة قديمة",
+  "description": "المنشد يدعو رفيقه إلى الغناء، ثمّ تبدأ أسطورة الخلق الفنلنديّة: عذراء الهواء على البحر، والبطّة التي تبيض على ركبتها، وولادة فايناموينن الحكيم. بترجمة عربية خاصة بمَرقوم عن الأصل الفنلنديّ.",
+  "longDescription": [
+    "ملحمة فنلندا الوطنيّة، جمعها لونروت من أغاني الفلّاحين في كاريليا ورتّبها خمسين نشيداً.",
+    "الجزء الأول: النشيد الأوّل."
+  ],
+  "cover": {
+    "src": "/books/kalevala-1/cover.svg",
+    "alt": "غلاف الكاليفالا",
+    "overlayTitle": true
+  },
+  "accentColor": "#1f3340",
+  "tags": [
+    "شعر",
+    "ملحمة",
+    "أدب فنلندي",
+    "أساطير",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "contemplation",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "Kalevala — Elias Lönnrot (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Kalevala_7000",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1884، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة النشيد الأوّل بمقدّمة المنشد، ونُبّه في مطلع الأسطورة إلى أنّها «أسطورة». حُذف دعاء أوكّو، وما فيه من حمل عذراء الهواء من الريح. التالي: النشيد الثاني (فايناموينن يزرع الأرض).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفنلنديّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات شماليّة: غابات صنوبر، وبحيرات، وسواحل صخريّة وضباب، بلا أشخاص.",
+    "promptPrefix": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1884,
+    "authorDeathNote": "توفي سنة 1884م",
+    "firstPublicationYear": 1835,
+    "firstPublicationNote": "الطبعة الأولى 1835، والطبعة الموسّعة 1849",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Kalevala — Elias Lönnrot (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1884، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Kalevala_7000",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

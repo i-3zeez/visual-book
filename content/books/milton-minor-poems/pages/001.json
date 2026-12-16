@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "milton-minor-poems",
+  "number": 1,
+  "chapter": "في عماه",
+  "text": "حين أتأمّل كيف أُنفق نوري\nقبل أن ينتصف عمري، في هذا العالم المظلم الواسع،\nوتلك الموهبة الواحدة، التي في إخفائها الموت،\nمُودَعة عندي بلا نفع، وإن كانت نفسي أشدّ رغبة\nفي أن أخدم بها خالقي، وأن أقدّم\nحسابي الصادق، لئلّا يعود فيعاتبني؛\nأسأل في حمق: «أيطلب الله عمل النهار، وقد حُرم المرء النور؟»\n\nلكنّ الصبر، ليمنع\nتلك الشكوى، يجيب سريعاً: «الله لا يحتاج\nإلى عمل الإنسان ولا إلى هباته؛ فأحسن خادميه\nمن يحمل نيره الهيّن أحسن حمل. ملكه ملك عظيم؛\nألوف تسرع بأمره،\nوتجوب البرّ والبحر بلا راحة:\nوهم أيضاً يخدمون، الذين يقفون وينتظرون فقط».",
+  "scene": {
+    "title": "في عماه",
+    "description": "في عماه: في عماه.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/milton-minor-poems/images/001.svg",
+    "alt": "في عماه: في عماه.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "patience"
+  ]
+}

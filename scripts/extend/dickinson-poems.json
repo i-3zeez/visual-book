@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الأمل",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: الأمل.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "لأنّي لم أستطع أن أتوقّف للموت",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: لأنّي لم أستطع أن أتوقّف للموت.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أنا لا أحد",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: أنا لا أحد.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "إن استطعتُ",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: إن استطعتُ.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "النجاح",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: النجاح.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "لا سفينة ككتاب",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: لا سفينة ككتاب.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "الكلمة",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: الكلمة.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "الضجّة في البيت",
+    "kind": "room",
+    "mood": "",
+    "description": "أشعار إميلي ديكنسون: الضجّة في البيت.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

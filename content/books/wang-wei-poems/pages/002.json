@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 2,
+  "chapter": "كوخ بين الخيزران",
+  "text": "أجلس وحدي بين الخيزران الساكن،\nأعزف على العود، ثمّ أطيل الصفير.\nالغابة العميقة لا يعرفها الناس،\nوالقمر المضيء يأتي فيسطع عليّ.",
+  "scene": {
+    "title": "كوخ بين الخيزران",
+    "description": "أشعار وانغ وي: كوخ بين الخيزران.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/002.svg",
+    "alt": "أشعار وانغ وي: كوخ بين الخيزران.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

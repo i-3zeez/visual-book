@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 9,
+  "chapter": "أغنية مدينة وي",
+  "text": "مطر الصباح في مدينة وي يبلّل الغبار الخفيف،\nوالنُّزُل أخضر، وأخضر صفصاف الربيع.\nأرجوك أن تشرب كأساً أخرى،\nفغرب ممرّ يانغ لن يكون لك صديق قديم.",
+  "scene": {
+    "title": "أغنية مدينة وي",
+    "description": "أشعار وانغ وي: أغنية مدينة وي.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/009.svg",
+    "alt": "أشعار وانغ وي: أغنية مدينة وي.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

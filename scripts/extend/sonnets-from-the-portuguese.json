@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "السوناتة الأولى",
+    "kind": "room",
+    "mood": "",
+    "description": "سوناتات من البرتغاليّة: السوناتة الأولى.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "السوناتة السادسة",
+    "kind": "room",
+    "mood": "",
+    "description": "سوناتات من البرتغاليّة: السوناتة السادسة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "السوناتة الرابعة عشرة",
+    "kind": "room",
+    "mood": "",
+    "description": "سوناتات من البرتغاليّة: السوناتة الرابعة عشرة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "السوناتة الثالثة والأربعون",
+    "kind": "room",
+    "mood": "",
+    "description": "سوناتات من البرتغاليّة: السوناتة الثالثة والأربعون.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

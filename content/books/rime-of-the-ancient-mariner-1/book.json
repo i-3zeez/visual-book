@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "rime-of-the-ancient-mariner-1",
+  "title": "قصيدة البحّار القديم",
+  "subtitle": "الجزء الأول · القطرس",
+  "author": "صمويل تايلور كولريدج",
+  "authorDates": "1772–1834",
+  "year": 1798,
+  "category": "شعر قصصي",
+  "section": "world",
+  "language": "ar",
+  "era": "إنجلترا، 1798",
+  "description": "بحّار عجوز يستوقف ضيف عرس ويحكي: سفينة دفعتها العاصفة إلى بحار الجليد، وطائر قطرس جاء معه الفرج، وسهم أطلقه البحّار فقتله. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "أطول قصائد كولريدج وأغربها، نشرها مع وردزورث في «الأغاني الغنائيّة» سنة 1798.",
+    "الجزء الأول: القسمان الأوّل والثاني."
+  ],
+  "cover": {
+    "src": "/books/rime-of-the-ancient-mariner-1/cover.svg",
+    "alt": "غلاف قصيدة البحّار القديم",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e2c38",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "البحر",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "anxiety",
+    "wonder",
+    "loss"
+  ],
+  "source": {
+    "name": "The Rime of the Ancient Mariner — Coleridge (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-Rime-of-the-Ancient-Mariner_151",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1834، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "القسمان الأوّل والثاني كاملان. صار «يا للمسيح!» «يا للهول!»، و«بدل الصليب عُلّق القطرس» «بدل القلادة»، وحُذف تشبيه الشمس «برأس الله». التالي: القسم الثالث (السفينة الشبح).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 2,
+  "pages": [
+    "001",
+    "002"
+  ],
+  "artDirection": {
+    "style": "لوحات بحريّة: سفن شراعيّة، وأمواج، وسواحل صخريّة تحت سماء متقلّبة، بلا أشخاص.",
+    "promptPrefix": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1834,
+    "authorDeathNote": "توفي سنة 1834م",
+    "firstPublicationYear": 1798,
+    "firstPublicationNote": "نحو 1798",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Rime of the Ancient Mariner — Coleridge (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1834، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/The-Rime-of-the-Ancient-Mariner_151",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

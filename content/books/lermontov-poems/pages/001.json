@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "lermontov-poems",
+  "number": 1,
+  "chapter": "الشراع",
+  "text": "يبيضّ شراع وحيد\nفي ضباب البحر الأزرق!\nماذا يطلب في البلد البعيد؟\nوماذا ترك في وطنه؟\n\nالأمواج تلعب، والريح تصفر،\nوالصاري ينحني ويصرّ.\nوا أسفاه! إنّه لا يطلب السعادة،\nولا يفرّ من السعادة!\n\nتحته تيّار أصفى من الزرقة،\nوفوقه شعاع شمس ذهبيّ،\nوهو، المتمرّد، يطلب العاصفة،\nكأنّ في العواصف سكينة!",
+  "scene": {
+    "title": "الشراع",
+    "description": "أشعار ليرمونتوف: الشراع.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lermontov-poems/images/001.svg",
+    "alt": "أشعار ليرمونتوف: الشراع.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "solitude"
+  ]
+}

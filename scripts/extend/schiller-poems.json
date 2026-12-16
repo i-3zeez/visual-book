@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الكفالة",
+    "kind": "river",
+    "mood": "",
+    "description": "الكفالة: الكفالة.",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفتاة الغريبة",
+    "kind": "river",
+    "mood": "",
+    "description": "الكفالة: الفتاة الغريبة.",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحنين",
+    "kind": "river",
+    "mood": "",
+    "description": "الكفالة: الحنين.",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أوديسيوس",
+    "kind": "river",
+    "mood": "",
+    "description": "الكفالة: أوديسيوس.",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "لعبة الحياة",
+    "kind": "river",
+    "mood": "",
+    "description": "الكفالة: لعبة الحياة.",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

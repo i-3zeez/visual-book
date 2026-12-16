@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "du-fu-poems",
+  "number": 3,
+  "chapter": "الصعود إلى المرتفع",
+  "text": "الريح عاصفة والسماء عالية، وصياح القرود حزين،\nوالجزيرة صافية والرمل أبيض، والطيور تدور عائدة.\nالأوراق المتساقطة بلا حدّ تهوي حفيفاً،\nوالنهر الطويل بلا نهاية يأتي متدفّقاً.\nعلى بُعد عشرة آلاف ميل، في حزن الخريف، أنا أبداً غريب،\nوفي عمر مئة سنة من المرض، أصعد وحدي إلى المرتفع.\nالمشقّة والمرارة زادتا الصقيع في صدغيّ،\nوفي بؤسي تركت منذ قليل كأس الشراب العكر.",
+  "scene": {
+    "title": "الصعود إلى المرتفع",
+    "description": "أشعار دو فو: الصعود إلى المرتفع.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/du-fu-poems/images/003.svg",
+    "alt": "أشعار دو فو: الصعود إلى المرتفع.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

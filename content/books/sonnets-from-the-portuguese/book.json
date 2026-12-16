@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "sonnets-from-the-portuguese",
+  "title": "سوناتات من البرتغاليّة",
+  "subtitle": "مختارات",
+  "author": "إليزابيث باريت براونينغ",
+  "authorDates": "1806–1861",
+  "year": 1850,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "إنجلترا، 1845–1850",
+  "description": "كيف أحبّك؟ دعني أعدّ الطرق: سوناتات الشاعرة إلى روبرت براونينغ قبل زواجهما. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "كتبت إليزابيث باريت هذه السوناتات سرّاً في أثناء خطبتها، ونشرتها باسم يوهم أنّها مترجمة.",
+    "المختارات أربع سوناتات."
+  ],
+  "cover": {
+    "src": "/books/sonnets-from-the-portuguese/cover.svg",
+    "alt": "غلاف سوناتات من البرتغاليّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2430",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "شاعرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "tenderness",
+    "hope"
+  ],
+  "source": {
+    "name": "Sonnets from the Portuguese — Elizabeth Barrett Browning (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Sonnets-from-the-Portuguese_2002",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1861، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "السوناتات 1 و6 و14 و43 مترجمة كاملة. صار «القدّيسون الذين فقدتُهم» «الأحبّة الذين فقدتُهم».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزيّة من القرن التاسع عشر: ريف أخضر، وتلال، وسواحل غائمة، بلا أشخاص.",
+    "promptPrefix": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1861,
+    "authorDeathNote": "توفي سنة 1861م",
+    "firstPublicationYear": 1850,
+    "firstPublicationNote": "نحو 1850",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Sonnets from the Portuguese — Elizabeth Barrett Browning (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1861، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Sonnets-from-the-Portuguese_2002",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

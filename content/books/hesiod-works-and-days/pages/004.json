@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "hesiod-works-and-days",
+  "number": 4,
+  "chapter": "الجار",
+  "text": "ادعُ إلى مائدتك من يحبّك، ودع عدوّك،\nوادعُ قبل كلّ أحد من يسكن قريباً منك؛\nفإن نزل بك في دارك أمر،\nجاءك الجيران بلا أحزمة، والأقارب يتحزّمون.\nالجار السيّئ بلاء، كما أنّ الجار الطيّب نعمة كبيرة؛\nومن رُزق جاراً صالحاً فقد رُزق كرامة،\nولا يضيع لك ثور إلّا إن كان جارك سيّئاً.\nخذ من جارك بكيل وافٍ، وردّ إليه وافياً،\nبالكيل نفسه، وأوفى منه إن استطعت،\nحتّى إذا احتجت بعدُ وجدته لك عوناً.",
+  "scene": {
+    "title": "الجار",
+    "description": "الأعمال والأيّام: الجار.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/hesiod-works-and-days/images/004.svg",
+    "alt": "الأعمال والأيّام: الجار.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

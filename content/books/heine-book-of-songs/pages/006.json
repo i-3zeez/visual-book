@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "heine-book-of-songs",
+  "number": 6,
+  "chapter": "في شهر أيّار البديع",
+  "text": "في شهر أيّار البديع،\nحين تفتّحت البراعم كلّها،\nانبثق في قلبي\nالحبّ.\n\nفي شهر أيّار البديع،\nحين أخذت الطيور كلّها تغنّي،\nاعترفتُ لها\nبشوقي وحنيني.",
+  "scene": {
+    "title": "في شهر أيّار البديع",
+    "description": "كتاب الأغاني: في شهر أيّار البديع.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/heine-book-of-songs/images/006.svg",
+    "alt": "كتاب الأغاني: في شهر أيّار البديع.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

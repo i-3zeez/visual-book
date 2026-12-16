@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "saadi-bustan",
+  "number": 1,
+  "chapter": "ما كتبه جمشيد على الحجر",
+  "text": "سمعتُ أنّ جمشيد الكريم الطبع\nكتب على حجر عند منبع عين:\n\n«على هذه العين تنفّس كثيرون مثلنا،\nثمّ مضوا كأنّما أطبقوا جفونهم.\n\nأخذنا العالم بالرجولة والقوّة،\nولكنّا لم نحمله معنا إلى القبر».\n\nإذا قدرتَ على عدوّك\nفلا تؤذه، فحسبه ما هو فيه من غيظ.\n\nعدوٌّ حيٌّ حائر من حولك\nخير من دمه في عنقك قتيلاً.",
+  "scene": {
+    "title": "ما كتبه جمشيد على الحجر",
+    "description": "البستان: ما كتبه جمشيد على الحجر.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/saadi-bustan/images/001.svg",
+    "alt": "البستان: ما كتبه جمشيد على الحجر.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

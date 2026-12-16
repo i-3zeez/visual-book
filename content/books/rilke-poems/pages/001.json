@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 1,
+  "chapter": "يوم خريفيّ",
+  "text": "يا ربّ: حان الوقت. كان الصيف عظيماً جدّاً.\nألقِ ظلّك على المزاول الشمسيّة،\nوأطلق الرياح في الحقول.\n\nمُر آخر الثمار أن تمتلئ،\nوامنحها يومين آخرين أكثر جنوباً،\nوادفعها إلى الكمال، واسُق\nآخر الحلاوة إلى الشراب الثقيل.\n\nمن لا بيت له الآن، لن يبني بيتاً بعد اليوم.\nومن هو وحيد الآن، سيبقى وحيداً طويلاً،\nسيسهر، ويقرأ، ويكتب رسائل طويلة،\nوسيهيم في الممرّات جيئة وذهاباً\nقلقاً، حين تتطاير الأوراق.",
+  "scene": {
+    "title": "يوم خريفيّ",
+    "description": "أشعار ريلكه: يوم خريفيّ.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/001.svg",
+    "alt": "أشعار ريلكه: يوم خريفيّ.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

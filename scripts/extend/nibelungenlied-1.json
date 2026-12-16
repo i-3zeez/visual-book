@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المغامرة الأولى: كيف رأت كريمهيلد حلماً",
+    "kind": "palace",
+    "mood": "",
+    "description": "أغنية النيبلونغ: المغامرة الأولى: كيف رأت كريمهيلد حلماً.",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المغامرة الثانية: سيغفريد",
+    "kind": "palace",
+    "mood": "",
+    "description": "أغنية النيبلونغ: المغامرة الثانية: سيغفريد.",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

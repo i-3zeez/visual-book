@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "beowulf-1",
+  "number": 4,
+  "chapter": "٣. بطل من الغوت",
+  "text": "هكذا ظلّ ابن هيلفدين يغلي بلا انقطاع\nبهمّ تلك الأيّام؛ ولم يستطع أحكم الرجال\nأن يخفّفوا حزنه؛ فقد كان الكرب أليماً،\nبغيضاً طويلاً، ذلك الذي نزل بقومه،\nأفتك الأحمال، وبلاء الليل.\nوسمع بذلك في بلده تابعُ هيغيلاك،\nالعظيم بين الغوت، ما يصنع غرندل.",
+  "scene": {
+    "title": "٣. بطل من الغوت",
+    "description": "بيوولف: ٣. بطل من الغوت.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/beowulf-1/images/004.svg",
+    "alt": "بيوولف: ٣. بطل من الغوت.",
+    "status": "placeholder",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

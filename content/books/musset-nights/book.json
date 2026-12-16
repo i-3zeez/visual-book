@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "musset-nights",
+  "title": "الليالي",
+  "subtitle": "مختارات",
+  "author": "ألفريد دو موسيه",
+  "authorDates": "1810–1857",
+  "year": 1835,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "باريس، 1835–1837",
+  "description": "ربّة الشعر تحدّث الشاعر المجروح عن البجعة التي تطعم صغارها قلبها، والغريب المتّشح بالسواد الذي يشبهه، وحزن من فقد كلّ شيء. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ.",
+  "longDescription": [
+    "موسيه شاعر الرومانسيّة الفرنسيّة الشابّ، و«الليالي» الأربع أشهر شعره.",
+    "المختارات: مقطع البجعة من «ليلة أيّار»، ومطلع «ليلة كانون الأوّل»، و«حزن»، و«تذكّري»."
+  ],
+  "cover": {
+    "src": "/books/musset-nights/cover.svg",
+    "alt": "غلاف الليالي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2430",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "رومانسية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "sorrow",
+    "loss",
+    "solitude"
+  ],
+  "source": {
+    "name": "Poésies — Alfred de Musset (ويكي مصدر الفرنسيّ)",
+    "url": "https://fr.wikisource.org/wiki/Auteur:Alfred_de_Musset",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1857، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "مختارات. صار «السيرافيم السود» «الأحزان السود»، ولُطّف «سكران من اللذّة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسيّة من القرن التاسع عشر: أرياف وأنهار وبحيرات وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1857,
+    "authorDeathNote": "توفي سنة 1857م",
+    "firstPublicationYear": 1835,
+    "firstPublicationNote": "نحو 1835",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Poésies — Alfred de Musset (ويكي مصدر الفرنسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1857، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://fr.wikisource.org/wiki/Auteur:Alfred_de_Musset",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

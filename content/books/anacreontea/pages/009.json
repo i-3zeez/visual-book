@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 9,
+  "chapter": "في الربيع",
+  "text": "انظر كيف تنثر الأزهار\nحين يقبل الربيع،\nوانظر كيف يهدأ البحر\nوتسكن أمواجه،\nوانظر البطّة تغوص،\nوالكركيّ يسافر،\nوالشمس تسطع صافية،\nوظلال الغيوم تتحرّك.\nوأعمال الناس تلمع،\nوالأرض تُخرج ثمارها،\nوثمر الزيتون يتفتّح،\nويُتوَّج غصن الكرمة،\nوعلى الأوراق والأغصان\nتنضج الثمار.",
+  "scene": {
+    "title": "في الربيع",
+    "description": "الأناكريونتيّات: في الربيع.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/009.svg",
+    "alt": "الأناكريونتيّات: في الربيع.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rudaki-poems",
+  "number": 5,
+  "chapter": "أربعة أشياء",
+  "text": "أربعة أشياء تشتري للحرّ النجاة من الغمّ:\nبدن صحيح، وخلق حسن، واسم حسن، وعقل.\nفمن رزقه الله هذه الأربعة،\nحقّ له أن يعيش مسروراً أبداً ولا يحمل همّاً.",
+  "scene": {
+    "title": "أربعة أشياء",
+    "description": "أشعار رودكي: أربعة أشياء.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rudaki-poems/images/005.svg",
+    "alt": "أشعار رودكي: أربعة أشياء.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

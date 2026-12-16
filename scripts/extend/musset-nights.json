@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "night",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ليلة أيّار: البجعة (ربّة الشعر تخاطب الشاعر)",
+    "kind": "night",
+    "mood": "",
+    "description": "الليالي: ليلة أيّار: البجعة (ربّة الشعر تخاطب الشاعر).",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ليلة كانون الأوّل (مطلعها)",
+    "kind": "night",
+    "mood": "",
+    "description": "الليالي: ليلة كانون الأوّل (مطلعها).",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حزن",
+    "kind": "night",
+    "mood": "",
+    "description": "الليالي: حزن.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "تذكّري",
+    "kind": "night",
+    "mood": "",
+    "description": "الليالي: تذكّري.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

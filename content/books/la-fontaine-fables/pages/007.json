@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "la-fontaine-fables",
+  "number": 7,
+  "chapter": "الفلّاح وأبناؤه",
+  "text": "اعملوا، وابذلوا الجهد:\nفهو المال الذي لا ينقص أبداً.\nفلّاح غنيّ، وقد أحسّ بقرب موته،\nدعا أبناءه، وكلّمهم بلا شهود:\n«احذروا أن تبيعوا الميراث\nالذي تركه لنا آباؤنا:\nففيه كنز مخبوء.\nلا أعرف موضعه، لكن قليلاً من الشجاعة\nتجعلكم تجدونه، وستصلون إليه.\nاحرثوا حقلكم حين ينتهي شهر آب:\nاحفروا، وانبشوا، وقلّبوا، ولا تتركوا موضعاً\nلا تمرّ فيه اليد وتعيد المرور».\nومات الأب، فقلّب الأبناء الحقل\nهنا وهناك وفي كلّ مكان، حتّى إنّه بعد عام\nأعطى غلّة أوفر.\nلم يكن هناك مال مخبوء. لكنّ الأب كان حكيماً\nإذ أراهم قبل موته\nأنّ العمل كنز.",
+  "scene": {
+    "title": "الفلّاح وأبناؤه",
+    "description": "حكايات لافونتين: الفلّاح وأبناؤه.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/la-fontaine-fables/images/007.svg",
+    "alt": "حكايات لافونتين: الفلّاح وأبناؤه.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

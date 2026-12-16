@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "leopardi-poems",
+  "title": "أناشيد ليوباردي",
+  "subtitle": "مختارات",
+  "author": "جاكومو ليوباردي",
+  "authorDates": "1798–1837",
+  "year": 1831,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "ريكاناتي، 1819–1830",
+  "description": "شاعر إيطاليا الحزين: التلّ المنعزل ووراءه اللانهاية، وسيلفيا التي ماتت شابّة، وسبت القرية، ومساء العيد. بترجمة عربية خاصة بمَرقوم عن الأصل الإيطاليّ.",
+  "longDescription": [
+    "ليوباردي شاعر وفيلسوف عاش أكثر عمره في بلدته الصغيرة ريكاناتي، وديوانه «الأناشيد» من ذرى الشعر الإيطاليّ.",
+    "المختارات أربع قصائد."
+  ],
+  "cover": {
+    "src": "/books/leopardi-poems/cover.svg",
+    "alt": "غلاف أناشيد ليوباردي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3040",
+  "tags": [
+    "شعر",
+    "شعر إيطالي",
+    "ليوباردي",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "I Canti — Giacomo Leopardi (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/I-Canti_55236",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1837، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "أربع قصائد: «اللانهاية» و«إلى سيلفيا» كاملتين، ومقاطع من «سبت القرية» و«مساء يوم العيد».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإيطاليّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إيطاليّة: تلال توسكانا، وأشجار السرو، وقرى حجريّة، وبحر هادئ، بلا أشخاص.",
+    "promptPrefix": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1837,
+    "authorDeathNote": "توفي سنة 1837م",
+    "firstPublicationYear": 1831,
+    "firstPublicationNote": "نحو 1831",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "I Canti — Giacomo Leopardi (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1837، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/I-Canti_55236",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

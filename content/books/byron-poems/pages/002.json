@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "byron-poems",
+  "number": 2,
+  "chapter": "حين افترقنا",
+  "text": "حين افترقنا\nفي صمت ودموع،\nنصف مكسوري القلب\nلنفترق سنين،\nشحب خدّكِ وبرد،\nوأبرد منه وداعكِ؛\nحقّاً تنبّأت تلك الساعة\nبالحزن على هذا.\n\nندى الصباح\nسقط بارداً على جبيني،\nوكان كالإنذار\nبما أحسّه الآن.\nنكثتِ كلّ عهودكِ،\nوصيتكِ خفيف؛\nأسمع اسمكِ يُذكر،\nفأشارك في عاره.\n\nفي السرّ التقينا،\nوفي الصمت أحزن\nأنّ قلبكِ استطاع أن ينسى،\nوروحكِ أن تخدع.\nفإن لقيتُكِ\nبعد سنين طويلة،\nكيف أحيّيكِ؟\nبصمت ودموع.",
+  "scene": {
+    "title": "حين افترقنا",
+    "description": "أشعار بايرون: حين افترقنا.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/byron-poems/images/002.svg",
+    "alt": "أشعار بايرون: حين افترقنا.",
+    "status": "placeholder",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

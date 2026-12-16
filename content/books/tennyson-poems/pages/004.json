@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tennyson-poems",
+  "number": 4,
+  "chapter": "العُقاب",
+  "text": "يمسك الصخرة بيدين معقوفتين؛\nقريباً من الشمس في الأراضي المنعزلة،\nيقف، محاطاً بالعالم الأزرق.\n\nالبحر المتجعّد تحته يزحف؛\nيراقب من جدران جباله،\nثمّ يسقط كالصاعقة.",
+  "scene": {
+    "title": "العُقاب",
+    "description": "أشعار تينيسون: العُقاب.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tennyson-poems/images/004.svg",
+    "alt": "أشعار تينيسون: العُقاب.",
+    "status": "placeholder",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

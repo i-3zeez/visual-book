@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tennyson-poems",
+  "number": 2,
+  "chapter": "عبور الحاجز",
+  "text": "غروب الشمس ونجمة المساء،\nونداء واضح لي!\nوليته لا يكون أنين عند الحاجز\nحين أُبحر إلى البحر،\n\nبل مدّ كأنّه، وهو يتحرّك، نائم،\nأعظم من أن يحمل صوتاً أو زبداً،\nحين يعود ما خرج من العمق الذي لا حدّ له\nإلى بيته ثانية.\n\nالشفق وجرس المساء،\nوبعد ذلك الظلام!\nوليته لا يكون حزن وداع\nحين أركب؛\n\nفمع أنّ الطوفان قد يحملني بعيداً\nعن حدود زماننا ومكاننا،\nأرجو أن ألقى مُرشدي وجهاً لوجه\nحين أكون قد عبرت الحاجز.",
+  "scene": {
+    "title": "عبور الحاجز",
+    "description": "أشعار تينيسون: عبور الحاجز.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tennyson-poems/images/002.svg",
+    "alt": "أشعار تينيسون: عبور الحاجز.",
+    "status": "placeholder",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

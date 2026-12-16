@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المصير",
+    "kind": "palace",
+    "mood": "",
+    "description": "أشعار روبن داريو: المصير.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أغنية خريف في الربيع",
+    "kind": "palace",
+    "mood": "",
+    "description": "أشعار روبن داريو: أغنية خريف في الربيع.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سوناتينا",
+    "kind": "palace",
+    "mood": "",
+    "description": "أشعار روبن داريو: سوناتينا.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أطلب شكلاً",
+    "kind": "palace",
+    "mood": "",
+    "description": "أشعار روبن داريو: أطلب شكلاً.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

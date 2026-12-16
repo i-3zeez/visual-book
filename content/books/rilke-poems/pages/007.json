@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 7,
+  "chapter": "مدخل",
+  "text": "أيّاً كنت: في المساء اخرج\nمن حجرتك التي تعرف فيها كلّ شيء؛\nفبيتك آخر ما يقع قبل البعيد:\nأيّاً كنت.\n\nبعينيك، اللتين تكادان، وهما متعبتان،\nتتحرّران من العتبة البالية،\nترفع شجرة سوداء ببطء شديد\nوتضعها أمام السماء: ممشوقة، وحيدة.\nوقد صنعتَ العالم. وهو كبير،\nوكالكلمة التي ما زالت تنضج في الصمت.\nوحين تفهم إرادتك معناه،\nتتركه عيناك برفق.",
+  "scene": {
+    "title": "مدخل",
+    "description": "أشعار ريلكه: مدخل.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/007.svg",
+    "alt": "أشعار ريلكه: مدخل.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

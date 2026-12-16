@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد: مؤسّس البيت الدنماركيّ",
+    "kind": "palace",
+    "mood": "",
+    "description": "بيوولف: تمهيد: مؤسّس البيت الدنماركيّ.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "١. هِيوروت، القاعة العظيمة",
+    "kind": "palace",
+    "mood": "",
+    "description": "بيوولف: ١. هِيوروت، القاعة العظيمة.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "٢. غرِندِل",
+    "kind": "palace",
+    "mood": "",
+    "description": "بيوولف: ٢. غرِندِل.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "٣. بطل من الغوت",
+    "kind": "palace",
+    "mood": "",
+    "description": "بيوولف: ٣. بطل من الغوت.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

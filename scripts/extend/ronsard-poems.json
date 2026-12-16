@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "هلمّي نرَ الوردة",
+    "kind": "garden",
+    "mood": "",
+    "description": "أشعار رونسار: هلمّي نرَ الوردة.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين تكونين عجوزاً",
+    "kind": "garden",
+    "mood": "",
+    "description": "أشعار رونسار: حين تكونين عجوزاً.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كما نرى الوردة على الغصن",
+    "kind": "garden",
+    "mood": "",
+    "description": "أشعار رونسار: كما نرى الوردة على الغصن.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في وجه حطّابي غابة غاستين",
+    "kind": "garden",
+    "mood": "",
+    "description": "أشعار رونسار: في وجه حطّابي غابة غاستين.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "لم يبقَ لي إلّا العظام",
+    "kind": "garden",
+    "mood": "",
+    "description": "أشعار رونسار: لم يبقَ لي إلّا العظام.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

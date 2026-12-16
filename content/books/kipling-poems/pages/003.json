@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "kipling-poems",
+  "number": 3,
+  "chapter": "الرجل الألف",
+  "text": "رجل واحد من ألف، قال سليمان،\nيلتصق بك أشدّ من الأخ.\nوجدير بك أن تطلبه طوال عمرك\nحتّى تجده قبل أن يجده غيرك.\nتسعمئة وتسعة وتسعون رجلاً يعتمدون\nعلى ما يراه العالم فيك،\nلكنّ الرجل الألف سيكون معك\nولو كان العالم كلّه ضدّك.\n\nلا يُقام على الكلام ولا على المظهر،\nولا على ما تبديه ولا على ما تشتهي،\nلكنّه إن وجدك، ووجدته،\nتمشيان معاً، تمشيان، تمشيان حتّى النهاية.\nفأمواله لك، كما أموالك له،\nوحين تجيء ساعة الشدّة،\nيقف الرجل الألف معك\nويتلقّى معك الضربة.",
+  "scene": {
+    "title": "الرجل الألف",
+    "description": "إذا: الرجل الألف.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/kipling-poems/images/003.svg",
+    "alt": "إذا: الرجل الألف.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

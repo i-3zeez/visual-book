@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 4,
+  "chapter": "السماء فوق السطح",
+  "text": "السماء، فوق السطح،\nزرقاء جدّاً، هادئة جدّاً!\nوشجرة، فوق السطح،\nتهزّ سعفها.\n\nالجرس في السماء التي نراها\nيرنّ رنيناً عذباً.\nوطائر على الشجرة التي نراها\nيغنّي شكواه.\n\nيا إلهي، يا إلهي، الحياة هنا،\nبسيطة هادئة.\nوهذا الضجيج الوادع\nيأتي من المدينة.\n\nماذا فعلتَ، أنت يا من\nتبكي بلا انقطاع،\nقل، ماذا فعلتَ، أنت يا من هنا،\nبشبابك؟",
+  "scene": {
+    "title": "السماء فوق السطح",
+    "description": "أشعار فيرلين: السماء فوق السطح.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/004.svg",
+    "alt": "أشعار فيرلين: السماء فوق السطح.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

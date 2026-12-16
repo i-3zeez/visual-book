@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "nibelungenlied-1",
+  "title": "أغنية النيبلونغ",
+  "subtitle": "الجزء الأول · كريمهيلد وزيغفريد",
+  "author": "شاعر ألمانيّ مجهول",
+  "authorDates": "نحو 1200م",
+  "year": 1200,
+  "category": "شعر ملحمي",
+  "section": "world",
+  "language": "ar",
+  "era": "وورمز والراين، القرن الخامس",
+  "description": "في وورمز على الراين تنشأ كريمهيلد أجمل فتيات البرغنديّين، وتحلم بصقر يمزّقه نسران، وفي الأراضي المنخفضة يكبر الأمير زيغفريد. بترجمة عربية خاصة بمَرقوم عن الأصل الألمانيّ الوسيط بقراءة زيمروك.",
+  "longDescription": [
+    "ملحمة الألمان الكبرى في عصرهم الوسيط، عن زيغفريد وكريمهيلد والانتقام الذي أهلك البرغنديّين.",
+    "الجزء الأول: المغامرتان الأولى والثانية."
+  ],
+  "cover": {
+    "src": "/books/nibelungenlied-1/cover.svg",
+    "alt": "غلاف أغنية النيبلونغ",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a3c",
+  "tags": [
+    "شعر",
+    "ملحمة",
+    "أدب ألماني",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "anxiety",
+    "loyalty"
+  ],
+  "source": {
+    "name": "Das Nibelungenlied — übertragen von Karl Simrock (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Das-Nibelungenlied_14915",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1200، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "المقاطع 1–33 و36–37؛ تُرك المقطعان 34–35 (الكاتدرائيّة والقدّاس). صياغة زيمروك (ت 1876) ملك عام. التالي: المغامرة الثالثة (زيغفريد يقصد وورمز).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألمانيّ (بصياغة كارل زيمروك الحديثة)، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 2,
+  "pages": [
+    "001",
+    "002"
+  ],
+  "artDirection": {
+    "style": "لوحات من أوروبا الوسيطة: قلاع على التلال، وأنهار، وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1200,
+    "authorDeathNote": "مجهول؛ نُظمت نحو 1200م",
+    "firstPublicationYear": 1200,
+    "firstPublicationNote": "نحو 1200",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Das Nibelungenlied — übertragen von Karl Simrock (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1200، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Das-Nibelungenlied_14915",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

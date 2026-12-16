@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "michelangelo-sonnets",
+  "number": 1,
+  "chapter": "الفنّان والحجر",
+  "text": "ليس عند الفنّان الأمهر فكرة\nلا يحويها في ذاته حجر الرخام الواحد\nبما يفيض عنها من مادّة، ولا يبلغ ذلك\nإلّا اليد التي تطيع العقل.\n\nفالشرّ الذي أفرّ منه، والخير الذي أرجوه،\nيا سيّدتي الجميلة السامية،\nيكمنان فيكِ كذلك، ولكي لا أحيا بعدها،\nيأتي فنّي معاكساً لما أريد.\n\nفلا الحبّ مذنب، ولا جمالكِ،\nولا القسوة، ولا الحظّ، ولا الاستعلاء الكبير،\nفي أن يكون شرّي في قلبكِ\nموتاً ورحمة معاً،\nإن كنتُ لا أعرف، وأنا أحترق،\nإلّا أن أستخرج منه الموت.",
+  "scene": {
+    "title": "الفنّان والحجر",
+    "description": "سوناتات مايكل أنجلو: الفنّان والحجر.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/michelangelo-sonnets/images/001.svg",
+    "alt": "سوناتات مايكل أنجلو: الفنّان والحجر.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

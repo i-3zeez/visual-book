@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أوزيماندياس",
+    "kind": "desert",
+    "mood": "",
+    "description": "أشعار شيلي: أوزيماندياس.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إلى قُبّرة (مختارات)",
+    "kind": "desert",
+    "mood": "",
+    "description": "أشعار شيلي: إلى قُبّرة (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "نشيد إلى ريح الغرب (مختارات)",
+    "kind": "desert",
+    "mood": "",
+    "description": "أشعار شيلي: نشيد إلى ريح الغرب (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "حين تموت الأصوات الرقيقة",
+    "kind": "desert",
+    "mood": "",
+    "description": "أشعار شيلي: حين تموت الأصوات الرقيقة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "التقلّب",
+    "kind": "desert",
+    "mood": "",
+    "description": "أشعار شيلي: التقلّب.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

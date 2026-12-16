@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "ruins",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "سعيد من كان مثل أوليس",
+    "kind": "ruins",
+    "mood": "",
+    "description": "الحسرات: سعيد من كان مثل أوليس.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فرنسا، أمّ الفنون",
+    "kind": "ruins",
+    "mood": "",
+    "description": "الحسرات: فرنسا، أمّ الفنون.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أيّها الوافد الجديد",
+    "kind": "ruins",
+    "mood": "",
+    "description": "الحسرات: أيّها الوافد الجديد.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أين الآن",
+    "kind": "ruins",
+    "mood": "",
+    "description": "الحسرات: أين الآن.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ]
+ }
+}

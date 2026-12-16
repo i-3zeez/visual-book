@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "heine-book-of-songs",
+  "number": 1,
+  "chapter": "لوريلاي",
+  "text": "لا أدري ما معنى\nأن أكون حزيناً هكذا؛\nحكاية من الأزمنة القديمة\nلا تفارق خاطري.\n\nالهواء بارد، والظلام يهبط،\nونهر الراين يجري هادئاً؛\nوقمّة الجبل تتلألأ\nفي شمس المساء.\n\nهناك في الأعلى تجلس\nأجمل فتاة، عجيبة الحسن،\nيلمع حَليُها الذهبيّ،\nوتمشّط شعرها الذهبيّ.\n\nتمشّطه بمشط من ذهب،\nوتغنّي أغنية في أثناء ذلك،\nلها لحن عجيب\nقويّ الأثر.\n\nفيأخذ الملّاحَ في قاربه الصغير\nألمٌ موحش،\nفلا ينظر إلى الصخور الناتئة،\nبل ينظر إلى الأعلى وحسب.\n\nوأظنّ أنّ الأمواج تبتلع في النهاية\nالملّاح والقارب؛\nوهذا ما فعلته بغنائها\nلوريلاي.",
+  "scene": {
+    "title": "لوريلاي",
+    "description": "كتاب الأغاني: لوريلاي.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/heine-book-of-songs/images/001.svg",
+    "alt": "كتاب الأغاني: لوريلاي.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

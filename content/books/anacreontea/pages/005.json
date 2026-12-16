@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 5,
+  "chapter": "إلى الزيز",
+  "text": "ما أسعدك أيّها الزيز،\nعلى رؤوس الأشجار،\nوقد شربت قليلاً من الندى\nتغنّي كأنّك ملك.\nفكلّ ما تراه في الحقول\nوكلّ ما تحمله الغابات لك.\nأنت صديق الفلّاحين،\nلا تؤذي أحداً منهم،\nويكرمك الناس\nبشيراً عذباً بالصيف.\nوتحبّك عرائس الشعر،\nويحبّك إله الغناء في أساطيرهم،\nوأعطاك صوتك الصافي.\nوالشيخوخة لا تُضنيك،\nيا حكيماً، يا ابن الأرض، يا محبّاً للغناء،\nلا تعرف الألم،\nولا لحم لك ولا دم،\nتكاد تشبه الخالدين.",
+  "scene": {
+    "title": "إلى الزيز",
+    "description": "الأناكريونتيّات: إلى الزيز.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/005.svg",
+    "alt": "الأناكريونتيّات: إلى الزيز.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

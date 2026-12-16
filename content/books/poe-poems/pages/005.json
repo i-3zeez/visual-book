@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "poe-poems",
+  "number": 5,
+  "chapter": "وحيداً",
+  "text": "منذ ساعة الطفولة لم أكن\nكما كان الآخرون، ولم أرَ\nكما رأى الآخرون، ولم أستطع أن أستخرج\nأهوائي من ينبوع مشترك.\nومن المصدر نفسه لم آخذ\nحزني، ولم أستطع أن أوقظ\nقلبي على الفرح بالنغمة نفسها،\nوكلّ ما أحببتُه، أحببتُه وحدي.",
+  "scene": {
+    "title": "وحيداً",
+    "description": "الغراب: وحيداً.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/poe-poems/images/005.svg",
+    "alt": "الغراب: وحيداً.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

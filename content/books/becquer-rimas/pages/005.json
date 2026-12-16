@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "becquer-rimas",
+  "number": 5,
+  "chapter": "دمعة (القافية ٣٠)",
+  "text": "ظهرت في عينيها دمعة،\nوكانت على شفتي كلمة اعتذار؛\nتكلّم الكبرياء ومسحت بكاءها،\nومات القول على شفتيّ.\n\nأنا أمضي في طريق، وهي في طريق آخر؛\nلكنّي حين أفكّر في حبّنا المتبادل\nما زلت أقول: لماذا سكتُّ ذلك اليوم؟\nوستقول هي: لماذا لم أبكِ؟",
+  "scene": {
+    "title": "دمعة (القافية ٣٠)",
+    "description": "القوافي: دمعة (القافية ٣٠).",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/becquer-rimas/images/005.svg",
+    "alt": "القوافي: دمعة (القافية ٣٠).",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "cavafy-poems",
+  "number": 5,
+  "chapter": "قدر ما تستطيع",
+  "text": "وإن لم تستطع أن تجعل حياتك كما تريد،\nفحاول هذا على الأقلّ\nقدر ما تستطيع: لا تحقّرها\nبالاحتكاك الكثير بالناس،\nوبالحركات الكثيرة والأحاديث الكثيرة.\n\nلا تحقّرها بأن تأخذها،\nوتطوف بها كثيراً وتعرضها\nفي عبث العلاقات والمخالطات اليوميّ،\nحتّى تصير كالغريبة الثقيلة.",
+  "scene": {
+    "title": "قدر ما تستطيع",
+    "description": "أشعار كفافيس: قدر ما تستطيع.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/cavafy-poems/images/005.svg",
+    "alt": "أشعار كفافيس: قدر ما تستطيع.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

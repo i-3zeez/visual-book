@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "snow",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مساء شتويّ",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: مساء شتويّ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "صباح شتويّ",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: صباح شتويّ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أحببتُكِ",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: أحببتُكِ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "إن خدعتك الحياة",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: إن خدعتك الحياة.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "السجين",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: السجين.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "النُّصُب",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: النُّصُب.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "السحابة",
+    "kind": "snow",
+    "mood": "",
+    "description": "أشعار بوشكين: السحابة.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "yeats-poems",
+  "number": 2,
+  "chapter": "حين تشيخين",
+  "text": "حين تشيخين وتشيبين ويغلبكِ النعاس،\nوتغفين قرب النار، خذي هذا الكتاب،\nواقرئي ببطء، واحلمي بالنظرة الرقيقة\nالتي كانت لعينيكِ يوماً، وبظلالهما العميقة؛\n\nكم أحبّ كثيرون لحظات بهجتكِ الرشيقة،\nوأحبّوا جمالكِ بحبّ زائف أو صادق،\nلكنّ رجلاً واحداً أحبّ فيكِ الروح الجوّالة،\nوأحبّ أحزان وجهكِ المتغيّر؛\n\nوانحني إلى جانب القضبان المتوهّجة،\nوتمتمي، بشيء من الحزن، كيف هرب الحبّ،\nومشى على الجبال فوقنا،\nوأخفى وجهه بين حشد من النجوم.",
+  "scene": {
+    "title": "حين تشيخين",
+    "description": "أشعار ييتس: حين تشيخين.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/yeats-poems/images/002.svg",
+    "alt": "أشعار ييتس: حين تشيخين.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

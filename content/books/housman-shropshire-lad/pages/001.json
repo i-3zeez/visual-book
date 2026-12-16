@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "housman-shropshire-lad",
+  "number": 1,
+  "chapter": "أجمل الأشجار",
+  "text": "أجمل الأشجار، الكرز الآن\nمُعلّق بالزهر على الأغصان،\nويقف حول الطريق في الغابة،\nلابساً البياض في عيد الربيع.\n\nوالآن من سنيّ العشر والسبعين،\nلن تعود عشرون،\nومن سبعين ربيعاً تأخذ عشرين،\nفلا يبقى لي إلّا خمسون.\n\nوما دام النظر إلى الأشياء المزهرة\nلا تكفيه خمسون ربيعاً،\nفسأمضي إلى الغابة\nلأرى الكرز معلّقاً بالثلج.",
+  "scene": {
+    "title": "أجمل الأشجار",
+    "description": "فتى شروبشاير: أجمل الأشجار.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/housman-shropshire-lad/images/001.svg",
+    "alt": "فتى شروبشاير: أجمل الأشجار.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

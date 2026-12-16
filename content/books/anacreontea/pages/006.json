@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 6,
+  "chapter": "ما لي وذهب جيجيس",
+  "text": "ما لي ولذهب جيجيس\nملك سارديس،\nولا الحسد يتملّكني،\nولا أغبط الملوك.\nهمّي أن أعطّر\nلحيتي بالطيب،\nوهمّي أن أتوّج\nرأسي بالورد.\nهمّي يومي هذا،\nفمن يعرف الغد؟\nفما دام الصحو صافياً\nفكُل واشرب وتمتّع،\nقبل أن يأتي مرض\nفيقول: لا تشرب بعد اليوم.",
+  "scene": {
+    "title": "ما لي وذهب جيجيس",
+    "description": "الأناكريونتيّات: ما لي وذهب جيجيس.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/006.svg",
+    "alt": "الأناكريونتيّات: ما لي وذهب جيجيس.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

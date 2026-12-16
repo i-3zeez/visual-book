@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tennyson-poems",
+  "number": 3,
+  "chapter": "تكسّر، تكسّر، تكسّر",
+  "text": "تكسّر، تكسّر، تكسّر،\nعلى حجارتك الرماديّة الباردة، أيّها البحر!\nوليت لساني يستطيع أن ينطق\nبالأفكار التي تنهض فيّ.\n\nآه، هنيئاً لابن الصيّاد\nيصيح مع أخته وهما يلعبان!\nآه، هنيئاً للبحّار الفتى\nيغنّي في قاربه على الخليج!\n\nوالسفن المهيبة تمضي\nإلى مرفئها تحت التلّ؛\nلكن آه، ليتني ألمس يداً تلاشت،\nوأسمع رنين صوت قد سكت!\n\nتكسّر، تكسّر، تكسّر،\nعند سفح صخورك، أيّها البحر!\nلكنّ نعمة يوم مضى ومات\nلن تعود إليّ أبداً.",
+  "scene": {
+    "title": "تكسّر، تكسّر، تكسّر",
+    "description": "أشعار تينيسون: تكسّر، تكسّر، تكسّر.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tennyson-poems/images/003.svg",
+    "alt": "أشعار تينيسون: تكسّر، تكسّر، تكسّر.",
+    "status": "placeholder",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

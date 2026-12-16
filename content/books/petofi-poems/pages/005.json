@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petofi-poems",
+  "number": 5,
+  "chapter": "السهل",
+  "text": "ما لي وأنتِ يا جبال الكاربات الموحشة،\nبغابات الصنوبر الرومانسيّة البرّيّة!\nقد أُعجب بكِ، لكنّي لا أحبّكِ،\nولا يحلّق خيالي فوق وديانكِ وتلالكِ.\n\nهناك في الأسفل، على السهل البحريّ المنبسط،\nهناك بيتي، هناك عالمي؛\nوتتحرّر روحي النسريّة من سجنها\nحين أرى ما لا نهاية له من السهول.\n\nفأطير بفكري فوق الأرض،\nأعلى من الغيوم،\nويبتسم لي، من الدانوب حتّى نهر تيسا،\nوجه السهل المنبسط.\n\nوأنتِ أيّها السهل، يا جميلاً، أنتِ لي على الأقلّ جميل!\nهنا ولدتُ، وهنا هدهدتني الأيّام،\nهنا ليُغطّني كفني،\nوهنا ليرتفع قبري.",
+  "scene": {
+    "title": "السهل",
+    "description": "أشعار بتوفي: السهل.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/petofi-poems/images/005.svg",
+    "alt": "أشعار بتوفي: السهل.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "freedom"
+  ]
+}

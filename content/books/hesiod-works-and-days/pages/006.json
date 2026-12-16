@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "hesiod-works-and-days",
+  "number": 6,
+  "chapter": "ظلّ الصيف",
+  "text": "فإذا أزهر الشوك، وجلس الجُدجُد الصدّاح على الشجرة\nيسكب غناءه الحادّ متتابعاً من تحت جناحيه\nفي موسم الصيف المُتعِب،\nفتلك أيّام تسمن فيها الماعز ويطيب الشراب،\nويضعف فيها الرجال،\nلأنّ نجم الشِّعرى يحرق الرؤوس والرُّكب،\nويجفّ الجلد من الحرّ.\nفليكن لك حينئذ ظلّ صخرة، وشراب من بِبلوس،\nوخبز بلبن، وحليب ماعز قد انقطع درّها،\nولحم بقرة ترعى في الغابة لم تلد بعدُ،\nولحم جداء بِكر؛ ثمّ اشرب الشراب القاني\nجالساً في الظلّ، وقد شبع قلبك من الطعام،\nمولّياً وجهك نحو ريح الغرب النقيّة،\nعند نبعٍ دائم الجريان صافٍ لا كدر فيه،\nتصبّ ثلاثة أجزاء من الماء، والرابع من الشراب.",
+  "scene": {
+    "title": "ظلّ الصيف",
+    "description": "الأعمال والأيّام: ظلّ الصيف.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/hesiod-works-and-days/images/006.svg",
+    "alt": "الأعمال والأيّام: ظلّ الصيف.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

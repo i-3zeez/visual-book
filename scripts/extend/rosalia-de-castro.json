@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "وداعاً أيّتها الأنهار",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار روساليا دي كاسترو: وداعاً أيّتها الأنهار.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الظلّ الأسود",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار روساليا دي كاسترو: الظلّ الأسود.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "يقولون إنّ النباتات لا تتكلّم",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار روساليا دي كاسترو: يقولون إنّ النباتات لا تتكلّم.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

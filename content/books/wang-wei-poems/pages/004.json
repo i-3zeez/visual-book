@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 4,
+  "chapter": "بيتي عند جبل الجنوب",
+  "text": "في منتصف العمر أحببت الطريق،\nوفي آخره سكنت عند سفح جبل الجنوب.\nإذا جاءت الرغبة مضيت وحدي كثيراً،\nوالأشياء الجميلة أعرفها وحدي عبثاً.\nأمشي حتّى ينتهي الماء،\nوأجلس أنظر إلى الغيوم تنهض.\nوإن صادفت شيخاً من أهل الغابة\nتحدّثنا وضحكنا ولا موعد للعودة.",
+  "scene": {
+    "title": "بيتي عند جبل الجنوب",
+    "description": "أشعار وانغ وي: بيتي عند جبل الجنوب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/004.svg",
+    "alt": "أشعار وانغ وي: بيتي عند جبل الجنوب.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

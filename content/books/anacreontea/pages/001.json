@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 1,
+  "chapter": "القيثارة لا تعرف إلّا الحبّ",
+  "text": "أريد أن أُنشد أبناء أتريوس،\nوأريد أن أُنشد قدموس،\nلكنّ القيثارة بأوتارها\nلا تُنشد إلّا الحبّ.\nغيّرتُ الأوتار منذ قليل،\nبل غيّرت القيثارة كلّها،\nوكنت أُنشد أعمال هرقل،\nفإذا القيثارة تردّ بأغاني الحبّ.\nفوداعاً لكم بعد اليوم يا أبطال،\nفإنّ القيثارة لا تُنشد\nإلّا الحبّ.",
+  "scene": {
+    "title": "القيثارة لا تعرف إلّا الحبّ",
+    "description": "الأناكريونتيّات: القيثارة لا تعرف إلّا الحبّ.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/001.svg",
+    "alt": "الأناكريونتيّات: القيثارة لا تعرف إلّا الحبّ.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

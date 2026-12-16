@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sonnets-from-the-portuguese",
+  "number": 2,
+  "chapter": "السوناتة السادسة",
+  "text": "ابتعد عنّي. لكنّي أحسّ أنّي سأقف\nبعدُ في ظلّك. ولن أقف أبداً\nوحيدة بعد اليوم على عتبة\nحياتي الفرديّة، ولن أملك\nروحي، ولا أرفع يدي\nكما فعلتُ من قبل، بهدوء، إلى ضوء الشمس،\nدون أن أحسّ لمسة يدك التي أمسكتُ عنها.\n\nوالبُعد الواسع الذي يطرحه القدر بيننا\nيتركك في قلبي، ينبض بقلبين.\nما أفعله وما أحلم به يتضمّنك،\nكما يحمل الشراب طعم العنب. وحين أدعو الله\nلنفسي، يسمع ذلك الاسم الواحد،\nاسمك، ويرى في عينيّ\nدموع اثنين.",
+  "scene": {
+    "title": "السوناتة السادسة",
+    "description": "سوناتات من البرتغاليّة: السوناتة السادسة.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/sonnets-from-the-portuguese/images/002.svg",
+    "alt": "سوناتات من البرتغاليّة: السوناتة السادسة.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

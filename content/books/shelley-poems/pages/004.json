@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shelley-poems",
+  "number": 4,
+  "chapter": "حين تموت الأصوات الرقيقة",
+  "text": "الموسيقى، حين تموت الأصوات الرقيقة،\nتهتزّ في الذاكرة؛\nوالعطور، حين تمرض البنفسجات العذبة،\nتحيا في الحاسّة التي أيقظتها.\n\nأوراق الورد، حين تموت الوردة،\nتُكدّس لفراش الحبيبة؛\nوكذلك أفكاركِ، حين ترحلين،\nسينام عليها الحبّ نفسه.",
+  "scene": {
+    "title": "حين تموت الأصوات الرقيقة",
+    "description": "أشعار شيلي: حين تموت الأصوات الرقيقة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shelley-poems/images/004.svg",
+    "alt": "أشعار شيلي: حين تموت الأصوات الرقيقة.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

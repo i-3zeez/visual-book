@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rudaki-poems",
+  "number": 4,
+  "chapter": "عِش فرحاً",
+  "text": "عِش فرحاً مع الفرحين،\nفما الدنيا إلّا حكاية وريح.\nينبغي أن نفرح بما جاء،\nولا ينبغي أن نذكر ما مضى.\n\nسعيد من أعطى وأكل،\nوشقيّ من لم يأكل ولم يُعطِ.\nهذه الدنيا ريح وسحاب، فوا أسفاً،\nهات الشراب، وليكن ما يكون.\n\nهل فرح أحد بهذه الدنيا قطّ\nحتّى تفرح أنت بها؟\nوهل رأى عاقل منها عدلاً لسبب من الأسباب\nحتّى ترى أنت منها عدلاً؟",
+  "scene": {
+    "title": "عِش فرحاً",
+    "description": "أشعار رودكي: عِش فرحاً.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rudaki-poems/images/004.svg",
+    "alt": "أشعار رودكي: عِش فرحاً.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

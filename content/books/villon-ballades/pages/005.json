@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "villon-ballades",
+  "number": 5,
+  "chapter": "الرباعيّة",
+  "text": "أنا فرانسوا، وهذا ما يثقل عليّ،\nوُلدت في باريس قرب بونتواز،\nوبحبل طوله قامة\nسيعرف عنقي كم يزن ردفي.",
+  "scene": {
+    "title": "الرباعيّة",
+    "description": "الأغاني: الرباعيّة.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/villon-ballades/images/005.svg",
+    "alt": "الأغاني: الرباعيّة.",
+    "status": "placeholder",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

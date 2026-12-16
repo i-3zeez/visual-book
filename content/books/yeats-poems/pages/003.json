@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "yeats-poems",
+  "number": 3,
+  "chapter": "هناك عند حدائق الصفصاف",
+  "text": "هناك عند حدائق الصفصاف لقيتُ حبيبتي؛\nعبرت حدائق الصفصاف بقدمين صغيرتين بيضاوين كالثلج.\nطلبت منّي أن آخذ الحبّ ببساطة، كما تنمو الأوراق على الشجر؛\nلكنّي، وكنتُ شابّاً أحمق، لم أوافقها.\n\nوفي حقل عند النهر وقفنا أنا وحبيبتي،\nووضعت يدها البيضاء كالثلج على كتفي المائل.\nطلبت منّي أن آخذ الحياة ببساطة، كما ينمو العشب على السدود؛\nلكنّي كنتُ شابّاً أحمق، وأنا الآن مليء بالدموع.",
+  "scene": {
+    "title": "هناك عند حدائق الصفصاف",
+    "description": "أشعار ييتس: هناك عند حدائق الصفصاف.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/yeats-poems/images/003.svg",
+    "alt": "أشعار ييتس: هناك عند حدائق الصفصاف.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "shore",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "همس الصنوبرة (من الرعويّة الأولى)",
+    "kind": "shore",
+    "mood": "",
+    "description": "رعويّات ثيوقريطس: همس الصنوبرة (من الرعويّة الأولى).",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الكيكلوب (الرعويّة الحادية عشرة)",
+    "kind": "shore",
+    "mood": "",
+    "description": "رعويّات ثيوقريطس: الكيكلوب (الرعويّة الحادية عشرة).",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصيّادان (الرعويّة الحادية والعشرون)",
+    "kind": "shore",
+    "mood": "",
+    "description": "رعويّات ثيوقريطس: الصيّادان (الرعويّة الحادية والعشرون).",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "عيد الحصاد (من الرعويّة السابعة)",
+    "kind": "shore",
+    "mood": "",
+    "description": "رعويّات ثيوقريطس: عيد الحصاد (من الرعويّة السابعة).",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المِغزل (الرعويّة الثامنة والعشرون)",
+    "kind": "shore",
+    "mood": "",
+    "description": "رعويّات ثيوقريطس: المِغزل (الرعويّة الثامنة والعشرون).",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

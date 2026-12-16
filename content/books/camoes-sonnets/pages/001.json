@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "camoes-sonnets",
+  "number": 1,
+  "chapter": "روحي اللطيفة",
+  "text": "يا روحي اللطيفة التي رحلتِ\nمبكّرة جدّاً عن هذه الحياة ساخطة،\nاستريحي هناك في السماء إلى الأبد،\nوعشتُ أنا هنا على الأرض حزيناً دائماً.\n\nإن كان في الموطن العلويّ الذي صعدتِ إليه\nيُسمح بذكرى هذه الحياة،\nفلا تنسي ذلك الحبّ المتّقد\nالذي رأيتِه في عينيّ صافياً جدّاً.\n\nوإن رأيتِ أنّه قد يستحقّ منكِ شيئاً\nهذا الألم الذي بقي لي\nبلا علاج من فقدانكِ،\nفاسألي الله الذي قصّر أعوامكِ\nأن يأخذني إليكِ بالسرعة نفسها\nالتي أخذكِ بها من عينيّ.",
+  "scene": {
+    "title": "روحي اللطيفة",
+    "description": "سوناتات كامويش: روحي اللطيفة.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/camoes-sonnets/images/001.svg",
+    "alt": "سوناتات كامويش: روحي اللطيفة.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

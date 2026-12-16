@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "manrique-coplas",
+  "title": "أبيات في رثاء أبيه",
+  "subtitle": "مختارات",
+  "author": "خورخي مانريكي",
+  "authorDates": "نحو 1440–1479",
+  "year": 1476,
+  "category": "شعر رثاء",
+  "section": "world",
+  "language": "ar",
+  "era": "قشتالة، 1476",
+  "description": "حياتنا أنهار تمضي إلى البحر، وهو الموت: أشهر مراثي الإسبانيّة. بترجمة عربية خاصة بمَرقوم عن الأصل الإسبانيّ.",
+  "longDescription": [
+    "رثى مانريكي أباه الفارس رودريغو، فكتب في فناء الدنيا قصيدة حفظها الإسبان جيلاً بعد جيل.",
+    "المختارات خمسة عشر مقطعاً."
+  ],
+  "cover": {
+    "src": "/books/manrique-coplas/cover.svg",
+    "alt": "غلاف أبيات في رثاء أبيه",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2a2a",
+  "tags": [
+    "شعر",
+    "شعر إسباني",
+    "رثاء",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "loss",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Coplas por la muerte de su padre — Jorge Manrique (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Coplas-por-la-muerte-de-su-padre_49333",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1479، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "المقاطع 1–3، 5، 8–9، 16–17، 24–26، 33–35، 40. تُرك المقطع 36 (قتال الموريسكيّين) والمقاطع 37–39 (الدعاء المسيحيّ)، والمقطعان 4 و6.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإسبانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات إسبانيّة وبرتغاليّة: سهول قشتالة، وأنهار، وأسوار حجريّة، وسواحل الأطلسيّ، بلا أشخاص.",
+    "promptPrefix": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1479,
+    "authorDeathNote": "توفي سنة 1479م",
+    "firstPublicationYear": 1476,
+    "firstPublicationNote": "نحو 1476",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Coplas por la muerte de su padre — Jorge Manrique (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1479، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Coplas-por-la-muerte-de-su-padre_49333",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

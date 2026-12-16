@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "becquer-rimas",
+  "title": "القوافي",
+  "subtitle": "مختارات",
+  "author": "غوستافو أدولفو بيكير",
+  "authorDates": "1836–1870",
+  "year": 1871,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "إشبيلية ومدريد، 1871",
+  "description": "ما الشعر؟ أنتِ. وستعود السنونوات إلى الشرفة، لكنّ تلك التي عرفت أسماءنا لن تعود. بترجمة عربية خاصة بمَرقوم عن الأصل الإسبانيّ.",
+  "longDescription": [
+    "بيكير شاعر الرومانسيّة الإسبانيّة، ونُشرت «القوافي» بعد موته شابّاً.",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/becquer-rimas/cover.svg",
+    "alt": "غلاف القوافي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a3a",
+  "tags": [
+    "شعر",
+    "شعر إسباني",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Obras escogidas — Gustavo Adolfo Bécquer (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Obras-escogidas_53552",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد (21، 4، 7، 53، 30، 52) مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإسبانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات إسبانيّة وبرتغاليّة: سهول قشتالة، وأنهار، وأسوار حجريّة، وسواحل الأطلسيّ، بلا أشخاص.",
+    "promptPrefix": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1870,
+    "authorDeathNote": "توفي سنة 1870م",
+    "firstPublicationYear": 1871,
+    "firstPublicationNote": "نحو 1871",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Obras escogidas — Gustavo Adolfo Bécquer (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Obras-escogidas_53552",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مطلع الحكاية: الريح والأترجّة",
+    "kind": "desert",
+    "mood": "",
+    "description": "رستم وسهراب: مطلع الحكاية: الريح والأترجّة.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سهراب يسأل أمّه عن أبيه",
+    "kind": "desert",
+    "mood": "",
+    "description": "رستم وسهراب: سهراب يسأل أمّه عن أبيه.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصراع الأخير",
+    "kind": "desert",
+    "mood": "",
+    "description": "رستم وسهراب: الصراع الأخير.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "العلامة",
+    "kind": "desert",
+    "mood": "",
+    "description": "رستم وسهراب: العلامة.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

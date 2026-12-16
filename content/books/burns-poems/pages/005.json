@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "burns-poems",
+  "number": 5,
+  "chapter": "جون أندرسون يا حبيبي",
+  "text": "جون أندرسون يا حبيبي جون،\nحين تعارفنا أوّل مرّة،\nكان شعرك أسود كالغراب،\nوجبينك الجميل صافياً؛\nلكنّ جبينك الآن أصلع يا جون،\nوشعرك كالثلج؛\nفبارك الله رأسك الثلجيّ،\nجون أندرسون يا حبيبي.\n\nجون أندرسون يا حبيبي جون،\nصعدنا التلّ معاً،\nوكم من يوم سعيد يا جون\nقضيناه معاً؛\nوالآن علينا أن ننحدر يا جون،\nولكن يداً بيد سنمضي،\nوننام معاً عند السفح،\nجون أندرسون يا حبيبي.",
+  "scene": {
+    "title": "جون أندرسون يا حبيبي",
+    "description": "أشعار روبرت بيرنز: جون أندرسون يا حبيبي.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/burns-poems/images/005.svg",
+    "alt": "أشعار روبرت بيرنز: جون أندرسون يا حبيبي.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

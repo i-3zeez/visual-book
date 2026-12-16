@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "khayyam-rubaiyat",
+  "number": 1,
+  "chapter": "في مرور العمر",
+  "text": "قافلة العمر تمضي عجباً،\nفاغتنم لحظة تمرّ بالطرب.\nأيّها الساقي، ما لك تحمل همّ غد الندامى؟\nهات الكأس، فإنّ الليل يمضي.\n\nكلّ ذرّة كانت في تراب الأرض\nكانت قبلي وقبلك تاجاً وخاتماً.\nفانفض الغبار عن الوجه العزيز برفق،\nفإنّه أيضاً كان وجهاً جميلاً عزيزاً.\n\nهذه الجرّة كانت مثلي عاشقاً باكياً،\nأسير خصلة من شعر حبيب.\nوهذه العروة التي تراها على عنقها\nيدٌ كانت على عنق صاحب.\n\nكم من زمان لن نكون فيه، ويبقى العالم،\nلا اسم لنا ولا أثر.\nلم نكن قبلُ، فلم يختلّ شيء،\nولن نكون بعدُ، فيبقى الأمر كما هو.",
+  "scene": {
+    "title": "في مرور العمر",
+    "description": "الرباعيّات: في مرور العمر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/khayyam-rubaiyat/images/001.svg",
+    "alt": "الرباعيّات: في مرور العمر.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

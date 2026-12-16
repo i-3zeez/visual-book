@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "byron-poems",
+  "title": "أشعار بايرون",
+  "subtitle": "مختارات",
+  "author": "اللورد بايرون",
+  "authorDates": "1788–1824",
+  "year": 1815,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "إنجلترا واليونان، 1812–1817",
+  "description": "تمشي في البهاء كالليل الصافي، ووداع في صمت ودموع، والغابات التي لا دروب فيها، والمحيط الأزرق الداكن. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "بايرون أشهر شعراء الرومانسيّة الإنجليزيّة في زمنه، مات في اليونان سنة 1824.",
+    "المختارات أربع قصائد."
+  ],
+  "cover": {
+    "src": "/books/byron-poems/cover.svg",
+    "alt": "غلاف أشعار بايرون",
+    "overlayTitle": true
+  },
+  "accentColor": "#202a3a",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "رومانسية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "freedom",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "Childe Harold's Pilgrimage — Lord Byron (غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/5131",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1824، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ثلاث قصائد كاملة، ومقطعان من «رحلة الفارس هارولد» (النشيد الرابع، 178–179). لُطّفت القبلة في «حين افترقنا» فصارت «وداعكِ».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات بحريّة: سفن شراعيّة، وأمواج، وسواحل صخريّة تحت سماء متقلّبة، بلا أشخاص.",
+    "promptPrefix": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1824,
+    "authorDeathNote": "توفي سنة 1824م",
+    "firstPublicationYear": 1815,
+    "firstPublicationNote": "نحو 1815",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Childe Harold's Pilgrimage — Lord Byron (غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1824، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/5131",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

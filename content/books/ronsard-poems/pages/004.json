@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "ronsard-poems",
+  "number": 4,
+  "chapter": "في وجه حطّابي غابة غاستين",
+  "text": "اسمع أيّها الحطّاب، أوقف ذراعك قليلاً،\nفما تهدمه ليس أشجاراً؛\nألا ترى الدم الذي يقطر غزيراً\nمن حوريّات الغابة اللواتي يعشن تحت القشرة الصلبة؟\n\nأيّتها الغابة العالية، مسكن الطيور الصغيرة،\nلن يرعى بعد اليوم الأيّل المنعزل\nفي ظلّك، ولن تلمع أوراقك الخضر\nتحت أشعّة شمس الصيف.\n\nولن يأتي الراعي العاشق،\nمسنداً ظهره إلى شجرة، ينفخ في نايه\nذي الثقوب الأربعة، وكلبه عند قدميه،\nوعصاه في يده، يغنّي حبّه لحبيبته.\n\nكم هو صحيح أنّ المادّة تبقى\nوالصورة تضيع!",
+  "scene": {
+    "title": "في وجه حطّابي غابة غاستين",
+    "description": "أشعار رونسار: في وجه حطّابي غابة غاستين.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ronsard-poems/images/004.svg",
+    "alt": "أشعار رونسار: في وجه حطّابي غابة غاستين.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

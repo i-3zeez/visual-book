@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "villon-ballades",
+  "title": "الأغاني",
+  "subtitle": "مختارات",
+  "author": "فرانسوا فيّون",
+  "authorDates": "1431 – بعد 1463",
+  "year": 1461,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "باريس، القرن الخامس عشر",
+  "description": "شاعر باريس المشرّد يسأل: أين ثلوج الماضي؟ ويبكي شبابه الضائع، ويسخر من نفسه ومن دنياه. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ الوسيط.",
+  "longDescription": [
+    "فيّون أوّل شعراء فرنسا الكبار، طالب علم ولصّ ومنفيّ، وشعره اعتراف ساخر حزين.",
+    "المختارات: أغنية سيّدات الزمن الغابر، ومقاطع من «الوصيّة الكبرى»، وأغنية صغائر الأمور، وأغنية مسابقة بلوا، والرباعيّة."
+  ],
+  "cover": {
+    "src": "/books/villon-ballades/cover.svg",
+    "alt": "غلاف الأغاني",
+    "overlayTitle": true
+  },
+  "accentColor": "#2d2a33",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "العصور الوسطى",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "sorrow",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Œuvres complètes de François Villon (غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/12246",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1463، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "مختارات. لُطّف ذكر ما أصاب أبيلار. لم تُترجم المقاطع الكنسيّة ولا الدعاء في آخر الأغنية الأولى.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ الوسيط، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات من أوروبا الوسيطة: قلاع على التلال، وأنهار، وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1463,
+    "authorDeathNote": "اختفى أثره بعد 1463",
+    "firstPublicationYear": 1461,
+    "firstPublicationNote": "نحو 1461",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Œuvres complètes de François Villon (غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1463، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/12246",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

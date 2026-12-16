@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إيثاكا",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: إيثاكا.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في انتظار البرابرة",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: في انتظار البرابرة.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المدينة",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: المدينة.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الشموع",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: الشموع.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "قدر ما تستطيع",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: قدر ما تستطيع.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ثيرموبيلاي",
+    "kind": "city",
+    "mood": "",
+    "description": "أشعار كفافيس: ثيرموبيلاي.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

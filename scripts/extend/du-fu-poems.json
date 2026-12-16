@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "منظر الربيع",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: منظر الربيع.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ليلة مقمرة أذكر فيها إخوتي",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: ليلة مقمرة أذكر فيها إخوتي.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الصعود إلى المرتفع",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: الصعود إلى المرتفع.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "خواطر مسافر في الليل",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: خواطر مسافر في الليل.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الصعود إلى برج يويانغ",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: الصعود إلى برج يويانغ.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "إلى الناسك وِي با",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: إلى الناسك وِي با.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "أغنية عربات الحرب",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار دو فو: أغنية عربات الحرب.",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

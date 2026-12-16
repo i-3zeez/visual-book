@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "burns-poems",
+  "title": "أشعار روبرت بيرنز",
+  "subtitle": "مختارات",
+  "author": "روبرت بيرنز",
+  "authorDates": "1759–1796",
+  "year": 1788,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "أسكتلندا، 1785–1795",
+  "description": "حبيبتي كالوردة الحمراء، والأيّام الخوالي، والقلب في المرتفعات، والفأرة التي هدم المحراث عشّها، والإنسان إنسان رغم ذلك كلّه. بترجمة عربية خاصة بمَرقوم عن الأصل الأسكتلنديّ.",
+  "longDescription": [
+    "بيرنز شاعر أسكتلندا القوميّ، فلّاح نظم أغاني شعبه بلهجتهم.",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/burns-poems/cover.svg",
+    "alt": "غلاف أشعار روبرت بيرنز",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3424",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "أسكتلندا",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "friendship",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "Poems and Songs of Robert Burns (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Poems-and-Songs-of-Robert-Burns_1279",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1796، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد؛ مقاطع مختارة من «إلى فأرة» و«الإنسان إنسان».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الأسكتلنديّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزيّة من القرن التاسع عشر: ريف أخضر، وتلال، وسواحل غائمة، بلا أشخاص.",
+    "promptPrefix": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1796,
+    "authorDeathNote": "توفي سنة 1796م",
+    "firstPublicationYear": 1788,
+    "firstPublicationNote": "نحو 1788",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Poems and Songs of Robert Burns (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1796، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Poems-and-Songs-of-Robert-Burns_1279",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rudaki-poems",
+  "number": 3,
+  "chapter": "نصيحة الزمان",
+  "text": "نصحني الزمان نصيحة الأحرار،\nوالزمان إذا تأمّلته نصيحة كلّه.\n\nقال: لا تحزن على يوم سعد غيرك،\nفكم من إنسان يتمنّى يومك هذا!\n\nوقال لي الزمان: املك غضبك،\nفمن لم يكن لسانه في قيد كانت قدمه في القيد.",
+  "scene": {
+    "title": "نصيحة الزمان",
+    "description": "أشعار رودكي: نصيحة الزمان.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rudaki-poems/images/003.svg",
+    "alt": "أشعار رودكي: نصيحة الزمان.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

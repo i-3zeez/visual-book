@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "yeats-poems",
+  "number": 5,
+  "chapter": "يتمنّى أقمشة السماء",
+  "text": "لو كانت لي أقمشة السماء المطرّزة،\nالمنسوجة بالضوء الذهبيّ والفضّيّ،\nالأقمشة الزرقاء والخافتة والداكنة\nلليل والنهار والشفق،\nلفرشتُ الأقمشة تحت قدميكِ؛\nلكنّي، وأنا فقير، لا أملك إلّا أحلامي؛\nفرشتُ أحلامي تحت قدميكِ؛\nفامشي برفق، لأنّكِ تمشين على أحلامي.",
+  "scene": {
+    "title": "يتمنّى أقمشة السماء",
+    "description": "أشعار ييتس: يتمنّى أقمشة السماء.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/yeats-poems/images/005.svg",
+    "alt": "أشعار ييتس: يتمنّى أقمشة السماء.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

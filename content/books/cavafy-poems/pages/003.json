@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "cavafy-poems",
+  "number": 3,
+  "chapter": "المدينة",
+  "text": "قلتَ: «سأذهب إلى أرض أخرى، سأذهب إلى بحر آخر.\nستوجد مدينة أخرى أفضل من هذه.\nكلّ جهد لي حكم مكتوب عليه بالإخفاق؛\nوقلبي، كالميّت، مدفون.\nإلى متى يبقى عقلي في هذا الذبول؟\nأينما أدرتُ عينيّ، وأينما نظرتُ،\nأرى هنا الأطلال السود لحياتي،\nحيث قضيتُ سنين كثيرة، وأضعتها وأتلفتها».\n\nلن تجد أرضاً جديدة، ولن تجد بحاراً أخرى.\nالمدينة ستتبعك. ستطوف\nفي الشوارع نفسها. وستشيخ\nفي الأحياء نفسها، وفي البيوت نفسها سيبيضّ شعرك.\nستصل دائماً إلى هذه المدينة. أمّا إلى مكان آخر، فلا تأمل؛\nلا سفينة لك، ولا طريق.\nكما أضعت حياتك هنا\nفي هذه الزاوية الصغيرة، فقد أتلفتها في الأرض كلّها.",
+  "scene": {
+    "title": "المدينة",
+    "description": "أشعار كفافيس: المدينة.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/cavafy-poems/images/003.svg",
+    "alt": "أشعار كفافيس: المدينة.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

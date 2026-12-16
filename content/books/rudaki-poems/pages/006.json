@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rudaki-poems",
+  "number": 6,
+  "chapter": "عتاب الصديق",
+  "text": "لماذا ينبغي أن تتأذّى من الصديق بكلّ شيء؟\nفهذه الحياة هكذا: حيناً فرح وحيناً ألم.\nإن أهانك الكبير فليست إهانته عيباً،\nفإذا عاد فلاطفك برد أثر الجفاء.\n\nلا تُنسى مئة حسنة بسيّئة واحدة،\nوإن فكّرت في الشوك لم تستطع أن تأكل التمر.\nهو يغضب، وأنت تعتذر،\nفلا يمكن أن تتّخذ كلّ يوم صديقاً جديداً.",
+  "scene": {
+    "title": "عتاب الصديق",
+    "description": "أشعار رودكي: عتاب الصديق.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rudaki-poems/images/006.svg",
+    "alt": "أشعار رودكي: عتاب الصديق.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

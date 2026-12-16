@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إلى الخريف",
+    "kind": "field",
+    "mood": "",
+    "description": "أناشيد كيتس: إلى الخريف.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إلى عندليب (مختارات)",
+    "kind": "field",
+    "mood": "",
+    "description": "أناشيد كيتس: إلى عندليب (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إلى جرّة إغريقيّة (مختارات)",
+    "kind": "field",
+    "mood": "",
+    "description": "أناشيد كيتس: إلى جرّة إغريقيّة (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "حين أخاف",
+    "kind": "field",
+    "mood": "",
+    "description": "أناشيد كيتس: حين أخاف.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "حين نظرتُ أوّل مرّة في هوميروس تشابمان",
+    "kind": "field",
+    "mood": "",
+    "description": "أناشيد كيتس: حين نظرتُ أوّل مرّة في هوميروس تشابمان.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

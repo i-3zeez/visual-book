@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "shijing",
+  "title": "كتاب الأغاني الصينيّ",
+  "subtitle": "شي جينغ · مختارات",
+  "author": "شعراء الصين القدماء",
+  "authorDates": "القرن الحادي عشر–السادس ق.م",
+  "year": -600,
+  "category": "شعر شعبي",
+  "section": "world",
+  "language": "ar",
+  "era": "الصين القديمة",
+  "description": "أقدم شعر الصين: طيور الماء على الجزيرة، وشجرة الدرّاق في العرس، والقصب في الندى، والجنديّ العائد في الثلج، والفلّاحون يشكون الجرذ الكبير. بترجمة عربية خاصة بمَرقوم عن الأصل الصينيّ.",
+  "longDescription": [
+    "شي جينغ أقدم مجموعة شعريّة صينيّة، فيها 305 قصائد، وعدّها كونفوشيوس من كتب التعليم.",
+    "المختارات تسع قصائد."
+  ],
+  "cover": {
+    "src": "/books/shijing/cover.svg",
+    "alt": "غلاف كتاب الأغاني الصينيّ",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3324",
+  "tags": [
+    "شعر",
+    "شعر صيني",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "love",
+    "patience"
+  ],
+  "source": {
+    "name": "诗经 Shijing — مستودع chinese-poetry",
+    "url": "https://github.com/chinese-poetry/chinese-poetry",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 600 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "تسع قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الصينيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات صينيّة بالحبر: جبال في الضباب، وأنهار، وصنوبر، وقمر، بلا أشخاص.",
+    "promptPrefix": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -600,
+    "authorDeathNote": "مجهولون؛ جُمعت نحو القرن السادس ق.م",
+    "firstPublicationYear": -600,
+    "firstPublicationNote": "نحو 600 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "诗经 Shijing — مستودع chinese-poetry",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 600 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/chinese-poetry/chinese-poetry",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

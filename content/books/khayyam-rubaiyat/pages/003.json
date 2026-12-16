@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "khayyam-rubaiyat",
+  "number": 3,
+  "chapter": "في الأمس والغد",
+  "text": "زمناً ذهبنا في الصبا إلى المعلّم،\nوزمناً فرحنا بأن صرنا معلّمين.\nفاسمع آخر الحديث، ماذا أصابنا:\nجئنا كالماء، ومضينا كالريح.\n\nذلك القصر الذي كان يزاحم الفلك بجنبه،\nوكان الملوك يضعون وجوههم على عتبته،\nرأينا على شُرفته يمامة\nجالسة تقول: أين؟ أين؟ أين؟\n\nشقّ ضوء القمر ذيل الليل بنوره،\nفاغتنم لحظة، فلن تجد أطيب منها.\nطِب نفساً ولا تفكّر، فإنّ القمر كثيراً\nسيسطع على التراب، واحداً بعد واحد.\n\nما أطيب نسيم النوروز على وجه الورد،\nوما أطيب الوجه المشرق في صحن المرج.\nكلّ ما تقوله عن الأمس الذي مضى ليس طيّباً،\nفطب نفساً، ولا تتحدّث عن الأمس، فاليوم طيّب.",
+  "scene": {
+    "title": "في الأمس والغد",
+    "description": "الرباعيّات: في الأمس والغد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/khayyam-rubaiyat/images/003.svg",
+    "alt": "الرباعيّات: في الأمس والغد.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الهجرة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: الهجرة.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "التمائم",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: التمائم.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "غينكو بيلوبا",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: غينكو بيلوبا.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "من يعرف نفسه",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: من يعرف نفسه.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "في التنفّس نعمتان",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: في التنفّس نعمتان.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الحكمة",
+    "kind": "desert",
+    "mood": "",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: الحكمة.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 2,
+  "chapter": "يبكي في قلبي",
+  "text": "يبكي في قلبي\nكما يمطر على المدينة؛\nفما هذا الفتور\nالذي ينفذ إلى قلبي؟\n\nيا صوت المطر العذب\nعلى الأرض وعلى السطوح!\nلقلب يضجر\nيا لغناء المطر!\n\nيبكي بلا سبب\nفي هذا القلب الذي يشمئزّ.\nماذا! ألا خيانة؟\nهذا الحداد بلا سبب.\n\nإنّه أسوأ الألم\nألّا تعرف لماذا،\nبلا حبّ ولا كراهية،\nفي قلبي كلّ هذا الألم!",
+  "scene": {
+    "title": "يبكي في قلبي",
+    "description": "أشعار فيرلين: يبكي في قلبي.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/002.svg",
+    "alt": "أشعار فيرلين: يبكي في قلبي.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

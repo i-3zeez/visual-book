@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "horace-odes",
+  "number": 2,
+  "chapter": "اقطف يومك (1: 11)",
+  "text": "لا تسألي يا لوكونويه، فالعلم بذلك محجوب،\nأيّ نهاية قُدّرت لي ولك،\nولا تجرّبي حسابات المنجّمين البابليّين.\nخير لك أن تصبري على ما يكون، أيّاً كان:\nسواء قُدّر لنا شتاءات كثيرة، أو كان هذا آخرها،\nهذا الذي يكسر الآن بحر تيرّينيا\nعلى صخور الشاطئ المقابلة.\nكوني حكيمة، صفّي الشراب، وفي العمر القصير\nاقطعي الأمل الطويل. ونحن نتكلّم يكون الزمن الحسود قد فرّ:\nفاقطفي يومك، ولا تثقي بالغد إلّا أقلّ الثقة.",
+  "scene": {
+    "title": "اقطف يومك (1: 11)",
+    "description": "أناشيد هوراس: اقطف يومك (1: 11).",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/horace-odes/images/002.svg",
+    "alt": "أناشيد هوراس: اقطف يومك (1: 11).",
+    "status": "placeholder",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

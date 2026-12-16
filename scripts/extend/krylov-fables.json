@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "forest",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الرباعيّ الموسيقيّ",
+    "kind": "forest",
+    "mood": "",
+    "description": "حكايات كريلوف: الرباعيّ الموسيقيّ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "البجعة والكراكي والسرطان",
+    "kind": "forest",
+    "mood": "",
+    "description": "حكايات كريلوف: البجعة والكراكي والسرطان.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفيل والكلب الصغير",
+    "kind": "forest",
+    "mood": "",
+    "description": "حكايات كريلوف: الفيل والكلب الصغير.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "القرد والنظّارات",
+    "kind": "forest",
+    "mood": "",
+    "description": "حكايات كريلوف: القرد والنظّارات.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "حساء ديميان",
+    "kind": "forest",
+    "mood": "",
+    "description": "حكايات كريلوف: حساء ديميان.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

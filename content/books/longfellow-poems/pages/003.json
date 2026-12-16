@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "longfellow-poems",
+  "number": 3,
+  "chapter": "السهم والأغنية",
+  "text": "أطلقتُ سهماً في الهواء،\nفسقط على الأرض، لا أعرف أين؛\nفقد طار سريعاً جدّاً، حتّى إنّ البصر\nلم يستطع أن يتبعه في طيرانه.\n\nتنفّستُ أغنية في الهواء،\nفسقطت على الأرض، لا أعرف أين؛\nفمن ذا الذي له بصر حادّ قويّ\nيتبع طيران أغنية؟\n\nوبعد زمن طويل، طويل، في سنديانة\nوجدتُ السهم، ما زال غير مكسور؛\nوالأغنية، من أوّلها إلى آخرها،\nوجدتُها ثانية في قلب صديق.",
+  "scene": {
+    "title": "السهم والأغنية",
+    "description": "مزمور الحياة: السهم والأغنية.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/longfellow-poems/images/003.svg",
+    "alt": "مزمور الحياة: السهم والأغنية.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 7,
+  "chapter": "أشاقتك أظعان لليلى (١)",
+  "form": "verse",
+  "text": "أشاقتك أظعان لليلى\nيوم ناظرة بواكر\n\nفي الآل ترفعها الحدا\nة كأنها سحق مواقر\n\nكظباء وجرة ساقهن\nإلى ظلال السدر ناجر\n\nوقدت به الشعرى فآ\nلفت الخدود بها الهواجر\n\nيا ليلة قد بتها\nبجدود نوم العين ساهر\n\nوردت علي همومها\nولكل واردة مصادر\n\nإما تباشرك الهمو\nم فإنها داء مخامر\n\nولقد تقضيها الصر\nيمة عنك والقلق العذافر\n\nهلا غضبت لرحل جا\nرك إذ تنبذه حضاجر\n\nأغررتني وزعمت\nك لابن بالصيف تامر\n\nفلقد صدقت فهل تخا\nف بأن تدور بك الدوائر\n\nوأمرتني كيما أجا\nمع أسرة فيها مقاذر",
+  "scene": {
+    "title": "أشاقتك أظعان لليلى",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/007.svg",
+    "alt": "أشاقتك أظعان لليلى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

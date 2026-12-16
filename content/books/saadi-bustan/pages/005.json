@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "saadi-bustan",
+  "number": 5,
+  "chapter": "الشيخ في طريق الحجاز",
+  "text": "سمعتُ أنّ شيخاً في طريق الحجاز\nكان يصلّي ركعتين عند كلّ خطوة.\n\nكان في طريق الله ماضياً بحماسة\nلا ينزع شوك المغيلان من قدمه.\n\nثمّ في آخر الأمر، من وسوسة خاطره المضطرب،\nأعجبه في نظره عمله.\n\nفوقع بتلبيس إبليس في البئر:\n«لا يمكن أن يُسلك الطريق أحسن من هذا».\n\nولولا أنّ رحمة الحقّ أدركته\nلأمال غروره رأسه عن الجادّة.\n\nفناداه هاتف من الغيب:\n«يا أيّها السعيد المبارك الطبع،\n\nلا تظنّ إن أدّيت طاعة\nأنّك جئت هذه الحضرة بهديّة.\n\nإنّ إراحة قلب بإحسان\nخير من ألف ركعة في كلّ منزل».",
+  "scene": {
+    "title": "الشيخ في طريق الحجاز",
+    "description": "البستان: الشيخ في طريق الحجاز.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/saadi-bustan/images/005.svg",
+    "alt": "البستان: الشيخ في طريق الحجاز.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

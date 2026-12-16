@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 9,
+  "chapter": "رائيّة التهامي (الأبيات ٨١–٨٧)",
+  "form": "verse",
+  "text": "والناس مشتبهون في إيرادهم\nوتباين الأقوام في الأصدار\n\nعمري لقد أوطأتهم طرق العلى\nفعموا ولم يقفوا على آثاري\n\nلو أبصروا بقلوبهم لاستبصروا\nوعمى البصائر من عمى الأبصار\n\nهلا سعوا سعي الكرام فأدركوا\nأو سلموا لمواقع الأقدار\n\nذهب التكرم والوفاء من الورى\nوتصرما إلا من الأشعار\n\nوفشت خيانات الثقات وغيرهم\nحتى اتهمنا رؤية الأبصار\n\nولربما اعتضد الحليم بجاهل\nلا خير في يمنى بغير يسار",
+  "scene": {
+    "title": "والناس مشتبهون في إيرادهم",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/009.svg",
+    "alt": "والناس مشتبهون في إيرادهم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

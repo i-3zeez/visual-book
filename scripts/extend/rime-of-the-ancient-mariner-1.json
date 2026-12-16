@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "ship",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأوّل",
+    "kind": "ship",
+    "mood": "",
+    "description": "قصيدة البحّار القديم: القسم الأوّل.",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "القسم الثاني",
+    "kind": "ship",
+    "mood": "",
+    "description": "قصيدة البحّار القديم: القسم الثاني.",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "anxiety"
+    ]
+   }
+  ]
+ }
+}

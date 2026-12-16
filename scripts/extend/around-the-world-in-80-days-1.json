@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: فيه يقبل فيلياس فوغ وباسبارتو أحدُهما الآخرَ سيّداً وخادماً",
+    "kind": "city",
+    "mood": "",
+    "description": "حول العالم في ثمانين يوماً: الفصل الأول: فيه يقبل فيلياس فوغ وباسبارتو أحدُهما الآخرَ سيّداً وخادماً.",
+    "prompt": "19th century french painting, stone streets and harbours, sailing ships, evening light on rooftops, no people in foreground, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني: فيه يقتنع باسبارتو بأنّه وجد أخيراً ما يتمنّاه",
+    "kind": "city",
+    "mood": "",
+    "description": "حول العالم في ثمانين يوماً: الفصل الثاني: فيه يقتنع باسبارتو بأنّه وجد أخيراً ما يتمنّاه.",
+    "prompt": "19th century french painting, stone streets and harbours, sailing ships, evening light on rooftops, no people in foreground, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

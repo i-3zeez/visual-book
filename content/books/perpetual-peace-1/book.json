@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "perpetual-peace-1",
+  "title": "نحو السلام الدائم",
+  "subtitle": "الجزء الأول · المواد التمهيدية",
+  "author": "إيمانويل كانط",
+  "authorDates": "1724–1804",
+  "year": 1795,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "كونيغسبرغ، عصر التنوير",
+  "description": "معاهدة سلام يكتبها فيلسوف: لا جيوش دائمة، ولا ديون للحرب، ولا تدخّل في شؤون الدول، ولا وسائل تقتل الثقة بعد الحرب. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "كتب كانط «نحو السلام الدائم» في صورة معاهدة بموادّ وملاحق، سنة 1795، فصار أصلاً لفكرة القانون الدولي وعصبة الأمم.",
+    "الجزء الأول: التمهيد الساخر عن لافتة النُّزُل، والقسم الأوّل كاملاً: المواد التمهيدية الستّ وشرحها."
+  ],
+  "cover": {
+    "src": "/books/perpetual-peace-1/cover.svg",
+    "alt": "غلاف نحو السلام الدائم",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e3a34",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "السلام",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "hope",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Perpetual Peace: A Philosophical Essay — Immanuel Kant، ترجمة ماري كامبل سميث (1903، ملك عام)، طبعة مشروع غوتنبرغ رقم 50922 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Perpetual-Peace-A-Philosophical-Essay_50922",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1804، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "fidelityNote": "الترجمة كاملة لتمهيد كانط والقسم الأوّل عن ترجمة سميث، دون حواشي المترجمة. وصار «تحايل اليسوعيّين» «تحايل المتحذلقين»، وحُذفت عبارة «أحكام الله» في نتيجة الحرب. التالي: القسم الثاني (المواد النهائية).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن ترجمة ماري كامبل سميث الإنجليزية، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات ألمانية من أواخر القرن الثامن عشر: مدينة بلطيقية قديمة، ومكتبات وقاعات درس، وسماء صافية فوق الأسطح، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "late 18th-century german painting, old baltic town, libraries and lecture halls, clear sky over rooftops, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1804,
+    "authorDeathNote": "12 فبراير 1804، كونيغسبرغ",
+    "firstPublicationYear": 1795,
+    "firstPublicationNote": "كونيغسبرغ 1795؛ وترجمة سميث الإنجليزية 1903",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Perpetual Peace: A Philosophical Essay — Immanuel Kant، ترجمة ماري كامبل سميث (1903، ملك عام)، طبعة مشروع غوتنبرغ رقم 50922 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1804، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Perpetual-Peace-A-Philosophical-Essay_50922",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "groundwork-metaphysics-morals-1",
+  "title": "تأسيس ميتافيزيقا الأخلاق",
+  "subtitle": "الجزء الأول · التصدير",
+  "author": "إيمانويل كانط",
+  "authorDates": "1724–1804",
+  "year": 1785,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "كونيغسبرغ، عصر التنوير",
+  "description": "لماذا يجب أن تقوم الأخلاق على العقل المحض لا على التجربة؟ تصدير كانط لكتابه الذي وضع فيه «الأمر المطلق». بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "«تأسيس ميتافيزيقا الأخلاق» أوجز كتب كانط في الأخلاق وأشهرها، وفيه الإرادة الخيّرة والواجب والأمر المطلق.",
+    "الجزء الأول: التصدير كاملاً: قسمة الفلسفة، وضرورة فلسفة أخلاقية محضة مُنقّاة من كلّ تجريبي، وخطّة الكتاب في ثلاثة أقسام."
+  ],
+  "cover": {
+    "src": "/books/groundwork-metaphysics-morals-1/cover.svg",
+    "alt": "غلاف تأسيس ميتافيزيقا الأخلاق",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303a",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "الأخلاق",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Fundamental Principles of the Metaphysic of Morals — Immanuel Kant، ترجمة توماس كينغزميل أبوت (ت 1913، ملك عام)، طبعة مشروع غوتنبرغ رقم 5682 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Fundamental-Principles-of-the-Metaphysic-of-Morals_5682",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1804، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "fidelityNote": "الترجمة كاملة للتصدير عن ترجمة أبوت الإنجليزية، مع تصحيح موضع اضطرب فيه نصّها («فلسفة أخلاقية محضة مُنقّاة من كلّ تجريبي») على معنى الأصل الألماني. والمصطلحات على ما في كتب كانط الأخرى في مَرقوم: «قَبليّ» و«المحض» و«تأليفي». التالي: القسم الأوّل «الإرادة الخيّرة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن ترجمة توماس أبوت الإنجليزية، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات ألمانية من أواخر القرن الثامن عشر: مدينة بلطيقية قديمة، ومكتبات وقاعات درس، وسماء صافية فوق الأسطح، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "late 18th-century german painting, old baltic town, libraries and lecture halls, clear sky over rooftops, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1804,
+    "authorDeathNote": "12 فبراير 1804، كونيغسبرغ",
+    "firstPublicationYear": 1785,
+    "firstPublicationNote": "ريغا 1785؛ وترجمة أبوت الإنجليزية 1873",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Fundamental Principles of the Metaphysic of Morals — Immanuel Kant، ترجمة توماس كينغزميل أبوت (ت 1913، ملك عام)، طبعة مشروع غوتنبرغ رقم 5682 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1804، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Fundamental-Principles-of-the-Metaphysic-of-Morals_5682",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

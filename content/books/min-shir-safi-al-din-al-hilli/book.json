@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-safi-al-din-al-hilli",
+  "title": "من شعر صفيّ الدين الحلّي",
+  "subtitle": "الفخر والوصف",
+  "author": "صفيّ الدين الحلّي",
+  "authorDates": "677–750هـ / 1278–1349م",
+  "language": "ar",
+  "era": "العصر المملوكي، الحلّة وماردين والقاهرة",
+  "year": 1330,
+  "category": "شعر",
+  "description": "مختارات من ديوان صفيّ الدين الحلّي، أوّلها نونيّته «سلي الرماح العوالي عن معالينا» ومنها «بيض صنائعنا سود وقائعنا خضر مرابعنا حمر مواضينا»، وقصائد في الوصف والرثاء.",
+  "longDescription": [
+    "عبد العزيز بن سرايا من الحلّة بالعراق، تنقّل بين ماردين والقاهرة، وكان أكبر شعراء عصره، ألّف في البديع والزجل.",
+    "شعره مزيج من الجزالة القديمة والزخرف البديعي الذي غلب على عصره."
+  ],
+  "cover": {
+    "src": "/books/min-shir-safi-al-din-al-hilli/cover.svg",
+    "alt": "غلاف من شعر صفيّ الدين الحلّي",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a2a",
+  "tags": [
+    "شعر مملوكي",
+    "فخر",
+    "وصف"
+  ],
+  "moods": [
+    "pride",
+    "wonder",
+    "joy"
+  ],
+  "source": {
+    "name": "«ديوان صفيّ الدين الحلّي» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0750AH/blob/master/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1278–1349م.",
+    "fidelityNote": "مختارات: 3 قصائد (148 بيتاً) من «ديوان صفيّ الدين الحلّي» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا قصيدة فيها غزل حسّي وأخرى فيها سخرية من الصيام."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات لمدن إسلامية قديمة: قباب ومآذن وأسواق ونهر وقلاع، بلا أشخاص بارزين.",
+    "promptPrefix": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1349,
+    "authorDeathNote": "توفي ببغداد",
+    "firstPublicationYear": 1330,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان صفيّ الدين الحلّي» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0750AH/blob/master/data/0750SafiDinHilli/0750SafiDinHilli.Diwan/0750SafiDinHilli.Diwan.ShamAY0037951-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

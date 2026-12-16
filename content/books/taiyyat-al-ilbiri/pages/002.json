@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 2,
+  "chapter": "تائيّة الإلبيري (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "هو الغضب المهند ليس ينبو\nتصيب به مقاتل من ضربتا\n\nوكنز لا تخاف عليه لصا\nخفيف الحمل يوجد حيث كنتا\n\nيزيد بكثرة الإنفاق منه\nوينقص أن به كفا شددتا\n\nفلو قد ذقت من حلواه طعما\nلآثرت التعلم واجتهدتا\n\nولم يشغلك عنه هوى مطاع\nولا دنيا بزخرفها فتنتا\n\nولا ألهاك عنه أنيق روض\nولا خدر بربربه كلفتا\n\nفقوت الروح أرواح المعاني\nفإن أعطاكه الله أخذتا\n\nوإن أوتيت فيه طويل باع\nوقال الناس إنك قد سبقتا\n\nفلا تأمن سؤال الله عنه\nبتوبيخ علمت فهل عملتا\n\nفرأس العلم تقوى الله حقا\nوليس بأن يقال لقد رأستا",
+  "scene": {
+    "title": "هو الغضب المهند ليس",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/002.svg",
+    "alt": "هو الغضب المهند ليس",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

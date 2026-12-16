@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "لماذا تأخّر الموت",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: لماذا تأخّر الموت.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "صباح اليوم الأخير",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: صباح اليوم الأخير.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "اللذّة والألم",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: اللذّة والألم.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قصائد في السجن",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: قصائد في السجن.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "لا يحلّ للمرء أن يقتل نفسه",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: لا يحلّ للمرء أن يقتل نفسه.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "اعتراض كيبيس",
+    "kind": "room",
+    "mood": "",
+    "description": "فيدون: اعتراض كيبيس.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

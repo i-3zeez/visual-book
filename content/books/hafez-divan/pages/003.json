@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "hafez-divan",
+  "number": 3,
+  "chapter": "كنّا نرجو من الأصحاب وفاءً",
+  "text": "كنّا نرجو من الأصحاب وفاءً،\nفإذا الذي ظننّاه خطأ.\n\nمتى تُثمر شجرة الصداقة؟\nأمّا الآن فقد مضينا، وزرعنا بذرة.\n\nلم يكن الجدال من سنّة الدراويش،\nوإلّا لكان لنا معك حكايات.\n\nكانت طريقة عينك خداع الحرب،\nفأخطأنا وحسبناها صلحاً.\n\nلم تصِر شجرة حسنك آسرة للقلوب من نفسها،\nبل نحن وكّلنا بها أنفاس همّتنا.\n\nمضت دقائق كثيرة، ولم يشكُ أحد،\nولم نترك جانب الحرمة.\n\nقال: يا حافظ، أنت أعطيتنا قلبك،\nولم نُرسل إلى أحد جابياً.",
+  "scene": {
+    "title": "كنّا نرجو من الأصحاب وفاءً",
+    "description": "الديوان: كنّا نرجو من الأصحاب وفاءً.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/hafez-divan/images/003.svg",
+    "alt": "الديوان: كنّا نرجو من الأصحاب وفاءً.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

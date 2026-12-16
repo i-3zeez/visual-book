@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-muhalhil",
+  "number": 5,
+  "chapter": "أليلتنا بذي حسم أنيري (٢)",
+  "form": "verse",
+  "text": "ينوء بصدره والرمح فيه\nويخلجه خدب كالبعير\n\nقتيل ما قتيل المرء عمرو\nوجساس بن مرة ذو ضرير\n\nكأن التابع المسكين فيها\nأجير في حدابات الوقير\n\nعلى أن ليس عدلا من كليب\nإذا خاف المغار من المغير\n\nعلى أن ليس عدلا من كليب\nإذا طرد اليتيم عن الجزور\n\nعلى أن ليس عدلا من كليب\nإذا ما ضيم جار المستجير\n\nعلى أن ليس عدلا من كليب\nإذا ضاقت رحيبات الصدور\n\nعلى أن ليس عدلا من كليب\nإذا خاف المخوف من الثغور\n\nعلى أن ليس عدلا من كليب\nإذا طالت مقاساة الأمور\n\nعلى أن ليس عدلا من كليب\nإذا هبت رياح الزمهرير\n\nعلى أن ليس عدلا من كليب\nإذا وثب المثار على المثير\n\nعلى أن ليس عدلا من كليب\nإذا عجز الغني عن الفقير",
+  "scene": {
+    "title": "ينوء بصدره والرمح فيه",
+    "description": "قبر عند نخلة في سهل ممتدّ تحت سماء غائمة.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-muhalhil/images/005.svg",
+    "alt": "ينوء بصدره والرمح فيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "revolt"
+  ]
+}

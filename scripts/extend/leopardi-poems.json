@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "اللانهاية",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أناشيد ليوباردي: اللانهاية.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إلى سيلفيا",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أناشيد ليوباردي: إلى سيلفيا.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سبت القرية",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أناشيد ليوباردي: سبت القرية.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مساء يوم العيد",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أناشيد ليوباردي: مساء يوم العيد.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

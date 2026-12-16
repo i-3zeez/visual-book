@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tagore-gitanjali",
+  "number": 7,
+  "chapter": "نهر الحياة (٦٩)",
+  "text": "نهر الحياة نفسه الذي يجري في عروقي ليلاً ونهاراً يجري في العالم، ويرقص في إيقاع موزون.\n\nإنّها الحياة نفسها التي تنبثق بالفرح من تراب الأرض في أعشاب لا تُحصى، وتنفجر في أمواج صاخبة من الأوراق والأزهار.\n\nإنّها الحياة نفسها التي تهتزّ في مهد المحيط، مهد الميلاد والموت، في المدّ والجزر.\n\nأحسّ أنّ أعضائي تتمجّد بلمسة عالم الحياة هذا، وأنّ فخري من نبض حياة العصور يرقص في دمي في هذه اللحظة.",
+  "scene": {
+    "title": "نهر الحياة (٦٩)",
+    "description": "جيتانجالي: نهر الحياة (٦٩).",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tagore-gitanjali/images/007.svg",
+    "alt": "جيتانجالي: نهر الحياة (٦٩).",
+    "status": "placeholder",
+    "prompt": "indian painting, rivers, flowering trees, distant temples at sunset, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

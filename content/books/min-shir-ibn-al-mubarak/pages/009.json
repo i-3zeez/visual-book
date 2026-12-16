@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 9,
+  "chapter": "إن الذين تروا حفوا شواربهم",
+  "form": "verse",
+  "text": "إن الذين تروا حفوا شواربهم\nتخفى جراحتها في جنب مغرور\n\nهم الصعاليك إلا أن بأسهم\nبث الشهادات للأيتام بالزور\n\nما راعني منهم إلا قلانسهم\nلبس العداة لهم يوما بمسرور\n\nقوم قلانسهم كالرمح طعنتها\nوتحتها كل ذنب السرج مشهور\n\nقوم إذا غضبوا كانت رماحهم\nعلى المساكين والغلات والدور\n\nكم كسرة بجريش الملح تأكلها\nألذ من ثمرة تحشى بزنبزر\n\nكم من أكلة قربت للهلك صاحبها\nكحبة الفخ دقن عنق عصفور",
+  "scene": {
+    "title": "إن الذين تروا حفوا",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/009.svg",
+    "alt": "إن الذين تروا حفوا",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 5,
+  "chapter": "إن عرسي قد آذنتني أخيرا (٥)",
+  "form": "verse",
+  "text": "جعل السعد والقنان يمينا\nوالمروراة شأمة وحفيرا\n\nعامدا للقنان ينضو رياضا\nوطرادا من الذناب ودورا\n\nويخافان عامرا عامر الخض\nر وكان الذناب منه مصيرا\n\nراميا أخشن المناكب لا يش\nخص قد هره الهوادي هريرا\n\nثاويا ماثلا يقلب زرقا\nرمها القين بالعيون حشورا\n\nشرقات بالسم من صلبي\nوركوضا من السراء طحورا\n\nذات حنو ملساء تسمع منها\nتحت ما تنبض الشمال زفيرا\n\nيبعث العزف والترنم منها\nونزير إلى الخميس نزيرا\n\nلاصق يكلأ الشريعة لا يغ\nفي فواقا مدمرا تدميرا",
+  "scene": {
+    "title": "جعل السعد والقنان يمينا",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/005.svg",
+    "alt": "جعل السعد والقنان يمينا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

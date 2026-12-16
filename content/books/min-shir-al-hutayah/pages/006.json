@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 6,
+  "chapter": "افي ما خلا من سالف العيش تدكر (٣)",
+  "form": "verse",
+  "text": "عطفنا الجياد الجرد حول بيوتكم\nإذا الخيل مسقاها زبالة أو يسر\n\nيجلن بفتيان الوغى بأكفهم\nردينية سمر أسنتها حمر\n\nإذا أجحفت بالناس شهباء صعبة\nلها حرجف مما يقل بها القتر\n\nنصبنا وكان المجد منا سجية\nقدورا، وقد تشقى بأسيافنا الجزر\n\nومنا المحامي من وراء ذماركم\nونمنع أخراكم إذا ضيع الدبر",
+  "scene": {
+    "title": "عطفنا الجياد الجرد حول",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/006.svg",
+    "alt": "عطفنا الجياد الجرد حول",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 14,
+  "chapter": "عفا بطن قو من سليمى فعالز (٥)",
+  "form": "verse",
+  "text": "فأوردهن المور حمامة\nعلى كل إجريائها هو رائز\n\nيكلفها طورا مداه إذا التوى\nبه الورد واعوجت عليه المجاوز\n\nمحام على عوراتها لا يروعها\nخيال، ولار امي الوحوش المناهز\n\nفأصبح فوق النشز نشز حمامة\nله مركض في مستوى الأرض بارز\n\nوظلت تفالى باليفاع كأنها\nرماح نحاها وجهة الريح راكز",
+  "scene": {
+    "title": "فأوردهن المور حمامة",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/014.svg",
+    "alt": "فأوردهن المور حمامة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

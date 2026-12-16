@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "istibdad-al-mamalik-1",
+  "title": "استبداد المماليك",
+  "subtitle": "الجزء الأول",
+  "author": "جرجي زيدان",
+  "authorDates": "1861–1914",
+  "language": "ar",
+  "era": "روايات تاريخ الإسلام",
+  "year": 1893,
+  "category": "رواية تاريخية",
+  "description": "القاهرة في أيام علي بك الكبير: تاجر يُظلم في وكالة الصابون، والمماليك يتصرّفون في أموال الناس وأرواحهم.",
+  "longDescription": [
+    "من روايات زيدان الأولى، عن مصر في القرن الثامن عشر واستبداد المماليك بأهلها، وفيها علي بك الكبير ومحمد بك أبو الذهب.",
+    "يضمّ هذا الجزء: أبطال الرواية، و«في وكالة الصابون»، و«في قلعة القاهرة»."
+  ],
+  "cover": {
+    "src": "/books/istibdad-al-mamalik-1/cover.svg",
+    "alt": "غلاف استبداد المماليك",
+    "overlayTitle": true
+  },
+  "accentColor": "#5f542a",
+  "tags": [
+    "رواية تاريخية",
+    "جرجي زيدان",
+    "المماليك",
+    "مصر العثمانية"
+  ],
+  "moods": [
+    "revolt",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«استبداد المماليك» لـجرجي زيدان، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1331JurjiZaydan/1331JurjiZaydan.IstibdadMamalik/1331JurjiZaydan.IstibdadMamalik.Hindawi092031406-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1914م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في طبعة مؤسسة هنداوي بعد حذف صفحة العنوان والفهرس وأرقام الصفحات والحواشي. هذا الجزء من أوّل العمل، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "novels",
+  "pageCount": 16,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين الواقعية الدافئة للقصور والأسواق والصحارى، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1914,
+    "authorDeathNote": "توفي بالقاهرة في 21 يوليو 1914م",
+    "firstPublicationYear": 1893,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1914م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1331JurjiZaydan/1331JurjiZaydan.IstibdadMamalik/1331JurjiZaydan.IstibdadMamalik.Hindawi092031406-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1914م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15T23:58:38Z) بعد عرض قائمة رفّ الروايات والمسرح (٥٧ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

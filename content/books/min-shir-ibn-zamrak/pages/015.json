@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 15,
+  "chapter": "ريحانة الفجر قد أطلت (٣)",
+  "form": "verse",
+  "text": "ومن لمثلي ببث نجوى\nللبدر في رفرف السحاب\n\nعزائم الصبر فيك حلت\nوعقدة الصبر تذخر\n\nقد أكثرت منك ما استقلت\nوليت لو كنت تشعر\n\nكم ليلة بتها وبتا\nضدين في السهد والرقاد\n\nأسامر النجم فيك حتى\nعلمت أجفانها السهاد\n\nارقب بدر الدجى وأنتا\nقد لحت في هالة الفؤاد\n\nنفسي وليت ما تولت\nولم تكن عنك تنفر\n\nلو سمتها الهجر ما تولت\nولم تكن عنك تنفر\n\nعلمها الصبر في الحروب\nسلطاننا عاقد البنود\n\nمعفر الصيد للجنوب\nأعز من حف بالجنود\n\nنصرت بالرعب في القلوب\nوالبيض لم تبرح الغمود\n\nعناية الله فيه حلت\nبسعده الدين ينصر",
+  "scene": {
+    "title": "ومن لمثلي ببث نجوى",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/015.svg",
+    "alt": "ومن لمثلي ببث نجوى",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 2,
+  "chapter": "مقصورة ابن دريد (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "إذا ذوى الغصن الرطيب فاعلمن\nأن قصاراه نفاذ وتوى\n\nشجيت لا بل أجرضتني غصة\nعنودها أقتل لي من الشجى\n\nإن يحم عن عيني البكا تجلدي\nفالقلب موقوف على سبل البكا\n\nلو كانت الأحلام ناجتني بما\nألقاه يقظان لأصماني الردى\n\nمنزلة ما خلتها يرضى بها\nلنفسه ذو أرب ولا حجى\n\nشيم سحاب خلب بارقه\nوموقف بين ارتجاء ومنى\n\nفي كل يوم منزل مستوبل\nيشتف ماء مهجتي أو مجتوى\n\nما خلت أن الدهر يثنيني على\nضراء لا يرضى بها ضب الكدى\n\nأرمق العيش على برص فإن\nرمت ارتشافا رمت صعب المنتهى\n\nأراجع لي الدهر حولا كاملا\nإلى الذي عود أم لا يرتجى يا",
+  "scene": {
+    "title": "إذا ذوى الغصن الرطيب",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/002.svg",
+    "alt": "إذا ذوى الغصن الرطيب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

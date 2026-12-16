@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "علم الأخلاق",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الأخلاق: علم الأخلاق.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الضمير",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الأخلاق: الضمير.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحكم الأخلاقي",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الأخلاق: الحكم الأخلاقي.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مذاهب علم الأخلاق ونظرياته",
+    "kind": "study",
+    "mood": "",
+    "description": "كتاب الأخلاق: مذاهب علم الأخلاق ونظرياته.",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

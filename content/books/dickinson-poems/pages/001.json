@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "dickinson-poems",
+  "number": 1,
+  "chapter": "الأمل",
+  "text": "الأمل هو ذلك الشيء ذو الريش\nالذي يحطّ في الروح،\nويغنّي اللحن بلا كلمات،\nولا يتوقّف أبداً.\n\nوأعذب ما يُسمع في العاصفة،\nولا بدّ أن تكون العاصفة قاسية\nحتّى تُربك الطائر الصغير\nالذي أدفأ كثيرين.\n\nسمعته في أبرد البلاد،\nوعلى أغرب البحار؛\nومع ذلك لم يطلب قطّ، في أشدّ الضيق،\nكسرة منّي.",
+  "scene": {
+    "title": "الأمل",
+    "description": "أشعار إميلي ديكنسون: الأمل.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/dickinson-poems/images/001.svg",
+    "alt": "أشعار إميلي ديكنسون: الأمل.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

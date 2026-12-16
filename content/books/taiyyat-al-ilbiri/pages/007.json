@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 7,
+  "chapter": "تائيّة الإلبيري (الأبيات ٦١–٧٠)",
+  "form": "verse",
+  "text": "تقطعني على التفريط لوما\nوبالتفريط دهرك قد قطعتا\n\nوفي صغري تخوفني المنايا\nوما تجري ببالك حين شختا\n\nوكنت مع الصبا أهدى سبيلا\nفما لك بعد شيبك قد نكستا\n\nوها أنا لم أخض بحر الخطايا\nكما قد خضته حتى غرقتا\n\nولم أشرب حميا أم دفر\nوأنت شربتها حتى سكرتا\n\nولم أحلل بواد فيه ظلم\nوأنت حللت فيه وانهمكتا\n\nولم أنشأ بعصر فيه نفع\nوأنت نشأت فيه وما انتفعتا\n\nوقد صاحبت أعلاما كبارا\nولم أرك اقتديت بمن صحبتا\n\nوناداك الكتاب فلم تجبه\nونهنهك المشيب فما انتبهتا\n\nليقبح بالفتى فعل التصابي\nوأقبح منه شيخ قد تفتى",
+  "scene": {
+    "title": "تقطعني على التفريط لوما",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/007.svg",
+    "alt": "تقطعني على التفريط لوما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

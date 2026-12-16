@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "yeats-poems",
+  "title": "أشعار ييتس",
+  "subtitle": "مختارات",
+  "author": "وليم بتلر ييتس",
+  "authorDates": "1865–1939",
+  "year": 1919,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "أيرلندا، 1888–1919",
+  "description": "سأنهض الآن وأمضي إلى إنيسفري، وحين تشيخين وتشيبين، والبجع البرّيّ في كول، وأقمشة السماء المطرّزة. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "ييتس شاعر أيرلندا الأكبر، نال جائزة نوبل سنة 1923.",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/yeats-poems/cover.svg",
+    "alt": "غلاف أشعار ييتس",
+    "overlayTitle": true
+  },
+  "accentColor": "#24302a",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "أيرلندا",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "love",
+    "serenity"
+  ],
+  "source": {
+    "name": "Poems — W. B. Yeats (غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/38877",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1939، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزيّة من القرن التاسع عشر: ريف أخضر، وتلال، وسواحل غائمة، بلا أشخاص.",
+    "promptPrefix": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1939,
+    "authorDeathNote": "توفي سنة 1939م",
+    "firstPublicationYear": 1919,
+    "firstPublicationNote": "نحو 1919",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Poems — W. B. Yeats (غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1939، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/38877",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

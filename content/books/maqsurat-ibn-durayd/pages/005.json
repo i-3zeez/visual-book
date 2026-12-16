@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 5,
+  "chapter": "مقصورة ابن دريد (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "فاستنزل الزباء قسرا وهي من\nعقاب لوح الجو أعلى منتمى وسيف\n\nفجرع الأحبوش سما ناقعا\nواحتل من غمدان محراب الدمى\n\nثم ابن هند باشرت نيرانه\nيوم أوارات تميما بالصلى\n\nما اعتن لي يأس يناجي همتي\nإلا تحداه رجاء فاكتمى\n\nألية باليعملات يرتمي\nبها النجاء بين أجواز الفلا\n\nخوص كأشباح الحنايا ضمر\nيرعفن بالأمشاج من جذب البرى\n\nيرسبن في بحر الدجى وبالضحى\nيطفون في الآل إذا الآل طفا\n\nأخفافهن من حفا ومن وجى\nمرثومة تخضب مبيض الحصى\n\nيحملن كل شاحب محقوقف\nمن طول تدآب الغدو والسرى\n\nبر برى طول الطوى جثمانه\nفهو كقدح النبع محني القرا",
+  "scene": {
+    "title": "فاستنزل الزباء قسرا وهي",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/005.svg",
+    "alt": "فاستنزل الزباء قسرا وهي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

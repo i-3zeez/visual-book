@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 9,
+  "chapter": "إن النضيرة ربة الخدر (١)",
+  "form": "verse",
+  "text": "إن النضيرة ربة الخدر\nأسرت إليك، ولم تكن تسري\n\nفوقفت بالبيداء أسألها:\nأنى اهتديت لمنزل السفر\n\nوالعيس قد رفضت أزمتها\nمما يرون بها من الفتر\n\nوعلت مساوئها محاسنها\nمما أضر بها من الضمر\n\nكنا إذا ركد النهار لنا\nنغتاله بنجائب صعر\n\nعوج، نواج، يعتلين بنا\nيعفين دون النص، والزجر\n\nمستقبلات كل هاجرة\nينفحن في حلق من الصفر\n\nومناخها في كل منزلة\nكمبيت جوني القطا الكدر\n\nوسما على عود، فعارضنا\nحرباؤها، أو هم بالخطر\n\nوتكلفي اليوم الطويل وقد\nصرت جنادبه من الظهر\n\nوالليلة الظلماء أدلجها\nبالقوم في الديمومة القفر\n\nينعى الصدى فيها أخاه كما\nينعى المفجع صاحب القبر",
+  "scene": {
+    "title": "إن النضيرة ربة الخدر",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/009.svg",
+    "alt": "إن النضيرة ربة الخدر",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

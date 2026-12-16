@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "pushkin-poems",
+  "title": "أشعار بوشكين",
+  "subtitle": "مختارات",
+  "author": "ألكسندر بوشكين",
+  "authorDates": "1799–1837",
+  "year": 1830,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "روسيا، 1823–1836",
+  "description": "العاصفة تعوي حول الكوخ والمربّية العجوز صامتة، والصباح الثلجيّ المشرق، و«أحببتُكِ»، والنسر السجين، والنُّصُب الذي لم تصنعه الأيدي. بترجمة عربية خاصة بمَرقوم عن الأصل الروسيّ.",
+  "longDescription": [
+    "بوشكين أبو الأدب الروسيّ الحديث، مات في مبارزة في السابعة والثلاثين.",
+    "المختارات سبع قصائد."
+  ],
+  "cover": {
+    "src": "/books/pushkin-poems/cover.svg",
+    "alt": "غلاف أشعار بوشكين",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303c",
+  "tags": [
+    "شعر",
+    "شعر روسي",
+    "بوشكين",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "love",
+    "freedom"
+  ],
+  "source": {
+    "name": "Стихотворения — А. С. Пушкин (ويكي مصدر الروسيّ)",
+    "url": "https://ru.wikisource.org/wiki/Александр_Сергеевич_Пушкин",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1837، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "سبع قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الروسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات روسيّة من القرن التاسع عشر: سهوب، وثلوج، وغابات بتولا، وأنهار، بلا أشخاص.",
+    "promptPrefix": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1837,
+    "authorDeathNote": "توفي سنة 1837م",
+    "firstPublicationYear": 1830,
+    "firstPublicationNote": "نحو 1830",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Стихотворения — А. С. Пушкин (ويكي مصدر الروسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1837، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://ru.wikisource.org/wiki/Александр_Сергеевич_Пушкин",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

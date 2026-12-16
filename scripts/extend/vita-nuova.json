@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "لقيتُ الحبّ في الطريق",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: لقيتُ الحبّ في الطريق.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أفكاري كلّها تحدّثني عن الحبّ",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: أفكاري كلّها تحدّثني عن الحبّ.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "تتكسّر الأفكار في ذاكرتي",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: تتكسّر الأفكار في ذاكرتي.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "تحمل سيّدتي المحبّة في عينيها",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: تحمل سيّدتي المحبّة في عينيها.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ما أرقّ سيّدتي وما أطهرها",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: ما أرقّ سيّدتي وما أطهرها.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "لقد رأى الكمال كلّه",
+    "kind": "city",
+    "mood": "",
+    "description": "الحياة الجديدة: لقد رأى الكمال كلّه.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

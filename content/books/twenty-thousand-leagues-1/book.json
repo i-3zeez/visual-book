@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "twenty-thousand-leagues-1",
+  "title": "عشرون ألف فرسخ تحت الماء",
+  "subtitle": "الجزء الأول · صخرة هاربة",
+  "author": "جول فيرن",
+  "authorDates": "1828–1905",
+  "year": 1869,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "البحار، 1866",
+  "description": "سنة 1866 تتحدّث البحار كلّها عن «شيء هائل» يظهر للسفن ويختفي، أسرع من الحوت وأضخم منه، فيبدأ لغز «الوحش البحري». بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "رواية جول فيرن عن الأستاذ أروناكس وخادمه كونساي والصيّاد نِد لاند، ورحلتهم في الغوّاصة «نوتيلوس» مع القبطان نيمو.",
+    "الجزء الأول: الفصل الأول، وفيه أخبار السفن التي رأت «الصخرة الهاربة» واضطراب الناس في أمرها."
+  ],
+  "cover": {
+    "src": "/books/twenty-thousand-leagues-1/cover.svg",
+    "alt": "غلاف عشرون ألف فرسخ تحت الماء",
+    "overlayTitle": true
+  },
+  "accentColor": "#163648",
+  "tags": [
+    "رواية",
+    "رواية فرنسية",
+    "جول فيرن",
+    "خيال علمي",
+    "البحر",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "anxiety",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Vingt mille lieues sous les mers — Jules Verne (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Vingt-mille-Lieues-sous-les-mers---Complete_5097",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1905، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول بلا حذف. التالي: الفصل الثاني (رأي الأستاذ أروناكس).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات بحرية من القرن التاسع عشر: سفن شراعية، وأمواج، وسواحل صخرية تحت سماء متقلّبة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century marine painting, sailing ships, waves, rocky coasts under changing sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1905,
+    "authorDeathNote": "24 مارس 1905، أميان",
+    "firstPublicationYear": 1869,
+    "firstPublicationNote": "نُشرت مسلسلة 1869–1870",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Vingt mille lieues sous les mers — Jules Verne (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1905، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Vingt-mille-Lieues-sous-les-mers---Complete_5097",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

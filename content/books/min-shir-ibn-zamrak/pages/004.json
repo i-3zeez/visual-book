@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 4,
+  "chapter": "هب النسيم على الرياض مع السحر (٤)",
+  "form": "verse",
+  "text": "هذا وزير الغرب عبد آبق\nلم يلف غيرك في الشدائد من وزر\n\nكفر الذي أوليته من نعمة\nوالله قد حتم العذاب لمن كفر\n\nإن لم يمت بالسيف مات بغيظه\nوصلى سعيرا للتأسف والفكر\n\nركب الفرار مطية ينجو بها\nفجرت به حتى استقر على سقر\n\nوكذا أبوه وكان منه حمامه\nقد حم وهو من الحياة على غرر\n\nبلغته والله أكبر شاهد\nما شاء من وطن يعز ومن وطر\n\nحتى إذا جحد الذي أوليته\nلم تبق منه الحادثات ولم تذر\n\nفي حاله والله أعظم عبرة\nلله عبد في القضاء قد اعتبر\n\nفاصبر تنل أمثالها في مثله\nإن العواقب في الأمور لمن صبر\n\nرد حيث شئت مسوغا ورد المنى\nفالله حسبك في الورود وفي الصدر",
+  "scene": {
+    "title": "هذا وزير الغرب عبد",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/004.svg",
+    "alt": "هذا وزير الغرب عبد",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

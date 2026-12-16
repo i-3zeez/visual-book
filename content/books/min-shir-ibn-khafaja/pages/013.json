@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 13,
+  "chapter": "أيجني، على مهجتي، طرفه (٢)",
+  "form": "verse",
+  "text": "وأقوم من رمحه قده\nوأفتك من نصله طرفه\n\nوكل هناك صريع به\nيرى أن عيشته حتفه\n\nألا شف صدري عن سره\nكما شف عن وجهه سجفه\n\nوخف بقلبي فيه الهوى\nولاعب، قرطانه، شنفه\n\nفهل من سبيل إلى زورة\nيمن بها ليلة عطفه\n\nفيلوي، من غصنه، هصره\nويمكن، من ورده، قطفه\n\nوقد كنت أزري، على عفة\nويعجبني أنني عفه",
+  "scene": {
+    "title": "وأقوم من رمحه قده",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/013.svg",
+    "alt": "وأقوم من رمحه قده",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

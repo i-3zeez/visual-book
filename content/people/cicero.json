@@ -79,7 +79,18 @@
     {
       "title": "في الواجبات",
       "year": -44,
-      "kind": "أخلاق"
+      "kind": "أخلاق",
+      "ref": {"type": "book", "slug": "de-officiis-1"}
+    },
+    {
+      "title": "في الصداقة",
+      "kind": "رسالة",
+      "ref": {"type": "book", "slug": "de-amicitia-1"}
+    },
+    {
+      "title": "في الشيخوخة",
+      "kind": "رسالة",
+      "ref": {"type": "book", "slug": "de-senectute-1"}
     }
   ],
   "journeys": [

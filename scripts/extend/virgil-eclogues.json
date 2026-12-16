@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الرعويّة الأولى: تيتيروس ومليبويوس",
+    "kind": "field",
+    "mood": "",
+    "description": "رعويّات فيرجيل: الرعويّة الأولى: تيتيروس ومليبويوس.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الرعويّة الرابعة: عودة العصر الذهبيّ (مختارات)",
+    "kind": "field",
+    "mood": "",
+    "description": "رعويّات فيرجيل: الرعويّة الرابعة: عودة العصر الذهبيّ (مختارات).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الرعويّة الخامسة: رثاء دافنيس (مختارات)",
+    "kind": "field",
+    "mood": "",
+    "description": "رعويّات فيرجيل: الرعويّة الخامسة: رثاء دافنيس (مختارات).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "exile"
+    ]
+   }
+  ]
+ }
+}

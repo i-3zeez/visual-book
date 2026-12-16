@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "وادي الفريكة أو العودة إلى الطبيعة",
+    "kind": "study",
+    "mood": "",
+    "description": "الريحانيّات: وادي الفريكة أو العودة إلى الطبيعة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الكتاب",
+    "kind": "study",
+    "mood": "",
+    "description": "الريحانيّات: الكتاب.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أنوار الأفكار",
+    "kind": "study",
+    "mood": "",
+    "description": "الريحانيّات: أنوار الأفكار.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مناهج الحياة",
+    "kind": "study",
+    "mood": "",
+    "description": "الريحانيّات: مناهج الحياة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الصلاة",
+    "kind": "study",
+    "mood": "",
+    "description": "الريحانيّات: الصلاة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

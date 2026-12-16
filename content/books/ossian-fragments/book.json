@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "ossian-fragments",
+  "title": "أشعار أوسيان",
+  "subtitle": "مختارات من «الشذرات»",
+  "author": "جيمس مكفرسون",
+  "authorDates": "1736–1796",
+  "year": 1760,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "المرتفعات الأسكتلنديّة",
+  "description": "مراثٍ غيليّة قديمة كما رواها مكفرسون: أبطال سقطوا، وحبيبة تنتظر على التلّ، وريح على القبور. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "نشر مكفرسون سنة 1760 «شذرات من الشعر القديم» نسبها إلى المنشد أوسيان، فهزّت أوروبا الرومانسيّة كلّها.",
+    "المختارات: الشذرات الأولى والثانية والثالثة."
+  ],
+  "cover": {
+    "src": "/books/ossian-fragments/cover.svg",
+    "alt": "غلاف أشعار أوسيان",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3238",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "أسكتلندا",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "sorrow",
+    "nostalgia",
+    "loss"
+  ],
+  "source": {
+    "name": "Fragments of Ancient Poetry — James Macpherson (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Fragments-of-Ancient-Poetry_8161",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1796، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الشذرات 1–3. لُطّف وصف الصدر في الشذرة الأولى.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات شماليّة: غابات صنوبر، وبحيرات، وسواحل صخريّة وضباب، بلا أشخاص.",
+    "promptPrefix": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1796,
+    "authorDeathNote": "توفي سنة 1796م",
+    "firstPublicationYear": 1760,
+    "firstPublicationNote": "نحو 1760",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Fragments of Ancient Poetry — James Macpherson (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1796، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Fragments-of-Ancient-Poetry_8161",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

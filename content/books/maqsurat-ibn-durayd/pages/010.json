@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 10,
+  "chapter": "مقصورة ابن دريد (الأبيات ٩١–١٠٠)",
+  "form": "verse",
+  "text": "وإن رأيت نار حرب تلتظي\nفاعلم بأني مسعر ذاك اللظى\n\nخير النفوس السائلات جهرة\nعلى ظبات المرهفات والقنا\n\nإن العراق لم أفارق أهله\nعن شنآن صدني ولا قلى\n\nولا اطبى عيني مذ فارقتهم\nشيء يروق الطرف من هذا الورى\n\nهم الشناخيب المنيفات الذرى\nوالناس أدحال سواهم وهوى\n\nهم البحور زاخر آذيها\nوالناس ضحضاح ثغاب وأضى\n\nإن كنت أبصرت لهم من بعدهم\nمثلا فأغضيت على وخز السفا\n\nحاشا الأميرين اللذين أوفدا\nعلي ظلا من نعيم قد ضفا\n\nهما اللذان أثبتا لي أملا\nقد وقف اليأس به على شفا\n\nتلافيا العيش الذي رنقه\nصرف الزمان فاستساغ وصفا",
+  "scene": {
+    "title": "وإن رأيت نار حرب",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/010.svg",
+    "alt": "وإن رأيت نار حرب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

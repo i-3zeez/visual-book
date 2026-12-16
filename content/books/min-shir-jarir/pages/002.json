@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 2,
+  "chapter": "أتصحو بل فؤادك غير صاح (٢)",
+  "form": "verse",
+  "text": "فإني قد رأيت علي حقا\nزيارتي الخليفة وامتداحي\n\nسأشكر أن رددت علي ريشي\nوأثبت القوادم في جناحي\n\nألستم خير من ركب المطايا\nوأندى العالمين بطون راح\n\nوقوم قد سموت لهم فدانوا\nبدهم في مللة رداح\n\nأبحت حمى تهامة بعد نجد\nوما شيء حميت بمستباح\n\nلكم شم الجبال من الرواسي\nوأعظم سيل معتلج البطاح\n\nفقد وجدوا الخليفة هبرزيا\nألف العيص ليس من النواحي\n\nفما شجرات عيصك في قريش\nبعشات الفروع ولا ضواحي\n\nرأى الناس البصيرة فاستقاموا\nوبينت المراض من الصحاح",
+  "scene": {
+    "title": "فإني قد رأيت علي",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/002.svg",
+    "alt": "فإني قد رأيت علي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

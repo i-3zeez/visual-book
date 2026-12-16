@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 13,
+  "chapter": "ريحانة الفجر قد أطلت (١)",
+  "form": "verse",
+  "text": "ريحانة الفجر قد أطلت\nخضراء بالزهر تزهر\n\nوراية الصبح قد أظلت\nفي مرقب الشرق بتنشر\n\nفالشهب من غارة الصباح\nترعد خوفا وتخفق\n\nوأدهم الليل في جماح\nأعنة البرق يطلق\n\nوالأفق في ملتقى الرياح\nبأدمع الغيث يشرق\n\nوالسحب بالجوهر استهلت\nفالبرق سيف مجوهر\n\nصفاحه المذهبات حلت في راحة الجو تشهر\n. . .\n\nكم للصبا ثم من مقيل\nبطيبه الزهر يشهد\n\nوالنهر كالصارم الصقيل\nفي حلية النور يغمد\n\nورب قال به وقيل\nللطير في حين تنشد\n\nفألسن الورق قد أملت\nمدائحا عنه تشكر\n\nونسمة الصبح قد تجلت\nفي سندس الروض تعثر",
+  "scene": {
+    "title": "ريحانة الفجر قد أطلت",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/013.svg",
+    "alt": "ريحانة الفجر قد أطلت",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-layla-al-akhyaliyya",
+  "number": 10,
+  "chapter": "أقسمت أرثي بعد توبة هالكا",
+  "form": "verse",
+  "text": "أقسمت أرثي بعد توبة هالكا\nوأحفل من دارت عليه الدوائر\n\nلعمرك مابالموت عار على الفتى\nإذا لم تصبه في الحياة المعاير\n\nوما أحد حي وإن عاش سالما\nبأخلد ممن غيبته المقابر\n\nومن كان مما يحدث الدهر جازعا\nفلا بد يوما أن يرى وهو صابر\n\nوليس لذي عيش عن الموت مقصر\nوليس على الأيام والدهر غابر\n\nولا الحي مما يحدث الدهر معتب\nولا الميت إن لم يصبر الحي ناشر\n\nوكل شباب أو جديد غلى بلى\nوكل امرىء يوما إلى الله صائر\n\nوكل قريني إلفة لتفرق\nشتاتا وإن ضنا وطال التعاشر\n\nولكنما أخثى عليه قبيلة\nأخا الحرب إن دارت عليك الدوائر\n\nفآليت لا أنفك أبكيك ما دعت\nعلى فنن ورقاء أو طار طائرث",
+  "scene": {
+    "title": "أقسمت أرثي بعد توبة",
+    "description": "فارس وحيد يعبر بادية عند الغروب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/images/010.svg",
+    "alt": "أقسمت أرثي بعد توبة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ]
+}

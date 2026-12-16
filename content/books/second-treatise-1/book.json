@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "second-treatise-1",
+  "title": "الرسالة الثانية في الحكم المدني",
+  "subtitle": "الجزء الأول · السلطة السياسية والحالة الطبيعية",
+  "author": "جون لوك",
+  "authorDates": "1632–1704",
+  "year": 1689,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "إنجلترا، أواخر القرن السابع عشر",
+  "description": "ما السلطة السياسية؟ ومن أين جاءت؟ يبدأ لوك من حالة الناس قبل الدولة: حرّية ومساواة يحكمهما قانون العقل. الكتاب الذي أسّس لفكرة الحكم بالرضا. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "نشر جون لوك «رسالتين في الحكم» بلا اسمه سنة 1689؛ ردّت الأولى على من جعل سلطة الملوك موروثة عن آدم، وبنت الثانية الحكم المدني على الرضا وحماية الحياة والحرّية والملكية.",
+    "الجزء الأول: الفصل الأول (تعريف السلطة السياسية) والفصل الثاني كاملاً (في الحالة الطبيعية): المساواة، وقانون الطبيعة، وحقّ العقاب، ومن يكون قاضياً في قضيّته."
+  ],
+  "cover": {
+    "src": "/books/second-treatise-1/cover.svg",
+    "alt": "غلاف الرسالة الثانية في الحكم المدني",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3440",
+  "tags": [
+    "فلسفة",
+    "فلسفة إنجليزية",
+    "السياسة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "freedom",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Second Treatise of Government — John Locke، طبعة مشروع غوتنبرغ رقم 7370 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Second-Treatise-of-Government_7370",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1704، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفصلين الأول والثاني (الفقرات 1–15). التالي: الفصل الثالث «في حالة الحرب».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرنين الثامن عشر والتاسع عشر: مكتبات خشبية، ومدن جامعية، وريف أخضر تحت سماء غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1704,
+    "authorDeathNote": "28 أكتوبر 1704، أوتس، إسكس",
+    "firstPublicationYear": 1689,
+    "firstPublicationNote": "لندن 1689 (مؤرّخة 1690)، بلا اسم المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Second Treatise of Government — John Locke، طبعة مشروع غوتنبرغ رقم 7370 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1704، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Second-Treatise-of-Government_7370",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

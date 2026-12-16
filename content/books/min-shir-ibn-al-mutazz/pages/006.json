@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 6,
+  "chapter": "من يذود الهموم عن مكروب (٢)",
+  "form": "verse",
+  "text": "صحبوا الود بالوفاء، وصحوا\nمن نفاق، والبشر والتقريب\n\nكم كريم منهم يرى الوعد بخلا\nمنه، قل لكثرة الموهوب\n\nيتلقى السؤال منه بوجه\nلم يخدد خدوده بالقطوب\n\nفسقاهم كجودهم، أو كدمعي\nصوب غيث ذي هيدب مسكوب\n\nأمراء قادوا أعنة جيش\nيترك الصخر خلفه كالكثيب\n\nيملأون السماء من قسطل الحر\nب، وفي الأرض من دم مصبوب\n\nويهزون كل أخضر كالبق\nلة ماض الفلول، رسوب\n\nلا ترى في قتيله غير جرح\nكفم العود ضج عند اللغوب\n\nضربة ما لها من الضرب جار\nأخذت نفسه بلا تعذيب\n\nفهو لو عاش لم يطالب بثأر\nلا ولا عد قتله في الذنوب\n\nقل لدنياي قد تمكنت مني\nفافعلي ما أردت أن تفعلي بي\n\nواخرقي كيف شئت خرق جهول\nإن عندي لك اصطبار لبيب",
+  "scene": {
+    "title": "صحبوا الود بالوفاء، وصحوا",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/006.svg",
+    "alt": "صحبوا الود بالوفاء، وصحوا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

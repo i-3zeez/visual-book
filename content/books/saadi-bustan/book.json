@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "saadi-bustan",
+  "title": "البستان",
+  "subtitle": "مختارات",
+  "author": "سعدي الشيرازي",
+  "authorDates": "نحو 1210–1292",
+  "year": 1257,
+  "category": "شعر حكمة",
+  "section": "world",
+  "language": "ar",
+  "era": "شيراز، 1257",
+  "description": "حكايات البستان: حجر جمشيد عند النبع، وداريوس وراعي خيله، والثعلب الأعرج والأسد، والقطرة التي صارت لؤلؤة. بترجمة عربية خاصة بمَرقوم عن الأصل الفارسيّ.",
+  "longDescription": [
+    "البستان كتاب سعدي المنظوم في العدل والإحسان والتواضع، أتمّه سنة 1257 وأهداه إلى أمير شيراز.",
+    "المختارات خمس حكايات."
+  ],
+  "cover": {
+    "src": "/books/saadi-bustan/cover.svg",
+    "alt": "غلاف البستان",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e3a22",
+  "tags": [
+    "شعر",
+    "شعر فارسي",
+    "سعدي",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "generosity",
+    "patience"
+  ],
+  "source": {
+    "name": "بوستان سعدی — مدوّنة الشعر الفارسيّ (عن گنجور)",
+    "url": "https://github.com/amnghd/Persian_poems_corpus",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1292، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "خمس حكايات مترجمة كاملة. تُركت حكاية إبراهيم والمجوسيّ.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفارسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "منمنمات فارسيّة: حدائق وسرو وجداول ماء وقصور بقباب زرقاء، بلا أشخاص.",
+    "promptPrefix": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1292,
+    "authorDeathNote": "توفي سنة 1292م",
+    "firstPublicationYear": 1257,
+    "firstPublicationNote": "نحو 1257",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "بوستان سعدی — مدوّنة الشعر الفارسيّ (عن گنجور)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1292، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/amnghd/Persian_poems_corpus",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

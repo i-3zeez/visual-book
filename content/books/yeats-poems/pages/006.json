@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "yeats-poems",
+  "number": 6,
+  "chapter": "طيّار إيرلنديّ يرى موته",
+  "text": "أعرف أنّي سألقى قدري\nفي مكان ما بين الغيوم في الأعالي؛\nالذين أقاتلهم لا أكرههم،\nوالذين أحميهم لا أحبّهم؛\nبلدي كيلتارتان كروس،\nوأهل بلدي فقراء كيلتارتان،\nولن تؤدّي أيّ نهاية إلى خسارتهم،\nولن تجعلهم أسعد من قبل.\n\nلا قانون ولا واجب جعلني أقاتل،\nولا رجال الدولة ولا الجموع الهاتفة،\nبل دافع وحيد من البهجة\nقادني إلى هذا الصخب بين الغيوم؛\nوزنتُ كلّ شيء، واستعدتُ كلّ شيء،\nفبدت لي السنون القادمة نفَساً ضائعاً،\nوضائعة السنون الماضية\nإذا وُزنت بهذه الحياة، وبهذا الموت.",
+  "scene": {
+    "title": "طيّار إيرلنديّ يرى موته",
+    "description": "أشعار ييتس: طيّار إيرلنديّ يرى موته.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/yeats-poems/images/006.svg",
+    "alt": "أشعار ييتس: طيّار إيرلنديّ يرى موته.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

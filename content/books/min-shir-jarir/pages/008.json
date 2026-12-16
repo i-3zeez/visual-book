@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 8,
+  "chapter": "ألا حي المنازل والخياما (١)",
+  "form": "verse",
+  "text": "ألا حي المنازل والخياما\nوسكنا طال فيها ما أقاما\n\nأحييها، وما بي غير أني\nأريد لأحدث العهد القداما\n\nمنازل قد دخلت من ساكنيها\nعفت إلا الدعائم والثماما\n\nمحتها الريح والأمطار حتى\nحسبت رسومها في الأرض شاما\n\nوجربها الكلاكل جون\nأجش الرعد يهتزم اهتزاما\n\nيزيف ويسيطر البرق فيه\nكما حرقت في الأجم الضراما\n\nكأن وميضه أقراب بلق\nنحاذر خلفها خيلا صياما\n\nكأن ربابه الضلال فيه\nنعام جافل لاقى نعاما\n\nقفا يا صاحبي فخبراني\nعلى م تلوم عاذلتي علاما\n\nعلى م تأوم عاذلتي فاني\nلأبغض أن أليم وأن ألاما\n\nورب الراقصات إلى الثنايا\nبشعث أيدعوا حجا تماما\n\nأحبك يا أمام، وكل أرض\nسكنت بها وإن كانت وخاما",
+  "scene": {
+    "title": "ألا حي المنازل والخياما",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/008.svg",
+    "alt": "ألا حي المنازل والخياما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

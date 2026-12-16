@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "on-authorship",
+  "title": "في الكتابة",
+  "subtitle": "مقالة",
+  "author": "آرثر شوبنهاور",
+  "authorDates": "1788–1860",
+  "year": 1851,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "فرانكفورت، 1851",
+  "description": "من يكتب من أجل موضوعه ومن يكتب من أجل المال، ومن يفكّر قبل أن يكتب ومن لا يفكّر أبداً، والعنوان والمادّة والصورة. مقالة شوبنهاور في الكتّاب والكتب، كاملةً بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "في هذه المقالة من «الحواشي والملحقات» (1851) يقسم شوبنهاور المؤلّفين أصنافاً بحسب صلتهم بالفكر، ويحذّر من الكتب المجموعة ومن ظنّ أنّ أحدث الكتب أصحّها، ويوصي بقراءة المؤسّسين الكبار.",
+    "وفيها تمييزه الشهير بين مادّة الكتاب وصورته: فقد يهمّ الكتاب لمادّته أيّاً كان كاتبه، أمّا قيمة الكتاب بصورته فلا تأتي إلّا من عقل متميّز."
+  ],
+  "cover": {
+    "src": "/books/on-authorship/cover.svg",
+    "alt": "غلاف في الكتابة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2e24",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "الكتابة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "The Art of Literature — Arthur Schopenhauer، ترجمة ت. بيلي سوندرز الإنجليزية (ت 1928، ملك عام)، طبعة مشروع غوتنبرغ رقم 10714 كما في مستودع GITenberg على GitHub (On Authorship)",
+    "url": "https://github.com/GITenberg/The-Essays-of-Arthur-Schopenhauer--The-Art-of-Literature_10714",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1860، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "fidelityNote": "الترجمة كاملة عن مقالة «On Authorship» في ترجمة سوندرز، لأنّ أصلها الألماني غير متاح لنا رقمياً.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن ترجمة سوندرز الإنجليزية، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات رومانسية ألمانية من القرن التاسع عشر: مكتبات قديمة، ونوافذ على مدن ألمانية، وجبال وغابات في ضوء المساء، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1860,
+    "authorDeathNote": "21 سبتمبر 1860، فرانكفورت",
+    "firstPublicationYear": 1851,
+    "firstPublicationNote": "من الفصل 23 «Über Schriftstellerei und Stil» من الجزء الثاني من «Parerga und Paralipomena»، برلين 1851؛ وترجمة سوندرز 1891",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Art of Literature — Arthur Schopenhauer، ترجمة ت. بيلي سوندرز الإنجليزية (ت 1928، ملك عام)، طبعة مشروع غوتنبرغ رقم 10714 كما في مستودع GITenberg على GitHub (On Authorship)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1860، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Essays-of-Arthur-Schopenhauer--The-Art-of-Literature_10714",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة كلها» (2026-12-15 21:45Z) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

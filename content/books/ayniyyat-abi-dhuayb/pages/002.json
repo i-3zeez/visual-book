@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 2,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "حتى كأني للحوادث مروة\nبصفا المشرق كل يوم تقرع\n\nلا بد من تلف مقيم فانتظر\nأبأرض قومك أم بأخرى المصرع\n\nولقد أرى أن البكاء سفاهة\nولسوف يولع بالبكا من يفجع\n\nوليأتين عيك يوم مرة\nيبكى عليك مقنعا لا تسمع\n\nوتجلدي للشامتين أريهم\nأني لريب الدهر لا أتضعضع\n\nوالنفس راغبة إذا رغبتها\nفإذا ترد إلى قليل تقنع\n\nكم من جميع الشمل ملتئم الهوى\nباتوا بعيش ناعم فتصدعوا\n\nفلئن بهم فجع الزمان وريبه\nإني بأهل مودتي لمفجع\n\nوالدهر لا يبقى على حدثانه\nفي رأس شاهقة أعز ممنع\n\nوالدهر لا يبقى على حدثانه\nجون السراة له جدائد أربع",
+  "scene": {
+    "title": "حتى كأني للحوادث مروة",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/002.svg",
+    "alt": "حتى كأني للحوادث مروة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

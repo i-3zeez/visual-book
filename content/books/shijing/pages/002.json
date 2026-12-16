@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shijing",
+  "number": 2,
+  "chapter": "شجرة الدرّاق الغضّة",
+  "text": "شجرة الدرّاق غضّة يانعة،\nوزهرها متوهّج متألّق.\nهذه الفتاة تمضي إلى بيت زوجها،\nفلتُحسن إلى بيتها وأهله.\n\nشجرة الدرّاق غضّة يانعة،\nوثمرها وفير مكتنز.\nهذه الفتاة تمضي إلى بيت زوجها،\nفلتُحسن إلى أهله وبيتها.\n\nشجرة الدرّاق غضّة يانعة،\nوورقها كثيف ملتفّ.\nهذه الفتاة تمضي إلى بيت زوجها،\nفلتُحسن إلى أهل بيتها.",
+  "scene": {
+    "title": "شجرة الدرّاق الغضّة",
+    "description": "كتاب الأغاني الصينيّ: شجرة الدرّاق الغضّة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shijing/images/002.svg",
+    "alt": "كتاب الأغاني الصينيّ: شجرة الدرّاق الغضّة.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

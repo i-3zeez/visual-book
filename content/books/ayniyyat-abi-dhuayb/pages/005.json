@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 5,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "والدهر لا يبقى على حدثانه\nشبب أفزته الكلاب مروع\n\nشعف الكلاب الضاريات فؤاده\nفإذا يرى الصبح المصدق يفزع\n\nويعوذ بالأرطى إذا ما شفه\nقطر وراحته بليل زعزع\n\nيرمي بعينيه الغيوب وطرفه\nمغض، يصدق طرفه ما يسمع\n\nفغدا يشرق متنه فبدا له\nأولى سوابقها قريبا توزع\n\nفاهتاج من فزع وسد فروجه\nغبر ضوار: وافيان وأجدع\n\nينهشنه ويذبهن ويحتمي\nعبل الشوى بالطرتين مولع\n\nفنحا لها بمذلقين كأنما\nبهما من النضح المجدح أيدع\n\nفكأن سفودين لما يقترا\nعجلا له بشواء شرب ينزع\n\nفصرعنه تحت الغبار وجنبه\nمتترب، ولكل جنب مصرع",
+  "scene": {
+    "title": "والدهر لا يبقى على",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/005.svg",
+    "alt": "والدهر لا يبقى على",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

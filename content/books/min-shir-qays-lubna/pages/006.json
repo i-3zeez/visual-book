@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 6,
+  "chapter": "تكاد بلاد الله يا أم معمر (١)",
+  "form": "verse",
+  "text": "تكاد بلاد الله يا أم معمر\nبما رحبت يوما علي تضيق\n\nتكذبني بالود لبنى وليتها\nتكلف مني مثله فتذوق\n\nولو تعلمين الغيب أيقنت أنني\nلكم والهدايا المشعرات صديق\n\nتتوق إليك النفس ثم أردها\nحياء ومثلي بالحياء حقيق\n\nأذود سوام الطرف عنك وما له\nعلى أحد إلا عليك طريق\n\nفإني وإن حالت صرمي وهجرتني\nعليك من حداث الردى لشفيق\n\nولم أر أياما كأيامنا التي\nمررن علينا والزمان أنيق\n\nووعدك إيانا ولو قلت عاجل\nبعيد كما قد تعلمين سحيق\n\nوحدثتني يا قلب أنك صابر\nعلى البين من لبنى فسوف تذوق\n\nفمت كمدا أو عش سقيما فإنما\nتكلفني ما لا أراك تطيق\n\nأطعت وشاة لم يكن لك فيهم\nخليل ولا جار عليك شفيق\n\nفإن تك لما تسل عنها فإنني\nبها مغرم صب الفؤاد مشوق",
+  "scene": {
+    "title": "تكاد بلاد الله يا",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/006.svg",
+    "alt": "تكاد بلاد الله يا",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

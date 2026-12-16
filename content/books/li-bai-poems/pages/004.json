@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "li-bai-poems",
+  "number": 4,
+  "chapter": "وداع مِنغ هاوران عند برج الكركيّ الأصفر",
+  "text": "صديقي القديم يودّع برج الكركيّ الأصفر غرباً،\nوينحدر في الشهر الثالث، شهر الضباب والزهر، إلى يانغجو.\nظلّ الشراع الوحيد البعيد يغيب في الجبال الزرق،\nفلا أرى إلّا النهر الطويل يجري عند حافّة السماء.",
+  "scene": {
+    "title": "وداع مِنغ هاوران عند برج الكركيّ الأصفر",
+    "description": "أشعار لي باي: وداع مِنغ هاوران عند برج الكركيّ الأصفر.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/li-bai-poems/images/004.svg",
+    "alt": "أشعار لي باي: وداع مِنغ هاوران عند برج الكركيّ الأصفر.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

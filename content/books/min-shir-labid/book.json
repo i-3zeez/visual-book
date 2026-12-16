@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-labid",
+  "title": "من شعر لبيد بن ربيعة",
+  "subtitle": "قصائده سوى المعلّقة",
+  "author": "لبيد بن ربيعة العامري",
+  "authorDates": "ت 41هـ / 661م",
+  "language": "ar",
+  "era": "مخضرم، نجد والكوفة",
+  "year": 630,
+  "category": "شعر",
+  "description": "مختارات من ديوان لبيد بن ربيعة غير معلّقته، منها «ألا تسألان المرء ماذا يحاول» وفيها البيت الذي قال فيه النبيّ ﷺ: «أصدق كلمة قالها شاعر كلمة لبيد: ألا كلّ شيء ما خلا الله باطل»، وعينيّته «بلينا وما تبلى النجوم الطوالع».",
+  "longDescription": [
+    "لبيد من بني عامر بن صعصعة، من أصحاب المعلّقات، أسلم وحسن إسلامه، ويروى أنه ترك الشعر بعد الإسلام وقال: أبدلني الله به سورة البقرة وآل عمران.",
+    "تغلب على شعره الحكمة والتأمّل في الموت وفناء الأشياء، ورثاء أخيه أربد."
+  ],
+  "cover": {
+    "src": "/books/min-shir-labid/cover.svg",
+    "alt": "غلاف من شعر لبيد بن ربيعة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a4a",
+  "tags": [
+    "شعر مخضرم",
+    "حكمة",
+    "رثاء"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ],
+  "source": {
+    "name": "«ديوان لبيد بن ربيعة العامري» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0050AH/blob/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 661م.",
+    "fidelityNote": "مختارات: 4 قصائد (187 بيتاً) من «ديوان لبيد بن ربيعة العامري» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 16,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 661,
+    "authorDeathNote": "توفي بالكوفة أول خلافة معاوية",
+    "firstPublicationYear": 630,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان لبيد بن ربيعة العامري» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0050AH/blob/master/data/0041LabidIbnRabica/0041LabidIbnRabica.Diwan/0041LabidIbnRabica.Diwan.JK007538-ara2",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

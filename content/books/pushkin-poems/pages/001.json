@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "pushkin-poems",
+  "number": 1,
+  "chapter": "مساء شتويّ",
+  "text": "العاصفة تغطّي السماء بالظلام،\nوتلفّ زوابع الثلج،\nفتعوي كأنّها وحش،\nوتبكي كأنّها طفل،\nوتحفّ فجأة على السطح المتداعي\nبالقشّ،\nوتطرق النافذة\nكمسافر متأخّر.\n\nكوخنا الصغير البائس\nحزين مظلم.\nما بالكِ يا عجوزي\nصامتة عند النافذة؟\nأأتعبكِ يا صديقتي\nعواء العاصفة،\nأم أنّكِ تغفين\nعلى طنين مغزلكِ؟\n\nفلنشرب، يا صديقة شبابي\nالبائس الطيّب،\nفلنشرب من الحزن، أين الكأس؟\nسيكون القلب أفرح.\nغنّي لي أغنية: كيف كان العصفور\nيعيش هادئاً وراء البحر؛\nغنّي لي أغنية: كيف كانت الصبيّة\nتخرج في الصباح لتستقي الماء.",
+  "scene": {
+    "title": "مساء شتويّ",
+    "description": "أشعار بوشكين: مساء شتويّ.",
+    "characters": [],
+    "setting": "snow",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/pushkin-poems/images/001.svg",
+    "alt": "أشعار بوشكين: مساء شتويّ.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

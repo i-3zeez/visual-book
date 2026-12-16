@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-miser-1",
+  "title": "البخيل",
+  "subtitle": "الجزء الأول · الفصل الأول، المشاهد ١–٤",
+  "author": "موليير",
+  "authorDates": "1622–1673",
+  "year": 1668,
+  "category": "مسرحية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "باريس، القرن السابع عشر",
+  "description": "هارباغون العجوز يدفن صندوق ذهبه في الحديقة ويرتاب في كلّ من حوله، حتّى في ابنه وابنته وخادم ابنه. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "ملهاة موليير الشهيرة عن البخل وما يفعله بصاحبه وبأهله.",
+    "الجزء الأول: أشخاص المسرحية، والمشاهد الأربعة الأولى من الفصل الأول."
+  ],
+  "cover": {
+    "src": "/books/the-miser-1/cover.svg",
+    "alt": "غلاف البخيل",
+    "overlayTitle": true
+  },
+  "accentColor": "#33241c",
+  "tags": [
+    "مسرحية",
+    "مسرح فرنسي",
+    "موليير",
+    "ملهاة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "perplexity",
+    "anxiety",
+    "joy"
+  ],
+  "source": {
+    "name": "L'Avare — Molière (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/L-Avare_6318",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1673، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة لأشخاص المسرحية والمشاهد I–IV من الفصل الأول؛ صارت «à tous les diables» «اغرب عن وجهي». التالي: المشهد الخامس.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسية من القرن السابع عشر: بيوت باريسية وصالونات بستائر ثقيلة وشموع، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1673,
+    "authorDeathNote": "17 فبراير 1673، باريس",
+    "firstPublicationYear": 1668,
+    "firstPublicationNote": "مُثّلت في باريس سنة 1668",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "L'Avare — Molière (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1673، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/L-Avare_6318",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

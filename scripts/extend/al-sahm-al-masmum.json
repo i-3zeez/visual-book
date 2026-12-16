@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "السهم المسموم",
+    "kind": "city",
+    "mood": "",
+    "description": "السهم المسموم: السهم المسموم.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 5,
+  "chapter": "أرى العنقاء، تكبر أن تصادا (١)",
+  "form": "verse",
+  "text": "أرى العنقاء، تكبر أن تصادا\nفعاند من تطيق له عنادا\n\nوما نهنهت عن طلب، ولكن\nهي الأيام لا تعطي قيادا .\n\nفلا تلم السوابق والمطايا\nإذا غرض، من الأغراض، حادا\n\nلعلك أن تشن بها مغارا\nفتنجح أو تجشمها طرادا\n\nمقارعة أحجتها العوالي\nمجنبة نواظرها الرقادا\n\nنلوم على تبلدها قلوبا\nتكابد من معيشتها جهادا .\n\nإذا ما النار لم تطعم ضراما\nفأوشك أن تمر بها رمادا\n\nفظن بسائر الإخوان شرا\nولا تأمن على سر فؤادا\n\nفلو خبرتهم الجوزاء خبري\nلما طلعت، مخافة أن تكادا\n\nتجنبت الأنام فلا أواخى\nوزدت عن العدو، فما أعادى\n\nولما أن تجهمني مرادي\nجريت مع الزمان، كما أرادا\n\nوهونت الخطوب علي حتى\nكأني صرت أمنحها الودادا",
+  "scene": {
+    "title": "أرى العنقاء، تكبر أن",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/005.svg",
+    "alt": "أرى العنقاء، تكبر أن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

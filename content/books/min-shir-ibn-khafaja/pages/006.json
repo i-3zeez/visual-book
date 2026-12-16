@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 6,
+  "chapter": "أبى البرق إلآ أنيحن فؤاد (١)",
+  "form": "verse",
+  "text": "أبى البرق إلآ أنيحن فؤاد\nويكحل، أجفان المحب، سهاد\n\nفبت ولي، من قانىء الدمع، قهوة\nتدار ومن إحدى يدي وساد\n\nتنوح لي الورقاء وهي خلية\nوينهل دمع المزن، وهو جماد\n\nوقد كان في خدي للشهب ملعب\nفقد صار فيه للوراد طراد\n\nوليل كما مد الغراب جناحه\nوسال على وجه السجل مداد\n\nبه من وميض البرق، والليل فحمة\nشرار ترامى والغمام زناد\n\nسريت به أحييه لا حية السرى\nتموت ولا ميت الصباح يعاد\n\nيقلب مني العزم إنسان مقلة\nلها الأفق جفن والظلام سواد\n\nبخرق لقلب البرق خفقة روعة\nبه، ولجفن النجم فيه سهاد\n\nسحيق، ولا غير الرياح ركائب\nهناك ولا غيرض الغمام مزاد\n\nكأني وأحشاء البلاد تجنني\nسريرة حب، والظلام فؤاد\n\nأجوب جيوب البيد والصبح صارم\nله الليل غمد والمجر نجاد",
+  "scene": {
+    "title": "أبى البرق إلآ أنيحن",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/006.svg",
+    "alt": "أبى البرق إلآ أنيحن",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

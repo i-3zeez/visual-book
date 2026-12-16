@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 16,
+  "chapter": "حسدوا الفتى إذ لم ينالوا سعيه (٢)",
+  "form": "verse",
+  "text": "وترى الخلي قرير عين لاهيا\nوعلى الشجي كآبة وهموم\n\nوتقول مالك لا تقول مقالتي\nولسان ذا طلق وذا مكظوم\n\nلا تكلمن عرض ابن عمك ظالما\nفإذا فعلت فعرضك المكلوم\n\nوحريمه أيضا حريمك فاحمه\nكي لا يباع لديك منه حريم\n\nوإذا اقتصصت من ابن عمك كلمة\nفكلومه لك إن عقلت كلوم\n\nوإذا طلبت إلى كريم حاجة\nفلقاؤه يكفيك والتسليم\n\nفإذا رآك مسلما ذكر الذي\nكلمته فكأنه ملزوم\n\nورأى عواقب حمد ذاك وذمه\nللمرء تبقى والعظام رميم\n\nفارج الكريم وإن رأيت جفاءه\nفالعتب منه والكرام كريم\n\nإن كنت مضطرا وإلا فاتخذ\nنفقا كأنك خائف مهزوم\n\nواتركه واحذر أن تمر ببابه\nدهرا وعرضك إن فعلت سليم\n\nفالناس قد صاروا بهائم كلهم\nومن البهائم قائد وزعيم",
+  "scene": {
+    "title": "وترى الخلي قرير عين",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/016.svg",
+    "alt": "وترى الخلي قرير عين",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

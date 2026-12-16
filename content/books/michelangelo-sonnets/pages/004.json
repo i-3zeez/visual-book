@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "michelangelo-sonnets",
+  "number": 4,
+  "chapter": "التمثال النائم",
+  "text": "عزيز عليّ النوم، وأعزّ منه أن أكون حجراً،\nما دام الضرر والعار باقيين.\nفألّا أرى ولا أسمع هو سعادتي الكبرى،\nفلا توقظني، أرجوك، تكلّم بصوت خافت.",
+  "scene": {
+    "title": "التمثال النائم",
+    "description": "سوناتات مايكل أنجلو: التمثال النائم.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/michelangelo-sonnets/images/004.svg",
+    "alt": "سوناتات مايكل أنجلو: التمثال النائم.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

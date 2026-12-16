@@ -55,7 +55,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${p.name} — المتحف الثقافي`,
     description: p.summary,
-    ...(p.portrait?.commons ? { openGraph: { images: [commonsImage(p.portrait.commons, 1200)] } } : {}),
   };
 }
 

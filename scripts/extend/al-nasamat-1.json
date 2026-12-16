@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أغاني الجنود",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: أغاني الجنود.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأمومة",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: الأمومة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مي تتنهد",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: مي تتنهد.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "تذكارات يتيمة",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: تذكارات يتيمة.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الغريب",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: الغريب.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الغريبان",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: الغريبان.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "حكاية هيفاء الديرانية",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: حكاية هيفاء الديرانية.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "أجراس العيد",
+    "kind": "study",
+    "mood": "",
+    "description": "النسمات: أجراس العيد.",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ]
+ }
+}

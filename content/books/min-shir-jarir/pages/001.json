@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-jarir",
+  "number": 1,
+  "chapter": "أتصحو بل فؤادك غير صاح (١)",
+  "form": "verse",
+  "text": "أتصحو بل فؤادك غير صاح\nعشية هم صحبك بالرواح\n\nيقول العاذلات: علاك شيب\nأهذا الشيب يمنعني مراحي\n\nيكفني فؤادي من هواه\nظعائن يجتزعن على رماح\n\nظعائن لم يدن مع النصارى\nولا يدرين ما سمك القراح\n\nفبعض الماء ماء رباب مزن\nوبعض الماء من سبخ ملاح\n\nسيكفيك العوازل أرحبي\nهجان اللون كالفرد الليلح\n\nيعز على الطريق بمنكبيه\nكما ابترك الخليع على القداح\n\nتعزت أم حزرة ثم قالت\nرأيت الواردين ذوي امتناح\n\nتعلل، وهي ساغبة، بنيها\nبأنفاس من الشبم القراح\n\nسأمتاح البحور، فجنبيني\nأذاة اللوم وانتظري امتياحي\n\nثقي بالله ليس له شريك\nومن عند الخليفة بالنجاح\n\nأعثني يا فداك أبي وأمي\nبسيب منك إنك ذو ارتباح",
+  "scene": {
+    "title": "أتصحو بل فؤادك غير",
+    "description": "ركب يرحل عن منازل في اليمامة عند الفجر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-jarir/images/001.svg",
+    "alt": "أتصحو بل فؤادك غير",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "nostalgia"
+  ]
+}

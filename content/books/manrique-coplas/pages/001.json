@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "manrique-coplas",
+  "number": 1,
+  "chapter": "كيف تمضي الحياة",
+  "text": "لتتذكّر الروحُ النائمة،\nولتُوقظ العقل وتصحُ،\nمتأمّلةً\nكيف تمضي الحياة،\nوكيف يأتي الموت\nصامتاً هكذا؛\nوكيف تذهب اللذّة سريعاً،\nوكيف تصير، بعد أن نتذكّرها،\nألماً؛\nوكيف يبدو لنا\nأنّ كلّ زمن مضى\nكان أفضل.\n\nفإذا رأينا الحاضر\nكيف يمضي في لحظة\nوينتهي،\nوإذا حكمنا بحكمة،\nعددنا ما لم يأتِ\nماضياً.\nفلا يخدعنّ أحدٌ نفسه، لا،\nظانّاً أنّ ما ينتظره\nسيدوم\nأطول ممّا دام ما رآه،\nفكلّ شيء سيمضي\nعلى هذا النحو.",
+  "scene": {
+    "title": "كيف تمضي الحياة",
+    "description": "أبيات في رثاء أبيه: كيف تمضي الحياة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/manrique-coplas/images/001.svg",
+    "alt": "أبيات في رثاء أبيه: كيف تمضي الحياة.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

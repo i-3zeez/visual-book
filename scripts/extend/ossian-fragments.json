@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الشذرة الأولى: شيلريك وفينفيلا",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار أوسيان: الشذرة الأولى: شيلريك وفينفيلا.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الشذرة الثانية: عند النبع المكسوّ بالطحلب",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار أوسيان: الشذرة الثانية: عند النبع المكسوّ بالطحلب.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشذرة الثالثة: رثاء مالكوم",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار أوسيان: الشذرة الثالثة: رثاء مالكوم.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

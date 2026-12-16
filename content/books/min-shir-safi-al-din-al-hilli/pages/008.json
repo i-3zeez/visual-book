@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-safi-al-din-al-hilli",
+  "number": 8,
+  "chapter": "خذ فرصة اللذات قبل فواتها (٥)",
+  "form": "verse",
+  "text": "يا حامل الأثقال، وهي شدائد\nوالخائض الأهوال من غمراتها\n\nومفرج الكرب التي لو صافحت\nشم الجبال لزلزلت هضباتها\n\nقد كاد يغرق بحر نائلك الورى\nفجعلت سر الجود سفن نجاتها\n\nفاسعد بعيد أنتم عيد له\nومواسم بكم هنا ميقاتها\n\nفطر فطرت بيمنه كبد العدى\nفشغلت أنفسها بها عن ذاتها\n\nووصلت فيه العاكفين على التقى\nفشركتها في صومها وصلاتها\n\nفاستجلها من حور حلة بابل\nفلذاك تبدي السحر من نفثاتها\n\nظمآنة للقاك، وهي روية\nببدائع تروي غليل رواتها\n\nتستنجز الوعد الشريف لريها\nلتروع قلب عداتها بعداتها\n\nهذي كنوز الشكر وافرة لكم\nفاجعل نجاز الوعد بعض زكاتها",
+  "scene": {
+    "title": "يا حامل الأثقال، وهي",
+    "description": "رماح وسيوف تلمع في سهل الفرات.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-safi-al-din-al-hilli/images/008.svg",
+    "alt": "يا حامل الأثقال، وهي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "joy"
+  ]
+}

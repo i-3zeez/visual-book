@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 9,
+  "chapter": "مقصورة ابن دريد (الأبيات ٨١–٩٠)",
+  "form": "verse",
+  "text": "يرضخ بالبيد الحصى فإن رقى\nإلى الربى أورى بها نار الحبى\n\nيدير إعليطين في ملمومة\nإلى لموحين بألحاظ اللأى\n\nمداخل الخلق رحيب شجره\nمخلولق الصهوة ممسود وأى\n\nلا صكك يشينه ولا فجا\nولا دخيس واهن ولا شظى يجري فتكبو\n\nلو اعتسفت الأرض فوق متنه\nيجوبها ما خفت أن يشكو الوجى\n\nتظنه وهو يرى محتجبا\nعن العيون إن ذأى وإن ردى\n\nإذا اجتهدت نظرا في إثره\nقلت سنا أومض أو برق خفا\n\nكأنما الجوزاء في أرساغه\nوالنجم في جبهته إذا بدا\n\nهما عتادي الكافيان فقد من\nأعددته فلينأ عني من نأى\n\nفإن سمعت برحى منصوبة\nللحرب فاعلم أنني قطب الرحى",
+  "scene": {
+    "title": "يرضخ بالبيد الحصى فإن",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/009.svg",
+    "alt": "يرضخ بالبيد الحصى فإن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

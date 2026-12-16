@@ -1,0 +1,107 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إهداء الكتاب",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: إهداء الكتاب.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "العبرة",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: العبرة.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشرطة أو البوليس",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: الشرطة أو البوليس.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "النيابة",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: النيابة.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المحامي الأهلي",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: المحامي الأهلي.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "المحكمة الأهلية",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: المحكمة الأهلية.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "لجنة المراقبة",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: لجنة المراقبة.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "7": [
+   {
+    "title": "محكمة الاستئناف",
+    "kind": "city",
+    "mood": "",
+    "description": "حديث عيسى بن هشام: محكمة الاستئناف.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

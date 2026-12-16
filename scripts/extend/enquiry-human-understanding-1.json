@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "القسم الأوّل: في ضروب الفلسفة المختلفة",
+    "kind": "study",
+    "mood": "",
+    "description": "بحث في الفهم البشري: القسم الأوّل: في ضروب الفلسفة المختلفة.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

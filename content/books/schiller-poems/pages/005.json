@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "schiller-poems",
+  "number": 5,
+  "chapter": "لعبة الحياة",
+  "text": "أتريدون أن تنظروا في صندوقي؟\nلعبة الحياة، العالم في صورة صغيرة،\nستظهر لأعينكم حالاً؛\nلكن لا تقفوا قريباً جدّاً،\nوانظروا إليها على شموع المحبّة وحدها.\n\nانظروا! لا يخلو المسرح أبداً:\nهناك يحملون الطفل،\nوالصبيّ يقفز، والشابّ يندفع،\nوالرجل يقاتل، ويريد أن يجرؤ على كلّ شيء.\n\nكلّ واحد يجرّب حظّه،\nلكنّ مضمار السباق ضيّق:\nالعربة تدور، والمحاور تلتهب،\nوالبطل يتقدّم جريئاً، والضعيف يتخلّف،\nوالمتكبّر يسقط سقطة مضحكة،\nوالحكيم يسبقهم جميعاً.",
+  "scene": {
+    "title": "لعبة الحياة",
+    "description": "الكفالة: لعبة الحياة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/schiller-poems/images/005.svg",
+    "alt": "الكفالة: لعبة الحياة.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty"
+  ]
+}

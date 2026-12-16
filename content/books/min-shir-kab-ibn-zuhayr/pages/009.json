@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-kab-ibn-zuhayr",
+  "number": 9,
+  "chapter": "ألا بكرت عرسي تلوم وتعذل (٣)",
+  "form": "verse",
+  "text": "أغارا على ما خيلت وكلاهما\nسيخلفه مني الذي كان يأمل\n\nكأن شجاعي رملة درجا معا\nفمرا بنا لولا وقوف ومنزل\n\nومضربها تحت الحصى بجرانها\nومثنى نواج لم يخنهن مفصل\n\nوأتلع يلوى بالجديل كأنه\nعسيب سقاه من سميحة جدول\n\nوموضع طولي وأحناء قاتر\nيئط إذا ما شد بالنسع من عل\n\nوسمر ظماء واترتهن بعدما\nمضت هجعة من آخر الليل ذبل\n\nسفى فوقهن الترب ضاف كأنه\nعلى الفرج والحاذين قنو مذلل\n\nومضطمر من خاشع الطرف خائف\nلما تضع الأرض القواء وتحمل\n\nانخت قلوصي واكتلأت بعينها\nوآمرت نفسي أي أمري أفعل\n\nأأكلؤها خوف الحوادث إنها\nتريب على الإنسان أم أتوكل\n\nفأقسمت بالرحمن لا شيء غيره\nيمين امرئ بر ولا أتحلل\n\nلأستشعرن أعلى دريسي مسلما\nلوجه الذي يحيي الأنام ويقتل",
+  "scene": {
+    "title": "أغارا على ما خيلت",
+    "description": "ناقة تسير في هاجرة يلوح فيها السراب.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-kab-ibn-zuhayr/images/009.svg",
+    "alt": "أغارا على ما خيلت",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "pride",
+    "nostalgia"
+  ]
+}

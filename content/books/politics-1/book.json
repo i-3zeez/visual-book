@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "politics-1",
+  "title": "في السياسة",
+  "subtitle": "الجزء الأول · المدينة بالطبيعة",
+  "author": "أرسطو",
+  "authorDates": "384–322 ق.م",
+  "year": -330,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الكلاسيكية",
+  "description": "الإنسان مدنيّ بالطبع: من الأسرة إلى القرية إلى المدينة، ومن لا يحتاج إلى المدينة فإمّا بهيمة وإمّا فوق البشر. بداية «السياسة» لأرسطو بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«السياسة» كتاب أرسطو في الدولة ونظم الحكم، جمع فيه دراسة الدساتير اليونانية ونقد المدن المثالية.",
+    "الجزء الأول: الفصلان الأوّل والثاني من الكتاب الأول: المدينة أعلى الجماعات، ونشوؤها من الأسرة والقرية، والإنسان كائن سياسيّ بالطبع لأنّه وحده يملك النطق."
+  ],
+  "cover": {
+    "src": "/books/politics-1/cover.svg",
+    "alt": "غلاف في السياسة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3224",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "السياسة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Πολιτικά — Aristotle، نص طبعة Ross (أكسفورد 1957) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0086.tlg035)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0086/tlg035",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 322 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفصلين 1–2 من الكتاب الأول (1252a–1253a). وحُذفت جملة «الآلهة يحكمها ملوك»، وصار «بهيمة أو إله» «بهيمة أو كائن فوق البشر». وأبقينا قوله في الرقّ بالطبع على حاله أمانةً للنصّ. التالي: الفصل الثالث.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -322,
+    "authorDeathNote": "خالكيس، 322 ق.م",
+    "firstPublicationYear": -330,
+    "firstPublicationNote": "دروس أرسطو في الليكيون",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Πολιτικά — Aristotle، نص طبعة Ross (أكسفورد 1957) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0086.tlg035)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 322 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0086/tlg035",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

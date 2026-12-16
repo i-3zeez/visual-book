@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الجميلة النائمة",
+    "kind": "palace",
+    "mood": "",
+    "description": "الجميلة النائمة: الجميلة النائمة.",
+    "prompt": "19th century fairy tale painting, castle surrounded by wild rose briars, gardens and forest, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

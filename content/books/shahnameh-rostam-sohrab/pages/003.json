@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shahnameh-rostam-sohrab",
+  "number": 3,
+  "chapter": "الصراع الأخير",
+  "text": "فلمّا رآه سهراب، قاتل الأسود،\nجاشت في قلبه ريح الشباب،\nوقال: «يا من نجا من مخلب الأسد،\nوبقي بعيداً عن ضربة الأسد الجريء!»\n\nثمّ شدّا الخيل مرّة أخرى شدّاً محكماً،\nوالحظّ السيّئ يدور فوق رأسيهما.\nوأخذا في المصارعة،\nوأمسك كلّ منهما بحزام الآخر.\nوكلّما غضب الحظّ المشؤوم\nجعل الصخر الصلد كالشمع.\n\nكان سهراب الرفيع الرأس قويّ الساعد،\nولكن كأنّما الفلك العالي قد قيّده.\nوكان رستم مهموماً، فمدّ يده،\nوأمسك صدر النمر المحارب وعنقه،\nفثنى ظهر الفتى الجريء،\nوقد جاء الأجل، فلم تبقَ له قوّة.\nفصرعه على الأرض كالأسد،\nوعلم أنّه لن يبقى تحته،\nفاستلّ سيفه الحادّ سريعاً،\nوشقّ صدر الأسد اليقظ القلب.",
+  "scene": {
+    "title": "الصراع الأخير",
+    "description": "رستم وسهراب: الصراع الأخير.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shahnameh-rostam-sohrab/images/003.svg",
+    "alt": "رستم وسهراب: الصراع الأخير.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

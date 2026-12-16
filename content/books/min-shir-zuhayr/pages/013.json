@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-zuhayr",
+  "number": 13,
+  "chapter": "غشيت ديارا بالبقيع فثهمد (٣)",
+  "form": "verse",
+  "text": "نجاء، مجد، ليس فيه وتيرة\nوتذبيبها عنها، بأسحم، مذود\n\nوجدت، فألقت بينهن، وبينها\nغبارا، كما فارت دواخن غرقد\n\nبملتئمات كالخذاريف قوبلت\nإلى جوشن خاظي الطريقة مسند\n\nإلى هرم تهجيرها ووسيجها\nتروح من ليل التمام وتغتدي\n\nإلى هرم سارت ثلاثا من اللوى\nفنعم مسير الواثق المتعمد\n\nسواء عليه أي حين أتينه\nأساعة نحس تتقى أم بأسعد؟\n\nأليس بضراب الكماة بسيفه\nوفكاك أغلال الأسير المقيد\n\nكليث أبي شبلين يحمي عرينه\nإذا هو لاقى نجدة لم يعرد\n\nومدره حرب، حميها يتقى به\nشديد الرجام باللسان وباليد\n\nوثقل على الأعداء، لا يضعونه\nوحمال أثقال، ومأوى المطرد\n\nأليس بفياض يداه غمامة\nثمال اليتامى في السنين محمد\n\nإذا ابتدرت قيس بن عيلان غاية\nمن المجد من يسبق إليها يسود",
+  "scene": {
+    "title": "نجاء، مجد، ليس فيه",
+    "description": "وادٍ نجدي فيه ديار دارسة وأثافٍ سود.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-zuhayr/images/013.svg",
+    "alt": "نجاء، مجد، ليس فيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "generosity"
+  ]
+}

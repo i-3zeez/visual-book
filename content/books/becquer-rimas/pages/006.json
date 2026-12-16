@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "becquer-rimas",
+  "number": 6,
+  "chapter": "الأمواج العاتية (القافية ٥٢)",
+  "text": "أيّتها الأمواج العاتية التي تتكسّر هادرة\nعلى الشواطئ المهجورة النائية،\nالملفوفة بين صفائح الزبد:\nاحمليني معكِ!\n\nأيّتها العواصف التي تنتزع\nمن الغابة العالية الأوراق الذابلة،\nالمسحوبة في الزوبعة العمياء:\nاحمليني معكِ!\n\nأيّتها الغيوم التي يقطعها البرق\nفتتزيّن بالنار في الحوافّ المتفرّقة،\nالمنتزَعة في الضباب المظلم:\nاحمليني معكِ!\n\nاحمليني، رحمة بي،\nإلى حيث يختطف الدوار مع العقل الذاكرة.\nرحمة بي! إنّي أخاف أن أبقى\nوحيداً مع ألمي!",
+  "scene": {
+    "title": "الأمواج العاتية (القافية ٥٢)",
+    "description": "القوافي: الأمواج العاتية (القافية ٥٢).",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/becquer-rimas/images/006.svg",
+    "alt": "القوافي: الأمواج العاتية (القافية ٥٢).",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

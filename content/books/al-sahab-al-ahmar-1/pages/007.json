@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-sahab-al-ahmar-1",
+  "number": 7,
+  "chapter": "هوامش",
+  "text": "الفصل الثاني",
+  "scene": {
+    "title": "هوامش",
+    "description": "السحاب الأحمر: هوامش.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-sahab-al-ahmar-1/images/007.svg",
+    "alt": "السحاب الأحمر: هوامش.",
+    "status": "placeholder",
+    "prompt": "early 20th century Arab writer's study by a window, books and papers, Cairo or Beirut rooftops, warm painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

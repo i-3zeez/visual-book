@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 4,
+  "chapter": "مقصورة ابن دريد (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "وإن تكن مدتها موصولة\nبالحتف سلطت الأسا على الأسى\n\nإن امرأ القيس جرى إلى مدى\nفاعتاقه حمامه دون المدى\n\nوخامرت نفس أبي الجبر الجوى\nحتى حواه الحتف فيمن قد حوى\n\nوابن الأشج القيل ساق نفسه\nإلى الردى حذار إشمات العدى\n\nواخترم الوضاح من دون التي\nأملها سيف الحمام المنتضى\n\nوقد سما قبلي يزيد طالبا\nشأو العلى فما وهى ولا ونى\n\nفاعترضت دون الذي رام وقد\nجد به الجد اللهيم الأربى\n\nهل أنا بدع من عرانين على\nجار عليهم صرف دهر واعتدى\n\nفإن أنالتني المقادير الذي\nأكيده لم آل في رأب الثأى\n\nوقد سما عمرو إلى أوتاره\nفاحتط منها كل عالي المستمى",
+  "scene": {
+    "title": "وإن تكن مدتها موصولة",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/004.svg",
+    "alt": "وإن تكن مدتها موصولة",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

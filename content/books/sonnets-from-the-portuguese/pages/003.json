@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sonnets-from-the-portuguese",
+  "number": 3,
+  "chapter": "السوناتة الرابعة عشرة",
+  "text": "إن كان لا بدّ أن تحبّني، فليكن ذلك من أجل لا شيء\nإلّا من أجل الحبّ وحده. لا تقل:\n«أحبّها لابتسامتها، لنظرتها، لطريقتها\nالرقيقة في الكلام، لنبرة فكر\nتتّفق مع فكري، فتجلب يوماً سارّاً هانئاً»،\nفهذه الأشياء في ذاتها، أيّها الحبيب، قد\nتتغيّر، أو تتغيّر من أجلك، والحبّ المنسوج هكذا\nقد ينحلّ هكذا.\n\nولا تحبّني من أجل\nشفقتك على دموعي، تمسحها،\nفالمخلوقة قد تنسى البكاء، وقد طال بها عزاؤك،\nفتفقد حبّك هكذا! بل أحببني من أجل الحبّ وحده،\nلكي تبقى تحبّني أبداً، في خلود الحبّ.",
+  "scene": {
+    "title": "السوناتة الرابعة عشرة",
+    "description": "سوناتات من البرتغاليّة: السوناتة الرابعة عشرة.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/sonnets-from-the-portuguese/images/003.svg",
+    "alt": "سوناتات من البرتغاليّة: السوناتة الرابعة عشرة.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

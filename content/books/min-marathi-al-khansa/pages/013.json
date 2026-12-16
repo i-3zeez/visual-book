@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 13,
+  "chapter": "ابنت صخر تلكما الباكيه (١)",
+  "form": "verse",
+  "text": "ابنت صخر تلكما الباكيه\nلا باكي الليلة إلا هيه\n\nاودى ابو حسان واحسرتا\nوكان صخر ملك العاليه\n\nويلاي! ما أرحم ويلا ليه\nاذ رفع الصوت الندى الناعيه\n\nكذبت بالحق وقد رابني\nحتى علت ابياتنا الواعيه\n\nبالسيد الحلو الأمي الذي\nيعصمنا في السنة الغاديه\n\nلكن بعض القوم هيابة\nفي القوم لا تغبطه الباديه\n\nلا ينطق العرف ولا يلحن\nم العزف ولا ينفد بالغازيه\n\nان تنصب القدر لدى بيته\nفغيرها يحتضر الجاديه\n\nلكن اخي اروع ذو مرة\nمن مثله تسترفد الباغيه\n\nلا ينطق النكر لدى حرة\nيبتار خالي الهم في الغاويه\n\nان اخي ليس بترعية\nنكس هواء القلب ذي ماشيه\n\nعطافه أبيض ذو رونق\nكالرجع في المدجنة الساريه",
+  "scene": {
+    "title": "ابنت صخر تلكما الباكيه",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/013.svg",
+    "alt": "ابنت صخر تلكما الباكيه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 1,
+  "chapter": "رب ساعد على البيان لساني (١)",
+  "form": "verse",
+  "text": "رب ساعد على البيان لساني\nفي جمال قد ضاع فيه بياني\n\nمبدع النثر والقريض أغثني\nأنت عودتني رقيق المعاني\n\nكيف أسلو هوى غزال رشيق\nماس عجبا بكأسه وسقاني\n\nأضرم الوجد في الفؤاد سعيرا\nوبسهم الجفون منه رماني\n\nأهيف أغيد تملك لبي\nفي مجال قد راق فيه زماني\n\nيستحي البدر أن يراه ويأبى\nبدلال من البدور التداني\n\nفاق شمس الضحى بضوء جبين\nوقوام يزري بغصن البان\n\nيا نسيم الصبا ترفق بقلب\nبات يشكو من الأسى ويعاني\n\nساقي الراح هات بنت الدنان\nمن رحيق مزفوفة لابن حان\n\nهات تبرا علاه در حباب\nكنضار منضد بجمان\n\nعاطنيها وغن يا بدر أنسي\nواطرب السمع رحمة بجناني\n\nوتفضل على الندامى بسؤر\nمن رحيق تعتقت في القناني!",
+  "scene": {
+    "title": "رب ساعد على البيان",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/001.svg",
+    "alt": "رب ساعد على البيان",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

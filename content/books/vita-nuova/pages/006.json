@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "vita-nuova",
+  "number": 6,
+  "chapter": "لقد رأى الكمال كلّه",
+  "text": "لقد رأى الكمال كلّه حقّاً\nمن رأى سيّدتي بين السيّدات:\nوينبغي لمن يمشين معها في تواضع\nأن يشكرن الله على هذه النعمة الخاصّة.\nوجمال وجهها بالغ الكمال\nحتّى إنّه لا يولّد أيّ أثر\nللحسد، بل يرسم حولها خطّاً صافياً\nمن المحبّة والإيمان المبارك والرقّة.\n\nإنّ رؤيتها وحدها تجعل كلّ شيء يخضع:\nوليست هي وحدها أطهر\nمن الجميع، بل من معها يرتفع بها.\nومن أفعالها كلّها تفيض نِعَم جميلة\nحتّى لا يستطيع أحد حقّاً أن يفكّر فيها\nإلّا بحبّ عظيم.",
+  "scene": {
+    "title": "لقد رأى الكمال كلّه",
+    "description": "الحياة الجديدة: لقد رأى الكمال كلّه.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/vita-nuova/images/006.svg",
+    "alt": "الحياة الجديدة: لقد رأى الكمال كلّه.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

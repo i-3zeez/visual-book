@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "salah-al-din-al-ayyubi-zaydan-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "الخليفة العاضد:\n\nآخر الخلفاء الفاطميين.\n\nست الملك:\n\nأخت العاضد.\n\nالسلطان صلاح الدين الأيوبي.\n\nنجم الدين:\n\nوالد صلاح الدين.\n\nبهاء الدين قراقوش:\n\nوزير صلاح الدين.\n\nعماد الدين:\n\nمن خاصة صلاح الدين.\n\nعيسى الهكاري:\n\nمن خاصة صلاح الدين.\n\nأبو الحسن:\n\nمحتال طامع في الخلافة.\n\nالسلطان نور الدين زنكي:\n\nصاحب الشام.\n\nراشد الدين سنان:\n\nزعيم الإسماعيلية (الحشاشين).",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "صلاح الدين الأيوبي: أبطال الرواية.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/salah-al-din-al-ayyubi-zaydan-1/images/001.svg",
+    "alt": "صلاح الدين الأيوبي: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

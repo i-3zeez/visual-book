@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أجمل الأشجار",
+    "kind": "field",
+    "mood": "",
+    "description": "فتى شروبشاير: أجمل الأشجار.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين كنتُ في الحادية والعشرين",
+    "kind": "field",
+    "mood": "",
+    "description": "فتى شروبشاير: حين كنتُ في الحادية والعشرين.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إلى رياضيّ مات شابّاً",
+    "kind": "field",
+    "mood": "",
+    "description": "فتى شروبشاير: إلى رياضيّ مات شابّاً.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "إلى قلبي هواء يقتل",
+    "kind": "field",
+    "mood": "",
+    "description": "فتى شروبشاير: إلى قلبي هواء يقتل.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "قلبي مثقل بالحسرة",
+    "kind": "field",
+    "mood": "",
+    "description": "فتى شروبشاير: قلبي مثقل بالحسرة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

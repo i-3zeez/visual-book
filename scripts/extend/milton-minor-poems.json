@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في عماه",
+    "kind": "study",
+    "mood": "",
+    "description": "في عماه: في عماه.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المبتهج (مختارات)",
+    "kind": "study",
+    "mood": "",
+    "description": "في عماه: المبتهج (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المتأمّل (مختارات)",
+    "kind": "study",
+    "mood": "",
+    "description": "في عماه: المتأمّل (مختارات).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "patience"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 24,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢٣١–٢٤٠)",
+  "form": "verse",
+  "text": "ما أنصفت أم الصبيين التي\nأصبت أخا الحلم ولما يصطبى استحي\n\nهيهات ما أشنع هاتا زلة\nأطربا بعد المشيب والجلا\n\nيا رب ليل جمعت قطريه لي\nبنت ثمانين عروسا تجتلى\n\nلم يملك الماء عليها أمرها\nولم يدنسها الضرام المختضى\n\nحينا هي الداء وأحيانا بها\nمن دائها إذا يهيج يشتفى\n\nقد صانها الخمار لما اختارها\nضنا بها على سواها واختبى\n\nفهي ترى من طول عهد إن بدت\nفي كأسها لأعين الناس كلا\n\nكأن قرن الشمس في ذرورها\nبفعلها في الصحن والكأس اقتدى\n\nنازعتها أروع لا تسطو على\nنديمه شرته إذا انتشى\n\nكأن نور الروض نظم لفظه\nمرتجلا أو منشدا أو إن شدا",
+  "scene": {
+    "title": "ما أنصفت أم الصبيين",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/024.svg",
+    "alt": "ما أنصفت أم الصبيين",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

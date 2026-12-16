@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "lamartine-meditations",
+  "title": "تأمّلات شعريّة",
+  "subtitle": "مختارات",
+  "author": "ألفونس دو لامارتين",
+  "authorDates": "1790–1869",
+  "year": 1820,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "فرنسا، 1820",
+  "description": "البحيرة التي تذكر ليلة لن تعود: «أيّها الزمن، أوقف طيرانك!»، والعزلة على الجبل، ووداع الخريف. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ.",
+  "longDescription": [
+    "ديوان لامارتين الأوّل، فاتحة الرومانسيّة في الشعر الفرنسيّ، وقد عرّبه الأدباء العرب مراراً.",
+    "المختارات ثلاث قصائد."
+  ],
+  "cover": {
+    "src": "/books/lamartine-meditations/cover.svg",
+    "alt": "غلاف تأمّلات شعريّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303a",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "رومانسية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "nostalgia",
+    "sorrow",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Méditations poétiques — Alphonse de Lamartine (ويكي مصدر الفرنسيّ)",
+    "url": "https://fr.wikisource.org/wiki/Méditations_poétiques",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1869، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "«البحيرة» و«العزلة» و«الخريف» مترجمة كاملة إلّا المقاطع الدينيّة الأخيرة في «العزلة».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسيّة من القرن التاسع عشر: أرياف وأنهار وبحيرات وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1869,
+    "authorDeathNote": "توفي سنة 1869م",
+    "firstPublicationYear": 1820,
+    "firstPublicationNote": "نحو 1820",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Méditations poétiques — Alphonse de Lamartine (ويكي مصدر الفرنسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1869، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://fr.wikisource.org/wiki/Méditations_poétiques",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

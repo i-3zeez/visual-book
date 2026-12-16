@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أشخاص المسرحية",
+    "kind": "room",
+    "mood": "",
+    "description": "البخيل: أشخاص المسرحية.",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول، المشهد الأول: فالير وإليز",
+    "kind": "room",
+    "mood": "",
+    "description": "البخيل: الفصل الأول، المشهد الأول: فالير وإليز.",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "المشهد الثاني: كليانت وإليز",
+    "kind": "room",
+    "mood": "",
+    "description": "البخيل: المشهد الثاني: كليانت وإليز.",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "المشهد الثالث: هارباغون ولا فليش",
+    "kind": "room",
+    "mood": "",
+    "description": "البخيل: المشهد الثالث: هارباغون ولا فليش.",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "المشهد الرابع: هارباغون وحده",
+    "kind": "room",
+    "mood": "",
+    "description": "البخيل: المشهد الرابع: هارباغون وحده.",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ]
+ }
+}

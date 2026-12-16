@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "goethe-west-eastern-divan",
+  "number": 2,
+  "chapter": "التمائم",
+  "text": "لله المشرق!\nولله المغرب!\nوالأرض في الشمال والجنوب\nتستريح في سلام يديه.\n\nهو العادل وحده،\nيريد الحقّ لكلّ أحد.\nفمن أسمائه المئة\nفليتمجّد هذا الاسم! آمين.\n\nالضلال يريد أن يُربكني،\nلكنّك تعرف كيف تُخلّصني.\nفإن عملتُ وإن نظمتُ الشعر،\nفاهدني أنت الطريق المستقيم.",
+  "scene": {
+    "title": "التمائم",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: التمائم.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/goethe-west-eastern-divan/images/002.svg",
+    "alt": "الديوان الشرقيّ للمؤلّف الغربيّ: التمائم.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

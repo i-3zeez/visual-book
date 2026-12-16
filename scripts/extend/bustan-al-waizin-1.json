@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تفسير الاستعاذة",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان الواعظين: تفسير الاستعاذة.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أحاديث في عذاب القبر",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "بستان الواعظين: أحاديث في عذاب القبر.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "لمن الملك اليوم",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان الواعظين: لمن الملك اليوم.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مدة النفخ في الصور",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان الواعظين: مدة النفخ في الصور.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ملائكة السماء الثانية",
+    "kind": "study",
+    "mood": "",
+    "description": "بستان الواعظين: ملائكة السماء الثانية.",
+    "prompt": "quiet old mosque courtyard with arches and lamps at dawn, manuscripts on a low desk, serene painting, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

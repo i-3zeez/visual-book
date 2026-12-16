@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "lermontov-poems",
+  "number": 6,
+  "chapter": "لا، لستُ بايرون",
+  "text": "لا، لستُ بايرون، أنا شخص آخر،\nمختار لم يُعرف بعد،\nمثله جوّال طرده العالم،\nلكن بروح روسيّة.\n\nبدأتُ مبكّراً، وسأنتهي مبكّراً،\nلن ينجز عقلي إلّا القليل؛\nوفي نفسي، كما في المحيط،\nحطام آمال مكسورة.\n\nمن يستطيع، أيّها المحيط الكئيب،\nأن يعرف أسرارك؟ ومن\nسيقول للناس أفكاري؟\nأنا، أم الله، أم لا أحد!",
+  "scene": {
+    "title": "لا، لستُ بايرون",
+    "description": "أشعار ليرمونتوف: لا، لستُ بايرون.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lermontov-poems/images/006.svg",
+    "alt": "أشعار ليرمونتوف: لا، لستُ بايرون.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "solitude"
+  ]
+}

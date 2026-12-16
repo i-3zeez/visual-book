@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-safi-al-din-al-hilli",
+  "number": 13,
+  "chapter": "ليالي الحمى ما كنت إلا لآليا (٥)",
+  "form": "verse",
+  "text": "فكيف بعادي عن مغان ألفتها\nوأفنيت عمري بينها وشبابيا\n\nوقضيت فيها الأربعين مجاورا\nملوك البرايا والبحور الطواميا\n\nأصيف وأشتو بينهم، فكأنني\nنزلت على آل المهلب شاتيا\n\nبذلت لنا، يا ذا المكارم، أنعما\nتسر الموالي، إذ تسوء المعاديا\n\nولولاك لم تعن الملوك بمنطقي\nولا خطبوا مدحي لهم وخطابيا\n\nولولاك لم يعرف مسماي بينهم\nولا أصبح اسمي في الممالك ساميا\n\nأحيد عن السحب التي ترسل الحيا\nوإن كنت حران الجوانح صاديا\n\nفسوف أجيد النظم فيك وأنثني\nإلى النثر، إن أفنى النظام القوافيا\n\nوأشكركم ما دمت حيا، وإن أمت\nولم أوفه، أوصيت بالشكر آليا",
+  "scene": {
+    "title": "فكيف بعادي عن مغان",
+    "description": "رماح وسيوف تلمع في سهل الفرات.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-safi-al-din-al-hilli/images/013.svg",
+    "alt": "فكيف بعادي عن مغان",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "wonder",
+    "joy"
+  ]
+}

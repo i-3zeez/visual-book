@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 10,
+  "chapter": "نواسم البستان (٢)",
+  "form": "verse",
+  "text": "لولا شموس الكاس\nنديرها بين البدور\n\nوعرج الإيناس\nمنا على ربع الصدور\n\nلكن لها وسواس\nيغري بربات الخدور\n\nكم والد هيمان\nبصبح وجه مسفر\n\nضياؤه قد بان\nمن تحت ليل مقمر\n\nيا مطلع الأنوار\nكم فيك من مرأى جميل\n\nونزهة الأبصار\nما ضر لو تشفي الغليل\n\nيا روضة الأزهار\nوعرفها يبري العليل\n\nقضيبك الفينان\nيسقى بدمع همر\n\nفلاعج الأشجان\nفيض الدموع يمتري\n\nهل في الهوى ناصر\nأو هل يجار الهائم\n\nلو كان لي زائر\nطيف الخيال الحائم",
+  "scene": {
+    "title": "لولا شموس الكاس",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/010.svg",
+    "alt": "لولا شموس الكاس",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

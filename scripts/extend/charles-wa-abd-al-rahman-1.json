@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: أبطال الرواية.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فتوح العرب في بلاد الإفرنج",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: فتوح العرب في بلاد الإفرنج.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فتح بوردو",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: فتح بوردو.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الغنائم والسبايا",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: الغنائم والسبايا.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بسطام",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: بسطام.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "التنازع",
+    "kind": "field",
+    "mood": "",
+    "description": "شارل وعبد الرحمن: التنازع.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

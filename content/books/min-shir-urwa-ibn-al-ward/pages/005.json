@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-urwa-ibn-al-ward",
+  "number": 5,
+  "chapter": "أرقت وصحبتي بمضيق عمق",
+  "form": "verse",
+  "text": "أرقت وصحبتي بمضيق عمق\nلبرق من تهامة مستطير\n\nإذا قلت استهل على قديد\nيحور ربابه حور الكسير\n\nتكشف عائذ بلقاء تنفي\nذكور الخيل عن ولد شفور\n\nسقى سلمى وأين ديار سلمى\nإذا حلت مجاورة السرير\n\nإذا حلت بأرض بني علي\nوأهلي بين زامرة وكير\n\nذكرت منازلا من أم وهب\nمحل الحي أسفل ذي النقير\n\nأطعت الآمرين بصرم سلمى\nفطاروا في عراه اليستعور\n\nسقوني النسء، ثم تكنفوني\nعداة الله من كذب وزور\n\nوقالوا ليس بعد فداء سلمى\nبمغن، ما لديك، ولا فقير\n\nولا وأبيك لو كاليوم أمري\nومن لك بالتدبر في الأمور\n\nإذا لملكت عصمة أم وهب\nعلى ما كان من حسك الصدور\n\nفيا للناس كيف غلبت نفسي\nعلى شيء، ويكرهه ضميري\n\nألا يا ليتني عاصيت طلقا\nوجبارا ومن لي من أمير",
+  "scene": {
+    "title": "أرقت وصحبتي بمضيق عمق",
+    "description": "فرسان قليلون يسيرون في وادٍ صخري عند الغروب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/images/005.svg",
+    "alt": "أرقت وصحبتي بمضيق عمق",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ]
+}

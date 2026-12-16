@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مقدّمة المؤلّف",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: مقدّمة المؤلّف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "فصل في أسس المعرفة وأركانها",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: فصل في أسس المعرفة وأركانها.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فصل في ضرورة مراعاة الحدود الشرعية وشيء من أحوال ابن الجوزي",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: فصل في ضرورة مراعاة الحدود الشرعية وشيء من أحوال ابن الجوزي.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "فصل في عمل اليوم والليلة",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: فصل في عمل اليوم والليلة.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فصل في أن التقوى خير زاد",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: فصل في أن التقوى خير زاد.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "فصل في فضل شرف نسب المؤلف",
+    "kind": "study",
+    "mood": "",
+    "description": "لفتة الكبد: فصل في فضل شرف نسب المؤلف.",
+    "prompt": "classical Arabic scholar's study with books, inkwell and oil lamp, warm orientalist painting, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ]
+ }
+}

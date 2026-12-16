@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-alqama-al-fahl",
+  "number": 4,
+  "chapter": "هل ما علمت وما استودعت مكتوم (٤)",
+  "form": "verse",
+  "text": "قد أشهد الشرب فيهم مزهر رنم\nوالقوم تصرعهم صهباء خرطوم\n\nكأس عزيز من الأعناب عتقها\nلبعض أربابها حانية، حوم\n\nتشفي الصداع ولا يؤذيك صالبها\nولا يخالطها في الرأس تدويم\n\nعانية قرقف لم تطلع سنة\nيجنها مدمج بالطين، مختوم\n\nظلت ترقرق في الناجود يصفقها\nوليد أعجم بالكتان مفدوم\n\nكأن إبريقهم ظبي على شرف\nمفدم بسبا الكتان ملثوم\n\nأبيض أبرزه للضح راقبه\nمقلد قضب الريحان مفغوم\n\nوقد غدوت على قرني يشيعني\nماض أخو ثقة بالخير موسوم\n\nوقد علوت قتود الرحل يسعفني\nيوم تجيء به الجوزاء مسموم\n\nحام، كأن أوار النار شامله\nدون الثياب ورأس المرء معموم\n\nوقد أقود أمام الحي سلهبة\nيهدي بها نسب في الحي معلوم\n\nلا في شظاها ولا أرساغها عنت\nولا السنابك أفناهن تقليم",
+  "scene": {
+    "title": "قد أشهد الشرب فيهم",
+    "description": "ظليم وأفراخه بين الرمال عند الفجر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-alqama-al-fahl/images/004.svg",
+    "alt": "قد أشهد الشرب فيهم",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "wonder"
+  ]
+}

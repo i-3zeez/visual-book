@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "ruins",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "قليلٌ من يعرف الخير الحقّ",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: قليلٌ من يعرف الخير الحقّ.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الضاحك والباكي",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: الضاحك والباكي.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "سقوط سيجانوس",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: سقوط سيجانوس.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "زِن هانيبال",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: زِن هانيبال.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "طول العمر",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: طول العمر.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "عقل سليم في جسم سليم",
+    "kind": "ruins",
+    "mood": "",
+    "description": "غرور الأماني: عقل سليم في جسم سليم.",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

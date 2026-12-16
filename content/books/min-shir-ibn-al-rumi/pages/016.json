@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-rumi",
+  "number": 16,
+  "chapter": "دع الأجمال مرتجله (٤)",
+  "form": "verse",
+  "text": "هو الجماش للعليا\nء لا للغادة الغزله\n\nله لقب من التجمي\nش يشبه نفسه الجذله\n\nوأخطل دهره شعرا\nبغير سجية خطله\n\nوأحنف دهره حلما\nبغير سريرة نغله\n\nكلا هذا وذاك حيا\nتبيت بروقه عمله\n\nكفى بهما إذا ظلت\nستور الليل منسدله\n\nحملت لذا وذاك يدا\nقواي بحملها بعله\n\nفنفسي في مقامهما\nإلى الرحمن مبتهله\n\nبعثت قريحتي لهما\nفجاءت وهي محتفله",
+  "scene": {
+    "title": "هو الجماش للعليا",
+    "description": "بغداد القديمة على دجلة في مساء شتوي.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-rumi/images/016.svg",
+    "alt": "هو الجماش للعليا",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "anxiety"
+  ]
+}

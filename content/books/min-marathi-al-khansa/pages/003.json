@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 3,
+  "chapter": "يا عين فيضي بدمع منك مغزار (١)",
+  "form": "verse",
+  "text": "يا عين فيضي بدمع منك مغزار\nوابكي لصخر بدمع منك مدرار\n\nاني ارقت فبت الليل ساهرة\nكانما كحلت عيني بعوار\n\nارعى النجوم وما كلفت رعيتها\nوتارة أتغشى فضل أطماري\n\nوقد سمعت فلم أبهج به خبرا\nمخبرا قام ينمي رجع أخبار\n\nقال ابن امك ثاو بالضريح وقد\nسووا عليه بالواح واحجار\n\nفاذهب فلا يبعدنك الله من رجل\nمناع ضيم وطلاب باوتار\n\nقد كنت تحمل قلبا غير مهتضم\nمركبا في نصاب غير خوار\n\nمثل السنان تضيء الليل صورته\nجلد المريرة حر وابن احرار\n\nابكي فتى الحي نالته منيته\nوكل نفس إلى وقت ومقدار\n\nوسوف أبكيك ما ناحت مطوقة\nوما اضاءت نجوم الليل للساري\n\nولا أسالم قوما كنت حربهم\nحتى تعود بياضا جؤنة القار\n\nابلغ سليما وعوفا ان لقيتهم\nعميمة من نداء غير إسرار",
+  "scene": {
+    "title": "يا عين فيضي بدمع",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/003.svg",
+    "alt": "يا عين فيضي بدمع",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

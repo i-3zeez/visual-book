@@ -35,8 +35,8 @@
   "works": [
     { "title": "الكليّات في الطب", "kind": "طب" },
     { "title": "بداية المجتهد ونهاية المقتصد", "kind": "فقه مقارن" },
-    { "title": "فصل المقال", "kind": "فلسفة" },
-    { "title": "الشروح الكبرى على أرسطو", "kind": "شروح فلسفية" }
+    { "title": "فصل المقال", "kind": "فلسفة", "ref": {"type": "book", "slug": "fasl-al-maqal"} },
+    { "title": "الشروح الكبرى على أرسطو", "kind": "شروح فلسفية" }, {"title": "تهافت التهافت", "kind": "فلسفة", "ref": {"type": "book", "slug": "tahafut-al-tahafut-1"}}, {"title": "تلخيص الخطابة", "kind": "شرح", "ref": {"type": "book", "slug": "talkhis-al-khitaba-1"}}, {"title": "تلخيص كتاب الشعر", "kind": "شرح", "ref": {"type": "book", "slug": "talkhis-kitab-al-shir-1"}}, {"title": "تلخيص السماء والعالم", "kind": "شرح", "ref": {"type": "book", "slug": "talkhis-al-sama-wal-alam-1"}}, {"title": "تلخيص الكون والفساد", "kind": "شرح", "ref": {"type": "book", "slug": "talkhis-al-kawn-wal-fasad-1"}}, {"title": "تلخيص كتاب النفس", "kind": "شرح", "ref": {"type": "book", "slug": "talkhis-kitab-al-nafs-1"}}
   ],
   "relations": [
     {"to": "al-ghazali", "type": "wrote-about", "note": "ردّ ابن رشد على «تهافت الفلاسفة» للغزالي بكتابه «تهافت التهافت».", "source": {"name": "Wikipedia — The Incoherence of the Incoherence", "url": "https://en.wikipedia.org/wiki/The_Incoherence_of_the_Incoherence"}}

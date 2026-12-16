@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "characters-1",
+  "title": "الطباع",
+  "subtitle": "الجزء الأول · المقدّمة وثمانية طباع",
+  "author": "ثيوفراسطس",
+  "authorDates": "نحو 371–287 ق.م",
+  "year": -319,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أثينا الهلنستية",
+  "description": "المتملّق والثرثار والمتصنّع وناقل الأخبار: صور قصيرة ساخرة لطباع الناس كما يراها تلميذ أرسطو في أسواق أثينا. بترجمة عربية خاصة بمَرقوم عن الأصل اليوناني.",
+  "longDescription": [
+    "«الطباع» لثيوفراسطس، خليفة أرسطو في الليكيون، ثلاثون صورة موجزة لعيوب الناس، صارت أصلاً لفنّ الصور الأخلاقية عند لابرويير وغيره.",
+    "الجزء الأول: المقدّمة، ثمّ الطباع الثمانية الأولى: المتصنّع، والمتملّق، والثرثار، والجلف، والمتودّد، والمستهتر، والمهذار، وناقل الأخبار."
+  ],
+  "cover": {
+    "src": "/books/characters-1/cover.svg",
+    "alt": "غلاف الطباع",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2e2a",
+  "tags": [
+    "فلسفة",
+    "فلسفة يونانية",
+    "الأخلاق",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "wonder"
+  ],
+  "source": {
+    "name": "Χαρακτῆρες — Theophrastus، نص طبعة Diels (أكسفورد 1909) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0093.tlg009)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0093/tlg009",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 287 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للمقدّمة والطباع 1–8. وصارت «إدارة بيوت البغاء» «أحطّ المهن»، ولُطّف وصف الجلسة غير المحتشمة، وصارت معونة الخبّازة «يعين الخبّازة في الطحن»، وحُذف سطر في مطر زيوس. التالي: الطبع التاسع.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليوناني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكية جديدة من القرن التاسع عشر: أعمدة ورواقات يونانية، وبحر إيجه وتلال الزيتون في ضوء الصباح، بلا أشخاص في المقدّمة ولا تماثيل عارية.",
+    "promptPrefix": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -287,
+    "authorDeathNote": "أثينا، نحو 287 ق.م",
+    "firstPublicationYear": -319,
+    "firstPublicationNote": "نحو 319 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Χαρακτῆρες — Theophrastus، نص طبعة Diels (أكسفورد 1909) كما في مكتبة Perseus الرقمية (مستودع PerseusDL، tlg0093.tlg009)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 287 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (مكتبة Perseus الرقمية)",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0093/tlg009",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

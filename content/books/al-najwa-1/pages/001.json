@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-najwa-1",
+  "number": 1,
+  "chapter": "كلمة",
+  "text": "هذه رسالة كتبتها قبل إعلان الدستور وأنا تائه بين أحراش لبنان وصخوره أبكي على أمتي وبلادي وأخط لها بيد العجز ما توحي إلى الوطنية لنفعها.\n\nكتبت هذه الرسالة والسلاسل الثقيلة رابطة على يدي؛ فليصغ المطالع إلى خشيش الأغلال من بين السطور.\n\nأبقيت العبارة على ما هي؛ لأن الإصلاح الذي أقصده بما كتبت لهو أشد ضرورة بعصر الحرية منها بعصر العبودية، فعسى أن يصادف وحي الإخلاص همة يستنهضها أو قلبا داميا يعزيه.\n\nبيروت في غرة آذار سنة ١٩٠٩\n\nفليكس فارس",
+  "scene": {
+    "title": "كلمة",
+    "description": "النجوى: كلمة.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-najwa-1/images/001.svg",
+    "alt": "النجوى: كلمة.",
+    "status": "placeholder",
+    "prompt": "Mediterranean coast at dusk, Lebanese mountains and a lonely house, romantic painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

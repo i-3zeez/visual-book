@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-zamrak",
+  "number": 9,
+  "chapter": "نواسم البستان (١)",
+  "form": "verse",
+  "text": "نواسم البستان\nتنثر سلك الزهر\n\nوالطل في الأغصان\nينظمه بالجوهر\n\nوراية الإصباح\nأضاء منها المشرق\n\nتنشرها الأرواح\nفلا تزال تخفق\n\nوالزهر زهر فاح\nلها عيون ترمق\n\nفأيقظ الندمان\nيبصرن ما لم يبصر\n\nجواهر الشهبان\nقد عرضت للمشتري\n\nقدحت لي زندا\nيا ايهذا البارق\n\nأذكرتني عهدا\nإذ الشباب رائق\n\nفالشوق لا يهدا\nولا الفؤاد الخافق\n\nوكيف بالسلوان\nوالقلب رهن الفكر\n\nوسحب الهجران\nتحجب وجه القمر",
+  "scene": {
+    "title": "نواسم البستان",
+    "description": "نافورة الأسود في الحمراء ليلاً.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-zamrak/images/009.svg",
+    "alt": "نواسم البستان",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "love"
+  ]
+}

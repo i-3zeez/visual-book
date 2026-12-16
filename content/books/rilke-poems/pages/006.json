@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 6,
+  "chapter": "الكوبيّة الزرقاء",
+  "text": "مثل آخر الأخضر في أوعية الألوان\nهذه الأوراق، جافّة، باهتة، خشنة،\nخلف عناقيد الزهر، التي لا تحمل الأزرق\nعلى نفسها، بل تعكسه من بعيد.\n\nتعكسه دامعة غير دقيقة،\nكأنّها تريد أن تفقده مرّة أخرى،\nوكما في أوراق الرسائل الزرقاء القديمة\nفيها أصفر، وبنفسجيّ، ورماديّ؛\n\nباهت كأنّه مريلة طفل،\nثوب لم يعد يُلبس، ولا يحدث له شيء بعد:\nكم يحسّ المرء قصر حياة صغيرة.\n\nلكنّ الأزرق يبدو فجأة يتجدّد\nفي عنقود منها، فيرى المرء\nزرقة مؤثّرة تفرح أمام الأخضر.",
+  "scene": {
+    "title": "الكوبيّة الزرقاء",
+    "description": "أشعار ريلكه: الكوبيّة الزرقاء.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/006.svg",
+    "alt": "أشعار ريلكه: الكوبيّة الزرقاء.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

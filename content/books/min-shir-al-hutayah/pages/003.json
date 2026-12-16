@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-hutayah",
+  "number": 3,
+  "chapter": "ولما كنت جارهم حبوني (٣)",
+  "form": "verse",
+  "text": "ويأخذه الهداج إذا هداه\nوليد الحي في يده الرداء\n\nوينظر حوله فيرى بنيه\nحواء من ورائهم حواء\n\nويحلف حلفة لبني بنيه\nلأمسوا معطشين وهم رواء\n\nويأمر بالجمال فلا تعشى\nإذا أمسى وإن قرب العشاء\n\nتقول له الظعينة أغن عني\nبعيرك حين ليس به غناء",
+  "scene": {
+    "title": "ويأخذه الهداج إذا هداه",
+    "description": "بيت شعر وحيد في فلاة وقمر بارد.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-hutayah/images/003.svg",
+    "alt": "ويأخذه الهداج إذا هداه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ]
+}

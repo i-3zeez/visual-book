@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المدخل",
+    "kind": "study",
+    "mood": "",
+    "description": "فينومينولوجيا الروح: المدخل.",
+    "prompt": "early 19th-century German painting, old university towns, lecture halls, rivers and hills at dawn, no people in foreground, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

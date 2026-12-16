@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "غداً، عند الفجر",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار فيكتور هوغو: غداً، عند الفجر.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "كانت قد اعتادت",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار فيكتور هوغو: كانت قد اعتادت.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "موسم البذار، المساء",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار فيكتور هوغو: موسم البذار، المساء.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ليلُ المحيط",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار فيكتور هوغو: ليلُ المحيط.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "حين يظهر الطفل",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار فيكتور هوغو: حين يظهر الطفل.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

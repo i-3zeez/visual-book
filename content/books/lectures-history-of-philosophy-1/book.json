@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "lectures-history-of-philosophy-1",
+  "title": "محاضرات في تاريخ الفلسفة",
+  "subtitle": "الجزء الأول · المقدّمة",
+  "author": "غيورغ فيلهلم فريدريش هيغل",
+  "authorDates": "1770–1831",
+  "year": 1833,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "برلين، 1819–1831",
+  "description": "تاريخ الفلسفة عند هيغل ليس معرضاً لآراء ميّتة، بل هو تاريخ الفكر وهو يجد نفسه، وتراث حيّ كالنهر يتّسع كلّما بعُد عن منبعه. مقدّمة محاضراته بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "ألقى هيغل محاضراته في تاريخ الفلسفة مرّات عدّة في هايدلبرغ وبرلين، ونشرها تلاميذه بعد وفاته (1833–1836) عن مسوّداته ومذكّراتهم، فصارت أوّل تاريخ فلسفيّ للفلسفة.",
+    "الجزء الأول: مقدّمته العامّة: أبطال الفكر، والتراث الحيّ الذي يحوّله كلّ جيل، والفكر الذي لا يجد نفسه إلّا بأن يُنتجها، وخطّة المقدّمة كلّها."
+  ],
+  "cover": {
+    "src": "/books/lectures-history-of-philosophy-1/cover.svg",
+    "alt": "غلاف محاضرات في تاريخ الفلسفة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a3a",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "تاريخ الفلسفة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "wonder"
+  ],
+  "source": {
+    "name": "Hegel's Lectures on the History of Philosophy، ترجمة إليزابيث هالدين وفرانسيس سمسون (1892)، المجلّد الأول، طبعة مشروع غوتنبرغ رقم 51635 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Hegel-s-Lectures-on-the-History-of-Philosophy-Volume-1-of-3_51635",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1831، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "fidelityNote": "الترجمة كاملة عن المقدّمة العامّة في ترجمة هالدين (ت 1937) وسمسون الإنجليزية، لأنّ الأصل الألماني غير متاح لنا رقمياً؛ وتنتهي قبل القسم «أ» (مفهوم تاريخ الفلسفة)، لأنّ أوّله يقارن بتاريخ العقيدة المسيحية، فسنتجاوز تلك الفقرات في الجزء التالي. وصار «في وجود الله» «إلى البحث في وجود الله».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن ترجمة هالدين وسمسون الإنجليزية، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات ألمانية من أوائل القرن التاسع عشر: مدن جامعية قديمة، وقاعات درس، وأنهار وتلال في ضوء الفجر، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "early 19th-century German painting, old university towns, lecture halls, rivers and hills at dawn, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1831,
+    "authorDeathNote": "14 نوفمبر 1831، برلين",
+    "firstPublicationYear": 1833,
+    "firstPublicationNote": "نُشرت بعد وفاته في «Werke»، المجلّدات 13–15، برلين 1833–1836؛ وترجمة هالدين وسمسون 1892",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Hegel's Lectures on the History of Philosophy، ترجمة إليزابيث هالدين وفرانسيس سمسون (1892)، المجلّد الأول، طبعة مشروع غوتنبرغ رقم 51635 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1831، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Hegel-s-Lectures-on-the-History-of-Philosophy-Volume-1-of-3_51635",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة كلها» (2026-12-15 21:45Z) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 6,
+  "chapter": "بعد ثلاث سنين",
+  "text": "وقد فتحتُ الباب الضيّق المتأرجح،\nتنزّهتُ في الحديقة الصغيرة\nالتي أضاءتها شمس الصباح الهادئة،\nفرصّعت كلّ زهرة بشرارة رطبة.\n\nلا شيء تغيّر. رأيتُ كلّ شيء: العريشة المتواضعة\nبكرمتها البرّيّة وكراسيّها المصنوعة من القصب،\nوالنافورة ما زالت تصدر خريرها الفضّيّ،\nوالحورة العجوز شكواها الدائمة.\n\nالورود كما كانت ترتعش، وكما كانت\nالزنابق الكبيرة المتكبّرة تتمايل مع الريح.\nوكلّ قُبّرة تمرّ وتعود أعرفها.\n\nحتّى إنّي وجدتُ تمثال الفتاة واقفاً\nفي آخر الممرّ، وجصّه يتقشّر،\nنحيلاً، وسط رائحة نبات الخزامى الباهتة.",
+  "scene": {
+    "title": "بعد ثلاث سنين",
+    "description": "أشعار فيرلين: بعد ثلاث سنين.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/006.svg",
+    "alt": "أشعار فيرلين: بعد ثلاث سنين.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

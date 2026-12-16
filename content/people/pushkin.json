@@ -40,7 +40,7 @@
     { "title": "يفغيني أونيغين", "titleOriginal": "Евгений Онегин", "year": 1833, "date": "1825–1832", "kind": "رواية شعرية" },
     { "title": "الفارس النحاسي", "titleOriginal": "Медный всадник", "year": 1833, "kind": "قصيدة" },
     { "title": "دبّوس البستوني", "titleOriginal": "Пиковая дама", "year": 1834, "kind": "قصة" },
-    { "title": "ابنة الضابط", "titleOriginal": "Капитанская дочка", "year": 1836, "kind": "رواية تاريخية", "ref": { "type": "book", "slug": "captains-daughter" } }
+    { "title": "ابنة الضابط", "titleOriginal": "Капитанская дочка", "year": 1836, "kind": "رواية تاريخية", "ref": { "type": "book", "slug": "captains-daughter" } }, {"title": "أشعار بوشكين", "kind": "شعر", "ref": {"type": "book", "slug": "pushkin-poems"}}
   ],
   "journeys": [
     { "name": "موسكو", "country": "RU", "lat": 55.76, "lon": 37.62, "from": 1799, "to": 1811, "note": "مولده وطفولته" },

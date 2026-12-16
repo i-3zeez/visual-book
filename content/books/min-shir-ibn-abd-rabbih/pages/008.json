@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-abd-rabbih",
+  "number": 8,
+  "chapter": "قصد المنون له فمات فقيدا (٢)",
+  "form": "verse",
+  "text": "تأبى القلوب المستكينة للأسى\nمن أن تكون حجارة وحديدا\n\nإن الذي باد السرور بموته\nما كان حزني بعده ليبيدا\n\nالآن لما أن حويت مآثرا\nأعيت عدوا في الورى وحسودا\n\nورأيت فيك من الصلاح شمائلا\nومن السماح دلائلا وشهودا\n\nأبكي عليك إذا الحمامة طربت\nوجه الصباح وغردت تغريدا\n\nلولا الحياء وأن أزن ببدعة\nمما يعدده الورى تعديدا\n\nلجعلت يومك في المنائح مأتما\nوجعلت يومك في الموالد عيدا",
+  "scene": {
+    "title": "تأبى القلوب المستكينة للأسى",
+    "description": "قصر الزهراء في قرطبة بين الحدائق.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-abd-rabbih/images/008.svg",
+    "alt": "تأبى القلوب المستكينة للأسى",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "contemplation",
+    "wisdom"
+  ]
+}

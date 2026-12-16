@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-laqit-ibn-yamur",
+  "number": 2,
+  "chapter": "عينيّة لقيط بن يعمر (الأبيات ١١–٢٠)",
+  "form": "verse",
+  "text": "جرت لما بيننا حبل الشموس فلا\nيأسا مبينا نرى منها، ولا طمعا\n\nإني بعيني ما أمت حمولهم\nبطن السلوطح، لا ينظرن من تبعا\n\nأبناء قوم تأووكم على حنق\nلا يشعرون أضر الله أم نفعا\n\nأحرار فارس أبناء الملوك لهم\nمن الجموع جموع تزدهي القلعا\n\nفاشفوا غليلي برأي منكم حسن\nيضحي فؤادي له ريان قد نقعا\n\nطورا أراهم وطورا لا أبينهم\nإذا تواضع خدر ساعة لمعا\n\nفي كل يوم يسنون الحراب لكم\nلا يهجعون، إذا ما غافل هجعا\n\nبل أيها الراكب المزجي على عجل\nنحو الجزيرة مرتادا ومنتجعا\n\nولا تكونوا كمن قد بات مكتنعا\nإذا يقال له: افرج غمة كنعا\n\nخرزا عيونهم كأن لحظهم\nحريق نار ترى منه السنا قطعا",
+  "scene": {
+    "title": "جرت لما بيننا حبل",
+    "description": "رسالة مختومة تُحمل على ناقة عبر الصحراء ليلاً.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-laqit-ibn-yamur/images/002.svg",
+    "alt": "جرت لما بيننا حبل",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "revolt"
+  ]
+}

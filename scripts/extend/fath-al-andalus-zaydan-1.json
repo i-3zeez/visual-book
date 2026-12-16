@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: أبطال الرواية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأندلس والقوط وطليطلة",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: الأندلس والقوط وطليطلة.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "فلورندا",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: فلورندا.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ألفونس",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: ألفونس.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "لغة الحب",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: لغة الحب.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "المحب كثير الشكوك",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: المحب كثير الشكوك.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "موكب الملك",
+    "kind": "palace",
+    "mood": "",
+    "description": "فتح الأندلس: موكب الملك.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

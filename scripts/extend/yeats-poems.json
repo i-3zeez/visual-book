@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "جزيرة إنيسفري في البحيرة",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: جزيرة إنيسفري في البحيرة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين تشيخين",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: حين تشيخين.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "هناك عند حدائق الصفصاف",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: هناك عند حدائق الصفصاف.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "البجع البرّيّ في كول",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: البجع البرّيّ في كول.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "يتمنّى أقمشة السماء",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: يتمنّى أقمشة السماء.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "طيّار إيرلنديّ يرى موته",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار ييتس: طيّار إيرلنديّ يرى موته.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

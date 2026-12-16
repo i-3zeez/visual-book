@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 2,
+  "chapter": "رب ساعد على البيان لساني (٢)",
+  "form": "verse",
+  "text": "رشفة الراح ما لها من مثيل\nلعبت بالعقول لعب القيان!\n\nهاتها يا نديم في الكأس تجلي\nبين غناء روضة وأغاني\n\nوغزال يرنو إلى كل كأس\nبعيون واللحظ منه براني\n\nنال منه الرحيق نشوة صب\nمنه مدت إلى الكوءوس يدان\n\nيا حماة القريض هل من بليغ\nينظم الدر واصفا ما أعاني؟\n\nينظر البدر بين برج وبرج\nهكذا البدر دائب الدوران\n\nأشعل الجمر في فؤادي لما\nغاب عني بحسنه الفتان\n\nوتجلت لي الطبيعة تكسو\nسندس الأرض حلة الأرجوان\n\nمطلع الشمس أول المهرجان\nيا سماء اكتسي خدود الغواني\n\nشفق يفتن الشقائق في الرو\nض ويصبي قلوب حور الجنان\n\nلونه يملأ العيون جمالا\nويثير السعير بالولهان\n\nبينما كنت غارقا في خيالي\nولذيذ المنام قد عاداني",
+  "scene": {
+    "title": "رشفة الراح ما لها",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/002.svg",
+    "alt": "رشفة الراح ما لها",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

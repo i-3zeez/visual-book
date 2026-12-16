@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ali-al-jarim",
+  "number": 9,
+  "chapter": "يا ابنة السابقين من قحطان! (٤)",
+  "form": "verse",
+  "text": "ملكته أعناقها في خضوع\nوحبته قيادها في ليان\n\nيتمنى الربيع لو تخذت من\nه حلاها ذوائب الأغصان\n\nمن بنات الخيال لو كان يسقى\nلعددناه من بنات الدنان\n\nرددته القيان يكسبنه حسنا\nفأربى على جمال القيان\n\nقد أثار الغبار في وجه ميمو\nن، وعفى على فتى ذبيان\n\nلبست جدة الصبا في ذراكم\nوغدت من حلاه في ريعان\n\nغير أن الحياة تعدو، ولا يد\nرك فيها طلابه المتواني\n\nوانثروها قلائدا وعقودا\nتتحدى قلائد العقيان\n\nكم رجا الدهر أن يشاهد يوما\nجمعكم سالما من الشنآن\n\nإنما الكف بالبنان، ولا تج\nدي فتيلا كف بغير بنان\n\nجمعتكم أواصر وصلات\nطهرت من دخائل الأضغان\n\nفاسلكوا المهيع القويم وسيروا\nفي شعاع المنى وظل الأماني",
+  "scene": {
+    "title": "ملكته أعناقها في خضوع",
+    "description": "منارة رشيد على النيل عند الفجر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ali-al-jarim/images/009.svg",
+    "alt": "ملكته أعناقها في خضوع",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "loyalty"
+  ]
+}

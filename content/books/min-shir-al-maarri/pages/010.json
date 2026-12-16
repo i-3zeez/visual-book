@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 10,
+  "chapter": "غير مجد في ملتي واعتقادي (١)",
+  "form": "verse",
+  "text": "غير مجد في ملتي واعتقادي\nنوح باك ولا ترنم شاد\n\nوشبيه صوت النعي، إذا قي\nس بصوت البشير في كل ناد\n\nأبكت تلكم الحمامة، أم غ\nنت على فرع غصنها المياد؟\n\nصاح! هذي قبورنا تملأ الرح\nب، فأين القبور من عهد عاد؟\n\nخفف الوطء! ما أظن أديم ال\nإلا من هذه الأجساد\n\nوقبيح بنا، وان قدم العهد\nهوان الآباء والأجداد .\n\nسر، إن اسطعت، في الهواء رويدا\nلا اختيالا على رفات العباد\n\nرب لحد قد صار لحدا مرارا\nضاحك من تزاحم الأضداد\n\nودفين على بقايا دفين\nفي طويل الأزمان والآباد .\n\nفاسأل الفرقدين عمن أحسا\nمن قبيل وآنسا من بلاد\n\nكم أقاما على زوال نهار\nوأنارا لمدلج في سواد\n\nتعب كلها الحياة فما أعجب\nإلا من راغب في ازدياد",
+  "scene": {
+    "title": "غير مجد في ملتي",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/010.svg",
+    "alt": "غير مجد في ملتي",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

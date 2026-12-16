@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "raiyyat-al-tihami",
+  "number": 4,
+  "chapter": "رائيّة التهامي (الأبيات ٣١–٤٠)",
+  "form": "verse",
+  "text": "ما بين ترب بالدماء ملبد\nزلق ونقع بالطراد مثار\n\nوالهون في ظل الهوينى كامن\nوجلالة الأخطار في الإخطار\n\nتندى أسرة وجهه ويمينه\nفي حالة الإعسار والإيسار\n\nويمد نحو المكرمات أناملا\nللرزق في أثنائهن مجار\n\nيحوي المعالي غالبا أو خالبا\nأبدا يداني دونها ويداري\n\nقد لاح في ليل الشباب كواكب\nإن أمهلت آلت إلى الإسفار\n\nيا كوكبا ما كان أقصر عمره\nوكذا تكون كواكب الأسحار\n\nأثني عليه بأثره ولو أنه\nلم يغتبط أثنيت بالآثار\n\nوهلال أيام مضى لم يستدر\nبدرا ولم يمهل لوقت سرار\n\nعجل الخسوف عليه قبل أوانه\nفمحاه قبل مظنة الإبدار",
+  "scene": {
+    "title": "ما بين ترب بالدماء",
+    "description": "قبر صغير تحت شجرة والشمس تغيب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/raiyyat-al-tihami/images/004.svg",
+    "alt": "ما بين ترب بالدماء",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "wisdom",
+    "patience"
+  ]
+}

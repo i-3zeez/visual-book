@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "court",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد: المنطق والجدل",
+    "kind": "court",
+    "mood": "",
+    "description": "فنّ الجدل: تمهيد: المنطق والجدل.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أساس كلّ جدل",
+    "kind": "court",
+    "mood": "",
+    "description": "فنّ الجدل: أساس كلّ جدل.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحيلة الأولى: التوسيع",
+    "kind": "court",
+    "mood": "",
+    "description": "فنّ الجدل: الحيلة الأولى: التوسيع.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الحيلة الثانية: الاشتراك اللفظي",
+    "kind": "court",
+    "mood": "",
+    "description": "فنّ الجدل: الحيلة الثانية: الاشتراك اللفظي.",
+    "prompt": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

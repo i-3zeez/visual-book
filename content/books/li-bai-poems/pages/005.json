@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "li-bai-poems",
+  "number": 5,
+  "chapter": "وداع صديق",
+  "text": "الجبال الخضر تمتدّ شمال السور،\nوالماء الأبيض يلتفّ شرق المدينة.\nهنا نفترق مرّة واحدة،\nويمضي العشب الوحيد آلاف الأميال.\nالغيمة العابرة قلب المسافر،\nوالشمس الغاربة مودّة الصديق القديم.\nنلوّح بالأيدي ونمضي من هنا،\nوالخيل المفارقة تصهل حزينة.",
+  "scene": {
+    "title": "وداع صديق",
+    "description": "أشعار لي باي: وداع صديق.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/li-bai-poems/images/005.svg",
+    "alt": "أشعار لي باي: وداع صديق.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

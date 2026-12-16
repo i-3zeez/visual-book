@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "snow",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: العودة إلى البدائية",
+    "kind": "snow",
+    "mood": "",
+    "description": "نداء البرّية: الفصل الأول: العودة إلى البدائية.",
+    "prompt": "19th century painting of the frozen north, pine forests, snow, frozen rivers, grey sky, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ]
+ }
+}

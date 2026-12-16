@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "manrique-coplas",
+  "number": 3,
+  "chapter": "الدنيا طريق",
+  "text": "هذه الدنيا هي الطريق\nإلى الأخرى، وهي دار\nبلا حزن؛\nلكن ينبغي أن نحسن الاهتداء\nلنمشي هذه الرحلة\nبلا ضلال.\nنخرج حين نولد،\nونمشي ما دمنا أحياء،\nونصل\nفي الوقت الذي نفنى فيه؛\nفإذا متنا\nاسترحنا.",
+  "scene": {
+    "title": "الدنيا طريق",
+    "description": "أبيات في رثاء أبيه: الدنيا طريق.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/manrique-coplas/images/003.svg",
+    "alt": "أبيات في رثاء أبيه: الدنيا طريق.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

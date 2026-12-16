@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "wisdom-of-life-1",
+  "title": "حكمة الحياة",
+  "subtitle": "الجزء الأول · المقدّمة والقسمة الأساسية",
+  "author": "آرثر شوبنهاور",
+  "authorDates": "1788–1860",
+  "year": 1851,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "فرانكفورت، 1851",
+  "description": "كيف يعيش الإنسان أسعد ما يمكن؟ يقسم شوبنهاور خيرات الحياة ثلاثة: ما يكونه المرء، وما يملكه، وما يمثّله في أعين الناس، ويبيّن أنّ أوّلها أهمّها بما لا يُقاس. بترجمة عربية خاصة بمَرقوم عن الأصل الألماني.",
+  "longDescription": [
+    "«حكمة الحياة» أشهر ما كتب شوبنهاور، نشرها سنة 1851 في «الحواشي والملحقات»، فكانت سبب شهرته المتأخّرة. وهي إرشاد عمليّ إلى العيش الهانئ، يكتبه فيلسوف يرى الحياة في جوهرها شقاءً، فيتنازل فيه، كما يقول، إلى الموقف المعتاد.",
+    "الجزء الأول: مقدّمة المؤلّف، والفصل الأول «القسمة الأساسية»: الصحّة والخُلُق والعقل أثمن من المال والمنزلة، والذاتيّ أهمّ للسعادة من الموضوعيّ، وكلّ امرئ محبوس في وعيه كما هو محبوس في جلده."
+  ],
+  "cover": {
+    "src": "/books/wisdom-of-life-1/cover.svg",
+    "alt": "غلاف حكمة الحياة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3440",
+  "tags": [
+    "فلسفة",
+    "فلسفة ألمانية",
+    "السعادة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "serenity"
+  ],
+  "source": {
+    "name": "Aphorismen zur Lebensweisheit — Arthur Schopenhauer، طبعة مشروع غوتنبرغ رقم 47406 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/Aphorismen-zur-Lebensweisheit_47406",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1860، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة، فقرة بفقرة، عن المقدّمة والفصل الأول. وتصرّفنا في مواضع: قوله في الأحمق «ولو كان في الفردوس تحيط به الحور» صار «ولو عاش في أنعم النعيم»، و«العبقريّ والقدّيس» صار «العبقريّ والزاهد»، و«بحقّ إلهي» صار «قسمة لا يد لنا فيها»، و«كذا قالت العرّافات والأنبياء» في بيت غوته صار «كذلك قال الحكماء قديماً»، وحُذف تشبيه الشيوخ «الذين يتقوّون بأنفاس الفتيات» فصار «كمن يلتمس القوّة في غير نفسه»، ونسبنا كلمة فولتير إلى «أحد كتّاب فرنسا». وأُسقطت الإحالات اليونانية واللاتينية التي تكرّر معنى ما قبلها. التالي: الفصل الثاني «ما يكونه المرء».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألماني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات رومانسية ألمانية من القرن التاسع عشر: مكتبات قديمة، ونوافذ على مدن ألمانية، وجبال وغابات في ضوء المساء، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th-century German romantic painting, old libraries, windows over German towns, mountains and forests in evening light, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1860,
+    "authorDeathNote": "21 سبتمبر 1860، فرانكفورت",
+    "firstPublicationYear": 1851,
+    "firstPublicationNote": "ضمن الجزء الأول من «Parerga und Paralipomena»، برلين 1851",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Aphorismen zur Lebensweisheit — Arthur Schopenhauer، طبعة مشروع غوتنبرغ رقم 47406 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1860، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Aphorismen-zur-Lebensweisheit_47406",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الستة كلها» (2026-12-15 21:45Z) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

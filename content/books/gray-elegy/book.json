@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "slug": "gray-elegy",
+  "title": "مرثية في مقبرة ريفيّة",
+  "subtitle": "مع النقش على القبر",
+  "author": "توماس غراي",
+  "authorDates": "1716–1771",
+  "year": 1751,
+  "category": "شعر رثاء",
+  "section": "world",
+  "language": "ar",
+  "era": "ستوك بوجز، 1751",
+  "description": "عند الغروب يقف الشاعر بين قبور فلّاحي القرية: ربّما رقد هنا قلب كان يمكن أن يحمل صولجان ملك، و«طرق المجد لا تقود إلّا إلى القبر». بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "أشهر قصائد القرن الثامن عشر الإنجليزيّ، عمل فيها غراي سنين.",
+    "سبعة عشر مقطعاً من القصيدة، ثمّ النقش على القبر."
+  ],
+  "cover": {
+    "src": "/books/gray-elegy/cover.svg",
+    "alt": "غلاف مرثية في مقبرة ريفيّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#26282a",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "رثاء",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "wisdom"
+  ],
+  "source": {
+    "name": "An Elegy Wrote in a Country Church Yard — Thomas Gray (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/An-Elegy-Wrote-in-a-Country-Church-Yard--1751--and-The-Eton-College-Manuscript_15409",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1771، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "المقاطع 1–9 و11–14 و19–20 و22–23، ثمّ النقش على القبر. تُركت المقاطع 10 (الكنيسة والأناشيد) و15–18 و21 و24–29.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 2,
+  "pages": [
+    "001",
+    "002"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزيّة من القرن التاسع عشر: ريف أخضر، وتلال، وسواحل غائمة، بلا أشخاص.",
+    "promptPrefix": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1771,
+    "authorDeathNote": "توفي سنة 1771م",
+    "firstPublicationYear": 1751,
+    "firstPublicationNote": "نحو 1751",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "An Elegy Wrote in a Country Church Yard — Thomas Gray (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1771، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/An-Elegy-Wrote-in-a-Country-Church-Yard--1751--and-The-Eton-College-Manuscript_15409",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

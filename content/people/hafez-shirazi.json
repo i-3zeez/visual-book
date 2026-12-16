@@ -55,7 +55,8 @@
   "works": [
     {
       "title": "الديوان",
-      "kind": "غزليات"
+      "kind": "غزليات",
+      "ref": {"type": "book", "slug": "hafez-divan"}
     }
   ],
   "journeys": [

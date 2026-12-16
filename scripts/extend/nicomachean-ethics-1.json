@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "كلّ فعل يطلب خيراً",
+    "kind": "study",
+    "mood": "",
+    "description": "الأخلاق إلى نيقوماخوس: كلّ فعل يطلب خيراً.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "علم السياسة",
+    "kind": "study",
+    "mood": "",
+    "description": "الأخلاق إلى نيقوماخوس: علم السياسة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "قدر الدقّة المطلوبة",
+    "kind": "study",
+    "mood": "",
+    "description": "الأخلاق إلى نيقوماخوس: قدر الدقّة المطلوبة.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "السعادة اسماً ومعنى",
+    "kind": "study",
+    "mood": "",
+    "description": "الأخلاق إلى نيقوماخوس: السعادة اسماً ومعنى.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ثلاثة أنحاء من العيش",
+    "kind": "study",
+    "mood": "",
+    "description": "الأخلاق إلى نيقوماخوس: ثلاثة أنحاء من العيش.",
+    "prompt": "19th-century neoclassical painting, greek colonnades and porticoes, aegean sea and olive hills in morning light, no people in foreground, no statues, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

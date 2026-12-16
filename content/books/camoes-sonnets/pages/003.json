@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "camoes-sonnets",
+  "number": 3,
+  "chapter": "الحبّ نار",
+  "text": "الحبّ نار تحترق ولا تُرى،\nجرح يؤلم ولا يُحسّ،\nرضى غير راضٍ،\nألم يُغيّب الوعي ولا يوجع.\n\nهو ألّا تريد إلّا أن تريد،\nسير وحيد بين الناس،\nألّا ترضى أبداً بأن تكون راضياً،\nعناية تعتقد أنّها تكسب إذا خسرت.\n\nهو أن تبقى أسيراً بإرادتك،\nأن تخدم من يغلبك، الغالب،\nأن تكون وفيّاً لمن يقتلك.\nفكيف يمكن لمعروفه\nأن يصنع في القلوب البشريّة الصداقة،\nوهو متناقض مع نفسه إلى هذا الحدّ؟",
+  "scene": {
+    "title": "الحبّ نار",
+    "description": "سوناتات كامويش: الحبّ نار.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/camoes-sonnets/images/003.svg",
+    "alt": "سوناتات كامويش: الحبّ نار.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

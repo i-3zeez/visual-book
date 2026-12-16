@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-ibn-al-mutazz",
+  "title": "من شعر ابن المعتزّ",
+  "subtitle": "الخليفة الشاعر",
+  "author": "ابن المعتزّ",
+  "authorDates": "247–296هـ / 861–908م",
+  "language": "ar",
+  "era": "العصر العبّاسي، سامرّاء وبغداد",
+  "year": 900,
+  "category": "شعر",
+  "description": "مختارات من ديوان عبد الله بن المعتزّ، الأمير الشاعر صاحب «البديع»، في الوصف والطرد والشكوى من الزمان، منها «يا نفس صبراً صبراً أما عرفت الدهرا».",
+  "longDescription": [
+    "ابن المعتزّ ابن الخليفة المعتزّ بالله، عاش بعيداً عن الحكم يطلب الأدب، ثم بويع بالخلافة سنة 296هـ فلم يتمّ له يوم وليلة حتى قُتل.",
+    "اشتهر بالتشبيه الدقيق ووصف الطبيعة والقصور، وألّف أول كتاب في علم البديع."
+  ],
+  "cover": {
+    "src": "/books/min-shir-ibn-al-mutazz/cover.svg",
+    "alt": "غلاف من شعر ابن المعتزّ",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3a4a",
+  "tags": [
+    "شعر عبّاسي",
+    "وصف",
+    "حكمة"
+  ],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ],
+  "source": {
+    "name": "«ديوان ابن المعتزّ» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0300AH/blob/master/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 861–908م.",
+    "fidelityNote": "مختارات: 4 قصائد (184 بيتاً) من «ديوان ابن المعتزّ» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 16,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016"
+  ],
+  "artDirection": {
+    "style": "لوحات لمدن إسلامية قديمة: قباب ومآذن وأسواق ونهر وقلاع، بلا أشخاص بارزين.",
+    "promptPrefix": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 908,
+    "authorDeathNote": "قُتل بعد خلافة يوم وليلة",
+    "firstPublicationYear": 900,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان ابن المعتزّ» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0300AH/blob/master/data/0296IbnMuctazz/0296IbnMuctazz.Diwan/0296IbnMuctazz.Diwan.ShamAY0037841-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

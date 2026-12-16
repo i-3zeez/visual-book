@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ali-al-jarim",
+  "number": 10,
+  "chapter": "يا ابنة السابقين من قحطان! (٥)",
+  "form": "verse",
+  "text": "واشكروا للوزير بيض أياديه\nومدرار فيضه الهتان\n\nيبذل الخير فطرة، ليس يثنيه\nعن الخير والصنيعة ثاني\n\nهو ذخر الطلاب، كما وجدوا في\nه أمانا من طارق الحدثان\n\nكم له منة على الضاد هزت\nكل لفظ فيها إلى الشكران\n\nسعد العلم واستعز «بحلمي»\nوغدا دوحه قريب المجاني\n\nسار مسترشدا بهدي مليك\nما له في أصالة الرأي ثاني\n\nملك تسعد البلاد بنعما\nه، ويزهى بنوره القمران\n\nعاش للدين والمكارم والنب\nل وبث الحياة والعرفان",
+  "scene": {
+    "title": "واشكروا للوزير بيض أياديه",
+    "description": "منارة رشيد على النيل عند الفجر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ali-al-jarim/images/010.svg",
+    "alt": "واشكروا للوزير بيض أياديه",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "sorrow",
+    "loyalty"
+  ]
+}

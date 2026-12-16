@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-sitt-huda",
+  "number": 1,
+  "chapter": "تمهيد",
+  "text": "زمن الرواية:\n\nسنة 1890م.\n\nمكان الرواية:\n\nحي الحنفي، القاهرة.\n\nأشخاص الرواية:\n\nالست هدى.\n\nالست زينب:\n\nصديقتها.\n\nخديجة:\n\nمن فتيات الجيران.\n\nأسماء:\n\nمن فتيات الجيران.\n\nبهية:\n\nمن فتيات الجيران.\n\nإقبال:\n\nمن فتيات الجيران.\n\nعبد المنعم المحامي:\n\nزوج الست هدى.\n\nحلمي:\n\nكاتبه.\n\nالسيد العجيزي:\n\nمن أعيان الريف وزوج آخر للست هدى.\n\nمحمد:\n\nمن أصدقاء السيد العجيزي.\n\nأحمد:\n\nمن أصدقاء السيد العجيزي.\n\nعامر:\n\nمن أصدقاء السيد العجيزي.\n\nالشيخ الحلبي:\n\nمن أصدقاء السيد العجيزي.\n\nمصطفى النشاشقي:\n\nمن أصدقاء السيد العجيزي.\n\nألماز:\n\nأغا.\n\nرضوان:\n\nخادم.\n\nسلمان:\n\nمراب.",
+  "scene": {
+    "title": "تمهيد",
+    "description": "الستّ هدى: تمهيد.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-sitt-huda/images/001.svg",
+    "alt": "الستّ هدى: تمهيد.",
+    "status": "placeholder",
+    "prompt": "an old Cairo salon with lamps and wooden lattice windows, warm painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

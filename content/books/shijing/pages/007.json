@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shijing",
+  "number": 7,
+  "chapter": "السفرجل",
+  "text": "أهديتَني سفرجلة،\nفرددتُ لك حجراً كريماً من اليشب.\nليس ذلك ردّاً للهديّة،\nبل لتدوم بيننا المودّة أبداً!\n\nأهديتَني دُرّاقة،\nفرددتُ لك يشباً صافياً.\nليس ذلك ردّاً للهديّة،\nبل لتدوم بيننا المودّة أبداً!\n\nأهديتَني برقوقة،\nفرددتُ لك يشباً أسود.\nليس ذلك ردّاً للهديّة،\nبل لتدوم بيننا المودّة أبداً!",
+  "scene": {
+    "title": "السفرجل",
+    "description": "كتاب الأغاني الصينيّ: السفرجل.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shijing/images/007.svg",
+    "alt": "كتاب الأغاني الصينيّ: السفرجل.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

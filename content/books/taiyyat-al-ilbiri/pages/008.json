@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 8,
+  "chapter": "تائيّة الإلبيري (الأبيات ٧١–٨٠)",
+  "form": "verse",
+  "text": "فأنت أحق بالتفنيد مني\nولو سكت المسيء لما نطقتا\n\nونفسك ذم لا تذمم سواها\nبعيب فهي أجدر من ذممتا\n\nفلو بكت الدما عيناك خوفا\nلذنبك لم أقل لك قد أمنتا\n\nومن لك بالأمان وأنت عبد\nأمرت فما ائتمرت ولا أطعتا\n\nثقلت من الذنوب ولست تخشى\nلجهلك أن تخف إذا وزنتا\n\nوتشفق للمصر على المعاصي\nوترحمه ونفسك ما رحمتا\n\nرجعت القهقرى وخطبت عشوا\nلعمرك لو وصلت لما رجعتا\n\nولو وافيت ربك دون ذنب\nوناقشك الحساب إذا هلكتا\n\nولم يظلمك في عمل ولكن\nعسير أن المنازل فيه شتى\n\nلأعظمت الندامة فيه لهفا\nعلى ما في حياتك قد أضعتا",
+  "scene": {
+    "title": "فأنت أحق بالتفنيد مني",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/008.svg",
+    "alt": "فأنت أحق بالتفنيد مني",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

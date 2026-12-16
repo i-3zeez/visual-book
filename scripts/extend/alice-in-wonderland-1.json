@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: في جُحر الأرنب",
+    "kind": "garden",
+    "mood": "",
+    "description": "أليس في بلاد العجائب: الفصل الأول: في جُحر الأرنب.",
+    "prompt": "19th century english fairy tale painting, enchanted garden, rabbit hole, tiny doors, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

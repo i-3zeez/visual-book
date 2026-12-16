@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "cavafy-poems",
+  "title": "أشعار كفافيس",
+  "subtitle": "مختارات",
+  "author": "قسطنطين كفافيس",
+  "authorDates": "1863–1933",
+  "year": 1911,
+  "category": "شعر تأمّلي",
+  "section": "world",
+  "language": "ar",
+  "era": "الإسكندريّة، 1898–1911",
+  "description": "شاعر الإسكندريّة: الطريق الطويل إلى إيثاكا، والمدينة التي في انتظار البرابرة، والمدينة التي تتبعك أينما ذهبت. بترجمة عربية خاصة بمَرقوم عن الأصل اليونانيّ الحديث.",
+  "longDescription": [
+    "كفافيس يونانيّ وُلد في الإسكندريّة وعاش فيها، وصار من أعظم شعراء اليونانيّة الحديثة.",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/cavafy-poems/cover.svg",
+    "alt": "غلاف أشعار كفافيس",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3440",
+  "tags": [
+    "شعر",
+    "شعر يوناني",
+    "الإسكندرية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Ποιήματα — Κ. Π. Καβάφης (ويكي مصدر اليونانيّ)",
+    "url": "https://el.wikisource.org/wiki/Συγγραφέας:Κωνσταντίνος_Καβάφης",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1933، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد مترجمة كاملة. في «إيثاكا» نُبّه إلى أنّ بوسيدون «في الأساطير».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليونانيّ الحديث، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف اليونان القديم: بساتين زيتون، وبحر إيجه، وأعمدة أطلال، بلا أشخاص.",
+    "promptPrefix": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1933,
+    "authorDeathNote": "29 أبريل 1933، الإسكندريّة",
+    "firstPublicationYear": 1911,
+    "firstPublicationNote": "نحو 1911",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Ποιήματα — Κ. Π. Καβάφης (ويكي مصدر اليونانيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1933، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://el.wikisource.org/wiki/Συγγραφέας:Κωνσταντίνος_Καβάφης",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

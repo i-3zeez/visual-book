@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "japanese-haiku",
+  "number": 2,
+  "chapter": "يوسا بوسون",
+  "text": "بحر الربيع،\nطوال اليوم يعلو ويهبط،\nيعلو ويهبط.\n\nزهر الخردل:\nالقمر في الشرق،\nوالشمس في الغرب.\n\nعلى جرس المعبد الكبير\nتستقرّ نائمة\nفراشة.\n\nضوء القمر\nيمضي نحو الغرب،\nوظلال الأزهار تتحرّك شرقاً.\n\nالبرد القارس:\nأدوس على مشط زوجتي الراحلة\nفي غرفة النوم.\n\nنسيم المساء:\nالماء يتكسّر\nعلى سيقان مالك الحزين الزرقاء.\n\nالمطر الربيعيّ:\nيتحدّثان وهما يمشيان،\nمظلّة ومعطف من القشّ.",
+  "scene": {
+    "title": "يوسا بوسون",
+    "description": "الهايكو اليابانيّ: يوسا بوسون.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/japanese-haiku/images/002.svg",
+    "alt": "الهايكو اليابانيّ: يوسا بوسون.",
+    "status": "placeholder",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

@@ -57,13 +57,18 @@
   "works": [
     {
       "title": "الفرسان الثلاثة",
+      "ref": {
+        "type": "book",
+        "slug": "the-three-musketeers-1"
+      },
       "year": 1844,
       "kind": "رواية"
     },
     {
       "title": "الكونت دي مونت كريستو",
       "date": "1844–1846",
-      "kind": "رواية"
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "count-of-monte-cristo-1"}
     },
     {
       "title": "الملكة مارغو",

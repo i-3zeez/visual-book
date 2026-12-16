@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "إهداء",
+    "kind": "city",
+    "mood": "",
+    "description": "العبرات: إهداء.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "اليتيم",
+    "kind": "city",
+    "mood": "",
+    "description": "العبرات: اليتيم.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشهداء",
+    "kind": "city",
+    "mood": "",
+    "description": "العبرات: الشهداء.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الحجاب",
+    "kind": "city",
+    "mood": "",
+    "description": "العبرات: الحجاب.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

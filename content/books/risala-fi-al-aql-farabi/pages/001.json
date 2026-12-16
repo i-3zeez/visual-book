@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "risala-fi-al-aql-farabi",
+  "number": 1,
+  "chapter": "اسم العقل يقال على أنحاء كثيرة",
+  "text": ".ب. العقل الذي يردده المتكلمون على ألسنتهم فيقولون هذا مما يوجبه العقل أو ينفيه العقل .ج. العقل الذي يذكره الاستاد ارسطاليس في كتاب البرهان .د. العقل الذي يذكره في المقالة السادسة من كتاب الأخلاق",
+  "scene": {
+    "title": "اسم العقل يقال على أنحاء كثيرة",
+    "description": "رسالة في العقل: اسم العقل يقال على أنحاء كثيرة.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/risala-fi-al-aql-farabi/images/001.svg",
+    "alt": "رسالة في العقل: اسم العقل يقال على أنحاء كثيرة.",
+    "status": "placeholder",
+    "prompt": "classical Arabic scholar's study with books, astrolabe, inkwell and oil lamp, warm orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

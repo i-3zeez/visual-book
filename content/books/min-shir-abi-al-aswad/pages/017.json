@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-abi-al-aswad",
+  "number": 17,
+  "chapter": "حسدوا الفتى إذ لم ينالوا سعيه (٣)",
+  "form": "verse",
+  "text": "عمي وبكم ليس يرجى نفعهم\nوزعيمعم في النائبات مليم\n\nوإذا طلبت إلى لئيم حاجة\nفألح في رفق وأنت مديم\n\nواسكن قبالة بيته وفنائه\nبأشد ما لزم الغريم غريم\n\nوعجبت للدنيا ورغبة أهلها\nوالرزق فيما بينهم مقسوم\n\nوالأحمق المرزوق أعجب من أرى\nمن أهلها والعاقل المحروم\n\nثم انقضى عجبي لعلمي أنه\nرزق مواف وقته معلوم",
+  "scene": {
+    "title": "عمي وبكم ليس يرجى",
+    "description": "البصرة القديمة ونخيلها على شطّ العرب.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-abi-al-aswad/images/017.svg",
+    "alt": "عمي وبكم ليس يرجى",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "friendship",
+    "patience"
+  ]
+}

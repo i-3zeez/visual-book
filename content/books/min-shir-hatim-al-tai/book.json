@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-hatim-al-tai",
+  "title": "من شعر حاتم الطائي",
+  "subtitle": "الكرم والضيافة",
+  "author": "حاتم الطائي",
+  "authorDates": "ت نحو 578م",
+  "language": "ar",
+  "era": "العصر الجاهلي، جبلا طيّئ",
+  "year": 570,
+  "category": "شعر",
+  "description": "مختارات من ديوان حاتم بن عبد الله الطائي الذي ضُرب به المثل في الجود، يحاور فيها زوجته ماويّة ويردّ على اللوّام، ويفخر بإيقاد النار للضيف وإنفاق المال قبل أن يفنى.",
+  "longDescription": [
+    "حاتم الطائي سيّد من طيّئ عاش في جبلي أجأ وسلمى شمال نجد، وصار اسمه عند العرب عَلَماً على الكرم، فقيل «أكرم من حاتم». وأدرك ابنه عديّ الإسلام وصحب النبيّ ﷺ.",
+    "شعره قريب العبارة، أكثره حوار مع العاذلة التي تلومه على الإنفاق، وجوابه أن المال غادٍ ورائح وأن الذكر الحسن هو الباقي."
+  ],
+  "cover": {
+    "src": "/books/min-shir-hatim-al-tai/cover.svg",
+    "alt": "غلاف من شعر حاتم الطائي",
+    "overlayTitle": true
+  },
+  "accentColor": "#6a3f1e",
+  "tags": [
+    "شعر جاهلي",
+    "كرم",
+    "فخر"
+  ],
+  "moods": [
+    "generosity",
+    "pride",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«ديوان حاتم الطائي» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001HatimTai/0001HatimTai.Diwan/0001HatimTai.Diwan.ShamAY0037913-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر ت نحو 578م.",
+    "fidelityNote": "مختارات: 8 قصائد (152 بيتاً) من «ديوان حاتم الطائي» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 12,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 578,
+    "authorDeathNote": "توفي قبل الإسلام بنحو أربعين سنة",
+    "firstPublicationYear": 570,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان حاتم الطائي» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001HatimTai/0001HatimTai.Diwan/0001HatimTai.Diwan.ShamAY0037913-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "li-bai-poems",
+  "number": 3,
+  "chapter": "الرحيل الباكر من مدينة بايدي",
+  "text": "في الصباح ودّعت بايدي بين الغيوم الملوّنة،\nوعدت إلى جيانغلينغ، ألف ميل، في يوم واحد.\nعلى الضفّتين لا تنقطع صيحات القرود،\nوقد جاوز القارب الخفيف عشرة آلاف جبل.",
+  "scene": {
+    "title": "الرحيل الباكر من مدينة بايدي",
+    "description": "أشعار لي باي: الرحيل الباكر من مدينة بايدي.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/li-bai-poems/images/003.svg",
+    "alt": "أشعار لي باي: الرحيل الباكر من مدينة بايدي.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

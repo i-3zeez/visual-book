@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 7,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ٦١–٦٩)",
+  "form": "verse",
+  "text": "بينا تعنقه الكماة وروغه\nيوما أتيح له جرئ سلفع\n\nيعدو به نهش المشاش كأنه\nصدع سليم رجعه، لا يظلع\n\nفتناديا وتوافقت خيلاهما\nوكلاهما بطل اللقاء مخدع\n\nمتحاميين المجد كل واثق\nببلائه واليوم يوم أشنع\n\nوعليهما مسرودتان قضاهما\nداود أو صنع السوابغ تبع\n\nوكلاهما في كفه يزنية\nفيها سنان كالمنارة أصلع\n\nوكلاهما متوشح ذا رونق\nعضبا إذا مس الضريبة يقطع\n\nفتخالسا نفسيهما بنوافذ\nكنوافذ العبط التي لا ترقع\n\nوكلاهما قد عاش عيشة ماجد\nوجنى العلاء لو أن شيئا ينفع",
+  "scene": {
+    "title": "بينا تعنقه الكماة وروغه",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/007.svg",
+    "alt": "بينا تعنقه الكماة وروغه",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

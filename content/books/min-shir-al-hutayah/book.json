@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-al-hutayah",
+  "title": "من شعر الحطيئة",
+  "subtitle": "ديوان جرول بن أوس",
+  "author": "الحطيئة",
+  "authorDates": "ت نحو 45هـ / 665م",
+  "language": "ar",
+  "era": "مخضرم، الجاهلية وصدر الإسلام",
+  "year": 640,
+  "category": "شعر",
+  "description": "مختارات من ديوان الحطيئة جرول بن أوس العبسي، منها قصيدة الكرم «وطاوي ثلاثٍ عاصب البطن مرمل» عن أعرابي يذبح ابنه للضيف فيسوق الله إليه صيداً، ومدائحه في آل شمّاس.",
+  "longDescription": [
+    "الحطيئة شاعر مخضرم أدرك الجاهلية والإسلام، تلميذ زهير وراويته، واشتهر بالهجاء حتى حبسه عمر بن الخطاب رضي الله عنه، ثم عفا عنه بشرط أن يكفّ.",
+    "اخترنا من ديوانه المدح والوصف والكرم دون الهجاء المقذع، ففيها صنعته الدقيقة وعبارته المحكمة."
+  ],
+  "cover": {
+    "src": "/books/min-shir-al-hutayah/cover.svg",
+    "alt": "غلاف من شعر الحطيئة",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a4a3a",
+  "tags": [
+    "شعر مخضرم",
+    "مدح",
+    "وصف"
+  ],
+  "moods": [
+    "generosity",
+    "pride",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان الحطيئة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0050AH/blob/master/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 665م.",
+    "fidelityNote": "مختارات: 6 قصائد (162 بيتاً) من «ديوان الحطيئة» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 665,
+    "authorDeathNote": "توفي في خلافة معاوية",
+    "firstPublicationYear": 640,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان الحطيئة» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0050AH/blob/master/data/0045JarwalIbnAwsHutaya/0045JarwalIbnAwsHutaya.Diwan/0045JarwalIbnAwsHutaya.Diwan.ShamAY0037850-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

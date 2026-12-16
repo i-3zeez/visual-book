@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 15,
+  "chapter": "طلل لخولة بالرسيس قديم (٤)",
+  "form": "verse",
+  "text": "غربا لجوجا في العنان إذا انتحى\nزبد على أقرابه وحميم\n\nإني امرؤ منعت أرومة عامر\nضيمي وقد جنفت علي خصوم\n\nجهدوا العداوة كلها فأصدها\nعني مناكب، عزها معلوم\n\nمنها حوي والذهاب وقبله\nيوم ببرقة رحرحان كريم\n\nوغداة قاع القرنتين أتينهم\nرهوا يلوح خلالها التسويم\n\nبكتائب تردي تعود كبشها\nنطح الكباش، كأنهن نجوم\n\nنمضي بها حتى تصيب عدونا\nوترد، منها غانم وكليم\n\nوترى المسوم في القياد كأنه\nصعل إذا فقد السباق يصوم\n\nوكتيبة الأحلاف قد لاقيتهم\nحيث استفاض دكادك وقصيم\n\nوعشية الحومان أسلم جنده\nقيس، وأيقن أنه مهزوم\n\nولقد بلت يوم النخيل وقبله\nمران من أيامنا وحريم\n\nمنا حماة الشعب يوم تواكلت\nأسد وذبيان الصفا وتميم",
+  "scene": {
+    "title": "غربا لجوجا في العنان",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/015.svg",
+    "alt": "غربا لجوجا في العنان",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

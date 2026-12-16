@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ما الشعر؟ (القافية ٢١)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: ما الشعر؟ (القافية ٢١).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "سيبقى الشعر (القافية ٤)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: سيبقى الشعر (القافية ٤).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القيثارة المنسيّة (القافية ٧)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: القيثارة المنسيّة (القافية ٧).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ستعود السنونوات القاتمة (القافية ٥٣)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: ستعود السنونوات القاتمة (القافية ٥٣).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "دمعة (القافية ٣٠)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: دمعة (القافية ٣٠).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الأمواج العاتية (القافية ٥٢)",
+    "kind": "garden",
+    "mood": "",
+    "description": "القوافي: الأمواج العاتية (القافية ٥٢).",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

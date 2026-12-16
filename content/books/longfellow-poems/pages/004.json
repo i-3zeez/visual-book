@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "longfellow-poems",
+  "number": 4,
+  "chapter": "اليوم الممطر",
+  "text": "اليوم بارد ومظلم كئيب؛\nيمطر، والريح لا تتعب أبداً؛\nوالكرمة ما زالت تتشبّث بالجدار المتداعي،\nلكن مع كلّ هبّة تسقط الأوراق الميّتة،\nواليوم مظلم كئيب.\n\nحياتي باردة ومظلمة كئيبة؛\nتمطر، والريح لا تتعب أبداً؛\nوأفكاري ما زالت تتشبّث بالماضي المتداعي،\nلكنّ آمال الشباب تسقط كثيفة في الهبّة،\nوالأيّام مظلمة كئيبة.\n\nاسكن، يا قلبي الحزين! وكفّ عن الشكوى؛\nوراء الغيوم ما زالت الشمس مشرقة؛\nقدرك هو القدر المشترك بين الجميع،\nفي كلّ حياة لا بدّ أن يسقط بعض المطر،\nولا بدّ أن تكون بعض الأيّام مظلمة كئيبة.",
+  "scene": {
+    "title": "اليوم الممطر",
+    "description": "مزمور الحياة: اليوم الممطر.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/longfellow-poems/images/004.svg",
+    "alt": "مزمور الحياة: اليوم الممطر.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

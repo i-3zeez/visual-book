@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 11,
+  "chapter": "هل يقين ليت شعري (٢)",
+  "form": "verse",
+  "text": "كونته من سلم\nبأدق تنسيق رسم\n\nكيف ابتكرت أساسه\nونشرته بين الأمم؟\n\nلقد رأيت خيالا\nقد جاءني في منامي\n\nيقول هيا فبادر\nإلى استماع كلامي\n\nفي شاطئ البحر كنز\nمن المواهب سامي\n\nإذا حصلت عليه\nبلغت أقصى المرام\n\nإليك ما قد بدا لي\nساقت إلي الهوادي\n\nمن الفضاء رنينا\nقد كان طرقا ولكن\n\nملئت منه حنينا\nمشى الهوينا لسمعي\n\nوكان سمعي أمينا\nدقاته قد أسرت\n\nإلي سرا دفينا\nأودعته في فؤادي\n\nماذا سمعت أجبني\nملأت رأسي ظنونا؟",
+  "scene": {
+    "title": "كونته من سلم",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/011.svg",
+    "alt": "كونته من سلم",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

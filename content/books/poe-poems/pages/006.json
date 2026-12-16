@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "poe-poems",
+  "number": 6,
+  "chapter": "إلدورادو",
+  "text": "في بهاء الزيّ،\nفارس شجاع،\nفي الشمس وفي الظلّ،\nسافر طويلاً،\nيغنّي أغنية،\nيطلب إلدورادو.\n\nلكنّه شاخ،\nهذا الفارس الجريء،\nوعلى قلبه ظلّ\nسقط حين لم يجد\nبقعة من الأرض\nتشبه إلدورادو.\n\nوحين خانته قوّته\nفي النهاية،\nلقي ظلّاً جوّالاً،\nفقال: «أيّها الظلّ،\nأين يمكن أن تكون\nأرض إلدورادو هذه؟»\n\n«فوق جبال\nالقمر،\nوفي وادي الظلال،\nاركب، اركب بجرأة»،\nأجاب الظلّ،\n«إن كنت تطلب إلدورادو!»",
+  "scene": {
+    "title": "إلدورادو",
+    "description": "الغراب: إلدورادو.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/poe-poems/images/006.svg",
+    "alt": "الغراب: إلدورادو.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

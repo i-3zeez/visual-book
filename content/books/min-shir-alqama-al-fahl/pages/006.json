@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-alqama-al-fahl",
+  "number": 6,
+  "chapter": "وشامت بي لا تخفى عداوته",
+  "form": "verse",
+  "text": "وشامت بي لا تخفى عداوته\nإذا حمامي ساقته المقادير\n\nإذا تضمنني بيت برابية\nآبوا سراعا وأمسى وهو مهجور\n\nفلا يغرنك جري الثوب معتجرا\nإني في عند الجد تشمير\n\nكأني لم أقل يوما لعادية:\nشدوا ولا فتية في موكب سيروا\n\nساروا جميعا وقد طال الوجيف بهم\nحتى بدا واضح الأقراب مشهور\n\nولم أصبح جمام الماء طاوية\nبالقوم وردهم للخمس تبكير\n\nأوردتها وصدور العيس مسنفة\nوالصبح بالكوكب الدري منحور\n\nتباشروا بعدما طال الوجيف بهم\nبالصبح لما بدت منه تباشير\n\nبدت سوابق من أولاه نعرفها\nوكبره في سواد الليل مستور",
+  "scene": {
+    "title": "وشامت بي لا تخفى",
+    "description": "ظليم وأفراخه بين الرمال عند الفجر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-alqama-al-fahl/images/006.svg",
+    "alt": "وشامت بي لا تخفى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "wonder"
+  ]
+}

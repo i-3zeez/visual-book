@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "heine-book-of-songs",
+  "number": 5,
+  "chapter": "أنتِ كالزهرة",
+  "text": "أنتِ كالزهرة،\nرقيقة وجميلة وطاهرة؛\nأنظر إليكِ، فيتسلّل الحزن\nإلى قلبي.\n\nفكأنّي ينبغي أن أضع يديّ\nعلى رأسكِ،\nداعياً أن يحفظكِ الله\nطاهرة وجميلة ورقيقة.",
+  "scene": {
+    "title": "أنتِ كالزهرة",
+    "description": "كتاب الأغاني: أنتِ كالزهرة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/heine-book-of-songs/images/005.svg",
+    "alt": "كتاب الأغاني: أنتِ كالزهرة.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

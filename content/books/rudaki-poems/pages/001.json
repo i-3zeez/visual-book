@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rudaki-poems",
+  "number": 1,
+  "chapter": "رائحة نهر موليان",
+  "text": "تهبّ رائحة نهر موليان،\nويهبّ معها ذكر الحبيب الرؤوف.\n\nرمال جيحون، وخشونة طريقه،\nتصير تحت قدمي حريراً.\n\nوماء جيحون، فرحاً بوجه الصديق،\nيبلغ فرسنا الأبيض حتّى وسطه.\n\nيا بخارى، افرحي وطولي بقاءً،\nفالأمير مقبل إليك مسروراً.\n\nالأمير قمر، وبخارى سماء،\nوالقمر مقبل نحو السماء.\n\nالأمير سروة، وبخارى بستان،\nوالسروة مقبلة نحو البستان.",
+  "scene": {
+    "title": "رائحة نهر موليان",
+    "description": "أشعار رودكي: رائحة نهر موليان.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rudaki-poems/images/001.svg",
+    "alt": "أشعار رودكي: رائحة نهر موليان.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

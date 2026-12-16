@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "ronsard-poems",
+  "number": 1,
+  "chapter": "هلمّي نرَ الوردة",
+  "text": "يا صغيرتي، هلمّي نرَ إن كانت الوردة\nالتي فتحت هذا الصباح\nثوبها الأرجوانيّ للشمس\nلم تفقد في هذا المساء\nطيّات ثوبها الأرجوانيّ\nولونها الشبيه بلونكِ.\n\nآه، انظري كيف أسقطت، يا صغيرتي،\nفي وقت قصير\nجمالها على الأرض، وا أسفاه، وا أسفاه!\nيا لها من طبيعة قاسية حقّاً،\nإذ لا تدوم مثل هذه الزهرة\nإلّا من الصباح إلى المساء!\n\nفإن صدّقتِني، يا صغيرتي،\nما دام عمركِ يُزهر\nفي أشدّ نضارته خضرةً،\nفاقطفي، اقطفي شبابكِ:\nفكما حدث لهذه الزهرة، ستُذبل الشيخوخة\nجمالكِ.",
+  "scene": {
+    "title": "هلمّي نرَ الوردة",
+    "description": "أشعار رونسار: هلمّي نرَ الوردة.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ronsard-poems/images/001.svg",
+    "alt": "أشعار رونسار: هلمّي نرَ الوردة.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

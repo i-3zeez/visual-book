@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "anacreontea",
+  "title": "الأناكريونتيّات",
+  "subtitle": "أغانٍ على طريقة أناكريون",
+  "author": "شعراء الأناكريونتيّات",
+  "authorDates": "القرن الأوّل ق.م – القرن السادس م",
+  "year": 1554,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "اليونان، العصر الهلّينستيّ والرومانيّ",
+  "description": "أغانٍ إغريقيّة قصيرة على طريقة أناكريون: القيثارة التي لا تعرف إلّا الحبّ، والأرض التي تشرب، والزيز السعيد، والشيخ الذي يفرح بما بقي من عمره. بترجمة عربية خاصة بمَرقوم عن الأصل اليونانيّ.",
+  "longDescription": [
+    "مجموعة أغانٍ نظمها شعراء مجهولون على طريقة أناكريون، ونشرها هنري إتيان سنة 1554 فشاعت في أوروبا.",
+    "المختارات تسع أغانٍ في القيثارة، وعطايا الطبيعة، والطارق في الليل، والأرض تشرب، والزيز، وذهب جيجيس، والشيخوخة، والنحلة، والربيع."
+  ],
+  "cover": {
+    "src": "/books/anacreontea/cover.svg",
+    "alt": "غلاف الأناكريونتيّات",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a3a22",
+  "tags": [
+    "شعر",
+    "شعر إغريقي",
+    "شعر غنائي",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "joy",
+    "contemplation",
+    "tenderness"
+  ],
+  "source": {
+    "name": "Anacreontea — النصّ اليونانيّ (مع الاستئناس بترجمة توماس مور، غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/38230",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 550، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "تسع أغانٍ (1، 2، 33، 21، 34، 8، 7، 35، 46 بترقيم مور). صار إيروس «الحبّ» وأفروديت «أمّه الجميلة»، وأبولّو «إله الغناء في أساطيرهم». لُطّفت عبارات الحبّ والملامسة، وبقي ذكر الشراب.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليونانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 9,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف اليونان القديم: بساتين زيتون، وبحر إيجه، وأعمدة أطلال، بلا أشخاص.",
+    "promptPrefix": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 550,
+    "authorDeathNote": "مجهولو الأسماء؛ آخرهم من نحو القرن السادس الميلاديّ",
+    "firstPublicationYear": 1554,
+    "firstPublicationNote": "نشرها هنري إتيان في باريس 1554",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Anacreontea — النصّ اليونانيّ (مع الاستئناس بترجمة توماس مور، غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 550، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/38230",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

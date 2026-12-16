@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-ajniha-al-mutakassira-1",
+  "title": "الأجنحة المتكسّرة",
+  "subtitle": "الجزء الأول: توطئة، والكآبة الخرساء، ويد القضاء",
+  "author": "جبران خليل جبران",
+  "authorDates": "1883–1931م",
+  "language": "ar",
+  "era": "المهجر الأمريكي ولبنان",
+  "year": 1912,
+  "category": "خواطر",
+  "description": "قصّة جبران الطويلة عن حبّه الأوّل لسلمى كرامة في بيروت، التي زُوّجت كرهاً من غيره، بلغة شعرية حزينة تتأمّل الحبّ والقدر والظلم.",
+  "longDescription": [
+    "جبران خليل جبران أديب ورسّام لبناني هاجر إلى الولايات المتحدة، وكان من مؤسّسي الرابطة القلمية. كتب بالعربية ثم بالإنجليزية.",
+    "نشرها سنة 1912، وهي من أشهر ما كتب بالعربية. يضمّ هذا الجزء: توطئة، والكآبة الخرساء، ويد القضاء، وفي باب الهيكل، والشعلة البيضاء، والعاصفة، وبحيرة النار."
+  ],
+  "cover": {
+    "src": "/books/al-ajniha-al-mutakassira-1/cover.svg",
+    "alt": "غلاف الأجنحة المتكسّرة",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f4c",
+  "tags": [
+    "خواطر",
+    "جبران",
+    "قصّة"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ],
+  "source": {
+    "name": "«الأجنحة المتكسّرة» لـجبران خليل جبران، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1349JibranKhalilJibran/1349JibranKhalilJibran.AjnihaMutakassira/1349JibranKhalilJibran.AjnihaMutakassira.Hindawi046094724-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1931م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 1 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 23,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1931,
+    "authorDeathNote": "توفي بنيويورك سنة 1931م",
+    "firstPublicationYear": 1912,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1931م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1349JibranKhalilJibran/1349JibranKhalilJibran.AjnihaMutakassira/1349JibranKhalilJibran.AjnihaMutakassira.Hindawi046094724-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1931م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

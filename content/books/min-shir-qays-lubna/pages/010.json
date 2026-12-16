@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-qays-lubna",
+  "number": 10,
+  "chapter": "بانت لبينى فهاج القلب من بانا",
+  "form": "verse",
+  "text": "بانت لبينى فهاج القلب من بانا\nوكان ما وعدت مطلا وليانا\n\nوأخلفتك منى قد كنت تأملها\nفأصبح القلب بعد البين حيرانا\n\nالله يدري وما يدري به أحد\nماذا أجمجم من ذكراك أحيانا\n\nيا أكمل الناس من قرن إلى قدم\nوأحسن الناس ذا ثوب وعريانا\n\nنعم الضجيع بعيد النوم تجلبه\nإليك ممتلئا نوما ويقظانا\n\nلا بارك الله فيمن كان يحسبكم\nإلا على العهد حتى كان ما كانا\n\nحتى ستفقت أخيرا بعدما نكحت\nكأنما كان ذاك القلب حيرانا\n\nقد زارني طيفكم ليلا فأرقني\nفبت للشوق أذري الدمع تهتانا\n\nإن تصرمي الحبل أو تمسي مفارقة\nفالدهر يحدث للإنسان ألوانا\n\nوما أرى مثلكم في الناس من بشر\nفقد رأيت به حيا ونسوانا",
+  "scene": {
+    "title": "بانت لبينى فهاج القلب",
+    "description": "منزل خالٍ في وادٍ حجازي عند الغروب.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-qays-lubna/images/010.svg",
+    "alt": "بانت لبينى فهاج القلب",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "sorrow",
+    "loss"
+  ]
+}

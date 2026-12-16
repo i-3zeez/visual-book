@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mutazz",
+  "number": 8,
+  "chapter": "من يذود الهموم عن مكروب (٤)",
+  "form": "verse",
+  "text": "وعدا صبحتهم برحى جي\nش ركام مثل الدبى المجلوب\n\nيلغ الذئب منهم، كل يوم\nفي نحور معطوطة كالجيوب\n\nولقد أكشف الخطوب برأي\nليس عنه الصواب بالمحجوب\n\nمنضج غير معجل، وهو إن أم\nكن في فرصة، سريع الوثوب\n\nوأعافي العافين من سقم الجو\nع، وأسقي سيفي دم العرقوب\n\nولقد صرت ما ترين، فإن كا\nن حماما، يا شر، هذا الذي بي",
+  "scene": {
+    "title": "وعدا صبحتهم برحى جي",
+    "description": "قصر عبّاسي على دجلة وحديقة في الربيع.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mutazz/images/008.svg",
+    "alt": "وعدا صبحتهم برحى جي",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "wonder",
+    "sorrow"
+  ]
+}

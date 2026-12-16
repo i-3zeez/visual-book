@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-marathi-al-khansa",
+  "number": 11,
+  "chapter": "بكت عيني وعاودها قذاها (١)",
+  "form": "verse",
+  "text": "بكت عيني وعاودها قذاها\nبعوار فما تقضي كراها\n\nعلى صخر، وأي فتى كصخر\nإذا ما الناب لم ترأم طلاها\n\nفتى الفتيان ما بلغوا مداه\nولا يكدى إذا بلغت كداها\n\nحلفت برب صهب معيلات\nإلى البيت المحرم منتهاها\n\nلئن جزعت بنو عمر وعليه\nلقد رزئت بنو عمر وفتاها\n\nله كف يشد بها وكف\nتحلب ما يجف ثرى نداها\n\nترى الشم الجحاجح من سليم\nيبل ندى مدامعها لحاها\n\nعلى رجل كريم الخيم اضحى\nببطن حفيرة صخب صداها\n\nليبك الخير صخرا من معد\nذوو أحلامها وذوو نهاها\n\nوخيل قد لففت بجول خيل\nفدارت بين كبشيها رحاها\n\nترفع فضل سابغة دلاص\nعلى خيفانة خفق حشاها\n\nوتسعى حين تشتجر العوالي\nبكأس الموت ساعة مصطلاها",
+  "scene": {
+    "title": "بكت عيني وعاودها قذاها",
+    "description": "شمس تطلع على صحراء خالية وقبر وحيد.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-marathi-al-khansa/images/011.svg",
+    "alt": "بكت عيني وعاودها قذاها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "loss",
+    "patience"
+  ]
+}

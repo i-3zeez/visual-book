@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "cemetery",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مرثية كُتبت في مقبرة ريفيّة",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "مرثية في مقبرة ريفيّة: مرثية كُتبت في مقبرة ريفيّة.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "النقش على القبر",
+    "kind": "cemetery",
+    "mood": "",
+    "description": "مرثية في مقبرة ريفيّة: النقش على القبر.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

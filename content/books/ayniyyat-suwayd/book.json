@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "ayniyyat-suwayd",
+  "title": "عينيّة سويد بن أبي كاهل",
+  "subtitle": "اليتيمة: بسطت رابعة الحبل لنا",
+  "author": "سويد بن أبي كاهل اليشكري",
+  "authorDates": "ت نحو 60هـ / 680م",
+  "language": "ar",
+  "era": "مخضرم، بكر بن وائل",
+  "year": 640,
+  "category": "شعر",
+  "description": "عينيّة سويد بن أبي كاهل «بسطت رابعة الحبل لنا فوصلنا الحبل منها ما اتّسع»، التي كانت العرب تسمّيها اليتيمة لتفرّدها، يبدأ بالغزل ثم يصف الرحلة ويفخر بنفسه وقومه ويردّ على حاسديه.",
+  "longDescription": [
+    "سويد من بني يشكر من بكر بن وائل، عاش في الجاهلية وأدرك الإسلام. اختار المفضّل الضبّي القصيدة في «المفضّليّات» وقدّمها.",
+    "تتميّز القصيدة بطولها وجزالتها وتنوّع أغراضها في نَفَس واحد."
+  ],
+  "cover": {
+    "src": "/books/ayniyyat-suwayd/cover.svg",
+    "alt": "غلاف عينيّة سويد بن أبي كاهل",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3a5a",
+  "tags": [
+    "شعر مخضرم",
+    "عينيّات",
+    "فخر"
+  ],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ],
+  "source": {
+    "name": "«ديوان سويد بن أبي كاهل اليشكري» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0075AH/blob/master/data/0060SuwaydIbnAbiKahil/0060SuwaydIbnAbiKahil.Diwan/0060SuwaydIbnAbiKahil.Diwan.Sham19Y0149485-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 680م.",
+    "fidelityNote": "القصيدة كاملة (109 بيتاً) كما في «ديوان سويد بن أبي كاهل اليشكري» في مدوّنة OpenITI. النص بلا تشكيل كما في المصدر، وصوّبنا أخطاء رقن ظاهرة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 680,
+    "authorDeathNote": "توفي في أوائل العصر الأموي",
+    "firstPublicationYear": 640,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان سويد بن أبي كاهل اليشكري» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0075AH/blob/master/data/0060SuwaydIbnAbiKahil/0060SuwaydIbnAbiKahil.Diwan/0060SuwaydIbnAbiKahil.Diwan.Sham19Y0149485-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

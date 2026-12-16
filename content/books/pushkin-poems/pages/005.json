@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "pushkin-poems",
+  "number": 5,
+  "chapter": "السجين",
+  "text": "أجلس خلف القضبان في زنزانة رطبة.\nنسر شابّ، رُبّي في الأسر،\nرفيقي الحزين، يرفرف بجناحه،\nوينقر طعاماً دامياً تحت النافذة،\n\nينقر ويرميه، وينظر إلى النافذة،\nكأنّه فكّر معي في الأمر نفسه؛\nيدعوني بنظرته وصيحته\nويريد أن يقول: «هيّا نطير بعيداً!\n\nنحن طيران حرّان؛ حان الوقت يا أخي، حان الوقت!\nإلى هناك، حيث يبيضّ الجبل وراء الغيوم،\nإلى هناك، حيث تزرقّ حواشي البحر،\nإلى هناك، حيث لا تمشي إلّا الريح، وأنا!»",
+  "scene": {
+    "title": "السجين",
+    "description": "أشعار بوشكين: السجين.",
+    "characters": [],
+    "setting": "snow",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/pushkin-poems/images/005.svg",
+    "alt": "أشعار بوشكين: السجين.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

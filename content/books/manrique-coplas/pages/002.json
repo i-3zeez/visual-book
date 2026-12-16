@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "manrique-coplas",
+  "number": 2,
+  "chapter": "حياتنا أنهار",
+  "text": "حياتنا هي الأنهار\nالتي تمضي لتصبّ في البحر،\nوهو الموت؛\nهناك تمضي الممالك\nمستقيمة إلى نهايتها\nوفنائها؛\nهناك الأنهار الكبيرة،\nوهناك الأخرى المتوسّطة\nوالأصغر،\nفإذا وصلت كانت سواءً:\nمن يعيشون بأيديهم\nوالأغنياء.",
+  "scene": {
+    "title": "حياتنا أنهار",
+    "description": "أبيات في رثاء أبيه: حياتنا أنهار.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/manrique-coplas/images/002.svg",
+    "alt": "أبيات في رثاء أبيه: حياتنا أنهار.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

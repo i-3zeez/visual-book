@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-hamdis",
+  "number": 6,
+  "chapter": "قضت في الصبا النفس أوطارها (١)",
+  "form": "verse",
+  "text": "قضت في الصبا النفس أوطارها\nوأبلغها الشيب إنذارها\n\nنعم وأجيلت قداح الهوى\nعليها فتقسمن أعشارها\n\nوما غرس الدهر في تربة\nغراسا ولم يجن أثمارها\n\nفأفنيت في الحرب آلاتها\nوأعددت للسلم أوزارها\n\nكميتا لها مرح بالفتى\nإذا حث باللهو أدوارها\n\nتناولها الكوب من دنها\nفتحسبه كان مضمارها\n\nوساقية زررت كفها\nعلى عنق الظبي أزرارها\n\nتدير بياقوتة درة\nفتغمس في مائها نارها\n\nوفتيان صدق كزهر النجوم\nكرام النحائز أحرارها\n\nيديرون راحا تفيض الكؤوس\nعلى ظلم الليل أنوارها\n\nكأن لها من نسيج الحباب\nشباكا تعقل أطيارها\n\nوراهبة أغلقت دبرها\nفكنا مع الليل زوارها",
+  "scene": {
+    "title": "قضت في الصبا النفس",
+    "description": "جزيرة في البحر عند الغروب وسفينة تبتعد.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-hamdis/images/006.svg",
+    "alt": "قضت في الصبا النفس",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ]
+}

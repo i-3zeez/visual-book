@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-abi-dhuayb",
+  "number": 6,
+  "chapter": "عينيّة أبي ذؤيب الهذلي (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "حتى إذا ارتدت وأقصد عصبة\nمنها وقام شريدها يتضرع\n\nفبدا له رب الكلاب بكفه\nبيض رهاف ريشهن مقزع\n\nفرمى لينقذ فرها فهوى له\nسهم فأنفذ طرتيه المنزع\n\nفكبا كما يكبو فنيق تارز\nبالخبت إلا أنه هو أبرع\n\nوالدهر لا يبقى على حدثانه\nمستشعر حلق الحديد مقنع\n\nحميت عليه الدرع حتى وجهه\nمن حرها يوم الكريهة أسفع\n\nتعدو به خوصاء يفصم جريها\nحلق الرحالة فهي رخو تمزع\n\nقصر الصبوح لها فشرج لحمها\nبالني فهي تثوخ فيهما الإصبع\n\nمتفلق أنساؤها عن قانيء\nكالقرط صاو غبره لا يرضع\n\nتأبى بدرتها إذا ما استكرهت\nإلا الحميم فإنه يتبضع",
+  "scene": {
+    "title": "حتى إذا ارتدت وأقصد",
+    "description": "حمار وحشي وثور وفارسان تحت سماء غاربة، رموزاً لصروف الدهر.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-abi-dhuayb/images/006.svg",
+    "alt": "حتى إذا ارتدت وأقصد",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow",
+    "patience",
+    "contemplation"
+  ]
+}

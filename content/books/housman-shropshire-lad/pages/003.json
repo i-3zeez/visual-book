@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "housman-shropshire-lad",
+  "number": 3,
+  "chapter": "إلى رياضيّ مات شابّاً",
+  "text": "في اليوم الذي فزتَ فيه بسباق مدينتك\nحملناك عبر ساحة السوق؛\nووقف الرجال والصبيان يهتفون،\nوحملناك على أكتافنا إلى البيت.\n\nواليوم، كلّ العدّائين يأتون بالطريق نفسه،\nنحملك على أكتافنا إلى البيت،\nونضعك على عتبتك،\nيا مواطن مدينة أكثر سكوناً.\n\nأيّها الفتى الذكيّ، أن تتسلّل في الوقت المناسب\nمن ميادين لا يبقى فيها المجد،\nفالغار ينمو باكراً،\nلكنّه يذبل أسرع من الوردة.\n\nفالآن لن تنضمّ إلى الجماعة\nالتي بقيت حيّة بعد أن ضاع صيتها،\nالعدّائين الذين محا الإنجاز صيتهم،\nوالذين مات الاسم قبل الرجل.",
+  "scene": {
+    "title": "إلى رياضيّ مات شابّاً",
+    "description": "فتى شروبشاير: إلى رياضيّ مات شابّاً.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/housman-shropshire-lad/images/003.svg",
+    "alt": "فتى شروبشاير: إلى رياضيّ مات شابّاً.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

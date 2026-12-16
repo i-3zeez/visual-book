@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 1,
+  "chapter": "موقع الأيائل",
+  "text": "الجبل خالٍ لا يُرى فيه أحد،\nإنّما يُسمع صدى كلام الناس.\nيعود ضوء الغروب إلى عمق الغابة،\nفيسطع مرّة أخرى على الطحلب الأخضر.",
+  "scene": {
+    "title": "موقع الأيائل",
+    "description": "أشعار وانغ وي: موقع الأيائل.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/001.svg",
+    "alt": "أشعار وانغ وي: موقع الأيائل.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "du-bellay-regrets",
+  "title": "الحسرات",
+  "subtitle": "شعر الغربة · مختارات",
+  "author": "يواكيم دو بيليه",
+  "authorDates": "1522–1560",
+  "year": 1558,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "روما، 1553–1557",
+  "description": "شاعر فرنسيّ في روما يحنّ إلى قريته: سعيد من كان مثل أوليس، وفرنسا أمّ الفنون، وروما التي لم يبقَ منها إلّا التيبر. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ.",
+  "longDescription": [
+    "قضى دو بيليه أربع سنين في روما كاتباً عند عمّه الكاردينال، فكتب «الحسرات» و«آثار روما».",
+    "المختارات أربع سوناتات."
+  ],
+  "cover": {
+    "src": "/books/du-bellay-regrets/cover.svg",
+    "alt": "غلاف الحسرات",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3038",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "غربة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "exile",
+    "nostalgia",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Les Regrets — Joachim du Bellay (ويكي مصدر الفرنسيّ)",
+    "url": "https://fr.wikisource.org/wiki/Les_Regrets",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1560، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "أربع سوناتات مترجمة كاملة (31، 9، و«أيّها الوافد الجديد» من «آثار روما»، 6).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسيّة من القرن التاسع عشر: أرياف وأنهار وبحيرات وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1560,
+    "authorDeathNote": "توفي سنة 1560م",
+    "firstPublicationYear": 1558,
+    "firstPublicationNote": "نحو 1558",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Les Regrets — Joachim du Bellay (ويكي مصدر الفرنسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1560، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://fr.wikisource.org/wiki/Les_Regrets",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

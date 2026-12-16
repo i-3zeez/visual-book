@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "النائم في الوادي",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار رامبو: النائم في الوادي.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "تشرّدي",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار رامبو: تشرّدي.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "إحساس",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار رامبو: إحساس.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الخزانة",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار رامبو: الخزانة.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "فجر",
+    "kind": "river",
+    "mood": "",
+    "description": "أشعار رامبو: فجر.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

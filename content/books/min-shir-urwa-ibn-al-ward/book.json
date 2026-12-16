@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-urwa-ibn-al-ward",
+  "title": "من شعر عروة بن الورد",
+  "subtitle": "أمير الصعاليك",
+  "author": "عروة بن الورد العبسي",
+  "authorDates": "ت نحو 607م",
+  "language": "ar",
+  "era": "العصر الجاهلي، بلاد عبس",
+  "year": 600,
+  "category": "شعر",
+  "description": "مختارات من شعر عروة بن الورد العبسي، الذي جمع حوله الفقراء والمرضى من قومه وغزا بهم ليطعمهم، فلُقّب «عروة الصعاليك»، وفيها فلسفته في الغنى والفقر والمروءة.",
+  "longDescription": [
+    "عروة شاعر وفارس من عبس، يُروى أن عبد الملك بن مروان قال فيه: «ما يسرّني أنّ أحداً من العرب ولدني ممّن لم يلدني إلا عروة بن الورد». وكان يقسم غنائمه على أصحابه.",
+    "في شعره حوار مع امرأته التي تخشى عليه الغزو، ودفاع عن الكسب بالسيف بدل ذلّ السؤال، ووصف لأصحابه الذين يتقاسم معهم الجوع والشبع."
+  ],
+  "cover": {
+    "src": "/books/min-shir-urwa-ibn-al-ward/cover.svg",
+    "alt": "غلاف من شعر عروة بن الورد",
+    "overlayTitle": true
+  },
+  "accentColor": "#5a4a2a",
+  "tags": [
+    "شعر جاهلي",
+    "الصعاليك",
+    "مروءة"
+  ],
+  "moods": [
+    "generosity",
+    "freedom",
+    "pride"
+  ],
+  "source": {
+    "name": "«ديوان عروة بن الورد العبسي» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001CurwaIbnWard/0001CurwaIbnWard.Diwan/0001CurwaIbnWard.Diwan.ShamAY0037959-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر ت نحو 607م.",
+    "fidelityNote": "مختارات: 13 قصائد (118 بيتاً) من «ديوان عروة بن الورد العبسي» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا قصيدته «أقلّي عليّ اللوم» لأنها منشورة في الموقع ضمن «الأصمعيّات»."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 607,
+    "authorDeathNote": "توفي قبل الهجرة بنحو خمس عشرة سنة",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان عروة بن الورد العبسي» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001CurwaIbnWard/0001CurwaIbnWard.Diwan/0001CurwaIbnWard.Diwan.ShamAY0037959-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

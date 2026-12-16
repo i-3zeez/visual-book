@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-labid",
+  "number": 3,
+  "chapter": "ألم تلمم على الدمن الخوالي (١)",
+  "form": "verse",
+  "text": "ألم تلمم على الدمن الخوالي\nلسلمى بالمذانب فالقفال\n\nفجنبي صوأر فنعاف قو\nخوالد ما تحدث بالزوال\n\nتحمل أهلها إلا عرارا\nوعزفا بعد أحياء حلال\n\nوخيطا من خواضب مؤلفات\nكأن رئالها أرق الإفال\n\nتحمل أهلها وأجد فيها\nنعاج الصيف أخبية الظلال\n\nوقفت بهن حتى قال صحبي:\nجزعت وليس ذلك بالنوال\n\nكأن دموعه غربا سناة\nيحيلون السجال على السجال\n\nإذا أرووا بها زرعا وقضبا\nأمالوها على خور طوال\n\nتمنى أن تلاقي آل سلمى\nبخطمة، والمنى طرق الضلال\n\nوهل يشتاق مثلك من ديار\nدوارس بين تختم والخلال\n\nوكنت إذا الهموم تحضرتني\nوضنت خلة بعد الوصال\n\nصرمت حبالها وصددت عنها\nبناجية تجل عن الكلال",
+  "scene": {
+    "title": "ألم تلمم على الدمن",
+    "description": "نجوم فوق صحراء وأطلال حجرية.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-labid/images/003.svg",
+    "alt": "ألم تلمم على الدمن",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "loss"
+  ]
+}

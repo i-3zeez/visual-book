@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-lisan-al-din",
+  "title": "من شعر لسان الدين ابن الخطيب",
+  "subtitle": "وزير غرناطة الشاعر",
+  "author": "لسان الدين ابن الخطيب",
+  "authorDates": "713–776هـ / 1313–1374م",
+  "language": "ar",
+  "era": "الأندلس، غرناطة",
+  "year": 1360,
+  "category": "شعر",
+  "description": "مختارات من ديوان لسان الدين ابن الخطيب، وزير بني الأحمر في غرناطة، في الطيف والحنين ومدح السلطان وفتوحه.",
+  "longDescription": [
+    "محمد بن عبد الله السلماني، طبيب ومؤرّخ وأديب، ألّف «الإحاطة في أخبار غرناطة»، وتولّى الوزارة حتى لُقّب ذا الوزارتين، ثم طُورد وقُتل في سجن فاس.",
+    "شعره صورة لآخر ممالك الأندلس في عزّها، بلغة مصقولة."
+  ],
+  "cover": {
+    "src": "/books/min-shir-lisan-al-din/cover.svg",
+    "alt": "غلاف من شعر لسان الدين ابن الخطيب",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a4a",
+  "tags": [
+    "شعر أندلسي",
+    "غرناطة"
+  ],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "love"
+  ],
+  "source": {
+    "name": "«ديوان لسان الدين ابن الخطيب» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0800AH/blob/master/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Diwan/0776LisanDinIbnKhatib.Diwan.ShamAY0037834-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1313–1374م.",
+    "fidelityNote": "مختارات: 3 قصائد (171 بيتاً) من «ديوان لسان الدين ابن الخطيب» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر. وتركنا مولديّة فيها استغاثة بالنبيّ ﷺ."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 15,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015"
+  ],
+  "artDirection": {
+    "style": "لوحات أندلسية: قصور وحدائق ونوافير وأقواس، ليل مقمر وزهر. بلا أشخاص بارزين.",
+    "promptPrefix": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1374,
+    "authorDeathNote": "قُتل في سجن فاس",
+    "firstPublicationYear": 1360,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان لسان الدين ابن الخطيب» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0800AH/blob/master/data/0776LisanDinIbnKhatib/0776LisanDinIbnKhatib.Diwan/0776LisanDinIbnKhatib.Diwan.ShamAY0037834-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

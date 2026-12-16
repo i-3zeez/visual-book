@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "slug": "zulumat-wa-ashia-1",
+  "title": "ظلمات وأشعّة",
+  "subtitle": "الجزء الأول: أنا والطفل، وبين عامين، ونشيد نهر الصفا",
+  "author": "مي زيادة",
+  "authorDates": "1886–1941م",
+  "language": "ar",
+  "era": "مصر ولبنان",
+  "year": 1941,
+  "category": "خواطر",
+  "description": "مقالات مي زيادة الوجدانية القصيرة، فيها مناجاة الطفل والطبيعة والزمن، مثل «أنا والطفل» و«بين عامين» و«الساعة المفقودة».",
+  "longDescription": [
+    "مي زيادة أديبة فلسطينية لبنانية عاشت في القاهرة، وكان صالونها الأدبي يجمع كبار كتّاب عصرها، وراسلت جبران سنوات.",
+    "يضمّ هذا الجزء: أنا والطفل، وبين عامين، ونشيد نهر الصفا، والساعة المفقودة، ويا سيدة البحار، وبكاء الطفل، ودمعة على المغرد الصامت، ونحو مرقص الحياة، والذكرى الجديدة، والعيون، وليلة عيد النصر، والطبيعة المعمرة المدمرة، وغيرها."
+  ],
+  "cover": {
+    "src": "/books/zulumat-wa-ashia-1/cover.svg",
+    "alt": "غلاف ظلمات وأشعّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#455f2a",
+  "tags": [
+    "خواطر",
+    "مي زيادة"
+  ],
+  "moods": [
+    "contemplation",
+    "tenderness",
+    "solitude"
+  ],
+  "source": {
+    "name": "«ظلمات وأشعّة» لـمي زيادة، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1360MayZiyada/1360MayZiyada.ZulumatWaAshicca/1360MayZiyada.ZulumatWaAshicca.Hindawi026397073-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1941م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وحذفنا 1 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 24,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1941,
+    "authorDeathNote": "توفيت بالقاهرة سنة 1941م",
+    "firstPublicationYear": 1941,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1941م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1360MayZiyada/1360MayZiyada.ZulumatWaAshicca/1360MayZiyada.ZulumatWaAshicca.Hindawi026397073-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1941م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

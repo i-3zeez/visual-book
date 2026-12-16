@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "michelangelo-sonnets",
+  "number": 2,
+  "chapter": "المطرقة الخشنة",
+  "text": "إن كانت مطرقتي الخشنة تصوغ الصخور الصلبة\nفتمنحها هيئة إنسانيّة، هذه أو تلك،\nفإنّما تتحرّك بقوّة الذي يمسكها\nويقودها ويوجّهها، فتمضي في خطى غيرها.\n\nأمّا اليد التي تبقى في العلياء\nفتُجمّل غيرها وتجمّل ذاتها بلا أداة،\nوما من مطرقة تُصنع إلّا بمطرقة أخرى\nهي الأولى، والأولى أصل الحياة لكلّ ما سواها.",
+  "scene": {
+    "title": "المطرقة الخشنة",
+    "description": "سوناتات مايكل أنجلو: المطرقة الخشنة.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/michelangelo-sonnets/images/002.svg",
+    "alt": "سوناتات مايكل أنجلو: المطرقة الخشنة.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

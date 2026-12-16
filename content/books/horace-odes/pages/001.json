@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "horace-odes",
+  "number": 1,
+  "chapter": "جبل سوراكتي في الثلج (1: 9)",
+  "text": "أترى كيف يقف سوراكتي أبيضَ بالثلج العميق،\nوالغابات المجهَدة لا تقوى على حملها،\nوالأنهار قد وقفت\nمن شدّة الجليد؟\n\nأذِب البرد بالحطب تكدّسه فوق الموقد\nبسخاء، وأخرج لنا بيد أكرم\nيا ثالياركوس، الشراب المعتّق أربع سنين\nمن الجرّة السابينيّة ذات العروتين.\n\nودع ما سوى ذلك للقدر؛ فهو حين يُسكن\nالرياح المتصارعة على البحر الهائج\nلا يهتزّ سروٌ\nولا دردار عتيق.\n\nلا تسأل عمّا يكون غداً،\nوكلّ يوم يمنحك إيّاه الحظّ، فعُدّه ربحاً،\nولا تزهد في البهجة أيّها الفتى،\nولا في الرقص،\nما دام الشيب العابس بعيداً\nعن شبابك الأخضر.",
+  "scene": {
+    "title": "جبل سوراكتي في الثلج (1: 9)",
+    "description": "أناشيد هوراس: جبل سوراكتي في الثلج (1: 9).",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/horace-odes/images/001.svg",
+    "alt": "أناشيد هوراس: جبل سوراكتي في الثلج (1: 9).",
+    "status": "placeholder",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

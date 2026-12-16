@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "al-amin-wal-mamun-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "الأمين:\n\nابن هارون الرشيد.\n\nالمأمون:\n\nابن هارون الرشيد.\n\nالفضل بن الربيع:\n\nوزير الأمين.\n\nالفضل بن سهل:\n\nوزير المأمون.\n\nزبيدة:\n\nزوجة الرشيد.\n\nزينب:\n\nبنت المأمون.\n\nدنانير:\n\nمربية زينب.\n\nعبادة بنت محمد:\n\nأم جعفر البرمكي.\n\nميمونة:\n\nبنت جعفر البرمكي.\n\nبهزاد:\n\nحفيد أبي مسلم الخراساني.\n\nطاهر بن الحسين:\n\nقائد المأمون.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "الأمين والمأمون: أبطال الرواية.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/al-amin-wal-mamun-1/images/001.svg",
+    "alt": "الأمين والمأمون: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

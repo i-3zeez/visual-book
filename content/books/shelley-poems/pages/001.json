@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shelley-poems",
+  "number": 1,
+  "chapter": "أوزيماندياس",
+  "text": "لقيتُ مسافراً من بلاد عتيقة\nقال: ساقان هائلتان من الحجر، بلا جذع،\nتقفان في الصحراء. وقريباً منهما، على الرمل،\nنصف غائص، وجه محطّم، تقطيبته،\nوشفته المتجعّدة، وسخرية أمره البارد،\nتقول إنّ نحّاته قرأ تلك الأهواء جيّداً،\nفهي ما زالت باقية، منقوشة على هذه الأشياء الميّتة،\nبعد اليد التي سخرت منها، والقلب الذي غذّاها.\nوعلى القاعدة تظهر هذه الكلمات:\n«اسمي أوزيماندياس، ملك الملوك:\nانظروا إلى أعمالي، أيّها الجبابرة، واقنطوا!»\nولا شيء غير ذلك بقي. حول بقايا\nذلك الحطام الهائل، بلا حدود وعارية،\nتمتدّ الرمال الوحيدة المستوية بعيداً.",
+  "scene": {
+    "title": "أوزيماندياس",
+    "description": "أشعار شيلي: أوزيماندياس.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shelley-poems/images/001.svg",
+    "alt": "أشعار شيلي: أوزيماندياس.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "المنشد يدعو صاحبه إلى الغناء",
+    "kind": "sea",
+    "mood": "",
+    "description": "الكاليفالا: المنشد يدعو صاحبه إلى الغناء.",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "عذراء الهواء والبيض الذهبيّ (من أساطير الفنلنديّين)",
+    "kind": "sea",
+    "mood": "",
+    "description": "الكاليفالا: عذراء الهواء والبيض الذهبيّ (من أساطير الفنلنديّين).",
+    "prompt": "nordic romantic painting, pine forests, lakes, rocky coasts and mist, no people, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

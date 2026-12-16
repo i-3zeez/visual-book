@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-layla-al-akhyaliyya",
+  "title": "من شعر ليلى الأخيليّة",
+  "subtitle": "مراثيها في توبة بن الحميّر",
+  "author": "ليلى الأخيليّة",
+  "authorDates": "ت نحو 80هـ / 700م",
+  "language": "ar",
+  "era": "العصر الأموي، بادية بني عقيل",
+  "year": 680,
+  "category": "شعر",
+  "description": "مختارات من شعر ليلى الأخيليّة، أشهر شاعرات العصر الأموي بعد الخنساء، أكثرها مراثٍ في توبة بن الحميّر الفارس الذي أحبّها ومُنعت منه، ومنها «أقسمت أرثي بعد توبة هالكاً».",
+  "longDescription": [
+    "ليلى بنت عبد الله من بني عقيل، وفدت على الخلفاء والأمراء ومدحت الحجّاج، وكانت تساجل النابغة الجعدي. ويقدّمها أبو الفرج في الشاعرات.",
+    "في مراثيها فخر بشجاعة توبة وكرمه أكثر من الحزن، وصورة للفروسية في البادية."
+  ],
+  "cover": {
+    "src": "/books/min-shir-layla-al-akhyaliyya/cover.svg",
+    "alt": "غلاف من شعر ليلى الأخيليّة",
+    "overlayTitle": true
+  },
+  "accentColor": "#4a2a3a",
+  "tags": [
+    "شعر أموي",
+    "رثاء",
+    "شاعرات"
+  ],
+  "moods": [
+    "sorrow",
+    "loyalty",
+    "pride"
+  ],
+  "source": {
+    "name": "«ديوان ليلى الأخيليّة» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0100AH/blob/master/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 700م.",
+    "fidelityNote": "مختارات: 7 قصائد (149 بيتاً) من «ديوان ليلى الأخيليّة» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 700,
+    "authorDeathNote": "توفيت في خلافة عبد الملك بن مروان",
+    "firstPublicationYear": 680,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان ليلى الأخيليّة» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0100AH/blob/master/data/0080LaylaAkhyaliyya/0080LaylaAkhyaliyya.Diwan/0080LaylaAkhyaliyya.Diwan.ShamAY0037836-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

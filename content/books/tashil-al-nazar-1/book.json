@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "slug": "tashil-al-nazar-1",
+  "title": "تسهيل النظر وتعجيل الظفر",
+  "subtitle": "الجزء الأول",
+  "author": "أبو الحسن الماوردي",
+  "authorDates": "364–450هـ / 974–1058م",
+  "language": "ar",
+  "era": "العصر العباسي، البصرة وبغداد",
+  "year": 1058,
+  "category": "فلسفة وأخلاق",
+  "description": "كتاب الماوردي في أخلاق الملك وسياسة المُلك: تفاضل الأخلاق، والهوى، وأحوال الإنسان في أخلاقه، ثم قواعد الملك.",
+  "longDescription": [
+    "أبو الحسن الماوردي فقيه شافعي وقاضي القضاة ببغداد، صاحب «الأحكام السلطانية» و«أدب الدنيا والدين».",
+    "الجزء الأول: أخلاق الملك."
+  ],
+  "cover": {
+    "src": "/books/tashil-al-nazar-1/cover.svg",
+    "alt": "غلاف تسهيل النظر وتعجيل الظفر",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a5f2d",
+  "tags": [
+    "الماوردي",
+    "السياسة",
+    "الأخلاق"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«تسهيل النظر وتعجيل الظفر» لـأبو الحسن الماوردي، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0450AH/blob/master/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1058م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "philosophy",
+  "pageCount": 22,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1058,
+    "authorDeathNote": "توفي ببغداد سنة 450هـ / 1058م",
+    "firstPublicationYear": 1058,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (364–450هـ / 974–1058م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1058م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0450AH/blob/master/data/0450AbuHasanMawardi/0450AbuHasanMawardi.TashilNazar/0450AbuHasanMawardi.TashilNazar.JK001269-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) بعد عرض قائمة رفّ الفلسفة والفِكر (٥٨ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

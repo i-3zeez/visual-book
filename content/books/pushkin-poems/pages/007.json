@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "pushkin-poems",
+  "number": 7,
+  "chapter": "السحابة",
+  "text": "يا آخر سحابة من العاصفة المتبدّدة!\nوحدكِ تسرعين في الأزرق الصافي،\nوحدكِ تلقين ظلّاً كئيباً،\nوحدكِ تُحزنين اليوم المبتهج.\n\nكنتِ منذ قليل تحيطين بالسماء،\nوالبرق يلتفّ حولكِ متوعّداً؛\nوكنتِ تُصدرين رعداً غامضاً،\nوتسقين الأرض الظامئة بالمطر.\n\nكفى، اختفي! لقد مضى الوقت،\nانتعشت الأرض، ومضت العاصفة،\nوالريح، تداعب أوراق الشجر،\nتطردكِ من السماء الهادئة.",
+  "scene": {
+    "title": "السحابة",
+    "description": "أشعار بوشكين: السحابة.",
+    "characters": [],
+    "setting": "snow",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/pushkin-poems/images/007.svg",
+    "alt": "أشعار بوشكين: السحابة.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

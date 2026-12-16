@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "maqsurat-ibn-durayd",
+  "number": 25,
+  "chapter": "مقصورة ابن دريد (الأبيات ٢٤١–٢٥٠)",
+  "form": "verse",
+  "text": "من كل ما نال الفتى قد نلته\nوالمرء يبقى بعده حسن الثنا\n\nفإن أمت فقد تناهت لذتي\nوكل شيء بلغ الحد انتهى\n\nوإن أعش صاحبت دهري عالما\nبما انطوى من صرفه وما انسرى\n\nحاشا لما أسأره في الحجا\nوالحلم أن أنبع رواد الخنا\n\nأو أن أرى لنكبة مختضعا\nأو لابتهاج فرحا ومزدهى\n\n(1/12)استحي بيضا بين أفوادك أن\nيقتادك البيض اقتياد\n\nهيهات ما أشنع هاتا زلة\nأطربا بعد المشيب والجلا\n\nيا رب ليل جمعت قطريه لي\nبنت ثمانين عروسا تجتلى\n\nلم يملك الماء عليها أمرها\nولم يدنسها الضرام\n\nحينا هي الداء وأحيانا بها\nمن دائها إذا يهيج يشتفى",
+  "scene": {
+    "title": "من كل ما نال",
+    "description": "طرّة الصبح تشقّ ليل الصحراء فوق شيخ مسافر.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/maqsurat-ibn-durayd/images/025.svg",
+    "alt": "من كل ما نال",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "nostalgia"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في مرور العمر",
+    "kind": "desert",
+    "mood": "",
+    "description": "الرباعيّات: في مرور العمر.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في التراب والجرار",
+    "kind": "desert",
+    "mood": "",
+    "description": "الرباعيّات: في التراب والجرار.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في الأمس والغد",
+    "kind": "desert",
+    "mood": "",
+    "description": "الرباعيّات: في الأمس والغد.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في الدنيا وأهلها",
+    "kind": "desert",
+    "mood": "",
+    "description": "الرباعيّات: في الدنيا وأهلها.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

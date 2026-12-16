@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-sharif-al-radi",
+  "number": 15,
+  "chapter": "ما عند عينك في الخيال الزائر (٥)",
+  "form": "verse",
+  "text": "وتسوف أفواه الملوك أكفهم\nسوف السوام ربيع روض باكر\n\nشجعاء افئدة بغير صوارم\nخطباء السنة بغير منابر\n\nذمروا قلوب المادحين وانما\nمدح الملوك شجاعة للشاعر\n\nيتغايرون على السماح كأنما\nيتغايرون عل وصال ضرائر\n\nأهدي إلى قومي نصيحة حازم\nطب بأدواء الضغائن خابر\n\nلا تنظروا الجاني لمحو ذنوبه\nبملفقات تنصل ومعاذر\n\nلن تظفروا بالعز حتى تصبغوا\nثوب المعالي بالنجيع المائر\n\nلا تعتبوا الا بالسنة القنا\nفلهن إطآر البعيد النافر\n\nودعوا التظاهر بالحلوم، فإنها\nسبب انبعاث جرائم وجرائر\n\nلا تخدعن، فما عقوبة قادر\nإلا بأحسن من تجاوز قادر",
+  "scene": {
+    "title": "وتسوف أفواه الملوك أكفهم",
+    "description": "بغداد ليلاً ونهر دجلة تحت القمر.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-sharif-al-radi/images/015.svg",
+    "alt": "وتسوف أفواه الملوك أكفهم",
+    "status": "placeholder",
+    "prompt": "old Islamic city, domes and minarets, river and citadel, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "nostalgia",
+    "sorrow"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "alice-in-wonderland-1",
+  "title": "أليس في بلاد العجائب",
+  "subtitle": "الجزء الأول · في جُحر الأرنب",
+  "author": "لويس كارول",
+  "authorDates": "1832–1898",
+  "year": 1865,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "إنجلترا الفيكتورية",
+  "description": "أليس تلحق أرنباً أبيض يحمل ساعة، فتسقط في جُحر طويل إلى قاعة فيها أبواب كثيرة مقفلة وزجاجة مكتوب عليها «اشربيني». بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "حكاية الخيال واللعب بالمنطق واللغة التي كتبها كارول لطفلة.",
+    "الجزء الأول: الفصل الأول، السقوط في الجُحر والباب الصغير والحديقة الجميلة."
+  ],
+  "cover": {
+    "src": "/books/alice-in-wonderland-1/cover.svg",
+    "alt": "غلاف أليس في بلاد العجائب",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2f44",
+  "tags": [
+    "رواية",
+    "أدب إنجليزي",
+    "أدب الأطفال",
+    "خيال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "innocence",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Alice's Adventures in Wonderland — Lewis Carroll (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1898، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول بلا حذف. التالي: الفصل الثاني (بركة الدموع).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات حكايات إنجليزية من القرن التاسع عشر: حديقة مسحورة، وجُحر أرنب، وأبواب صغيرة، بلا أشخاص.",
+    "promptPrefix": "19th century english fairy tale painting, enchanted garden, rabbit hole, tiny doors, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1898,
+    "authorDeathNote": "14 يناير 1898، غيلدفورد",
+    "firstPublicationYear": 1865,
+    "firstPublicationNote": "لندن، 1865",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Alice's Adventures in Wonderland — Lewis Carroll (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1898، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "enquiry-human-understanding-1",
+  "title": "بحث في الفهم البشري",
+  "subtitle": "الجزء الأول · في ضروب الفلسفة",
+  "author": "ديفيد هيوم",
+  "authorDates": "1711–1776",
+  "year": 1748,
+  "category": "فلسفة",
+  "section": "philosophy",
+  "language": "ar",
+  "era": "أدنبرة، عصر التنوير الإسكتلندي",
+  "description": "فلسفة سهلة تحبّب الفضيلة، وفلسفة دقيقة تبحث في أصول الفهم: أيّهما أنفع؟ «كن فيلسوفاً، ولكن كن وسط فلسفتك إنساناً». بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "«بحث في الفهم البشري» صياغة هيوم الموجزة لفلسفته في المعرفة: أصل الأفكار، والسببية، والعادة، وحدود العقل.",
+    "الجزء الأول: القسم الأوّل، الفقرات 1–5: الموازنة بين الفلسفة السهلة والفلسفة العميقة، ووصيّة الطبيعة بحياة مختلطة، ونفع الدقّة للآداب والفنون."
+  ],
+  "cover": {
+    "src": "/books/enquiry-human-understanding-1/cover.svg",
+    "alt": "غلاف بحث في الفهم البشري",
+    "overlayTitle": true
+  },
+  "accentColor": "#24303a",
+  "tags": [
+    "فلسفة",
+    "فلسفة إنجليزية",
+    "المعرفة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "wisdom"
+  ],
+  "source": {
+    "name": "An Enquiry Concerning Human Understanding — David Hume، طبعة مشروع غوتنبرغ رقم 9662 كما في مستودع GITenberg على GitHub",
+    "url": "https://github.com/GITenberg/An-Enquiry-Concerning-Human-Understanding_9662",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1776، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الترجمة كاملة للفقرات 1–5 من القسم الأوّل. وصار «فينوس أو هيلين» «أجمل الوجوه». التالي: الفقرة السادسة من القسم الأوّل.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرنين الثامن عشر والتاسع عشر: مكتبات خشبية، ومدن جامعية، وريف أخضر تحت سماء غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1776,
+    "authorDeathNote": "25 أغسطس 1776، إدنبرة",
+    "firstPublicationYear": 1748,
+    "firstPublicationNote": "لندن 1748 باسم «مقالات فلسفية في الفهم البشري»",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "An Enquiry Concerning Human Understanding — David Hume، طبعة مشروع غوتنبرغ رقم 9662 كما في مستودع GITenberg على GitHub",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1776، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/An-Enquiry-Concerning-Human-Understanding_9662",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) لقائمة رفّ الفلسفة والفِكر (البنود 35–58 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

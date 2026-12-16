@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أغنية نساء الزمن الغابر",
+    "kind": "city",
+    "mood": "",
+    "description": "الأغاني: أغنية نساء الزمن الغابر.",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أبكي زمن شبابي (من «الوصيّة»)",
+    "kind": "city",
+    "mood": "",
+    "description": "الأغاني: أبكي زمن شبابي (من «الوصيّة»).",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أغنية الأقوال الصغيرة",
+    "kind": "city",
+    "mood": "",
+    "description": "الأغاني: أغنية الأقوال الصغيرة.",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "أموت عطشاً عند النبع (مسابقة بلوا)",
+    "kind": "city",
+    "mood": "",
+    "description": "الأغاني: أموت عطشاً عند النبع (مسابقة بلوا).",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الرباعيّة",
+    "kind": "city",
+    "mood": "",
+    "description": "الأغاني: الرباعيّة.",
+    "prompt": "romantic painting of medieval europe, castles on hills, rivers, autumn forests, no people, no text",
+    "moods": [
+     "nostalgia"
+    ]
+   }
+  ]
+ }
+}

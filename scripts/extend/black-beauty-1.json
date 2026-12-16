@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: بيتي الأوّل",
+    "kind": "field",
+    "mood": "",
+    "description": "الجمال الأسود: الفصل الأول: بيتي الأوّل.",
+    "prompt": "19th century english painting, green countryside, stone cottages, cloudy coasts, no people in foreground, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني: الصيد",
+    "kind": "field",
+    "mood": "",
+    "description": "الجمال الأسود: الفصل الثاني: الصيد.",
+    "prompt": "19th century english painting, green countryside, stone cottages, cloudy coasts, no people in foreground, no text",
+    "moods": [
+     "tenderness"
+    ]
+   }
+  ]
+ }
+}

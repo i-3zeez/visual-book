@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في واجب العصيان المدني",
+    "kind": "field",
+    "mood": "",
+    "description": "العصيان المدني: في واجب العصيان المدني.",
+    "prompt": "18th-19th century english painting, wooden libraries, university towns, green countryside under cloudy sky, no people in foreground, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ]
+ }
+}

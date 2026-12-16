@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-radd-ala-al-mantiqiyyin-1",
+  "title": "الردّ على المنطقيين",
+  "subtitle": "الجزء الأول",
+  "author": "ابن تيميّة",
+  "authorDates": "661–728هـ / 1263–1328م",
+  "language": "ar",
+  "era": "العصر المملوكي، دمشق",
+  "year": 1328,
+  "category": "فلسفة",
+  "description": "نقد ابن تيميّة لمنطق أرسطو: في الحدود والتصوّرات، وأنّ الحدّ لا يُكسب تصوّر الأشياء، وأنّ صناعة الحدّ اصطلاح غير فطري.",
+  "longDescription": [
+    "تقي الدين ابن تيميّة فقيه ومحدّث ومتكلّم دمشقي، كثير التأليف، ونقده للمنطق من أعمق ما كُتب فيه.",
+    "يضمّ هذا الجزء: صدر الكتاب، والمقام السلبي في الحدود والتصورات، وهو أنه هل يمكن تصور الأشياء بالحدود، واعتراف الغزالي باستعصاء الحد، والفن الثاني في الحدود المفصلة، والرد على كلام الغزالي، وصناعة الحد وضع اصطلاحي غير فطري، والوجه الأول، والوجه الثاني، والحد قد ينبه تنبيها."
+  ],
+  "cover": {
+    "src": "/books/al-radd-ala-al-mantiqiyyin-1/cover.svg",
+    "alt": "غلاف الردّ على المنطقيين",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a5f2a",
+  "tags": [
+    "ابن تيمية",
+    "المنطق"
+  ],
+  "moods": [
+    "wisdom",
+    "contemplation",
+    "perplexity"
+  ],
+  "source": {
+    "name": "«الردّ على المنطقيين» لـابن تيميّة، نسخة مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0750AH/blob/master/data/0728IbnTaymiyya/0728IbnTaymiyya.RaddCalaMantiqiyyin/0728IbnTaymiyya.RaddCalaMantiqiyyin.JK000371-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1328م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "fidelityNote": "النص كما في المصدر بلا مقدّمة المحقّق وحواشيه وتعليقاته، والعناوين من الكتاب أو من الطبعة. حذفنا أرقام الحواشي والصفحات الملتصقة بالكلام، وكتبنا الآيات بين قوسين مزهّرين ﴿ ﴾. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وأثبتنا الهمزات وياءات الأواخر التي أغفلتها الطبعة (مثل «إلى» و«في») على الرسم المعتاد. وحذفنا 1 من المواضع القصيرة (جملة أو بيتاً أو خبراً) فيها غزل فاحش أو فحش في القول أو ما يمسّ الدين، لا تناسب منهج المنصّة."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "philosophy",
+  "pageCount": 27,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين ومنمنمات المخطوطات العربية، المساجد والمكتبات، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1328,
+    "authorDeathNote": "توفي بدمشق سنة 728هـ / 1328م",
+    "firstPublicationYear": 1328,
+    "firstPublicationNote": "أُلّف قبل وفاة مؤلّفه (661–728هـ / 1263–1328م)",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1328م: النص ملك عام. لم يُنقل عمل المحقّقين المحدثين (مقدّماتهم وحواشيهم).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0750AH/blob/master/data/0728IbnTaymiyya/0728IbnTaymiyya.RaddCalaMantiqiyyin/0728IbnTaymiyya.RaddCalaMantiqiyyin.JK000371-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي قبل قرون فالنص ملك عام. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٨ كلها» (2026-12-15 23:07:05Z) بعد عرض قائمة رفّ الفلسفة والفِكر (٥٨ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

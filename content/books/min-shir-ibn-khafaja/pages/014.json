@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 14,
+  "chapter": "نهر، كما سال اللمى، سلسال (١)",
+  "form": "verse",
+  "text": "نهر، كما سال اللمى، سلسال\nوصبا بليل، ذيلها مكسال\n\nومهب نفحة روضة مطلولة\nفي جلهتيها للنسيم مجال\n\nغازلته، والأقحوانة مبسم\nوالآس صدغ والبنفسج خال\n\nووراء خفاق النجاد ضبارم\nيسري به خلف الظلام خيال\n\nألقى العصا في حيث يعثر بالحصى\nنهر، وتعبث بالغصون شمال\n\nوكأن مابين الغصون تنازع\nفيه، وما بين المياه جدال\n\nوأرب يبرد من حشاه مكرع\nخصر، يسح، وتلعة مخضال\n\nما بين روضة جدولين كأنما\nبسطت يمين منهما وشمال\n\nمثل الحباب بمنحناه ذؤابة\nخفاقة، حيث الربى أكفال\n\nوانساب ثاني ممعطفيه كأنه\nهيمان نشوان هناك مذال\n\nأو ظل أسمر باللوى متأطر\nعطفت جنوب متنه وشمال\n\nلم أدر هل يزهى فيخطر نخوة\nأم لاعبت أعطافه الجريال",
+  "scene": {
+    "title": "نهر، كما سال اللمى،",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/014.svg",
+    "alt": "نهر، كما سال اللمى،",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

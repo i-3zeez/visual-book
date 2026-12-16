@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 8,
+  "chapter": "وكل اجتهاد في سواك مضيع",
+  "form": "verse",
+  "text": "وكل اجتهاد في سواك مضيع\nوكل كلام لا بذكرك آفات\n\nوكل اشتغال لا بحبك باطل\nوكل سماع لا لقولك زلات\n\nوكل اجتماع اليك ضلالة\nوجد وسعي لا اليك بطالات\n\nوكل وقوف لا لبابك خيبة\nوكل عكوف لا إليك جنايات\n\nوكل اهتمام دون وصلك ضائع\nوكل اتجاه لا إليك ضلالات\n\nوكل رجاء دون فضلك آيس\nوكل حديث عن سواك خطيئات",
+  "scene": {
+    "title": "وكل اجتهاد في سواك",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/008.svg",
+    "alt": "وكل اجتهاد في سواك",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 11,
+  "chapter": "جرر ملاءة كل يوم شامس (٤)",
+  "form": "verse",
+  "text": "فانهض أبا عبد الإله بآمل\nقد جاب دونك كل خرق طامس\n\nعاج الرجاء على علاك به، فلم\nيعج المطي برسم ربع دارس\n\nفاشفع لمغترب رجاك، على النوى\nيمدد إلى الحضراء راحة لامس\n\nوامدد إليه بكف جد قائم\nتجذب به من ضبع جد جالس\n\nفلرب يوم قد رفعت به المنى\nومحوت فيه سواد ظن البائس\n\nوبقيت تجتلب النفوس نفاسة\nوبشاشة، ووقيت عين النافس",
+  "scene": {
+    "title": "فانهض أبا عبد الإله",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/011.svg",
+    "alt": "فانهض أبا عبد الإله",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

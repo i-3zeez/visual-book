@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "taiyyat-al-ilbiri",
+  "title": "تائيّة الإلبيري",
+  "subtitle": "تفتّ فؤادك الأيّام فتّاً",
+  "author": "أبو إسحاق الإلبيري",
+  "authorDates": "ت 460هـ / 1068م",
+  "language": "ar",
+  "era": "الأندلس، غرناطة",
+  "year": 1050,
+  "category": "شعر",
+  "description": "تائيّة أبي إسحاق إبراهيم بن مسعود الإلبيري في الوصيّة بطلب العلم، كتبها إلى رجل اسمه أبو بكر، ومطلعها «تفتّ فؤادك الأيّام فتّاً وتنحت جسمك الساعات نحتا»، وهي من أشهر منظومات الوعظ.",
+  "longDescription": [
+    "الإلبيري فقيه وزاهد من إلبيرة قرب غرناطة، اشتهر بزهديّاته.",
+    "القصيدة على التاء الساكنة، تمدح العلم وتنهى عن الاغترار بالدنيا، ويحفظها طلاب العلم إلى اليوم."
+  ],
+  "cover": {
+    "src": "/books/taiyyat-al-ilbiri/cover.svg",
+    "alt": "غلاف تائيّة الإلبيري",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a2a",
+  "tags": [
+    "شعر أندلسي",
+    "وصايا",
+    "علم"
+  ],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«ديوان أبي إسحاق الإلبيري» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0475AH/blob/master/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر 1068م.",
+    "fidelityNote": "القصيدة كاملة (109 بيتاً) كما في «ديوان أبي إسحاق الإلبيري» في مدوّنة OpenITI. النص بلا تشكيل كما في المصدر، وصوّبنا أخطاء رقن ظاهرة."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1068,
+    "authorDeathNote": "توفي في غرناطة",
+    "firstPublicationYear": 1050,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان أبي إسحاق الإلبيري» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0475AH/blob/master/data/0460AbuIshaqIlbiri/0460AbuIshaqIlbiri.Diwan/0460AbuIshaqIlbiri.Diwan.JK007563-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

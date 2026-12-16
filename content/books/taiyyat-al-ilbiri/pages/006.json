@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 6,
+  "chapter": "تائيّة الإلبيري (الأبيات ٥١–٦٠)",
+  "form": "verse",
+  "text": "ولا تحزن على ما فات منها\nإذا ما أنت في أخراك فزتا\n\nفليس بنافع ما نلت فيها\nمن الفاني إذا الباقي حرمتا\n\nولا تضحك مع السفهاء لهوا\nفإنك سوف تبكي إن ضحكتا\n\nوكيف لك السرور وأنت رهن\nولا تدري أتفدى أم غلقتا\n\nوسل من ربك التوفيق فيها\nوأخلص في السؤال إذا سألتا\n\nوناد إذا سجدت له اعترافا\nبما ناداه ذو النون بن متى\n\nولازم بابه قرعا عساه\nسيفتح بابه لك إن قرعتا\n\nوأكثر ذكره في الأرض دأبا\nلتذكر في السماء إذا ذكرتا\n\nولا تقل الصبا فيه مجال\nوفكر كم صغير قد دفنتا\n\nوقل لي يا نصيح لأنت أولى\nبنصحك لو بعقلك قد نظرتا",
+  "scene": {
+    "title": "ولا تحزن على ما",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/006.svg",
+    "alt": "ولا تحزن على ما",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

@@ -169,6 +169,8 @@ export const PEOPLE = {
   "al-nazzam": { ...SCHOLAR, robe: "#4a3a5a", beardColor: "#3a3028", props: ["quill", "scroll"], bg: "stone" },
   "wasil-ibn-ata": { ...SCHOLAR, robe: "#5a4a2f", beardColor: "#2f2820", props: ["books"], bg: "rose" },
   "fakhr-al-din-al-razi": { ...SCHOLAR, robe: "#2f3f5a", beardColor: "#8a8278", age: "old", props: ["books", "quill"], bg: "sky" },
+  "anis-mansour": { ...MODERN, hair: "receding", hairColor: "#9a948a", beardColor: "#9a948a", robe: "#2f3a4a", tie: "#7a2f2f", glasses: true, age: "old", props: ["pen"], bg: "sky" },
+  "rose-al-youssef": { female: true, hat: "scarf", scarf: "#6b3a4a", dress: "modest", robe: "#2a2f3a", ornament: "ring", props: ["press"], bg: "rose" },
   "seneca": { hair: "short", hairColor: "#6a5a4a", dress: "robe", robe: "#e6dcc8", ornament: "ring", beard: "short", beardColor: "#6a5a4a", skin: "light", age: "old", props: ["scroll"], bg: "stone" },
 };
 

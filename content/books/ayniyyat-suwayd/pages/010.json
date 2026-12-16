@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "ayniyyat-suwayd",
+  "number": 10,
+  "chapter": "عينيّة سويد بن أبي كاهل (الأبيات ٩١–١٠٠)",
+  "form": "verse",
+  "text": "تعضب القرن إذا ناطحها\nوإذا صاب بها المردى انجزع\n\nوإذا مارامها أعيا به\nقلة العدة قدما والجدع\n\nوعدو جاهد ناضلته\nفي تراخي الدهر عنكم والجمع\n\nفتساقينا بمر ناقع\nفي مقام ليس يثنيه الورع\n\nوارتمينا والأعادي شهد\nبنبال ذات سم قد نقع\n\nبنبال كلها مذروبة\nلم يطق صنعتها إلا صنع\n\nخرجت عن بغضة بينة\nفي شباب الدهر والدهر جذع\n\nوتحارضنا وقالوا إنما\nينصر الأقوام من كان ضرع\n\nثم ولى وهو لا يحمي استه\nطائر الإتراف عنه قد وقع\n\nساجد المنخر لا يرفعه\nخاشع الطرف أصم المستمع",
+  "scene": {
+    "title": "تعضب القرن إذا ناطحها",
+    "description": "خيام بكر بن وائل في سهل بعد المطر.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ayniyyat-suwayd/images/010.svg",
+    "alt": "تعضب القرن إذا ناطحها",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "pride",
+    "love",
+    "wisdom"
+  ]
+}

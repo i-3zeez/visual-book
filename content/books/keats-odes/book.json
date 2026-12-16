@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "keats-odes",
+  "title": "أناشيد كيتس",
+  "subtitle": "مختارات",
+  "author": "جون كيتس",
+  "authorDates": "1795–1821",
+  "year": 1820,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "لندن، 1819",
+  "description": "يا فصل الضباب والخصب الناضج: كيتس يخاطب الخريف والعندليب والجرّة الإغريقيّة، ويخاف أن يموت قبل أن يكتب ما في رأسه. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزيّ.",
+  "longDescription": [
+    "كتب كيتس أناشيده الكبرى في سنة واحدة، 1819، ومات بعدها بسنتين في الخامسة والعشرين.",
+    "المختارات خمس قصائد."
+  ],
+  "cover": {
+    "src": "/books/keats-odes/cover.svg",
+    "alt": "غلاف أناشيد كيتس",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3020",
+  "tags": [
+    "شعر",
+    "شعر إنجليزي",
+    "كيتس",
+    "رومانسية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "wonder"
+  ],
+  "source": {
+    "name": "Poems Published in 1820 — John Keats (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Keats--Poems-Published-in-1820_23684",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1821، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "«إلى الخريف» كاملة، ومقاطع من «إلى عندليب» (1، 3، 7، 8) و«إلى جرّة إغريقيّة» (تُرك وصف العاشق والقبلة ومشهد القربان)، و«حين أخاف» كاملة، و«هوميروس تشابمان» كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزيّة من القرن التاسع عشر: ريف أخضر، وتلال، وسواحل غائمة، بلا أشخاص.",
+    "promptPrefix": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1821,
+    "authorDeathNote": "توفي سنة 1821م",
+    "firstPublicationYear": 1820,
+    "firstPublicationNote": "نحو 1820",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Poems Published in 1820 — John Keats (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1821، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Keats--Poems-Published-in-1820_23684",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

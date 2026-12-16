@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-lisan-al-din",
+  "number": 6,
+  "chapter": "سرى والدجى قد آن منه رحيل (١)",
+  "form": "verse",
+  "text": "سرى والدجى قد آن منه رحيل\nنسيم يتيح البرء وهو عليل\n\nوأدار على الأغصان راح ارتياحه\nفغادر أعطاف الغصون تميل\n\nوما كنت أعتاد الصبا قبل خمرة\nولا قلت في الريح الشمال شمول\n\nوأهدى إلى الآناف من نفحاته\nلطائم فيها أذخر وجليل\n\nرسائل شكري خط أحرفها الجوى\nومضى على شط الفراق نزيل\n\nأجد ادكار العهد والعهد شاسع\nوحل عرى الأجفان فهي همول\n\nوهاج ضراما للتشوق ما خبا\nفيا لبليل ثار عنه غليل\n\nوقفنا بربع المالكية بعد ما\nتنسم بين قومه ورحيل\n\nرسوم جسوم في رسوم تشابها\nكلانا على حكم البعاد نحيل\n\nنكلف رسم الدار رجع جوابنا\nوذلك شيء ما إليه سبيل\n\nفيا من رآنا والركاب مناخة\nطلول تبكي عهدهن طلول\n\nرعى الله قلبي ما أتم وفاءه\nإذا نزحت دار وبان خليل",
+  "scene": {
+    "title": "سرى والدجى قد آن",
+    "description": "قصر الحمراء فوق غرناطة عند الأصيل.",
+    "characters": [],
+    "setting": "day",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-lisan-al-din/images/006.svg",
+    "alt": "سرى والدجى قد آن",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia",
+    "pride",
+    "love"
+  ]
+}

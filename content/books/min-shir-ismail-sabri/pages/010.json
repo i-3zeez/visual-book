@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ismail-sabri",
+  "number": 10,
+  "chapter": "هل يقين ليت شعري (١)",
+  "form": "verse",
+  "text": "هل يقين ليت شعري\nما أراه أم خيال؟\n\nمنذ كان الفلك يجري\nبين موج كالجبال\n\nلم أعد يا قوم أدري\nأن للدنيا اتصال\n\nكان جسمي في أمان\nتحت أبراج العلا\n\nلم يغيره الزمان\nلا ولا كف البلى\n\nإن تاريخي المجيد\nكان مرآة العجب\n\nكنت من عهد بعيد\nعاشقا فن الطرب\n\nكم أضاعت من ألم\nإنها صنع يدي\n\nمنذ آلف السنين\nيا قوم قد أبعد الطوفان ما اخترعت\n\nمواهبي ثم أفنى ما يدي صنعت\nفكيف جاءت إليكم بعد ما بليت\n\nآثارها في بطون الأرض واندثرت\nمن ذا الذي أخرج العلم العجيب لكم\n\nأنا الذي وضع النغم\nوأعاده بعد العدم",
+  "scene": {
+    "title": "هل يقين ليت شعري",
+    "description": "النيل عند الغروب وأشرعة بيضاء.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ismail-sabri/images/010.svg",
+    "alt": "هل يقين ليت شعري",
+    "status": "placeholder",
+    "prompt": "Nile river at sunset, feluccas, palms, Cairo minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "nostalgia",
+    "love"
+  ]
+}

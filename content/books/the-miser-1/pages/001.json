@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "the-miser-1",
+  "number": 1,
+  "chapter": "أشخاص المسرحية",
+  "text": "هارباغون: أبو كليانت وإليز، ويطمع في الزواج من ماريان.\n\nكليانت: ابن هارباغون، يحبّ ماريان.\n\nإليز: ابنة هارباغون، مخطوبة سرّاً لفالير.\n\nفالير: ابن أنسلم، يحبّ إليز.\n\nماريان: تحبّ كليانت، ويطمع فيها هارباغون.\n\nأنسلم: أبو فالير وماريان.\n\nفروزين: امرأة تتوسّط في الأمور.\n\nالمعلّم سيمون: سمسار.\n\nالمعلّم جاك: طبّاخ هارباغون وسائق عربته.\n\nلا فليش: خادم كليانت.\n\nالخالة كلود: خادمة هارباغون.\n\nبرندافوان ولا مرلوش: خادما هارباغون.\n\nمفوّض الشرطة وكاتبه.\n\nتجري الأحداث في باريس، في بيت هارباغون.",
+  "scene": {
+    "title": "أشخاص المسرحية",
+    "description": "البخيل: أشخاص المسرحية.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/the-miser-1/images/001.svg",
+    "alt": "البخيل: أشخاص المسرحية.",
+    "status": "placeholder",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "perplexity"
+  ]
+}

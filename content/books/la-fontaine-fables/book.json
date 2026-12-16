@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "la-fontaine-fables",
+  "title": "حكايات لافونتين",
+  "subtitle": "مختارات",
+  "author": "جان دو لافونتين",
+  "authorDates": "1621–1695",
+  "year": 1668,
+  "category": "حكايات شعرية",
+  "section": "world",
+  "language": "ar",
+  "era": "فرنسا، 1668",
+  "description": "الزيز والنملة، والغراب والثعلب، والذئب والحمل، والبلّوطة والقصبة: حكايات الحيوان التي يحفظها أطفال فرنسا. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ.",
+  "longDescription": [
+    "أخذ لافونتين حكايات إيسوب وفيدروس وكليلة ودمنة فصاغها شعراً فرنسيّاً خالصاً.",
+    "المختارات ثماني حكايات."
+  ],
+  "cover": {
+    "src": "/books/la-fontaine-fables/cover.svg",
+    "alt": "غلاف حكايات لافونتين",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e3a24",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "حكايات",
+    "أطفال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "joy",
+    "innocence"
+  ],
+  "source": {
+    "name": "Fables — Jean de La Fontaine (ويكي مصدر الفرنسيّ)",
+    "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1695، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ثماني حكايات مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسيّة من القرن التاسع عشر: أرياف وأنهار وبحيرات وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1695,
+    "authorDeathNote": "توفي سنة 1695م",
+    "firstPublicationYear": 1668,
+    "firstPublicationNote": "نحو 1668",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Fables — Jean de La Fontaine (ويكي مصدر الفرنسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1695، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

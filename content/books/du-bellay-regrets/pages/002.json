@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "du-bellay-regrets",
+  "number": 2,
+  "chapter": "فرنسا، أمّ الفنون",
+  "text": "فرنسا، أمّ الفنون والسلاح والقوانين،\nأرضعتِني طويلاً من لبن ثديكِ:\nوالآن، كالحمل الذي ينادي مرضعته،\nأملأ باسمكِ الكهوف والغابات.\n\nإن كنتِ قد اعترفتِ بي ابناً لكِ أحياناً،\nفلماذا لا تجيبينني الآن؟\nفرنسا، فرنسا، أجيبي شكواي الحزينة،\nلكن لا يجيبني إلّا الصدى بصوتي.\n\nإنّي أتيه بين الذئاب القاسية في السهل،\nوأحسّ الشتاء يقترب، ونَفَسه البارد\nيُرعش جلدي رعشة مخيفة.\nآه! الحملان الأخرى لا ينقصها المرعى،\nولا تخاف الذئب، ولا الريح، ولا البرد:\nومع ذلك فلستُ الأسوأ في القطيع.",
+  "scene": {
+    "title": "فرنسا، أمّ الفنون",
+    "description": "الحسرات: فرنسا، أمّ الفنون.",
+    "characters": [],
+    "setting": "ruins",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/du-bellay-regrets/images/002.svg",
+    "alt": "الحسرات: فرنسا، أمّ الفنون.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "exile"
+  ]
+}

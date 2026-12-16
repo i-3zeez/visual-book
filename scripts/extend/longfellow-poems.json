@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "مزمور الحياة",
+    "kind": "city",
+    "mood": "",
+    "description": "مزمور الحياة: مزمور الحياة.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حدّاد القرية",
+    "kind": "city",
+    "mood": "",
+    "description": "مزمور الحياة: حدّاد القرية.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "السهم والأغنية",
+    "kind": "city",
+    "mood": "",
+    "description": "مزمور الحياة: السهم والأغنية.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "اليوم الممطر",
+    "kind": "city",
+    "mood": "",
+    "description": "مزمور الحياة: اليوم الممطر.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "انتهى النهار",
+    "kind": "city",
+    "mood": "",
+    "description": "مزمور الحياة: انتهى النهار.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

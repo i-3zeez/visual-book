@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "min-shir-al-nabigha",
+  "title": "من شعر النابغة الذبياني",
+  "subtitle": "الاعتذاريّات والمدائح",
+  "author": "النابغة الذبياني",
+  "authorDates": "ت نحو 604م",
+  "language": "ar",
+  "era": "العصر الجاهلي، الحيرة وبلاط الغساسنة",
+  "year": 600,
+  "category": "شعر",
+  "description": "مختارات من ديوان النابغة الذبياني، أشهرها اعتذاريّاته إلى النعمان بن المنذر ملك الحيرة حين غضب عليه، ومنها «فإنّك كالليل الذي هو مدركي»، ومدائحه في ملوك غسّان «كليني لهم يا أميمة ناصب».",
+  "longDescription": [
+    "النابغة زياد بن معاوية من ذبيان، كانت تُضرب له قبّة حمراء في سوق عكاظ يحكم فيها بين الشعراء. نادم النعمان ثم فرّ منه إلى الغساسنة، ثم عاد يعتذر.",
+    "الاعتذاريّات فنّ ابتكره النابغة: قصائد يجمع فيها الخوف من الملك والرجاء في عفوه، بلغة صافية خالية من الغريب."
+  ],
+  "cover": {
+    "src": "/books/min-shir-al-nabigha/cover.svg",
+    "alt": "غلاف من شعر النابغة الذبياني",
+    "overlayTitle": true
+  },
+  "accentColor": "#3e3a5a",
+  "tags": [
+    "شعر جاهلي",
+    "اعتذار",
+    "مدح"
+  ],
+  "moods": [
+    "anxiety",
+    "loyalty",
+    "pride"
+  ],
+  "source": {
+    "name": "«ديوان النابغة الذبياني» كما في مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+    "retrieved": "2026-12-15",
+    "license": "الشعر في الملكية العامة: توفي الشاعر ت نحو 604م.",
+    "fidelityNote": "مختارات: 5 قصائد (152 بيتاً) من «ديوان النابغة الذبياني» كما في مدوّنة OpenITI، كل قصيدة كاملة كما في المصدر. اخترنا أشهر قصائده وأطولها، وتركنا الهجاء المقذع والغزل الفاحش وما يسيء إلى الدين، ولم نحذف الخمر. عنوان كل صفحة مطلع القصيدة. النص بلا تشكيل كما في المصدر."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 13,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ],
+  "artDirection": {
+    "style": "لوحات صحراوية بأسلوب المستشرقين: قوافل ونوق وخيام وجبال، رمل ذهبي وليل أزرق. بلا أشخاص بارزين.",
+    "promptPrefix": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "negativePrompt": "cartoon, nudity, gore, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 604,
+    "authorDeathNote": "توفي قبل الهجرة بنحو ثماني عشرة سنة",
+    "firstPublicationYear": 600,
+    "firstPublicationNote": "قصائد قيلت في حياة الشاعر ودُوّنت في ديوانه",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "شعر الشاعر في الملكية العامة (توفي قبل أكثر من 70 سنة).",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "«ديوان النابغة الذبياني» في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/0025AH/blob/master/data/0001NabighaDhubyani/0001NabighaDhubyani.Diwan/0001NabighaDhubyani.Diwan.ShamAY0037896-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. مختارات من ديوان في الملكية العامة، والمتروك مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٤٥ كلها» (2026-12-15 22:07Z) بعد عرض العناوين ومصادرها وما يُحذف منها."
+      }
+    ]
+  }
+}

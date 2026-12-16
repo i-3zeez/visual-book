@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "japanese-haiku",
+  "number": 3,
+  "chapter": "كوباياشي إيسا",
+  "text": "هذا العالم من ندى،\nعالم من ندى،\nومع ذلك، ومع ذلك.\n\nيا حلزون صغير،\nاصعد جبل فوجي\nببطء، ببطء.\n\nلا تضربوا الذبابة!\nإنّها تفرك يديها\nوتفرك قدميها.\n\nأيّها العصفور اليتيم،\nتعالَ والعب\nمعي.\n\nضفدعة نحيلة،\nلا تُهزمي،\nإيسا هنا!\n\nفي ضوء القمر\nيلعب الأطفال\nبظلالهم.\n\nذوبان الثلج:\nالقرية تفيض\nبالأطفال.\n\nالبعوض أيضاً\nيصير صديقاً\nحين تشيخ.",
+  "scene": {
+    "title": "كوباياشي إيسا",
+    "description": "الهايكو اليابانيّ: كوباياشي إيسا.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/japanese-haiku/images/003.svg",
+    "alt": "الهايكو اليابانيّ: كوباياشي إيسا.",
+    "status": "placeholder",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

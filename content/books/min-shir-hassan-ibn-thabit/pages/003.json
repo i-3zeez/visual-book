@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-hassan-ibn-thabit",
+  "number": 3,
+  "chapter": "عفت ذات الأصابع فالجواء (٣)",
+  "form": "verse",
+  "text": "هجوت محمدا، فأجبت عنه\nوعند الله في ذاك الجزاء\n\nأتهجوه، ولست له بكفء\nفشركما لخيركما الفداء\n\nهجوت مباركا، برا، حنيفا\nأمين الله، شيمته الوفاء\n\nفمن يهجو رسول الله منكم\nويمدحه، وينصره سواء\n\nفإن أبي ووالده وعرضي\nلعرض محمد منكم وقاء\n\nفإما تثقفن بنو لؤي\nجذيمة، إن قتلهم شفاء\n\nأولئك معشر نصروا علينا\nففي أظفارنا منهم دماء\n\nوحلف الحارث بن أبي ضرار\nوحلف قريظة منا براء\n\nلساني صارم لا عيب فيه\nوبحري لا تكدره الدلاء",
+  "scene": {
+    "title": "هجوت محمدا، فأجبت عنه",
+    "description": "المدينة المنوّرة القديمة بين النخيل وجبل أحد، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-hassan-ibn-thabit/images/003.svg",
+    "alt": "هجوت محمدا، فأجبت عنه",
+    "status": "placeholder",
+    "prompt": "serene painting of old Medina, palm groves and mountains, Islamic architecture, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love",
+    "pride",
+    "loyalty"
+  ]
+}

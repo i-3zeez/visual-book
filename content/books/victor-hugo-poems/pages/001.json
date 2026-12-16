@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "victor-hugo-poems",
+  "number": 1,
+  "chapter": "غداً، عند الفجر",
+  "text": "غداً، عند الفجر، في الساعة التي يبيضّ فيها الريف،\nسأرحل. أترين، أعرف أنّكِ تنتظرينني.\nسأمضي عبر الغابة، سأمضي عبر الجبل.\nلم أعد أستطيع أن أبقى بعيداً عنكِ أكثر.\n\nسأمشي وعيناي مثبّتتان على أفكاري،\nلا أرى شيئاً حولي، ولا أسمع صوتاً،\nوحيداً، مجهولاً، الظهر منحنٍ، واليدان متقاطعتان،\nحزيناً، والنهار عندي كالليل.\n\nلن أنظر إلى ذهب المساء الذي يهبط،\nولا إلى الأشرعة البعيدة النازلة نحو هارفلور،\nوحين أصل، سأضع على قبركِ\nباقة من البهشية الخضراء والخلنج المزهر.",
+  "scene": {
+    "title": "غداً، عند الفجر",
+    "description": "أشعار فيكتور هوغو: غداً، عند الفجر.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/victor-hugo-poems/images/001.svg",
+    "alt": "أشعار فيكتور هوغو: غداً، عند الفجر.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

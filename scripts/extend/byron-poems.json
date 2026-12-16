@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمشي في البهاء",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار بايرون: تمشي في البهاء.",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "حين افترقنا",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار بايرون: حين افترقنا.",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "لن نعود نتجوّل",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار بايرون: لن نعود نتجوّل.",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "في الغابات التي لا دروب فيها (من «رحلة الفارس هارولد»)",
+    "kind": "sea",
+    "mood": "",
+    "description": "أشعار بايرون: في الغابات التي لا دروب فيها (من «رحلة الفارس هارولد»).",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

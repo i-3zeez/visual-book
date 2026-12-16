@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-maarri",
+  "number": 14,
+  "chapter": "غير مجد في ملتي واعتقادي (٥)",
+  "form": "verse",
+  "text": "فاذهبا خير ذاهبين حقيقين\nن بسقيا روائح وغواد\n\nومراث، لو أنهن دموع\nلمحون السطور في الإنشاد\n\nزحل أشرف الكواكب دارا\nمن لقاء الردى، على ميعاد\n\nولنار المريخ من حدثان الدهر\nمطف وان علت في اتقاد\n\nفليكن للمحسن الأجل الممدود\nرغما لآنف الحساد\n\nوليطب عن اخيه نفسا وابنا\nء أخيه جرائح الاكباد .\n\nوإذا البحر غاض عني ولم أر\nو فلا ري بادخار الثماد .\n\nكل بيت للهدم، ما تبتني الور\nقاء، والسيد الرفيع العماد\n\nوالفتى ظاعن ويكفيه ظل\nالسدر ضرب الاطناب والأوتاد .\n\nبان أمر الإله، واختلف النا\nس، فداع إلى ظلال وهاد\n\nوالذي حارت البرية فيه\nحيوان مستحدث من جماد\n\nواللبيب اللبيب من ليس يغت\nر بكون، مصيره للفساد",
+  "scene": {
+    "title": "فاذهبا خير ذاهبين حقيقين",
+    "description": "ليل صافٍ فوق مدينة صغيرة في الشام ونجمتا الفرقدين.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-maarri/images/014.svg",
+    "alt": "فاذهبا خير ذاهبين حقيقين",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation",
+    "sorrow",
+    "pride"
+  ]
+}

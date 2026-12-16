@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "dickinson-poems",
+  "number": 3,
+  "chapter": "أنا لا أحد",
+  "text": "أنا لا أحد! من أنت؟\nأأنت لا أحد أيضاً؟\nإذن نحن اثنان! لا تقل!\nسيُذيعون ذلك، أتعرف؟\n\nما أكئب أن تكون أحداً!\nوما أشدّ الظهور، كالضفدع،\nأن تقول اسمك طوال حزيران\nلمستنقع معجب!",
+  "scene": {
+    "title": "أنا لا أحد",
+    "description": "أشعار إميلي ديكنسون: أنا لا أحد.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/dickinson-poems/images/003.svg",
+    "alt": "أشعار إميلي ديكنسون: أنا لا أحد.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

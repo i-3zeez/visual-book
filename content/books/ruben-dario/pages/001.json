@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "ruben-dario",
+  "number": 1,
+  "chapter": "المصير",
+  "text": "سعيدة هي الشجرة لأنّها لا تكاد تحسّ،\nوأسعد منها الحجر الصلد لأنّه لا يحسّ بشيء،\nفليس ثمّة ألم أعظم من ألم أن تكون حيّاً،\nولا عبء أثقل من الحياة الواعية.\n\nأن تكون ولا تعرف شيئاً، وأن تكون بلا طريق ثابت،\nوالخوف من أنّك كنت، ورعب المستقبل،\nوالفزع المؤكّد من أن تموت غداً،\nوأن تتألّم من الحياة، ومن الظلّ، ومن\nما لا نعرفه ولا نكاد نشكّ فيه،\nومن الجسد الذي يغرينا بعناقيده النضرة،\nومن القبر الذي ينتظرنا بباقاته الجنائزيّة،\nولا نعرف إلى أين نمضي،\nولا من أين جئنا!",
+  "scene": {
+    "title": "المصير",
+    "description": "أشعار روبن داريو: المصير.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ruben-dario/images/001.svg",
+    "alt": "أشعار روبن داريو: المصير.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

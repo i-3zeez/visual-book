@@ -11,9 +11,9 @@ interface Props {
 }
 
 const THEMES: { id: Theme; label: string }[] = [
-  { id: "light", label: "نهاري" },
-  { id: "sepia", label: "ورقي" },
-  { id: "dark", label: "ليلي" },
+  { id: "light", label: "الوضع النهاري" },
+  { id: "sepia", label: "الوضع الورقي" },
+  { id: "dark", label: "الوضع الليلي" },
 ];
 
 function Toggle({ label, hint, checked, onChange }: { label: string; hint?: string; checked: boolean; onChange: (v: boolean) => void }) {

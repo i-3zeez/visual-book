@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "taiyyat-al-ilbiri",
+  "number": 5,
+  "chapter": "تائيّة الإلبيري (الأبيات ٤١–٥٠)",
+  "form": "verse",
+  "text": "فماذا عنده لك من جميل\nإذا بفناء طاعته أنختا\n\nفقابل بالقبول صحيح نصحي\nفإن أعرضت عنه فقد خسرتا\n\nوإن راعيته قولا وفعلا\nوتاجرت الإله به ربحتا\n\nفليست هذه الدنيا بشيء\nتسوءك حقبة وتسر وقتا\n\nوغايتها إذا فكرت فيها\nكفيئك أو كحلمك إن حلمتا\n\nوتطعمك الطعام وعن قريب\nستطعم منك ما منها طعمتا\n\nوتعرى إن لبست لها ثيابا\nوتكسى إن ملابسها خلعتا\n\nوتشهد كل يوم دفن خل\nكأنك لا تراد بما شهدتا\n\nولم تخلق لتعمرها ولكن\nلتعبرها فجد لما خلقتا\n\nوإن هدمت فزدها أنت هدما\nوحصن أمر دينك ما استطعتا",
+  "scene": {
+    "title": "فماذا عنده لك من",
+    "description": "شيخ يكتب وصيّة في بيت أندلسي قديم وكتب حوله.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/taiyyat-al-ilbiri/images/005.svg",
+    "alt": "فماذا عنده لك من",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

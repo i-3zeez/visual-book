@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-al-mubarak",
+  "number": 3,
+  "chapter": "أيا رب ذا العرش أنت رحيم",
+  "form": "verse",
+  "text": "أيا رب ذا العرش أنت رحيم\nوأنت بما تخفي الصدور عليم\n\nفيا رب هل لي منك حلما فإنني\nأرى الحلم لم يندم عليه حليم\n\nويارب هب لي منك عزما على التقى\nأقيم به في الناس حيث أقيم\n\nألا إن تقوى الله أكرم نسبة\nيسامى بها عند الفخار كريم\n\nإذا أنت نافست الرجال على التقى\nخرجت من الدنيا وأنت سليم\n\nأراك امرأ ترجو الناس عفوه\nوأنت على مالا يحب مقيم\n\nوإن امرأ لا يرتجي الناس عفوه\nولم يأمنوا منه الأذى للئيم\n\nفحتى متى تعصي الإله؟ إلى متى؟\nتبارز ربي إنه لرحيم!\n\nولو قد توسدت الثرى وافترشته\nصرعت ولا يلوي عليك حميم",
+  "scene": {
+    "title": "أيا رب ذا العرش",
+    "description": "حصن على الثغر ومصحف مفتوح على رحل، بلا أشخاص.",
+    "characters": [],
+    "setting": "dawn",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-al-mubarak/images/003.svg",
+    "alt": "أيا رب ذا العرش",
+    "status": "placeholder",
+    "prompt": "serene painting of frontier fortress and mosque, manuscripts, no people, no faces, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ]
+}

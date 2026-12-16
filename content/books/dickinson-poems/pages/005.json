@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "dickinson-poems",
+  "number": 5,
+  "chapter": "النجاح",
+  "text": "النجاح يُحسب أحلى ما يكون\nعند الذين لا ينجحون أبداً.\nلكي تفهم الرحيق\nلا بدّ من حاجة شديدة.\n\nلا أحد من الجيش الأرجوانيّ\nالذين أخذوا الراية اليوم\nيستطيع أن يعرّف\nالنصر تعريفاً واضحاً\n\nكما يعرّفه ذلك المهزوم المحتضر،\nالذي على أذنه الممنوعة\nتنفجر ألحان النصر البعيدة\nمعذّبة صافية.",
+  "scene": {
+    "title": "النجاح",
+    "description": "أشعار إميلي ديكنسون: النجاح.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/dickinson-poems/images/005.svg",
+    "alt": "أشعار إميلي ديكنسون: النجاح.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

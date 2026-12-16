@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "slug": "al-abarat-1",
+  "title": "العبرات",
+  "subtitle": "الجزء الأول: اليتيم، والشهداء، والحجاب",
+  "author": "مصطفى لطفي المنفلوطي",
+  "authorDates": "1876–1924م",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1915,
+  "category": "خواطر",
+  "description": "مجموعة قصص قصيرة للمنفلوطي، بعضها من تأليفه وبعضها مما صاغه عن قصص فرنسية، تفيض بالرحمة بالضعفاء والحزن على المظلومين، منها «اليتيم» و«الشهداء» و«الحجاب».",
+  "longDescription": [
+    "مصطفى لطفي المنفلوطي أديب مصري درس في الأزهر وتتلمذ على محمد عبده، وصار أسلوبه العاطفي المصقول مدرسة في النثر العربي الحديث.",
+    "كتب المنفلوطي «العبرات» ليبكي القارئ على الإنسان، فجاءت قصصه مواعظ في صورة حكايات. يضمّ هذا الجزء: اليتيم، والشهداء، والحجاب."
+  ],
+  "cover": {
+    "src": "/books/al-abarat-1/cover.svg",
+    "alt": "غلاف العبرات",
+    "overlayTitle": true
+  },
+  "accentColor": "#535f2a",
+  "tags": [
+    "خواطر",
+    "قصص",
+    "المنفلوطي"
+  ],
+  "moods": [
+    "sorrow",
+    "tenderness",
+    "contemplation"
+  ],
+  "source": {
+    "name": "«العبرات» لـمصطفى لطفي المنفلوطي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1350AH/blob/master/data/1342MustafaLutfiManfaluti/1342MustafaLutfiManfaluti.Cabarat/1342MustafaLutfiManfaluti.Cabarat.Hindawi029373683-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1924م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في المصدر بعد حذف صفحة العنوان والفهرس وأرقام الصفحات. هذا الجزء من أوّل الكتاب، وتتبعه أجزاء. وبعض قصص الكتاب صاغها المنفلوطي عن أصول فرنسية، كما ذكر هو."
+  },
+  "status": "published",
+  "shelf": "reflections",
+  "pageCount": 26,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026"
+  ],
+  "artDirection": {
+    "style": "لوحات واقعية دافئة لمكاتب الكتّاب والمدن العربية في مطلع القرن العشرين.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1924,
+    "authorDeathNote": "توفي بالقاهرة سنة 1924م",
+    "firstPublicationYear": 1915,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1924م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1350AH/blob/master/data/1342MustafaLutfiManfaluti/1342MustafaLutfiManfaluti.Cabarat/1342MustafaLutfiManfaluti.Cabarat.Hindawi029373683-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1924م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٧٣ كلها» (2026-12-15 23:08:28Z) بعد عرض قائمة رفّ الخواطر (٧٣ كتاباً) ومصادرها."
+      }
+    ]
+  }
+}

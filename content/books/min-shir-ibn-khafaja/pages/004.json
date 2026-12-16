@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-ibn-khafaja",
+  "number": 4,
+  "chapter": "بشرى، كما أسفر وجه الصباح (٢)",
+  "form": "verse",
+  "text": "أرعد في تدمير زجرا لها\nفما لعنزين هناك انتطاح\n\nوغض، من أصواتها، صوته\nإن زئير الليث غير النباح\n\nوشد أزر ابن عصام بما\nحبر من ألفاظ بر، فصاح\n\nفي رقعة تحمل من رفعة\nلألاء أوضاح الوجوه الصباح\n\nميمونة لو لمست جلمدا\nصلدا لسال الماءي عنه فساح\n\nفالمجد ممطور جناب المنى\nوالملك خفاق جناح النجاح\n\nيسفر عن بيض وجوه الظبى\nبأسا، ويرنو عن عيون الرماح\n\nأبيض وضاح جبين العلى\nجذلان مبسوط يمين السماح\n\nفقل لمن ساجله ضلة\nما سدفة الليل وضوء الصباح\n\nكيف يكافيه وهل تستوي\nخشونة الجد ولين المزاح؟\n\nتميزت من شيمة شيمة\nإن الأجاج الصرف غير القراح\n\nجالدته من حاسر دارعا\nكفاه حمل الرأي حمل السلاح",
+  "scene": {
+    "title": "أرعد في تدمير زجرا",
+    "description": "جبل شامخ فوق نهر وحقول خضراء.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-ibn-khafaja/images/004.svg",
+    "alt": "أرعد في تدمير زجرا",
+    "status": "placeholder",
+    "prompt": "Andalusian palace gardens, fountains, horseshoe arches, moonlit night, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity",
+    "wonder",
+    "contemplation"
+  ]
+}

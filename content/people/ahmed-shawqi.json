@@ -76,7 +76,8 @@
     {
       "title": "مصرع كليوباترا",
       "year": 1929,
-      "kind": "مسرحية شعرية"
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "masra-kliyubatra-1"}
     },
     {
       "title": "مجنون ليلى",
@@ -103,6 +104,48 @@
         "type": "book",
         "slug": "nahj-al-burda"
       }
+    },
+    {
+      "title": "علي بك الكبير",
+      "year": 1932,
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "ali-bek-al-kabir-1"}
+    },
+    {
+      "title": "أميرة الأندلس",
+      "year": 1932,
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "amirat-al-andalus-1"}
+    },
+    {
+      "title": "قمبيز",
+      "year": 1931,
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "qambiz-1"}
+    },
+    {
+      "title": "الستّ هدى",
+      "year": 1932,
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "al-sitt-huda"}
+    },
+    {
+      "title": "البخيلة",
+      "year": 1932,
+      "kind": "مسرحية شعرية",
+      "ref": {"type": "book", "slug": "al-bakhila"}
+    },
+    {
+      "title": "عذراء الهند",
+      "year": 1897,
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "adhra-al-hind-1"}
+    },
+    {
+      "title": "لادياس",
+      "year": 1899,
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "ladiyas-1"}
     }
   ],
   "journeys": [

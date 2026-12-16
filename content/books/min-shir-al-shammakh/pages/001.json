@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "min-shir-al-shammakh",
+  "number": 1,
+  "chapter": "ألا ناديا أظعان ليلى تعرج (١)",
+  "form": "verse",
+  "text": "ألا ناديا أظعان ليلى تعرج\nفقد هجن شوقا ليته لم يهيج\n\nأقول وأهلي بالجناب وأهلها\nبنجدين لا تبعد نوى أم حشرج\n\nوقد ينتئي من قد يطول اجتماعه\nويخلج أشطان النوى كل مخلج\n\nصبا صبوة من ذي بحار فجاوزت\nإلى آل ليلى بطن غول فمنعج\n\nكنانية إلا أنلها فإنها\nعلى النأي من أهل الدلال المولج\n\nمنعمة لم تلق بؤس معيشة\nولم تغتزل يوما على عود عوسج\n\nهضيم الحشا لا يملأ الكف خصرها\nويملأ منها كل حجل ودملج\n\nتميح بمسواك الأراك بنانها\nرضاب الندى عن أقحوان مفلج\n\nوإن مر من تخشى اتقته بمعصم\nوسب بنضح الزعفران مضرج\n\nوترفع جلبابا بعبل موشم\nيكن جبينا كان غير مشجج\n\nتخامص عن برد الوشاح إذا مشت\nتخامص حافي الخيل في الأمعز الوجي\n\nيقر بعيني أن أنبأ أنها\nوإن لم أنلها أيم لم تزوج",
+  "scene": {
+    "title": "ألا ناديا أظعان ليلى",
+    "description": "حمار وحشي وأتنه عند ماء في سهل واسع.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/min-shir-al-shammakh/images/001.svg",
+    "alt": "ألا ناديا أظعان ليلى",
+    "status": "placeholder",
+    "prompt": "orientalist desert painting, Arabian desert, camels and tents, golden sand and deep blue night, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder",
+    "nostalgia",
+    "pride"
+  ]
+}

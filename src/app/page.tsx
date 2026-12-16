@@ -24,6 +24,7 @@ import { DailyDua } from "@/components/DailyDua";
 import { getMoodEligible } from "@/lib/mood-picks";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
+import { BookFairBanner } from "@/components/BookFairBanner";
 
 /** عدد المواد في كل شريط من أشرطة الرئيسية (طلب أبو سعود: ٨ موحّدة) */
 const HOME_ITEMS = 8;
@@ -45,6 +46,7 @@ export default async function LibraryPage() {
     <>
       <SiteHeader />
       <main className="container">
+        <BookFairBanner />
         <section className="hero home-hero">
           <HeroLogoFx />
           <h1>مَرقوم</h1>

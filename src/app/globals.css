@@ -972,7 +972,11 @@ html.nav-locked { overflow: hidden; overscroll-behavior: none; }
 /* الشعار في الترويسة */
 .brand { align-items: center; gap: 0.55rem; }
 .logo-mark { color: var(--accent); flex: none; transition: transform 0.6s var(--ease); }
-.brand:hover .logo-mark { transform: rotate(45deg); }
+/* ‎:hover للمؤشّر فقط: على iOS يعلق التأشير بعد اللمس، فتحتاج اللمسة الأولى أن «تؤشّر» فقط ولا يرجع الشعار (طلبه 16 ديسمبر) */
+@media (hover: hover) { .brand:hover .logo-mark { transform: rotate(45deg); } }
+.brand[data-fx-on] .logo-mark, html[data-logo-fx] :is(.site-header, .reader-bar) .brand .logo-mark { transform: rotate(45deg); }
+/* بلا مربّع اللمس الرمادي على الشعار وما له تأثير لمس */
+.brand, [data-touch-fx] { -webkit-tap-highlight-color: transparent; }
 .site-header .brand-mark { font-size: 1.75rem; font-weight: 700; }
 .brand-sub { letter-spacing: 0.22em; font-size: 0.72rem; }
 @media (max-width: 420px) { .site-header .brand-sub { display: none; } }
@@ -988,7 +992,7 @@ html.nav-locked { overflow: hidden; overscroll-behavior: none; }
   opacity: 0.13;
 }
 .hero .logo-mark { margin: 0 auto 0.6rem; display: block; }
-.hero .logo-mark:hover { transform: rotate(45deg); }
+@media (hover: hover) { .hero .logo-mark:hover { transform: rotate(45deg); } }
 .hero h1 { font-size: clamp(3.2rem, 9vw, 5.5rem); line-height: 1.15; color: var(--ink); }
 .hero-tag { font-family: var(--font-display); color: var(--accent); font-size: clamp(1.2rem, 2.6vw, 1.6rem); margin-top: 1.1rem; }
 .home-hero .hero-tag { font-size: clamp(1.45rem, 3.2vw, 2.05rem); }

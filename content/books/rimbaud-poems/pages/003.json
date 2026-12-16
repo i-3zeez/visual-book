@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rimbaud-poems",
+  "number": 3,
+  "chapter": "إحساس",
+  "text": "في أمسيات الصيف الزرق، سأمضي في الدروب،\nتخزني السنابل، وأدوس العشب الدقيق:\nحالماً، سأحسّ نداوته عند قدميّ،\nوسأدع الريح تغسل رأسي العاري.\n\nلن أتكلّم، ولن أفكّر في شيء،\nلكنّ حبّاً لا نهاية له سيصعد في روحي،\nوسأمضي بعيداً، بعيداً جدّاً، كالبوهيميّ،\nعبر الطبيعة، سعيداً كما لو كنتُ مع رفيق.",
+  "scene": {
+    "title": "إحساس",
+    "description": "أشعار رامبو: إحساس.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rimbaud-poems/images/003.svg",
+    "alt": "أشعار رامبو: إحساس.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

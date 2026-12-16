@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "vita-nuova",
+  "title": "الحياة الجديدة",
+  "subtitle": "القصائد",
+  "author": "دانتي أليغييري",
+  "authorDates": "1265–1321",
+  "year": 1294,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "فلورنسا، نحو 1294",
+  "description": "سوناتات دانتي الأولى في حبّه البعيد العفيف لبياتريس، من النظرة الأولى حتّى رحيلها. بترجمة عربية خاصة بمَرقوم عن ترجمة دانتي غابرييل روسيتي الإنجليزيّة للأصل الإيطاليّ.",
+  "longDescription": [
+    "أوّل كتب دانتي، نثر وشعر يحكي فيه قصّة حبّه لبياتريس، وفيه بذور «الكوميديا الإلهيّة».",
+    "المختارات ستّ سوناتات."
+  ],
+  "cover": {
+    "src": "/books/vita-nuova/cover.svg",
+    "alt": "غلاف الحياة الجديدة",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2430",
+  "tags": [
+    "شعر",
+    "شعر إيطالي",
+    "دانتي",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "contemplation"
+  ],
+  "source": {
+    "name": "The New Life — Dante, tr. D. G. Rossetti (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-New-Life--La-Vita-Nuova-_41085",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1321، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزيّة الوسيطة ملك عام أيضاً.",
+    "fidelityNote": "ستّ سوناتات. لُطّف ما في وصف الحبّ إلى العفّة. ترجمة روسيتي (ت 1882) ملك عام.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن ترجمة دانتي غابرييل روسيتي الإنجليزيّة (1861) للأصل الإيطاليّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات إيطاليّة: تلال توسكانا، وأشجار السرو، وقرى حجريّة، وبحر هادئ، بلا أشخاص.",
+    "promptPrefix": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1321,
+    "authorDeathNote": "توفي سنة 1321م",
+    "firstPublicationYear": 1294,
+    "firstPublicationNote": "نحو 1294",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The New Life — Dante, tr. D. G. Rossetti (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1321، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزيّة الوسيطة ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/The-New-Life--La-Vita-Nuova-_41085",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "lermontov-poems",
+  "title": "أشعار ليرمونتوف",
+  "subtitle": "مختارات",
+  "author": "ميخائيل ليرمونتوف",
+  "authorDates": "1814–1841",
+  "year": 1840,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "روسيا والقوقاز، 1832–1841",
+  "description": "الشراع الوحيد في ضباب البحر يطلب العاصفة، والطريق الصخريّ تحت النجوم، والغيوم المنفيّة، والصخرة التي تبكي. بترجمة عربية خاصة بمَرقوم عن الأصل الروسيّ.",
+  "longDescription": [
+    "ليرمونتوف وارث بوشكين، نُفي إلى القوقاز ومات في مبارزة في السادسة والعشرين.",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/lermontov-poems/cover.svg",
+    "alt": "غلاف أشعار ليرمونتوف",
+    "overlayTitle": true
+  },
+  "accentColor": "#22303a",
+  "tags": [
+    "شعر",
+    "شعر روسي",
+    "ليرمونتوف",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "solitude",
+    "freedom",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Стихотворения — М. Ю. Лермонтов (ويكي مصدر الروسيّ)",
+    "url": "https://ru.wikisource.org/wiki/Михаил_Юрьевич_Лермонтов",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1841، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الروسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات روسيّة من القرن التاسع عشر: سهوب، وثلوج، وغابات بتولا، وأنهار، بلا أشخاص.",
+    "promptPrefix": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1841,
+    "authorDeathNote": "توفي سنة 1841م",
+    "firstPublicationYear": 1840,
+    "firstPublicationNote": "نحو 1840",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Стихотворения — М. Ю. Лермонтов (ويكي مصدر الروسيّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1841، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://ru.wikisource.org/wiki/Михаил_Юрьевич_Лермонтов",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

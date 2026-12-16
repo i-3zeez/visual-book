@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الربيع (من الكتاب الثاني)",
+    "kind": "field",
+    "mood": "",
+    "description": "الجورجيّات: الربيع (من الكتاب الثاني).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "ما أسعد الفلّاحين (من الكتاب الثاني)",
+    "kind": "field",
+    "mood": "",
+    "description": "الجورجيّات: ما أسعد الفلّاحين (من الكتاب الثاني).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الشيخ الكوريكيّ (من الكتاب الرابع)",
+    "kind": "field",
+    "mood": "",
+    "description": "الجورجيّات: الشيخ الكوريكيّ (من الكتاب الرابع).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مدينة النحل (من الكتاب الرابع)",
+    "kind": "field",
+    "mood": "",
+    "description": "الجورجيّات: مدينة النحل (من الكتاب الرابع).",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

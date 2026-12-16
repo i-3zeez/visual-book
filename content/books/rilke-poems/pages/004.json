@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 4,
+  "chapter": "البجعة",
+  "text": "هذا العناء، أن نمضي ثقيلين، كأنّنا مقيّدون،\nعبر ما لم يُنجز بعد،\nيشبه مشية البجعة التي لم تُخلق للمشي.\n\nوالموت، هذا العجز عن الإمساك بعدُ\nبالأرض التي نقف عليها كلّ يوم،\nيشبه نزولها الخائف\n\nإلى المياه، التي تستقبلها برفق،\nوتنسحب من تحتها، كأنّها سعيدة وماضية،\nموجة بعد موجة؛\nبينما هي، ساكنة بلا نهاية، واثقة،\nأكثر نضجاً، وأكثر ملكيّة،\nوأكثر هدوءاً، تتنازل فتمضي.",
+  "scene": {
+    "title": "البجعة",
+    "description": "أشعار ريلكه: البجعة.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/004.svg",
+    "alt": "أشعار ريلكه: البجعة.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

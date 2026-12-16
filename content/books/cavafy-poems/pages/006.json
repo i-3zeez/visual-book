@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "cavafy-poems",
+  "number": 6,
+  "chapter": "ثيرموبيلاي",
+  "text": "تكريماً لأولئك الذين حدّدوا في حياتهم\nوحرسوا ثيرموبيلاي.\nلا يحيدون أبداً عن الواجب؛\nعادلون ومنصفون في أعمالهم كلّها،\nلكن مع حزن ورحمة؛\nكرماء حين يكونون أغنياء، وحين\nيكونون فقراء، كرماء في القليل أيضاً،\nيعينون قدر ما يستطيعون؛\nيقولون الحقيقة دائماً،\nلكن بلا كراهية للكاذبين.\n\nويستحقّون تكريماً أكبر\nحين يتنبّؤون (وكثيرون يتنبّؤون)\nأنّ إفيالتيس سيظهر في النهاية،\nوأنّ الفرس سيعبرون أخيراً.",
+  "scene": {
+    "title": "ثيرموبيلاي",
+    "description": "أشعار كفافيس: ثيرموبيلاي.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/cavafy-poems/images/006.svg",
+    "alt": "أشعار كفافيس: ثيرموبيلاي.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

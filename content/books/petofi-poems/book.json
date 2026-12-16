@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "petofi-poems",
+  "title": "أشعار بتوفي",
+  "subtitle": "مختارات",
+  "author": "شاندور بتوفي",
+  "authorDates": "1823–1849",
+  "year": 1847,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "المجر، 1844–1848",
+  "description": "شاعر المجر الثائر: الحرّيّة والحبّ، والأمّ التي لم يجد كلاماً حين لقيها، وآخر أيلول، والسهل الواسع. بترجمة عربية خاصة بمَرقوم عن الأصل المجريّ.",
+  "longDescription": [
+    "بتوفي شاعر ثورة 1848 في المجر، قُتل في المعركة في السادسة والعشرين.",
+    "المختارات خمس قصائد."
+  ],
+  "cover": {
+    "src": "/books/petofi-poems/cover.svg",
+    "alt": "غلاف أشعار بتوفي",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e3a24",
+  "tags": [
+    "شعر",
+    "شعر مجري",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "freedom",
+    "love",
+    "nostalgia"
+  ],
+  "source": {
+    "name": "Petőfi Sándor összes költeményei (غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/41504",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1849، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "خمس قصائد مترجمة كاملة إلّا «النشيد الوطنيّ» (أربعة مقاطع من ستّة).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل المجريّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات روسيّة من القرن التاسع عشر: سهوب، وثلوج، وغابات بتولا، وأنهار، بلا أشخاص.",
+    "promptPrefix": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1849,
+    "authorDeathNote": "توفي سنة 1849م",
+    "firstPublicationYear": 1847,
+    "firstPublicationNote": "نحو 1847",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Petőfi Sándor összes költeményei (غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1849، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/41504",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

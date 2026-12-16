@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 2,
+  "chapter": "خريف",
+  "text": "الأوراق تسقط، تسقط كأنّها من بعيد،\nكأنّ حدائق نائية في السماوات تذبل؛\nتسقط بإشارة الرفض.\n\nوفي الليالي تسقط الأرض الثقيلة\nمن بين النجوم كلّها إلى الوحدة.\n\nكلّنا نسقط. هذه اليد تسقط.\nوانظر إلى غيرها: إنّه فيها جميعاً.\n\nومع ذلك فثمّة واحد يحمل هذا السقوط\nفي يديه برفق لا نهاية له.",
+  "scene": {
+    "title": "خريف",
+    "description": "أشعار ريلكه: خريف.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/002.svg",
+    "alt": "أشعار ريلكه: خريف.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

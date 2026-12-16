@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 1,
+  "chapter": "أغنية الخريف",
+  "text": "النشيج الطويل\nلكمنجات\nالخريف\nيجرح قلبي\nبفتور\nرتيب.\n\nمختنقاً كلّه\nوشاحباً، حين\nتدقّ الساعة،\nأتذكّر\nالأيّام القديمة\nفأبكي؛\n\nوأمضي\nمع الريح الشرّيرة\nالتي تحملني\nهنا وهناك،\nكأنّي\nالورقة الميّتة.",
+  "scene": {
+    "title": "أغنية الخريف",
+    "description": "أشعار فيرلين: أغنية الخريف.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/001.svg",
+    "alt": "أشعار فيرلين: أغنية الخريف.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

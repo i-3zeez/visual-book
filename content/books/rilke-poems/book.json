@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "rilke-poems",
+  "title": "أشعار ريلكه",
+  "subtitle": "مختارات",
+  "author": "راينر ماريا ريلكه",
+  "authorDates": "1875–1926",
+  "year": 1907,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "باريس وبراغ، 1902–1907",
+  "description": "يوم الخريف، والأوراق التي تسقط كأنّها من حدائق السماء، والفهد خلف ألف قضيب، والبجعة التي تمشي كأنّها مقيّدة. بترجمة عربية خاصة بمَرقوم عن الأصل الألمانيّ.",
+  "longDescription": [
+    "ريلكه من كبار شعراء الألمانيّة في القرن العشرين، وهذه من «كتاب الصور» و«قصائد جديدة».",
+    "المختارات ثماني قصائد."
+  ],
+  "cover": {
+    "src": "/books/rilke-poems/cover.svg",
+    "alt": "غلاف أشعار ريلكه",
+    "overlayTitle": true
+  },
+  "accentColor": "#2e2a24",
+  "tags": [
+    "شعر",
+    "شعر ألماني",
+    "ريلكه",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "solitude",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Neue Gedichte / Das Buch der Bilder — Rainer Maria Rilke (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Neue-Gedichte_33863",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1926، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ثماني قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الألمانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات رومانسيّة ألمانيّة: نهر الراين، وغابات، وجبال، وقمر، بلا أشخاص.",
+    "promptPrefix": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1926,
+    "authorDeathNote": "توفي سنة 1926م",
+    "firstPublicationYear": 1907,
+    "firstPublicationNote": "نحو 1907",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Neue Gedichte / Das Buch der Bilder — Rainer Maria Rilke (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1926، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/GITenberg/Neue-Gedichte_33863",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

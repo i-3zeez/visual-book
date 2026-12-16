@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 5,
+  "chapter": "ضوء القمر",
+  "text": "روحكِ منظر مختار\nيسحره مقنّعون راقصون من برغامو\nيعزفون على العود ويرقصون ويكادون\nيكونون حزانى تحت أقنعتهم الغريبة.\n\nوهم يغنّون، في المقام الحزين،\nالحبّ المنتصر والحياة المؤاتية،\nلا يبدو عليهم أنّهم يصدّقون سعادتهم،\nوتمتزج أغنيتهم بضوء القمر،\n\nبضوء القمر الهادئ، الحزين والجميل،\nالذي يجعل الطيور تحلم في الأشجار،\nويجعل النوافير تنتحب من النشوة،\nالنوافير الكبيرة النحيلة بين التماثيل.",
+  "scene": {
+    "title": "ضوء القمر",
+    "description": "أشعار فيرلين: ضوء القمر.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/005.svg",
+    "alt": "أشعار فيرلين: ضوء القمر.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "heine-book-of-songs",
+  "number": 3,
+  "chapter": "على أجنحة الغناء",
+  "text": "على أجنحة الغناء،\nيا حبيبة القلب، أحملكِ بعيداً،\nبعيداً إلى سهول نهر الغانج،\nفهناك أعرف أجمل مكان.\n\nهناك حديقة مزهرة بالأحمر\nفي ضوء القمر الساكن،\nوزهرات اللوتس تنتظر\nأختها العزيزة.\n\nالبنفسج يضحك ويتهامس\nوينظر إلى النجوم،\nوالورود تحكي سرّاً\nبعضها لبعض حكايات عطرة.\n\nوتأتي الغزلان الوديعة الذكيّة\nقافزة وتصغي،\nومن بعيد تهدر\nأمواج النهر.\n\nهناك نريد أن نجلس\nتحت النخلة،\nونشرب المحبّة والسكينة،\nونحلم حلماً سعيداً.",
+  "scene": {
+    "title": "على أجنحة الغناء",
+    "description": "كتاب الأغاني: على أجنحة الغناء.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/heine-book-of-songs/images/003.svg",
+    "alt": "كتاب الأغاني: على أجنحة الغناء.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

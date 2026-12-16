@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "night",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الغراب",
+    "kind": "night",
+    "mood": "",
+    "description": "الغراب: الغراب.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أنابيل لي",
+    "kind": "night",
+    "mood": "",
+    "description": "الغراب: أنابيل لي.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حلم داخل حلم",
+    "kind": "night",
+    "mood": "",
+    "description": "الغراب: حلم داخل حلم.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "وحيداً",
+    "kind": "night",
+    "mood": "",
+    "description": "الغراب: وحيداً.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "إلدورادو",
+    "kind": "night",
+    "mood": "",
+    "description": "الغراب: إلدورادو.",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

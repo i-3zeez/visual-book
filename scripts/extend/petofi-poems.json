@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الحرّيّة والحبّ",
+    "kind": "field",
+    "mood": "",
+    "description": "أشعار بتوفي: الحرّيّة والحبّ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "خطّة ذهبت دخاناً",
+    "kind": "field",
+    "mood": "",
+    "description": "أشعار بتوفي: خطّة ذهبت دخاناً.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "في آخر أيلول",
+    "kind": "field",
+    "mood": "",
+    "description": "أشعار بتوفي: في آخر أيلول.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "النشيد الوطنيّ",
+    "kind": "field",
+    "mood": "",
+    "description": "أشعار بتوفي: النشيد الوطنيّ.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "السهل",
+    "kind": "field",
+    "mood": "",
+    "description": "أشعار بتوفي: السهل.",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "moods": [
+     "freedom"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "dickinson-poems",
+  "number": 8,
+  "chapter": "الضجّة في البيت",
+  "text": "الضجّة في البيت\nفي الصباح بعد الموت\nهي أجلّ الأعمال\nالتي تُعمل على الأرض:\n\nكنس القلب،\nوطيّ الحبّ جانباً،\nلن نحتاج إليه مرّة أخرى\nحتّى الأبديّة.",
+  "scene": {
+    "title": "الضجّة في البيت",
+    "description": "أشعار إميلي ديكنسون: الضجّة في البيت.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/dickinson-poems/images/008.svg",
+    "alt": "أشعار إميلي ديكنسون: الضجّة في البيت.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

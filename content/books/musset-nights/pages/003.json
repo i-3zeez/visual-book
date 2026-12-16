@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "musset-nights",
+  "number": 3,
+  "chapter": "حزن",
+  "text": "فقدتُ قوّتي وحياتي،\nوأصحابي وبهجتي؛\nفقدتُ حتّى الكبرياء\nالذي كان يجعلني أؤمن بعبقريّتي.\n\nحين عرفتُ الحقيقة،\nظننتُ أنّها صديقة؛\nوحين فهمتُها وأحسستُها،\nكنتُ قد سئمتُها.\n\nومع ذلك فهي خالدة،\nوالذين عاشوا بعيداً عنها\nلم يعرفوا هنا على الأرض شيئاً.\nوالله يتكلّم، وينبغي أن نجيبه.\nوالخير الوحيد الذي يبقى لي في الدنيا\nأنّي بكيتُ أحياناً.",
+  "scene": {
+    "title": "حزن",
+    "description": "الليالي: حزن.",
+    "characters": [],
+    "setting": "night",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/musset-nights/images/003.svg",
+    "alt": "الليالي: حزن.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ما كتبه جمشيد على الحجر",
+    "kind": "garden",
+    "mood": "",
+    "description": "البستان: ما كتبه جمشيد على الحجر.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الملك دارا وراعي الخيل",
+    "kind": "garden",
+    "mood": "",
+    "description": "البستان: الملك دارا وراعي الخيل.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الثعلب الأشلّ والأسد",
+    "kind": "garden",
+    "mood": "",
+    "description": "البستان: الثعلب الأشلّ والأسد.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "قطرة المطر",
+    "kind": "garden",
+    "mood": "",
+    "description": "البستان: قطرة المطر.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الشيخ في طريق الحجاز",
+    "kind": "garden",
+    "mood": "",
+    "description": "البستان: الشيخ في طريق الحجاز.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

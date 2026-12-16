@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "cavafy-poems",
+  "number": 4,
+  "chapter": "الشموع",
+  "text": "أيّام المستقبل تقف أمامنا\nكصفّ من الشموع الصغيرة المضاءة،\nشموع ذهبيّة، دافئة، حيّة.\n\nوالأيّام الماضية تبقى وراءنا،\nصفّاً كئيباً من الشموع المطفأة؛\nأقربها ما زال يدخّن،\nشموع باردة، ذائبة، منحنية.\n\nلا أريد أن أنظر إليها؛ يحزنني شكلها،\nويحزنني أن أتذكّر ضوءها الأوّل.\nأنظر إلى الأمام، إلى شموعي المضاءة.\n\nلا أريد أن أستدير، لئلّا أرى وأرتجف،\nكيف يطول الصفّ المظلم بسرعة،\nكيف تتكاثر الشموع المطفأة بسرعة.",
+  "scene": {
+    "title": "الشموع",
+    "description": "أشعار كفافيس: الشموع.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/cavafy-poems/images/004.svg",
+    "alt": "أشعار كفافيس: الشموع.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

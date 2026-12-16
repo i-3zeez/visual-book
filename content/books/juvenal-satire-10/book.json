@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "juvenal-satire-10",
+  "title": "غرور الأماني",
+  "subtitle": "الهجائيّة العاشرة",
+  "author": "يوڤيناليس",
+  "authorDates": "نحو 55–130م",
+  "year": 120,
+  "category": "شعر هجاء",
+  "section": "world",
+  "language": "ar",
+  "era": "روما، نحو 120م",
+  "description": "ماذا يطلب الناس من دنياهم؟ المال والسلطان والفصاحة والمجد العسكريّ وطول العمر، ويوڤيناليس يرى في كلّ ذلك هلاك أصحابه، ويختم بأشهر عبارة عنه: عقل سليم في جسم سليم. بترجمة عربية خاصة بمَرقوم عن الأصل اللاتينيّ.",
+  "longDescription": [
+    "يوڤيناليس أشدّ شعراء الهجاء الرومان، وهذه أشهر هجائيّاته، وعنها أخذ صمويل جونسون قصيدته «غرور الأماني البشريّة».",
+    "المختارات: المطلع، وسيجانوس، وهانيبال والإسكندر، والشيخوخة، والخاتمة."
+  ],
+  "cover": {
+    "src": "/books/juvenal-satire-10/cover.svg",
+    "alt": "غلاف غرور الأماني",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a22",
+  "tags": [
+    "شعر",
+    "شعر لاتيني",
+    "هجاء",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "perplexity",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Satires — Juvenal (Perseus Digital Library)",
+    "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 130، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "الأبيات 1–27، 28–53، 56–72، 147–167، 188–202، 346–366. صارت «الآلهة» «من هو أعلم بنا»، وحُذف ذكر القربان.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اللاتينيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف إيطاليا: حقول وكروم وتلال وأطلال رومانيّة تحت ضوء ذهبيّ، بلا أشخاص.",
+    "promptPrefix": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 130,
+    "authorDeathNote": "توفي سنة 130م",
+    "firstPublicationYear": 120,
+    "firstPublicationNote": "نحو 120",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Satires — Juvenal (Perseus Digital Library)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 130، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi1276/phi001/phi1276.phi001.perseus-lat2.xml",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

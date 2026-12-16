@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "housman-shropshire-lad",
+  "number": 2,
+  "chapter": "حين كنتُ في الحادية والعشرين",
+  "text": "حين كنتُ في الحادية والعشرين\nسمعتُ رجلاً حكيماً يقول:\n«أعطِ الكراونات والجنيهات والغينيات،\nلكن لا تعطِ قلبك؛\nأعطِ اللؤلؤ والياقوت،\nلكن أبقِ خيالك حرّاً».\nلكنّي كنتُ في الحادية والعشرين،\nفلم يكن لكلامه عندي نفع.\n\nحين كنتُ في الحادية والعشرين\nسمعته يقول ثانية:\n«القلب الذي في الصدر\nلم يُعطَ قطّ عبثاً؛\nبل دُفع ثمنه بالزفرات الكثيرة،\nوبيع بالأسف الذي لا ينتهي».\nوأنا الآن في الثانية والعشرين،\nوآه، إنّه حقّ، إنّه حقّ.",
+  "scene": {
+    "title": "حين كنتُ في الحادية والعشرين",
+    "description": "فتى شروبشاير: حين كنتُ في الحادية والعشرين.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/housman-shropshire-lad/images/002.svg",
+    "alt": "فتى شروبشاير: حين كنتُ في الحادية والعشرين.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

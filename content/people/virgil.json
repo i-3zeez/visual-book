@@ -54,12 +54,14 @@
     {
       "title": "الرعويات",
       "year": -38,
-      "kind": "شعر"
+      "kind": "شعر",
+      "ref": {"type": "book", "slug": "virgil-eclogues"}
     },
     {
       "title": "الجورجيات",
       "year": -29,
-      "kind": "شعر"
+      "kind": "شعر",
+      "ref": {"type": "book", "slug": "virgil-georgics"}
     },
     {
       "title": "الإنيادة",

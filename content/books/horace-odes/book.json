@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "horace-odes",
+  "title": "أناشيد هوراس",
+  "subtitle": "مختارات",
+  "author": "هوراس",
+  "authorDates": "65–8 ق.م",
+  "year": -23,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "روما، 23 ق.م",
+  "description": "أناشيد الشاعر الرومانيّ في اغتنام اليوم، والوسط الذهبيّ، وثبات النفس، ونبع بانْدوسيا، والنُّصُب الذي لا يبلى. بترجمة عربية خاصة بمَرقوم عن الأصل اللاتينيّ.",
+  "longDescription": [
+    "هوراس شاعر الحكمة الهادئة في روما أغسطس، وعنه أُخذت عبارة «اغتنم اليوم».",
+    "المختارات ثماني قصائد من الكتب الثلاثة الأولى."
+  ],
+  "cover": {
+    "src": "/books/horace-odes/cover.svg",
+    "alt": "غلاف أناشيد هوراس",
+    "overlayTitle": true
+  },
+  "accentColor": "#3c2a2a",
+  "tags": [
+    "شعر",
+    "شعر لاتيني",
+    "هوراس",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "serenity",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Odes — Horace (Perseus Digital Library)",
+    "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0893/phi001/phi0893.phi001.perseus-lat2.xml",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 8 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "القصائد 1.9 (حُذفت الأبيات 21–24 ولُطّف ذكر الهوى)، و1.11، و1.22، و2.3، و2.10، و2.14 (لُطّف ذكر بلوتو)، و3.13 (حُذفت الأبيات 3–8 في ذبح الجدي)، و3.30 (حُذف سطر الكاهن الأكبر).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اللاتينيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 8,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف إيطاليا: حقول وكروم وتلال وأطلال رومانيّة تحت ضوء ذهبيّ، بلا أشخاص.",
+    "promptPrefix": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -8,
+    "authorDeathNote": "توفي نحو 8 ق.م",
+    "firstPublicationYear": -23,
+    "firstPublicationNote": "نحو 23 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Odes — Horace (Perseus Digital Library)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 8 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0893/phi001/phi0893.phi001.perseus-lat2.xml",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

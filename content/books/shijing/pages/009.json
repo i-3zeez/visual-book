@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shijing",
+  "number": 9,
+  "chapter": "زوجي في الخدمة",
+  "text": "زوجي في الخدمة البعيدة،\nولا أعرف متى ينتهي أجلها.\nمتى يعود؟\nالدجاج يأوي إلى أعشاشه في الجدار،\nوالنهار يميل إلى المساء،\nوالغنم والبقر تنزل من المرعى.\nزوجي في الخدمة البعيدة،\nفكيف لا أفكّر فيه!\n\nزوجي في الخدمة البعيدة،\nلا تُعدّ بالأيّام ولا بالأشهر.\nمتى نلتقي؟\nالدجاج يأوي إلى عيدانه،\nوالنهار يميل إلى المساء،\nوالغنم والبقر تنزل وتجتمع.\nزوجي في الخدمة البعيدة،\nلعلّه لا يجوع ولا يعطش!",
+  "scene": {
+    "title": "زوجي في الخدمة",
+    "description": "كتاب الأغاني الصينيّ: زوجي في الخدمة.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shijing/images/009.svg",
+    "alt": "كتاب الأغاني الصينيّ: زوجي في الخدمة.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

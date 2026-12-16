@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "khayyam-rubaiyat",
+  "number": 2,
+  "chapter": "في التراب والجرار",
+  "text": "ما دام أحد لا يضمن الغد،\nفطيّب الآن هذا القلب المليء بالهوى.\nاشرب في ضوء القمر يا قمري، فإنّ القمر\nسيطلع كثيراً، ولن يجدنا.\n\nهذه الأيّام القليلة من نوبة العمر قد مضت\nكالماء في الجدول، وكالريح في الصحراء.\nولم يخطر لي قطّ همّ يومين:\nيومٍ لم يأتِ، ويومٍ قد مضى.\n\nوا أسفاه، لقد طُويت صحيفة الشباب،\nوصار ربيع الحياة الطريّ شتاءً.\nذلك الطائر الطروب الذي كان اسمه الشباب،\nوا أسفاه، لا أدري متى جاء ومتى مضى.\n\nكلّ عشبة نبتت على ضفّة جدول\nكأنّها نبتت من شفة ملاك.\nفلا تضع قدمك على عشبة باستخفاف،\nفتلك العشبة نبتت من تراب وجه كالشقيق.",
+  "scene": {
+    "title": "في التراب والجرار",
+    "description": "الرباعيّات: في التراب والجرار.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/khayyam-rubaiyat/images/002.svg",
+    "alt": "الرباعيّات: في التراب والجرار.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

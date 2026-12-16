@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "la-fontaine-fables",
+  "number": 5,
+  "chapter": "الضفدعة التي أرادت أن تكون كالثور",
+  "text": "رأت ضفدعة ثوراً\nفبدا لها حسن القامة.\nوهي التي لم تكن في حجمها كلّه بقدر بيضة،\nحسدته، فتمدّدت، وانتفخت، وأجهدت نفسها\nلتساوي الحيوان في حجمه،\nقائلة: «انظري جيّداً يا أختي،\nأهذا يكفي؟ قولي لي: ألم أبلغه بعد؟»\n«لا». «والآن إذن؟» «أبداً». «ها قد بلغته».\n«ما زلتِ بعيدة عنه». فانتفخت الحيوانة الضعيفة\nحتّى انفجرت.\nوالعالم مليء بأناس ليسوا أحكم منها:\nكلّ برجوازيّ يريد أن يبني كالسادة الكبار،\nوكلّ أمير صغير له سفراء،\nوكلّ مركيز يريد أن يكون له وصفاء.",
+  "scene": {
+    "title": "الضفدعة التي أرادت أن تكون كالثور",
+    "description": "حكايات لافونتين: الضفدعة التي أرادت أن تكون كالثور.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/la-fontaine-fables/images/005.svg",
+    "alt": "حكايات لافونتين: الضفدعة التي أرادت أن تكون كالثور.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

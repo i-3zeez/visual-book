@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "camoes-sonnets",
+  "number": 5,
+  "chapter": "أخطائي",
+  "text": "أخطائي، وسوء حظّي، وحبّي المتّقد\nاجتمعت على هلاكي،\nوكان الخطأ والحظّ يكفيان،\nفإنّ الحبّ كان فيّ زيادة.\n\nلقد مضى كلّ شيء، لكنّي أحمل\nألم الماضي حاضراً فيّ،\nفقد علّمتني الأحزان\nألّا أريد أبداً أن أكون سعيداً.\n\nتبعتُ طريق أعوامي كلّها خطأً،\nوأعطيتُ الحظّ أسباباً ليعاقبني،\nوخدعتُ آمالي وأنا أعلم.\nولو أنّي وجدتُ في الحبّ لحظة رضى،\nلأحببتُ أن أسلّط على حظّي القاسي\nروحاً منتقمة تجازيه.",
+  "scene": {
+    "title": "أخطائي",
+    "description": "سوناتات كامويش: أخطائي.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/camoes-sonnets/images/005.svg",
+    "alt": "سوناتات كامويش: أخطائي.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

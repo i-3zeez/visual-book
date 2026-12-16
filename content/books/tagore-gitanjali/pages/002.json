@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "tagore-gitanjali",
+  "number": 2,
+  "chapter": "النور، يا نوري (٥٧)",
+  "text": "النور، يا نوري، النور الذي يملأ العالم، النور الذي يلثم العيون، النور الذي يُحلّي القلب!\n\nآه، إنّ النور يرقص يا حبيبي في قلب حياتي؛ النور يضرب يا حبيبي أوتار محبّتي؛ السماء تنفتح، والريح تجري طليقة، والضحك يمرّ على الأرض.\n\nالفراشات تنشر أشرعتها على بحر النور، والزنابق والياسمين تعلو على ذُرى أمواج النور.\n\nالنور يتكسّر ذهباً على كلّ غيمة يا حبيبي، وينثر الجواهر بلا حساب.\n\nالمرح ينتشر من ورقة إلى ورقة يا حبيبي، والبهجة بلا حدّ. لقد أغرق نهر السماء ضفّتيه، وفيضان الفرح منتشر في كلّ مكان.",
+  "scene": {
+    "title": "النور، يا نوري (٥٧)",
+    "description": "جيتانجالي: النور، يا نوري (٥٧).",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/tagore-gitanjali/images/002.svg",
+    "alt": "جيتانجالي: النور، يا نوري (٥٧).",
+    "status": "placeholder",
+    "prompt": "indian painting, rivers, flowering trees, distant temples at sunset, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

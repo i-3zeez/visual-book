@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "روحي اللطيفة",
+    "kind": "sea",
+    "mood": "",
+    "description": "سوناتات كامويش: روحي اللطيفة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "تتغيّر الأزمنة",
+    "kind": "sea",
+    "mood": "",
+    "description": "سوناتات كامويش: تتغيّر الأزمنة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الحبّ نار",
+    "kind": "sea",
+    "mood": "",
+    "description": "سوناتات كامويش: الحبّ نار.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "سبع سنين رعى يعقوب",
+    "kind": "sea",
+    "mood": "",
+    "description": "سوناتات كامويش: سبع سنين رعى يعقوب.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "أخطائي",
+    "kind": "sea",
+    "mood": "",
+    "description": "سوناتات كامويش: أخطائي.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

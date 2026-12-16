@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "ماتسوو باشو",
+    "kind": "garden",
+    "mood": "",
+    "description": "الهايكو اليابانيّ: ماتسوو باشو.",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "يوسا بوسون",
+    "kind": "garden",
+    "mood": "",
+    "description": "الهايكو اليابانيّ: يوسا بوسون.",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كوباياشي إيسا",
+    "kind": "garden",
+    "mood": "",
+    "description": "الهايكو اليابانيّ: كوباياشي إيسا.",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "moods": [
+     "serenity"
+    ]
+   }
+  ]
+ }
+}

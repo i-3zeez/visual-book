@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "japanese-haiku",
+  "number": 1,
+  "chapter": "ماتسوو باشو",
+  "text": "البِركة القديمة،\nتقفز فيها ضفدعة:\nصوت الماء.\n\nعلى غصن ذاوٍ\nحطّ غراب:\nمساء الخريف.\n\nالسكون!\nيتغلغل في الصخر\nصوت الزيز.\n\nأعشاب الصيف:\nكلّ ما بقي\nمن أحلام المحاربين.\n\nالبحر الهائج،\nممتدّاً إلى جزيرة سادو:\nنهر المجرّة.\n\nمريض في السفر،\nوأحلامي تطوف\nعلى الحقول الذاوية.\n\nأوّل مطر الشتاء:\nحتّى القرد يبدو أنّه يتمنّى\nمعطفاً صغيراً من القشّ.\n\nعلى هذا الطريق\nلا يسير أحد:\nمساء الخريف.\n\nأيّام الربيع الطويلة،\nولا تكفي القُبّرة\nلتشبع من الغناء.\n\nريح الجبل\nتُسقط الأوراق:\nصوت الشلّال.",
+  "scene": {
+    "title": "ماتسوو باشو",
+    "description": "الهايكو اليابانيّ: ماتسوو باشو.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/japanese-haiku/images/001.svg",
+    "alt": "الهايكو اليابانيّ: ماتسوو باشو.",
+    "status": "placeholder",
+    "prompt": "japanese woodblock print landscape, ponds, cherry blossoms, mount fuji, autumn moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

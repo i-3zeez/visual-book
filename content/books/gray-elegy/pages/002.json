@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "gray-elegy",
+  "number": 2,
+  "chapter": "النقش على القبر",
+  "text": "هنا يُسند رأسه إلى حضن الأرض\nفتى لا يعرفه الحظّ ولا الشهرة،\nلم تعبس المعرفة في وجه مولده المتواضع،\nووسمته الكآبة بختمها.\n\nكان كريماً عظيماً، وكان صادق النفس،\nوجزته السماء بقدر ما أعطى:\nأعطى البؤس كلّ ما كان يملك، دمعة،\nونال من السماء كلّ ما تمنّى، صديقاً.\n\nلا تسعَ بعد اليوم إلى كشف فضائله،\nولا إلى إخراج عيوبه من مسكنها المخيف،\nفهي هناك تستريح على السواء في رجاء مرتجف،\nفي حضن ربّه.",
+  "scene": {
+    "title": "النقش على القبر",
+    "description": "مرثية في مقبرة ريفيّة: النقش على القبر.",
+    "characters": [],
+    "setting": "cemetery",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/gray-elegy/images/002.svg",
+    "alt": "مرثية في مقبرة ريفيّة: النقش على القبر.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

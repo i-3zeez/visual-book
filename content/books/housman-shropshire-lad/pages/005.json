@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "housman-shropshire-lad",
+  "number": 5,
+  "chapter": "قلبي مثقل بالحسرة",
+  "text": "قلبي مثقل بالحسرة\nعلى أصدقاء من ذهب كانوا لي،\nعلى كثير من العذارى ذوات الشفاه الورديّة،\nوكثير من الفتيان خفاف الأقدام.\n\nعند جداول أوسع من أن يُقفز فوقها\nيرقد الفتيان خفاف الأقدام؛\nوالعذارى ذوات الشفاه الورديّة نائمات\nفي الحقول حيث تذبل الورود.",
+  "scene": {
+    "title": "قلبي مثقل بالحسرة",
+    "description": "فتى شروبشاير: قلبي مثقل بالحسرة.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/housman-shropshire-lad/images/005.svg",
+    "alt": "فتى شروبشاير: قلبي مثقل بالحسرة.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

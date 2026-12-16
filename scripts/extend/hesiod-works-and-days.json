@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خصومتان لا خصومة واحدة",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: خصومتان لا خصومة واحدة.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأجيال الخمسة",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: الأجيال الخمسة.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "طريق الفضيلة",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: طريق الفضيلة.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الجار",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: الجار.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الشتاء",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: الشتاء.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "ظلّ الصيف",
+    "kind": "field",
+    "mood": "",
+    "description": "الأعمال والأيّام: ظلّ الصيف.",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "moods": [
+     "wisdom"
+    ]
+   }
+  ]
+ }
+}

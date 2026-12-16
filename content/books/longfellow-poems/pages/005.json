@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "longfellow-poems",
+  "number": 5,
+  "chapter": "انتهى النهار",
+  "text": "انتهى النهار، والظلام\nيسقط من أجنحة الليل،\nكما تسقط ريشة منجرفة إلى الأسفل\nمن نسر في طيرانه.\n\nأرى أضواء القرية\nتلمع من خلال المطر والضباب،\nويغمرني شعور بالحزن\nلا تستطيع نفسي أن تقاومه:\n\nشعور بالحزن والشوق،\nلا يشبه الألم،\nولا يشبه الحزن إلّا\nكما يشبه الضبابُ المطرَ.\n\nتعال، اقرأ لي قصيدة،\nقصيدة بسيطة صادقة،\nتهدّئ هذا الشعور القلق،\nوتطرد أفكار النهار.\n\nوسيمتلئ الليل بالموسيقى،\nوالهموم التي تثقل النهار\nستطوي خيامها كالعرب،\nوتنسلّ بصمت بعيداً.",
+  "scene": {
+    "title": "انتهى النهار",
+    "description": "مزمور الحياة: انتهى النهار.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/longfellow-poems/images/005.svg",
+    "alt": "مزمور الحياة: انتهى النهار.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "horace-odes",
+  "number": 7,
+  "chapter": "نبع بانْدوسيا (3: 13)",
+  "text": "يا نبع بانْدوسيا، يا أصفى من الزجاج،\nيا جديراً بالزهر والشراب العذب،\n\nإنّ ساعة الشِّعرى الملتهبة القاسية\nلا تعرف أن تمسّك، وأنت تمنح البرد الحبيب\nللثيران المتعبة من المحراث\nوللقطيع الهائم.\n\nوستصير أنت أيضاً من الينابيع الشهيرة\nحين أغنّي شجرة السنديان القائمة\nعلى الصخور الجوفاء، التي تقفز منها\nمياهك الثرثارة.",
+  "scene": {
+    "title": "نبع بانْدوسيا (3: 13)",
+    "description": "أناشيد هوراس: نبع بانْدوسيا (3: 13).",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/horace-odes/images/007.svg",
+    "alt": "أناشيد هوراس: نبع بانْدوسيا (3: 13).",
+    "status": "placeholder",
+    "prompt": "classical painting of italian countryside, fields, vineyards, hills, roman ruins in golden light, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

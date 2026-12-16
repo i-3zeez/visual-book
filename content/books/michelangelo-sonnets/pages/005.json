@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "michelangelo-sonnets",
+  "number": 5,
+  "chapter": "بلغ مجرى حياتي",
+  "text": "بلغ مجرى حياتي الآن،\nفي سفينة واهية وسط بحر عاصف،\nإلى المرفأ المشترك الذي يعبره الجميع\nليقدّموا الحساب عن كلّ عمل، أشريراً كان أم صالحاً.\n\nفعرفتُ الآن كم كان محمّلاً بالخطأ\nذلك الخيال المحبّ\nالذي جعل الفنّ لي صنماً وملكاً،\nوعرفتُ ما يرغب فيه كلّ إنسان على غير صالحه.\n\nفما أفكار الحبّ، التي كانت يوماً عابثة سعيدة،\nإن كنتُ أقترب الآن من ميتتين؟\nأمّا الأولى فأنا على يقين منها، والأخرى تتوعّدني.\nفلا الرسم ولا النحت يُسكّن بعد اليوم\nالنفسَ التي اتّجهت إلى الحبّ الإلهيّ\nالذي يفتح ذراعيه ليستقبلنا.",
+  "scene": {
+    "title": "بلغ مجرى حياتي",
+    "description": "سوناتات مايكل أنجلو: بلغ مجرى حياتي.",
+    "characters": [],
+    "setting": "study",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/michelangelo-sonnets/images/005.svg",
+    "alt": "سوناتات مايكل أنجلو: بلغ مجرى حياتي.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

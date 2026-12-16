@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 8,
+  "chapter": "الحبّ والنحلة",
+  "text": "الحبّ الصغير، بين الورود،\nلم يرَ نحلة نائمة\nفلسعته في إصبعه.\nفصرخ وولّى راكضاً طائراً\nإلى أمّه الجميلة،\nوقال: «هلكت يا أمّاه، هلكت،\nوأنا أموت:\nلسعتني حيّة صغيرة بجناحين\nيسمّيها الفلّاحون النحلة».\nفقالت: «إن كانت لسعة النحلة\nتؤلمك هكذا،\nفكم يتألّم، في ظنّك،\nكلّ من تصيبه أنت؟»",
+  "scene": {
+    "title": "الحبّ والنحلة",
+    "description": "الأناكريونتيّات: الحبّ والنحلة.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/008.svg",
+    "alt": "الأناكريونتيّات: الحبّ والنحلة.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

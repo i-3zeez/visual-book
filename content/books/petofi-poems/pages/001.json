@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petofi-poems",
+  "number": 1,
+  "chapter": "الحرّيّة والحبّ",
+  "text": "الحرّيّة والحبّ،\nهذان الاثنان أحتاجهما.\nمن أجل حبّي أضحّي\nبحياتي،\nومن أجل الحرّيّة أضحّي\nبحبّي.",
+  "scene": {
+    "title": "الحرّيّة والحبّ",
+    "description": "أشعار بتوفي: الحرّيّة والحبّ.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/petofi-poems/images/001.svg",
+    "alt": "أشعار بتوفي: الحرّيّة والحبّ.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "freedom"
+  ]
+}

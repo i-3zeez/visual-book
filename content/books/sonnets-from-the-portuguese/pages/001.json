@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "sonnets-from-the-portuguese",
+  "number": 1,
+  "chapter": "السوناتة الأولى",
+  "text": "ظننتُ مرّة كيف أنشد ثيوقريطس\nالسنين العذبة، العزيزة، المتمنّاة،\nالتي تحمل كلّ واحدة منها في يديها الرحيمتين\nهديّة للبشر، كبيرهم وصغيرهم:\n\nوفيما كنتُ أتأمّل ذلك بلغة الشاعر القديم،\nرأيتُ، من خلال دموعي،\nالسنين العذبة الحزينة، سنيّ الكئيبة،\nسنيّ عمري، تمرّ متعاقبة،\nتُلقي كلّ منها ظلّاً عليّ. وفي الحال\nأحسستُ أنّي باكية، وأنّ هيئة غامضة تتحرّك\nخلفي، وتشدّني إلى الوراء من شعري،\nوصوت يقول، وأنا أصارع: «خمّني الآن من يمسك بكِ؟»\n«الموت»، قلتُ. لكن، هناك، جاءني الجواب الفضّيّ:\n«لا الموت، بل الحبّ».",
+  "scene": {
+    "title": "السوناتة الأولى",
+    "description": "سوناتات من البرتغاليّة: السوناتة الأولى.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/sonnets-from-the-portuguese/images/001.svg",
+    "alt": "سوناتات من البرتغاليّة: السوناتة الأولى.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

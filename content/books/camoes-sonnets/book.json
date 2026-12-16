@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "camoes-sonnets",
+  "title": "سوناتات كامويش",
+  "subtitle": "مختارات",
+  "author": "لويس دي كامويش",
+  "authorDates": "نحو 1524–1580",
+  "year": 1595,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "البرتغال، القرن السادس عشر",
+  "description": "سوناتات شاعر البرتغال الأكبر: الروح اللطيفة التي رحلت مبكّرة، والأزمنة التي تتغيّر، والحبّ النار الذي لا يُرى. بترجمة عربية خاصة بمَرقوم عن الأصل البرتغاليّ.",
+  "longDescription": [
+    "كامويش صاحب «اللوسياد»، وسوناتاته الغنائيّة من أجمل الشعر البرتغاليّ.",
+    "المختارات خمس سوناتات."
+  ],
+  "cover": {
+    "src": "/books/camoes-sonnets/cover.svg",
+    "alt": "غلاف سوناتات كامويش",
+    "overlayTitle": true
+  },
+  "accentColor": "#26343a",
+  "tags": [
+    "شعر",
+    "شعر برتغالي",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "love",
+    "sorrow",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Rimas — Luís de Camões (ويكي مصدر البرتغاليّ)",
+    "url": "https://pt.wikisource.org/wiki/Autor:Luís_Vaz_de_Camões",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1580، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "خمس سوناتات مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل البرتغاليّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات إسبانيّة وبرتغاليّة: سهول قشتالة، وأنهار، وأسوار حجريّة، وسواحل الأطلسيّ، بلا أشخاص.",
+    "promptPrefix": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1580,
+    "authorDeathNote": "توفي سنة 1580م",
+    "firstPublicationYear": 1595,
+    "firstPublicationNote": "نُشرت «القوافي» بعد موته، 1595",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Rimas — Luís de Camões (ويكي مصدر البرتغاليّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1580، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://pt.wikisource.org/wiki/Autor:Luís_Vaz_de_Camões",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

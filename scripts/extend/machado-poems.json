@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "صورة",
+    "kind": "field",
+    "mood": "",
+    "description": "حقول قشتالة: صورة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "إلى دردارة يابسة",
+    "kind": "field",
+    "mood": "",
+    "description": "حقول قشتالة: إلى دردارة يابسة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "أيّها السائر",
+    "kind": "field",
+    "mood": "",
+    "description": "حقول قشتالة: أيّها السائر.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "مشيتُ طرقاً كثيرة",
+    "kind": "field",
+    "mood": "",
+    "description": "حقول قشتالة: مشيتُ طرقاً كثيرة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ذكرى طفولة",
+    "kind": "field",
+    "mood": "",
+    "description": "حقول قشتالة: ذكرى طفولة.",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

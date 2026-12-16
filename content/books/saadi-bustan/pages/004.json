@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "saadi-bustan",
+  "number": 4,
+  "chapter": "قطرة المطر",
+  "text": "قطرت قطرة مطر من غيمة،\nفلمّا رأت سعة البحر خجلت:\n\n«حيث يكون البحر، فمن أنا؟\nإن كان هو موجوداً، فأنا حقّاً لا شيء».\n\nفلمّا رأت نفسها بعين التصاغر\nاحتضنتها صدفة وربّتها بروحها.\n\nفبلغ بها الفلك مبلغاً\nصارت فيه لؤلؤة ملكيّة مشهورة.\n\nنالت العلوّ لأنّها تواضعت،\nوطرقت باب العدم حتّى وُجدت.",
+  "scene": {
+    "title": "قطرة المطر",
+    "description": "البستان: قطرة المطر.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/saadi-bustan/images/004.svg",
+    "alt": "البستان: قطرة المطر.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

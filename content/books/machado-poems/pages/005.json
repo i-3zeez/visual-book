@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "machado-poems",
+  "number": 5,
+  "chapter": "ذكرى طفولة",
+  "text": "مساء بارد كئيب\nمن مساءات الشتاء.\nالتلاميذ يدرسون.\nرتابة المطر خلف الزجاج.\n\nإنّه الصفّ. وفي لوحة\nيظهر قابيل\nهارباً، وهابيل ميّتاً،\nقرب بقعة قرمزيّة.\n\nوبصوت رنّان أجوف\nيرعد المعلّم، شيخ\nنحيل سيّئ الثياب، يابس،\nيحمل كتاباً في يده.\n\nوجوقة كاملة من الأطفال\nتغنّي الدرس:\nألف مرّة مئة، مئة ألف؛\nألف مرّة ألف، مليون.\n\nمساء بارد كئيب\nمن مساءات الشتاء.\nالتلاميذ يدرسون.\nرتابة المطر خلف الزجاج.",
+  "scene": {
+    "title": "ذكرى طفولة",
+    "description": "حقول قشتالة: ذكرى طفولة.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/machado-poems/images/005.svg",
+    "alt": "حقول قشتالة: ذكرى طفولة.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

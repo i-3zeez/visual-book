@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "garden",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "يوسف الضائع سيعود",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: يوسف الضائع سيعود.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "اغرس شجرة الصداقة",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: اغرس شجرة الصداقة.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "كنّا نرجو من الأصحاب وفاءً",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: كنّا نرجو من الأصحاب وفاءً.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ذِكرى أيّام الوصال",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: ذِكرى أيّام الوصال.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "سيعود العالم شابّاً",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: سيعود العالم شابّاً.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "تعالَ ننثر الورد",
+    "kind": "garden",
+    "mood": "",
+    "description": "الديوان: تعالَ ننثر الورد.",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "moods": [
+     "hope"
+    ]
+   }
+  ]
+ }
+}

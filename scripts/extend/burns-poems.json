@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "mountain",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "حبيبتي كالوردة الحمراء",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: حبيبتي كالوردة الحمراء.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الأيّام الخوالي",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: الأيّام الخوالي.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "قلبي في المرتفعات",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: قلبي في المرتفعات.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "إلى فأرة (حين قلب عشّها بالمحراث في تشرين الثاني)",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: إلى فأرة (حين قلب عشّها بالمحراث في تشرين الثاني).",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "جون أندرسون يا حبيبي",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: جون أندرسون يا حبيبي.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "الإنسان إنسان رغم ذلك كلّه",
+    "kind": "mountain",
+    "mood": "",
+    "description": "أشعار روبرت بيرنز: الإنسان إنسان رغم ذلك كلّه.",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

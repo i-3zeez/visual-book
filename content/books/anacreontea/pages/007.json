@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "anacreontea",
+  "number": 7,
+  "chapter": "الشيخوخة",
+  "text": "تقول لي النساء:\n«يا أناكريون، أنت شيخ،\nخذ المرآة وانظر:\nلم يبقَ شعر على رأسك،\nوجبينك قد صار عارياً».\nأمّا أنا فلا أدري\nأبقي الشعر أم ذهب،\nلكنّي أدري هذا:\nأنّ الشيخ أولى من غيره\nأن يفرح بما بقي من العمر،\nلأنّ الموت قد قرُب.",
+  "scene": {
+    "title": "الشيخوخة",
+    "description": "الأناكريونتيّات: الشيخوخة.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/anacreontea/images/007.svg",
+    "alt": "الأناكريونتيّات: الشيخوخة.",
+    "status": "placeholder",
+    "prompt": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "joy"
+  ]
+}

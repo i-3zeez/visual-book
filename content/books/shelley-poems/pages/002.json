@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shelley-poems",
+  "number": 2,
+  "chapter": "إلى قُبّرة (مختارات)",
+  "text": "سلاماً لك أيّتها الروح المرحة!\nفما كنتِ طائراً قطّ،\nأنتِ يا من من السماء، أو قريباً منها،\nتسكبين قلبكِ الممتلئ\nفي ألحان غزيرة من فنّ غير متكلّف.\n\nأعلى فأعلى، من الأرض\nتنطلقين،\nكغيمة من نار،\nتجنّحين في العمق الأزرق،\nوتغنّين وأنتِ تحلّقين، وتحلّقين وأنتِ تغنّين أبداً.\n\nنحن ننظر إلى الأمام والخلف،\nونتحسّر على ما ليس كائناً:\nوضحكنا الأصدق\nمشحون ببعض الألم؛\nوأعذب أغانينا هي التي تحكي أحزن الأفكار.\n\nعلّميني نصف الفرح\nالذي لا بدّ أن يعرفه دماغكِ،\nفينساب من شفتيّ\nجنون متناغم كهذا،\nفيصغي العالم حينئذ، كما أصغي أنا الآن.",
+  "scene": {
+    "title": "إلى قُبّرة (مختارات)",
+    "description": "أشعار شيلي: إلى قُبّرة (مختارات).",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shelley-poems/images/002.svg",
+    "alt": "أشعار شيلي: إلى قُبّرة (مختارات).",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

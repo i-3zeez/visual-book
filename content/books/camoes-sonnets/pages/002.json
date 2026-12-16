@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "camoes-sonnets",
+  "number": 2,
+  "chapter": "تتغيّر الأزمنة",
+  "text": "تتغيّر الأزمنة، وتتغيّر الإرادات،\nويتغيّر الكيان، وتتغيّر الثقة،\nوالعالم كلّه مؤلَّف من التغيّر،\nيأخذ أبداً صفات جديدة.\n\nنرى دائماً أموراً مستجدّة،\nمختلفة في كلّ شيء عن الرجاء.\nومن الشرّ تبقى الآلام في الذاكرة،\nومن الخير، إن كان خير، يبقى الحنين.\n\nوالزمن يكسو الأرض بالأخضر\nوقد كانت مكسوّة بالثلج البارد،\nويحوّل فيّ الغناء العذب إلى بكاء.\nوفوق هذا التغيّر كلّ يوم\nتغيّر آخر يبعث على عجب أكبر:\nأنّه لم يعد يتغيّر كما كان يتغيّر.",
+  "scene": {
+    "title": "تتغيّر الأزمنة",
+    "description": "سوناتات كامويش: تتغيّر الأزمنة.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/camoes-sonnets/images/002.svg",
+    "alt": "سوناتات كامويش: تتغيّر الأزمنة.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

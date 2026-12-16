@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rimbaud-poems",
+  "number": 2,
+  "chapter": "تشرّدي",
+  "text": "كنتُ أمضي، وقبضتاي في جيوبي المثقوبة؛\nومعطفي أيضاً صار مثاليّاً؛\nكنتُ أمضي تحت السماء، يا ربّة الشعر! وكنتُ تابعك الأمين؛\nآه! كم من أحلام عظيمة حلمتُ!\n\nسروالي الوحيد كان فيه ثقب كبير.\nوكنتُ، كطفل حالم صغير، أنثر في طريقي\nالقوافي. وكان نُزُلي عند الدبّ الأكبر.\nونجومي في السماء كان لها حفيف عذب،\n\nوكنتُ أصغي إليها، جالساً على حافّات الطرق،\nفي أمسيات أيلول الطيّبة، حيث كنتُ أحسّ قطرات\nالندى على جبيني، كشراب منعش؛\n\nوحيث، وأنا أنظم القوافي وسط الظلال العجيبة،\nكنتُ أشدّ، كأنّها قيثارات، الأربطةَ المطّاطيّة\nلحذائي المجروح، وقدمي قرب قلبي!",
+  "scene": {
+    "title": "تشرّدي",
+    "description": "أشعار رامبو: تشرّدي.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rimbaud-poems/images/002.svg",
+    "alt": "أشعار رامبو: تشرّدي.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

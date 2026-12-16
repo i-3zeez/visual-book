@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "dickinson-poems",
+  "number": 6,
+  "chapter": "لا سفينة ككتاب",
+  "text": "لا سفينة ككتاب\nتحملنا إلى أراضٍ بعيدة،\nولا جياد كصفحة\nمن شعر مرح.\n\nهذه الرحلة يستطيع أن يقطعها أفقر الناس\nبلا ضيق من رسوم؛\nما أقلّ كلفة العربة\nالتي تحمل الروح الإنسانيّة!",
+  "scene": {
+    "title": "لا سفينة ككتاب",
+    "description": "أشعار إميلي ديكنسون: لا سفينة ككتاب.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/dickinson-poems/images/006.svg",
+    "alt": "أشعار إميلي ديكنسون: لا سفينة ككتاب.",
+    "status": "placeholder",
+    "prompt": "19th century american landscape painting, forests, rivers, small villages, coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

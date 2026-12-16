@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "goethe-west-eastern-divan",
+  "number": 6,
+  "chapter": "الحكمة",
+  "text": "لماذا تشكو من الأعداء؟\nأيصيرون أصدقاء لك يوماً\nأولئك الذين يرون في كيانك\nلوماً صامتاً أبديّاً لهم؟\n\nلا تسأل من أيّ باب\nدخلتَ إلى مدينة الله،\nبل ابقَ في المكان الهادئ\nالذي اتّخذته مرّة.\n\nافعل الخير بلا تردّد،\nوألقِ بإحسانك في الماء؛\nفإن لم يعرفه أحد،\nفالله يعرفه.",
+  "scene": {
+    "title": "الحكمة",
+    "description": "الديوان الشرقيّ للمؤلّف الغربيّ: الحكمة.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/goethe-west-eastern-divan/images/006.svg",
+    "alt": "الديوان الشرقيّ للمؤلّف الغربيّ: الحكمة.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

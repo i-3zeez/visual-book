@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "petofi-poems",
+  "number": 2,
+  "chapter": "خطّة ذهبت دخاناً",
+  "text": "طوال الطريق إلى البيت كنتُ أفكّر\nكيف سأخاطب أمّي التي لم أرها منذ زمن،\nبماذا سأخاطبها أوّلاً،\nماذا سأقول لها من الكلام الجميل؟\n\nحين تمدّ إليّ\nذراعيها اللتين هدهدتاني،\nوكانت تخطر لي آلاف الأفكار الجميلة،\nوكانت العربة الواقفة تبدو لي\nكأنّها تجري.\n\nثمّ دخلتُ الحجرة الصغيرة،\nفطارت أمّي إليّ،\nوتعلّقتُ بها، بلا كلمة،\nكالثمرة بغصنها.",
+  "scene": {
+    "title": "خطّة ذهبت دخاناً",
+    "description": "أشعار بتوفي: خطّة ذهبت دخاناً.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/petofi-poems/images/002.svg",
+    "alt": "أشعار بتوفي: خطّة ذهبت دخاناً.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "freedom"
+  ]
+}

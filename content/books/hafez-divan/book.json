@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "hafez-divan",
+  "title": "الديوان",
+  "subtitle": "مختارات",
+  "author": "حافظ الشيرازي",
+  "authorDates": "نحو 1315–1390",
+  "year": 1368,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "شيراز، القرن الثامن الهجريّ",
+  "description": "غزليّات حافظ في الصبر والرجاء: يوسف الغائب سيعود، وشجرة الصداقة تُزرع، ونسيم الصبا يحمل عطر الأحبّة. بترجمة عربية خاصة بمَرقوم عن الأصل الفارسيّ.",
+  "longDescription": [
+    "حافظ أعظم شعراء الغزل الفارسيّ، وديوانه في كلّ بيت فارسيّ.",
+    "المختارات ستّ غزليّات."
+  ],
+  "cover": {
+    "src": "/books/hafez-divan/cover.svg",
+    "alt": "غلاف الديوان",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a3a",
+  "tags": [
+    "شعر",
+    "شعر فارسي",
+    "حافظ",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "hope",
+    "patience",
+    "love"
+  ],
+  "source": {
+    "name": "دیوان حافظ — مدوّنة الشعر الفارسيّ (عن گنجور)",
+    "url": "https://github.com/amnghd/Persian_poems_corpus",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1390، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ غزليّات: «يوسف گم گشته» كاملة، و«درخت دوستی»، و«ما ز یاران»، و«روز وصل»، و«نفس باد صبا» (حُذف بيتا المسجد والحانة ورمضان)، و«بیا تا گل برافشانیم» (حُذف بيت الجنّة والكوثر).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفارسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "منمنمات فارسيّة: حدائق وسرو وجداول ماء وقصور بقباب زرقاء، بلا أشخاص.",
+    "promptPrefix": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1390,
+    "authorDeathNote": "توفي سنة 1390م",
+    "firstPublicationYear": 1368,
+    "firstPublicationNote": "نحو 1368",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "دیوان حافظ — مدوّنة الشعر الفارسيّ (عن گنجور)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1390، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/amnghd/Persian_poems_corpus",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

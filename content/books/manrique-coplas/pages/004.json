@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "manrique-coplas",
+  "number": 4,
+  "chapter": "ما نجري وراءه",
+  "text": "انظروا ما أقلّ قيمة\nالأشياء التي نمشي وراءها\nونجري،\nففي هذه الدنيا الخائنة\nنفقدها حتّى\nقبل أن نموت:\nبعضها تهدمه السنّ،\nوبعضها حوادث مفجعة\nتقع،\nوبعضها، بطبيعتها،\nتسقط في أعلى\nالمراتب.\n\nقولوا لي: الحُسن،\nوالنضارة اللطيفة ولون\nالوجه،\nوالحمرة والبياض،\nحين تأتي الشيخوخة،\nماذا يبقى منها؟\nوالمهارة والخفّة\nوقوّة البدن\nفي الشباب،\nكلّها تصير ثقلاً\nحين تبلغ ضاحية\nالهرم.",
+  "scene": {
+    "title": "ما نجري وراءه",
+    "description": "أبيات في رثاء أبيه: ما نجري وراءه.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/manrique-coplas/images/004.svg",
+    "alt": "أبيات في رثاء أبيه: ما نجري وراءه.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

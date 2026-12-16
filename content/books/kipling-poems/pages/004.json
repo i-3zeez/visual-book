@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "kipling-poems",
+  "number": 4,
+  "chapter": "أغنية الشرق والغرب (مطلعها وخاتمتها)",
+  "text": "آه، الشرق شرق، والغرب غرب، ولن يلتقي الاثنان أبداً،\nحتّى تقف الأرض والسماء بين يدي الله يوم الحساب العظيم؛\nلكن لا شرق ولا غرب، ولا حدود، ولا جنس، ولا مولد،\nحين يقف رجلان قويّان وجهاً لوجه، وإن جاءا من أقاصي الأرض!",
+  "scene": {
+    "title": "أغنية الشرق والغرب (مطلعها وخاتمتها)",
+    "description": "إذا: أغنية الشرق والغرب (مطلعها وخاتمتها).",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/kipling-poems/images/004.svg",
+    "alt": "إذا: أغنية الشرق والغرب (مطلعها وخاتمتها).",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

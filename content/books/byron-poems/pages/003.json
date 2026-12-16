@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "byron-poems",
+  "number": 3,
+  "chapter": "لن نعود نتجوّل",
+  "text": "إذن لن نعود نتجوّل\nفي هذه الساعة المتأخّرة من الليل،\nوإن كان القلب ما زال محبّاً،\nوالقمر ما زال مضيئاً.\n\nفالسيف يُبلي غمده،\nوالروح تُبلي الصدر،\nوالقلب لا بدّ أن يتوقّف ليتنفّس،\nوالحبّ نفسه لا بدّ أن يستريح.\n\nومع أنّ الليل خُلق للحبّ،\nوالنهار يعود سريعاً،\nفلن نعود نتجوّل\nفي ضوء القمر.",
+  "scene": {
+    "title": "لن نعود نتجوّل",
+    "description": "أشعار بايرون: لن نعود نتجوّل.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/byron-poems/images/003.svg",
+    "alt": "أشعار بايرون: لن نعود نتجوّل.",
+    "status": "placeholder",
+    "prompt": "marine painting, sailing ships, waves, rocky coasts under changing sky, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

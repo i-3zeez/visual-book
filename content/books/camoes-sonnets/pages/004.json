@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "camoes-sonnets",
+  "number": 4,
+  "chapter": "سبع سنين رعى يعقوب",
+  "text": "سبع سنين رعى يعقوب الراعي\nغنم لابان، أبي راحيل الجميلة،\nلكنّه لم يكن يخدم الأب بل يخدمها،\nفهي وحدها الجزاء الذي كان يطلبه.\n\nكانت الأيّام تمضي في أمل يوم واحد،\nوكان يكتفي برؤيتها وحسب،\nلكنّ الأب، بالحيلة،\nأعطاه ليئة بدل راحيل.\n\nفلمّا رأى الراعي الحزين أنّه بالخداع\nسُلب صاحبته هكذا،\nكأنّه لم يكن قد استحقّها،\nبدأ يخدم سبع سنين أخرى، قائلاً:\n«كنتُ سأخدم أكثر لولا\nأنّ الحياة قصيرة جدّاً لحبّ طويل كهذا».",
+  "scene": {
+    "title": "سبع سنين رعى يعقوب",
+    "description": "سوناتات كامويش: سبع سنين رعى يعقوب.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/camoes-sonnets/images/004.svg",
+    "alt": "سوناتات كامويش: سبع سنين رعى يعقوب.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

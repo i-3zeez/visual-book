@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "krylov-fables",
+  "number": 2,
+  "chapter": "البجعة والكراكي والسرطان",
+  "text": "حين لا يتّفق الرفاق،\nلا يمضي أمرهم على خير،\nولا يخرج منه إلّا العناء.\nذات يوم أخذت البجعة وسمكة الكراكي والسرطان\nيجرّون عربة محمّلة،\nوانشدّوا ثلاثتهم إليها؛\nوأجهدوا أنفسهم، والعربة لا تتحرّك!\nمع أنّ الحمل كان سيبدو لهم خفيفاً:\nلكنّ البجعة تندفع نحو الغيوم،\nوالسرطان يتراجع إلى الوراء،\nوسمكة الكراكي تجذب إلى الماء.\nمن المخطئ ومن المحقّ، ليس لنا أن نحكم؛\nغير أنّ العربة ما زالت هناك إلى اليوم.",
+  "scene": {
+    "title": "البجعة والكراكي والسرطان",
+    "description": "حكايات كريلوف: البجعة والكراكي والسرطان.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/krylov-fables/images/002.svg",
+    "alt": "حكايات كريلوف: البجعة والكراكي والسرطان.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

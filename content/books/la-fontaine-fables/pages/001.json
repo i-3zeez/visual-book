@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "la-fontaine-fables",
+  "number": 1,
+  "chapter": "الزيز والنملة",
+  "text": "الزيز، وقد غنّى\nالصيف كلّه،\nوجد نفسه في عوز شديد\nحين جاءت ريح الشمال:\nلا قطعة صغيرة\nمن ذبابة أو دودة.\nفذهب يشكو جوعه\nإلى النملة جارته،\nراجياً أن تُقرضه\nبعض الحَبّ ليعيش\nحتّى الفصل الجديد.\nقال لها: «سأدفع لكِ\nقبل شهر آب، بأمانة الحيوان،\nالأصل والفائدة».\nوالنملة ليست مُقرضة:\nتلك أقلّ عيوبها.\nقالت للمقترض:\n«ماذا كنتَ تفعل في أيّام الحرّ؟»\n«ليلاً ونهاراً، لكلّ قادم\nكنتُ أغنّي، فلا يسوءنكِ ذلك».\n«كنتَ تغنّي؟ يسرّني هذا.\nحسناً، ارقص الآن».",
+  "scene": {
+    "title": "الزيز والنملة",
+    "description": "حكايات لافونتين: الزيز والنملة.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/la-fontaine-fables/images/001.svg",
+    "alt": "حكايات لافونتين: الزيز والنملة.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wisdom"
+  ]
+}

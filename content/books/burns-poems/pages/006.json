@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "burns-poems",
+  "number": 6,
+  "chapter": "الإنسان إنسان رغم ذلك كلّه",
+  "text": "أهناك فقير شريف\nيطأطئ رأسه، وما إلى ذلك؟\nالعبد الجبان، نمرّ به،\nونجرؤ أن نكون فقراء رغم ذلك كلّه!\nرغم ذلك كلّه، رغم ذلك كلّه،\nكدحنا المغمور، وما إلى ذلك،\nالرتبة ليست إلّا ختم الجنيه،\nوالإنسان هو الذهب رغم ذلك كلّه.\n\nفلنصلِّ أن يأتي يوم،\nكما سيأتي رغم ذلك كلّه،\nتفوز فيه الحكمة والفضل في الأرض كلّها\nبالمقام الأوّل، وما إلى ذلك.\nرغم ذلك كلّه، رغم ذلك كلّه،\nإنّه آتٍ رغم ذلك كلّه،\nيوم يكون فيه الإنسان للإنسان في العالم كلّه\nأخاً رغم ذلك كلّه.",
+  "scene": {
+    "title": "الإنسان إنسان رغم ذلك كلّه",
+    "description": "أشعار روبرت بيرنز: الإنسان إنسان رغم ذلك كلّه.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/burns-poems/images/006.svg",
+    "alt": "أشعار روبرت بيرنز: الإنسان إنسان رغم ذلك كلّه.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

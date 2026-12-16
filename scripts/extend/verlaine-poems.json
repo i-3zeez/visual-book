@@ -1,0 +1,83 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "dusk",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أغنية الخريف",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: أغنية الخريف.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "يبكي في قلبي",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: يبكي في قلبي.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حلمي المألوف",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: حلمي المألوف.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "السماء فوق السطح",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: السماء فوق السطح.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "ضوء القمر",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: ضوء القمر.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "بعد ثلاث سنين",
+    "kind": "dusk",
+    "mood": "",
+    "description": "أشعار فيرلين: بعد ثلاث سنين.",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

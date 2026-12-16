@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 3,
+  "chapter": "مساء الخريف في الجبل",
+  "text": "الجبل الخالي بعد المطر الجديد،\nوالهواء في المساء خريفيّ.\nالقمر المضيء يسطع بين الصنوبر،\nوالنبع الصافي يجري على الحجارة.\nالخيزران يضجّ بعودة الغاسلات،\nواللوتس يتحرّك بنزول قارب الصيد.\nفلتذبل أزهار الربيع كما تشاء،\nفإنّ الفتى النبيل يستطيع أن يبقى هنا.",
+  "scene": {
+    "title": "مساء الخريف في الجبل",
+    "description": "أشعار وانغ وي: مساء الخريف في الجبل.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/003.svg",
+    "alt": "أشعار وانغ وي: مساء الخريف في الجبل.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

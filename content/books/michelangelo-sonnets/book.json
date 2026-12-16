@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "michelangelo-sonnets",
+  "title": "سوناتات مايكل أنجلو",
+  "subtitle": "مختارات",
+  "author": "مايكل أنجلو",
+  "authorDates": "1475–1564",
+  "year": 1623,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "فلورنسا وروما، القرن السادس عشر",
+  "description": "النحّات الكبير شاعراً: الفكرة الكامنة في الرخام، والمطرقة التي تتبع يداً أعلى، والرسّام المتعب على سقف القاعة، وشيخوخة تنظر إلى ما مضى. بترجمة عربية خاصة بمَرقوم عن الأصل الإيطاليّ.",
+  "longDescription": [
+    "كتب مايكل أنجلو نحو ثلاثمئة قصيدة، ونشرها حفيد أخيه سنة 1623.",
+    "المختارات خمس قصائد."
+  ],
+  "cover": {
+    "src": "/books/michelangelo-sonnets/cover.svg",
+    "alt": "غلاف سوناتات مايكل أنجلو",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3028",
+  "tags": [
+    "شعر",
+    "شعر إيطالي",
+    "مايكل أنجلو",
+    "فن",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "contemplation",
+    "patience",
+    "wisdom"
+  ],
+  "source": {
+    "name": "Rime — Michelangelo Buonarroti (ويكي مصدر الإيطاليّ)",
+    "url": "https://it.wikisource.org/wiki/Rime_(Michelangelo)",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1564، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "خمس قصائد. في سوناتة «بلغ مجرى حياتي» صار «الحبّ الإلهيّ الذي فتح على الصليب ذراعيه» «الحبّ الإلهيّ الذي يفتح ذراعيه». تُركت السوناتات المهداة إلى توماسو كافالييري.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإيطاليّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات إيطاليّة: تلال توسكانا، وأشجار السرو، وقرى حجريّة، وبحر هادئ، بلا أشخاص.",
+    "promptPrefix": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1564,
+    "authorDeathNote": "توفي سنة 1564م",
+    "firstPublicationYear": 1623,
+    "firstPublicationNote": "نُشرت 1623",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Rime — Michelangelo Buonarroti (ويكي مصدر الإيطاليّ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1564، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://it.wikisource.org/wiki/Rime_(Michelangelo)",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

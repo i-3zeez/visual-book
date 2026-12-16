@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "li-bai-poems",
+  "number": 2,
+  "chapter": "أشرب وحدي تحت القمر",
+  "text": "بين الأزهار إبريق من الشراب،\nأشرب وحدي بلا رفيق.\nرفعت الكأس أدعو القمر المضيء،\nفصرنا، مع ظلّي، ثلاثة.\nلكنّ القمر لا يعرف الشرب،\nوالظلّ يتبع جسدي عبثاً.\nفلأصحب القمر والظلّ حيناً،\nفاللهو ينبغي أن يُغتنم في الربيع.\nأغنّي فيتردّد القمر،\nوأرقص فيضطرب الظلّ.\nفي الصحو نتقاسم البهجة،\nوبعد السُّكر يتفرّق كلّ منّا.\nفلنعقد صحبة لا هوى فيها أبداً،\nونتواعد عند نهر المجرّة البعيد.",
+  "scene": {
+    "title": "أشرب وحدي تحت القمر",
+    "description": "أشعار لي باي: أشرب وحدي تحت القمر.",
+    "characters": [],
+    "setting": "moon",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/li-bai-poems/images/002.svg",
+    "alt": "أشعار لي باي: أشرب وحدي تحت القمر.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

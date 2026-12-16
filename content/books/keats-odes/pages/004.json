@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "keats-odes",
+  "number": 4,
+  "chapter": "حين أخاف",
+  "text": "حين أخاف أن أنتهي\nقبل أن يجمع قلمي ما في دماغي المكتظّ،\nوقبل أن تحمل الكتب الكثيرة، بحروفها،\nكالأهراء الغنيّة، الحَبّ الناضج كلّه؛\n\nحين أنظر، على وجه الليل المرصّع بالنجوم،\nإلى رموز غائمة هائلة لقصّة عظيمة،\nوأفكّر أنّي قد لا أعيش لأتتبّع\nظلالها بيد السحر والمصادفة؛\n\nوحين أحسّ، يا مخلوقة الساعة الجميلة،\nأنّي لن أنظر إليكِ بعد اليوم أبداً،\nولن أذوق القوّة السحريّة\nللحبّ الذي لا يفكّر؛ حينئذ، على شاطئ\nالعالم الواسع، أقف وحدي وأفكّر،\nحتّى يغوص الحبّ والشهرة في العدم.",
+  "scene": {
+    "title": "حين أخاف",
+    "description": "أناشيد كيتس: حين أخاف.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/keats-odes/images/004.svg",
+    "alt": "أناشيد كيتس: حين أخاف.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

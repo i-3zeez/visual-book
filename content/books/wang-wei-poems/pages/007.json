@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "wang-wei-poems",
+  "number": 7,
+  "chapter": "بذور الحبّ الحمراء",
+  "text": "البذور الحمراء تنبت في بلاد الجنوب،\nومع الخريف تخرج على الأغصان القديمة.\nأرجو أن تجمع منها كثيراً،\nفهذا الشيء أشدّ ما يكون حنيناً.",
+  "scene": {
+    "title": "بذور الحبّ الحمراء",
+    "description": "أشعار وانغ وي: بذور الحبّ الحمراء.",
+    "characters": [],
+    "setting": "mountain",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/wang-wei-poems/images/007.svg",
+    "alt": "أشعار وانغ وي: بذور الحبّ الحمراء.",
+    "status": "placeholder",
+    "prompt": "chinese ink landscape painting, misty mountains, rivers, pine trees, moon, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "serenity"
+  ]
+}

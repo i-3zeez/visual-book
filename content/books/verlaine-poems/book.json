@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "verlaine-poems",
+  "title": "أشعار فيرلين",
+  "subtitle": "مختارات",
+  "author": "بول فيرلين",
+  "authorDates": "1844–1896",
+  "year": 1874,
+  "category": "شعر غنائي",
+  "section": "world",
+  "language": "ar",
+  "era": "فرنسا، 1866–1881",
+  "description": "نشيج كمنجات الخريف، والمطر في القلب، والحلم بامرأة مجهولة، والسماء الزرقاء فوق سطح السجن. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسيّ.",
+  "longDescription": [
+    "فيرلين شاعر الموسيقى في الشعر الفرنسيّ: «الموسيقى قبل كلّ شيء».",
+    "المختارات ستّ قصائد."
+  ],
+  "cover": {
+    "src": "/books/verlaine-poems/cover.svg",
+    "alt": "غلاف أشعار فيرلين",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a2a34",
+  "tags": [
+    "شعر",
+    "شعر فرنسي",
+    "رمزية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "sorrow",
+    "nostalgia",
+    "solitude"
+  ],
+  "source": {
+    "name": "Œuvres complètes de Paul Verlaine, vol. 1 (غوتنبرغ)",
+    "url": "https://www.gutenberg.org/ebooks/15112",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1896، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ستّ قصائد مترجمة كاملة.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسيّة من القرن التاسع عشر: أرياف وأنهار وبحيرات وغابات في الخريف، بلا أشخاص.",
+    "promptPrefix": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1896,
+    "authorDeathNote": "توفي سنة 1896م",
+    "firstPublicationYear": 1874,
+    "firstPublicationNote": "نحو 1874",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Œuvres complètes de Paul Verlaine, vol. 1 (غوتنبرغ)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1896، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://www.gutenberg.org/ebooks/15112",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفنّان والحجر",
+    "kind": "study",
+    "mood": "",
+    "description": "سوناتات مايكل أنجلو: الفنّان والحجر.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المطرقة الخشنة",
+    "kind": "study",
+    "mood": "",
+    "description": "سوناتات مايكل أنجلو: المطرقة الخشنة.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "على سقف القاعة (يصف نفسه وهو يرسم)",
+    "kind": "study",
+    "mood": "",
+    "description": "سوناتات مايكل أنجلو: على سقف القاعة (يصف نفسه وهو يرسم).",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "التمثال النائم",
+    "kind": "study",
+    "mood": "",
+    "description": "سوناتات مايكل أنجلو: التمثال النائم.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بلغ مجرى حياتي",
+    "kind": "study",
+    "mood": "",
+    "description": "سوناتات مايكل أنجلو: بلغ مجرى حياتي.",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "moods": [
+     "contemplation"
+    ]
+   }
+  ]
+ }
+}

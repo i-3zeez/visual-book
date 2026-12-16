@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "lermontov-poems",
+  "number": 4,
+  "chapter": "الصخرة",
+  "text": "قضت سحابة ذهبيّة الليل\nعلى صدر صخرة عملاقة؛\nوفي الصباح مضت مبكّرة في طريقها،\nتلعب مرحة في الأزرق.\n\nلكن بقي أثر رطب في تجعيدة\nالصخرة العجوز. وحيدة\nتقف غارقة في التفكير،\nوتبكي بهدوء في البريّة.",
+  "scene": {
+    "title": "الصخرة",
+    "description": "أشعار ليرمونتوف: الصخرة.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/lermontov-poems/images/004.svg",
+    "alt": "أشعار ليرمونتوف: الصخرة.",
+    "status": "placeholder",
+    "prompt": "19th century russian landscape painting, steppes, snow, birch forests, rivers, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "solitude"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "hesiod-works-and-days",
+  "title": "الأعمال والأيّام",
+  "subtitle": "مختارات",
+  "author": "هسيود",
+  "authorDates": "نحو 750–650 ق.م",
+  "year": -700,
+  "category": "شعر تعليمي",
+  "section": "world",
+  "language": "ar",
+  "era": "بيوتيا، القرن السابع ق.م",
+  "description": "قصيدة الفلّاح الإغريقيّ الحكيم لأخيه: في العمل والعدل وحسن الجوار، وفي مواسم الحرث والحصاد وقسوة الشتاء. بترجمة عربية خاصة بمَرقوم عن الأصل اليونانيّ.",
+  "longDescription": [
+    "أقدم قصيدة حكمة زراعيّة في الأدب الإغريقيّ، كتبها هسيود لأخيه بيرسيس بعد خلاف على الميراث.",
+    "المختارات: الخصومتان، وعصور البشر الخمسة كما في أساطيرهم، وطريق الفضيلة، والجار، والشتاء، والصيف."
+  ],
+  "cover": {
+    "src": "/books/hesiod-works-and-days/cover.svg",
+    "alt": "غلاف الأعمال والأيّام",
+    "overlayTitle": true
+  },
+  "accentColor": "#3d3520",
+  "tags": [
+    "شعر",
+    "شعر إغريقي",
+    "هسيود",
+    "حكمة",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wisdom",
+    "patience",
+    "contemplation"
+  ],
+  "source": {
+    "name": "Works and Days — Hesiod (Perseus Digital Library)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0020/tlg002/tlg0020.tlg002.perseus-grc2.xml",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 650 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "مختارات: الأبيات 11–26، و106–201، و286–319، و342–351، و504–535، و582–596. حُذفت الأبيات 336–341 (القرابين) و300 (ذكر ديميتر) و586 (في النساء)، ونُبّه إلى أنّ عصور البشر «في أساطيرهم».",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليونانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف اليونان القديم: بساتين زيتون، وبحر إيجه، وأعمدة أطلال، بلا أشخاص.",
+    "promptPrefix": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -650,
+    "authorDeathNote": "توفي نحو 650 ق.م",
+    "firstPublicationYear": -700,
+    "firstPublicationNote": "نحو 700 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Works and Days — Hesiod (Perseus Digital Library)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 650 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0020/tlg002/tlg0020.tlg002.perseus-grc2.xml",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

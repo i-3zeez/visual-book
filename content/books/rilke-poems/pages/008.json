@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rilke-poems",
+  "number": 8,
+  "chapter": "ساعة جادّة",
+  "text": "من يبكي الآن في مكان ما من العالم،\nيبكي بلا سبب في العالم،\nيبكي عليّ.\n\nمن يضحك الآن في مكان ما من الليل،\nيضحك بلا سبب في الليل،\nيضحك منّي.\n\nمن يمشي الآن في مكان ما من العالم،\nيمشي بلا سبب في العالم،\nيمشي إليّ.\n\nمن يموت الآن في مكان ما من العالم،\nيموت بلا سبب في العالم،\nينظر إليّ.",
+  "scene": {
+    "title": "ساعة جادّة",
+    "description": "أشعار ريلكه: ساعة جادّة.",
+    "characters": [],
+    "setting": "forest",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rilke-poems/images/008.svg",
+    "alt": "أشعار ريلكه: ساعة جادّة.",
+    "status": "placeholder",
+    "prompt": "german romantic painting, rhine river, forests, mountains, moonlight, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

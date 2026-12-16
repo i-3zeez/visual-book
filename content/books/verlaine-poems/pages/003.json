@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "verlaine-poems",
+  "number": 3,
+  "chapter": "حلمي المألوف",
+  "text": "كثيراً ما أرى هذا الحلم الغريب النافذ\nلامرأة مجهولة، أحبّها وتحبّني،\nوليست في كلّ مرّة هي نفسها تماماً،\nولا هي غيرها تماماً، وتحبّني وتفهمني.\n\nلأنّها تفهمني، وقلبي الشفّاف\nلها وحدها، وا أسفاه! لم يعد مشكلة،\nلها وحدها، وهي وحدها تعرف أن تُبرّد،\nوهي تبكي، نداوةَ جبيني الشاحب.\n\nأهي سمراء، أم شقراء، أم صهباء؟ لا أدري.\nواسمها؟ أذكر أنّه عذب رنّان\nكأسماء الأحبّة الذين نفتهم الحياة.\n\nونظرتها تشبه نظرة التماثيل،\nولصوتها، البعيد، الهادئ، الرصين،\nنبرة الأصوات العزيزة التي سكتت.",
+  "scene": {
+    "title": "حلمي المألوف",
+    "description": "أشعار فيرلين: حلمي المألوف.",
+    "characters": [],
+    "setting": "dusk",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/verlaine-poems/images/003.svg",
+    "alt": "أشعار فيرلين: حلمي المألوف.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.06,
+        "x": 1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.13,
+        "x": -1,
+        "y": 0
+      },
+      "origin": "55% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "sorrow"
+  ]
+}

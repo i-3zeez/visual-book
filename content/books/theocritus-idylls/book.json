@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "theocritus-idylls",
+  "title": "رعويّات ثيوقريطس",
+  "subtitle": "مختارات",
+  "author": "ثيوقريطس",
+  "authorDates": "نحو 310–250 ق.م",
+  "year": -270,
+  "category": "شعر رعوي",
+  "section": "world",
+  "language": "ar",
+  "era": "صقلّية والإسكندريّة، القرن الثالث ق.م",
+  "description": "أغاني الرعاة والصيّادين في صقلّية: الكيكلوبس العاشق يغنّي على الشاطئ، وصيّادان فقيران يتحدّثان عن حلم، ومغزل يُهدى صديقة. بترجمة عربية خاصة بمَرقوم عن الأصل اليونانيّ.",
+  "longDescription": [
+    "ثيوقريطس أبو الشعر الرعويّ، ومنه أخذ فيرجيل ومن بعده.",
+    "المختارات: مطلع الرعويّة الأولى، والحادية عشرة (الكيكلوبس)، والحادية والعشرون (الصيّادان)، ومقطع من السابعة، والثامنة والعشرون (المغزل)."
+  ],
+  "cover": {
+    "src": "/books/theocritus-idylls/cover.svg",
+    "alt": "غلاف رعويّات ثيوقريطس",
+    "overlayTitle": true
+  },
+  "accentColor": "#2d3d24",
+  "tags": [
+    "شعر",
+    "شعر إغريقي",
+    "رعويات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "serenity",
+    "nostalgia",
+    "tenderness"
+  ],
+  "source": {
+    "name": "Idylls — Theocritus (Perseus Digital Library)",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0005/tlg001/tlg0005.tlg001.perseus-grc2.xml",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 250 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "مختارات: الرعويّة 1 (1–14)، و11، و21، و7 (131–147)، و28. لُطّف ما يمسّ الغزل: «قبّلتُ يدك» صارت «حيّيتُ يدك»، وأُبدلت الأبيات 77–79 (فتيات الليل) بسطر واحد. وصار بوسيدون «صاحب البحر في أساطيرهم»، وأثينا «الحِرفة»، ومعبد أفروديت «الروضة الخضراء»، وحُذف ذكر زيوس.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل اليونانيّ، 2026."
+  },
+  "status": "published",
+  "shelf": "poetry",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات كلاسيكيّة لريف اليونان القديم: بساتين زيتون، وبحر إيجه، وأعمدة أطلال، بلا أشخاص.",
+    "promptPrefix": "classical painting of ancient greek countryside, olive groves, aegean sea, ruined columns, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": -250,
+    "authorDeathNote": "توفي نحو 250 ق.م",
+    "firstPublicationYear": -270,
+    "firstPublicationNote": "نحو 270 ق.م",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Idylls — Theocritus (Perseus Digital Library)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 250 ق.م، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر",
+        "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0005/tlg001/tlg0005.tlg001.perseus-grc2.xml",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-16",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٦٦ كلها» (2026-12-15 23:59:20Z) لقائمة رفّ الشعر العالمي (66 عملاً بترجمة مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shelley-poems",
+  "number": 5,
+  "chapter": "التقلّب",
+  "text": "الزهرة التي تبتسم اليوم\nتموت غداً؛\nوكلّ ما نتمنّى أن يبقى\nيُغري ثمّ يطير.\nما بهجة هذا العالم؟\nبرق يسخر من الليل،\nقصير بقدر ما هو لامع.\n\nالفضيلة، ما أهشّها!\nالصداقة، ما أندرها!\nالحبّ، كيف يبيع النعمة البائسة\nبيأس متكبّر!\nلكنّنا، وإن سقطت أفراحها سريعاً،\nنبقى بعدها، ونبقى بعد\nكلّ ما كان لنا، ونسمّيه لنا.\n\nما دامت السماء صافية،\nوما دامت الأزهار مرحة،\nوما دامت العيون التي تتغيّر قبل الليل\nتجعل النهار مبتهجاً؛\nوما دامت الساعات الهادئة تزحف بعد،\nفاحلم، ثمّ استيقظ\nلتبكي.",
+  "scene": {
+    "title": "التقلّب",
+    "description": "أشعار شيلي: التقلّب.",
+    "characters": [],
+    "setting": "desert",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shelley-poems/images/005.svg",
+    "alt": "أشعار شيلي: التقلّب.",
+    "status": "placeholder",
+    "prompt": "19th century english landscape painting, green countryside, hills, cloudy coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "contemplation"
+  ]
+}

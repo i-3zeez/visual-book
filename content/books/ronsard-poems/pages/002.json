@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "ronsard-poems",
+  "number": 2,
+  "chapter": "حين تكونين عجوزاً",
+  "text": "حين تكونين عجوزاً جدّاً، في المساء، على ضوء الشمعة،\nجالسة قرب النار، تلفّين الخيط وتغزلين،\nستقولين، وأنتِ تنشدين أبياتي، مندهشة:\n«لقد مدحني رونسار يوم كنتُ جميلة».\n\nحينئذ لن تكون لكِ خادمة تسمع هذا الخبر،\nوقد غلبها التعب فهي نصف نائمة،\nإلّا استيقظت على صوت اسمي،\nمباركة اسمكِ بالمديح الخالد.\n\nسأكون تحت الأرض، طيفاً بلا عظام،\nأستريح تحت ظلال الآس؛\nوستكونين عند الموقد عجوزاً منحنية،\nتأسفين على حبّي وعلى ازدرائكِ المتكبّر.\nفعيشي، إن صدّقتِني، ولا تنتظري الغد:\nاقطفي من اليوم ورود الحياة.",
+  "scene": {
+    "title": "حين تكونين عجوزاً",
+    "description": "أشعار رونسار: حين تكونين عجوزاً.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/ronsard-poems/images/002.svg",
+    "alt": "أشعار رونسار: حين تكونين عجوزاً.",
+    "status": "placeholder",
+    "prompt": "19th century french landscape painting, countryside, rivers, lakes, autumn woods, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

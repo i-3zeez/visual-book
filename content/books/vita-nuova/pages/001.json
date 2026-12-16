@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "vita-nuova",
+  "number": 1,
+  "chapter": "لقيتُ الحبّ في الطريق",
+  "text": "بالأمس، وأنا أركب كئيباً\nفي طريق لم يعجبني،\nلقيت الحبّ في منتصفه والهواء حارّ،\nفي ثياب خفيفة كثياب المسافر.\nوكان يبدو لي، ممّا أظهر من حاله،\nكمن فقد سلطاناً كان قد ناله؛\nيتقدّم نحوي مثقلاً بالفكر الحزين،\nمطأطئاً جبينه لئلّا يراه أحد.\n\nفلمّا مضيت ناداني باسمي،\nوقال: «إنّي أسير منذ غبش الصباح\nمن حيث أقررتُ قلبك، وعليّ الآن\nأن أحمله إلى سيّدة أخرى».\nفدخلني منه شيء كثير،\nحتّى مضى، ولم أدرِ كيف.",
+  "scene": {
+    "title": "لقيتُ الحبّ في الطريق",
+    "description": "الحياة الجديدة: لقيتُ الحبّ في الطريق.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/vita-nuova/images/001.svg",
+    "alt": "الحياة الجديدة: لقيتُ الحبّ في الطريق.",
+    "status": "placeholder",
+    "prompt": "italian landscape painting, tuscan hills, cypress trees, stone villages, calm sea, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

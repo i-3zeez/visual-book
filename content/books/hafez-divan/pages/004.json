@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "hafez-divan",
+  "number": 4,
+  "chapter": "ذِكرى أيّام الوصال",
+  "text": "ذكرى يوم وصال الأحبّة،\nذكرى تلك الأيّام، ذكراها!\n\nصار حلقي من مرارة الهمّ كالسمّ؛\nفذكرى أصوات الندامى الفرحين!\n\nوإن كان الأصحاب قد غفلوا عن ذكري،\nفلهم منّي ألف ذكرى!\n\nلقد ابتُليت في هذا القيد والبلاء؛\nفذكرى سعي أولئك الأوفياء بالحقّ!\n\nوإن كانت في عيني أبداً مئة نهر،\nفذكرى نهر زاينده رود وأهل البساتين!\n\nسيبقى سرّ حافظ بعد اليوم غير مقول؛\nفوا أسفاه، ذكرى حفظة الأسرار!",
+  "scene": {
+    "title": "ذِكرى أيّام الوصال",
+    "description": "الديوان: ذِكرى أيّام الوصال.",
+    "characters": [],
+    "setting": "garden",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/hafez-divan/images/004.svg",
+    "alt": "الديوان: ذِكرى أيّام الوصال.",
+    "status": "placeholder",
+    "prompt": "persian miniature style, gardens, cypress trees, water channels, palaces with blue domes, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.04,
+        "x": 1,
+        "y": 0
+      },
+      "to": {
+        "scale": 1.12,
+        "x": -1,
+        "y": -1
+      },
+      "origin": "50% 45%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "hope"
+  ]
+}

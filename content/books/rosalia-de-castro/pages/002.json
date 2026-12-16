@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "rosalia-de-castro",
+  "number": 2,
+  "chapter": "الظلّ الأسود",
+  "text": "حين أظنّ أنّكِ رحلتِ،\nيا ظلّاً أسود يُدهشني،\nعند رأسي\nتعودين ساخرة منّي.\n\nوحين أتخيّل أنّكِ ذهبتِ،\nفي الشمس نفسها تُظهرين نفسكِ،\nوأنتِ النجم الذي يلمع،\nوأنتِ الريح التي تعصف.\n\nإن غنّوا فأنتِ التي تغنّين،\nوإن بكوا فأنتِ التي تبكين،\nوأنتِ همس النهر،\nوأنتِ الليل وأنتِ الفجر.\n\nأنتِ في كلّ شيء، وأنتِ كلّ شيء،\nلي وفيّ تسكنين،\nولن تتركيني أبداً،\nيا ظلّاً يُدهشني أبداً.",
+  "scene": {
+    "title": "الظلّ الأسود",
+    "description": "أشعار روساليا دي كاسترو: الظلّ الأسود.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/rosalia-de-castro/images/002.svg",
+    "alt": "أشعار روساليا دي كاسترو: الظلّ الأسود.",
+    "status": "placeholder",
+    "prompt": "spanish and portuguese landscape painting, castilian plains, rivers, stone walls, atlantic coasts, no people, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "nostalgia"
+  ]
+}

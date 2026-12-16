@@ -1,0 +1,54 @@
+{
+  "_note": "معارض الكتاب في العالم العربي فقط. الشريط يظهر في الرئيسية من أول يوم إلى آخر يوم بتوقيت مدينة المعرض ثم يختفي تلقائياً (بلا إعادة بناء). لا تضف رابطاً إلا من مصدر رسمي؛ الحقل الناقص يُترك. tz = فرق توقيت المدينة عن UTC بالساعات.",
+  "fairs": [
+    {
+      "id": "riyadh-2026",
+      "name": { "ar": "معرض الرياض الدولي للكتاب ٢٠٢٦", "en": "Riyadh International Book Fair 2026" },
+      "city": { "ar": "الرياض", "en": "Riyadh" },
+      "venue": { "ar": "حرم جامعة الملك سعود", "en": "King Saud University campus" },
+      "mapQuery": "King Saud University, Riyadh",
+      "start": "2026-12-10",
+      "end": "2026-12-19",
+      "tz": 3,
+      "tickets": "https://webook.com/ar-SA/event/riyadh-88internationa-moc5498l-book-fair-2026",
+      "guide": "https://webook.com/ar-SA/event/riyadh-88internationa-moc5498l-book-fair-2026",
+      "official": "https://x.com/RyBookFair",
+      "note": { "ar": "الدخول مجاني بتذكرة مسبقة", "en": "Free entry with a pre-booked ticket" }
+    },
+    {
+      "id": "cairo-2027",
+      "name": { "ar": "معرض القاهرة الدولي للكتاب (الدورة ٥٨)", "en": "Cairo International Book Fair (58th edition)" },
+      "city": { "ar": "القاهرة", "en": "Cairo" },
+      "venue": { "ar": "مركز مصر للمعارض الدولية، التجمع الخامس", "en": "Egypt International Exhibition Center, New Cairo" },
+      "mapQuery": "Egypt International Exhibition Center, New Cairo",
+      "start": "2027-01-20",
+      "end": "2027-02-02",
+      "tz": 2,
+      "tickets": "https://www.cairobookfair.org.eg/",
+      "official": "https://www.cairobookfair.org.eg/"
+    },
+    {
+      "id": "muscat-2027",
+      "name": { "ar": "معرض مسقط الدولي للكتاب (الدورة ٣٠)", "en": "Muscat International Book Fair (30th edition)" },
+      "city": { "ar": "مسقط", "en": "Muscat" },
+      "venue": { "ar": "مركز عُمان للمؤتمرات والمعارض", "en": "Oman Convention & Exhibition Centre" },
+      "mapQuery": "Oman Convention and Exhibition Centre, Muscat",
+      "start": "2027-03-24",
+      "end": "2027-04-03",
+      "tz": 4,
+      "official": "https://www.mctbookfair.gov.om/"
+    },
+    {
+      "id": "abu-dhabi-2027",
+      "name": { "ar": "معرض أبوظبي الدولي للكتاب (الدورة ٣٦)", "en": "Abu Dhabi International Book Fair (36th edition)" },
+      "city": { "ar": "أبوظبي", "en": "Abu Dhabi" },
+      "venue": { "ar": "مركز أبوظبي الوطني للمعارض (أدنيك)", "en": "ADNEC Centre Abu Dhabi" },
+      "mapQuery": "ADNEC Centre Abu Dhabi",
+      "start": "2027-04-17",
+      "end": "2027-04-26",
+      "tz": 4,
+      "guide": "https://adbookfair.com/en/adibf/plan-your-visit",
+      "official": "https://adbookfair.com/en/adibf"
+    }
+  ]
+}

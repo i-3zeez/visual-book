@@ -6,11 +6,11 @@ const STAR = "M0 -4.6 Q0.5 -0.5 4.6 0 Q0.5 0.5 0 4.6 Q-0.5 0.5 -4.6 0 Q-0.5 -0.5
 /**
  * أيقونات متحرّكة بجانب دعوات المشاركة (CSS فقط، تحترم تقليل الحركة):
  * art: عصا سحرية تتمايل ونجوم تتلألأ من رأسها
- * reflection: قلم يكتب سطراً من اليمين إلى اليسار
+ * reflection و article: قلم يكتب سطراً من اليمين إلى اليسار
  * poem: ريشة تخطّ صدر البيت ثم عجزه
  */
 export function ShareGlyph({ kind, className = "" }: { kind: SubmissionKind; className?: string }) {
-  const cls = `sg sg-${kind} ${className}`.trim();
+  const cls = `sg sg-${kind === "article" ? "reflection" : kind} ${className}`.trim();
 
   if (kind === "art") {
     return (
@@ -27,7 +27,7 @@ export function ShareGlyph({ kind, className = "" }: { kind: SubmissionKind; cla
     );
   }
 
-  if (kind === "reflection") {
+  if (kind === "reflection" || kind === "article") {
     return (
       <svg className={cls} viewBox="0 0 36 32" aria-hidden focusable="false">
         <path

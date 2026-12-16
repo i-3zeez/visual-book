@@ -69,11 +69,12 @@ export async function POST(req: NextRequest) {
   if (moods.length) base.moods = moods;
 
   let image: ArrayBuffer | null = null;
-  if (kind === "reflection" || kind === "poem") {
-    const what = kind === "poem" ? "القصيدة" : "الخاطرة";
-    const text = clean(form.get("text"), LIMITS.text + 1, true);
-    if (text.length < LIMITS.textMin) return fail(`${what} قصيرة جداً.`);
-    if (text.length > LIMITS.text) return fail(`${what} أطول من الحدّ المسموح.`);
+  if (kind === "reflection" || kind === "article" || kind === "poem") {
+    const what = kind === "poem" ? "القصيدة" : kind === "article" ? "المقال" : "الخاطرة";
+    const max = kind === "article" ? LIMITS.articleText : LIMITS.text;
+    const text = clean(form.get("text"), max + 1, true);
+    if (text.length < LIMITS.textMin) return fail(kind === "article" ? "المقال قصير جداً." : `${what} قصيرة جداً.`);
+    if (text.length > max) return fail(`${what} أطول من الحدّ المسموح.`);
     base.text = text;
     if (kind === "poem") {
       base.style = clean(form.get("style"), LIMITS.style) || undefined;

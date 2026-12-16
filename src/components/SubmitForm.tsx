@@ -22,6 +22,11 @@ const COPY = {
     titleLabel: "عنوان الخاطرة", titlePh: "مثلاً: رسالة إلى المطر", nameLabel: "اسم الكاتب أو لقبه",
     textLabel: "الخاطرة", textPh: "اكتب ما يجول في خاطرك…", own: "هذه الخاطرة من كتابتي",
   },
+  article: {
+    thanks: "وصلنا مقالك", again: "اكتب مقالاً آخر", send: "أرسل المقال",
+    titleLabel: "عنوان المقال", titlePh: "مثلاً: القراءة في زمن السرعة", nameLabel: "اسم الكاتب أو لقبه",
+    textLabel: "المقال", textPh: "اكتب مقالك هنا، واترك سطراً فارغاً بين الفقرات…", own: "هذا المقال من كتابتي",
+  },
   poem: {
     thanks: "وصلتنا قصيدتك", again: "شارك قصيدة أخرى", send: "أرسل القصيدة",
     titleLabel: "عنوان القصيدة", titlePh: "مثلاً: حنين إلى نجد", nameLabel: "اسم الشاعر أو لقبه",
@@ -74,6 +79,8 @@ function Count({ value, max }: { value: string; max: number }) {
 export function SubmitForm({ kind }: { kind: SubmissionKind }) {
   const isArt = kind === "art";
   const isPoem = kind === "poem";
+  const isArticle = kind === "article";
+  const maxText = isArticle ? LIMITS.articleText : LIMITS.text;
   const c = COPY[kind];
   const shelf = visitorShelf(kind);
   const shelfHref = shelf.href;
@@ -146,7 +153,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       <div className="vs-thanks" role="status">
         <div className="vs-star" aria-hidden>✦</div>
         <h2>{c.thanks}، شكراً لك</h2>
-        <p>ستظهر على رفّ «{shelf.name}» بعد مراجعتها، وعادةً لا يطول ذلك.</p>
+        <p>{isArticle ? `سيظهر في «${shelf.name}» بعد مراجعته، وعادةً لا يطول ذلك.` : `ستظهر في «${shelf.name}» بعد مراجعتها، وعادةً لا يطول ذلك.`}</p>
         <div className="vs-actions">
           <Link className="btn btn-primary" href={shelfHref}>العودة إلى الرفّ</Link>
           <button className="btn" type="button" onClick={() => { setState("idle"); setText(""); setAbout(""); setImg(null); }}>
@@ -201,13 +208,13 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
 
       {!isArt && (
         <label className="vs-field">
-          <span className="vs-label">{c.textLabel} <b className="req">مطلوبة</b><Count value={text} max={LIMITS.text} /></span>
+          <span className="vs-label">{c.textLabel} <b className="req">{isArticle ? "مطلوب" : "مطلوبة"}</b><Count value={text} max={maxText} /></span>
           <textarea
             name="text"
             required
             minLength={LIMITS.textMin}
-            maxLength={LIMITS.text}
-            rows={isPoem ? 14 : 12}
+            maxLength={maxText}
+            rows={isPoem ? 14 : isArticle ? 18 : 12}
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder={c.textPh}
@@ -269,7 +276,7 @@ export function SubmitForm({ kind }: { kind: SubmissionKind }) {
       )}
 
       <fieldset className="vs-optional">
-        <legend>مزاج {isArt ? "الرسمة" : isPoem ? "القصيدة" : "الخاطرة"} <i>اختياري، حتى ثلاثة</i></legend>
+        <legend>مزاج {isArt ? "الرسمة" : isPoem ? "القصيدة" : isArticle ? "المقال" : "الخاطرة"} <i>اختياري، حتى ثلاثة</i></legend>
         <small className="vs-hint">
           بأيّ شعور يُقرأ عملك؟ يقترحه مَرقوم على من يختار هذا الشعور في «بمَ تشعر اليوم؟».
         </small>

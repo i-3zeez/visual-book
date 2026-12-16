@@ -16,7 +16,7 @@ export const SHELF_SORTS: { id: ShelfSort; label: string; hint: string }[] = [
 const AUTHOR_LABELS: Record<string, string> = { art: "الرسّام", poetry: "الشاعر" };
 
 /** رفوف بلا ترتيب «النوع» (قرار المالك 12 ديسمبر): الشعر والخواطر */
-export const NO_CATEGORY_SHELVES = new Set(["poetry", "reflections"]);
+export const NO_CATEGORY_SHELVES = new Set(["poetry", "members"]);
 
 export function shelfSorts(shelf?: string) {
   const who = (shelf && AUTHOR_LABELS[shelf]) || "الكاتب";

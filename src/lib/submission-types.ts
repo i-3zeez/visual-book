@@ -2,7 +2,8 @@
 
 import type { MoodId } from "./moods";
 
-export type SubmissionKind = "reflection" | "art" | "poem";
+/** article = مقال (أُضيف 16 ديسمبر مع قسم «أقلام الأعضاء») */
+export type SubmissionKind = "reflection" | "article" | "art" | "poem";
 /** كل ما يمرّ على لوحة المراجعة: مشاركات الرفوف + مراجعات الكتب */
 export type EntryKind = SubmissionKind | "review";
 export type SubmissionStatus = "pending" | "approved" | "rejected";
@@ -69,6 +70,8 @@ export const LIMITS = {
   title: 120,
   textMin: 20,
   text: 8000,
+  /** المقال أطول من الخاطرة والقصيدة */
+  articleText: 20000,
   about: 1500,
   style: 120,
   occasion: 200,
@@ -81,8 +84,8 @@ export const LIMITS = {
   review: 3000,
 } as const;
 
-export const KIND_LABEL: Record<EntryKind, string> = { reflection: "خاطرة", art: "رسمة", poem: "قصيدة", review: "مراجعة كتاب" };
-export const isSubmissionKind = (k: unknown): k is SubmissionKind => k === "reflection" || k === "art" || k === "poem";
+export const KIND_LABEL: Record<EntryKind, string> = { reflection: "خاطرة", article: "مقال", art: "رسمة", poem: "قصيدة", review: "مراجعة كتاب" };
+export const isSubmissionKind = (k: unknown): k is SubmissionKind => k === "reflection" || k === "article" || k === "art" || k === "poem";
 export const ANONYMOUS = "زائر من مَرقوم";
 
 /** مشاركة العضو كما تظهر له في صفحة «حسابي» مع حالتها */

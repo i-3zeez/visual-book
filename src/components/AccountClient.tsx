@@ -10,7 +10,7 @@ import { BirthPicker } from "./BirthPicker";
 import { AccountShell } from "./AccountShell";
 import { isOwnerId } from "@/lib/owners";
 
-export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string }
+export interface AccountBook { slug: string; title: string; author: string; cover: string; pageIds: string[]; shelf?: string; section?: string }
 
 export const errMsg = (e: unknown, fallback: string) =>
   e instanceof TypeError ? "تعذّر الاتصال. تأكّد من الإنترنت وحاول مرة أخرى." : fallback;

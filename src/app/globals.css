@@ -2622,11 +2622,10 @@ html[data-lang="en"] .reader-bar :is(.site-nav > a, .nav-trigger) { font-size: 1
 .fair-facts { list-style: none; margin: 0 0 0.8rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; font-size: 1rem; }
 .fair-facts li { display: inline-flex; align-items: center; gap: 0.4rem; }
 .fair-ico { flex: none; color: var(--gold); }
-.fair-map { display: inline-flex; align-items: center; gap: 0.4rem; color: #fdf8ec; border-bottom: 1px dashed var(--gold-soft); }
-.fair-map:hover, .fair-map:focus-visible { color: var(--gold-soft); }
+.fair-map { display: inline-flex; align-items: center; gap: 0.4rem; }
 .fair-note { color: var(--gold-soft); }
 .fair-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.fair-actions .btn { border-style: dashed; color: #fdf8ec; border-color: rgba(232, 207, 150, 0.6); background: rgba(255, 255, 255, 0.04); }
+.fair-actions .btn { border-style: solid; color: #fdf8ec; border-color: rgba(232, 207, 150, 0.6); background: rgba(255, 255, 255, 0.04); }
 .fair-actions .btn:hover { border-color: var(--gold-soft); }
 .fair-actions .btn-primary { border-style: solid; background: var(--gold); border-color: var(--gold); color: #111827; font-weight: 700; }
 .fair-banner .btn { --shine-hi: var(--shine-ui-hi); --shine-lo: var(--shine-ui-lo); }
@@ -2641,6 +2640,15 @@ html[data-lang="en"] .reader-bar :is(.site-nav > a, .nav-trigger) { font-size: 1
 html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]::after {
   content: ""; display: block; position: absolute; inset: 0; margin: 0; font-size: inherit; transform: none;
 }
-.fair-ext { display: inline-block; margin-inline-start: 0.35em; font-size: 0.8em; font-family: system-ui, sans-serif; }
+/* روابط الشريط النصّية (الموقع ورابط الحجز): بلا سهم، خطّ متقطّع ذهبي يصير متّصلاً أبيض عند المرور
+   في كل السمات (البطاقة كحلية دائماً فلا تقلبها قاعدة الحبر كحلياً) — طلبه 16 ديسمبر */
+html:is([data-theme], :not([data-theme])) .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"] {
+  color: #fdf8ec; border-bottom: 1px dashed var(--gold-soft); padding-bottom: 0.1em;
+}
+html .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"]::after { content: none; }
+html:is([data-theme], :not([data-theme])) .fair-banner a.fair-link.fair-link[target="_blank"][href^="http"] { color: var(--gold-soft); font-weight: 700; }
+html:is([data-theme], :not([data-theme])) .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"]:is(:hover, :focus-visible, :focus) {
+  color: #fff; border-bottom: 1px solid #fff;
+}
 html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #fff; }
 html .fair-banner .fair-actions a.btn-primary[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #111827; }

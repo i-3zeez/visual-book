@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "palace",
+    "mood": "",
+    "description": "علي بك الكبير: تمهيد.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول",
+    "kind": "palace",
+    "mood": "",
+    "description": "علي بك الكبير: الفصل الأول.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

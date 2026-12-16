@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "field",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "النصح بالإخلاص",
+    "kind": "field",
+    "mood": "",
+    "description": "أمير لبنان: النصح بالإخلاص.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "بارقة الأمل",
+    "kind": "field",
+    "mood": "",
+    "description": "أمير لبنان: بارقة الأمل.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الغداء على الغدير",
+    "kind": "field",
+    "mood": "",
+    "description": "أمير لبنان: الغداء على الغدير.",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

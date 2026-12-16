@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "city",
+    "mood": "",
+    "description": "الأمين والمأمون: أبطال الرواية.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "في خان سمعان",
+    "kind": "city",
+    "mood": "",
+    "description": "الأمين والمأمون: في خان سمعان.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "القصر المأموني",
+    "kind": "city",
+    "mood": "",
+    "description": "الأمين والمأمون: القصر المأموني.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

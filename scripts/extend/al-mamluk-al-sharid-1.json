@@ -1,0 +1,35 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "desert",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "desert",
+    "mood": "",
+    "description": "المملوك الشارد: أبطال الرواية.",
+    "prompt": "Arabian desert with riders and dunes at sunset, orientalist painting, no text",
+    "moods": [
+     "loss"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "المملوك الشارد",
+    "kind": "desert",
+    "mood": "",
+    "description": "المملوك الشارد: المملوك الشارد.",
+    "prompt": "Arabian desert with riders and dunes at sunset, orientalist painting, no text",
+    "moods": [
+     "loss"
+    ]
+   }
+  ]
+ }
+}

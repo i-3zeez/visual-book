@@ -1,0 +1,95 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "palace",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "أبطال الرواية",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: أبطال الرواية.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "قرطبة وعبد الرحمن الناصر",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: قرطبة وعبد الرحمن الناصر.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "مكتبة في قرطبة",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: مكتبة في قرطبة.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "ياسر كبير الخصيان",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: ياسر كبير الخصيان.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "خازن كتب الحكم",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: خازن كتب الحكم.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "5": [
+   {
+    "title": "عابدة",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: عابدة.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ],
+  "6": [
+   {
+    "title": "عتاب",
+    "kind": "palace",
+    "mood": "",
+    "description": "عبد الرحمن الناصر: عتاب.",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "moods": [
+     "ambition"
+    ]
+   }
+  ]
+ }
+}

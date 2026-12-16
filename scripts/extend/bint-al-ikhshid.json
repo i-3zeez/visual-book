@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "river",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "كلمة",
+    "kind": "river",
+    "mood": "",
+    "description": "بنت الإخشيد: كلمة.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "أشخاص الرواية",
+    "kind": "river",
+    "mood": "",
+    "description": "بنت الإخشيد: أشخاص الرواية.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الأول",
+    "kind": "river",
+    "mood": "",
+    "description": "بنت الإخشيد: الفصل الأول.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "river",
+    "mood": "",
+    "description": "بنت الإخشيد: الفصل الثاني.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "river",
+    "mood": "",
+    "description": "بنت الإخشيد: الفصل الثالث.",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "moods": [
+     "love"
+    ]
+   }
+  ]
+ }
+}

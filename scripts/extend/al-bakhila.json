@@ -1,0 +1,59 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "تمهيد",
+    "kind": "city",
+    "mood": "",
+    "description": "البخيلة: تمهيد.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الأول",
+    "kind": "city",
+    "mood": "",
+    "description": "البخيلة: الفصل الأول.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثاني",
+    "kind": "city",
+    "mood": "",
+    "description": "البخيلة: الفصل الثاني.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "الفصل الثالث",
+    "kind": "city",
+    "mood": "",
+    "description": "البخيلة: الفصل الثالث.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "joy"
+    ]
+   }
+  ]
+ }
+}

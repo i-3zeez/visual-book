@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "shajarat-al-durr-zaydan-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "شجرة الدر:\n\nزوجة الملك الصالح.\n\nشوكار:\n\nجارية شجرة الدر.\n\nعز الدين أيبك التركماني:\n\nقائد الجيش.\n\nركن الدين بيبرس:\n\nأحد أمراء الجيش.\n\nسلافة التركية:\n\nجارية الملك الصالح.\n\nسحبان:\n\nتاجر أقمشة من بغداد.\n\nالمستعصم بالله:\n\nآخر الخلفاء العباسيين ببغداد\n\nالأمير أحمد (أبو بكر):\n\nولي عهد المستعصم\n\nبالله.\n\nهولاكو التتري:\n\nحفيد جنكيز خان.\n\nمؤيد الدين بن العلقمي:\n\nوزير المستعصم\n\nبالله.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "شجرة الدرّ: أبطال الرواية.",
+    "characters": [],
+    "setting": "river",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/shajarat-al-durr-zaydan-1/images/001.svg",
+    "alt": "شجرة الدرّ: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "the Nile at dusk with feluccas and palms, old Cairo, romantic painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

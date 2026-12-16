@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "adhra-al-hind-1",
+  "number": 1,
+  "chapter": "الحوادث في الهند",
+  "text": "الفصل الأول",
+  "scene": {
+    "title": "الحوادث في الهند",
+    "description": "عذراء الهند: الحوادث في الهند.",
+    "characters": [],
+    "setting": "sea",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/adhra-al-hind-1/images/001.svg",
+    "alt": "عذراء الهند: الحوادث في الهند.",
+    "status": "placeholder",
+    "prompt": "an ancient sailing ship on a calm sea at dusk, romantic painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "wonder"
+  ]
+}

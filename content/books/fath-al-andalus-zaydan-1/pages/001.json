@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "fath-al-andalus-zaydan-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "رودريك:\n\nملك القوط.\n\nألفونس:\n\nخطيب فلورندا وابن غيطشة ملك الإسبان.\n\nفلورندا:\n\nخطيبة ألفونس وابنة الكونت يوليان حاكم سبتة.\n\nالكونت يوليان:\n\nحاكم سبتة ووالد فلورندا.\n\nطارق بن زياد:\n\nوالي طنجة وقائد الجيوش الإسلامية.\n\nالأب مرتين:\n\nأحد أتباع الملك رودريك.\n\nالميتروبوليت أوباس:\n\nعم ألفونس.\n\nيعقوب:\n\nخادم ألفونس.\n\nسليمان:\n\nمن أتباع الكونت يوليان.\n\nبربارة:\n\nخالة فلورندا ومربيتها.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "فتح الأندلس: أبطال الرواية.",
+    "characters": [],
+    "setting": "palace",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/fath-al-andalus-zaydan-1/images/001.svg",
+    "alt": "فتح الأندلس: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "an old Islamic palace courtyard with arches and lanterns, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "ambition"
+  ]
+}

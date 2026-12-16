@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "jihad-al-muhibbin-1",
+  "number": 1,
+  "chapter": "أبطال الرواية",
+  "text": "سليم:\n\nمحام شاب بالقاهرة.\n\nحبيب:\n\nموظف حكومي بالقاهرة ومقيم بحلوان.\n\nسلمى:\n\nخطيبة سليم.\n\nأدما:\n\nخطيبة حبيب.\n\nشفيقة:\n\nأخت حبيب.\n\nسليمان:\n\nوالد سلمى.\n\nسعيد:\n\nوالد أدما.\n\nفؤاد:\n\nشقيق سليم ومقيم بالإسكندرية مع أمهما.\n\nداود:\n\nتاجر إسكندري بالقاهرة.\n\nوردة:\n\nأرملة غنية بالإسكندرية.\n\nإميلي:\n\nابنة وردة.",
+  "scene": {
+    "title": "أبطال الرواية",
+    "description": "جهاد المحبّين: أبطال الرواية.",
+    "characters": [],
+    "setting": "city",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/jihad-al-muhibbin-1/images/001.svg",
+    "alt": "جهاد المحبّين: أبطال الرواية.",
+    "status": "placeholder",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "love"
+  ]
+}

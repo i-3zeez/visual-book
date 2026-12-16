@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "city",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "خوف",
+    "kind": "city",
+    "mood": "",
+    "description": "خاتمة المطاف: خوف.",
+    "prompt": "an old Arab city street with markets and minarets, orientalist painting, no text",
+    "moods": [
+     "sorrow"
+    ]
+   }
+  ]
+ }
+}

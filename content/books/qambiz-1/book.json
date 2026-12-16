@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "slug": "qambiz-1",
+  "title": "قمبيز",
+  "subtitle": "الجزء الأول · الفصل الأوّل",
+  "author": "أحمد شوقي",
+  "authorDates": "1868–1932",
+  "language": "ar",
+  "era": "مصر الحديثة",
+  "year": 1931,
+  "category": "مسرحية شعرية",
+  "description": "ملك الفرس قمبيز يخطب ابنة فرعون أمازيس، فيُرسل إليه غيرها، فيغزو مصر. مسرحية شوقي الشعرية.",
+  "longDescription": [
+    "تعود مسرحية «قمبيز» إلى غزو الفرس لمصر في القرن السادس قبل الميلاد، كما رواه هيرودوت.",
+    "يضمّ هذا الجزء: التمهيد والفصل الأوّل."
+  ],
+  "cover": {
+    "src": "/books/qambiz-1/cover.svg",
+    "alt": "غلاف قمبيز",
+    "overlayTitle": true
+  },
+  "accentColor": "#4b2a5f",
+  "tags": [
+    "مسرح شعري",
+    "أحمد شوقي",
+    "مصر القديمة"
+  ],
+  "moods": [
+    "pride",
+    "revolt"
+  ],
+  "source": {
+    "name": "«قمبيز» لـأحمد شوقي، نسخة مؤسسة هنداوي عبر مدوّنة OpenITI",
+    "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Qambiz/1359AhmadShawqi.Qambiz.Hindawi062425297-ara1",
+    "retrieved": "2026-12-15",
+    "license": "توفي المؤلّف سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "fidelityNote": "النص كما في طبعة مؤسسة هنداوي بعد حذف صفحة العنوان والفهرس وأرقام الصفحات والحواشي. هذا الجزء من أوّل العمل، وتتبعه أجزاء."
+  },
+  "status": "published",
+  "shelf": "books",
+  "section": "novels",
+  "pageCount": 11,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011"
+  ],
+  "artDirection": {
+    "style": "لوحات المستشرقين الواقعية الدافئة للقصور والأسواق والصحارى، ألوان دافئة وذهب.",
+    "promptPrefix": "warm painterly illustration, no text",
+    "negativePrompt": "cartoon, nudity, gore, crosses, churches, text, watermark",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1932,
+    "authorDeathNote": "توفي بالقاهرة في 14 أكتوبر 1932م",
+    "firstPublicationYear": 1931,
+    "firstPublicationNote": "نُشر في حياة المؤلّف",
+    "termBasis": "death",
+    "applicableTerm": 50,
+    "contributors": [
+      {
+        "role": "digital-edition",
+        "name": "مؤسسة هنداوي عبر مدوّنة OpenITI",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النص المجرّد وحده من مدوّنة OpenITI. المدوّنة تنشر نسخها بترخيص CC BY-NC-SA 4.0 غير التجاري (فيما نعلم)؛ يُحسم قبل البيع."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1932م، فمضى على وفاته أكثر من خمسين سنة (المعيار السعودي) وأكثر من سبعين: النص ملك عام.",
+    "commercialUse": "conditional",
+    "commercialConditions": "الموقع مجاني حالياً. قبل البيع: التحقق من ترخيص النسخة الرقمية في مدوّنة OpenITI، أو مطابقة النص بطبعة ورقية في الملكية العامة.",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "الملف المصدر في مدوّنة OpenITI (رابط)",
+        "url": "https://github.com/OpenITI/1375AH/blob/master/data/1359AhmadShawqi/1359AhmadShawqi.Qambiz/1359AhmadShawqi.Qambiz.Hindawi062425297-ara1",
+        "date": "2026-12-15"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. المؤلّف توفي 1932م فالنص خارج الحماية بمعياري +50 و+70. التحفّظ على النسخة الرقمية كسائر نسخ OpenITI."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15T23:58:38Z) بعد عرض قائمة رفّ الروايات والمسرح (٥٧ عملاً) ومصادرها."
+      }
+    ]
+  }
+}

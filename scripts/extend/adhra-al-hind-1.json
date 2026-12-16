@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "sea",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الحوادث في الهند",
+    "kind": "sea",
+    "mood": "",
+    "description": "عذراء الهند: الحوادث في الهند.",
+    "prompt": "an ancient sailing ship on a calm sea at dusk, romantic painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "جزيرة العذارى",
+    "kind": "sea",
+    "mood": "",
+    "description": "عذراء الهند: جزيرة العذارى.",
+    "prompt": "an ancient sailing ship on a calm sea at dusk, romantic painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الببغاء الأسود",
+    "kind": "sea",
+    "mood": "",
+    "description": "عذراء الهند: الببغاء الأسود.",
+    "prompt": "an ancient sailing ship on a calm sea at dusk, romantic painting, no text",
+    "moods": [
+     "wonder"
+    ]
+   }
+  ]
+ }
+}

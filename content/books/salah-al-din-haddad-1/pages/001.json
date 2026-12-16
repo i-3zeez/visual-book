@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "salah-al-din-haddad-1",
+  "number": 1,
+  "chapter": "أسماء الممثلين",
+  "text": "صلاح الدين:\n\nسلطان العرب.\n\nعماد الدين:\n\nنديمه.\n\nبكر، زيد، خالد، حسان، عامر:\n\nوزراؤه.\n\nريكاردوس قلب الأسد:\n\nملك الإنكليز.\n\nملك فرنسا، ملك النمسا.\n\nالماركيز دي منسرات:\n\nمزاحم وليم على جوليا (شاب).\n\nوليم:\n\nعاشق جوليا (ويظهر ولي عهد اسكوتلندا).\n\nالملكة:\n\nامرأة قلب الأسد.\n\nجوليا:\n\nأخت قلب الأسد.\n\nمارتين:\n\nخادم جوليا.\n\nديفو:\n\nنديم قلب الأسد.\n\nالكونت دي ملبورن:\n\nسفير اسكوتلندا.\n\nضابط إنكليزي.\n\nأوجين:\n\nخادمة جوليا.\n\nخدم وأتباع وجنود على قدر الإمكان.",
+  "scene": {
+    "title": "أسماء الممثلين",
+    "description": "صلاح الدين الأيوبي: أسماء الممثلين.",
+    "characters": [],
+    "setting": "field",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/salah-al-din-haddad-1/images/001.svg",
+    "alt": "صلاح الدين الأيوبي: أسماء الممثلين.",
+    "status": "placeholder",
+    "prompt": "a medieval battlefield camp with tents and banners at dusk, orientalist painting, no text",
+    "motion": {
+      "from": {
+        "scale": 1.1,
+        "x": -1,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.03,
+        "x": 1,
+        "y": 0
+      },
+      "origin": "45% 50%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "loyalty"
+  ]
+}

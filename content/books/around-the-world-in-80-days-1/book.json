@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "around-the-world-in-80-days-1",
+  "title": "حول العالم في ثمانين يوماً",
+  "subtitle": "الجزء الأول · الرهان يبدأ",
+  "author": "جول فيرن",
+  "authorDates": "1828–1905",
+  "year": 1872,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "لندن، 1872",
+  "description": "فيلياس فوغ، الإنجليزي الدقيق كالساعة، يستخدم خادماً فرنسياً جديداً اسمه باسبارتو، قبل أن يقلب رهانٌ في النادي حياتهما. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "رواية المغامرة الشهيرة عن رجل يراهن على أن يطوف حول الأرض في ثمانين يوماً.",
+    "الجزء الأول: الفصلان الأوّل والثاني، وفيهما صورة فوغ وعاداته، ودخول باسبارتو في خدمته."
+  ],
+  "cover": {
+    "src": "/books/around-the-world-in-80-days-1/cover.svg",
+    "alt": "غلاف حول العالم في ثمانين يوماً",
+    "overlayTitle": true
+  },
+  "accentColor": "#1e3346",
+  "tags": [
+    "رواية",
+    "رواية فرنسية",
+    "جول فيرن",
+    "مغامرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "ambition",
+    "wonder",
+    "friendship"
+  ],
+  "source": {
+    "name": "Le Tour du monde en quatre-vingts jours — Jules Verne (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Le-tour-du-monde-en-quatre-vingts-jours_800",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1905، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصلين الأوّل والثاني بلا حذف. التالي: الفصل الثالث (الحديث في نادي الإصلاح والرهان).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات فرنسية من القرن التاسع عشر: موانئ وشوارع حجرية، ومراكب شراعية، وضوء المساء على الأسطح، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century french painting, stone streets and harbours, sailing ships, evening light on rooftops, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1905,
+    "authorDeathNote": "24 مارس 1905، أميان",
+    "firstPublicationYear": 1872,
+    "firstPublicationNote": "نُشرت مسلسلة في صحيفة Le Temps سنة 1872، ثم كتاباً 1873",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Le Tour du monde en quatre-vingts jours — Jules Verne (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1905، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Le-tour-du-monde-en-quatre-vingts-jours_800",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

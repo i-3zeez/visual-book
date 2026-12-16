@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "slug": "black-beauty-1",
+  "title": "الجمال الأسود",
+  "subtitle": "الجزء الأول · بيتي الأوّل",
+  "author": "آنا سيويل",
+  "authorDates": "1820–1878",
+  "year": 1877,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "الريف الإنجليزي، القرن التاسع عشر",
+  "description": "مُهر أسود يروي بنفسه أيّامه الأولى في مرج قرب بركة، ووصايا أمّه، ثم يوم صيد ينتهي بمأساة. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "سيرة حصان يرويها بلسانه، كتبتها آنا سيويل دعوةً إلى الرفق بالخيل.",
+    "الجزء الأول: الفصلان الأوّل والثاني، البيت الأوّل والصيد."
+  ],
+  "cover": {
+    "src": "/books/black-beauty-1/cover.svg",
+    "alt": "غلاف الجمال الأسود",
+    "overlayTitle": true
+  },
+  "accentColor": "#22282e",
+  "tags": [
+    "رواية",
+    "رواية إنجليزية",
+    "حيوانات",
+    "الرفق بالحيوان",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "tenderness",
+    "innocence",
+    "sorrow"
+  ],
+  "source": {
+    "name": "Black Beauty — Anna Sewell (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Black-Beauty_271",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1878، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصلين الأوّل والثاني؛ صار «جرس الكنيسة» «أجراس الحِداد»، و«فناء الكنيسة» «المقبرة». التالي: الفصل الثالث (ترويضي).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 3,
+  "pages": [
+    "001",
+    "002",
+    "003"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرن التاسع عشر: ريف أخضر، وبيوت حجرية، وسواحل غائمة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century english painting, green countryside, stone cottages, cloudy coasts, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1878,
+    "authorDeathNote": "25 أبريل 1878، نورفك",
+    "firstPublicationYear": 1877,
+    "firstPublicationNote": "لندن، 1877",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Black Beauty — Anna Sewell (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1878، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Black-Beauty_271",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

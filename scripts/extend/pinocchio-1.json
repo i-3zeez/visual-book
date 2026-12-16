@@ -1,0 +1,47 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "room",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: المعلّم كرزة النجّار يجد قطعة خشب تبكي وتضحك كالطفل",
+    "kind": "room",
+    "mood": "",
+    "description": "مغامرات بينوكيو: الفصل الأول: المعلّم كرزة النجّار يجد قطعة خشب تبكي وتضحك كالطفل.",
+    "prompt": "19th century italian painting, tuscan village, wooden carpenter's workshop, hills and cypress trees, no people, no text",
+    "moods": [
+     "innocence"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الفصل الثاني: المعلّم كرزة يهدي قطعة الخشب إلى صديقه جيبيتو",
+    "kind": "room",
+    "mood": "",
+    "description": "مغامرات بينوكيو: الفصل الثاني: المعلّم كرزة يهدي قطعة الخشب إلى صديقه جيبيتو.",
+    "prompt": "19th century italian painting, tuscan village, wooden carpenter's workshop, hills and cypress trees, no people, no text",
+    "moods": [
+     "innocence"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "الفصل الثالث: جيبيتو يصنع الدمية ويسمّيها بينوكيو",
+    "kind": "room",
+    "mood": "",
+    "description": "مغامرات بينوكيو: الفصل الثالث: جيبيتو يصنع الدمية ويسمّيها بينوكيو.",
+    "prompt": "19th century italian painting, tuscan village, wooden carpenter's workshop, hills and cypress trees, no people, no text",
+    "moods": [
+     "innocence"
+    ]
+   }
+  ]
+ }
+}

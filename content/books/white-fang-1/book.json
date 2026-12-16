@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "white-fang-1",
+  "title": "الناب الأبيض",
+  "subtitle": "الجزء الأول · في أثر اللحم",
+  "author": "جاك لندن",
+  "authorDates": "1876–1916",
+  "year": 1906,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "البرّية الشمالية",
+  "description": "رجلان يجرّان تابوتاً على زلّاجة في صمت الشمال، والذئاب الجائعة تتبعهما ليلة بعد ليلة وتنقص كلابهما واحداً بعد واحد. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "رواية الذئب الهجين «الناب الأبيض» من البرّية إلى عالم البشر، وهي مرآة «نداء البرّية».",
+    "الجزء الأول: الفصل الأول من القسم الأول، بِل وهنري والقطيع الجائع."
+  ],
+  "cover": {
+    "src": "/books/white-fang-1/cover.svg",
+    "alt": "غلاف الناب الأبيض",
+    "overlayTitle": true
+  },
+  "accentColor": "#26303a",
+  "tags": [
+    "رواية",
+    "رواية أمريكية",
+    "حيوانات",
+    "الشمال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "anxiety",
+    "patience",
+    "solitude"
+  ],
+  "source": {
+    "name": "White Fang — Jack London (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/White-Fang_910",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1916، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول من القسم الأول بلا حذف. التالي: الفصل الثاني (الذئبة).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات من القرن التاسع عشر للشمال البارد: غابات صنوبر، وثلوج، وأنهار متجمّدة، وسماء رمادية، بلا أشخاص.",
+    "promptPrefix": "19th century painting of the frozen north, pine forests, snow, frozen rivers, grey sky, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1916,
+    "authorDeathNote": "22 نوفمبر 1916، كاليفورنيا",
+    "firstPublicationYear": 1906,
+    "firstPublicationNote": "مسلسلة ثم كتاباً، 1906",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "White Fang — Jack London (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1916، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/White-Fang_910",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

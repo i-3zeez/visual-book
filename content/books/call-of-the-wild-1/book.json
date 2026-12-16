@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "call-of-the-wild-1",
+  "title": "نداء البرّية",
+  "subtitle": "الجزء الأول · إلى البدائية",
+  "author": "جاك لندن",
+  "authorDates": "1876–1916",
+  "year": 1903,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "كاليفورنيا ويوكون، 1897",
+  "description": "بَك، كلب ضخم مدلّل في مزرعة القاضي ميلر بكاليفورنيا، يبيعه خادم مقامر فيُشحن إلى الشمال المتجمّد حيث «قانون الهراوة والناب». بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "رواية الكلب بَك الذي ينتقل من الدفء والدلال إلى قسوة الشمال زمن حمّى الذهب.",
+    "الجزء الأول: الفصل الأول حتى أيّام القطار، حين لم يأكل ولم يشرب."
+  ],
+  "cover": {
+    "src": "/books/call-of-the-wild-1/cover.svg",
+    "alt": "غلاف نداء البرّية",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3440",
+  "tags": [
+    "رواية",
+    "رواية أمريكية",
+    "حيوانات",
+    "الشمال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "freedom",
+    "loss",
+    "patience"
+  ],
+  "source": {
+    "name": "The Call of the Wild — Jack London (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-Call-of-the-Wild_215",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1916، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة متّصلة من أوّل الفصل الأول إلى «لم يأكل ولم يشرب» بلا حذف. التالي: بقيّة الفصل الأول (الرجل ذو الكنزة الحمراء).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات من القرن التاسع عشر للشمال البارد: غابات صنوبر، وثلوج، وأنهار متجمّدة، وسماء رمادية، بلا أشخاص.",
+    "promptPrefix": "19th century painting of the frozen north, pine forests, snow, frozen rivers, grey sky, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1916,
+    "authorDeathNote": "22 نوفمبر 1916، كاليفورنيا",
+    "firstPublicationYear": 1903,
+    "firstPublicationNote": "نيويورك، 1903",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Call of the Wild — Jack London (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1916، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Call-of-the-Wild_215",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

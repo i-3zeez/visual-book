@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "slug": "gullivers-travels-1",
+  "title": "رحلات غليفر",
+  "subtitle": "الجزء الأول · الوصول إلى ليليبوت",
+  "author": "جوناثان سويفت",
+  "authorDates": "1667–1745",
+  "year": 1726,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "إنجلترا، القرن الثامن عشر",
+  "description": "الجرّاح لِمويل غليفر يغرق مركبه فيصحو على شاطئ مقيّداً بآلاف الخيوط، وحوله أقوام لا يزيد طول الواحد منهم على إصبع. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "رحلات غليفر الخيالية الساخرة إلى بلاد الأقزام والعمالقة وغيرها.",
+    "الجزء الأول: الفصل الأول من الرحلة إلى ليليبوت، من نشأة غليفر إلى أسره ونقله إلى العاصمة."
+  ],
+  "cover": {
+    "src": "/books/gullivers-travels-1/cover.svg",
+    "alt": "غلاف رحلات غليفر",
+    "overlayTitle": true
+  },
+  "accentColor": "#2a3a3e",
+  "tags": [
+    "رواية",
+    "رواية إنجليزية",
+    "سخرية",
+    "رحلات خيالية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "perplexity",
+    "freedom"
+  ],
+  "source": {
+    "name": "Gulliver's Travels — Jonathan Swift (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Gulliver-s-Travels_829",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1745، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول؛ لُطّف موضع قضاء الحاجة إلى «وأستريح». التالي: الفصل الثاني (الإمبراطور يزور غليفر).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 7,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007"
+  ],
+  "artDirection": {
+    "style": "لوحات بحرية من القرن التاسع عشر: سفن شراعية، وأمواج، وسواحل صخرية تحت سماء متقلّبة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century marine painting, sailing ships, waves, rocky coasts under changing sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1745,
+    "authorDeathNote": "19 أكتوبر 1745، دبلن",
+    "firstPublicationYear": 1726,
+    "firstPublicationNote": "لندن، 1726",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Gulliver's Travels — Jonathan Swift (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1745، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Gulliver-s-Travels_829",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "snow",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "في ديوانٍ من الدواوين",
+    "kind": "snow",
+    "mood": "",
+    "description": "المعطف: في ديوانٍ من الدواوين.",
+    "prompt": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "title": "الناسخ",
+    "kind": "snow",
+    "mood": "",
+    "description": "المعطف: الناسخ.",
+    "prompt": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "title": "حياة أكاكي أكاكيفيتش",
+    "kind": "snow",
+    "mood": "",
+    "description": "المعطف: حياة أكاكي أكاكيفيتش.",
+    "prompt": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "3": [
+   {
+    "title": "العدوّ الشماليّ",
+    "kind": "snow",
+    "mood": "",
+    "description": "المعطف: العدوّ الشماليّ.",
+    "prompt": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "title": "بتروفيتش الخيّاط",
+    "kind": "snow",
+    "mood": "",
+    "description": "المعطف: بتروفيتش الخيّاط.",
+    "prompt": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "moods": [
+     "solitude"
+    ]
+   }
+  ]
+ }
+}

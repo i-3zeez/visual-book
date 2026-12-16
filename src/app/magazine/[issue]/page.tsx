@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LiveFilter } from "@/components/LiveFilter";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${issue.title} — مجلّة مَرقوم الشهرية، العدد ${issue.number}`,
     description: issue.coverLine,
-    openGraph: { images: [magImageUrl(issue.cover, 1200)] },
+    openGraph: { images: OG_IMAGES },
   };
 }
 

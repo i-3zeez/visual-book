@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${r.name} — مدينة الأسبوع`,
     description: r.tagline,
     alternates: { canonical: cityReportHref(r.id) },
-    openGraph: { title: `${r.name} — مدينة الأسبوع في مَرقوم`, description: r.tagline, images: [cityImageUrl(r.hero, 1200)], type: "article" },
+    openGraph: { title: `${r.name} — مدينة الأسبوع في مَرقوم`, description: r.tagline, images: OG_IMAGES, type: "article" },
   };
 }
 

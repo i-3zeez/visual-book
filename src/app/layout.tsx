@@ -1,5 +1,6 @@
 import { LangRoot } from "@/components/LangRoot";
 import type { Metadata, Viewport } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
 import "@fontsource/aref-ruqaa/400.css";
@@ -33,7 +34,9 @@ export const metadata: Metadata = {
     siteName: "مَرقوم",
     title: "مَرقوم — موسوعة الثقافة الرقمية",
     description: "نصوص أدبية خالدة تُقرأ وتُرى.",
+    images: OG_IMAGES,
   },
+  twitter: { card: "summary_large_image", images: OG_IMAGES },
 };
 
 export const viewport: Viewport = {

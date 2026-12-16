@@ -79,6 +79,30 @@
     {
       "title": "الطريق المسدود",
       "kind": "رواية"
+    },
+    {
+      "title": "لا تطفئ الشمس",
+      "kind": "رواية"
+    },
+    {
+      "title": "شيء في صدري",
+      "kind": "رواية"
+    },
+    {
+      "title": "النظارة السوداء",
+      "kind": "قصص"
+    },
+    {
+      "title": "أبي فوق الشجرة",
+      "kind": "قصة"
+    },
+    {
+      "title": "بئر الحرمان",
+      "kind": "قصة"
+    },
+    {
+      "title": "لن أعيش في جلباب أبي",
+      "kind": "رواية"
     }
   ],
   "journeys": [
@@ -97,6 +121,15 @@
       "to": "abdel-halim-hafez",
       "type": "inspired",
       "note": "مثّل عبد الحليم حافظ «الوسادة الخالية» (1957) و«أبي فوق الشجرة» (1969) عن قصص إحسان.",
+      "source": {
+        "name": "Wikipedia — Ihsan Abdel Quddous",
+        "url": "https://en.wikipedia.org/wiki/Ihsan_Abdel_Quddous"
+      }
+    },
+    {
+      "to": "rose-al-youssef",
+      "type": "family",
+      "note": "أمّه فاطمة اليوسف مؤسّسة مجلة «روز اليوسف»، ورأس تحريرها بعدها.",
       "source": {
         "name": "Wikipedia — Ihsan Abdel Quddous",
         "url": "https://en.wikipedia.org/wiki/Ihsan_Abdel_Quddous"

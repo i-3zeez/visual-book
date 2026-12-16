@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,7 +7,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { MagFigure, MagazineBody } from "@/components/MagazineBody";
 import { MagSides } from "@/components/MagSides";
 import { resolvePlayTokens } from "@/lib/work-plays";
-import { articleHref, getArticle, getIssue, getIssueArticles, getIssues, issueHref, linkedPeople, magImageUrl } from "@/lib/magazine";
+import { articleHref, getArticle, getIssue, getIssueArticles, getIssues, issueHref, linkedPeople } from "@/lib/magazine";
 import { arabicNumber } from "@/lib/text";
 import { getPersonLinker } from "@/lib/person-links";
 import "@/app/art.css";
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${a.title} — مجلّة مَرقوم الشهرية`,
     description: a.dek,
-    openGraph: { type: "article", images: [magImageUrl(a.hero, 1200)] },
+    openGraph: { type: "article", images: OG_IMAGES },
   };
 }
 

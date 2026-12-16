@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -54,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!e) return {};
   const title = `${e.title} — ${getBranch(branch)!.name}`;
   const description = e.summary.replace(/\[\[|\]\]/g, "");
-  return { title, description, alternates: { canonical: `/sciences/${branch}/${slug}` }, openGraph: { title, description, type: "article" } };
+  return { title, description, alternates: { canonical: `/sciences/${branch}/${slug}` }, openGraph: { title, description, type: "article", images: OG_IMAGES } };
 }
 
 export default async function ScienceEntryPage({ params }: Props) {

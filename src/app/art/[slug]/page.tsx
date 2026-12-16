@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { artImageUrl, commonsPage, getAllArtworks, getArtSlugs, getArtwork } from "@/lib/art";
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${art.title} — ${art.artist.name}`,
     description: art.summary,
-    openGraph: { images: [artImageUrl(art.image, 1200)] },
+    openGraph: { images: OG_IMAGES },
   };
 }
 

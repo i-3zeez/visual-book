@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "ship",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: مرسيليا، الوصول",
+    "kind": "ship",
+    "mood": "",
+    "description": "الكونت دي مونت كريستو: الفصل الأول: مرسيليا، الوصول.",
+    "prompt": "19th century marine painting, sailing ships, waves, rocky coasts under changing sky, no people in foreground, no text",
+    "moods": [
+     "loyalty"
+    ]
+   }
+  ]
+ }
+}

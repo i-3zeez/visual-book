@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "slug": "count-of-monte-cristo-1",
+  "title": "الكونت دي مونت كريستو",
+  "subtitle": "الجزء الأول · مرسيليا، الوصول",
+  "author": "ألكسندر دوما",
+  "authorDates": "1802–1870",
+  "year": 1844,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "مرسيليا، 1815",
+  "description": "سنة 1815 تدخل السفينة «فرعون» ميناء مرسيليا وعلى ظهرها البحّار الشابّ إدمون دانتيس، وقد مات قبطانها في الطريق، فيلقاه صاحب السفينة بالخبر والوعد. بترجمة عربية خاصة بمَرقوم عن الأصل الفرنسي.",
+  "longDescription": [
+    "رواية الظلم والصبر والوفاء عن إدمون دانتيس الذي يُسجن ظلماً ثم يعود باسم جديد.",
+    "الجزء الأول: الفصل الأول، وصول «فرعون» إلى مرسيليا وحديث دانتيس مع موريل ودانغلار."
+  ],
+  "cover": {
+    "src": "/books/count-of-monte-cristo-1/cover.svg",
+    "alt": "غلاف الكونت دي مونت كريستو",
+    "overlayTitle": true
+  },
+  "accentColor": "#1d2f44",
+  "tags": [
+    "رواية",
+    "رواية فرنسية",
+    "ألكسندر دوما",
+    "مغامرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "loyalty",
+    "hope",
+    "ambition"
+  ],
+  "source": {
+    "name": "Le Comte de Monte-Cristo, tome I — Alexandre Dumas (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Le-comte-de-Monte-Cristo-Tome-I_17989",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول. صارت «كنيسة نوتردام دو لا غارد» «المرصد القائم على تلّة لا غارد»، و«صليب الشرف» «وسام الشرف»، وحُذفت دعابة عابرة عن «العشيقة». التالي: الفصل الثاني (الأب والابن).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الفرنسي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 6,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006"
+  ],
+  "artDirection": {
+    "style": "لوحات بحرية من القرن التاسع عشر: سفن شراعية، وأمواج، وسواحل صخرية تحت سماء متقلّبة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century marine painting, sailing ships, waves, rocky coasts under changing sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1870,
+    "authorDeathNote": "5 ديسمبر 1870، بوي قرب دييب",
+    "firstPublicationYear": 1844,
+    "firstPublicationNote": "مسلسلة 1844–1846",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Le Comte de Monte-Cristo, tome I — Alexandre Dumas (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1870، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Le-comte-de-Monte-Cristo-Tome-I_17989",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

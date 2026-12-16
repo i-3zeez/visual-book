@@ -70,12 +70,14 @@
     {
       "title": "عشرون ألف فرسخ تحت الماء",
       "year": 1870,
-      "kind": "رواية"
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "twenty-thousand-leagues-1"}
     },
     {
       "title": "حول العالم في ثمانين يوماً",
       "year": 1872,
-      "kind": "رواية"
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "around-the-world-in-80-days-1"}
     }
   ],
   "relations": [

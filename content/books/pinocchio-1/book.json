@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "pinocchio-1",
+  "title": "مغامرات بينوكيو",
+  "subtitle": "الجزء الأول · قطعة خشب تتكلّم",
+  "author": "كارلو كولودي",
+  "authorDates": "1826–1890",
+  "year": 1883,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "توسكانا، القرن التاسع عشر",
+  "description": "قطعة خشب تبكي وتضحك في ورشة المعلّم كرزة، فيهديها إلى جيبيتو الفقير، فيصنع منها دمية يسمّيها بينوكيو، فلا تكاد تكتمل حتى تهرب. بترجمة عربية خاصة بمَرقوم عن الأصل الإيطالي.",
+  "longDescription": [
+    "حكاية الدمية الخشبية الشقيّة التي يطول أنفها، وطريقها الطويل إلى أن تصير ولداً.",
+    "الجزء الأول: الفصول الثلاثة الأولى، من قطعة الخشب إلى هرب الدمية."
+  ],
+  "cover": {
+    "src": "/books/pinocchio-1/cover.svg",
+    "alt": "غلاف مغامرات بينوكيو",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2a1e",
+  "tags": [
+    "رواية",
+    "رواية إيطالية",
+    "أدب الأطفال",
+    "خيال",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "innocence",
+    "joy",
+    "tenderness"
+  ],
+  "source": {
+    "name": "Le avventure di Pinocchio — Carlo Collodi (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Le-avventure-di-Pinocchio-Storia-di-un-burattino_52484",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1890، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصول I–III بلا حذف. التالي: الفصل الرابع (الصرصار المتكلّم).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإيطالي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إيطالية من القرن التاسع عشر: قرية توسكانية، وورشة نجّار خشبية، وتلال وأشجار سرو، بلا أشخاص.",
+    "promptPrefix": "19th century italian painting, tuscan village, wooden carpenter's workshop, hills and cypress trees, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1890,
+    "authorDeathNote": "26 أكتوبر 1890، فلورنسا",
+    "firstPublicationYear": 1883,
+    "firstPublicationNote": "مسلسلة 1881–1882، وكتاباً 1883",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Le avventure di Pinocchio — Carlo Collodi (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1890، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Le-avventure-di-Pinocchio-Storia-di-un-burattino_52484",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

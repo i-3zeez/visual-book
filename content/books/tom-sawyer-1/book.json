@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "tom-sawyer-1",
+  "title": "مغامرات توم سوير",
+  "subtitle": "الجزء الأول · توم يلعب ويتشاجر ويختبئ",
+  "author": "مارك توين",
+  "authorDates": "1835–1910",
+  "year": 1876,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "بلدة على المسيسيبي، أربعينيات القرن التاسع عشر",
+  "description": "العمّة بولي تبحث عن توم في كلّ مكان، وهو يفلت منها بحيلة، ثم يتعارك مع صبيّ غريب أنيق الثياب. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "رواية الطفولة والشقاوة على ضفاف المسيسيبي.",
+    "الجزء الأول: الفصل الأول، توم وعمّته وأخوه سِد، والعراك مع الفتى الغريب."
+  ],
+  "cover": {
+    "src": "/books/tom-sawyer-1/cover.svg",
+    "alt": "غلاف مغامرات توم سوير",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a3020",
+  "tags": [
+    "رواية",
+    "رواية أمريكية",
+    "أدب الأطفال",
+    "مغامرات",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "joy",
+    "innocence",
+    "freedom"
+  ],
+  "source": {
+    "name": "The Adventures of Tom Sawyer — Mark Twain (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-Adventures-of-Tom-Sawyer_74",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1910، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول؛ صارت آيات الإنجيل في كلام العمّة أمثالاً سائرة. التالي: الفصل الثاني (طلاء السياج).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات أمريكية من القرن التاسع عشر: بلدة على نهر المسيسيبي، وسياج خشبي، وأشجار، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century american painting, small town on the mississippi river, wooden fence, trees, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1910,
+    "authorDeathNote": "21 أبريل 1910، كونيتيكت",
+    "firstPublicationYear": 1876,
+    "firstPublicationNote": "1876",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Adventures of Tom Sawyer — Mark Twain (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1910، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Adventures-of-Tom-Sawyer_74",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

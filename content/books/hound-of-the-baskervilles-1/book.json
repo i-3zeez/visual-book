@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "slug": "hound-of-the-baskervilles-1",
+  "title": "كلب آل باسكرفيل",
+  "subtitle": "الجزء الأول · السيّد شيرلوك هولمز",
+  "author": "آرثر كونان دويل",
+  "authorDates": "1859–1930",
+  "year": 1902,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "لندن، 1889",
+  "description": "عصا نسيها زائر في شقّة شارع بيكر، يستنبط منها هولمز وواطسون صورة صاحبها قبل أن يدقّ الباب. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "أشهر روايات شيرلوك هولمز: لعنة قديمة وكلب أسطوري في مستنقعات ديفون.",
+    "الجزء الأول: الفصل الأول، لعبة الاستنباط حول عصا الدكتور مورتيمر."
+  ],
+  "cover": {
+    "src": "/books/hound-of-the-baskervilles-1/cover.svg",
+    "alt": "غلاف كلب آل باسكرفيل",
+    "overlayTitle": true
+  },
+  "accentColor": "#262c33",
+  "tags": [
+    "رواية",
+    "رواية إنجليزية",
+    "رواية بوليسية",
+    "شيرلوك هولمز",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "perplexity",
+    "wonder",
+    "anxiety"
+  ],
+  "source": {
+    "name": "The Hound of the Baskervilles — Arthur Conan Doyle (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-Hound-of-the-Baskervilles_2852",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1930، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول بلا حذف. التالي: الفصل الثاني (لعنة آل باسكرفيل). (كونان دويل ت 1930، فالأصل ملك عام بمعيار +50 و+70.)",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات إنجليزية من القرن التاسع عشر: مستنقعات ديفون الموحشة، وصخور غرانيتية، وضباب، وشارع لندني، بلا أشخاص.",
+    "promptPrefix": "19th century english painting, desolate devon moors, granite tors, fog, london street, no people, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1930,
+    "authorDeathNote": "7 يوليو 1930، كروبره، ساسكس",
+    "firstPublicationYear": 1902,
+    "firstPublicationNote": "مسلسلة 1901–1902، وكتاباً 1902",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Hound of the Baskervilles — Arthur Conan Doyle (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1930، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Hound-of-the-Baskervilles_2852",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

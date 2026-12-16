@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-overcoat-1",
+  "title": "المعطف",
+  "subtitle": "الجزء الأول · أكاكي أكاكيفيتش",
+  "author": "نيكولاي غوغول",
+  "authorDates": "1809–1852",
+  "year": 1842,
+  "category": "قصة مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "بطرسبرغ، القرن التاسع عشر",
+  "description": "ناسخ فقير في ديوان حكومي ببطرسبرغ، لا يرى في الدنيا شيئاً غير حروفه، يكتشف أنّ معطفه البالي لم يعد يقيه البرد. بترجمة عربية خاصة بمَرقوم.",
+  "longDescription": [
+    "قصّة غوغول الشهيرة عن الموظّف الصغير أكاكي أكاكيفيتش، وهي من أكثر القصص أثراً في الأدب الروسي.",
+    "الجزء الأول: من أوّل القصّة إلى صعود أكاكي إلى الخيّاط بتروفيتش."
+  ],
+  "cover": {
+    "src": "/books/the-overcoat-1/cover.svg",
+    "alt": "غلاف المعطف",
+    "overlayTitle": true
+  },
+  "accentColor": "#283040",
+  "tags": [
+    "قصة",
+    "أدب روسي",
+    "غوغول",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "solitude",
+    "patience",
+    "sorrow"
+  ],
+  "source": {
+    "name": "The Mantle and Other Stories — Nikolai Gogol، ترجمة Claud Field (1916) (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/The-Mantle-and-Other-Stories_36238",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1852، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة (كلود فيلد ت 1941) ملك عام أيضاً.",
+    "fidelityNote": "ترجمة متّصلة عن نصّ كلود فيلد (ت 1941) من أوّل القصّة إلى صعود أكاكي إلى الخيّاط. صارت «المعمودية» و«تقويم الكنيسة» «تسمية المولود» و«كتاب الأسماء»، و«الصليب في العروة» «وساماً»، و«أعياد الكنيسة» «كلّ يوم موسوم بعلامة في التقويم»، وحُذف سطر عن الجنود ينظرون إلى زوجة الخيّاط. التالي: عند بتروفيتش.",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الترجمة الإنجليزية لكلود فيلد (عن الأصل الروسي)، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 5,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005"
+  ],
+  "artDirection": {
+    "style": "لوحات روسية من القرن التاسع عشر: شوارع بطرسبرغ في الشتاء، وثلج وفوانيس، ودواوين حكومية، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century russian painting, saint petersburg streets in winter, snow and lanterns, government offices, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1852,
+    "authorDeathNote": "4 مارس 1852، موسكو",
+    "firstPublicationYear": 1842,
+    "firstPublicationNote": "ضمن أعمال غوغول، 1842؛ والترجمة الإنجليزية لكلود فيلد 1916",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "The Mantle and Other Stories — Nikolai Gogol، ترجمة Claud Field (1916) (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1852، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة. والترجمة الإنجليزية الوسيطة (كلود فيلد ت 1941) ملك عام أيضاً.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/The-Mantle-and-Other-Stories_36238",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

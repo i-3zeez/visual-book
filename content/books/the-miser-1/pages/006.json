@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "book": "the-miser-1",
+  "number": 6,
+  "chapter": "المشهد الرابع: هارباغون وحده",
+  "text": "هارباغون: هذا خادم مستحقّ للشنق يزعجني كثيراً، ولا يسرّني أن أرى ذلك الأعرج الكلب. إنّه لعناء غير قليل أن يحفظ المرء في بيته مبلغاً كبيراً من المال، وما أسعد من وضع ماله كلّه في موضعه الأمين، ولم يبقِ عنده إلا ما يحتاج إليه لنفقته! فليس هيّناً أن يخترع المرء في بيت كامل مخبأً أميناً، أمّا أنا فإنّ الخزائن الحديدية مشبوهة عندي، ولا أريد أن أثق بها أبداً. إنّي أعدّها طُعماً صريحاً للّصوص، وهي دائماً أوّل ما يُهاجَم.",
+  "scene": {
+    "title": "المشهد الرابع: هارباغون وحده",
+    "description": "البخيل: المشهد الرابع: هارباغون وحده.",
+    "characters": [],
+    "setting": "room",
+    "mood": ""
+  },
+  "image": {
+    "src": "/books/the-miser-1/images/006.svg",
+    "alt": "البخيل: المشهد الرابع: هارباغون وحده.",
+    "status": "placeholder",
+    "prompt": "17th century french painting, parisian houses, salons with heavy curtains and candles, no people in foreground, no text",
+    "motion": {
+      "from": {
+        "scale": 1.03,
+        "x": 0,
+        "y": 1
+      },
+      "to": {
+        "scale": 1.11,
+        "x": 0,
+        "y": -1
+      },
+      "origin": "50% 40%"
+    }
+  },
+  "narration": {
+    "pronunciations": []
+  },
+  "editorialNotes": [],
+  "moods": [
+    "perplexity"
+  ]
+}

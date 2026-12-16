@@ -62,7 +62,8 @@
       "title": "نداء البرية",
       "titleOriginal": "The Call of the Wild",
       "year": 1903,
-      "kind": "رواية"
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "call-of-the-wild-1"}
     },
     {
       "title": "الذئب البحري",
@@ -74,7 +75,8 @@
       "title": "الناب الأبيض",
       "titleOriginal": "White Fang",
       "year": 1906,
-      "kind": "رواية"
+      "kind": "رواية",
+      "ref": {"type": "book", "slug": "white-fang-1"}
     },
     {
       "title": "لإشعال نار",

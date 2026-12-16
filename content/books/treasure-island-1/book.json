@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "treasure-island-1",
+  "title": "جزيرة الكنز",
+  "subtitle": "الجزء الأول · البحّار العجوز",
+  "author": "روبرت لويس ستيفنسون",
+  "authorDates": "1850–1894",
+  "year": 1883,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "ساحل إنجلترا، القرن الثامن عشر",
+  "description": "بحّار عجوز بندبة على خدّه يحطّ رحاله في نُزُل «الأميرال بنبو» ومعه صندوقه وأغنيته، ويوصي الفتى جيم أن يراقب بحّاراً بساقٍ واحدة. بترجمة عربية خاصة بمَرقوم عن الأصل الإنجليزي.",
+  "longDescription": [
+    "رواية القراصنة والخريطة والكنز المدفون التي يرويها الفتى جيم هوكنز.",
+    "الجزء الأول: الفصل الأول، وفيه وصول القبطان العجوز إلى النُّزُل وسطوته على أهله ورُوّاده."
+  ],
+  "cover": {
+    "src": "/books/treasure-island-1/cover.svg",
+    "alt": "غلاف جزيرة الكنز",
+    "overlayTitle": true
+  },
+  "accentColor": "#2b3326",
+  "tags": [
+    "رواية",
+    "رواية إنجليزية",
+    "مغامرات",
+    "البحر",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "anxiety",
+    "ambition"
+  ],
+  "source": {
+    "name": "Treasure Island — Robert Louis Stevenson (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Treasure-Island_120",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1894، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة كاملة للفصل الأول. صار «لحم الخنزير المقدّد» «اللحم المقدّد». التالي: الفصل الثاني (الكلب الأسود يظهر ثم يختفي).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإنجليزي، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات بحرية من القرن التاسع عشر: سفن شراعية، وأمواج، وسواحل صخرية تحت سماء متقلّبة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "19th century marine painting, sailing ships, waves, rocky coasts under changing sky, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1894,
+    "authorDeathNote": "3 ديسمبر 1894، ساموا",
+    "firstPublicationYear": 1883,
+    "firstPublicationNote": "مسلسلة 1881–1882، وكتاباً 1883",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Treasure Island — Robert Louis Stevenson (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1894، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Treasure-Island_120",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

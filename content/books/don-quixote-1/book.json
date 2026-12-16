@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "slug": "don-quixote-1",
+  "title": "دون كيخوته",
+  "subtitle": "الجزء الأول · النبيل الذي أراد أن يكون فارساً",
+  "author": "ميغيل دي ثربانتس",
+  "authorDates": "1547–1616",
+  "year": 1605,
+  "category": "رواية مترجمة",
+  "section": "novels",
+  "language": "ar",
+  "era": "لامانشا، أواخر القرن السادس عشر",
+  "description": "نبيل فقير من لامانشا يُغرق نفسه في كتب الفروسية حتى يذهب عقله، فيلبس درع أجداده ويسمّي فرسه وسيّدته ويخرج يطلب المجد. بترجمة عربية خاصة بمَرقوم عن الأصل الإسباني.",
+  "longDescription": [
+    "الرواية التي يعدّها كثيرون أولى الروايات الحديثة، عن الفارس الحالم ورفيقه سانشو بانثا.",
+    "الجزء الأول: الفصل الأول، وفيه حال النبيل وعاداته وكيف اختار اسمه واسم فرسه «روثينانتي» وسيّدته «دولثينيا»."
+  ],
+  "cover": {
+    "src": "/books/don-quixote-1/cover.svg",
+    "alt": "غلاف دون كيخوته",
+    "overlayTitle": true
+  },
+  "accentColor": "#3a2e1c",
+  "tags": [
+    "رواية",
+    "رواية إسبانية",
+    "ثربانتس",
+    "سخرية",
+    "ترجمة مَرقوم"
+  ],
+  "moods": [
+    "wonder",
+    "ambition",
+    "perplexity"
+  ],
+  "source": {
+    "name": "Don Quijote de la Mancha — Miguel de Cervantes (غوتنبرغ عبر GITenberg)",
+    "url": "https://github.com/GITenberg/Don-Quijote_2000",
+    "retrieved": "2026-12-16",
+    "license": "توفي المؤلّف سنة 1616، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "fidelityNote": "ترجمة الفصل الأول؛ حُذفت عبارة فيها ذكر مسيء للنبي ﷺ («صنم محمد»)، وصار «القسّ» «رجل متعلّم من أهل قريته»، و«الألوهية» «جلالك»، و«duelos y quebrantos» «بيض ولحم مقليّ». التالي: الفصل الثاني (الخروج الأوّل).",
+    "translation": "ترجمة عربية خاصة بمنصّة مَرقوم عن الأصل الإسباني، 2026."
+  },
+  "status": "published",
+  "shelf": "books",
+  "pageCount": 4,
+  "pages": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "artDirection": {
+    "style": "لوحات إسبانية: سهول لامانشا الجافّة، وطواحين الهواء، وقرى بيضاء تحت شمس قويّة، بلا أشخاص في المقدّمة.",
+    "promptPrefix": "spanish painting, dry plains of la mancha, windmills, white villages under strong sun, no people in foreground, no text",
+    "negativePrompt": "nudity, gore, cartoon, text, watermark, cross, church, statue",
+    "aspectRatio": "3:2",
+    "seedPolicy": "بذرة ثابتة لكل صفحة."
+  },
+  "characters": [],
+  "narration": {
+    "note": "لا إلقاء صوتي لهذا الكتاب."
+  },
+  "rights": {
+    "authorDeathYear": 1616,
+    "authorDeathNote": "22 أبريل 1616، مدريد",
+    "firstPublicationYear": 1605,
+    "firstPublicationNote": "مدريد، 1605",
+    "termBasis": "death",
+    "applicableTerm": 70,
+    "contributors": [
+      {
+        "role": "translator",
+        "name": "منصّة مَرقوم (ترجمة عربية خاصة، 2026)",
+        "rightsStatus": "own-work",
+        "note": "الترجمة من عمل المنصة؛ لا حقوق لمترجم آخر."
+      },
+      {
+        "role": "digital-edition",
+        "name": "Don Quijote de la Mancha — Miguel de Cervantes (غوتنبرغ عبر GITenberg)",
+        "rightsStatus": "base-text-only",
+        "note": "أُخذ النصّ وحده للترجمة عنه."
+      }
+    ],
+    "licenseType": "public-domain",
+    "licenseDetails": "توفي المؤلّف سنة 1616، فالأصل ملك عام في كل الدول، والترجمة العربية من عمل المنصّة.",
+    "commercialUse": "allowed",
+    "classification": "yellow",
+    "documents": [
+      {
+        "title": "النصّ المصدر (غوتنبرغ عبر GITenberg)",
+        "url": "https://github.com/GITenberg/Don-Quijote_2000",
+        "date": "2026-12-16"
+      }
+    ],
+    "reviews": [
+      {
+        "date": "2026-12-15",
+        "reviewer": "Claude (إعداد أولي)",
+        "decision": "note",
+        "note": "سجل أولي. الأصل ملك عام بلا تحفّظ، والترجمة من عمل المنصة. المحذوف والمُلطَّف مسجّل في ملاحظة الأمانة."
+      },
+      {
+        "date": "2026-12-15",
+        "reviewer": "عبدالعزيز الدوسري (أبو سعود)",
+        "decision": "approved",
+        "note": "اعتماد صاحب المنصة ببطاقة قرار «اعتمد الـ٥٧ كلها» (2026-12-15 23:58:38Z) لقائمة رفّ الروايات والمسرح (البنود 41–57 ترجمات مَرقوم) بعد عرض العناوين ومصادرها وما يُتجنّب منها."
+      }
+    ]
+  }
+}

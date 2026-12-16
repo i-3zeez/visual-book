@@ -1,0 +1,23 @@
+{
+ "mode": "match",
+ "target": 2300,
+ "max": 3500,
+ "defaultKind": "study",
+ "skip": {},
+ "chapterTitles": {},
+ "mergeInto": {},
+ "scenes": {
+  "0": [
+   {
+    "title": "الفصل الأول: السيّد شيرلوك هولمز",
+    "kind": "study",
+    "mood": "",
+    "description": "كلب آل باسكرفيل: الفصل الأول: السيّد شيرلوك هولمز.",
+    "prompt": "19th century english painting, desolate devon moors, granite tors, fog, london street, no people, no text",
+    "moods": [
+     "perplexity"
+    ]
+   }
+  ]
+ }
+}

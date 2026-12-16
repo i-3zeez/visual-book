@@ -99,6 +99,59 @@ let ducked = false;
 let fadeTimer: ReturnType<typeof setInterval> | null = null;
 let started = false;
 
+/**
+ * الصوت يمرّ عبر Web Audio (مكسب GainNode) لا عبر audio.volume: آيفون يتجاهل audio.volume تماماً،
+ * فكانت المقطوعة تبدأ بكامل صوتها فجأة من منتصف الموجة فيُسمع «طقّ» قويّ قبلها (بلاغه 15 ديسمبر).
+ * بالمكسب يبدأ الصوت من الصفر ويرتفع تدريجياً على كل الأجهزة. إن لم يتوفّر نرجع لـ audio.volume.
+ */
+let ctx: AudioContext | null = null;
+let gain: GainNode | null = null;
+/** مستوى الصوت الحالي (المطلوب) */
+let vol = 0;
+
+function setVol(v: number, now = false) {
+  vol = Math.min(1, Math.max(0, v));
+  if (gain && ctx) {
+    const g = gain.gain;
+    const t = ctx.currentTime;
+    g.cancelScheduledValues(t);
+    if (now) g.setValueAtTime(vol, t);
+    else g.setTargetAtTime(vol, t, 0.015);
+  } else if (audio) {
+    audio.volume = vol;
+  }
+}
+
+function ctxRunning() {
+  return !ctx || ctx.state === "running";
+}
+
+/** يوقظ سياق الصوت؛ يُستدعى قبل أي await ليبقى داخل لمسة الزائر */
+function resumeCtx(): Promise<void> {
+  if (!ctx || ctx.state === "running") return Promise.resolve();
+  const p = ctx.resume().catch(() => {});
+  return Promise.race([p, new Promise<void>((r) => setTimeout(r, 400))]);
+}
+
+function setupGraph(a: HTMLAudioElement) {
+  try {
+    const w = window as unknown as { webkitAudioContext?: typeof AudioContext; __marqomCtx?: AudioContext };
+    const AC = window.AudioContext || w.webkitAudioContext;
+    if (!AC) return;
+    if (w.__marqomCtx) void w.__marqomCtx.close().catch(() => {});
+    // آيفون: Web Audio يسكت مع زرّ الصامت، فنطلب جلسة «تشغيل» كما يفعل عنصر الصوت العادي
+    const s = (navigator as Navigator & { audioSession?: { type: string } }).audioSession;
+    if (s) { try { s.type = "playback"; } catch { /* */ } }
+    const c = new AC();
+    const g = c.createGain();
+    g.gain.value = 0;
+    c.createMediaElementSource(a).connect(g).connect(c.destination);
+    a.volume = 1;
+    ctx = c; gain = g; w.__marqomCtx = c;
+    c.addEventListener("statechange", syncPlaying);
+  } catch { ctx = null; gain = null; }
+}
+
 function set(patch: Partial<MusicState>) {
   state = { ...state, ...patch };
   listeners.forEach((l) => l());
@@ -107,13 +160,12 @@ function set(patch: Partial<MusicState>) {
 function fadeTo(target: number, then?: () => void, ms = FADE_MS, curve: (t: number) => number = (t) => t) {
   if (!audio) return;
   if (fadeTimer) clearInterval(fadeTimer);
-  const a = audio;
-  const from = a.volume;
+  const from = vol;
   const steps = Math.max(1, Math.round(ms / 40));
   let i = 0;
   fadeTimer = setInterval(() => {
     i++;
-    a.volume = Math.min(1, Math.max(0, from + (target - from) * curve(i / steps)));
+    setVol(from + (target - from) * curve(i / steps));
     if (i >= steps) {
       if (fadeTimer) clearInterval(fadeTimer);
       fadeTimer = null;
@@ -134,7 +186,7 @@ function hasActivation() {
 }
 
 function syncPlaying() {
-  set({ playing: !!audio && !audio.paused && !audio.muted });
+  set({ playing: !!audio && !audio.paused && !audio.muted && ctxRunning() });
 }
 
 /**
@@ -152,23 +204,45 @@ async function playSilently() {
 async function tryPlay(): Promise<boolean> {
   if (!audio || !shouldPlay()) return true;
   const a = audio;
-  if (!a.paused && !a.muted) { fadeTo(MUSIC_VOLUME); return true; }
+  const woke = resumeCtx();
+  if (!a.paused && !a.muted) {
+    if (!ctxRunning()) {
+      // تعمل لكن سياق الصوت نائم (لم يلمس الزائر الشاشة بعد): نُصفّر ثم نرفع حين يصحو
+      if (!hasActivation()) return false;
+      setVol(0, true);
+      await woke;
+      if (!ctxRunning()) return false;
+      fadeTo(MUSIC_VOLUME, undefined, RESUME_FADE_MS, Math.sqrt);
+      syncPlaying();
+      return true;
+    }
+    fadeTo(MUSIC_VOLUME);
+    return true;
+  }
   if (!a.paused && a.muted) {
     // تعمل صامتة: رفع الكتم يحتاج لمسة حقيقية وإلا أوقفها المتصفح
     if (!hasActivation()) return false;
-    a.volume = 0;
+    setVol(0, true);
     a.muted = false;
     if (a.paused) { void playSilently(); return false; }
+    await woke;
+    if (!ctxRunning()) return false;
     resumeFrom = null;
     fadeTo(MUSIC_VOLUME, undefined, RESUME_FADE_MS, Math.sqrt);
     syncPlaying();
     return true;
   }
   a.muted = false;
-  a.volume = 0;
+  setVol(0, true);
   const resuming = resumeFrom !== null;
   try {
     await a.play();
+    await woke;
+    if (!ctxRunning()) {
+      // المتصفح سمح بالعنصر لكن سياق الصوت ما زال نائماً: تبقى تجري صامتة حتى أول لمسة
+      syncPlaying();
+      return false;
+    }
     resumeFrom = null;
     fadeTo(MUSIC_VOLUME, undefined, resuming ? RESUME_FADE_MS : FADE_IN_MS, Math.sqrt);
     syncPlaying();
@@ -213,7 +287,8 @@ function waitForInteraction() {
 
 /** إن توقّفت المقطوعة لسبب خارج الموقع (مكالمة، قفل الشاشة، تبويب آخر في الجوال) نعيدها فوراً أو مع أول لمسة */
 function revive() {
-  if (!audio || !shouldPlay() || (!audio.paused && !audio.muted)) return;
+  if (!audio || !shouldPlay()) return;
+  if (!audio.paused && !audio.muted && ctxRunning() && vol >= MUSIC_VOLUME - 0.01) return;
   void tryPlay().then((ok) => { if (!ok) waitForInteraction(); });
 }
 
@@ -253,6 +328,7 @@ export function startMusic() {
   audio.loop = true;
   audio.preload = "auto";
   audio.volume = 0;
+  setupGraph(audio);
   audio.dataset.role = "background-music";
   audio.addEventListener("play", syncPlaying);
   audio.addEventListener("volumechange", syncPlaying);
@@ -289,7 +365,7 @@ export function startMusic() {
     // عودة التبويب إلى الواجهة: إن خفت الصوت أو أوقفه النظام (الجوال) نعيده
     if (!audio || !shouldPlay()) return;
     if (audio.paused || audio.muted) revive();
-    else if (audio.volume < MUSIC_VOLUME - 0.01) fadeTo(MUSIC_VOLUME);
+    else if (!ctxRunning() || vol < MUSIC_VOLUME - 0.01) revive();
   });
 
   // خفض الموسيقى حين يعمل أي صوت آخر في الصفحة (الإلقاء)

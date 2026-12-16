@@ -53,11 +53,9 @@ const Cal = () => (
   </svg>
 );
 
-const Ext = ({ lang }: { lang: Lang }) => <span className="fair-ext" aria-hidden="true">{lang === "en" ? "↗" : "↖"}</span>;
-
 const L = {
-  ar: { eyebrow: "تنبيه هامّ · معرض الكتاب", map: "افتح الموقع في خرائط Google", tickets: "احجز تذكرة الدخول", guide: "تعليمات الدخول", both: "الحجز وتعليمات الدخول", site: "الموقع الرسمي", account: "الحساب الرسمي", region: "تنبيه معرض الكتاب" },
-  en: { eyebrow: "Important notice · Book fair", map: "Open in Google Maps", tickets: "Book an entry ticket", guide: "Entry instructions", both: "Tickets & entry instructions", site: "Official website", account: "Official account", region: "Book fair notice" },
+  ar: { eyebrow: "تنبيه هامّ · يُقام الآن", map: "افتح الموقع في خرائط Google", tickets: "احجز تذكرة الدخول", guide: "تعليمات الدخول", both: "الحجز وتعليمات الدخول", site: "الموقع الرسمي", account: "الحساب الرسمي", region: "تنبيه معرض الكتاب", go: "الرجاء الضغط هنا للانتقال مباشرة لموقع حجز التذاكر" },
+  en: { eyebrow: "Important notice · Happening now", map: "Open in Google Maps", tickets: "Book an entry ticket", guide: "Entry instructions", both: "Tickets & entry instructions", site: "Official website", account: "Official account", region: "Book fair notice", go: "Click here to go straight to the ticket booking page" },
 };
 
 export function BookFairBanner() {
@@ -89,19 +87,31 @@ export function BookFairBanner() {
                   </a>
                 </li>
                 <li><Cal /><span>{range(f, lang)}</span></li>
-                {f.note && <li className="fair-note">{f.note[lang]}</li>}
+                {f.note && (
+                  <li className="fair-note">
+                    <span>
+                      {f.note[lang]}
+                      {f.tickets && (
+                        <>
+                          {lang === "en" ? ". " : "، "}
+                          <a href={f.tickets} target="_blank" rel="noopener noreferrer" className="fair-link">{t.go}</a>
+                        </>
+                      )}
+                    </span>
+                  </li>
+                )}
               </ul>
               <div className="fair-actions">
                 {f.tickets && (
                   <a className="btn btn-primary" href={f.tickets} target="_blank" rel="noopener noreferrer">
-                    {f.guide === f.tickets ? t.both : t.tickets}<Ext lang={lang} />
+                    {f.guide === f.tickets ? t.both : t.tickets}
                   </a>
                 )}
                 {f.guide && f.guide !== f.tickets && (
-                  <a className="btn" href={f.guide} target="_blank" rel="noopener noreferrer">{t.guide}<Ext lang={lang} /></a>
+                  <a className="btn" href={f.guide} target="_blank" rel="noopener noreferrer">{t.guide}</a>
                 )}
                 {f.official && f.official !== f.tickets && (
-                  <a className="btn" href={f.official} target="_blank" rel="noopener noreferrer">{accountLike ? t.account : t.site}<Ext lang={lang} /></a>
+                  <a className="btn" href={f.official} target="_blank" rel="noopener noreferrer">{accountLike ? t.account : t.site}</a>
                 )}
               </div>
             </div>

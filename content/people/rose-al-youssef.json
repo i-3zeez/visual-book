@@ -1,0 +1,124 @@
+{
+  "slug": "rose-al-youssef",
+  "name": "روز اليوسف",
+  "fullName": "فاطمة محيي الدين اليوسف",
+  "nameLatin": "Rose al-Youssef",
+  "gender": "female",
+  "fields": [
+    "literature"
+  ],
+  "roles": [
+    "صحفية",
+    "ممثّلة مسرحية"
+  ],
+  "country": "EG",
+  "countries": [
+    "LB"
+  ],
+  "era": "العصر الحديث",
+  "born": {
+    "year": 1898,
+    "place": {
+      "name": "طرابلس",
+      "country": "LB",
+      "lat": 34.44,
+      "lon": 35.83
+    }
+  },
+  "died": {
+    "year": 1958,
+    "date": "1958-04-10",
+    "place": {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24
+    }
+  },
+  "summary": "ممثّلة مسرحية لُقّبت «سارة برنار الشرق»، ثم أسّست سنة 1925 مجلة «روز اليوسف»، من أعرق المجلات السياسية العربية.",
+  "portrait": {
+    "src": "/portraits/rose-al-youssef.svg",
+    "alt": "رسم تخيّلي لـروز اليوسف",
+    "imagined": true
+  },
+  "bio": {
+    "early": [
+      "وُلدت في طرابلس بلبنان سنة 1898 ونشأت يتيمة، ثم انتقلت صغيرة إلى مصر وعاشت في الإسكندرية في كنف الممثّل إسكندر فرح."
+    ],
+    "life": [
+      "مثّلت على المسرح من سنة 1912 مع فرقة جورج أبيض ثم فرقة رمسيس ليوسف وهبي، وبلغت ذروتها بين 1923 و1925 حتى لقّبها النقّاد «سارة برنار الشرق».",
+      "اعتزلت المسرح سنة 1925 وأسّست في القاهرة مجلة «روز اليوسف»، فتحوّلت من مجلة فنية إلى منبر سياسي جريء، وأصدرت سنة 1956 مجلة «صباح الخير».",
+      "كتبت مذكّراتها في كتاب «ذكريات»، وهي أمّ الروائي إحسان عبد القدوس."
+    ],
+    "death": [
+      "توفيت في القاهرة في 10 أبريل 1958."
+    ],
+    "distinction": [
+      "المسرح: «سارة برنار الشرق».",
+      "الصحافة: من رائدات الصحافة العربية.",
+      "المؤسّسة: «روز اليوسف» ما زالت تصدر باسمها."
+    ]
+  },
+  "works": [
+    {
+      "title": "روز اليوسف",
+      "year": 1925,
+      "kind": "مجلة"
+    },
+    {
+      "title": "صباح الخير",
+      "year": 1956,
+      "kind": "مجلة"
+    },
+    {
+      "title": "ذكريات",
+      "kind": "سيرة"
+    }
+  ],
+  "journeys": [
+    {
+      "name": "طرابلس",
+      "country": "LB",
+      "lat": 34.44,
+      "lon": 35.83,
+      "from": 1898,
+      "note": "مولدها"
+    },
+    {
+      "name": "الإسكندرية",
+      "country": "EG",
+      "lat": 31.2,
+      "lon": 29.92,
+      "note": "نشأتها"
+    },
+    {
+      "name": "القاهرة",
+      "country": "EG",
+      "lat": 30.04,
+      "lon": 31.24,
+      "to": 1958,
+      "note": "المسرح والصحافة ووفاتها"
+    }
+  ],
+  "relations": [
+    {
+      "to": "ihsan-abdel-quddous",
+      "type": "family",
+      "note": "ابنها إحسان عبد القدوس، ورأس تحرير مجلتها «روز اليوسف».",
+      "source": {
+        "name": "Wikipedia — Rose al Yusuf (journalist)",
+        "url": "https://en.wikipedia.org/wiki/Rose_al_Yusuf_(journalist)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wikipedia — Rose al Yusuf (journalist)",
+      "url": "https://en.wikipedia.org/wiki/Rose_al_Yusuf_(journalist)"
+    },
+    {
+      "name": "AUB Libraries — Women Pioneers in Arab Press: Rose al-Yusuf",
+      "url": "https://online-exhibit.aub.edu.lb/exhibits/show/women-pioneers-in-arab-press/alyusuf-biography"
+    }
+  ]
+}

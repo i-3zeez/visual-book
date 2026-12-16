@@ -2045,6 +2045,41 @@ BOOKS["antara-shawqi"] = { bg: ["#081011", "#1e4547", "#4fa1a5"], frame: "arch",
 <path d="M-80,-10 C-60,-40 -30,-20 0,-50 C30,-20 60,-40 80,-10" stroke-width="3"/>
 ${star(0, 30, 22)}<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>` };
 
+// كتب محمد راتب النابلسي (2026-12-16)
+// مقوّمات التكليف: كتاب مفتوح تحت سماء نجوم وهلال، سبع نجمات للمقوّمات السبعة
+BOOKS["muqawwimat-al-taklif"] = { bg: ["#0a0f1c", "#1c2c4a", "#6a86b0"], frame: "ring", art: `
+<path d="M0,60 C-50,30 -120,35 -160,55 L-160,150 C-120,130 -50,130 0,155 C50,130 120,130 160,150 L160,55 C120,35 50,30 0,60 Z" stroke-width="5"/>
+<line x1="0" y1="60" x2="0" y2="155" stroke-width="4"/>
+${[85, 108, 131].map((y) => `<line x1="-135" y1="${y - 6}" x2="-25" y2="${y}" stroke-width="2.5"/><line x1="25" y1="${y}" x2="135" y2="${y - 6}" stroke-width="2.5"/>`).join("")}
+${crescent(0, -110, 34, 20)}
+${[[-150, -40], [-110, -120], [-55, -170], [55, -170], [110, -120], [150, -40], [0, -10]].map(([x, y]) => star(x, y, 11)).join("")}` };
+// الهجرة: طريق في الصحراء بين نخلتين نحو هلال
+BOOKS["al-hijra-nabulsi"] = { bg: ["#1a1408", "#4a3818", "#b08a4a"], frame: "arch", art: `
+<path d="M-170,140 C-90,120 -40,60 0,-20 C40,60 90,120 170,140" stroke-width="3" opacity=".6"/>
+<path d="M-30,140 L-6,-10 L6,-10 L30,140 Z" fill="url(#eg)" stroke="none" opacity=".45"/>
+<line x1="-170" y1="140" x2="170" y2="140" stroke-width="5"/>
+<path d="M-120,140 C-118,90 -114,40 -108,0" stroke-width="5"/>
+${[-1.2, -0.5, 0.2, 0.9, 1.6].map((a) => `<path d="M-108,0 Q${(-108 + Math.cos(a + 3.14) * 40).toFixed(0)},${(-25 + Math.sin(a) * 8).toFixed(0)} ${(-108 + Math.cos(a + 3.14) * 65).toFixed(0)},${(0 + Math.sin(a) * 35).toFixed(0)}" stroke-width="3.5"/>`).join("")}
+<path d="M120,140 C118,90 114,40 108,0" stroke-width="5"/>
+${[-1.2, -0.5, 0.2, 0.9, 1.6].map((a) => `<path d="M108,0 Q${(108 + Math.cos(a) * 40).toFixed(0)},${(-25 + Math.sin(a) * 8).toFixed(0)} ${(108 + Math.cos(a) * 65).toFixed(0)},${(0 + Math.sin(a) * 35).toFixed(0)}" stroke-width="3.5"/>`).join("")}
+${crescent(0, -120, 26, -20)}${star(-70, -150, 7)}${star(80, -160, 5)}` };
+// الله أكبر: جبل عرفات تحت شمس، وصفوف من الحجّاج نقاطاً
+BOOKS["allahu-akbar-hajj"] = { bg: ["#0a1a10", "#1e4a2e", "#7ab08a"], frame: "ring", art: `
+<path d="M-170,120 C-110,110 -70,20 -20,-30 C10,-60 30,-50 50,-20 C90,30 130,100 170,120" stroke-width="5"/>
+<path d="M-20,-30 C10,-60 30,-50 50,-20 L45,-10 C25,-35 10,-40 -10,-20 Z" fill="url(#eg)" stroke="none"/>
+<line x1="15" y1="-48" x2="15" y2="-85" stroke-width="4"/>
+<circle cx="-110" cy="-120" r="34" fill="url(#eg)" stroke="none" opacity=".9"/>
+${[135, 150].map((y) => Array.from({ length: 13 }, (_, k) => `<circle cx="${-150 + k * 25}" cy="${y}" r="5" fill="url(#eg)" stroke="none"/>`).join("")).join("")}
+${star(120, -140, 8)}${star(80, -170, 5)}` };
+// الإسراء والمعراج: قبّة ومحراب تحت سماء ليل يصعد فيها خطّ من نور
+BOOKS["al-isra-wal-miraj"] = { bg: ["#0c0c1e", "#26264a", "#8a8ac0"], frame: "arch", art: `
+<path d="M-110,140 L-110,40 L110,40 L110,140" stroke-width="5"/>
+<path d="M-80,40 C-80,-40 80,-40 80,40" fill="url(#eg)" stroke="none" opacity=".9"/>
+<line x1="0" y1="-32" x2="0" y2="-60" stroke-width="4"/>${crescent(0, -74, 12)}
+<path d="M-22,140 L-22,85 C-22,62 22,62 22,85 L22,140" stroke-width="4"/>
+<line x1="-150" y1="140" x2="150" y2="140" stroke-width="5"/>
+<path d="M0,-95 C10,-130 -10,-160 0,-195" stroke-width="3" stroke-dasharray="6 8"/>
+${sky([[-130, -150, 7], [120, -160, 6], [150, -90, 4], [-160, -80, 4], [60, -190, 4], [-70, -185, 3]])}` };
 BOOKS["robinson-crusoe-1"] = { bg: ["#06121a", "#1f3a4a", "#7fb0c4"], frame: "arch", art: `
 <path d="M-150,90 C-100,60 -50,110 0,80 C50,50 100,100 150,70" stroke-width="5"/>
 <path d="M-150,125 C-100,100 -50,140 0,115 C50,90 100,135 150,110" stroke-width="3"/>

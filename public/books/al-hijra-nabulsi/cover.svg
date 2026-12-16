@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+<!-- غلاف «al-hijra-nabulsi»: مولَّد بـ scripts/generate-title-covers.mjs -->
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1408"/><stop offset=".55" stop-color="#4a3818"/><stop offset="1" stop-color="#b08a4a"/></linearGradient>
+  <radialGradient id="glow" cx="300" cy="290" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4e6c0" stop-opacity=".28"/><stop offset=".6" stop-color="#f4e6c0" stop-opacity=".06"/><stop offset="1" stop-color="#f4e6c0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fg" x1="60" y1="60" x2="540" y2="840" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f6e6b0"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#7a5e2c"/></linearGradient>
+  <linearGradient id="eg" x1="-180" y1="-200" x2="180" y2="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbedb8"/><stop offset=".45" stop-color="#d8b46a"/><stop offset="1" stop-color="#8a6a32"/></linearGradient>
+  <pattern id="geo" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z M30 12 L48 30 L30 48 L12 30 Z" fill="none" stroke="#c0a060" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect width="600" height="900" fill="url(#geo)"/>
+<rect width="600" height="900" fill="url(#glow)"/>
+
+<g transform="translate(300,290)" fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-170,140 C-90,120 -40,60 0,-20 C40,60 90,120 170,140" stroke-width="3" opacity=".6"/>
+<path d="M-30,140 L-6,-10 L6,-10 L30,140 Z" fill="url(#eg)" stroke="none" opacity=".45"/>
+<line x1="-170" y1="140" x2="170" y2="140" stroke-width="5"/>
+<path d="M-120,140 C-118,90 -114,40 -108,0" stroke-width="5"/>
+<path d="M-108,0 Q-122,-32 -131,-33" stroke-width="3.5"/><path d="M-108,0 Q-143,-29 -165,-17" stroke-width="3.5"/><path d="M-108,0 Q-147,-23 -172,7" stroke-width="3.5"/><path d="M-108,0 Q-133,-19 -148,27" stroke-width="3.5"/><path d="M-108,0 Q-107,-17 -106,35" stroke-width="3.5"/>
+<path d="M120,140 C118,90 114,40 108,0" stroke-width="5"/>
+<path d="M108,0 Q122,-32 132,-33" stroke-width="3.5"/><path d="M108,0 Q143,-29 165,-17" stroke-width="3.5"/><path d="M108,0 Q147,-23 172,7" stroke-width="3.5"/><path d="M108,0 Q133,-19 148,27" stroke-width="3.5"/><path d="M108,0 Q107,-17 106,35" stroke-width="3.5"/>
+<path transform="translate(0,-120) rotate(-20)" d="M0,-26 A26,26 0 1 0 0,26 A32.5,32.5 0 0 1 0,-26 Z" fill="url(#eg)" stroke="none"/><path d="M-70,-157 L-68.04,-151.96 L-63,-150 L-68.04,-148.04 L-70,-143 L-71.96,-148.04 L-77,-150 L-71.96,-151.96 Z" fill="url(#eg)" stroke="none" opacity="1"/><path d="M80,-165 L81.4,-161.4 L85,-160 L81.4,-158.6 L80,-155 L78.6,-158.6 L75,-160 L78.6,-161.4 Z" fill="url(#eg)" stroke="none" opacity="1"/>
+</g>
+<path d="M0,760 C150,730 450,740 600,765 L600,900 L0,900 Z" fill="#0b0c14" opacity=".5"/>
+<rect x="28" y="28" width="544" height="844" fill="none" stroke="url(#fg)" stroke-width="2"/>
+<rect x="40" y="40" width="520" height="820" fill="none" stroke="url(#fg)" stroke-width=".8"/>
+<path d="M40,31 L49,40 L40,49 L31,40 Z" fill="url(#fg)"/><path d="M560,31 L569,40 L560,49 L551,40 Z" fill="url(#fg)"/><path d="M40,851 L49,860 L40,869 L31,860 Z" fill="url(#fg)"/><path d="M560,851 L569,860 L560,869 L551,860 Z" fill="url(#fg)"/>
+</svg>

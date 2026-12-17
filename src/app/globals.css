@@ -2679,17 +2679,21 @@ html .fair-banner .fair-actions a.btn-primary[target="_blank"][href^="http"]:is(
   html[data-lang="en"] { font-size: calc(13.92 * var(--u)); }
 }
 
-/* أزرار الأقسام (أشرطة الأقسام والأقسام الفرعية): عند التأشير تكبر قليلاً ويتحدّد إطارها بالذهبي
+/* أزرار الأقسام ورقائق التصفية في كل الموقع (أشرطة الأقسام والأقسام الفرعية وأنواع المواد والعصور والأشهر): عند التأشير تكبر قليلاً ويتحدّد إطارها بالذهبي
    مثل بطاقات الفروع (طلبه 17 ديسمبر) */
-html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a {
+html :is(:is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs, .sc-switch, .sc-kinds, .acs-switch, .book-parts, .otd-months, .pp-disciplines) a,
+  .hx-kinds button, .atlas-chips button, .cmap-index button, .pp-chip, .pp-school-chip, .search-scope, .mood-chip) {
   transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), color 0.25s var(--ease);
 }
 @media (hover: hover) {
-  html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:hover {
+  html :is(:is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs, .sc-switch, .sc-kinds, .acs-switch, .book-parts, .otd-months, .pp-disciplines) a,
+  .hx-kinds button, .atlas-chips button, .cmap-index button, .pp-chip, .pp-school-chip, .search-scope, .mood-chip):hover {
     transform: scale(1.07); border-color: var(--gold, var(--accent));
     box-shadow: 0 calc(6 * var(--u)) calc(16 * var(--u)) calc(-8 * var(--u)) rgba(17, 24, 39, 0.35), 0 0 0 1px var(--gold, var(--accent));
   }
 }
-html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:focus-visible { border-color: var(--gold, var(--accent)); }
+html :is(:is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs, .sc-switch, .sc-kinds, .acs-switch, .book-parts, .otd-months, .pp-disciplines) a,
+  .hx-kinds button, .atlas-chips button, .cmap-index button, .pp-chip, .pp-school-chip, .search-scope, .mood-chip):focus-visible { border-color: var(--gold, var(--accent)); }
 .pp-toc { padding-inline: calc(6 * var(--u)); }
-@media (prefers-reduced-motion: reduce) { html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html :is(:is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs, .sc-switch, .sc-kinds, .acs-switch, .book-parts, .otd-months, .pp-disciplines) a,
+  .hx-kinds button, .atlas-chips button, .cmap-index button, .pp-chip, .pp-school-chip, .search-scope, .mood-chip):hover { transform: none; } }

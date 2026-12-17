@@ -54,8 +54,8 @@ const Cal = () => (
 );
 
 const L = {
-  ar: { eyebrow: "تنبيه هامّ · يُقام الآن", map: "افتح الموقع في خرائط Google", tickets: "احجز تذكرة الدخول", guide: "تعليمات الدخول", both: "الحجز وتعليمات الدخول", site: "الموقع الرسمي", account: "الحساب الرسمي", region: "تنبيه معرض الكتاب", go: "الرجاء الضغط هنا للانتقال مباشرة لموقع حجز التذاكر" },
-  en: { eyebrow: "Important notice · Happening now", map: "Open in Google Maps", tickets: "Book an entry ticket", guide: "Entry instructions", both: "Tickets & entry instructions", site: "Official website", account: "Official account", region: "Book fair notice", go: "Click here to go straight to the ticket booking page" },
+  ar: { eyebrow: "تنبيه هامّ · يُقام الآن", map: "افتح الموقع في خرائط Google", tickets: "احجز تذكرة الدخول", guide: "تعليمات الدخول", both: "الحجز وتعليمات الدخول", site: "الموقع الرسمي", account: "الحساب الرسمي", region: "تنبيه معرض الكتاب" },
+  en: { eyebrow: "Important notice · Happening now", map: "Open in Google Maps", tickets: "Book an entry ticket", guide: "Entry instructions", both: "Tickets & entry instructions", site: "Official website", account: "Official account", region: "Book fair notice" },
 };
 
 export function BookFairBanner() {
@@ -87,19 +87,7 @@ export function BookFairBanner() {
                   </a>
                 </li>
                 <li><Cal /><span>{range(f, lang)}</span></li>
-                {f.note && (
-                  <li className="fair-note">
-                    <span>
-                      {f.note[lang]}
-                      {f.tickets && (
-                        <>
-                          {lang === "en" ? ". " : "، "}
-                          <a href={f.tickets} target="_blank" rel="noopener noreferrer" className="fair-link">{t.go}</a>
-                        </>
-                      )}
-                    </span>
-                  </li>
-                )}
+                {f.note && <li className="fair-note">{f.note[lang]}</li>}
               </ul>
               <div className="fair-actions">
                 {f.tickets && (

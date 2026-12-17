@@ -2678,3 +2678,18 @@ html .fair-banner .fair-actions a.btn-primary[target="_blank"][href^="http"]:is(
   html { font-size: calc(17 * var(--u)); }
   html[data-lang="en"] { font-size: calc(13.92 * var(--u)); }
 }
+
+/* أزرار الأقسام (أشرطة الأقسام والأقسام الفرعية): عند التأشير تكبر قليلاً ويتحدّد إطارها بالذهبي
+   مثل بطاقات الفروع (طلبه 17 ديسمبر) */
+html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a {
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), color 0.25s var(--ease);
+}
+@media (hover: hover) {
+  html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:hover {
+    transform: scale(1.07); border-color: var(--gold, var(--accent));
+    box-shadow: 0 calc(6 * var(--u)) calc(16 * var(--u)) calc(-8 * var(--u)) rgba(17, 24, 39, 0.35), 0 0 0 1px var(--gold, var(--accent));
+  }
+}
+html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:focus-visible { border-color: var(--gold, var(--accent)); }
+.pp-toc { padding-inline: calc(6 * var(--u)); }
+@media (prefers-reduced-motion: reduce) { html :is(.pp-toc, .subshelf-nav, .shelf-nav, .shelf-subs) a:hover { transform: none; } }

@@ -77,7 +77,9 @@ function useAlignWithLogo(ref: React.RefObject<HTMLElement | null>) {
       const r = el.getBoundingClientRect();
       // الموضع الذي كان فيه الشعار قبل نقله إلى أقصى اليمين: يمين حاوية الصفحة (1180px)
       const vw = document.documentElement.clientWidth;
-      const cw = Math.min(1180, vw - 40);
+      // فوق 1920 يكبر الموقع كلّه بنسبة --u (globals.css)، فتكبر الحاوية معه
+      const u = window.innerWidth > 1920 ? Math.min(window.innerWidth / 1920, 2.5) : 1;
+      const cw = Math.min(1180 * u, vw - 40);
       // بالإنجليزي (ltr) الشعار يسار، فتنعكس الحسبة وتقع اللوحة يساراً
       const ltr = document.documentElement.dir === "ltr";
       const oldCenter = ltr ? (vw - cw) / 2 + b.width / 2 : (vw + cw) / 2 - b.width / 2;

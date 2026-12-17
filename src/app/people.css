@@ -156,7 +156,8 @@ html:has(.pp-majlis-nav) { scroll-behavior: smooth; }
 .pp-school.pp-school-img { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.9rem; align-items: start; }
 .pp-school-img > img { width: 6.5rem; height: 6.5rem; object-fit: cover; border-radius: calc(var(--radius) * 0.8); }
 .pp-school-figure { margin: 1.2rem auto 0; max-width: 52rem; }
-.pp-school-figure img { width: 100%; max-height: 24rem; object-fit: cover; border-radius: var(--radius); }
+/* الصورة كاملة بنسبتها الأصلية بلا قصّ (طلبه 17 ديسمبر) */
+.pp-school-figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: 24rem; margin-inline: auto; object-fit: contain; border-radius: var(--radius); }
 .pp-school-figure figcaption { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 0.4rem; }
 
 /* ——— صفحة العلَم ——— */

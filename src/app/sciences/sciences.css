@@ -16,7 +16,7 @@
 .sc-branch .sc-branch-icon { grid-column: 1; grid-row: 1 / span 3; align-self: center; width: 3.2rem; text-align: center; }
 @media (max-width: 1000px) { .sc-branch { flex-basis: calc((100% - var(--sc-gap)) / 2); } }
 @media (max-width: 640px) { .sc-branch { flex-basis: 100%; } }
-.sc-branch:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover, var(--shadow)); border-color: var(--gold, var(--accent)); }
+.sc-branch:hover { transform: translateY(calc(-4 * var(--u))); box-shadow: var(--shadow-hover, var(--shadow)); border-color: var(--gold, var(--accent)); }
 .sc-branch-icon { font-size: 2.3rem; line-height: 1; color: var(--gold, var(--accent)); font-variant-emoji: text; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Symbols", serif; }
 .sc-branch-svg { display: block; height: 1em; width: auto; }
 .sc-branch-svg-wide { height: 0.95em; }
@@ -26,27 +26,27 @@
 .sc-branch-count { font-size: 0.9rem; color: var(--muted); }
 
 .sc-switch { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 1.2rem; }
-.sc-switch a { padding: 0.4rem 1.1rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; }
+.sc-switch a { padding: 0.4rem 1.1rem; border: 1px solid var(--line); border-radius: calc(999 * var(--u)); color: var(--ink-soft); text-decoration: none; }
 .sc-switch a[aria-current="page"] { border-color: var(--gold, var(--accent)); color: var(--accent); background: var(--surface); }
 
-.sc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 1rem; padding-bottom: 1.5rem; }
+.sc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(250 * var(--u))), 1fr)); gap: 1rem; padding-bottom: 1.5rem; }
 .sc-card {
   display: flex; flex-direction: column; gap: 0.45rem; padding: 1.1rem 1.2rem; position: relative; overflow: hidden;
   border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none;
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s;
 }
-.sc-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--gold, var(--accent)); }
+.sc-card:hover { transform: translateY(calc(-3 * var(--u))); box-shadow: var(--shadow); border-color: var(--gold, var(--accent)); }
 .sc-card-title { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; color: var(--accent); line-height: 1.5; }
 .sc-card-formula { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 1.05rem; color: var(--ink); text-align: left; }
 .sc-card-sum { color: var(--ink-soft); line-height: 1.8; font-size: 0.98rem; }
 .sc-card-year { margin-top: auto; font-size: 0.85rem; color: var(--muted); }
 .sc-card-kind { font-size: 0.78rem; color: var(--gold, var(--muted)); letter-spacing: 0; }
 .sc-kinds {
-  position: sticky; top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem) - 1px); z-index: 19;
+  position: sticky; top: calc(var(--header-h, calc(64 * var(--u))) + var(--toc-h, 3.6rem) - 1px); z-index: 19;
   display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 1.4rem; padding: 0.3rem 0 0.4rem;
-  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px);
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(calc(8 * var(--u)));
 }
-.sc-kinds a { padding: 0.2rem 0.75rem; line-height: 1.7; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.86rem; background: var(--surface); white-space: nowrap; }
+.sc-kinds a { padding: 0.2rem 0.75rem; line-height: 1.7; border: 1px solid var(--line); border-radius: calc(999 * var(--u)); color: var(--ink-soft); text-decoration: none; font-size: 0.86rem; background: var(--surface); white-space: nowrap; }
 .sc-kinds a:hover, .sc-kinds a[data-active] { border-color: var(--accent); color: var(--accent); }
 .sc-kinds a[data-active] { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
 @media (max-width: 860px) {
@@ -55,13 +55,13 @@
   .sc-kinds::-webkit-scrollbar { display: none; }
 }
 .sc-kinds small { color: var(--muted); margin-inline-start: 0.2rem; }
-.sc-kind { scroll-margin-top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem) + 3.6rem); }
+.sc-kind { scroll-margin-top: calc(var(--header-h, calc(64 * var(--u))) + var(--toc-h, 3.6rem) + 3.6rem); }
 .sc-kind-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.6vw, 1.8rem); color: var(--accent); margin: 1.6rem 0 0.2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .sc-kind-desc { color: var(--muted); margin: 0 0 1rem; font-size: 0.95rem; }
 .sc-order-note { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1.25rem; }
 
-.sc-figure { margin: 0 auto 1.5rem; max-width: 760px; text-align: center; }
-.sc-figure img { width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: var(--radius); background: #05070d; }
+.sc-figure { margin: 0 auto 1.5rem; max-width: calc(760 * var(--u)); text-align: center; }
+.sc-figure img { width: 100%; height: auto; max-height: calc(520 * var(--u)); object-fit: contain; border-radius: var(--radius); background: #05070d; }
 .sc-figure figcaption { margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
 .sc-figure figcaption a { color: inherit; }
 
@@ -70,14 +70,14 @@
   text-align: center; padding: 1.2rem 1rem; margin-bottom: 1.2rem; color: var(--ink);
   border: 1px solid var(--gold, var(--accent)); border-radius: var(--radius); background: var(--surface);
 }
-.sc-symbols, .sc-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 0.6rem 1.2rem; margin: 0; }
+.sc-symbols, .sc-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(240 * var(--u))), 1fr)); gap: 0.6rem 1.2rem; margin: 0; }
 .sc-symbols div, .sc-facts div { display: flex; gap: 0.7rem; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px dashed var(--line); }
 .sc-symbols dt { font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif; font-size: 1.15rem; min-width: 2.4rem; color: var(--accent); }
-.sc-facts { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.sc-facts { grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(300 * var(--u))), 1fr)); }
 .sc-facts dt { color: var(--muted); min-width: 7rem; }
 .sc-symbols dd, .sc-facts dd { margin: 0; color: var(--ink-soft); line-height: 1.8; }
 
-.sc-example { max-width: 44rem; font-size: 1.08rem; line-height: 2; color: var(--ink-soft); padding: 1.2rem 1.4rem; border-inline-start: 3px solid var(--gold, var(--accent)); background: var(--surface); border-radius: var(--radius-sm, 6px); }
+.sc-example { max-width: 44rem; font-size: 1.08rem; line-height: 2; color: var(--ink-soft); padding: 1.2rem 1.4rem; border-inline-start: calc(3 * var(--u)) solid var(--gold, var(--accent)); background: var(--surface); border-radius: var(--radius-sm, calc(6 * var(--u))); }
 .sc-example p { margin: 0; }
 .sc-steps { margin: 0.6rem 0; padding-inline-start: 1.4rem; }
 .sc-steps li { margin: 0.25rem 0; }
@@ -138,7 +138,7 @@
 /* خانة البحث داخل قسم «الأمراض» */
 .sc-section-filter {
   display: flex; align-items: center; gap: 0.5rem; max-width: 26rem; margin: 0 auto 1.2rem;
-  padding: 0.45rem 0.9rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+  padding: 0.45rem 0.9rem; border: 1px solid var(--line); border-radius: calc(999 * var(--u)); background: var(--surface);
 }
 .sc-section-filter:focus-within { border-color: var(--accent); }
 .sc-section-filter svg { width: 1.1rem; height: 1.1rem; color: var(--gold, var(--muted)); flex: none; }
@@ -161,7 +161,7 @@
 .sc-dt-name {
   color: var(--accent); font-weight: 700; text-decoration: none; padding-bottom: 0.15em;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
-  background: repeating-linear-gradient(to left, currentColor 0 6px, transparent 6px 10px) right bottom / 0% 1.5px no-repeat;
+  background: repeating-linear-gradient(to left, currentColor 0 calc(6 * var(--u)), transparent calc(6 * var(--u)) calc(10 * var(--u))) right bottom / 0% 1.5px no-repeat;
   transition: background-size 0.65s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease;
 }
 .sc-dt-name:focus-visible, .sc-dt-row:active .sc-dt-name { background-size: 100% 1.5px; color: var(--gold, var(--accent)); }
@@ -178,7 +178,7 @@
   .sc-dt-table thead th, .sc-dt-table tbody th, .sc-dt-table td { padding: 0.55rem 0.6rem; }
 }
 /* ——— الأقسام الخمسة في صفحة العلوم (12 ديسمبر) ——— */
-.sc-field { scroll-margin-top: calc(var(--header-h, 64px) + var(--toc-h, 3.6rem)); }
+.sc-field { scroll-margin-top: calc(var(--header-h, calc(64 * var(--u))) + var(--toc-h, 3.6rem)); }
 .sc-field .sc-part a { color: inherit; text-decoration: none; }
 .sc-field .sc-branches { padding-bottom: 2.5rem; }
 .sc-uses-figure { margin-top: 1.2rem; }
@@ -190,7 +190,7 @@
 .sc-ledgers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin: 0.4rem 0 1rem; }
 .sc-ledger {
   padding: 1.4rem 1.5rem 0.6rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.2);
-  background: var(--surface); border-top: 3px solid var(--gold, var(--accent));
+  background: var(--surface); border-top: calc(3 * var(--u)) solid var(--gold, var(--accent));
 }
 .sc-ledger-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.35rem, 2.4vw, 1.65rem); color: var(--accent); margin: 0; }
 .sc-ledger-desc { color: var(--muted); font-size: 0.9rem; margin: 0.1rem 0 0.8rem; }
@@ -210,7 +210,7 @@
   transition: background-color 0.45s var(--lg-ease);
 }
 .sc-ledger .sc-ledger-item::before {
-  content: ""; position: absolute; inset-block: 0.35rem; inset-inline-start: 0; width: 3px; border-radius: 3px;
+  content: ""; position: absolute; inset-block: 0.35rem; inset-inline-start: 0; width: calc(3 * var(--u)); border-radius: calc(3 * var(--u));
   background: var(--gold, var(--accent)); transform: scaleY(0); transform-origin: top; transition: transform 0.45s var(--lg-ease);
 }
 .sc-ledger .sc-ledger-item:hover { transform: none; box-shadow: none; }
@@ -218,7 +218,7 @@
 .sc-ledger .sc-card-title { align-self: flex-start; }
 .sc-ledger-u {
   padding-bottom: 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
-  background: repeating-linear-gradient(to left, currentColor 0 7px, transparent 7px 11px) right bottom / 0% 1.5px no-repeat;
+  background: repeating-linear-gradient(to left, currentColor 0 calc(7 * var(--u)), transparent calc(7 * var(--u)) calc(11 * var(--u))) right bottom / 0% 1.5px no-repeat;
   transition: background-size 0.6s var(--lg-ease) 0.05s;
 }
 .sc-ledger .sc-ledger-item:focus-visible,
@@ -231,8 +231,8 @@
   .sc-ledger .sc-ledger-item:hover {
     background-color: color-mix(in srgb, var(--gold, var(--accent)) 10%, transparent);
   }
-  .sc-ledger .sc-ledger-item:hover .sc-ledger-body { transform: translateX(-6px); }
-  .sc-ledger .sc-ledger-item:hover .sc-ledger-year { transform: translateX(-4px); color: var(--accent); }
+  .sc-ledger .sc-ledger-item:hover .sc-ledger-body { transform: translateX(calc(-6 * var(--u))); }
+  .sc-ledger .sc-ledger-item:hover .sc-ledger-year { transform: translateX(calc(-4 * var(--u))); color: var(--accent); }
   .sc-ledger .sc-ledger-item:hover .sc-ledger-u { background-size: 100% 1.5px; }
   .sc-ledger .sc-ledger-item:hover::before { transform: scaleY(1); }
 }
@@ -247,7 +247,7 @@
 }
 
 /* ——— القالب الموحّد للمواد (13 ديسمبر 2026): المنزلة، المفاهيم، المؤلّفات، تاريخ المراجعة ——— */
-.sc-status { display: inline-block; margin: 0.4rem auto 0; padding: 0.15rem 0.8rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 0.85rem; }
+.sc-status { display: inline-block; margin: 0.4rem auto 0; padding: 0.15rem 0.8rem; border: 1px solid var(--accent); border-radius: calc(999 * var(--u)); color: var(--accent); font-size: 0.85rem; }
 .sc-status[data-status="historical"], .sc-status[data-status="debated"], .sc-status[data-status="hypothesis"] { border-style: dashed; }
 .sc-concepts dt { color: var(--ink); font-weight: 600; min-width: 8rem; }
 .sc-works { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem; }
@@ -258,5 +258,5 @@
 
 /* وسوم الاختصاصات في صفحة العلَم */
 .pp-disciplines { display: flex; flex-wrap: wrap; gap: 0.45rem; padding: 0; margin: 0 0 1rem; list-style: none; }
-.pp-disciplines a { display: inline-block; padding: 0.2rem 0.85rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 0.9rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.pp-disciplines a { display: inline-block; padding: 0.2rem 0.85rem; border: 1px solid var(--accent); border-radius: calc(999 * var(--u)); color: var(--accent); font-size: 0.9rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
 .pp-disciplines a:hover, .pp-disciplines a:focus-visible { background: var(--accent); color: var(--surface, #fff); }

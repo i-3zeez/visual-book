@@ -7,9 +7,9 @@
 /* ——— الغلاف ——— */
 .mag-cover {
   position: relative; isolation: isolate; overflow: hidden; display: block;
-  aspect-ratio: 3 / 4; border-radius: 6px;
+  aspect-ratio: 3 / 4; border-radius: calc(6 * var(--u));
   background: var(--ink-deep, #111827); color: #f4ecdb;
-  box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 60%, transparent), 0 30px 60px -28px rgba(17, 24, 39, 0.65);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--gold, #c9a45c) 60%, transparent), 0 calc(30 * var(--u)) calc(60 * var(--u)) calc(-28 * var(--u)) rgba(17, 24, 39, 0.65);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 .mag-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
@@ -21,16 +21,16 @@
 }
 /* إطار ذهبي رفيع داخل الغلاف */
 .mag-cover::after {
-  content: ""; position: absolute; inset: 10px; z-index: 1; pointer-events: none;
-  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 55%, transparent); border-radius: 3px;
+  content: ""; position: absolute; inset: calc(10 * var(--u)); z-index: 1; pointer-events: none;
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 55%, transparent); border-radius: calc(3 * var(--u));
 }
-a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
+a.mag-cover:hover { transform: translateY(calc(-6 * var(--u))) rotate(-0.4deg); }
 
 /* ——— المجلّة تنفتح على صفحتين: عند المرور، وعلى الجوال لمسة تفتحها وأخرى تطويها (TouchFx) ———
    الغلاف ينقلب ١٨٠° على كعبه الأيمن (كالمجلّة العربية) فيصير باطنه الصفحة اليمنى، وتظهر تحته الصفحة اليسرى،
    ثم تتقلّب الأوراق واحدة بعد الأخرى من اليسار إلى اليمين. المشهد كله يصغر ويتوسّط مكان الغلاف ليتّسع للصفحتين،
    وعلى الشاشات الضيّقة يصغر أكثر فلا يخرج عن عرض الجوال. */
-.mag-book { position: relative; display: block; perspective: 2200px; color: inherit; --spread-s: 0.56; }
+.mag-book { position: relative; display: block; perspective: calc(2200 * var(--u)); color: inherit; --spread-s: 0.56; }
 .mag-spread {
   position: relative; display: block; transform-style: preserve-3d; transform-origin: right center;
   transition: transform 0.8s cubic-bezier(0.3, 0.7, 0.25, 1) 0.25s;
@@ -44,14 +44,14 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 /* باطن الغلاف: ورق عاجيّ بإطار ذهبي، فيه ترويسة المجلّة و«في هذا العدد» */
 .mag-inside {
   position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; gap: 2.5cqw;
-  container-type: inline-size; padding: 12% 10% 10%; border-radius: 6px 3px 3px 6px; overflow: hidden;
+  container-type: inline-size; padding: 12% 10% 10%; border-radius: calc(6 * var(--u)) calc(3 * var(--u)) calc(3 * var(--u)) calc(6 * var(--u)); overflow: hidden;
   transform: rotateY(180deg); -webkit-backface-visibility: hidden; backface-visibility: hidden;
   background: linear-gradient(to right, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
   color: #2b2219; text-align: center;
 }
 .mag-inside::after {
   content: ""; position: absolute; inset: 4.5%; pointer-events: none;
-  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent); border-radius: 3px;
+  border: 1px solid color-mix(in srgb, var(--gold, #c9a45c) 70%, transparent); border-radius: calc(3 * var(--u));
 }
 .mag-inside-mast { font-family: var(--font-display); color: #a9823b; font-size: 19cqw; line-height: 1.1; }
 .mag-inside-meta { font-size: 5.2cqw; color: #6b5a45; }
@@ -61,7 +61,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-inside-lines {
   flex: 1; width: 100%; opacity: 0.5;
-  background: repeating-linear-gradient(to bottom, rgba(40, 32, 24, 0.55) 0 2px, transparent 2px 9px);
+  background: repeating-linear-gradient(to bottom, rgba(40, 32, 24, 0.55) 0 2px, transparent 2px calc(9 * var(--u)));
 }
 /* الأوراق: لكل ورقة وجهان، الأمامي يُرى على اليسار والخلفي على اليمين بعد التقلّب */
 .mag-leaf {
@@ -71,17 +71,17 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   transition-delay: calc(var(--r, 0) * 70ms);
 }
 .mag-face {
-  position: absolute; inset: 0; display: block; overflow: hidden; border-radius: 3px 6px 6px 3px;
+  position: absolute; inset: 0; display: block; overflow: hidden; border-radius: calc(3 * var(--u)) calc(6 * var(--u)) calc(6 * var(--u)) calc(3 * var(--u));
   -webkit-backface-visibility: hidden; backface-visibility: hidden;
   /* ورق مجلّة صقيل: أبيض دافئ، وظلّ الكعب عند منتصف المجلّة */
   background:
     linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
     linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
-  box-shadow: 0 1px 3px rgba(40, 30, 15, 0.18);
+  box-shadow: 0 1px calc(3 * var(--u)) rgba(40, 30, 15, 0.18);
   --ink: rgba(40, 32, 24, 0.38);
 }
 .mag-face-back {
-  transform: rotateY(180deg); border-radius: 6px 3px 3px 6px;
+  transform: rotateY(180deg); border-radius: calc(6 * var(--u)) calc(3 * var(--u)) calc(3 * var(--u)) calc(6 * var(--u));
   background:
     linear-gradient(245deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
     linear-gradient(to right, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
@@ -98,17 +98,17 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 /* أعمدة النصّ: سطور رمادية في عمودين بينهما فاصل */
 .ml-cols { inset: 56% 9% 7% 7%;
   background:
-    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px) right top / 47% 100% no-repeat,
-    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px) left top / 47% 100% no-repeat;
+    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px calc(7 * var(--u))) right top / 47% 100% no-repeat,
+    repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px calc(7 * var(--u))) left top / 47% 100% no-repeat;
   opacity: 0.55; }
 /* تنويع التخطيط بين الصفحات */
 .mag-lay-1 .ml-pic { inset: 11% 9% auto 7%; height: 42%; }
 .mag-lay-1 .ml-title { inset: 57% 9% auto 30%; height: 6%; }
 .mag-lay-1 .ml-cols { inset: 67% 9% 7% 7%; }
 .mag-lay-2 .ml-pic { inset: 22% 9% auto 52%; height: 24%; }
-.mag-lay-2 .ml-cols { inset: 22% 52% 7% 7%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px); }
+.mag-lay-2 .ml-cols { inset: 22% 52% 7% 7%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px calc(7 * var(--u))); }
 .mag-lay-2 .ml-title { inset: 11% 9% auto 7%; }
-.mag-lay-2::after { content: ""; position: absolute; inset: 50% 9% 7% 52%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px 7px); opacity: 0.55; }
+.mag-lay-2::after { content: ""; position: absolute; inset: 50% 9% 7% 52%; background: repeating-linear-gradient(to bottom, var(--ink) 0 2px, transparent 2px calc(7 * var(--u))); opacity: 0.55; }
 .mag-book-small .ml-cols, .mag-book-small .mag-lay-2::after { --ink: rgba(40, 32, 24, 0.42); }
 /* لمعة زجاجية بيضاء خفيفة تمرّ على الغلاف قبل أن ينفتح */
 .mag-shine {
@@ -151,7 +151,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   .mag-book { --spread-s: 0.5; }
 }
 @media (hover: hover) and (prefers-reduced-motion: reduce) {
-  .mag-book:hover .mag-cover { transform: translateY(-4px); }
+  .mag-book:hover .mag-cover { transform: translateY(calc(-4 * var(--u))); }
 }
 .mag-cover-top {
   position: absolute; inset: 0 0 auto; padding: 1.4rem 1.6rem 0;
@@ -159,7 +159,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-cover-mast {
   font-family: var(--font-display); color: var(--gold-soft, #e8cf96); line-height: 1;
-  font-size: clamp(2.3rem, 5vw, 3.3rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+  font-size: clamp(2.3rem, 5vw, 3.3rem); text-shadow: 0 2px calc(18 * var(--u)) rgba(0, 0, 0, 0.55);
 }
 .mag-cover-meta {
   display: grid; gap: 0.1rem; text-align: left; font-size: 0.9rem; line-height: 1.6; padding-top: 0.6rem;
@@ -169,7 +169,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-cover-bottom { position: absolute; inset: auto 0 0; padding: 0 1.6rem 1.5rem; }
 .mag-cover-bottom strong {
   display: block; font-family: var(--font-display); font-weight: 400; color: #fff7e6;
-  font-size: clamp(1.25rem, 2.5vw, 1.7rem); line-height: 1.4; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+  font-size: clamp(1.25rem, 2.5vw, 1.7rem); line-height: 1.4; text-shadow: 0 2px calc(14 * var(--u)) rgba(0, 0, 0, 0.6);
 }
 .mag-cover-bottom ul { list-style: none; margin: 0.7rem 0 0; padding: 0.7rem 0 0; display: grid; gap: 0.15rem; border-top: 1px solid rgba(232, 207, 150, 0.4); }
 .mag-cover-bottom li { font-size: 1rem; line-height: 1.6; color: #eadfc8; }
@@ -182,7 +182,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 
 /* ——— صفحة المجلّة: العدد الجديد ——— */
 .mag-latest {
-  display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 3rem; align-items: center;
+  display: grid; grid-template-columns: minmax(0, calc(420 * var(--u))) minmax(0, 1fr); gap: 3rem; align-items: center;
   padding: 1rem 0 4rem;
 }
 .mag-latest-text .eyebrow, .mag-editorial .eyebrow { color: var(--accent); font-size: 0.98rem; }
@@ -196,13 +196,13 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
   display: inline-block; flex: none; color: var(--accent); font-size: 0.85rem; letter-spacing: 0.03em;
   font-weight: 700; min-width: 4.5rem;
 }
-.mag-archive { display: grid; gap: 2rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.mag-archive { display: grid; gap: 2rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(200 * var(--u))), 1fr)); }
 .mag-archive-item { display: grid; gap: 0.6rem; text-align: center; color: var(--muted); }
 .mag-archive-item strong { color: var(--ink); }
 
 /* ——— صفحة العدد ——— */
 .mag-issue-head {
-  display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 3rem; align-items: start;
+  display: grid; grid-template-columns: minmax(0, calc(400 * var(--u))) minmax(0, 1fr); gap: 3rem; align-items: start;
   padding: 1rem 0 3rem;
 }
 .mag-editorial h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 0.2rem 0 1.2rem; line-height: 1.3; }
@@ -214,13 +214,13 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-editorial p { color: var(--ink-soft); font-size: 1.12rem; line-height: 2.05; margin: 0 0 1rem; max-width: 42rem; }
 .mag-sign { font-family: var(--font-display); color: var(--accent) !important; font-size: 1.25rem !important; }
 
-.mag-toc { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+.mag-toc { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(330 * var(--u))), 1fr)); }
 .mag-toc-card {
   display: grid; grid-template-rows: auto 1fr; height: 100%;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
   box-shadow: var(--shadow); transition: transform 0.45s var(--ease), border-color 0.3s;
 }
-.mag-toc-card:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.mag-toc-card:hover { transform: translateY(calc(-5 * var(--u))); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
 .mag-toc-img { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--surface-2); }
 .mag-toc-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 .mag-toc-card:hover .mag-toc-img img { transform: scale(1.05); }
@@ -228,7 +228,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-toc-num {
   position: absolute; top: -1.6rem; left: 1.1rem; width: 3rem; height: 3rem; display: grid; place-items: center;
   font-family: var(--font-display); font-size: 1.5rem; color: var(--ink-deep, #111827);
-  background: var(--gold, var(--accent)); border-radius: 50%; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5);
+  background: var(--gold, var(--accent)); border-radius: 50%; box-shadow: 0 calc(6 * var(--u)) calc(16 * var(--u)) calc(-6 * var(--u)) rgba(0, 0, 0, 0.5);
 }
 .mag-toc-title { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.4; color: var(--ink); }
 .mag-toc-dek { color: var(--ink-soft); font-size: 1rem; line-height: 1.85; }
@@ -236,7 +236,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 
 /* ——— المقال ——— */
 .mag-article-head { text-align: center; max-width: 48rem; margin: 0 auto; padding: 1.5rem 0 2rem; }
-.mag-article-head .mag-section { min-width: 0; font-size: 0.95rem; padding: 0.15rem 0.9rem; border: 1px solid currentColor; border-radius: 99px; }
+.mag-article-head .mag-section { min-width: 0; font-size: 0.95rem; padding: 0.15rem 0.9rem; border: 1px solid currentColor; border-radius: calc(99 * var(--u)); }
 .mag-kicker { color: var(--muted); margin-top: 0.9rem; font-size: 1.02rem; }
 .mag-article-head h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.3rem, 6vw, 3.8rem); line-height: 1.25; margin: 0.4rem 0 0.8rem; }
 .mag-dek { font-size: clamp(1.15rem, 2.2vw, 1.35rem); line-height: 1.9; color: var(--ink-soft); margin: 0 auto; max-width: 42rem; }
@@ -244,7 +244,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-byline::before, .mag-byline::after { content: " ✦ "; color: var(--accent); font-size: 0.7em; }
 
 .mag-figure { margin: 2rem 0; }
-.mag-figure img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--surface-2); }
+.mag-figure img { display: block; width: 100%; height: auto; border-radius: calc(4 * var(--u)); background: var(--surface-2); }
 .mag-figure figcaption { margin-top: 0.6rem; font-size: 0.92rem; line-height: 1.8; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; justify-content: space-between; }
 .mag-credit { font-size: 0.82rem; opacity: 0.85; }
 .mag-credit a { border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
@@ -257,10 +257,10 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
    والتأشير على أيّ منهما يُضيء الجهتين معاً بتوهّج ذهبي (أو اللمس بالجوال) */
 .mag-layout > article {
   position: relative; isolation: isolate;
-  background: var(--surface); border-radius: 16px;
+  background: var(--surface); border-radius: calc(16 * var(--u));
   padding: 2.6rem 4.2rem;
   --mag-margin: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2736%27%20height%3D%2736%27%20viewBox%3D%270%200%2036%2036%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M0%200L36%2036M36%200L0%2036%27%2F%3E%3Cpath%20d%3D%27M0%2018L18%200L36%2018L18%2036Z%27%2F%3E%3Cpath%20d%3D%27M1%200V36M35%200V36%27%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272%27%20fill%3D%27%23000%27%2F%3E%3C%2Fsvg%3E");
-  --sw: 36px; --sh: 36px; --si: 18px; --mag-gold: #c9a45c;
+  --sw: calc(36 * var(--u)); --sh: calc(36 * var(--u)); --si: calc(18 * var(--u)); --mag-gold: #c9a45c;
 }
 [data-theme="dark"] .mag-layout > article { --mag-gold: #f1d68f; }
 .mag-side {
@@ -273,9 +273,9 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 }
 .mag-side-r { right: var(--si); }
 .mag-side-l { left: var(--si); }
-.mag-layout > article:has(.mag-side:is(:hover, :active)) .mag-side { opacity: 1; background: var(--mag-gold); filter: drop-shadow(0 0 5px var(--mag-gold)); }
+.mag-layout > article:has(.mag-side:is(:hover, :active)) .mag-side { opacity: 1; background: var(--mag-gold); filter: drop-shadow(0 0 calc(5 * var(--u)) var(--mag-gold)); }
 @media (max-width: 860px) {
-  .mag-layout > article { padding: 1.4rem 1.8rem; --sw: 20px; --sh: 20px; --si: 5px; }
+  .mag-layout > article { padding: 1.4rem 1.8rem; --sw: calc(20 * var(--u)); --sh: calc(20 * var(--u)); --si: calc(5 * var(--u)); }
 }
 .mag-body { font-size: calc(1.14rem * var(--font-scale)); line-height: 2.1; color: var(--ink-soft); }
 .mag-body p { margin: 0 0 1.3rem; }
@@ -300,7 +300,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 
 .mag-aside { position: sticky; top: calc(var(--header-h) + 1.5rem); display: grid; gap: 1.5rem; }
 .mag-facts, .mag-related {
-  background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--gold, var(--accent));
+  background: var(--surface); border: 1px solid var(--line); border-top: calc(3 * var(--u)) solid var(--gold, var(--accent));
   border-radius: var(--radius-sm); padding: 1.1rem 1.3rem;
 }
 .mag-facts h2, .mag-related h2 { font-family: var(--font-display); font-weight: 400; color: var(--accent); font-size: 1.4rem; margin: 0 0 0.6rem; }
@@ -317,7 +317,7 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 /* ——— بطاقة المجلّة في الصفحة الرئيسية ——— */
 /* خلفية اللوح وتأثيره عند المرور مثل «مختارات المكتبة» (في globals.css)؛ هنا التخطيط فقط */
 .mag-home {
-  display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 2.5rem; align-items: center;
+  display: grid; grid-template-columns: minmax(0, calc(260 * var(--u))) minmax(0, 1fr); gap: 2.5rem; align-items: center;
   margin: 0 0 3.5rem; padding: 2rem clamp(1.25rem, 4vw, 3rem); border-width: 1px; border-style: solid; border-radius: calc(var(--radius) * 1.5);
   overflow: visible; /* المجلّة تنفتح على صفحتين عند المرور فلا تُقصّ */
 }
@@ -327,8 +327,8 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 
 @media (max-width: 860px) {
   .mag-latest, .mag-issue-head, .mag-home { grid-template-columns: 1fr; gap: 2rem; }
-  .mag-latest .mag-cover, .mag-issue-head .mag-cover, .mag-latest .mag-book { max-width: 420px; width: 100%; margin: 0 auto; }
-  .mag-home .mag-cover, .mag-home .mag-book { max-width: 240px; width: 100%; margin: 0 auto; }
+  .mag-latest .mag-cover, .mag-issue-head .mag-cover, .mag-latest .mag-book { max-width: calc(420 * var(--u)); width: 100%; margin: 0 auto; }
+  .mag-home .mag-cover, .mag-home .mag-book { max-width: calc(240 * var(--u)); width: 100%; margin: 0 auto; }
   .mag-home { padding: 1.4rem; text-align: center; }
   .mag-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .mag-aside { position: static; }
@@ -341,12 +341,12 @@ a.mag-cover:hover { transform: translateY(-6px) rotate(-0.4deg); }
 .mag-picker { display: flex; justify-content: center; align-items: center; gap: 0.6rem; margin: 0 auto 2rem; color: var(--muted); font-size: 0.95rem; }
 .mag-picker select {
   font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line);
-  border-radius: 999px; padding: 0.4rem 1rem; min-width: 15rem; cursor: pointer;
+  border-radius: calc(999 * var(--u)); padding: 0.4rem 1rem; min-width: 15rem; cursor: pointer;
 }
 .mag-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* فهرس العدد في صفحة المجلّة: مستطيل خفيف عند التأشير (طلبه 13 ديسمبر، باللغتين) */
-.mag-mini-toc a { padding-inline: 0.7rem; border-radius: 8px; transition: background-color 0.25s, box-shadow 0.25s; }
+.mag-mini-toc a { padding-inline: 0.7rem; border-radius: calc(8 * var(--u)); transition: background-color 0.25s, box-shadow 0.25s; }
 @media (hover: hover) {
   .mag-mini-toc a:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 28%, transparent); }
 }
@@ -358,15 +358,15 @@ html[data-lang="en"] .mag-section { min-width: 7.2rem; }
    والمشهد ينزاح يميناً ليتوسّط مكان الغلاف */
 html[data-lang="en"] :is(.mag-spread, .mag-flap, .mag-leaf) { transform-origin: left center; }
 html[data-lang="en"] .mag-leaf { inset: 1.2% 1.5% 1.2% 0; }
-html[data-lang="en"] .mag-inside { border-radius: 3px 6px 6px 3px; background: linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%); }
+html[data-lang="en"] .mag-inside { border-radius: calc(3 * var(--u)) calc(6 * var(--u)) calc(6 * var(--u)) calc(3 * var(--u)); background: linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%); }
 html[data-lang="en"] .mag-face {
-  border-radius: 6px 3px 3px 6px;
+  border-radius: calc(6 * var(--u)) calc(3 * var(--u)) calc(3 * var(--u)) calc(6 * var(--u));
   background:
     linear-gradient(245deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
     linear-gradient(to right, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
 }
 html[data-lang="en"] .mag-face-back {
-  border-radius: 3px 6px 6px 3px;
+  border-radius: calc(3 * var(--u)) calc(6 * var(--u)) calc(6 * var(--u)) calc(3 * var(--u));
   background:
     linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 48%, transparent 60%),
     linear-gradient(to left, #d9d2c4 0%, #fdfbf6 7%, #faf7f0 75%, #efe9dc 100%);
@@ -381,7 +381,7 @@ html[data-lang="en"] .mag-face-back {
   html[data-lang="en"] .mag-book:hover .mag-flap { transform: rotateY(-180deg); }
   html[data-lang="en"] .mag-book:hover .mag-leaf:not(.mag-leaf-base) { transform: rotateY(-180deg) translateZ(calc((var(--i) + 1) * -1px)); }
 }
-html[data-lang="en"] a.mag-cover:hover { transform: translateY(-6px) rotate(0.4deg); }
+html[data-lang="en"] a.mag-cover:hover { transform: translateY(calc(-6 * var(--u))) rotate(0.4deg); }
 /* السابق والتالي تحت المقال مباشرةً، والمصادر أنزل قليلاً بعدهما (طلب المالك 15 ديسمبر) */
 .mag-art-nav { margin-top: 2.5rem; }
 .mag-art-nav + .mag-sources { margin-top: 4.5rem; }

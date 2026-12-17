@@ -2,24 +2,24 @@
 /* شبكة موحّدة: كل بطاقة بالمقاس نفسه، واللوحة كاملة بلا قصّ داخل إطار بنسبة ثابتة (4:5) على خلفية «ماتّ» */
 .art-gallery {
   display: grid; gap: 2.4rem 1.8rem; align-items: start;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(220 * var(--u))), 1fr));
   padding: 1rem 0 4rem;
 }
 .art-card { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; }
 .art-frame {
-  display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px;
-  background: var(--surface-2); border: 1px solid var(--line); border-radius: 3px;
-  box-shadow: inset 0 0 0 8px var(--surface), var(--shadow);
+  display: grid; place-items: center; aspect-ratio: 4 / 5; padding: calc(14 * var(--u));
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: calc(3 * var(--u));
+  box-shadow: inset 0 0 0 calc(8 * var(--u)) var(--surface), var(--shadow);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
 }
 .art-frame { position: relative; overflow: hidden; }
 /* الصورة مطلقة داخل الإطار، فلا تمدّ أبعادُها الإطار مهما كانت نسبتها */
 .art-frame img {
-  position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px);
+  position: absolute; inset: calc(14 * var(--u)); width: calc(100% - calc(28 * var(--u))); height: calc(100% - calc(28 * var(--u)));
   object-fit: contain; background: transparent;
-  filter: drop-shadow(0 6px 10px rgba(12, 20, 38, 0.28));
+  filter: drop-shadow(0 calc(6 * var(--u)) calc(10 * var(--u)) rgba(12, 20, 38, 0.28));
 }
-.art-card:hover .art-frame { transform: translateY(-5px); }
+.art-card:hover .art-frame { transform: translateY(calc(-5 * var(--u))); }
 .art-card-text { display: grid; gap: 0.15rem; }
 .art-card h3 {
   font-size: 1.15rem; margin: 0; line-height: 1.45;
@@ -29,8 +29,8 @@
 }
 @media (max-width: 560px) {
   .art-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 1rem; }
-  .art-frame { padding: 9px; box-shadow: inset 0 0 0 5px var(--surface), var(--shadow); }
-  .art-frame img { inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); }
+  .art-frame { padding: calc(9 * var(--u)); box-shadow: inset 0 0 0 calc(5 * var(--u)) var(--surface), var(--shadow); }
+  .art-frame img { inset: calc(9 * var(--u)); width: calc(100% - calc(18 * var(--u))); height: calc(100% - calc(18 * var(--u))); }
   .art-card h3 { font-size: 1.02rem; }
   .art-card .meta { font-size: 0.82rem; }
 }
@@ -45,8 +45,8 @@
   position: relative; display: block; padding: 0; border: 0; background: none; cursor: zoom-in; color: inherit;
 }
 .art-zoom-hint {
-  position: absolute; inset-block-end: 14px; inset-inline-start: 14px; z-index: 2;
-  padding: 0.25rem 0.8rem; border-radius: 999px; font-size: 0.9rem;
+  position: absolute; inset-block-end: calc(14 * var(--u)); inset-inline-start: calc(14 * var(--u)); z-index: 2;
+  padding: 0.25rem 0.8rem; border-radius: calc(999 * var(--u)); font-size: 0.9rem;
   background: rgba(10, 16, 30, 0.62); color: #fff6e2; opacity: 0; transition: opacity 0.25s;
 }
 .art-zoom-trigger:hover .art-zoom-hint, .art-zoom-trigger:focus-visible .art-zoom-hint { opacity: 1; }
@@ -67,16 +67,16 @@
 .art-lightbox-stage img {
   max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain;
   transform-origin: center center; will-change: transform; transition: transform 0.12s ease-out;
-  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 calc(30 * var(--u)) calc(80 * var(--u)) calc(-20 * var(--u)) rgba(0, 0, 0, 0.8);
 }
 .art-lightbox-stage.dragging img { transition: none; }
 .art-lightbox-preload { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .art-lightbox-bar {
-  position: absolute; inset-block-start: 14px; inset-inline-end: 14px; display: flex; align-items: center; gap: 0.3rem;
-  padding: 0.3rem; border-radius: 999px; background: rgba(17, 24, 39, 0.85); border: 1px solid rgba(201, 164, 92, 0.4);
+  position: absolute; inset-block-start: calc(14 * var(--u)); inset-inline-end: calc(14 * var(--u)); display: flex; align-items: center; gap: 0.3rem;
+  padding: 0.3rem; border-radius: calc(999 * var(--u)); background: rgba(17, 24, 39, 0.85); border: 1px solid rgba(201, 164, 92, 0.4);
 }
 .art-lightbox-bar button {
-  width: 42px; height: 42px; border-radius: 50%; border: 0; background: transparent; color: #f3e6c6;
+  width: calc(42 * var(--u)); height: calc(42 * var(--u)); border-radius: 50%; border: 0; background: transparent; color: #f3e6c6;
   font-size: 1.25rem; cursor: pointer; line-height: 1;
 }
 .art-lightbox-bar button:hover:not(:disabled) { background: rgba(201, 164, 92, 0.25); }
@@ -86,8 +86,8 @@
 .art-lightbox-title span { color: #9a8c70; font-size: 0.9rem; }
 .art-stage img {
   width: auto; height: auto; max-width: 100%; max-height: 78vh;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 30px 60px -20px rgba(0, 0, 0, 0.55);
-  outline: 10px solid var(--surface); background: var(--surface);
+  box-shadow: 0 2px calc(4 * var(--u)) rgba(0, 0, 0, 0.2), 0 calc(30 * var(--u)) calc(60 * var(--u)) calc(-20 * var(--u)) rgba(0, 0, 0, 0.55);
+  outline: calc(10 * var(--u)) solid var(--surface); background: var(--surface);
 }
 .art-stage figcaption { margin-top: 1.6rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
 .art-title { text-align: center; padding: 2rem 0 1rem; }
@@ -96,7 +96,7 @@
 .art-title .by { color: var(--accent); font-size: 1.25rem; margin-top: 0.5rem; }
 .art-title .lead { max-width: 40rem; margin: 1rem auto 0; font-size: 1.2rem; color: var(--ink-soft); line-height: 1.9; }
 
-.art-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 3rem; align-items: start; padding-bottom: 2rem; }
+.art-body { display: grid; grid-template-columns: minmax(0, 1fr) calc(300 * var(--u)); gap: 3rem; align-items: start; padding-bottom: 2rem; }
 .art-facts {
   position: sticky; top: calc(var(--header-h) + 1rem);
   border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 1.2rem 1.3rem;
@@ -105,7 +105,7 @@
 .art-facts dt { color: var(--muted); font-size: 0.85rem; }
 .art-facts dd { margin: 0; font-size: 1.02rem; line-height: 1.6; }
 .art-facts .latin { direction: ltr; unicode-bidi: isolate; color: var(--muted); font-size: 0.85rem; display: block; }
-.art-details { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.art-details { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(calc(220 * var(--u)), 1fr)); }
 .art-nav { display: flex; justify-content: space-between; gap: 1rem; padding: 2rem 0 1rem; border-top: 1px solid var(--line); }
 .art-nav a { max-width: 48%; }
 .art-nav small { display: block; color: var(--muted); margin-bottom: 0.35rem; }

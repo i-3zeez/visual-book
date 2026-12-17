@@ -8,6 +8,7 @@ import { EXPLORE, HISTORY_LINKS, INTRO_SECTIONS, MAIN_SECTIONS, MUSIC_DESC, SCIE
 import { ChevronDownIcon, CloseIcon, MenuIcon, UserIcon } from "./Icons";
 import { authEnabled, useMe } from "@/lib/auth";
 import type { NavLeaf, NavTreeData } from "./NavTree";
+import { vocal } from "@/lib/nav-tashkeel";
 
 const shelves = SHELVES as readonly ShelfDef[];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
@@ -120,7 +121,7 @@ export function SiteNav() {
       <div key={key} className={mobile ? "nav-nest nav-nest-sheet" : "nav-nest"} data-open={isOpen || undefined} data-nest={mobile ? undefined : key}>
         <button type="button" className="nav-nest-toggle" aria-expanded={isOpen} onClick={() => setNestOpen(isOpen ? null : key)}>
           <span className="nav-nest-text">
-            <span className="nav-menu-name">{name}</span>
+            <span className="nav-menu-name">{vocal(name)}</span>
             <span className={mobile ? "nav-sheet-desc" : "nav-menu-desc"}>{desc}</span>
           </span>
           <ChevronDownIcon className="nav-chev" />
@@ -129,7 +130,7 @@ export function SiteNav() {
           <div className={n.subs.length > 24 ? "is-long is-xlong" : n.subs.length > 12 ? "is-long" : undefined}>
             <Link href={key} onClick={closeAll} aria-current={pathname === key ? "page" : undefined}>{n.all}</Link>
             {n.subs.map((sub) => (
-              <Link key={sub.href} href={sub.href} onClick={closeAll} aria-current={pathname === sub.href ? "page" : undefined}>{sub.name}</Link>
+              <Link key={sub.href} href={sub.href} onClick={closeAll} aria-current={pathname === sub.href ? "page" : undefined}>{vocal(sub.name)}</Link>
             ))}
           </div>
         </div>
@@ -170,12 +171,12 @@ export function SiteNav() {
     s.id === "books" ? nest("/shelves/books", s.short, s.description.split(":")[0], mobile)
     : mobile ? (
       <Link key={s.id} href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>
-        {s.short}
+        {vocal(s.short)}
         <span className="nav-sheet-desc">{s.description}</span>
       </Link>
     ) : (
       <Link key={s.id} href={`/shelves/${s.id}`} onClick={closeAll} aria-current={pathname === `/shelves/${s.id}` ? "page" : undefined}>
-        <span className="nav-menu-name">{s.short}</span>
+        <span className="nav-menu-name">{vocal(s.short)}</span>
         <span className="nav-menu-desc">{s.description}</span>
       </Link>
     ),
@@ -199,13 +200,13 @@ export function SiteNav() {
         data-active={isActive || undefined}
         onClick={() => setOpen((o) => (o === id ? null : id))}
       >
-        {label}
+        {vocal(label)}
         <ChevronDownIcon className="nav-chev" />
       </button>
       <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id} onMouseOver={onMenuHover}>
         {links.map((e) => nestOf(e.href) ? nest(e.href, e.name, e.description, false) : (
           <Link key={e.href} href={e.href} aria-current={pathname === e.href ? "page" : undefined} onClick={closeAll}>
-            <span className="nav-menu-name">{e.name}</span>
+            <span className="nav-menu-name">{vocal(e.name)}</span>
             {/* وصف بسطر واحد تحت كل قسم (نصوص المالك 12 ديسمبر) */}
             <span className="nav-menu-desc">{e.description}</span>
           </Link>
@@ -221,14 +222,14 @@ export function SiteNav() {
         aria-expanded={open === id}
         onClick={() => setOpen((o) => (o === id ? null : id))}
       >
-        {label}
+        {vocal(label)}
         <ChevronDownIcon className="nav-chev" />
       </button>
       <div className="nav-sheet-subs" inert={open !== id}>
         <div>
           {links.map((e) => nestOf(e.href) ? nest(e.href, e.name, e.description, true) : (
             <Link key={e.href} href={e.href} onClick={closeAll} aria-current={pathname === e.href ? "page" : undefined}>
-              {e.name}
+              {vocal(e.name)}
               {id !== "explore" && <span className={`nav-sheet-desc${e.description.length > 73 ? " is-long" : ""}`}>{e.description}</span>}
             </Link>
           ))}
@@ -240,11 +241,11 @@ export function SiteNav() {
   return (
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef} data-i18n-scope="nav">
-        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{m.name}</Link>)}
+        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{vocal(m.name)}</Link>)}
         <div className="nav-group" data-open={open === "library" || undefined}>
           <button type="button" className="nav-trigger" aria-expanded={open === "library"} aria-controls={`${uid}-library`}
             data-active={libraryActive || undefined} onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
-            المكتبة
+            {vocal("المكتبة")}
             <ChevronDownIcon className="nav-chev" />
           </button>
           <div className="nav-menu" id={`${uid}-library`} inert={open !== "library"} onMouseOver={onMenuHover}>{libraryItems(false)}</div>
@@ -260,7 +261,7 @@ export function SiteNav() {
                 data-active={active(s.id) || undefined}
                 onClick={() => setOpen((o) => (o === s.id ? null : s.id))}
               >
-                {s.short}
+                {vocal(s.short)}
                 <ChevronDownIcon className="nav-chev" />
               </button>
               <div className="nav-menu" id={`${uid}-${s.id}`} inert={open !== s.id}>
@@ -271,14 +272,14 @@ export function SiteNav() {
                     aria-current={pathname === subHref(s.id, sub.id) ? "page" : undefined}
                     onClick={closeAll}
                   >
-                    <span className="nav-menu-name">{sub.name}</span>
+                    <span className="nav-menu-name">{vocal(sub.name)}</span>
                     <span className="nav-menu-desc">{sub.description}</span>
                   </Link>
                 ))}
               </div>
             </div>
           ) : (
-            <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{s.short}</Link>
+            <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{vocal(s.short)}</Link>
           ),
         )}
         {/* الترتيب: المكتبة (وفيها الشعر والخواطر)، العلوم، التاريخ، الفنون */}
@@ -303,11 +304,11 @@ export function SiteNav() {
         </button>
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
-            {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{m.name}</Link>)}
+            {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{vocal(m.name)}</Link>)}
             <div className="nav-sheet-group" data-open={open === "library" || undefined}>
               <button type="button" className="nav-sheet-item" aria-expanded={open === "library"}
                 onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
-                المكتبة
+                {vocal("المكتبة")}
                 <ChevronDownIcon className="nav-chev" />
               </button>
               <div className="nav-sheet-subs" inert={open !== "library"}><div>{libraryItems(true)}</div></div>
@@ -321,7 +322,7 @@ export function SiteNav() {
                     aria-expanded={open === s.id}
                     onClick={() => setOpen((o) => (o === s.id ? null : s.id))}
                   >
-                    {s.short}
+                    {vocal(s.short)}
                     <ChevronDownIcon className="nav-chev" />
                   </button>
                   <div className="nav-sheet-subs" inert={open !== s.id}>
@@ -329,7 +330,7 @@ export function SiteNav() {
                       {s.subs.map((sub) => (
                         <Link key={sub.id} href={subHref(s.id, sub.id)} onClick={closeAll}
                           aria-current={pathname === subHref(s.id, sub.id) ? "page" : undefined}>
-                          {sub.name}
+                          {vocal(sub.name)}
                           <span className="nav-sheet-desc">{sub.description}</span>
                         </Link>
                       ))}
@@ -337,7 +338,7 @@ export function SiteNav() {
                   </div>
                 </div>
               ) : (
-                <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{s.short}</Link>
+                <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{vocal(s.short)}</Link>
               ),
             )}
             {sheetMenu("sciences", "المعارف والعلوم", SCIENCE_LINKS)}

@@ -2640,15 +2640,29 @@ html[data-lang="en"] .reader-bar :is(.site-nav > a, .nav-trigger) { font-size: 1
 html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]::after {
   content: ""; display: block; position: absolute; inset: 0; margin: 0; font-size: inherit; transform: none;
 }
-/* روابط الشريط النصّية (الموقع ورابط الحجز): بلا سهم، خطّ متقطّع ذهبي يصير متّصلاً أبيض عند المرور
-   في كل السمات (البطاقة كحلية دائماً فلا تقلبها قاعدة الحبر كحلياً) — طلبه 16 ديسمبر */
-html:is([data-theme], :not([data-theme])) .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"] {
-  color: #fdf8ec; border-bottom: 1px dashed var(--gold-soft); padding-bottom: 0.1em;
+/* رابط الموقع في الشريط: بلا سهم ولا خطّ؛ الخطّ المتقطّع يظهر فقط عند المرور مع تبييض النص،
+   في كل السمات (البطاقة كحلية دائماً فلا تقلبها قاعدة الحبر كحلياً) — طلبه 17 ديسمبر */
+html:is([data-theme], :not([data-theme])) .fair-banner a.fair-map[target="_blank"][href^="http"] {
+  color: #fdf8ec; border-bottom: 1px dashed transparent; padding-bottom: 0.1em;
 }
-html .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"]::after { content: none; }
-html:is([data-theme], :not([data-theme])) .fair-banner a.fair-link.fair-link[target="_blank"][href^="http"] { color: var(--gold-soft); font-weight: 700; }
-html:is([data-theme], :not([data-theme])) .fair-banner a:is(.fair-map, .fair-link)[target="_blank"][href^="http"]:is(:hover, :focus-visible, :focus) {
-  color: #fff; border-bottom: 1px solid #fff;
+html .fair-banner a.fair-map[target="_blank"][href^="http"]::after { content: none; }
+html:is([data-theme], :not([data-theme])) .fair-banner a.fair-map[target="_blank"][href^="http"]:is(:hover, :focus-visible, :focus) {
+  color: #fff; border-bottom-color: currentColor;
+}
+/* لمعة زرّي الشريط: قاعدة الروابط الخارجية تفرض transition على transform فتُبطل حركة اللمعة، فنعيدها هنا */
+html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]::after { transition: none; }
+@media (hover: hover) and (pointer: fine) {
+  html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]:hover::after {
+    background-position: 100% 0; transform: none; transition: background-position var(--shine-dur) var(--shine-ease);
+  }
+}
+html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]:focus-visible::after {
+  background-position: 100% 0; transform: none; transition: background-position var(--shine-dur) var(--shine-ease);
+}
+@media (hover: none) {
+  html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]:active::after {
+    background-position: 100% 0; transform: none; transition: background-position 0.7s var(--shine-ease);
+  }
 }
 html .fair-banner .fair-actions a.btn[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #fff; }
 html .fair-banner .fair-actions a.btn-primary[target="_blank"][href^="http"]:is(:hover, :focus-visible) { color: #111827; }

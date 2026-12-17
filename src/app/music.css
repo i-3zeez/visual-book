@@ -2,13 +2,13 @@
 .mg-hall { padding-bottom: 2rem; }
 .mg-hall .pp-hall-head span { font-size: 0.95rem; }
 .mg-groups { justify-content: center; margin-bottom: 0.5rem; }
-.mg-group { scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem); }
+.mg-group { scroll-margin-top: calc(var(--header-h, calc(64 * var(--u))) + 4.5rem); }
 .mg-group-title { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; color: var(--accent); margin: 1.6rem 0 0.8rem; }
-.mg-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); align-items: start; }
+.mg-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(340 * var(--u))), 1fr)); align-items: start; }
 .mg-term {
   padding: 1.1rem 1.2rem 1.2rem; border-radius: var(--radius); background: var(--surface);
   border: 1px solid var(--line); border-top: 2px solid var(--accent); line-height: 1.85;
-  scroll-margin-top: calc(var(--header-h, 64px) + 4.5rem);
+  scroll-margin-top: calc(var(--header-h, calc(64 * var(--u))) + 4.5rem);
 }
 .mg-term h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; color: var(--accent); margin: 0 0 0.3rem; line-height: 1.5; }
 .mg-term h3 .latin { font-size: 0.95rem; margin-inline-start: 0.3rem; }
@@ -23,7 +23,7 @@
 .mg-sources { margin: 1.4rem 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.9; }
 .mg-more { display: inline-block; margin-top: 0.6rem; font-size: 0.9rem; }
 .mg-intro { max-width: 52rem; margin: 0 auto 1.4rem; line-height: 1.95; color: var(--ink-soft); }
-.mg-defs { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 1rem 0; }
+.mg-defs { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(230 * var(--u))), 1fr)); margin: 1rem 0; }
 .mg-defs div { padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); }
 .mg-defs dt { font-family: var(--font-display); color: var(--accent); font-size: 1.2rem; }
 .mg-defs dd { margin: 0.2rem 0 0; font-size: 0.95rem; line-height: 1.8; }

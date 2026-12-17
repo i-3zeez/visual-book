@@ -9,7 +9,7 @@
     var(--surface);
   border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line));
   border-radius: var(--radius);
-  box-shadow: var(--shadow), inset 0 0 0 6px var(--surface), inset 0 0 0 7px color-mix(in srgb, var(--gold) 35%, transparent);
+  box-shadow: var(--shadow), inset 0 0 0 calc(6 * var(--u)) var(--surface), inset 0 0 0 calc(7 * var(--u)) color-mix(in srgb, var(--gold) 35%, transparent);
   animation: owner-rise 0.9s var(--ease) both;
 }
 /* زخرفة نجمة ثمانية في الزوايا */
@@ -83,19 +83,19 @@
   }
   .about-spy a {
     padding: 0.45rem 1rem; margin-inline-start: -1px;
-    border-inline-start: 3px solid transparent; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    border-inline-start: calc(3 * var(--u)) solid transparent; border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   }
   .about-spy a[data-active] { border-inline-start-color: var(--spy); }
 }
 @media (max-width: 1100px) {
   .about-spy {
     position: sticky; top: var(--header-h); z-index: 20; margin: 0 -1.25rem;
-    background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px);
+    background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(calc(10 * var(--u)));
     border-bottom: 1px solid var(--line);
   }
   .about-spy-list { display: flex; gap: 0.4rem; overflow-x: auto; padding: 0.6rem 1.25rem; scrollbar-width: none; }
   .about-spy-list::-webkit-scrollbar { display: none; }
-  .about-spy a { padding: 0.3rem 0.85rem; border-radius: 999px; border: 1px solid var(--line); font-size: 0.92rem; }
+  .about-spy a { padding: 0.3rem 0.85rem; border-radius: calc(999 * var(--u)); border: 1px solid var(--line); font-size: 0.92rem; }
   .about-spy a[data-active] { border-color: var(--spy); }
 }
 .about-section { scroll-margin-top: calc(var(--header-h) + 4rem); }
@@ -114,7 +114,7 @@
 .about-list li::before { content: "✦"; position: absolute; inset-inline-start: 0; top: 0.1em; color: var(--gold); font-size: 0.8em; }
 .about-more { text-align: center; margin: 2.2rem 0 0; }
 
-@keyframes owner-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes owner-rise { from { opacity: 0; transform: translateY(calc(14 * var(--u))); } to { opacity: 1; transform: none; } }
 @keyframes owner-shine { 0%, 100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 @media (prefers-reduced-motion: reduce) {
   .owner-letter, .owner-head h1, .owner-name { animation: none; }
@@ -127,11 +127,11 @@
 [data-theme="light"] .owner-head h1, [data-theme="sepia"] .owner-head h1,
 [data-theme="light"] .owner-name, [data-theme="sepia"] .owner-name {
   background-image: linear-gradient(100deg, #1c2f52 20%, #4f6fa6 45%, #1c2f52 70%);
-  filter: drop-shadow(0 0 14px rgba(43, 68, 112, 0.35));
+  filter: drop-shadow(0 0 calc(14 * var(--u)) rgba(43, 68, 112, 0.35));
 }
 [data-theme="dark"] .owner-head h1, [data-theme="dark"] .owner-name {
   background-image: linear-gradient(100deg, #b8873a 20%, #f1d79c 45%, #b8873a 70%);
-  filter: drop-shadow(0 0 16px rgba(201, 164, 92, 0.45));
+  filter: drop-shadow(0 0 calc(16 * var(--u)) rgba(201, 164, 92, 0.45));
 }
 
 /* صفحة «تواصل معنا» */
@@ -139,7 +139,7 @@
 .contact-topics li { position: relative; padding-inline-start: 1.6rem; line-height: 1.9; }
 .contact-topics li::before { content: "✦"; position: absolute; inset-inline-start: 0; color: var(--gold); font-size: 0.8em; top: 0.25em; }
 .contact-mail a {
-  font-size: 1.15em; color: var(--gold); text-decoration: none; padding: 0.1rem 0.6rem; border-radius: 999px;
+  font-size: 1.15em; color: var(--gold); text-decoration: none; padding: 0.1rem 0.6rem; border-radius: calc(999 * var(--u));
   border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); unicode-bidi: isolate;
 }
 .contact-mail a:hover { background: color-mix(in srgb, var(--gold) 14%, transparent); }
@@ -157,7 +157,7 @@
 .report-cta .btn { font-size: 1.1rem; padding-inline: 2.4rem; }
 .report-mail { margin-top: 0.7rem; font-size: 0.9rem; color: var(--muted); }
 .report-mail a { color: var(--gold); text-decoration: none; unicode-bidi: isolate; }
-.owner-body .policy-link { color: var(--gold); text-underline-offset: 5px; }
+.owner-body .policy-link { color: var(--gold); text-underline-offset: calc(5 * var(--u)); }
 
 /* ==========================================================================
    صفحات الرؤية والسياسات (رؤية المنصّة، سياسة النشر، الشروط، الخصوصيّة، تواصل معنا، الإبلاغ):
@@ -193,9 +193,9 @@
   max-width: 44rem;
   padding: 1.8rem clamp(1.2rem, 4vw, 2.4rem) 1.5rem;
   border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
-  border-radius: var(--radius, 14px);
+  border-radius: var(--radius, calc(14 * var(--u)));
   background: color-mix(in srgb, var(--gold) 6%, var(--surface));
-  box-shadow: inset 0 0 0 4px color-mix(in srgb, var(--gold) 8%, transparent);
+  box-shadow: inset 0 0 0 calc(4 * var(--u)) color-mix(in srgb, var(--gold) 8%, transparent);
   text-align: center;
 }
 .owner-body .owner-dedication p { margin: 0 0 1rem; text-align: center; line-height: 2; }
@@ -208,7 +208,7 @@
 /* اسم الصفحة أعلى الفهرس الجانبي: عريض بلا لمعان، ولا يظهر إلا بعد تجاوز عنوان الصفحة الكبير */
 .about-spy-title {
   margin: 0 0 0.4rem; padding-inline: 1rem; font-weight: 700; font-size: 1.3rem; line-height: 1.6; white-space: nowrap;
-  color: var(--spy); opacity: 0; visibility: hidden; transform: translateY(-4px);
+  color: var(--spy); opacity: 0; visibility: hidden; transform: translateY(calc(-4 * var(--u)));
   transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s;
 }
 .about-spy-title[data-shown] { opacity: 1; visibility: visible; transform: none; transition: opacity 0.35s ease, transform 0.35s ease; }

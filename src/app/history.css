@@ -21,19 +21,19 @@
 
 /* شريط التصفية: صفّ واحد مضغوط (طلبه 13 ديسمبر: كان كبيراً للغاية) */
 .hx-filters {
-  position: sticky; top: var(--header-h, 64px); z-index: 5;
+  position: sticky; top: var(--header-h, calc(64 * var(--u))); z-index: 5;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.45rem;
-  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px);
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(calc(6 * var(--u)));
   padding: 0.45rem 0; margin-bottom: 0.8rem; border-bottom: 1px solid var(--line);
 }
 .hx-era-pick select, .hx-search input {
-  height: 34px; padding: 0 0.8rem; border-radius: 999px; border: 1px solid var(--line);
+  height: calc(34 * var(--u)); padding: 0 0.8rem; border-radius: calc(999 * var(--u)); border: 1px solid var(--line);
   background: var(--surface); color: var(--ink); font: inherit; font-size: 0.88rem;
 }
 .hx-era-pick select { padding-inline-end: 1.8rem; cursor: pointer; }
 .hx-kinds { display: flex; gap: 0.3rem; }
 .hx-kinds button {
-  position: relative; display: inline-flex; align-items: center; height: 34px; padding: 0 0.65rem; border-radius: 999px;
+  position: relative; display: inline-flex; align-items: center; height: calc(34 * var(--u)); padding: 0 0.65rem; border-radius: calc(999 * var(--u));
   border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 0.86rem; cursor: pointer; white-space: nowrap;
 }
 .hx-kinds button small { color: var(--muted); font-size: 0.72rem; margin-inline-start: 0.35rem; }
@@ -54,17 +54,17 @@
 .hx-list { list-style: none; margin: 0 auto; padding: 0; max-width: 52rem; border-inline-start: 2px solid var(--line); }
 .hx-item { position: relative; display: grid; grid-template-columns: 10.5rem 1fr; gap: 1rem; padding: 0.85rem 1.2rem 0.85rem 0; padding-inline-start: 1.4rem; }
 .hx-item::before {
-  content: ""; position: absolute; inset-inline-start: -7px; top: 1.25rem; width: 12px; height: 12px; border-radius: 50%;
-  background: var(--hk); box-shadow: 0 0 0 3px var(--bg);
+  content: ""; position: absolute; inset-inline-start: calc(-7 * var(--u)); top: 1.25rem; width: calc(12 * var(--u)); height: calc(12 * var(--u)); border-radius: 50%;
+  background: var(--hk); box-shadow: 0 0 0 calc(3 * var(--u)) var(--bg);
 }
 .hx-item:target { background: color-mix(in srgb, var(--hk) 10%, transparent); border-radius: var(--radius); }
 .hx-when { display: grid; align-content: start; gap: 0.3rem; }
 .hx-date { font-weight: 700; color: var(--ink); }
-.hx-kind { justify-self: start; font-size: 0.8rem; padding: 0.05rem 0.6rem; border-radius: 999px; color: var(--hk); border: 1px solid color-mix(in srgb, var(--hk) 55%, transparent); }
+.hx-kind { justify-self: start; font-size: 0.8rem; padding: 0.05rem 0.6rem; border-radius: calc(999 * var(--u)); color: var(--hk); border: 1px solid color-mix(in srgb, var(--hk) 55%, transparent); }
 .hx-what h3 { margin: 0; font-size: 1.15rem; font-family: var(--font-display); font-weight: 400; }
 .hx-what p { margin: 0.25rem 0 0.45rem; color: var(--ink-soft); line-height: 1.9; }
 .hx-links { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; margin-top: 0.35rem; font-size: 0.88rem; }
-.hx-link { padding: 0.1rem 0.65rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--accent); }
+.hx-link { padding: 0.1rem 0.65rem; border-radius: calc(999 * var(--u)); background: var(--surface); border: 1px solid var(--line); color: var(--accent); }
 .hx-link:hover { border-color: var(--accent); }
 .hx-link .flag { width: 1.05em; vertical-align: -0.12em; }
 .hx-empty { text-align: center; color: var(--muted); margin: 3rem 0; }
@@ -82,11 +82,11 @@
   .hx-search { flex: 1 1 50%; }
   .hx-search input { width: 100%; }
   .hx-kinds { order: 3; flex: 1 0 100%; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; }
-  .hx-kinds button { height: 30px; font-size: 0.8rem; padding: 0 0.55rem; }
+  .hx-kinds button { height: calc(30 * var(--u)); font-size: 0.8rem; padding: 0 0.55rem; }
 }
 
 /* بطاقات المدن */
-.hx-city-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); padding-bottom: 1rem; }
+.hx-city-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(330 * var(--u))), 1fr)); padding-bottom: 1rem; }
 .hx-city-card.pp-school { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.9rem; align-items: start; padding: 0.8rem; padding-inline-start: 2.15rem; }
 .hx-city-card > img { width: 7.5rem; height: 7.5rem; object-fit: cover; border-radius: calc(var(--radius) * 0.8); }
 .hx-city-card div { display: grid; gap: 0.15rem; }
@@ -99,10 +99,10 @@
 .pp-history .hx-list { max-width: none; }
 
 /* صفحة المدخل */
-.hx-sections { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); margin: 0 0 2.5rem; }
+.hx-sections { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(330 * var(--u))), 1fr)); margin: 0 0 2.5rem; }
 .hx-timeline-title { text-align: center; font-family: var(--font-display); font-weight: 400; color: var(--accent); font-size: 2rem; margin: 2rem 0 0.3rem; }
 .hx-timeline-lead { text-align: center; max-width: 42rem; margin: 0 auto 1rem; color: var(--ink-soft); line-height: 1.9; }
-.hx-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 0.6rem 1.4rem; max-width: 52rem; margin: 0.6rem auto 1.2rem; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.hx-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(220 * var(--u))), 1fr)); gap: 0.6rem 1.4rem; max-width: 52rem; margin: 0.6rem auto 1.2rem; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .hx-facts div { display: grid; gap: 0.1rem; }
 .hx-facts dt { color: var(--muted); font-size: 0.85rem; }
 .hx-facts dd { margin: 0; color: var(--ink); line-height: 1.7; }

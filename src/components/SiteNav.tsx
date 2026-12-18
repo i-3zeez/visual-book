@@ -10,6 +10,9 @@ import { authEnabled, useMe } from "@/lib/auth";
 import type { NavLeaf, NavTreeData } from "./NavTree";
 import { vocal } from "@/lib/nav-tashkeel";
 
+/** عناوين الشريط العلويّ بلا تشكيل (طلب المالك 18 ديسمبر)؛ اسم «مَرقوم» يبقى بفتحته. الفروع داخل القوائم تبقى مشكولة بـvocal() */
+const top = (s: string) => s.replace(/[\u064B-\u065F\u0670]/g, "").replace(/مرقوم/g, "مَرقوم");
+
 const shelves = SHELVES as readonly ShelfDef[];
 /** وصف قسم الموسيقى (نص المالك)، في القائمة وصفحة /music */
 /** رفوف تُعرض داخل قوائم مجمّعة: الكتب والشعر والخواطر داخل «المكتبة» (طلب المالك 13 ديسمبر، وأُزيل «الأدب»)، واللوحات داخل «الفنون» */
@@ -200,7 +203,7 @@ export function SiteNav() {
         data-active={isActive || undefined}
         onClick={() => setOpen((o) => (o === id ? null : id))}
       >
-        {vocal(label)}
+        {top(label)}
         <ChevronDownIcon className="nav-chev" />
       </button>
       <div className="nav-menu" id={`${uid}-${id}`} inert={open !== id} onMouseOver={onMenuHover}>
@@ -222,7 +225,7 @@ export function SiteNav() {
         aria-expanded={open === id}
         onClick={() => setOpen((o) => (o === id ? null : id))}
       >
-        {vocal(label)}
+        {top(label)}
         <ChevronDownIcon className="nav-chev" />
       </button>
       <div className="nav-sheet-subs" inert={open !== id}>
@@ -241,11 +244,11 @@ export function SiteNav() {
   return (
     <>
       <nav className="site-nav" aria-label="أقسام الموقع" ref={navRef} data-i18n-scope="nav">
-        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{vocal(m.name)}</Link>)}
+        {INTRO_SECTIONS.map((m) => <Link key={m.href} href={m.href} data-active={(m.match ? mainActive(m.match) : pathname === m.href) || undefined}>{top(m.name)}</Link>)}
         <div className="nav-group" data-open={open === "library" || undefined}>
           <button type="button" className="nav-trigger" aria-expanded={open === "library"} aria-controls={`${uid}-library`}
             data-active={libraryActive || undefined} onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
-            {vocal("المكتبة")}
+            {top("المكتبة")}
             <ChevronDownIcon className="nav-chev" />
           </button>
           <div className="nav-menu" id={`${uid}-library`} inert={open !== "library"} onMouseOver={onMenuHover}>{libraryItems(false)}</div>
@@ -261,7 +264,7 @@ export function SiteNav() {
                 data-active={active(s.id) || undefined}
                 onClick={() => setOpen((o) => (o === s.id ? null : s.id))}
               >
-                {vocal(s.short)}
+                {top(s.short)}
                 <ChevronDownIcon className="nav-chev" />
               </button>
               <div className="nav-menu" id={`${uid}-${s.id}`} inert={open !== s.id}>
@@ -279,7 +282,7 @@ export function SiteNav() {
               </div>
             </div>
           ) : (
-            <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{vocal(s.short)}</Link>
+            <Link key={s.id} href={`/shelves/${s.id}`} data-active={active(s.id) || undefined}>{top(s.short)}</Link>
           ),
         )}
         {/* الترتيب: المكتبة (وفيها الشعر والخواطر)، العلوم، التاريخ، الفنون */}
@@ -287,7 +290,7 @@ export function SiteNav() {
         {/* «التاريخ والحضارات» بعد «المعارف والعلوم» (موافقة المالك 13 ديسمبر) */}
         {menu("history", "التاريخ والحضارات", HISTORY_LINKS, pathname === "/history" || pathname.startsWith("/history/"))}
         {menu("arts", "الفنون", artLinks, artActive)}
-        <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>المجلّة الشهرية</Link>
+        <Link href="/magazine" data-active={pathname.startsWith("/magazine") || undefined}>{top("المجلّة الشهرية")}</Link>
         {menu("explore", "استكشف", EXPLORE, EXPLORE.some((e) => pathname === e.href))}
       </nav>
 
@@ -304,11 +307,11 @@ export function SiteNav() {
         </button>
         <div className="nav-sheet" id={`${uid}-sheet`} data-open={sheet || undefined} inert={!sheet}>
           <nav aria-label="أقسام الموقع">
-            {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{vocal(m.name)}</Link>)}
+            {INTRO_SECTIONS.map((m) => <Link key={m.href} className="nav-sheet-item" href={m.href} onClick={closeAll}>{top(m.name)}</Link>)}
             <div className="nav-sheet-group" data-open={open === "library" || undefined}>
               <button type="button" className="nav-sheet-item" aria-expanded={open === "library"}
                 onClick={() => setOpen((o) => (o === "library" ? null : "library"))}>
-                {vocal("المكتبة")}
+                {top("المكتبة")}
                 <ChevronDownIcon className="nav-chev" />
               </button>
               <div className="nav-sheet-subs" inert={open !== "library"}><div>{libraryItems(true)}</div></div>
@@ -322,7 +325,7 @@ export function SiteNav() {
                     aria-expanded={open === s.id}
                     onClick={() => setOpen((o) => (o === s.id ? null : s.id))}
                   >
-                    {vocal(s.short)}
+                    {top(s.short)}
                     <ChevronDownIcon className="nav-chev" />
                   </button>
                   <div className="nav-sheet-subs" inert={open !== s.id}>
@@ -338,13 +341,13 @@ export function SiteNav() {
                   </div>
                 </div>
               ) : (
-                <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{vocal(s.short)}</Link>
+                <Link key={s.id} className="nav-sheet-item" href={`/shelves/${s.id}`} onClick={closeAll}>{top(s.short)}</Link>
               ),
             )}
             {sheetMenu("sciences", "المعارف والعلوم", SCIENCE_LINKS)}
             {sheetMenu("history", "التاريخ والحضارات", HISTORY_LINKS)}
             {sheetMenu("arts", "الفنون", artLinks)}
-            <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>المجلّة الشهرية</Link>
+            <Link className="nav-sheet-item" href="/magazine" onClick={closeAll}>{top("المجلّة الشهرية")}</Link>
             {sheetMenu("explore", "استكشف", EXPLORE)}
             {/* الأعضاء على الجوال: الدخول وإنشاء الحساب، أو صفحتا العضو */}
             {authEnabled && (me ? (

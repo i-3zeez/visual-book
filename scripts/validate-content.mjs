@@ -261,7 +261,7 @@ try {
     physics: ["mechanics", "electricity", "thermodynamics", "optics", "modern"],
     biology: ["zoology", "microbiology", "mycology", "human-biology", "genetics", "evolution", "cell-biology", "ecology"],
     earth: ["geology", "rocks-minerals", "fossils", "earthquakes-volcanoes", "atmosphere"],
-    plants: ["plant-life", "desert", "medicinal", "trees", "history"],
+    plants: ["plant-life", "desert", "medicinal", "trees", "botanists"],
     seas: ["oceans", "motion", "deep", "reefs", "arabia", "exploration"],
     psychology: ["cognitive", "behavioral", "social", "developmental", "clinical"],
     logic: ["classical", "fallacies", "symbolic"],

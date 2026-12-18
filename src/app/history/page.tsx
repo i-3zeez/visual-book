@@ -1,3 +1,4 @@
+import { historySide } from "@/lib/history-side";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -30,7 +31,7 @@ export default async function HistoryPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container hx-page" data-side="history">
+      <main className="container hx-page" data-side={historySide("timeline")}>
         <header className="atlas-hero">
           <h1>التاريخ والحضارات</h1>
           <p className="lead">{HISTORY_DESC}</p>

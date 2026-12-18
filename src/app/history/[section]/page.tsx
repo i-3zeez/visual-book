@@ -1,3 +1,4 @@
+import { historySide } from "@/lib/history-side";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -30,7 +31,7 @@ export default async function HistorySectionPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container hx-page" data-side="history">
+      <main className="container hx-page" data-side={historySide(s.id)}>
         <nav className="pp-crumbs" aria-label="مسار التصفح"><Link href="/history">التاريخ والحضارات</Link></nav>
         <header className="atlas-hero">
           <h1>{s.name}</h1>

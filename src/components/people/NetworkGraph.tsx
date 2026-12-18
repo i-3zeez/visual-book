@@ -3,6 +3,7 @@
 import { matchesQuery, normalize } from "@/lib/search";
 
 import { Flag } from "@/components/Flag";
+import { SearchPill } from "@/components/SearchPill";
 import "@/app/people.css";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -53,14 +54,15 @@ export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: 
   const outById = useMemo(() => new Map(outside.map((n) => [n.id, n])), [outside]);
   const byName = useMemo(() => new Map(nodes.map((n) => [n.name, n.id])), [nodes]);
   const normNames = useMemo(() => nodes.map((n) => ({ n, t: normalize(`${n.name} ${n.roles.join(" ")}`) })), [nodes]);
-  const suggestions = useMemo(() => {
+  const allMatches = useMemo(() => {
     const nq = normalize(query);
     if (!nq) return [];
     const tokens = nq.split(" ").filter(Boolean);
     const exact = normNames.filter((x) => tokens.every((t) => x.t.includes(t)));
     const near = normNames.filter((x) => !exact.includes(x) && matchesQuery(x.t, tokens));
-    return [...exact, ...near].slice(0, 8).map((x) => x.n);
+    return [...exact, ...near].map((x) => x.n);
   }, [query, normNames]);
+  const suggestions = useMemo(() => allMatches.slice(0, 8), [allMatches]);
 
   // عرض اللوحة الفعلي: يحدّد حجم الأسماء والدوائر على الشاشة
   useEffect(() => {
@@ -190,12 +192,11 @@ export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: 
         ))}
       </div>
       <div className="nw-tools">
-        <input
-          className="nw-search" type="search" placeholder="ابحث عن علَم في الشبكة…" aria-label="ابحث عن علَم في الشبكة"
-          value={query}
-          onChange={(e) => { setQuery(e.target.value); const id = byName.get(e.target.value.trim()); if (id) { select(id); setQuery(""); } }}
-          onKeyDown={(e) => { if (e.key === "Enter" && suggestions[0]) { select(suggestions[0].id); setQuery(""); } if (e.key === "Escape") setQuery(""); }}
-        />
+        <SearchPill
+          inline value={query} placeholder="ابحث عن علَم في الشبكة…" label="ابحث عن علَم في الشبكة" count={allMatches.length}
+          onChange={(v) => { setQuery(v); const id = byName.get(v.trim()); if (id) { select(id); setQuery(""); } }}
+          onKeyDown={(e) => { if (e.key === "Enter" && suggestions[0]) { select(suggestions[0].id); setQuery(""); } }}
+        >
         {/* اقتراحات تتقلّص مع كل حرف، ومعها الأسماء القريبة إملائياً */}
         {!!suggestions.length && (
           <ul className="nw-suggest" role="listbox" aria-label="أعلام مطابقة">
@@ -204,6 +205,7 @@ export function NetworkGraph({ nodes, edges, fields, outside = [], eras = [] }: 
             ))}
           </ul>
         )}
+        </SearchPill>
       </div>
       <div className="nw-stage" data-focus={focus ? "" : undefined}>
         <div className="nw-canvas">

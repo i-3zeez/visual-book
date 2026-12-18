@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { BranchCards } from "@/components/sciences/BranchCards";
+import { LiveFilter } from "@/components/LiveFilter";
 import { FIELDS } from "@/lib/sciences";
 import "../people.css";
 import "./sciences.css";
@@ -25,6 +26,7 @@ export default function SciencesPage() {
           </div>
           <div className="ornament" aria-hidden>✦</div>
         </section>
+        <LiveFilter placeholder="ابحث في فروع المعارف والعلوم…" label="بحث في المعارف والعلوم" />
         <nav className="pp-toc pp-toc-center" aria-label="أقسام المعارف والعلوم">
           <span className="toc-title" aria-hidden>المعارف والعلوم</span>
           {FIELDS.map((f) => <a key={f.id} href={`#${f.id}`}>{f.name}</a>)}

@@ -54,12 +54,11 @@ export const MOTIFS = {
   ),
   // الفَلَك: نجوم، هلال، مدار بكوكب، كوكبة
   astronomy: g(
-    // أسطرلاب، وكوكب بحلقة، ونجوم صغيرة
-    `<g transform='translate(46 50)'><circle r='30'/><circle r='24'/><circle r='3'/><path d='M0 -30 V-38'/><circle cy='-42' r='4'/>` +
-      `${[0, 30, 60, 90, 120, 150].map((a) => `<path d='M0 -30 V-26' transform='rotate(${a * 2})'/>`).join("")}` +
-      `<path d='M-24 0 H24'/><ellipse rx='24' ry='10' cy='4'/><path d='M0 0 L16 -14'/><path d='M0 0 L-10 18' opacity='.7'/></g>` +
-      `<g transform='translate(116 118) rotate(-18)'><circle r='12'/><ellipse rx='24' ry='6'/></g>` +
-      star(130, 30, 6) + star(20, 128, 4.5) + star(74, 140, 3) + star(150, 70, 3)
+    // تلسكوب على حامل ثلاثي، وكوكب بحلقة، ونجوم
+    `<g transform='translate(52 74)'><g transform='rotate(-32)'><path d='M-30 -7 H22 V7 H-30Z'/><path d='M22 -10 H34 V10 H22Z'/><path d='M-30 -4 H-38 V4 H-30'/><path d='M-6 -7 V-12 H4 V-7' opacity='.8'/></g>` +
+      `<path d='M0 4 L-20 50 M0 4 L20 50 M0 4 V52'/><circle cy='4' r='3'/></g>` +
+      `<g transform='translate(118 118) rotate(-20)'><circle r='14'/><ellipse rx='28' ry='7'/><path d='M-10 -4 H10' opacity='.6'/></g>` +
+      star(128, 36, 7) + star(100, 18, 3.5) + star(150, 72, 4) + star(20, 22, 4.5) + star(30, 142, 3.5) + star(80, 150, 2.6)
   ),
   // الطِبّ: نبض القلب، كبسولة، وعشبة
   medicine: g(
@@ -76,11 +75,11 @@ export const MOTIFS = {
   ),
   // علوم الأرض: خطوط كنتور طبوغرافية، وطبقات صخرية، وموجة زلزال
   earth: g(
-    // بركان بدخانه، ومقطع الأرض بطبقاتها، وبلّورة
-    `<g transform='translate(52 70)'><path d='M-40 0 L-12 -40 H0 L30 0'/><path d='M-12 -40 C-8 -36 -4 -36 0 -40'/><path d='M-6 -46 C-14 -56 -2 -60 -8 -70 M2 -48 C10 -56 0 -62 8 -72' opacity='.7'/><path d='M-22 -14 L-16 -10 L-10 -16 L-4 -10' opacity='.7'/></g>` +
-      `<g transform='translate(118 120)'><circle r='26'/><circle r='18'/><circle r='9'/><path d='M0 0 L26 0 A26 26 0 0 0 0 -26Z' fill='none'/></g>` +
-      `<g transform='translate(130 34)'><path d='M0 -18 L8 -8 V12 L0 20 L-8 12 V-8Z'/><path d='M0 -18 V20 M-8 -8 L0 -2 L8 -8'/></g>` +
-      `<path d='M0 150 C30 144 60 154 90 148' opacity='.7'/>`
+    // سلسلة جبال، وصخور، وغيمة بمطر وبرق، وشمس
+    `<path d='M0 78 L22 44 L32 56 L50 26 L70 58 L80 48 L100 78'/><path d='M44 36 L50 26 L56 36 L52 34 L48 38Z' opacity='.8'/><path d='M18 50 L22 44 L26 50' opacity='.8'/>` +
+      `<g transform='translate(36 132)'><path d='M-26 14 C-28 0 -18 -8 -8 -6 C0 -14 14 -10 14 0 C22 2 24 12 20 14Z'/><path d='M14 14 C14 6 22 2 30 6 C38 6 40 12 38 14Z'/><path d='M-14 0 L-6 6 M2 -4 L6 4' opacity='.6'/></g>` +
+      `<g transform='translate(120 104)'><path d='M-24 8 C-32 8 -32 -6 -22 -6 C-22 -18 -4 -20 0 -10 C4 -18 20 -16 20 -4 C30 -4 30 8 22 8Z'/><path d='M-16 16 l-4 8 M-4 16 l-4 8 M8 16 l-4 8' /><path d='M14 14 L8 26 H14 L8 38'/></g>` +
+      `<g transform='translate(132 34)'><circle r='9'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d='M0 -13 V-18' transform='rotate(${a})'/>`).join("")}</g>`
   ),
   // الفلسفة والفِكر: سراج، عمود إغريقي، ونقاط «إذن»
   philosophy: g(
@@ -112,6 +111,50 @@ export const MOTIFS = {
       `<g transform='translate(92 136)'><path d='M0 0 H58 M0 0 V-44'/><path d='M4 -8 L18 -18 L30 -12 L50 -36'/><path d='M44 -36 H50 V-30'/></g>` +
       `<g transform='translate(126 40)'><circle r='20'/><ellipse rx='9' ry='20'/><path d='M-20 0 H20 M-17 -10 H17 M-17 10 H17'/></g>`
   ),
+};
+
+// نماذج بديلة للمعاينة (ALT=1 node scripts/side-motifs.mjs)
+export const ALTS = {
+  plants: [
+    // أ: غصن نباتي بأوراق مستديرة معرّقة وبرعم ومحلاق
+    g(`<path d='M24 156 C30 120 20 96 40 70 C56 50 54 30 70 8'/>` +
+      [[34, 126, -50], [27, 104, 200], [40, 72, -30], [50, 54, 210], [58, 30, -20]].map(([x, y, r]) => `<g transform='translate(${x} ${y}) rotate(${r})'><path d='M0 0 C10 -14 30 -14 36 0 C30 14 10 14 0 0Z'/><path d='M0 0 H32'/><path d='M12 0 l6 -6 M20 0 l6 -6 M12 0 l6 6 M20 0 l6 6' opacity='.7'/></g>`).join("") +
+      `<path d='M70 8 C76 4 82 10 76 14 C72 16 70 12 74 10' opacity='.8'/>` +
+      `<g transform='translate(122 112)'><path d='M0 40 V0'/><path d='M0 0 C-12 -4 -12 -22 0 -30 C12 -22 12 -4 0 0Z'/><path d='M0 0 C-4 -10 -2 -20 0 -30' opacity='.7'/><path d='M0 22 C-10 18 -16 10 -14 4 C-6 6 -2 12 0 22Z'/><path d='M0 30 C10 26 16 18 14 12 C6 14 2 20 0 30Z'/></g>`),
+    // ب: سنبلة قمح، وغصن زيتون بثماره
+    g(`<g transform='translate(40 150)'><path d='M0 0 C2 -40 4 -80 10 -120'/>` +
+      [0, 1, 2, 3, 4, 5].map((k) => { const y = -60 - k * 11, x = 6 + k * 0.6; return `<ellipse cx='${x - 7}' cy='${y}' rx='4' ry='8' transform='rotate(-30 ${x - 7} ${y})'/><ellipse cx='${x + 7}' cy='${y}' rx='4' ry='8' transform='rotate(30 ${x + 7} ${y})'/>`; }).join("") +
+      `<path d='M10 -120 L12 -136 M3 -116 L-2 -132 M15 -116 L22 -130' opacity='.7'/><path d='M2 -30 C-10 -36 -16 -46 -14 -54' /></g>` +
+      `<g transform='translate(84 50)'><path d='M0 0 C20 6 44 16 70 40'/>` +
+      [[10, 2, -30, 1], [22, 6, 30, -1], [34, 12, -20, 1], [46, 20, 40, -1], [58, 30, -10, 1]].map(([x, y, r, d]) => `<path d='M${x} ${y} c${4 * d} ${-14 * d} ${16 * d} ${-20 * d} ${22 * d} ${-18 * d} c${-2 * d} ${8 * d} ${-12 * d} ${16 * d} ${-22 * d} ${18 * d}Z'/>`).join("") +
+      `<ellipse cx='30' cy='22' rx='4' ry='5.5'/><ellipse cx='52' cy='36' rx='4' ry='5.5'/></g>`),
+  ],
+  biology: [
+    // أ: سمكة وطائر وفراشة (عالم الحيوان)
+    g(`<g transform='translate(48 36)'><path d='M-26 0 C-14 -16 14 -16 24 0 C14 16 -14 16 -26 0Z'/><path d='M24 0 L38 -12 V12Z'/><circle cx='-14' cy='-3' r='2'/><path d='M-4 -10 C0 -4 0 4 -4 10' opacity='.7'/></g>` +
+      `<g transform='translate(118 96)'><path d='M-30 -8 C-20 -18 -8 -14 0 -4 C10 -20 26 -22 34 -14 C22 -12 12 -4 6 6 C0 10 -10 8 -14 2 C-20 -4 -26 -6 -30 -8Z'/><path d='M-14 2 L-26 10'/><circle cx='-20' cy='-6' r='1.2'/></g>` +
+      `<g transform='translate(46 126)'><path d='M0 0 C-14 -18 -26 -6 -16 4 C-24 14 -10 22 0 6 C10 22 24 14 16 4 C26 -6 14 -18 0 0Z'/><path d='M0 -6 V12 M0 -6 L-4 -14 M0 -6 L4 -14'/></g>`),
+    // ب: فطر، وبكتيريا بأسواطها، وشجرة الحياة المتفرّعة
+    g(`<g transform='translate(40 60)'><path d='M-24 0 C-24 -22 24 -22 24 0Z'/><path d='M-8 0 C-8 14 -10 26 -12 30 H12 C10 26 8 14 8 0'/><circle cx='-10' cy='-10' r='3'/><circle cx='6' cy='-14' r='2.5'/><circle cx='14' cy='-6' r='2'/></g>` +
+      `<g transform='translate(118 40) rotate(25)'><rect x='-16' y='-6' width='32' height='12' rx='6'/><path d='M16 0 C22 -6 26 6 32 0' /><path d='M-16 0 C-22 6 -26 -6 -32 0'/></g>` +
+      `<g transform='translate(134 74) rotate(-40)'><rect x='-10' y='-4' width='20' height='8' rx='4'/><path d='M10 0 C14 -4 18 4 22 0'/></g>` +
+      `<g transform='translate(96 150)'><path d='M0 0 V-24 M0 -24 L-18 -40 M0 -24 L16 -44 M-18 -40 L-28 -50 M-18 -40 L-12 -56 M16 -44 L8 -60 M16 -44 L28 -56'/>${[[-28, -50], [-12, -56], [8, -60], [28, -56]].map(([x, y]) => `<circle cx='${x}' cy='${y}' r='2.4'/>`).join("")}</g>`),
+  ],
+  language: [
+    // أ: كتاب مفتوح، وريشة كتابة، وفقاعة كلام
+    g(`<g transform='translate(52 52)'><path d='M0 6 C-12 -2 -26 -4 -40 0 V30 C-26 26 -12 28 0 36Z'/><path d='M0 6 C12 -2 26 -4 40 0 V30 C26 26 12 28 0 36Z'/><path d='M0 6 V36'/><path d='M-32 8 H-8 M-32 15 H-8 M-32 22 H-14 M8 8 H32 M8 15 H32 M14 22 H32' opacity='.6'/></g>` +
+      `<g transform='translate(126 82) rotate(30)'><path d='M0 40 C-4 20 -2 0 8 -20 C14 -4 12 20 0 40Z'/><path d='M0 40 L6 -12' opacity='.7'/><path d='M0 40 V48'/></g>` +
+      `<g transform='translate(44 128)'><path d='M-26 -14 H26 C30 -14 32 -12 32 -8 V8 C32 12 30 14 26 14 H-6 L-16 24 L-14 14 H-26 C-30 14 -32 12 -32 8 V-8 C-32 -12 -30 -14 -26 -14Z'/><circle cx='-12' r='2'/><circle r='2'/><circle cx='12' r='2'/></g>`),
+    // ب: علامات التشكيل والإعجام حرّة (فتحة، ضمّة، كسرة، شدّة، سكون، تنوين، نقاط)
+    g(`<path d='M20 34 L44 24' stroke-width='3.2'/>` +
+      `<path d='M112 30 C104 30 104 20 112 20 C120 20 120 30 112 30 C112 38 108 44 100 46' stroke-width='2.6'/>` +
+      `<path d='M70 74 L96 64' stroke-width='3.2'/><path d='M70 84 L96 74' stroke-width='3.2'/>` +
+      `<path d='M24 96 V86 C24 92 34 92 34 86 V96 C34 92 44 92 44 86 V96' stroke-width='2.4'/>` +
+      `<circle cx='130' cy='104' r='6' stroke-width='2.4'/>` +
+      `<path d='M40 140 L64 130' stroke-width='3.2'/>` +
+      `<path d='M104 140 C96 140 96 130 104 130 C112 130 112 140 104 140 C104 148 100 154 92 156' stroke-width='2.6'/>` +
+      `<g fill='#000' stroke='none'><rect x='62' y='14' width='6' height='6' transform='rotate(45 65 17)'/><rect x='138' y='54' width='6' height='6' transform='rotate(45 141 57)'/><rect x='148' y='54' width='6' height='6' transform='rotate(45 151 57)'/><rect x='14' y='54' width='6' height='6' transform='rotate(45 17 57)'/><rect x='24' y='54' width='6' height='6' transform='rotate(45 27 57)'/><rect x='19' y='46' width='6' height='6' transform='rotate(45 22 49)'/><rect x='136' y='138' width='6' height='6' transform='rotate(45 139 141)'/></g>`),
+  ],
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
@@ -150,7 +193,9 @@ html body:has([data-side])::after {
 [data-theme="dark"] body:has([data-side])::before, [data-theme="dark"] body:has([data-side])::after { opacity: 0.13; }
 @media (max-width: 760px) { html body:has([data-side])::before, html body:has([data-side])::after { display: none; } }
 `;
-  for (const [id, svg] of Object.entries(MOTIFS)) {
+  const alt = Number(process.env.ALT || 0);
+  for (let [id, svg] of Object.entries(MOTIFS)) {
+    if (alt && ALTS[id]) svg = ALTS[id][alt - 1];
     const sel = [id, ...(FIELD_OF[id] ?? [])].map((b) => `body:has([data-side="${b}"])`).join(",\n");
     css += `${sel} { --side: ${enc(svg)}; }\n`;
   }

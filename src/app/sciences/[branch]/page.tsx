@@ -7,7 +7,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PersonCard } from "@/components/people/PersonCard";
 import { getAllSchools, getPeopleMap } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
-import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getBranchPeople, getField, isNatural, scienceHref, yearText, type Field } from "@/lib/sciences";
+import { BRANCHES, FIELDS, fieldOf, getBranch, getBranchEntries, getBranchInfo, getBranchPeople, getField, isNatural, scienceHref, topicsTitleOf, yearText, type Field } from "@/lib/sciences";
 import { SchoolCards, isKalamSchool, isPhilosophySchool } from "@/components/people/SchoolCards";
 import { BranchCards } from "@/components/sciences/BranchCards";
 import { getPersonLinker } from "@/lib/person-links";
@@ -88,7 +88,7 @@ export default async function BranchPage({ params }: Props) {
   // الطب: الأقسام القصيرة فهارس زمنية أنيقة بدل البطاقات، والأمراض جدول (طلب أبو سعود 12 ديسمبر)
   const ledger = b.id === "medicine";
   const groups = b.kinds.map((k) => ({ k, list: entries.filter((e) => e.kind === k.id) })).filter((g) => g.list.length);
-  const topicsTitle = natural ? "القوانين والشروحات" : "المواد والشروحات";
+  const topicsTitle = topicsTitleOf(b.id);
   const scientists = (await getBranchPeople(b.id)).map((s) => peopleMap.get(s)).filter((p) => !!p);
   return (
     <>

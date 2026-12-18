@@ -1,0 +1,62 @@
+{
+  "kind": "names",
+  "order": 3,
+  "title": "منازل القمر",
+  "titleLatin": "Lunar mansions",
+  "summary": "ثمانٍ وعشرون منزلة ينزل القمر كل ليلة في واحدة منها، عرفها العرب وبنوا عليها الأنواء.",
+  "body": [
+    "يقطع القمر دائرة السماء في نحو [[27.3]] يوماً، فقسّمها العرب ثماني وعشرين منزلة، لكل ليلة منزلة يُرى القمر عندها، أوّلها الشَّرَطان ثم البُطين ثم الثريا ثم الدبران ثم الهقعة، وآخرها الرِّشاء.",
+    "وكانت المنازل تقويماً شمسياً عند العرب أيضاً: فكل منزلة تغيب مع الفجر في المغرب ويطلع رقيبها في المشرق كل ثلاثة عشر يوماً تقريباً، فيعرفون بذلك دخول الحرّ والبرد ومواسم المطر. وألّف فيها ابن قتيبة كتاب «الأنواء»، وذكرها الصوفي والبيروني.",
+    "وما زال الناس في جزيرة العرب يستعملون أسماءها في الزراعة والبادية، كالاهتداء بطلوع سهيل والثريا على دخول الفصول."
+  ],
+  "uses": [
+    "معرفة مواسم المطر والزراعة في التقويم الشعبي.",
+    "تحديد موقع القمر بين النجوم بلا آلات.",
+    "فهم كثير من الشعر والأمثال العربيّة القديمة."
+  ],
+  "facts": [
+    {
+      "label": "عددها",
+      "value": "[[28]] منزلة"
+    },
+    {
+      "label": "أولها",
+      "value": "الشَّرَطان"
+    },
+    {
+      "label": "الشهر النجمي",
+      "value": "نحو [[27.3]] يوماً"
+    }
+  ],
+  "people": [
+    "al-sufi",
+    "al-biruni"
+  ],
+  "sources": [
+    {
+      "title": "Observatoire de Paris — Etymological Dictionary of Astronomy: lunar mansion",
+      "url": "https://dictionary.obspm.fr/terms/lunar-mansion/"
+    },
+    {
+      "title": "Wikipedia: Lunar station",
+      "url": "https://en.wikipedia.org/wiki/Lunar_station"
+    },
+    {
+      "title": "ويكيبيديا: منازل القمر",
+      "url": "https://ar.wikipedia.org/wiki/منازل_القمر"
+    }
+  ],
+  "image": {
+    "commons": "5^ Illuminated Waxing Crescent Moon with Aldebaran at the lower-left. - Flickr - StephenGA.jpg",
+    "caption": "الهلال نازلاً قرب الدبران، وهو من منازل القمر",
+    "credit": "ويكيميديا كومنز"
+  },
+  "sortYear": 500,
+  "status": "historical",
+  "reviewed": "2026-12-18",
+  "related": [
+    "astronomy/moon",
+    "astronomy/canopus",
+    "astronomy/pleiades"
+  ]
+}

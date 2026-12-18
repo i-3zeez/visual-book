@@ -255,12 +255,14 @@ try {
   const PEOPLE = path.join(path.dirname(BOOKS_DIR), "people");
   // الأقسام الفرعية لكل فرع: يجب أن تطابق kinds في src/lib/sciences.ts
   const KINDS = {
-    astronomy: ["solar-system", "stars", "galaxies", "black-holes", "nebulae", "cosmology"],
+    astronomy: ["solar-system", "stars", "galaxies", "black-holes", "nebulae", "cosmology", "motion", "names", "reckoning", "eclipses", "meteors"],
     medicine: ["history", "anatomy", "immunology", "diseases", "treatments", "surgery", "preventive"],
     chemistry: ["organic", "inorganic", "physical", "analytical", "biochemistry"],
     physics: ["mechanics", "electricity", "thermodynamics", "optics", "modern"],
-    biology: ["zoology", "botany", "microbiology", "mycology", "human-biology", "genetics", "evolution", "cell-biology", "ecology", "marine-biology"],
-    earth: ["geology", "rocks-minerals", "fossils", "earthquakes-volcanoes", "oceans", "atmosphere"],
+    biology: ["zoology", "microbiology", "mycology", "human-biology", "genetics", "evolution", "cell-biology", "ecology"],
+    earth: ["geology", "rocks-minerals", "fossils", "earthquakes-volcanoes", "atmosphere"],
+    plants: ["plant-life", "desert", "medicinal", "trees", "botanists"],
+    seas: ["oceans", "motion", "deep", "reefs", "arabia", "exploration"],
     psychology: ["cognitive", "behavioral", "social", "developmental", "clinical"],
     logic: ["classical", "fallacies", "symbolic"],
     ethics: ["virtue", "duty", "applied"],

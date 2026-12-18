@@ -1,0 +1,48 @@
+{
+  "kind": "eclipses",
+  "order": 3,
+  "title": "الكسوف الحلقي",
+  "titleLatin": "Annular eclipse",
+  "summary": "يمرّ القمر أمام الشمس وهو في أبعد مداره، فلا يغطّيها كلّها ويبقى حوله حلقة من نار.",
+  "body": [
+    "مدار القمر حول الأرض ليس دائرة تامة، فإذا وقع الكسوف والقمر بعيد عن الأرض بدا أصغر قليلاً من قرص الشمس، فيغطّي وسطها ويبقى حوله طوق لامع يسمّى «حلقة النار». وهذا الكسوف الحلقي، ولا يظلم فيه النهار كما في الكسوف الكلي.",
+    "وقد رأى سكّان شرق المملكة كسوفاً حلقياً صباح 26 ديسمبر 2019، مرّ مساره على الهفوف ومناطق في المنطقة الشرقيّة، وتجمّع الناس لرصده بنظّارات خاصّة."
+  ],
+  "uses": [
+    "قياس قطر الشمس بدقة من مدّة الحلقة.",
+    "تعليم الطلاب الفرق بين أنواع الكسوف.",
+    "يذكّر بأن بُعد القمر عن الأرض يتغيّر خلال الشهر."
+  ],
+  "facts": [
+    {
+      "label": "كسوف حلقي في المملكة",
+      "value": "26 ديسمبر 2019"
+    },
+    {
+      "label": "السبب",
+      "value": "القمر في أبعد مداره عن الأرض"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Solar eclipse of December 26, 2019",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_December_26,_2019"
+    },
+    {
+      "title": "Royal Museums Greenwich — Eclipses",
+      "url": "https://www.rmg.co.uk/stories/topics/solar-eclipses-explained"
+    }
+  ],
+  "image": {
+    "commons": "December 26, 2019 Solar Eclipse.jpg",
+    "caption": "الكسوف الحلقي في 26 ديسمبر 2019",
+    "credit": "ويكيميديا كومنز"
+  },
+  "year": 2019,
+  "status": "fact",
+  "reviewed": "2026-12-18",
+  "related": [
+    "astronomy/solar-eclipse",
+    "astronomy/moon"
+  ]
+}

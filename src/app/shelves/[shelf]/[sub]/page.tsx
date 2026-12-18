@@ -29,7 +29,7 @@ export default async function SubShelfPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container" data-side={shelf.id === "members" ? undefined : shelf.id}>
+      <main className="container" data-side={shelf.id}>
         <section className="hero">
           <Link className="hero-tag hero-parent" href={`/shelves/${shelf.id}`}>{shelf.name}</Link>
           <h1>{sub.name}</h1>

@@ -58,7 +58,7 @@ export default async function VisitorPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container vs-page">
+      <main className="container vs-page" data-side="members">
         <nav className="vs-crumbs" aria-label="مسار الصفحة">
           <Link href={shelf.href}>{shelf.name}</Link> <span aria-hidden>‹</span> {s.title || KIND_LABEL[s.kind]}
         </nav>

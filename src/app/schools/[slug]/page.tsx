@@ -43,7 +43,7 @@ export default async function SchoolPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="schools">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/museum">المتحف الثقافي</Link><span aria-hidden>‹</span><Link href="/museum#schools">المدارس</Link>
         </nav>

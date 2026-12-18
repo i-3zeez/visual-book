@@ -51,7 +51,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container mag-article">
+      <main className="container mag-article" data-side="magazine">
         <nav className="art-hero" aria-label="مسار التصفح">
           <Link href={issueHref(issue.slug)} className="btn">→ العدد {arabicNumber(issue.number)} · {issue.month}</Link>
         </nav>

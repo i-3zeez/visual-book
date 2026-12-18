@@ -47,7 +47,7 @@ export default async function SharePage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container vs-page">
+      <main className="container vs-page" data-side="account">
         <section className="hero">
           <h1>{page.title}</h1>
           <p>{page.lead}</p>

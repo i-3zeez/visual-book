@@ -167,10 +167,59 @@ export const MOTIFS = {
     `<g transform='translate(48 46)'><rect x='-32' y='-28' width='64' height='56'/><rect x='-26' y='-22' width='52' height='44' opacity='.7'/><path d='M-20 14 L-6 -2 L4 8 L12 0 L20 14' opacity='.7'/><circle cx='10' cy='-10' r='4' opacity='.7'/></g>` +
       `<g transform='translate(116 104)'><path d='M-8 -30 H8 M-6 -30 C-6 -24 -16 -20 -16 -6 C-16 8 -8 12 -6 16 H6 C8 12 16 8 16 -6 C16 -20 6 -24 6 -30'/><path d='M-14 -8 H14' opacity='.6'/><path d='M-20 16 H20 V22 H-20Z M-16 22 V50 M16 22 V50 M-22 50 H22'/></g>`
   ),
+
+  // ── بقيّة الصفحات (طلبه 18 ديسمبر 13:32Z) ──
+  // المعارف والعلوم (الصفحة الرئيسية للقسم والعلوم الطبيعيّة): ذرّة، ودورق، وورقة، وموجة
+  sciences: g(
+    `<g transform='translate(44 44)'><circle r='3.5'/><ellipse rx='26' ry='9'/><ellipse rx='26' ry='9' transform='rotate(60)'/><ellipse rx='26' ry='9' transform='rotate(-60)'/></g>` +
+      `<g transform='translate(116 40)'><path d='M-6 -18 V-4 L-20 22 H20 L6 -4 V-18'/><path d='M-9 -18 H9'/><path d='M-14 12 H14' opacity='.7'/></g>` +
+      `<g transform='translate(46 122) rotate(-30)'><path d='M0 0 C6 -14 22 -18 34 -14 C30 -2 16 6 0 0Z'/><path d='M0 0 L26 -10'/><path d='M0 0 L-10 6'/></g>` +
+      `<path d='M90 120 C100 110 110 110 120 120 S140 130 150 120' /><path d='M90 130 C100 120 110 120 120 130 S140 140 150 130' opacity='.6'/>`
+  ),
+  // الأعلام: شعلة مرفوعة (تسلّم الراية) ونجوم (اختاره: people-8 رقم ٧)
+  people: "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(70 90)'><path d='M-8 0 H8 L4 50 H-4Z'/><path d='M-10 0 H10' /><path d='M0 -4 C-14 -14 -8 -30 0 -44 C2 -34 12 -30 10 -16 C9 -8 4 -4 0 -4Z'/><path d='M0 -8 C-5 -14 -3 -22 0 -28 C2 -22 5 -16 0 -8Z' opacity='.7'/></g><path d='M116 35 L117.4 38.6 L121 40 L117.4 41.4 L116 45 L114.6 41.4 L111 40 L114.6 38.6Z'/><path d='M130 106.5 L130.98 109.02 L133.5 110 L130.98 110.98 L130 113.5 L129.02 110.98 L126.5 110 L129.02 109.02Z'/><path d='M30 32.5 L30.98 35.02 L33.5 36 L30.98 36.98 L30 39.5 L29.02 36.98 L26.5 36 L29.02 35.02Z'/></g></svg>",
+  // المدارس: حلقة علم (معلّم في الوسط وتلاميذ حوله)، وسلسلة تتلمذ متفرّعة، ومخطوطة
+  schools: g(
+    `<g transform='translate(48 50)'><circle r='5'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<circle cx='0' cy='-24' r='3.2' transform='rotate(${a})'/>`).join("")}<circle r='24' opacity='.35' stroke-dasharray='2 4'/></g>` +
+      `<g transform='translate(118 108)'><circle cy='-34' r='4'/><path d='M0 -30 V-14 M0 -14 L-18 4 M0 -14 L18 4 M-18 4 L-26 22 M-18 4 L-10 22 M18 4 L18 22'/>${[[-18, 4], [18, 4], [-26, 22], [-10, 22], [18, 22]].map(([x, y]) => `<circle cx='${x}' cy='${y}' r='3'/>`).join("")}</g>` +
+      `<g transform='translate(44 128)'><path d='M-22 -10 H18 C24 -10 24 2 18 2 H-22'/><path d='M-22 -10 C-28 -10 -28 2 -22 2 V20 H18 V2'/><path d='M-14 8 H10 M-14 14 H6' opacity='.6'/></g>`
+  ),
+  // في مثل هذا اليوم: ورقة تقويم، وشمس وهلال، وعقارب ساعة
+  "on-this-day": g(
+    `<g transform='translate(48 52)'><rect x='-24' y='-22' width='48' height='50' rx='3'/><path d='M-24 -10 H24'/><path d='M-12 -28 V-16 M12 -28 V-16'/>${[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => `<circle cx='${-15 + c * 10}' cy='${0 + r * 9}' r='1.4' fill='#000'/>`).join("")).join("")}<rect x='-1' y='5' width='12' height='12' opacity='.8'/></g>` +
+      `<g transform='translate(120 40)'><circle r='8'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d='M0 -12 V-16' transform='rotate(${a})'/>`).join("")}</g>` +
+      `<path d='M116 104 A14 14 0 1 0 130 126 A11 11 0 1 1 116 104Z'/>` +
+      `<g transform='translate(52 128)'><circle r='16'/><path d='M0 0 V-10 M0 0 L8 4'/></g>`
+  ),
+  // المختارات الأسبوعيّة: تقويم أسبوع بسبع خانات وخانة مميّزة بنجمة، وشريطة كتاب، وقبّة (اختاره: weekly-8 رقم ٣)
+  weekly: "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(20 30)'><rect x='0' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='17' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='34' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='51' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='68' y='0' width='14' height='18' rx='2'/><rect x='85' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='102' y='0' width='14' height='18' rx='2' opacity='.6'/><path d='M75 4.5 L76.26 7.74 L79.5 9 L76.26 10.26 L75 13.5 L73.74 10.26 L70.5 9 L73.74 7.74Z'/></g><path d='M44 80 H64 V130 L54 120 L44 130Z'/><g transform='translate(116 130) scale(0.8)'><path d='M-16 0 V-14 C-16 -32 16 -32 16 -14 V0'/><path d='M0 -30 V-36'/><path d='M-3 -38 A3 3 0 1 0 3 -38'/><path d='M-24 0 H24'/></g></g></svg>",
+  // مدينة الأسبوع: أفق مدينة عربيّة (قباب ومآذن وبيوت)
+  city: g(
+    `<path d='M0 140 H160' opacity='.7'/>` +
+      `<path d='M6 140 V110 H26 V140'/><path d='M10 118 h4 v6 h-4Z M18 118 h4 v6 h-4Z' opacity='.6'/>` +
+      `<path d='M30 140 V96 C30 80 56 80 56 96 V140'/><path d='M43 80 V74'/><circle cx='43' cy='72' r='2'/>` +
+      `<path d='M62 140 V56 M70 140 V56 M60 56 H72 M62 56 C62 46 70 46 70 56 M66 46 V40 M60 80 H72 M60 100 H72' />` +
+      `<path d='M78 140 V104 H104 V140 M84 104 V98 H98 V104'/><path d='M88 140 V126 C88 120 94 120 94 126 V140'/>` +
+      `<path d='M108 140 V92 C108 72 140 72 140 92 V140'/><path d='M124 74 V66'/><path d='M121 66 A3 3 0 1 0 127 66' />` +
+      `<path d='M144 140 V116 H156 V140'/>` + star(30, 30, 4) + `<path d='M110 22 A12 12 0 1 0 122 40 A9 9 0 1 1 110 22Z'/>`
+  ),
+  // أقلام الأعضاء: سنّ قلم حبر، وورقة بأسطر، وعلامتا تنصيص
+  members: g(
+    `<g transform='translate(46 50) rotate(-35)'><path d='M0 -30 L12 -6 L6 24 H-6 L-12 -6Z'/><path d='M0 -30 V4'/><circle cy='6' r='3'/><path d='M-6 24 H6 V32 H-6Z'/></g>` +
+      `<g transform='translate(100 70)'><path d='M0 0 H42 V56 H0Z'/><path d='M7 12 H35 M7 22 H35 M7 32 H30 M7 42 H35' opacity='.6'/></g>` +
+      `<g transform='translate(34 130)'><path d='M0 0 C-6 0 -8 -10 -2 -12 C4 -14 6 -6 2 0 C0 4 -4 8 -8 10'/><path d='M16 0 C10 0 8 -10 14 -12 C20 -14 22 -6 18 0 C16 4 12 8 8 10'/></g>`
+  ),
+  // صفحات العضو (الحساب، الهويّة، المشاركة): بطاقة هويّة، وقلب، وشريطة كتاب
+  account: g(
+    `<g transform='translate(48 48)'><rect x='-30' y='-20' width='60' height='40' rx='4'/><circle cx='-14' cy='-4' r='6'/><path d='M-24 12 C-24 4 -4 4 -4 12'/><path d='M4 -8 H22 M4 0 H22 M4 8 H16' opacity='.6'/></g>` +
+      `<g transform='translate(116 110)'><path d='M0 14 C-20 0 -22 -14 -12 -18 C-6 -20 -2 -16 0 -12 C2 -16 6 -20 12 -18 C22 -14 20 0 0 14Z'/></g>` +
+      `<g transform='translate(40 120)'><path d='M-8 -12 H8 V20 L0 13 L-8 20Z'/></g>`
+  ),
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
 export const FIELD_OF = {
+  sciences: ["natural"],
   philosophy: ["metaphysics", "epistemology", "logic", "philosophy-of-science", "philosophy-of-language", "ethics", "political-philosophy", "aesthetics"],
   language: ["linguistics", "phonetics", "grammar", "semantics", "pragmatics", "rhetoric", "prosody", "semiotics"],
   humanities: ["psychology", "sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],

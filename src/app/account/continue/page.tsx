@@ -17,7 +17,7 @@ export default async function ContinuePage() {
   return (
     <>
       <SiteHeader />
-      <main className="container acc-page">
+      <main className="container acc-page" data-side="account">
         <ContinueClient books={await getAccountBooks()} />
       </main>
       <SiteFooter />

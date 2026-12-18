@@ -90,7 +90,7 @@ export default async function OnThisDayPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container otd">
+      <main className="container otd" data-side="on-this-day">
         <section className="hero">
           <div className="otd-eyebrow">في مثل هذا اليوم <TodayBadge day={day} /></div>
           <h1>{dayLabel(day)}</h1>

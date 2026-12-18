@@ -15,7 +15,7 @@ export default function OnThisDayIndex() {
   return (
     <>
       <SiteHeader />
-      <main className="container otd">
+      <main className="container otd" data-side="on-this-day">
         <section className="hero">
           <h1>في مثل هذا اليوم</h1>
           <GoToToday />

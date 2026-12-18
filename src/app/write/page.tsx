@@ -13,7 +13,7 @@ export default function WritePage() {
   return (
     <>
       <SiteHeader />
-      <main className="container vs-page">
+      <main className="container vs-page" data-side="members">
         <section className="hero">
           <h1>اكتب</h1>
           <p>{DESC}</p>

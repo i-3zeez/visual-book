@@ -16,7 +16,7 @@ export default function SciencesPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="sciences">
         <section className="pp-intro">
           <h1>المعارف والعلوم</h1>
           <p>خمسة أقسام تجمع المعرفة بأصحابها: الفلسفة والفِكر، وعلوم اللغة والدلالة، والعلوم الإنسانيّة والاجتماعيّة، والعلوم السياسيّة والاقتصاديّة، والعلوم الطبيعيّة والتطبيقيّة. وفي كل قسم فروعه، وفي كل فرع موادّ تأخذك إلى سِيَر الأعلام الذين اكتشفوها أو كتبوا فيها.</p>

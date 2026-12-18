@@ -194,7 +194,8 @@ button { font: inherit; color: inherit; }
   border: 1px solid var(--line, rgba(127,127,127,0.35)); border-radius: calc(999 * var(--u)); overflow: hidden;
   color: var(--ink, inherit); text-decoration: none; font-weight: 700;
 }
-.book-parts a:is(:hover, :focus-visible), .book-parts a[aria-current="page"] { border-color: var(--accent); color: var(--accent); }
+.book-parts a:is(:hover, :focus-visible) { border-color: var(--accent); color: var(--accent); }
+.book-parts a[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 .progress-track { height: calc(3 * var(--u)); background: var(--line); border-radius: calc(3 * var(--u)); overflow: hidden; }
 .progress-track > span { display: block; height: 100%; background: var(--accent); }
 
@@ -513,7 +514,7 @@ button { font: inherit; color: inherit; }
   flex: 1 1 0; min-width: 0; min-height: calc(40 * var(--u)); padding: 0.3rem 0.2rem; border-radius: var(--radius-sm);
   border: 1px solid var(--line); background: transparent; cursor: pointer; font-size: 0.95rem;
 }
-.segmented button[aria-pressed="true"] { border-color: var(--accent); background: var(--highlight); }
+.segmented button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 .switch-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; cursor: pointer; }
 .switch-row small { display: block; color: var(--muted); font-size: 0.85rem; }
 .switch { position: relative; display: inline-block; width: calc(46 * var(--u)); height: calc(26 * var(--u)); flex: none; }

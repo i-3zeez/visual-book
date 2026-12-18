@@ -27,7 +27,9 @@
 
 .sc-switch { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 1.2rem; }
 .sc-switch a { padding: 0.4rem 1.1rem; border: 1px solid var(--line); border-radius: calc(999 * var(--u)); color: var(--ink-soft); text-decoration: none; }
-.sc-switch a[aria-current="page"] { border-color: var(--gold, var(--accent)); color: var(--accent); background: var(--surface); }
+/* المختار: كحلي في الفاتح وشبه الداكن، ذهبي في الليلي (--accent) */
+.sc-switch a[aria-current="page"] { border-color: var(--accent); color: var(--accent-ink); background: var(--accent); }
+.sc-switch a:not([aria-current]):hover { border-color: var(--accent); color: var(--accent); }
 
 .sc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(250 * var(--u))), 1fr)); gap: 1rem; padding-bottom: 1.5rem; }
 .sc-card {
@@ -48,7 +50,8 @@
 }
 .sc-kinds a { padding: 0.2rem 0.75rem; line-height: 1.7; border: 1px solid var(--line); border-radius: calc(999 * var(--u)); color: var(--ink-soft); text-decoration: none; font-size: 0.86rem; background: var(--surface); white-space: nowrap; }
 .sc-kinds a:hover, .sc-kinds a[data-active] { border-color: var(--accent); color: var(--accent); }
-.sc-kinds a[data-active] { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.sc-kinds a[data-active] { background: var(--accent); color: var(--accent-ink); }
+.sc-kinds a[data-active] small { color: inherit; opacity: 0.8; }
 @media (max-width: 860px) {
   .sc-kinds { gap: 0.3rem; padding: 0.4rem 0 0.5rem; }
   .sc-kinds a { padding: 0.15rem 0.6rem; font-size: 0.8rem; }

@@ -466,7 +466,8 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 /* أشرطة الوصول السريع (المتحف، الموسيقى، العلماء، السير): تنزل مع التمرير تحت الترويسة مباشرة،
    ويُظلَّل زرّ القسم الحالي (src/components/TocSpy.tsx) */
 .pp-toc { top: var(--header-h, calc(64 * var(--u))); }
-.pp-toc a[data-active] { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.pp-toc a[data-active] { border-color: var(--accent); color: var(--accent-ink); background: var(--accent); }
+.pp-toc a[data-active] small { color: inherit; opacity: 0.8; }
 :where(.pp-hall, .pp-body .section, [id]) { scroll-margin-top: calc(var(--header-h, calc(64 * var(--u))) + 4.2rem); }
 
 /* مبدّل عصور شبكة العلاقات */

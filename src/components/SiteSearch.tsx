@@ -4,7 +4,7 @@ import "@/app/search.css";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { createPortal } from "react-dom";
-import { useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCallback, useDeferredValue, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   KIND_LABELS, SEARCH_SCOPES, scopeForPath, search,
   type PreparedEntry, type SearchHit, type SearchScope,
@@ -18,6 +18,67 @@ const loadIndex = loadSearchIndex;
 export function Highlight({ text, mark }: { text: string; mark?: [number, number] }) {
   if (!mark) return <>{text}</>;
   return <>{text.slice(0, mark[0])}<mark>{text.slice(mark[0], mark[1])}</mark>{text.slice(mark[1])}</>;
+}
+
+/**
+ * شريط تصنيفات البحث: يُمرَّر أفقياً بسهمين على الطرفين (يظهر كلٌّ منهما حين يبقى ما بعده)،
+ * وبعجلة الفأرة، وبالسحب باللمس؛ والتصنيف المختار يُجلب إلى المنظر تلقائياً.
+ */
+function ScopeStrip({ active, children }: { active: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: true });
+
+  const update = useCallback(() => {
+    const t = ref.current;
+    if (!t) return;
+    // في الاتجاه من اليمين لليسار تبدأ scrollLeft من الصفر وتنقص نحو السالب
+    const x = Math.abs(t.scrollLeft);
+    setEdge({ start: x < 4, end: x + t.clientWidth >= t.scrollWidth - 4 });
+  }, []);
+
+  useEffect(() => {
+    const t = ref.current;
+    if (!t) return;
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(t);
+    // العجلة العمودية تمرّر الشريط أفقياً
+    const onWheel = (e: WheelEvent) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX) || t.scrollWidth <= t.clientWidth) return;
+      e.preventDefault();
+      const sign = getComputedStyle(t).direction === "ltr" ? 1 : -1;
+      t.scrollBy({ left: sign * e.deltaY });
+    };
+    t.addEventListener("scroll", update, { passive: true });
+    t.addEventListener("wheel", onWheel, { passive: false });
+    return () => { ro.disconnect(); t.removeEventListener("scroll", update); t.removeEventListener("wheel", onWheel); };
+  }, [update]);
+
+  useEffect(() => {
+    ref.current?.querySelector<HTMLElement>('[aria-selected="true"]')?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  }, [active]);
+
+  const go = (dir: 1 | -1) => {
+    const t = ref.current;
+    if (!t) return;
+    // التالي = يساراً بالعربي، يميناً بالإنجليزي
+    const sign = getComputedStyle(t).direction === "ltr" ? 1 : -1;
+    t.scrollBy({ left: sign * dir * t.clientWidth * 0.7, behavior: "smooth" });
+  };
+
+  return (
+    <div className="search-scopes-wrap" data-start={edge.start || undefined} data-end={edge.end || undefined}>
+      <button type="button" className="search-scopes-arrow is-prev" aria-label="التصنيفات السابقة" tabIndex={-1} hidden={edge.start} onClick={() => go(-1)}>
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+      <div className="search-scopes" role="tablist" aria-label="أقسام البحث" ref={ref}>
+        {children}
+      </div>
+      <button type="button" className="search-scopes-arrow is-next" aria-label="التصنيفات التالية" tabIndex={-1} hidden={edge.end} onClick={() => go(1)}>
+        <svg viewBox="0 0 24 24" aria-hidden><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+    </div>
+  );
 }
 
 /**
@@ -164,7 +225,7 @@ export function SiteSearch() {
               </button>
             </div>
 
-            <div className="search-scopes" role="tablist" aria-label="أقسام البحث">
+            <ScopeStrip active={scope}>
               {SEARCH_SCOPES.map((s) => (
                 <button
                   key={s.id}
@@ -177,7 +238,7 @@ export function SiteSearch() {
                   {s.name}
                 </button>
               ))}
-            </div>
+            </ScopeStrip>
 
             <div className="search-body">
               {failed ? (

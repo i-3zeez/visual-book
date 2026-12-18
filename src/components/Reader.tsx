@@ -208,9 +208,10 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
             <div className="ornament" aria-hidden>✦</div>
             <ReaderTools slug={slug} pageId={pageId} quoting={quoting} onQuote={toggleQuote} />
             {!nextId && <p>انتهت الصفحات المتاحة من هذه النسخة التجريبية.</p>}
+            {/* السابقة يمين والتالية يسار مثل سهمَي الصفحة (طلب المالك 18 ديسمبر) */}
             <div className="page-end-nav">
-              {nextId ? <Link className="btn" href={href(nextId)}>الصفحة التالية</Link> : <Link className="btn" href={`/books/${slug}`}>العودة إلى الكتاب</Link>}
               {prevId && <Link className="btn" href={href(prevId)}>الصفحة السابقة</Link>}
+              {nextId ? <Link className="btn" href={href(nextId)}>الصفحة التالية</Link> : <Link className="btn" href={`/books/${slug}`}>العودة إلى الكتاب</Link>}
             </div>
             <Link className="page-end-back" href={shelfHref}>الرجوع إلى «{shelfName}»</Link>
           </div>

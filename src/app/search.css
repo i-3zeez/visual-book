@@ -279,6 +279,12 @@
   animation: search-fade 0.2s var(--ease) both;
 }
 .live-filter-clear { width: calc(34 * var(--u)); height: calc(34 * var(--u)); flex: none; }
+/* نفس الخانة داخل شريط أدوات (الخطّ الزمني، أرشيف المختارات، شبكة العلاقات) — SearchPill inline */
+.live-filter-inline { width: auto; flex: 1 1 18rem; min-width: min(14rem, 100%); max-width: 32rem; margin: 0; }
+.hx-filters .live-filter-inline { padding-block: 0.1rem; box-shadow: none; }
+.hx-filters .live-filter-inline .search-input-wrap input { font-size: 0.95rem; line-height: 1.7; }
+.hx-filters .live-filter-inline .live-filter-clear { width: calc(28 * var(--u)); height: calc(28 * var(--u)); }
+.live-filter:has(.nw-suggest) { z-index: 60; }
 
 /* نتائج البحث الشامل تحت خانة الرئيسية: فوق لوحة الساعة وكل ما تحتها */
 .live-filter:has(.live-results) { z-index: 60; }

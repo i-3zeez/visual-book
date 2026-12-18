@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { HISTORY_ERAS, HISTORY_KINDS, type HistoryKind } from "@/lib/history-types";
-import { normalize } from "@/lib/search";
+import { matchesQuery, normalize } from "@/lib/search";
+import { SearchPill } from "@/components/SearchPill";
 
 /**
  * أزرار تصفية الخطّ الزمني: الحقبة ونوع الحدث والبحث.
@@ -12,6 +13,7 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
   const [era, setEra] = useState<string>("all");
   const [kinds, setKinds] = useState<Set<HistoryKind>>(new Set());
   const [q, setQ] = useState("");
+  const [left, setLeft] = useState<number | null>(null);
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search);
@@ -22,12 +24,12 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
   }, []);
 
   useEffect(() => {
-    const nq = normalize(q.trim());
+    const tokens = normalize(q.trim()).split(" ").filter(Boolean);
     let shown = 0;
     document.querySelectorAll<HTMLElement>(".hx-item").forEach((el) => {
       const ok = (era === "all" || el.dataset.era === era)
         && (!kinds.size || kinds.has(el.dataset.kind as HistoryKind))
-        && (!nq || normalize(el.textContent ?? "").includes(nq));
+        && (!tokens.length || matchesQuery(el.dataset.filterText ??= normalize(el.textContent ?? ""), tokens));
       el.hidden = !ok;
       if (ok) shown++;
     });
@@ -36,6 +38,7 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
     });
     const empty = document.querySelector<HTMLElement>(".hx-empty");
     if (empty) empty.hidden = shown > 0;
+    setLeft(tokens.length ? shown : null);
     const url = new URL(window.location.href);
     if (era === "all") url.searchParams.delete("era"); else url.searchParams.set("era", era);
     if (kinds.size) url.searchParams.set("k", [...kinds].join(",")); else url.searchParams.delete("k");
@@ -64,10 +67,7 @@ export function HistoryFilters({ counts }: { counts: Record<string, number> }) {
           </button>
         ))}
       </div>
-      <label className="hx-search">
-        <span className="sr-only">ابحث في الأحداث</span>
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="ابحث عن حدث أو مدينة أو عَلَم" />
-      </label>
+      <SearchPill inline value={q} onChange={setQ} placeholder="ابحث عن حدث أو مدينة أو عَلَم" label="ابحث في الأحداث" count={left} />
     </div>
   );
 }

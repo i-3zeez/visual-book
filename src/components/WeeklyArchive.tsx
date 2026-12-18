@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { normalize } from "@/lib/search";
+import { matchesQuery, normalize } from "@/lib/search";
+import { SearchPill } from "./SearchPill";
 import { weekIndex } from "@/lib/week";
 
 export interface ArchiveItem {
@@ -34,10 +35,10 @@ export function WeeklyArchive({ items, buildWeek }: { items: ArchiveItem[]; buil
   const [year, setYear] = useState("");
   const shown = useMemo(() => items.filter((it) => it.week <= now).sort((a, b) => b.week - a.week || (a.kind === "city" ? -1 : 1)), [items, now]);
   const opts = (f: (it: ArchiveItem) => string | undefined) => [...new Set(shown.map(f).filter((x): x is string => !!x))].sort();
-  const nq = normalize(q.trim());
+  const tokens = normalize(q.trim()).split(" ").filter(Boolean);
   const list = shown.filter((it) =>
     (!kind || it.kind === kind) && (!country || it.country === country) && (!continent || it.continent === continent) && (!year || it.year === year)
-    && (!nq || normalize(`${it.title} ${it.sub} ${it.country ?? ""}`).includes(nq)));
+    && (!tokens.length || matchesQuery(normalize(`${it.title} ${it.sub} ${it.country ?? ""} ${it.continent ?? ""} ${it.year ?? ""}`), tokens)));
   const Select = ({ label, value, set, options }: { label: string; value: string; set: (v: string) => void; options: [string, string][] }) => (
     <label className="wk-select"><span>{label}</span>
       <select value={value} onChange={(e) => set(e.target.value)}>
@@ -49,7 +50,7 @@ export function WeeklyArchive({ items, buildWeek }: { items: ArchiveItem[]; buil
   return (
     <>
       <div className="wk-filters">
-        <input type="search" className="wk-search" placeholder="ابحث باسم المدينة أو الكتاب…" aria-label="بحث في الأرشيف" value={q} onChange={(e) => setQ(e.target.value)} />
+        <SearchPill inline value={q} onChange={setQ} placeholder="ابحث باسم المدينة أو الكتاب…" label="بحث في الأرشيف" count={list.length} />
         <Select label="النوع" value={kind} set={setKind} options={[["city", "مدن الأسبوع"], ["book", "كتب الأسبوع"]]} />
         <Select label="الدولة" value={country} set={setCountry} options={opts((it) => it.country).map((c) => [c, c])} />
         <Select label="القارّة" value={continent} set={setContinent} options={opts((it) => it.continent).map((c) => [c, c])} />

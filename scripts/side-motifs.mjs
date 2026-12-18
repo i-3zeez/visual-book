@@ -180,11 +180,13 @@ export const FIELD_OF = {
 const enc = (svg) => `url("data:image/svg+xml,${encodeURIComponent(svg).replace(/%20/g, " ").replace(/%3D/g, "=").replace(/%3A/g, ":").replace(/%2F/g, "/").replace(/%2C/g, ",")}")`;
 
 if (process.argv[1]?.endsWith("side-motifs.mjs")) {
+  const ids = Object.keys(MOTIFS).flatMap((id) => [id, ...(FIELD_OF[id] ?? [])]);
+  const ONB = `body:has(${ids.map((b) => `[data-side="${b}"]`).join(", ")})`, ON = `html ${ONB}`;
   let css = `/* مولَّد من scripts/side-motifs.mjs — لا تعدّله يدوياً.
    زخرفة جانبية لكل قسم من «المعارف والعلوم» تحلّ محلّ المشربيّة (طلب أبو سعود 18 ديسمبر):
    شريط على كل جانب (::before يسار، ::after يمين) تبدأ البلاطة من حافّة الشاشة فلا تنقصّ الرسمة،
    وتتلاشى نحو المحتوى، بلون التمييز وبشفافية خفيفة. تختفي في الجوال كالمشربيّة. */
-html body:has([data-side])::before, html body:has([data-side])::after {
+${ON}::before, ${ON}::after {
   content: ""; position: fixed; top: 0; bottom: 0; z-index: -1; pointer-events: none;
   width: max(calc(130 * var(--u)), calc(50% - calc(590 * var(--u))));
   background: var(--accent); opacity: 0.17;
@@ -194,15 +196,15 @@ html body:has([data-side])::before, html body:has([data-side])::after {
   mask: var(--side) left top / var(--side-tile) var(--side-tile), linear-gradient(to right, #000 55%, transparent);
   mask-composite: intersect;
 }
-html body:has([data-side])::before { inset: 0 auto 0 0; }
-html body:has([data-side])::after {
+${ON}::before { inset: 0 auto 0 0; }
+${ON}::after {
   inset: 0 0 0 auto;
   -webkit-mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 55%, transparent);
   -webkit-mask-composite: source-in;
   mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 55%, transparent);
   mask-composite: intersect;
 }
-[data-theme="dark"] body:has([data-side])::before, [data-theme="dark"] body:has([data-side])::after { opacity: 0.13; }
+[data-theme="dark"] ${ONB}::before, [data-theme="dark"] ${ONB}::after { opacity: 0.13; }
 @media (max-width: 760px) { __SIDES__::before, __SIDES__::after { display: none; } }
 `;
   for (const [id, svg] of Object.entries(MOTIFS)) {

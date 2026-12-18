@@ -46,7 +46,7 @@ export default async function BookPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="books">
         <section className="book-hero">
           <BookCover book={book} eager />
           <div>

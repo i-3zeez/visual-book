@@ -36,7 +36,7 @@ export default function OwnerWordPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="platform">
         <article className="owner-letter">
           <header className="owner-head owner-head-navy">
             <h1>كلمة المؤسّس</h1>

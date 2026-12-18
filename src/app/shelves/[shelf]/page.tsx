@@ -28,7 +28,7 @@ export default async function ShelfPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container" data-side={shelf.id === "members" ? undefined : shelf.id}>
+      <main className="container" data-side={shelf.id}>
         <section className="hero">
           <h1>{shelf.name}</h1>
           <p>{shelf.description}</p>

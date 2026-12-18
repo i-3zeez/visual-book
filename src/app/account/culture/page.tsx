@@ -17,7 +17,7 @@ export default async function CulturePage() {
   return (
     <>
       <SiteHeader />
-      <main className="container acc-page acc-page-wide">
+      <main className="container acc-page acc-page-wide" data-side="account">
         <CultureClient books={await getAccountBooks()} />
       </main>
       <SiteFooter />

@@ -25,7 +25,7 @@ export default function ContactPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="platform">
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>تواصل معنا</h1>

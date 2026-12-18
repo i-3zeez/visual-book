@@ -114,7 +114,7 @@ export default async function CityReportPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container pp-page cw-page">
+      <main className="container pp-page cw-page" data-side="city">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/">الرئيسية</Link>

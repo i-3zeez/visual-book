@@ -167,10 +167,81 @@ export const MOTIFS = {
     `<g transform='translate(48 46)'><rect x='-32' y='-28' width='64' height='56'/><rect x='-26' y='-22' width='52' height='44' opacity='.7'/><path d='M-20 14 L-6 -2 L4 8 L12 0 L20 14' opacity='.7'/><circle cx='10' cy='-10' r='4' opacity='.7'/></g>` +
       `<g transform='translate(116 104)'><path d='M-8 -30 H8 M-6 -30 C-6 -24 -16 -20 -16 -6 C-16 8 -8 12 -6 16 H6 C8 12 16 8 16 -6 C16 -20 6 -24 6 -30'/><path d='M-14 -8 H14' opacity='.6'/><path d='M-20 16 H20 V22 H-20Z M-16 22 V50 M16 22 V50 M-22 50 H22'/></g>`
   ),
+
+  // ── بقيّة الصفحات (طلبه 18 ديسمبر 13:32Z) ──
+  // الرئيسية: نجمة الشعار الثمانية، وكتاب ونوتة وباليت صغيرة (موسوعة الثقافة)
+  home: g(
+    `<g transform='translate(40 40)'><rect x='-14' y='-14' width='28' height='28'/><rect x='-14' y='-14' width='28' height='28' transform='rotate(45)'/><circle r='7'/></g>` +
+      `<g transform='translate(118 52) scale(.55)'><path d='M0 0 C-14 -8 -32 -10 -50 -6 V16 C-32 12 -14 14 0 22Z'/><path d='M0 0 C14 -8 32 -10 50 -6 V16 C32 12 14 14 0 22Z'/><path d='M0 0 V22'/></g>` +
+      `<g transform='translate(44 118)'><ellipse cx='0' cy='14' rx='7' ry='5' transform='rotate(-20 0 14)'/><path d='M6 12 V-16 C14 -10 20 -6 20 4'/></g>` +
+      `<g transform='translate(116 124) scale(.55)'><path d='M0 -40 C30 -40 50 -20 46 4 C44 18 28 16 22 22 C16 28 26 40 8 42 C-24 44 -44 22 -42 -2 C-40 -24 -24 -40 0 -40Z'/><circle cx='-22' cy='-6' r='6'/><circle cx='-12' cy='-24' r='6'/><circle cx='8' cy='-28' r='6'/><circle cx='28' cy='-14' r='6'/></g>` +
+      star(84, 86, 4)
+  ),
+  // المعارف والعلوم (الصفحة الرئيسية للقسم والعلوم الطبيعيّة): ذرّة، ودورق، وورقة، وموجة
+  sciences: g(
+    `<g transform='translate(44 44)'><circle r='3.5'/><ellipse rx='26' ry='9'/><ellipse rx='26' ry='9' transform='rotate(60)'/><ellipse rx='26' ry='9' transform='rotate(-60)'/></g>` +
+      `<g transform='translate(116 40)'><path d='M-6 -18 V-4 L-20 22 H20 L6 -4 V-18'/><path d='M-9 -18 H9'/><path d='M-14 12 H14' opacity='.7'/></g>` +
+      `<g transform='translate(46 122) rotate(-30)'><path d='M0 0 C6 -14 22 -18 34 -14 C30 -2 16 6 0 0Z'/><path d='M0 0 L26 -10'/><path d='M0 0 L-10 6'/></g>` +
+      `<path d='M90 120 C100 110 110 110 120 120 S140 130 150 120' /><path d='M90 130 C100 120 110 120 120 130 S140 140 150 130' opacity='.6'/>`
+  ),
+  // الأعلام: إطار صورة بيضاوي، وإكليل غار، وقلم ريشة
+  people: g(
+    `<g transform='translate(46 50)'><ellipse rx='22' ry='28'/><ellipse rx='17' ry='23' opacity='.7'/><path d='M-14 -34 C-6 -40 6 -40 14 -34' opacity='.7'/></g>` +
+      `<g transform='translate(116 118)'>${[-1, 1].map((d) => `<path d='M0 26 C${-24 * d} 18 ${-30 * d} -4 ${-18 * d} -24'/>` + [0, 1, 2, 3].map((k) => { const y = 16 - k * 12, x = -(14 + k * 3) * d; return `<path d='M${x} ${y} c${-8 * d} -2 ${-12 * d} -8 ${-10 * d} -12 c${6 * d} 0 ${10 * d} 4 ${10 * d} 12Z'/>`; }).join("")).join("")}</g>` +
+      `<g transform='translate(122 52) rotate(30)'><path d='M0 30 C-3 14 -1 0 6 -16 C11 -3 9 14 0 30Z'/><path d='M0 30 L5 -8' opacity='.7'/></g>`
+  ),
+  // المدارس: حلقة علم (معلّم في الوسط وتلاميذ حوله)، وسلسلة تتلمذ متفرّعة، ومخطوطة
+  schools: g(
+    `<g transform='translate(48 50)'><circle r='5'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<circle cx='0' cy='-24' r='3.2' transform='rotate(${a})'/>`).join("")}<circle r='24' opacity='.35' stroke-dasharray='2 4'/></g>` +
+      `<g transform='translate(118 108)'><circle cy='-34' r='4'/><path d='M0 -30 V-14 M0 -14 L-18 4 M0 -14 L18 4 M-18 4 L-26 22 M-18 4 L-10 22 M18 4 L18 22'/>${[[-18, 4], [18, 4], [-26, 22], [-10, 22], [18, 22]].map(([x, y]) => `<circle cx='${x}' cy='${y}' r='3'/>`).join("")}</g>` +
+      `<g transform='translate(44 128)'><path d='M-22 -10 H18 C24 -10 24 2 18 2 H-22'/><path d='M-22 -10 C-28 -10 -28 2 -22 2 V20 H18 V2'/><path d='M-14 8 H10 M-14 14 H6' opacity='.6'/></g>`
+  ),
+  // في مثل هذا اليوم: ورقة تقويم، وشمس وهلال، وعقارب ساعة
+  "on-this-day": g(
+    `<g transform='translate(48 52)'><rect x='-24' y='-22' width='48' height='50' rx='3'/><path d='M-24 -10 H24'/><path d='M-12 -28 V-16 M12 -28 V-16'/>${[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => `<circle cx='${-15 + c * 10}' cy='${0 + r * 9}' r='1.4' fill='#000'/>`).join("")).join("")}<rect x='-1' y='5' width='12' height='12' opacity='.8'/></g>` +
+      `<g transform='translate(120 40)'><circle r='8'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d='M0 -12 V-16' transform='rotate(${a})'/>`).join("")}</g>` +
+      `<path d='M116 104 A14 14 0 1 0 130 126 A11 11 0 1 1 116 104Z'/>` +
+      `<g transform='translate(52 128)'><circle r='16'/><path d='M0 0 V-10 M0 0 L8 4'/></g>`
+  ),
+  // المختارات الأسبوعيّة: شريطة مؤشّر، ووسام بنجمة، وأيام الأسبوع السبعة
+  weekly: g(
+    `<g transform='translate(40 20)'><path d='M-10 0 H10 V48 L0 38 L-10 48Z'/></g>` +
+      `<g transform='translate(114 54)'><circle r='18'/>${star(0, 0, 9)}<path d='M-10 14 L-16 34 L-6 28 L0 38 M10 14 L16 34 L6 28 L0 38' opacity='.8'/></g>` +
+      `<g transform='translate(24 124)'>${[0, 1, 2, 3, 4, 5, 6].map((k) => `<circle cx='${k * 18}' cy='0' r='${k === 4 ? 5 : 3}'${k === 4 ? "" : " opacity='.7'"}/>`).join("")}<path d='M0 10 H108' opacity='.5'/></g>`
+  ),
+  // مدينة الأسبوع: أفق مدينة عربيّة (قباب ومآذن وبيوت)
+  city: g(
+    `<path d='M0 140 H160' opacity='.7'/>` +
+      `<path d='M6 140 V110 H26 V140'/><path d='M10 118 h4 v6 h-4Z M18 118 h4 v6 h-4Z' opacity='.6'/>` +
+      `<path d='M30 140 V96 C30 80 56 80 56 96 V140'/><path d='M43 80 V74'/><circle cx='43' cy='72' r='2'/>` +
+      `<path d='M62 140 V56 M70 140 V56 M60 56 H72 M62 56 C62 46 70 46 70 56 M66 46 V40 M60 80 H72 M60 100 H72' />` +
+      `<path d='M78 140 V104 H104 V140 M84 104 V98 H98 V104'/><path d='M88 140 V126 C88 120 94 120 94 126 V140'/>` +
+      `<path d='M108 140 V92 C108 72 140 72 140 92 V140'/><path d='M124 74 V66'/><path d='M121 66 A3 3 0 1 0 127 66' />` +
+      `<path d='M144 140 V116 H156 V140'/>` + star(30, 30, 4) + `<path d='M110 22 A12 12 0 1 0 122 40 A9 9 0 1 1 110 22Z'/>`
+  ),
+  // أقلام الأعضاء: سنّ قلم حبر، وورقة بأسطر، وعلامتا تنصيص
+  members: g(
+    `<g transform='translate(46 50) rotate(-35)'><path d='M0 -30 L12 -6 L6 24 H-6 L-12 -6Z'/><path d='M0 -30 V4'/><circle cy='6' r='3'/><path d='M-6 24 H6 V32 H-6Z'/></g>` +
+      `<g transform='translate(100 70)'><path d='M0 0 H42 V56 H0Z'/><path d='M7 12 H35 M7 22 H35 M7 32 H30 M7 42 H35' opacity='.6'/></g>` +
+      `<g transform='translate(34 130)'><path d='M0 0 C-6 0 -8 -10 -2 -12 C4 -14 6 -6 2 0 C0 4 -4 8 -8 10'/><path d='M16 0 C10 0 8 -10 14 -12 C20 -14 22 -6 18 0 C16 4 12 8 8 10'/></g>`
+  ),
+  // صفحات المنصّة (عن مَرقوم، الرؤية، السياسات، التواصل): نجمة الشعار، وختم، وقلم ريشة
+  platform: g(
+    `<g transform='translate(46 46)'><rect x='-16' y='-16' width='32' height='32'/><rect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/><circle r='9'/><path d='M0 -5 L3.5 0 L0 5 L-3.5 0Z' fill='#000'/></g>` +
+      `<g transform='translate(112 116)'><path d='M0 -22 l5 4 6 -1 2 6 6 3 -2 6 3 5 -5 4 0 6 -6 1 -3 5 -6 -2 -5 3 -5 -3 -6 2 -3 -5 -6 -1 0 -6 -5 -4 3 -5 -2 -6 6 -3 2 -6 6 1Z'/><circle r='12' opacity='.7'/><path d='M-6 0 L-2 4 L6 -4'/></g>` +
+      `<g transform='translate(122 44) rotate(30)'><path d='M0 30 C-3 14 -1 0 6 -16 C11 -3 9 14 0 30Z'/><path d='M0 30 L5 -8' opacity='.7'/></g>`
+  ),
+  // صفحات العضو (الحساب، الهويّة، المشاركة): بطاقة هويّة، وقلب، وشريطة كتاب
+  account: g(
+    `<g transform='translate(48 48)'><rect x='-30' y='-20' width='60' height='40' rx='4'/><circle cx='-14' cy='-4' r='6'/><path d='M-24 12 C-24 4 -4 4 -4 12'/><path d='M4 -8 H22 M4 0 H22 M4 8 H16' opacity='.6'/></g>` +
+      `<g transform='translate(116 110)'><path d='M0 14 C-20 0 -22 -14 -12 -18 C-6 -20 -2 -16 0 -12 C2 -16 6 -20 12 -18 C22 -14 20 0 0 14Z'/></g>` +
+      `<g transform='translate(40 120)'><path d='M-8 -12 H8 V20 L0 13 L-8 20Z'/></g>`
+  ),
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
 export const FIELD_OF = {
+  sciences: ["natural"],
   philosophy: ["metaphysics", "epistemology", "logic", "philosophy-of-science", "philosophy-of-language", "ethics", "political-philosophy", "aesthetics"],
   language: ["linguistics", "phonetics", "grammar", "semantics", "pragmatics", "rhetoric", "prosody", "semiotics"],
   humanities: ["psychology", "sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],

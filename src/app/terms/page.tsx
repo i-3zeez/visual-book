@@ -37,7 +37,7 @@ export default function TermsPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container about-layout">
+      <main className="container about-layout" data-side="platform">
         <PageToc />
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">

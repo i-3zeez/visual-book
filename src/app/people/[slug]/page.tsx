@@ -184,7 +184,7 @@ export default async function PersonPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container pp-page" data-field={p.fields[0]}>
+      <main className="container pp-page" data-field={p.fields[0]} data-side="people">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/museum">المتحف الثقافي</Link>
           <span aria-hidden>‹</span>

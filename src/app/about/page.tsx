@@ -108,7 +108,7 @@ export default function AboutPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container about-layout">
+      <main className="container about-layout" data-side="platform">
         <AboutToc title="عن مَرقوم" items={SECTIONS.map((s) => ({ id: `s${s.num}`, label: `${s.num}. ${s.title}` }))} />
         <article className="owner-letter about-page">
           <header className="owner-head">

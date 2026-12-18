@@ -53,7 +53,7 @@ export default async function WeeklyArchivePage() {
   return (
     <>
       <SiteHeader />
-      <main className="container wk-page">
+      <main className="container wk-page" data-side="weekly">
         <section className="hero">
           <h1>أرشيف مختارات مَرقوم</h1>
           <p>في كلّ أسبوع، نافذةٌ جديدة على عالَم الثقافة والمَعرفة. هنا كلّ ما اخترناه من مُدنٍ وكتب، باقٍ للقراءة في أيّ وقت.</p>

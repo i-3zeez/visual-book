@@ -243,7 +243,7 @@ export const MOTIFS = {
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
 export const FIELD_OF = {
   sciences: ["natural"],
-  language: ["linguistics", "phonetics", "grammar", "semantics", "pragmatics", "rhetoric", "prosody", "semiotics"],
+  language: ["linguistics", "grammar", "semantics", "rhetoric", "semiotics"],
   humanities: ["psychology", "sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],
   politics: ["political-thought", "law", "economics", "finance", "geopolitics", "international-relations", "strategic-studies"],
 };

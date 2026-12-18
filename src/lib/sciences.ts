@@ -20,7 +20,7 @@ export type BranchId =
 
 export type FieldId = "philosophy" | "language" | "humanities" | "politics" | "natural";
 
-/** الأقسام الخمسة الكبرى بترتيب المالك وتسمياته وأوصافه (13 ديسمبر 2026)؛ الوصف سطر واحد في القائمة المنسدلة */
+/** الأقسام الخمسة الكبرى (فروع كل قسم مرتّبة بحسب ترابطها، طلب المالك 18 ديسمبر)؛ بترتيب المالك وتسمياته وأوصافه (13 ديسمبر 2026)؛ الوصف سطر واحد في القائمة المنسدلة */
 export interface Field {
   id: FieldId;
   name: string;
@@ -36,28 +36,28 @@ export const FIELDS: readonly Field[] = [
     name: "الفلسفة والفِكر",
     desc: "تأمّلاتٌ في الوجود والمعرفة والفِكر الإنساني.",
     intro: "أسئلة العقل الكبرى: كيف نفكّر تفكيراً سليماً، وما الخير والواجب، وما حقيقة الوجود، وكيف نعرف ما نعرف، وما معنى الجمال، وما الدولة العادلة، وكيف يعمل العلم، وكيف تحمل اللغة المعنى؛ من أفلاطون وأرسطو إلى الكندي والفارابي وابن سينا وابن رشد، ثم ديكارت وكانط.",
-    branches: ["logic", "ethics", "metaphysics", "epistemology", "aesthetics", "political-philosophy", "philosophy-of-science", "philosophy-of-language"],
+    branches: ["metaphysics", "epistemology", "logic", "philosophy-of-science", "philosophy-of-language", "ethics", "political-philosophy", "aesthetics"],
   },
   {
     id: "language",
     name: "علوم اللغة والدلالة",
     desc: "استكشافُ اللغة وأسرار المعاني والرّموز.",
     intro: "اللغة من أصواتها إلى معانيها: كيف تُنطق الحروف وتُبنى الكلمات وتُضبط الجمل وتُوزن الأشعار، وكيف تحمل العلامات معانيها، وكيف يتغيّر المعنى بتغيّر المقام، وكيف يؤثّر الكلام الجميل في النفوس؛ من الخليل وسيبويه وابن جنّي والجاحظ وعبد القاهر الجرجاني إلى اللسانيات الحديثة.",
-    branches: ["linguistics", "semiotics", "semantics", "pragmatics", "rhetoric", "grammar", "prosody", "phonetics"],
+    branches: ["linguistics", "phonetics", "grammar", "semantics", "pragmatics", "rhetoric", "prosody", "semiotics"],
   },
   {
     id: "humanities",
     name: "العلوم الإنسانيّة والاجتماعيّة",
     desc: "دراسةُ الإنسان والمجتمعات والثقافات.",
     intro: "الإنسان فرداً وجماعة: نفسه وسلوكه، ومجتمعه وقوانين عمرانه، وعادات الشعوب وثقافاتها، وآثار الأمم الماضية، وعلاقته بالمكان الذي يسكنه؛ من ابن خلدون والبيروني إلى مدارس العصر الحديث، ومعها آثار الجزيرة العربيّة.",
-    branches: ["psychology", "sociology", "anthropology", "archaeology", "cultural-studies", "human-geography"],
+    branches: ["psychology", "sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],
   },
   {
     id: "politics",
     name: "العلوم السياسيّة والاقتصاديّة",
     desc: "دراسةُ الحُكم والسياسة والاقتصاد والعلاقات الدوليّة.",
     intro: "الدولة والحكم والثروة والقانون: نظريات الحكم من أفلاطون والفارابي والماوردي إلى العصر الحديث، وأثر الجغرافيا في القوة، وعلاقات الدول ومعاهداتها، وفنّ الاستراتيجيّة، ومبادئ الاقتصاد والأسواق الماليّة، وتاريخ الشرائع والقوانين؛ تُعرض المدارس فيها عرضاً معرفياً محايداً.",
-    branches: ["political-thought", "geopolitics", "international-relations", "strategic-studies", "economics", "finance", "law"],
+    branches: ["political-thought", "law", "economics", "finance", "geopolitics", "international-relations", "strategic-studies"],
   },
   {
     id: "natural",

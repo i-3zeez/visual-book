@@ -6,6 +6,7 @@ import "@fontsource/amiri/700.css";
 import "@fontsource/aref-ruqaa/400.css";
 import "@fontsource/aref-ruqaa/700.css";
 import "./globals.css";
+import "./side-motifs.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";

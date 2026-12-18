@@ -81,7 +81,7 @@ export default async function ScienceEntryPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side={b.id}>
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span>

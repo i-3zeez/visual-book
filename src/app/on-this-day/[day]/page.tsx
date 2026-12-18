@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const names = items.filter((x) => x.person).slice(0, 4).map((x) => x.person!.name).join("، ");
   const title = `في مثل هذا اليوم: ${dayLabel(day)}`;
   const description = `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى والعالم${names ? `: ${names}` : ""}.`;
-  return { title, description, alternates: { canonical: `/on-this-day/${day}` }, ...shareMeta({ title, description, path: `/on-this-day/${day}` }) };
+  return { title, description, ...shareMeta({ title, description, path: `/on-this-day/${day}` }) };
 }
 
 function Name({ it }: { it: DayItem }) {

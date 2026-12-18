@@ -11,7 +11,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "الأطلس الزمني للثقافة",
   description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.",
-  alternates: { canonical: "/atlas" },
   ...shareMeta({ title: "الأطلس الزمني للثقافة", description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.", path: "/atlas" }),
 };
 

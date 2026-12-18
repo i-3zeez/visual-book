@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!e || !s) return {};
   const title = `${e.name} — ${s.name}`;
   const image = e.image?.commons ? commonsImage(e.image.commons, 1200) : e.image?.src;
-  return { title, description: e.summary, alternates: { canonical: historyHref(section, slug) }, ...shareMeta({ title, description: e.summary, image, imageAlt: e.image?.caption, type: "article", path: historyHref(section, slug) }) };
+  return { title, description: e.summary, ...shareMeta({ title, description: e.summary, image, imageAlt: e.image?.caption, type: "article", path: historyHref(section, slug) }) };
 }
 
 function Figure({ img, alt, note }: { img: HistoryImage; alt: string; note?: string }) {

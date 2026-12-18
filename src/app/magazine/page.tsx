@@ -11,7 +11,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "مجلّة مَرقوم الشهرية",
   description: "مجلّة ثقافية تصدر أول كل شهر: فنون وأعلام ووقائع من حول العالم، وحكايات غريبة وماتعة، وتحقيقات موثّقة المصادر.",
-  alternates: { canonical: "/magazine" },
   ...shareMeta({ title: "مجلّة مَرقوم الشهرية", description: "مجلّة ثقافية تصدر أول كل شهر: فنون وأعلام ووقائع من حول العالم، وحكايات غريبة وماتعة، وتحقيقات موثّقة المصادر.", path: "/magazine" }),
 };
 

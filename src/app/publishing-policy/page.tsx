@@ -9,7 +9,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "سياسة النشر",
   description: "ضوابط نشر أعمال الأعضاء في منصّة مَرقوم: الأصالة، المحتوى، الحقوق، الذكاء الاصطناعي، المراجعة، والتعديل والحذف.",
-  alternates: { canonical: "/publishing-policy" },
   ...shareMeta({ title: "سياسة النشر", description: "ضوابط نشر أعمال الأعضاء في منصّة مَرقوم: الأصالة، المحتوى، الحقوق، الذكاء الاصطناعي، المراجعة، والتعديل والحذف.", path: "/publishing-policy" }),
 };
 

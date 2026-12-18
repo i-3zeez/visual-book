@@ -9,7 +9,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "الخريطة الثقافية",
   description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى.",
-  alternates: { canonical: "/map" },
   ...shareMeta({ title: "الخريطة الثقافية", description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى.", path: "/map" }),
 };
 

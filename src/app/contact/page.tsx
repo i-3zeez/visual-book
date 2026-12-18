@@ -7,7 +7,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "تواصل معنا",
   description: "راسل إدارة منصّة مَرقوم: مقترحات، استفسارات، تعاون وشراكات، مشكلات تقنية، تصحيح المعلومات، الحقوق والخصوصية.",
-  alternates: { canonical: "/contact" },
   ...shareMeta({ title: "تواصل معنا", description: "راسل إدارة منصّة مَرقوم: مقترحات، استفسارات، تعاون وشراكات، مشكلات تقنية، تصحيح المعلومات، الحقوق والخصوصية.", path: "/contact" }),
 };
 

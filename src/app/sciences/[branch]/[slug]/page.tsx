@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = `${e.title} — ${getBranch(branch)!.name}`;
   const description = e.summary.replace(/\[\[|\]\]/g, "");
   const image = e.image?.commons ? commonsImage(e.image.commons, 1200) : undefined;
-  return { title, description, alternates: { canonical: `/sciences/${branch}/${slug}` }, ...shareMeta({ title, description, image, imageAlt: e.image?.caption, type: "article", path: `/sciences/${branch}/${slug}` }) };
+  return { title, description, ...shareMeta({ title, description, image, imageAlt: e.image?.caption, type: "article", path: `/sciences/${branch}/${slug}` }) };
 }
 
 export default async function ScienceEntryPage({ params }: Props) {

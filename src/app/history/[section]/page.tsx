@@ -20,7 +20,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = historySection((await params).section);
-  return s ? { title: `${s.name} — التاريخ والحضارات`, description: s.description, alternates: { canonical: historyHref(s.id) }, ...shareMeta({ title: `${s.name} — التاريخ والحضارات`, description: s.description, path: historyHref(s.id) }) } : {};
+  return s ? { title: `${s.name} — التاريخ والحضارات`, description: s.description, ...shareMeta({ title: `${s.name} — التاريخ والحضارات`, description: s.description, path: historyHref(s.id) }) } : {};
 }
 
 export default async function HistorySectionPage({ params }: Props) {

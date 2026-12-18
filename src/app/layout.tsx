@@ -23,13 +23,13 @@ import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
 import { NavProgress } from "@/components/NavProgress";
 import { Translator } from "@/components/Translator";
+import { LangLinks } from "@/components/LangLinks";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
   title: { default: "مَرقوم — موسوعة الثقافة الرقمية", template: "%s · مَرقوم" },
   description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة.",
   applicationName: "مَرقوم",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ar_SA",
@@ -63,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
           <Translator />
         </LangRoot>
+        <LangLinks />
         <BackgroundMusic />
         <VisitStats />
         <QuickNav />

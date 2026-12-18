@@ -20,7 +20,7 @@ export default async function MagazinePage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="magazine">
         <section className="hero mag-hero">
           <h1>مجلّة مَرقوم الشهرية</h1>
           <p>فنون وأعلام ووقائع من حول العالم، منها الغريب ومنها الماتع، تُصدَر في طَليعة كُلِّ شهر.</p>

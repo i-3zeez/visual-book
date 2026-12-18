@@ -18,7 +18,7 @@ export default async function AtlasPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container atlas-page">
+      <main className="container atlas-page" data-side="atlas">
         <header className="atlas-hero">
           <p className="atlas-kicker">استكشف</p>
           <h1>الأطلس الزمني للثقافة</h1>

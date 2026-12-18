@@ -29,7 +29,7 @@ export default async function HistorySectionPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container hx-page">
+      <main className="container hx-page" data-side="history">
         <nav className="pp-crumbs" aria-label="مسار التصفح"><Link href="/history">التاريخ والحضارات</Link></nav>
         <header className="atlas-hero">
           <h1>{s.name}</h1>

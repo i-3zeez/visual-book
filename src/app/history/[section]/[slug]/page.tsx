@@ -113,7 +113,7 @@ export default async function HistoryEntryPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container hx-entry">
+      <main className="container hx-entry" data-side="history">
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/history">التاريخ والحضارات</Link><span aria-hidden>‹</span><Link href={historyHref(s.id)}>{s.name}</Link>
         </nav>

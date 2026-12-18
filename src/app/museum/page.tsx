@@ -28,7 +28,7 @@ export default async function MuseumPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="museum">
         <section className="pp-intro pp-intro-museum">
           <div className="eyebrow">موسوعة مَرقوم الثقافية</div>
           <h1>المتحف الثقافي</h1>

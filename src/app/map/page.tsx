@@ -17,7 +17,7 @@ export default async function MapPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container atlas-page">
+      <main className="container atlas-page" data-side="map">
         <header className="atlas-hero">
           <p className="atlas-kicker">استكشف</p>
           <h1>الخريطة الثقافية</h1>

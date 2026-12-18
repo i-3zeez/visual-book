@@ -98,6 +98,72 @@ export const MOTIFS = {
       `<g transform='translate(92 136)'><path d='M0 0 H58 M0 0 V-44'/><path d='M4 -8 L18 -18 L30 -12 L50 -36'/><path d='M44 -36 H50 V-30'/></g>` +
       `<g transform='translate(126 40)'><circle r='20'/><ellipse rx='9' ry='20'/><path d='M-20 0 H20 M-17 -10 H17 M-17 10 H17'/></g>`
   ),
+  // ── أقسام الموقع الأخرى (طلبه 18 ديسمبر) ──
+  // الموسيقى: مفتاح صول، ونوتات، وخطوط المدرج
+  music: g(
+    `<path d='M0 96 H160 M0 104 H160 M0 112 H160 M0 120 H160 M0 128 H160' opacity='.45'/>` +
+      `<g transform='translate(30 22)'><path d='M14 112 C8 116 2 110 6 104 C10 100 16 104 14 110 L10 0 C18 6 22 16 16 26 C8 38 -6 46 -4 62 C-2 78 26 80 28 64 C30 50 12 46 8 58 C6 66 14 70 18 66'/></g>` +
+      `<g transform='translate(96 30)'><ellipse cx='0' cy='30' rx='7' ry='5' transform='rotate(-20 0 30)'/><path d='M6 28 V-4 C14 2 20 6 20 16'/></g>` +
+      `<g transform='translate(120 50)'><ellipse cx='0' cy='26' rx='6' ry='4.5' transform='rotate(-20 0 26)'/><ellipse cx='22' cy='20' rx='6' ry='4.5' transform='rotate(-20 22 20)'/><path d='M5 24 V-2 L27 -8 V18 M5 6 L27 0'/></g>` +
+      `<g transform='translate(88 140)'><ellipse cx='0' cy='0' rx='6' ry='4.5' transform='rotate(-20)'/><path d='M5 -2 V-24'/></g>`
+  ),
+  // الشعر: قلم ريشة ودفتر
+  poetry: g(
+    `<g transform='translate(34 30)'><rect x='0' y='0' width='58' height='74' rx='3'/><path d='M10 0 V74' opacity='.7'/>${[0, 1, 2, 3, 4, 5, 6].map((k) => `<circle cx='0' cy='${8 + k * 10}' r='2.4'/>`).join("")}<path d='M18 18 H48 M18 28 H44 M18 38 H48 M18 48 H40 M18 58 H46' opacity='.6'/></g>` +
+      `<g transform='translate(118 140) rotate(-30)'><path d='M0 0 C-4 -30 -2 -60 14 -96 C22 -70 20 -30 0 0Z'/><path d='M0 0 L10 -84' opacity='.7'/><path d='M3 -30 l-8 -6 M5 -46 l-8 -6 M7 -62 l-7 -6 M4 -34 l7 -4 M7 -52 l7 -4' opacity='.6'/><path d='M0 0 L-2 10'/></g>`
+  ),
+  // الكتب: كتاب مفتوح تطلع منه خيوط إلى السماء ونجوم
+  books: g(
+    `<g transform='translate(80 136)'><path d='M0 0 C-14 -8 -32 -10 -50 -6 V18 C-32 14 -14 16 0 24Z'/><path d='M0 0 C14 -8 32 -10 50 -6 V18 C32 14 14 16 0 24Z'/><path d='M0 0 V24'/>` +
+      `<path d='M-4 -4 C-20 -40 -40 -60 -44 -100' /><path d='M0 -6 C2 -50 -10 -80 -4 -116'/><path d='M4 -4 C24 -36 30 -70 46 -96'/><path d='M-8 -2 C-30 -20 -56 -40 -66 -70' opacity='.7'/><path d='M8 -2 C34 -24 50 -40 64 -64' opacity='.7'/></g>` +
+      star(36, 30, 4) + star(76, 14, 5) + star(126, 34, 4) + star(14, 62, 3) + star(146, 66, 3)
+  ),
+  // اللوحات الفنية: لوح ألوان وفرشاة
+  art: g(
+    `<g transform='translate(60 58)'><path d='M0 -40 C30 -40 50 -20 46 4 C44 18 28 16 22 22 C16 28 26 40 8 42 C-24 44 -44 22 -42 -2 C-40 -24 -24 -40 0 -40Z'/><ellipse cx='18' cy='10' rx='7' ry='5'/>` +
+      `<circle cx='-22' cy='-6' r='6'/><circle cx='-12' cy='-24' r='6'/><circle cx='8' cy='-28' r='6'/><circle cx='28' cy='-14' r='6'/><circle cx='-22' cy='16' r='6'/></g>` +
+      `<g transform='translate(124 132) rotate(35)'><path d='M-3 -10 V-60 C-3 -64 3 -64 3 -60 V-10'/><path d='M-5 -10 H5 V2 H-5Z'/><path d='M-5 2 C-6 14 -2 22 0 26 C2 22 6 14 5 2'/></g>`
+  ),
+  // الأطلس الزمني: محور زمن بعلامات، وساعة رملية، وساعة
+  atlas: g(
+    `<path d='M10 70 H150'/>${[22, 50, 78, 106, 134].map((x, k) => `<path d='M${x} ${k % 2 ? 62 : 64} V${k % 2 ? 78 : 76}'/><circle cx='${x}' cy='${k % 2 ? 58 : 82}' r='3'/>`).join("")}<path d='M144 66 L150 70 L144 74'/>` +
+      `<g transform='translate(40 128)'><path d='M-14 -22 H14 M-14 22 H14 M-10 -22 C-10 -6 10 -6 10 -22 M-10 22 C-10 6 10 6 10 22 M-10 -22 C-10 -10 -2 -4 0 0 C2 -4 10 -10 10 -22' opacity='.0'/><path d='M-14 -22 H14 M-14 22 H14'/><path d='M-10 -22 C-10 -8 -2 -4 0 0 C2 -4 10 -8 10 -22 M-10 22 C-10 8 -2 4 0 0 C2 4 10 8 10 22'/><path d='M-5 18 C-3 12 3 12 5 18Z' opacity='.7'/></g>` +
+      `<g transform='translate(118 26)'><circle r='18'/><path d='M0 0 V-11 M0 0 L8 5'/>${[0, 90, 180, 270].map((a) => `<path d='M0 -18 V-14' transform='rotate(${a})'/>`).join("")}</g>`
+  ),
+  // الخريطة الثقافية: خرائط القارّات وخطوط الطول والعرض
+  map: g(
+    `<g opacity='.45'><path d='M0 40 H160 M0 80 H160 M0 120 H160 M40 0 V160 M80 0 V160 M120 0 V160' stroke-dasharray='2 4'/></g>` +
+      // أفريقيا وجزيرة العرب
+      `<path d='M30 60 C40 54 54 56 62 60 L70 62 C74 72 80 76 84 80 C80 92 74 98 72 110 C68 124 60 136 54 140 C50 130 48 120 42 110 C38 100 30 96 26 86 C22 76 24 66 30 60Z'/>` +
+      `<path d='M74 60 C82 58 92 62 98 68 C100 76 94 84 86 86 C82 78 76 70 74 60Z'/>` +
+      // أوروبا
+      `<path d='M34 50 C36 40 44 34 52 36 C56 28 66 26 72 32 C78 30 86 34 84 42 C76 46 68 48 60 50 C52 54 42 54 34 50Z'/>` +
+      // آسيا
+      `<path d='M90 30 C104 20 128 18 146 26 C154 34 150 46 140 52 C132 60 124 70 112 70 C106 62 100 58 96 52 C92 46 88 38 90 30Z'/>` +
+      // أستراليا
+      `<path d='M124 110 C132 104 146 106 150 114 C152 124 142 130 132 128 C124 126 120 118 124 110Z'/>`
+  ),
+  // شبكة العلاقات: نجوم تربطها خطوط
+  network: g(
+    `<path d='M24 30 L66 52 L112 26 L140 64 L100 96 L66 52 M100 96 L54 120 L24 30 M54 120 L118 146 L100 96' />` +
+      [[24, 30, 4], [66, 52, 5], [112, 26, 4], [140, 64, 3.5], [100, 96, 5], [54, 120, 4], [118, 146, 3.5]].map(([x, y, r]) => star(x, y, r * 1.6) + `<circle cx='${x}' cy='${y}' r='${r * 0.5}'/>`).join("")
+  ),
+  // التاريخ والحضارات: قوس إسلامي، ومخطوطة ملفوفة، وعملة قديمة
+  history: g(
+    `<g transform='translate(44 90)'><path d='M-26 50 V-10 C-26 -34 -6 -46 0 -60 C6 -46 26 -34 26 -10 V50'/><path d='M-18 50 V-8 C-18 -26 -4 -36 0 -46 C4 -36 18 -26 18 -8 V50' opacity='.7'/><path d='M-32 50 H32'/></g>` +
+      `<g transform='translate(118 34)'><path d='M-22 -10 H18 C24 -10 24 2 18 2 H-22'/><path d='M-22 -10 C-28 -10 -28 2 -22 2 V24 H18 V2'/><path d='M-14 8 H10 M-14 14 H6' opacity='.6'/></g>` +
+      `<g transform='translate(120 120)'><circle r='16'/><circle r='12' opacity='.7'/><path d='M-6 -2 H6 M-4 4 H4' opacity='.8'/></g>`
+  ),
+  // المجلّة: صفحات مجلّة بأعمدة وعنوان
+  magazine: g(
+    `<g transform='translate(18 20)'><rect x='0' y='0' width='60' height='78' rx='2'/><path d='M8 10 H52' stroke-width='3'/><path d='M8 20 H52' opacity='.6'/><rect x='8' y='26' width='20' height='18' opacity='.8'/><path d='M32 28 H52 M32 34 H52 M32 40 H48 M8 50 H28 M8 56 H28 M8 62 H24 M32 50 H52 M32 56 H52 M32 62 H46' opacity='.6'/></g>` +
+      `<g transform='translate(96 82) rotate(8)'><rect x='0' y='0' width='50' height='66' rx='2'/><path d='M7 9 H43' stroke-width='2.6'/><path d='M7 18 H23 M7 24 H23 M7 30 H23 M7 36 H20 M27 18 H43 M27 24 H43 M27 30 H43 M27 36 H38 M7 46 H43 M7 52 H36' opacity='.6'/></g>`
+  ),
+  // المتحف الثقافي: إطار لوحة، وجرّة على قاعدة
+  museum: g(
+    `<g transform='translate(48 46)'><rect x='-32' y='-28' width='64' height='56'/><rect x='-26' y='-22' width='52' height='44' opacity='.7'/><path d='M-20 14 L-6 -2 L4 8 L12 0 L20 14' opacity='.7'/><circle cx='10' cy='-10' r='4' opacity='.7'/></g>` +
+      `<g transform='translate(116 104)'><path d='M-8 -30 H8 M-6 -30 C-6 -24 -16 -20 -16 -6 C-16 8 -8 12 -6 16 H6 C8 12 16 8 16 -6 C16 -20 6 -24 6 -30'/><path d='M-14 -8 H14' opacity='.6'/><path d='M-20 16 H20 V22 H-20Z M-16 22 V50 M16 22 V50 M-22 50 H22'/></g>`
+  ),
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
@@ -134,7 +200,7 @@ html body:has([data-side])::after {
   mask-composite: intersect;
 }
 [data-theme="dark"] body:has([data-side])::before, [data-theme="dark"] body:has([data-side])::after { opacity: 0.13; }
-@media (max-width: 760px) { html body:has([data-side])::before, html body:has([data-side])::after { display: none; } }
+@media (max-width: 760px) { __SIDES__::before, __SIDES__::after { display: none; } }
 `;
   for (const [id, svg] of Object.entries(MOTIFS)) {
     const sel = [id, ...(FIELD_OF[id] ?? [])].map((b) => `body:has([data-side="${b}"])`).join(",\n");

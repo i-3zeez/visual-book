@@ -30,7 +30,7 @@ export default async function MusicPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="music">
         <section className="pp-intro pp-intro-music">
           <h1>الموسيقى</h1>
           <p>{MUSIC_DESC}</p>

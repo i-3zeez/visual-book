@@ -195,12 +195,8 @@ export const MOTIFS = {
       `<path d='M116 104 A14 14 0 1 0 130 126 A11 11 0 1 1 116 104Z'/>` +
       `<g transform='translate(52 128)'><circle r='16'/><path d='M0 0 V-10 M0 0 L8 4'/></g>`
   ),
-  // المختارات الأسبوعيّة: شريطة مؤشّر، ووسام بنجمة، وأيام الأسبوع السبعة
-  weekly: g(
-    `<g transform='translate(40 20)'><path d='M-10 0 H10 V48 L0 38 L-10 48Z'/></g>` +
-      `<g transform='translate(114 54)'><circle r='18'/>${star(0, 0, 9)}<path d='M-10 14 L-16 34 L-6 28 L0 38 M10 14 L16 34 L6 28 L0 38' opacity='.8'/></g>` +
-      `<g transform='translate(24 124)'>${[0, 1, 2, 3, 4, 5, 6].map((k) => `<circle cx='${k * 18}' cy='0' r='${k === 4 ? 5 : 3}'${k === 4 ? "" : " opacity='.7'"}/>`).join("")}<path d='M0 10 H108' opacity='.5'/></g>`
-  ),
+  // المختارات الأسبوعيّة: تقويم أسبوع بسبع خانات وخانة مميّزة بنجمة، وشريطة كتاب، وقبّة (اختاره: weekly-8 رقم ٣)
+  weekly: "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(20 30)'><rect x='0' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='17' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='34' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='51' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='68' y='0' width='14' height='18' rx='2'/><rect x='85' y='0' width='14' height='18' rx='2' opacity='.6'/><rect x='102' y='0' width='14' height='18' rx='2' opacity='.6'/><path d='M75 4.5 L76.26 7.74 L79.5 9 L76.26 10.26 L75 13.5 L73.74 10.26 L70.5 9 L73.74 7.74Z'/></g><path d='M44 80 H64 V130 L54 120 L44 130Z'/><g transform='translate(116 130) scale(0.8)'><path d='M-16 0 V-14 C-16 -32 16 -32 16 -14 V0'/><path d='M0 -30 V-36'/><path d='M-3 -38 A3 3 0 1 0 3 -38'/><path d='M-24 0 H24'/></g></g></svg>",
   // مدينة الأسبوع: أفق مدينة عربيّة (قباب ومآذن وبيوت)
   city: g(
     `<path d='M0 140 H160' opacity='.7'/>` +

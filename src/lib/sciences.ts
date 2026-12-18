@@ -572,6 +572,8 @@ export interface ScienceEntry {
   body: string[];
   /** فيمَ يُستخدَم القانون أو الفكرة (جمل قصيرة، طلب المالك 12 ديسمبر) */
   uses?: string[];
+  /** عنوان قسم الاستعمال بصيغة المؤنّث «فيمَ تُستخدَم» أو المذكّر؛ يُحدَّد آلياً من العنوان إن لم يُذكر (usesHeading) */
+  usesFem?: boolean;
   /** صورة حقيقيّة توضّح الاستعمال تظهر في قسم «فيمَ يُستخدَم» (طلب المالك 12 ديسمبر) */
   usesImage?: ScienceImage;
   /** أقسام بعناوين بعد «عن المرض»/«عن الموضوع» (للأمراض: التاريخ والاكتشاف، العلاج والوقاية، المرض اليوم) */
@@ -615,6 +617,32 @@ export const getBranchInfo = cache(async (id: BranchId): Promise<BranchInfo> => 
   const all = JSON.parse(await readFile(path.join(DIR, "branches.json"), "utf8")) as Record<string, BranchInfo>;
   return all[id] ?? { history: [], scientists: [] };
 });
+
+/** عنوان قسم «المواد» في صفحة الفرع بحسب طبيعة بطاقاته (طلب المالك 18 ديسمبر: لا «قوانين» للنبات والبحار) */
+const TOPICS_TITLES: Partial<Record<BranchId, string>> = {
+  physics: "القوانين والشروحات",
+  chemistry: "القوانين والشروحات",
+  biology: "الكائنات والظواهر الحيّة",
+  medicine: "الموضوعات والشروحات",
+  plants: "النباتات وحياتها",
+  earth: "الظواهر والتكوينات",
+  seas: "البحار وظواهرها",
+  astronomy: "الأجرام والظواهر الفلكيّة",
+};
+export const topicsTitleOf = (b: BranchId) => TOPICS_TITLES[b] ?? "المواد والشروحات";
+
+/** كلمات أولى مؤنّثة لا تنتهي بتاء مربوطة ولا بـ«ات» (جموع غير العاقل وأسماء مؤنّثة سماعاً) */
+const FEM_WORDS = new Set(["شمس", "أرض", "ريح", "رياح", "نار", "حرب", "نفس", "عين", "سماء", "نيازك", "شهب", "ثريا", "منازل", "أسماء", "أقمار", "ثقوب", "قوانين", "خلايا", "فصائل", "بكتيريا", "فصول", "أزهار", "أجزاء", "أمراض", "علل", "مبادئ", "مبرهنتا", "مدرستا", "علوم", "أركان", "وسائل", "آراء", "أفعال", "أمواج", "عوالق", "نجوم", "أنواء", "بذور", "شعاب"]);
+/** «فيمَ تُستخدَم» للمؤنّث و«فيمَ يُستخدَم» للمذكّر (طلب المالك 18 ديسمبر) */
+export function usesHeading(e: Pick<ScienceEntry, "title" | "usesFem">) {
+  let fem = e.usesFem;
+  if (fem === undefined) {
+    let w = e.title.replace(/[\u064B-\u0652\u0670\u0640«»]/g, "").trim().split(/\s+/)[0].replace(/[،:()]/g, "");
+    if (w.startsWith("ال")) w = w.slice(2);
+    fem = w.endsWith("ة") || w.endsWith("ات") || FEM_WORDS.has(w);
+  }
+  return fem ? "فيمَ تُستخدَم" : "فيمَ يُستخدَم";
+}
 
 export const getBranch = (id: string) => BRANCHES.find((b) => b.id === id);
 export const kindOf = (b: Branch, kind: string) => b.kinds.find((k) => k.id === kind);

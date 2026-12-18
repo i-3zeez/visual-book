@@ -63,36 +63,41 @@ export function Rail({ children, label, className }: { children: ReactNode; labe
     t.scrollBy({ left: sign * dir * (t.clientWidth - pad + gap), behavior: "smooth" });
   };
 
-  // إمساك المقبض وسحبه، أو الضغط على المجرى للقفز إلى الموضع (يعمل بالفأرة واللمس، وفي الاتجاهين)
+  // إمساك المقبض وسحبه، أو الضغط على المجرى ثم السحب منه (يعمل بالفأرة واللمس، وفي الاتجاهين).
+  // المقبض رفيع، فلا يُعتمد على أن الضغطة أصابته هو بالضبط: يُقاس موضعها أفقياً فقط،
+  // فإن وقعت على المقبض سُحب من موضع الإمساك، وإلا قفز المقبض إلى الإصبع وتابعه.
   const railBar = useRef<HTMLDivElement>(null);
-  const ratio = () => {
-    const t = track(), b = railBar.current;
-    if (!t || !b) return null;
+  const geo = () => {
+    const t = track(), b = railBar.current, th = b?.querySelector<HTMLElement>(".rail-bar-thumb");
+    if (!t || !b || !th) return null;
     const ltr = getComputedStyle(t).direction === "ltr";
-    return { t, b, ltr, k: (t.scrollWidth - t.clientWidth) / (b.clientWidth * (1 - (bar?.w ?? 0) / 100) || 1) };
+    const r = b.getBoundingClientRect(), tr = th.getBoundingClientRect();
+    return { t, b, ltr, r, tw: tr.width, ts: ltr ? tr.left - r.left : r.right - tr.right };
+  };
+  const pos = (g: NonNullable<ReturnType<typeof geo>>, x: number) => (g.ltr ? x - g.r.left : g.r.right - x);
+  const apply = (x: number) => {
+    const d = drag.current, g = geo();
+    if (!d || !g) return;
+    const room = g.r.width - g.tw;
+    const frac = room > 0 ? Math.min(1, Math.max(0, (pos(g, x) - d.x) / room)) : 0;
+    const max = g.t.scrollWidth - g.t.clientWidth;
+    g.t.scrollLeft = (g.ltr ? 1 : -1) * frac * max;
   };
   const onDown = (e: RPointerEvent<HTMLDivElement>) => {
-    const r = ratio();
-    if (!r) return;
-    const { t, b, ltr } = r;
-    if ((e.target as HTMLElement).classList.contains("rail-bar-thumb")) {
-      drag.current = { x: e.clientX, s: t.scrollLeft };
-      b.setPointerCapture(e.pointerId);
-      t.style.scrollSnapType = "none"; t.style.scrollBehavior = "auto";
-      e.preventDefault();
-      return;
-    }
-    // ضغطة على المجرى: انقل الشريط بحيث يتوسّط المقبض موضع الضغط
-    const rect = b.getBoundingClientRect();
-    const from = ltr ? e.clientX - rect.left : rect.right - e.clientX;
-    const frac = Math.min(1, Math.max(0, from / rect.width - (bar?.w ?? 0) / 200) / (1 - (bar?.w ?? 0) / 100 || 1));
-    const max = t.scrollWidth - t.clientWidth;
-    t.scrollTo({ left: (ltr ? 1 : -1) * frac * max, behavior: "smooth" });
+    const g = geo();
+    if (!g || (e.pointerType === "mouse" && e.button !== 0)) return;
+    const at = pos(g, e.clientX);
+    const onThumb = at >= g.ts - 6 && at <= g.ts + g.tw + 6;
+    drag.current = { x: onThumb ? Math.min(g.tw, Math.max(0, at - g.ts)) : g.tw / 2, s: 0 };
+    try { g.b.setPointerCapture(e.pointerId); } catch {}
+    g.t.style.scrollSnapType = "none"; g.t.style.scrollBehavior = "auto";
+    e.preventDefault();
+    apply(e.clientX);
   };
   const onMove = (e: RPointerEvent<HTMLDivElement>) => {
-    const d = drag.current, r = ratio();
-    if (!d || !r) return;
-    r.t.scrollLeft = d.s + (e.clientX - d.x) * r.k;
+    if (!drag.current) return;
+    e.preventDefault();
+    apply(e.clientX);
   };
   const onUp = () => {
     if (!drag.current) return;
@@ -108,7 +113,7 @@ export function Rail({ children, label, className }: { children: ReactNode; labe
       {bar && (
         <div
           ref={railBar} className="rail-bar" aria-hidden
-          onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp}
+          onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onLostPointerCapture={onUp}
         >
           <span className="rail-bar-thumb" style={{ width: `${bar.w}%`, insetInlineStart: `${bar.p}%` }} />
         </div>

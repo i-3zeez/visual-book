@@ -40,7 +40,7 @@ async function FieldPage({ f }: { f: Field }) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side={f.id}>
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span><span>{f.name}</span>
         </nav>
@@ -93,7 +93,7 @@ export default async function BranchPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side={b.id}>
         <nav className="pp-crumbs" aria-label="مسار التصفح">
           <Link href="/sciences">المعارف والعلوم</Link><span aria-hidden>‹</span>
           <Link href={`/sciences/${field.id}`}>{field.name}</Link><span aria-hidden>‹</span><span>{b.name}</span>

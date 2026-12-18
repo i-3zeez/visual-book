@@ -29,6 +29,8 @@ export const metadata: Metadata = {
   title: { default: "مَرقوم — موسوعة الثقافة الرقمية", template: "%s · مَرقوم" },
   description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة.",
   applicationName: "مَرقوم",
+  // Google Search Console (بادئة https://marqom.net)، طلب المالك 18 ديسمبر
+  verification: { google: "qfuJeaWmJ3rDY0WjSCrnf2reuVEokYyIAlS8bmkc9BY" },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

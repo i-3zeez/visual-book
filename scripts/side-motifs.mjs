@@ -244,22 +244,22 @@ if (process.argv[1]?.endsWith("side-motifs.mjs")) {
 ${ON}::before, ${ON}::after {
   content: ""; position: fixed; top: 0; bottom: 0; z-index: -1; pointer-events: none;
   width: max(calc(130 * var(--u)), calc(50% - calc(590 * var(--u))));
-  background: var(--accent); opacity: 0.17;
+  background: var(--accent); opacity: 0.45;
   --side-tile: calc(130 * var(--u));
-  -webkit-mask: var(--side) left top / var(--side-tile) var(--side-tile), linear-gradient(to right, #000 55%, transparent);
+  -webkit-mask: var(--side) left top / var(--side-tile) var(--side-tile), linear-gradient(to right, #000 85%, transparent);
   -webkit-mask-composite: source-in;
-  mask: var(--side) left top / var(--side-tile) var(--side-tile), linear-gradient(to right, #000 55%, transparent);
+  mask: var(--side) left top / var(--side-tile) var(--side-tile), linear-gradient(to right, #000 85%, transparent);
   mask-composite: intersect;
 }
 ${ON}::before { inset: 0 auto 0 0; }
 ${ON}::after {
   inset: 0 0 0 auto;
-  -webkit-mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 55%, transparent);
+  -webkit-mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 85%, transparent);
   -webkit-mask-composite: source-in;
-  mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 55%, transparent);
+  mask: var(--side) right 0 top calc(65 * var(--u)) / var(--side-tile) var(--side-tile), linear-gradient(to left, #000 85%, transparent);
   mask-composite: intersect;
 }
-[data-theme="dark"] ${ONB}::before, [data-theme="dark"] ${ONB}::after { opacity: 0.13; }
+[data-theme="dark"] ${ONB}::before, [data-theme="dark"] ${ONB}::after { opacity: 0.5; }
 @media (max-width: 760px) { __SIDES__::before, __SIDES__::after { display: none; } }
 `;
   for (const [id, svg] of Object.entries(MOTIFS)) {

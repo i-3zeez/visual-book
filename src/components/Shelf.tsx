@@ -6,7 +6,7 @@ import { arabicNumber } from "@/lib/text";
 import type { BookSummary } from "@/lib/types";
 import { groupParts, type ShelfBook } from "@/lib/book-parts";
 import { SortedItems } from "./ShelfSort";
-import { NO_CATEGORY_SHELVES } from "@/lib/sort";
+import { NO_CATEGORY_SHELVES, keepTopForEverySort } from "@/lib/sort";
 
 
 export function BookCard({ book }: { book: ShelfBook }) {
@@ -41,11 +41,12 @@ export function ShelfGrid({ books, label, limit, more, rail }: { books: BookSumm
     <section className={more || rail ? "shelf rail-track" : "shelf"} aria-label={label}>
       <SortedItems
         limit={limit}
-        items={groupParts(books).map((b) => ({
-          id: b.slug,
-          keys: { year: b.year, category: NO_CATEGORY_SHELVES.has(b.shelf) ? undefined : b.category, author: b.author, title: b.title },
-          node: <BookCard book={b} />,
-        }))}
+        items={(() => {
+          const grouped = groupParts(books);
+          const keys = (b: ShelfBook) => ({ year: b.year, category: NO_CATEGORY_SHELVES.has(b.shelf) ? undefined : b.category, author: b.author, title: b.title });
+          // صفّ محدود: لا تُرسل للمتصفّح إلا الأعمال التي قد تظهر في أول limit تحت أي ترتيب (الرئيسية كانت ١٫٥ ميقا)
+          return (limit ? keepTopForEverySort(grouped, limit, keys) : grouped).map((b) => ({ id: b.slug, keys: keys(b), node: <BookCard book={b} /> }));
+        })()}
       />
       {!limit && !more && !rail && <div className="book-placeholder" aria-hidden>أعمال جديدة قريباً</div>}
       {more}

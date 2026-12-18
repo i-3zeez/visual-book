@@ -77,3 +77,15 @@ export function sortByShelf<T>(items: readonly T[], mode: ShelfSort, keys: (item
   };
   return rows.sort((a, b) => cmp(a.k, b.k) || a.i - b.i).map((r) => r.item);
 }
+
+/**
+ * للصفوف المحدودة (مثل الرئيسية: أول ٨ أعمال): يُبقي فقط العناصر التي قد تظهر تحت أي ترتيب،
+ * أي اتّحاد أول limit عنصراً في كل ترتيب، بترتيبها الأصلي. فلا يُرسل للمتصفّح إلا ~٣٠ عملاً بدل الرفّ كله،
+ * والنتيجة المعروضة لكل ترتيب هي نفسها تماماً (الترتيب مستقرّ ويعتمد على الموضع الأصلي عند التساوي).
+ */
+export function keepTopForEverySort<T>(items: readonly T[], limit: number, keys: (item: T) => SortKeys): T[] {
+  if (items.length <= limit) return [...items];
+  const keep = new Set<T>();
+  for (const { id } of SHELF_SORTS) for (const it of sortByShelf(items, id, keys).slice(0, limit)) keep.add(it);
+  return items.filter((it) => keep.has(it));
+}

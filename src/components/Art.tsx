@@ -3,6 +3,7 @@ import Link from "next/link";
 import { artImageUrl, type ArtworkSummary } from "@/lib/art";
 import "@/app/art.css";
 import { SortedItems } from "./ShelfSort";
+import { keepTopForEverySort } from "@/lib/sort";
 
 /** صورة لوحة: تحجز مساحتها بنسبة أبعاد اللوحة قبل التحميل لتجنّب اهتزاز الصفحة */
 export function ArtImage({ art, width, eager }: { art: Pick<ArtworkSummary, "image">; width: number; eager?: boolean }) {
@@ -43,11 +44,10 @@ export function ArtGallery({ artworks, label, limit, more, rail }: { artworks: A
     <section className={more || rail ? "art-gallery rail-track" : "art-gallery"} aria-label={label}>
       <SortedItems
         limit={limit}
-        items={artworks.map((a) => ({
-          id: a.slug,
-          keys: { year: a.year, category: a.genre, author: a.artist.name, title: a.title },
-          node: <ArtCard art={a} />,
-        }))}
+        items={(() => {
+          const keys = (a: ArtworkSummary) => ({ year: a.year, category: a.genre, author: a.artist.name, title: a.title });
+          return (limit ? keepTopForEverySort(artworks, limit, keys) : artworks).map((a) => ({ id: a.slug, keys: keys(a), node: <ArtCard art={a} /> }));
+        })()}
       />
       {more}
     </section>

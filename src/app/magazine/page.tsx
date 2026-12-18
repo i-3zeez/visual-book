@@ -6,10 +6,12 @@ import { MagazineCover } from "@/components/MagazineCover";
 import { articleHref, getIssueArticles, getIssues, issueHref } from "@/lib/magazine";
 import { arabicNumber } from "@/lib/text";
 import { MagIssuePicker } from "@/components/MagIssuePicker";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "مجلّة مَرقوم الشهرية",
   description: "مجلّة ثقافية تصدر أول كل شهر: فنون وأعلام ووقائع من حول العالم، وحكايات غريبة وماتعة، وتحقيقات موثّقة المصادر.",
+  ...shareMeta({ title: "مجلّة مَرقوم الشهرية", description: "مجلّة ثقافية تصدر أول كل شهر: فنون وأعلام ووقائع من حول العالم، وحكايات غريبة وماتعة، وتحقيقات موثّقة المصادر.", path: "/magazine" }),
 };
 
 export default async function MagazinePage() {

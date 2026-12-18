@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { OG_IMAGES } from "@/lib/og";
+import { shareMeta } from "@/lib/og";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
@@ -55,7 +55,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!e) return {};
   const title = `${e.title} — ${getBranch(branch)!.name}`;
   const description = e.summary.replace(/\[\[|\]\]/g, "");
-  return { title, description, openGraph: { title, description, type: "article", images: OG_IMAGES } };
+  const image = e.image?.commons ? commonsImage(e.image.commons, 1200) : undefined;
+  return { title, description, ...shareMeta({ title, description, image, imageAlt: e.image?.caption, type: "article", path: `/sciences/${branch}/${slug}` }) };
 }
 
 export default async function ScienceEntryPage({ params }: Props) {

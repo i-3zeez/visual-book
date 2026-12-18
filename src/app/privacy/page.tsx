@@ -5,10 +5,12 @@ import { PolicySign } from "@/components/PolicyNav";
 import { PageToc } from "@/components/PageToc";
 import { brand } from "@/components/BrandText";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "سياسة الخصوصيّة",
   description: "كيف تجمع منصّة مَرقوم البيانات الشخصيّة وتستخدمها وتحميها، وحقوق المُستَخدِم فيها.",
+  ...shareMeta({ title: "سياسة الخصوصيّة", description: "كيف تجمع منصّة مَرقوم البيانات الشخصيّة وتستخدمها وتحميها، وحقوق المُستَخدِم فيها.", path: "/privacy" }),
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

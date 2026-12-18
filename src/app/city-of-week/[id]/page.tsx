@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { OG_IMAGES } from "@/lib/og";
+import { shareMeta } from "@/lib/og";
 import Link from "next/link";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${r.name} — مدينة الأسبوع`,
     description: r.tagline,
-    openGraph: { title: `${r.name} — مدينة الأسبوع في مَرقوم`, description: r.tagline, images: OG_IMAGES, type: "article" },
+    ...shareMeta({ title: `${r.name} — مدينة الأسبوع في مَرقوم`, description: r.tagline, image: { url: cityImageUrl(r.hero, 1200), alt: r.hero.alt }, type: "article", path: cityReportHref(r.id) }),
   };
 }
 

@@ -237,3 +237,49 @@ language sql stable security definer set search_path = '' as $$
 $$;
 revoke all on function public.member_badges(uuid[]) from public;
 grant execute on function public.member_badges(uuid[]) to anon, authenticated;
+
+-- ——— إحصاءات الزوّار (18 ديسمبر): عدّ بلا كوكيز ولا عنوان IP ولا أي معرّف للزائر ———
+-- كل صفّ = يوم + صفحة + مصدر الزيارة + نوع الجهاز + اللغة، ومعه عدد المشاهدات وعدد الزيارات (أول صفحة في الجلسة).
+create table if not exists public.page_stats (
+  day date not null,
+  path text not null,
+  ref text not null default '',
+  device text not null default '',
+  lang text not null default 'ar',
+  views integer not null default 0,
+  visits integer not null default 0,
+  primary key (day, path, ref, device, lang)
+);
+alter table public.page_stats enable row level security;
+-- لا سياسات: لا قراءة ولا كتابة مباشرة؛ الكتابة عبر track_view والقراءة للمالك عبر site_stats
+
+create or replace function public.track_view(p_path text, p_ref text, p_device text, p_lang text, p_new_visit boolean)
+returns void language sql volatile security definer set search_path = '' as $$
+  insert into public.page_stats as s (day, path, ref, device, lang, views, visits)
+  values ((now() at time zone 'Asia/Riyadh')::date, left(coalesce(p_path, '/'), 200), left(coalesce(p_ref, ''), 80),
+          case when p_device in ('mobile', 'tablet', 'desktop') then p_device else '' end,
+          case when p_lang = 'en' then 'en' else 'ar' end, 1, case when p_new_visit then 1 else 0 end)
+  on conflict (day, path, ref, device, lang)
+  do update set views = s.views + 1, visits = s.visits + excluded.visits;
+$$;
+revoke all on function public.track_view(text, text, text, text, boolean) from public;
+grant execute on function public.track_view(text, text, text, text, boolean) to anon, authenticated;
+
+-- ملخّص آخر N يوماً للمالك فقط (نفس المعرّف في src/lib/owners.ts)
+create or replace function public.site_stats(p_days integer default 30)
+returns json language plpgsql stable security definer set search_path = '' as $$
+declare since date := (now() at time zone 'Asia/Riyadh')::date - greatest(1, least(p_days, 366)) + 1;
+begin
+  if (select auth.uid()) is distinct from 'd8e3c946-ad68-47b7-a2fa-0721795ecaa4'::uuid then
+    raise exception 'not allowed';
+  end if;
+  return json_build_object(
+    'days', coalesce((select json_agg(d order by d.day) from (select day, sum(views) views, sum(visits) visits from public.page_stats where day >= since group by day) d), '[]'::json),
+    'pages', coalesce((select json_agg(d) from (select path, sum(views) views from public.page_stats where day >= since group by path order by 2 desc limit 30) d), '[]'::json),
+    'refs', coalesce((select json_agg(d) from (select ref, sum(visits) visits from public.page_stats where day >= since and visits > 0 group by ref order by 2 desc limit 15) d), '[]'::json),
+    'devices', coalesce((select json_agg(d) from (select device, sum(visits) visits from public.page_stats where day >= since and visits > 0 group by device order by 2 desc) d), '[]'::json),
+    'langs', coalesce((select json_agg(d) from (select lang, sum(views) views from public.page_stats where day >= since group by lang order by 2 desc) d), '[]'::json)
+  );
+end $$;
+revoke all on function public.site_stats(integer) from public;
+grant execute on function public.site_stats(integer) to authenticated;

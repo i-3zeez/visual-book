@@ -40,6 +40,7 @@ import "../../people.css";
 import "../../history.css";
 import "../../sciences/sciences.css";
 import { workKey, workTitle } from "@/lib/work-title";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -55,6 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${p.name} — المتحف الثقافي`,
     description: p.summary,
+    ...shareMeta({ title: p.name, description: p.summary, image: p.portrait?.imagined ? undefined : portraitUrl(p, 1200), imageAlt: p.name, type: "profile", path: `/people/${p.slug}` }),
   };
 }
 

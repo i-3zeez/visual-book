@@ -5,10 +5,12 @@ import { BranchCards } from "@/components/sciences/BranchCards";
 import { FIELDS } from "@/lib/sciences";
 import "../people.css";
 import "./sciences.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "المعارف والعلوم",
   description: "أقسام المعارف والعلوم في مَرقوم: الفلسفة والفكر، وعلوم اللغة والدلالة، والعلوم الإنسانيّة والاجتماعيّة، والعلوم السياسيّة والاقتصاديّة، والعلوم الطبيعيّة والتطبيقيّة، بفروعها وموادّها المربوطة بسير الأعلام.",
+  ...shareMeta({ title: "المعارف والعلوم", description: "أقسام المعارف والعلوم في مَرقوم: الفلسفة والفكر، وعلوم اللغة والدلالة، والعلوم الإنسانيّة والاجتماعيّة، والعلوم السياسيّة والاقتصاديّة، والعلوم الطبيعيّة والتطبيقيّة، بفروعها وموادّها المربوطة بسير الأعلام.", path: "/sciences" }),
 };
 
 export default function SciencesPage() {

@@ -3,10 +3,12 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
 import { brand } from "@/components/BrandText";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "الإبلاغ عن محتوى",
   description: "أبلغ إدارة منصّة مَرقوم عن محتوى ينتهك الحقوق أو فيه خطأ أو إساءة.",
+  ...shareMeta({ title: "الإبلاغ عن محتوى", description: "أبلغ إدارة منصّة مَرقوم عن محتوى ينتهك الحقوق أو فيه خطأ أو إساءة.", path: "/report" }),
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

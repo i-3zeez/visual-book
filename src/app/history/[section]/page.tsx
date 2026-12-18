@@ -9,6 +9,7 @@ import { historySection, historyHref } from "@/lib/history-types";
 import "../../atlas.css";
 import "../../people.css";
 import "../../history.css";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ section: string }> };
 export const dynamicParams = false;
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = historySection((await params).section);
-  return s ? { title: `${s.name} — التاريخ والحضارات`, description: s.description } : {};
+  return s ? { title: `${s.name} — التاريخ والحضارات`, description: s.description, ...shareMeta({ title: `${s.name} — التاريخ والحضارات`, description: s.description, path: historyHref(s.id) }) } : {};
 }
 
 export default async function HistorySectionPage({ params }: Props) {

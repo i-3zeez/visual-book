@@ -6,10 +6,12 @@ import { countryNames, getAtlasEvents, getAtlasPeople, getEras } from "@/lib/atl
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../atlas.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "الأطلس الزمني للثقافة",
   description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.",
+  ...shareMeta({ title: "الأطلس الزمني للثقافة", description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.", path: "/atlas" }),
 };
 
 export default async function AtlasPage() {

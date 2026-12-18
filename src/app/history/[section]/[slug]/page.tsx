@@ -20,6 +20,7 @@ import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../../people.css";
 import "../../../history.css";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ section: string; slug: string }> };
 export const dynamicParams = false;
@@ -32,7 +33,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { section, slug } = await params;
   const e = getEntry(section, slug);
   const s = historySection(section);
-  return e && s ? { title: `${e.name} — ${s.name}`, description: e.summary } : {};
+  if (!e || !s) return {};
+  const title = `${e.name} — ${s.name}`;
+  const image = e.image?.commons ? commonsImage(e.image.commons, 1200) : e.image?.src;
+  return { title, description: e.summary, ...shareMeta({ title, description: e.summary, image, imageAlt: e.image?.caption, type: "article", path: historyHref(section, slug) }) };
 }
 
 function Figure({ img, alt, note }: { img: HistoryImage; alt: string; note?: string }) {

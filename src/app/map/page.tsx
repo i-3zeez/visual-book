@@ -4,10 +4,12 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { CulturalMap } from "@/components/atlas/CulturalMap";
 import { EXTRA_COUNTRY_NAMES, getAtlasPeople, getWorldMap } from "@/lib/atlas";
 import "../atlas.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "الخريطة الثقافية",
   description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى.",
+  ...shareMeta({ title: "الخريطة الثقافية", description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى.", path: "/map" }),
 };
 
 export default async function MapPage() {

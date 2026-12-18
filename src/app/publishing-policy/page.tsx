@@ -4,10 +4,12 @@ import { PolicySign } from "@/components/PolicyNav";
 import { PageToc } from "@/components/PageToc";
 import { brand } from "@/components/BrandText";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "سياسة النشر",
   description: "ضوابط نشر أعمال الأعضاء في منصّة مَرقوم: الأصالة، المحتوى، الحقوق، الذكاء الاصطناعي، المراجعة، والتعديل والحذف.",
+  ...shareMeta({ title: "سياسة النشر", description: "ضوابط نشر أعمال الأعضاء في منصّة مَرقوم: الأصالة، المحتوى، الحقوق، الذكاء الاصطناعي، المراجعة، والتعديل والحذف.", path: "/publishing-policy" }),
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

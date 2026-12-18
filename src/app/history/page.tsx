@@ -10,10 +10,12 @@ import { arNum } from "@/lib/on-this-day-types";
 import "../atlas.css";
 import "../people.css";
 import "../history.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "التاريخ والحضارات",
   description: `${HISTORY_DESC} الحضارات والمدن التاريخيّة، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`,
+  ...shareMeta({ title: "التاريخ والحضارات", description: `${HISTORY_DESC} الحضارات والمدن التاريخيّة، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`, path: "/history" }),
 };
 
 export default async function HistoryPage() {

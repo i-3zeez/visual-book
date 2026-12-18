@@ -4,10 +4,12 @@ import Link from "next/link";
 import { AboutToc } from "@/components/AboutToc";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "عن مَرقوم",
   description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة: رسالتها ومبادئها وسياساتها.",
+  ...shareMeta({ title: "عن مَرقوم", description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة: رسالتها ومبادئها وسياساتها.", path: "/about" }),
 };
 
 type Block = string | { list: string[] };

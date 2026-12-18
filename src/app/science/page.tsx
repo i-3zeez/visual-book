@@ -8,10 +8,12 @@ import { toCard } from "@/lib/people-view";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../people.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "العلماء والمخترعون",
   description: "سير العلماء والمخترعين من بغداد والأندلس إلى عصر الكهرباء والنسبية: متى ظهروا، وأين عاشوا، ومن أثّر في من.",
+  ...shareMeta({ title: "العلماء والمخترعون", description: "سير العلماء والمخترعين من بغداد والأندلس إلى عصر الكهرباء والنسبية: متى ظهروا، وأين عاشوا، ومن أثّر في من.", path: "/science" }),
 };
 
 /** الحقب بحسب سنة الميلاد تقريباً */

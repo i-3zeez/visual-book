@@ -52,7 +52,7 @@ export default async function LibraryPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container" data-side="home">
+      <main className="container">
         <BookFairBanner />
         <section className="hero home-hero">
           <HeroLogoFx />

@@ -169,14 +169,6 @@ export const MOTIFS = {
   ),
 
   // ── بقيّة الصفحات (طلبه 18 ديسمبر 13:32Z) ──
-  // الرئيسية: نجمة الشعار الثمانية، وكتاب ونوتة وباليت صغيرة (موسوعة الثقافة)
-  home: g(
-    `<g transform='translate(40 40)'><rect x='-14' y='-14' width='28' height='28'/><rect x='-14' y='-14' width='28' height='28' transform='rotate(45)'/><circle r='7'/></g>` +
-      `<g transform='translate(118 52) scale(.55)'><path d='M0 0 C-14 -8 -32 -10 -50 -6 V16 C-32 12 -14 14 0 22Z'/><path d='M0 0 C14 -8 32 -10 50 -6 V16 C32 12 14 14 0 22Z'/><path d='M0 0 V22'/></g>` +
-      `<g transform='translate(44 118)'><ellipse cx='0' cy='14' rx='7' ry='5' transform='rotate(-20 0 14)'/><path d='M6 12 V-16 C14 -10 20 -6 20 4'/></g>` +
-      `<g transform='translate(116 124) scale(.55)'><path d='M0 -40 C30 -40 50 -20 46 4 C44 18 28 16 22 22 C16 28 26 40 8 42 C-24 44 -44 22 -42 -2 C-40 -24 -24 -40 0 -40Z'/><circle cx='-22' cy='-6' r='6'/><circle cx='-12' cy='-24' r='6'/><circle cx='8' cy='-28' r='6'/><circle cx='28' cy='-14' r='6'/></g>` +
-      star(84, 86, 4)
-  ),
   // المعارف والعلوم (الصفحة الرئيسية للقسم والعلوم الطبيعيّة): ذرّة، ودورق، وورقة، وموجة
   sciences: g(
     `<g transform='translate(44 44)'><circle r='3.5'/><ellipse rx='26' ry='9'/><ellipse rx='26' ry='9' transform='rotate(60)'/><ellipse rx='26' ry='9' transform='rotate(-60)'/></g>` +
@@ -224,12 +216,6 @@ export const MOTIFS = {
     `<g transform='translate(46 50) rotate(-35)'><path d='M0 -30 L12 -6 L6 24 H-6 L-12 -6Z'/><path d='M0 -30 V4'/><circle cy='6' r='3'/><path d='M-6 24 H6 V32 H-6Z'/></g>` +
       `<g transform='translate(100 70)'><path d='M0 0 H42 V56 H0Z'/><path d='M7 12 H35 M7 22 H35 M7 32 H30 M7 42 H35' opacity='.6'/></g>` +
       `<g transform='translate(34 130)'><path d='M0 0 C-6 0 -8 -10 -2 -12 C4 -14 6 -6 2 0 C0 4 -4 8 -8 10'/><path d='M16 0 C10 0 8 -10 14 -12 C20 -14 22 -6 18 0 C16 4 12 8 8 10'/></g>`
-  ),
-  // صفحات المنصّة (عن مَرقوم، الرؤية، السياسات، التواصل): نجمة الشعار، وختم، وقلم ريشة
-  platform: g(
-    `<g transform='translate(46 46)'><rect x='-16' y='-16' width='32' height='32'/><rect x='-16' y='-16' width='32' height='32' transform='rotate(45)'/><circle r='9'/><path d='M0 -5 L3.5 0 L0 5 L-3.5 0Z' fill='#000'/></g>` +
-      `<g transform='translate(112 116)'><path d='M0 -22 l5 4 6 -1 2 6 6 3 -2 6 3 5 -5 4 0 6 -6 1 -3 5 -6 -2 -5 3 -5 -3 -6 2 -3 -5 -6 -1 0 -6 -5 -4 3 -5 -2 -6 6 -3 2 -6 6 1Z'/><circle r='12' opacity='.7'/><path d='M-6 0 L-2 4 L6 -4'/></g>` +
-      `<g transform='translate(122 44) rotate(30)'><path d='M0 30 C-3 14 -1 0 6 -16 C11 -3 9 14 0 30Z'/><path d='M0 30 L5 -8' opacity='.7'/></g>`
   ),
   // صفحات العضو (الحساب، الهويّة، المشاركة): بطاقة هويّة، وقلب، وشريطة كتاب
   account: g(

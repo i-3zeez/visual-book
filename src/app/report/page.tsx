@@ -43,7 +43,7 @@ export default function ReportPage() {
   return (
     <>
       <SiteHeader />
-      <main className="container" data-side="platform">
+      <main className="container">
         <article className="owner-letter policy-page">
           <header className="owner-head owner-head-navy">
             <h1>الإبلاغ عن محتوى</h1>

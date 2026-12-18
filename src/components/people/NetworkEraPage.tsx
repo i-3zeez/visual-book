@@ -32,7 +32,7 @@ export async function NetworkEraPage({ era }: { era: number }) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="network">
         <section className="pp-intro">
           <div className="eyebrow">المتحف الثقافي</div>
           <h1>شبكة العلاقات الثقافية</h1>

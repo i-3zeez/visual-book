@@ -43,7 +43,7 @@ export default async function ArtworkPage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="art">
         <nav className="art-hero" aria-label="مسار التصفح">
           <Link href="/shelves/art" className="btn">→ رفّ اللوحات الفنية</Link>
         </nav>

@@ -33,7 +33,7 @@ export default async function IssuePage({ params }: Props) {
   return (
     <>
       <SiteHeader />
-      <main className="container">
+      <main className="container" data-side="magazine">
         <nav className="art-hero" aria-label="مسار التصفح">
           <Link href="/magazine" className="btn">→ مجلّة مَرقوم الشهرية</Link>
         </nav>

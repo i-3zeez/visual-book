@@ -176,12 +176,8 @@ export const MOTIFS = {
       `<g transform='translate(46 122) rotate(-30)'><path d='M0 0 C6 -14 22 -18 34 -14 C30 -2 16 6 0 0Z'/><path d='M0 0 L26 -10'/><path d='M0 0 L-10 6'/></g>` +
       `<path d='M90 120 C100 110 110 110 120 120 S140 130 150 120' /><path d='M90 130 C100 120 110 120 120 130 S140 140 150 130' opacity='.6'/>`
   ),
-  // الأعلام: إطار صورة بيضاوي، وإكليل غار، وقلم ريشة
-  people: g(
-    `<g transform='translate(46 50)'><ellipse rx='22' ry='28'/><ellipse rx='17' ry='23' opacity='.7'/><path d='M-14 -34 C-6 -40 6 -40 14 -34' opacity='.7'/></g>` +
-      `<g transform='translate(116 118)'>${[-1, 1].map((d) => `<path d='M0 26 C${-24 * d} 18 ${-30 * d} -4 ${-18 * d} -24'/>` + [0, 1, 2, 3].map((k) => { const y = 16 - k * 12, x = -(14 + k * 3) * d; return `<path d='M${x} ${y} c${-8 * d} -2 ${-12 * d} -8 ${-10 * d} -12 c${6 * d} 0 ${10 * d} 4 ${10 * d} 12Z'/>`; }).join("")).join("")}</g>` +
-      `<g transform='translate(122 52) rotate(30)'><path d='M0 30 C-3 14 -1 0 6 -16 C11 -3 9 14 0 30Z'/><path d='M0 30 L5 -8' opacity='.7'/></g>`
-  ),
+  // الأعلام: شعلة مرفوعة (تسلّم الراية) ونجوم (اختاره: people-8 رقم ٧)
+  people: "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(70 90)'><path d='M-8 0 H8 L4 50 H-4Z'/><path d='M-10 0 H10' /><path d='M0 -4 C-14 -14 -8 -30 0 -44 C2 -34 12 -30 10 -16 C9 -8 4 -4 0 -4Z'/><path d='M0 -8 C-5 -14 -3 -22 0 -28 C2 -22 5 -16 0 -8Z' opacity='.7'/></g><path d='M116 35 L117.4 38.6 L121 40 L117.4 41.4 L116 45 L114.6 41.4 L111 40 L114.6 38.6Z'/><path d='M130 106.5 L130.98 109.02 L133.5 110 L130.98 110.98 L130 113.5 L129.02 110.98 L126.5 110 L129.02 109.02Z'/><path d='M30 32.5 L30.98 35.02 L33.5 36 L30.98 36.98 L30 39.5 L29.02 36.98 L26.5 36 L29.02 35.02Z'/></g></svg>",
   // المدارس: حلقة علم (معلّم في الوسط وتلاميذ حوله)، وسلسلة تتلمذ متفرّعة، ومخطوطة
   schools: g(
     `<g transform='translate(48 50)'><circle r='5'/>${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<circle cx='0' cy='-24' r='3.2' transform='rotate(${a})'/>`).join("")}<circle r='24' opacity='.35' stroke-dasharray='2 4'/></g>` +

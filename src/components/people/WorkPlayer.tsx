@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import "@/app/people.css";
 import { getProgress, saveProgress } from "@/lib/preferences";
+import { loadWholeAudio, silentClip } from "@/lib/whole-audio";
 
 /**
  * زرّ تشغيل مقطوعة بجوار العمل في قائمة الأعمال. مقطوعة واحدة فقط تعمل في الصفحة:
@@ -41,6 +42,13 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   const key = `track:${sources[0]?.src ?? title}`.slice(0, 120);
   const resume = useRef(0);
   const [resumeAt, setResumeAt] = useState(0);
+  /** التسجيل يُحمَّل كاملاً قبل أول تشغيل (src/lib/whole-audio.ts) حتى لا ينقطع أثناء الاستماع */
+  const [loading, setLoading] = useState(false);
+  const loadingRef = useRef(false);
+  const ready = useRef(false);
+  /** موضع اختاره الزائر على الشريط قبل اكتمال التحميل */
+  const pendingSeek = useRef<number | null>(null);
+  const swapping = useRef(false);
 
   // مستوى الصوت مشترك بين المقطوعات ومحفوظ في المتصفح، ويبدأ من المنتصف (٥٠٪)
   useEffect(() => {
@@ -55,12 +63,13 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
       setPlaying(true); setOpened(true);
       document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { if (o !== a) o.pause(); });
     };
-    const onPause = () => setPlaying(false);
-    const onTime = () => { if (!seeking.current) setProgress(a.duration ? a.currentTime / a.duration : 0); };
-    const onMeta = () => setDuration(Number.isFinite(a.duration) ? a.duration : 0);
+    // إيقاف أثناء التحميل (زرّ أو تشغيل مقطوعة أخرى) يلغي التحميل، إلا تبديل المصدر نفسه
+    const onPause = () => { if (!loadingRef.current) setPlaying(false); else if (!swapping.current) cancelLoad(); };
+    const onTime = () => { if (!loadingRef.current && !seeking.current) setProgress(a.duration ? a.currentTime / a.duration : 0); };
+    const onMeta = () => !loadingRef.current && setDuration(Number.isFinite(a.duration) ? a.duration : 0);
     a.addEventListener("loadedmetadata", onMeta);
     a.addEventListener("durationchange", onMeta);
-    const onEnd = () => { setPlaying(false); setProgress(0); };
+    const onEnd = () => { if (loadingRef.current) return; setPlaying(false); setProgress(0); };
     a.addEventListener("play", onPlay);
     a.addEventListener("pause", onPause);
     a.addEventListener("timeupdate", onTime);
@@ -82,15 +91,15 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
     const saved = getProgress(key)?.time ?? 0;
     if (saved > 2) { resume.current = saved; setResumeAt(saved); }
     const apply = () => {
-      if (!resume.current || !a.duration) return;
+      if (loadingRef.current || !resume.current || !a.duration) return;
       if (resume.current < a.duration - 3) { a.currentTime = resume.current; setProgress(resume.current / a.duration); }
       resume.current = 0;
     };
     let last = 0;
     const save = (t: number) => { last = Date.now(); saveProgress(key, "-", t); };
-    const onTime = () => { if (Date.now() - last > 5000 && a.currentTime > 0) save(a.currentTime); };
-    const onPause = () => { if (a.currentTime > 0 && !a.ended) save(a.currentTime); };
-    const onEnd = () => { save(0); setResumeAt(0); };
+    const onTime = () => { if (!loadingRef.current && Date.now() - last > 5000 && a.currentTime > 0) save(a.currentTime); };
+    const onPause = () => { if (!loadingRef.current && a.currentTime > 0 && !a.ended) save(a.currentTime); };
+    const onEnd = () => { if (loadingRef.current) return; save(0); setResumeAt(0); };
     a.addEventListener("loadedmetadata", apply);
     a.addEventListener("timeupdate", onTime);
     a.addEventListener("pause", onPause);
@@ -108,7 +117,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   useEffect(() => {
     const i = introRef.current;
     if (!i) return;
-    const onEnd = () => { introDone.current = true; setInIntro(false); ref.current?.play().catch(() => setFailed(true)); };
+    const onEnd = () => { introDone.current = true; setInIntro(false); start(); };
     const onPlay = () => {
       setInIntro(true); setPlaying(true);
       document.querySelectorAll<HTMLAudioElement>("audio[data-work-audio]").forEach((o) => { if (o !== i) o.pause(); });
@@ -126,9 +135,50 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
     const i = introRef.current;
     if (i && inIntro) { if (i.paused) i.play().catch(() => setFailed(true)); else i.pause(); return; }
     if (resumeAt) introDone.current = true;
-    if (i && !introDone.current && a.paused && a.currentTime === 0) { i.play().catch(() => { introDone.current = true; a.play().catch(() => setFailed(true)); }); return; }
-    if (a.paused) a.play().catch(() => setFailed(true));
+    if (loadingRef.current) { cancelLoad(); return; }
+    // تعذّر سابقاً (غالباً حدّ طلبات مؤقّت): الضغط مرة أخرى يعيد المحاولة من أولها
+    if (failed) { setFailed(false); ready.current = false; a.removeAttribute("src"); a.load(); }
+    if (i && !introDone.current && a.paused && a.currentTime === 0) { i.play().catch(() => { introDone.current = true; start(); }); return; }
+    if (a.paused) start();
     else a.pause();
+  };
+
+  /**
+   * أول تشغيل: نجلب التسجيل كله بطلب واحد ثم نشغّله من الذاكرة، فلا يقطعه حدّ الطلبات في كومنز.
+   * أثناء التحميل يدور مقطع صامت في العنصر نفسه (داخل لمسة الزائر) حتى يسمح آيفون بالتشغيل بعده.
+   */
+  const loadToken = useRef(0);
+  const start = () => {
+    const a = ref.current;
+    if (!a) return;
+    if (ready.current) { a.play().catch(() => setFailed(true)); return; }
+    const token = ++loadToken.current;
+    loadingRef.current = true; setLoading(true);
+    a.loop = true; a.src = silentClip();
+    a.play().catch(() => {});
+    void loadWholeAudio(sources).then((url) => {
+      if (token !== loadToken.current) return; // ألغاه الزائر
+      a.loop = false;
+      swapping.current = true;
+      // إن تعذّر الجلب كاملاً نرجع للبثّ من المصدر مباشرة كما كان
+      a.src = url ?? (sources[0]?.src ?? "");
+      ready.current = true;
+      const seekP = pendingSeek.current; pendingSeek.current = null;
+      const jump = () => {
+        const at = seekP !== null ? seekP * a.duration : resume.current < a.duration - 3 ? resume.current : 0;
+        resume.current = 0;
+        if (at > 0) { try { a.currentTime = at; } catch { /* */ } }
+        setDuration(a.duration); setProgress(a.duration ? a.currentTime / a.duration : 0);
+      };
+      a.addEventListener("loadedmetadata", () => { swapping.current = false; loadingRef.current = false; setLoading(false); jump(); }, { once: true });
+      a.play().catch(() => { swapping.current = false; loadingRef.current = false; setLoading(false); setPlaying(false); });
+    });
+  };
+  const cancelLoad = () => {
+    const a = ref.current;
+    loadToken.current++;
+    loadingRef.current = false; setLoading(false); setPlaying(false);
+    if (a) { a.pause(); a.loop = false; a.removeAttribute("src"); a.load(); }
   };
 
   // السحب على الشريط: يقدّم ويرجّع. قبل التحميل يبدأ التشغيل من الموضع المختار
@@ -139,10 +189,10 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
     if (i && !i.paused) i.pause();
     introDone.current = true; setInIntro(false);
     setProgress(p);
-    if (a.duration) a.currentTime = p * a.duration;
+    if (ready.current && !loadingRef.current && a.duration) a.currentTime = p * a.duration;
     else {
-      a.addEventListener("loadedmetadata", () => { a.currentTime = p * a.duration; }, { once: true });
-      a.play().catch(() => setFailed(true));
+      pendingSeek.current = p;
+      if (!loadingRef.current) start();
     }
   };
   const changeVolume = (v: number) => {
@@ -155,8 +205,8 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
   const pct = `${(progress * 100).toFixed(1)}%`;
 
   return (
-    <span className={inline ? "pp-player pp-player-inline" : "pp-player"} data-playing={playing || undefined} data-open={opened || undefined}>
-      <button type="button" className="pp-player-btn" onClick={toggle} aria-label={`${playing ? "إيقاف" : "تشغيل"} ${title}`} disabled={failed}>
+    <span className={inline ? "pp-player pp-player-inline" : "pp-player"} data-playing={playing || undefined} data-loading={loading || undefined} aria-busy={loading || undefined} data-open={opened || undefined}>
+      <button type="button" className="pp-player-btn" onClick={toggle} aria-label={`${playing ? "إيقاف" : "تشغيل"} ${title}`}>
         {playing ? (
           <svg viewBox="0 0 24 24" aria-hidden><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
         ) : (
@@ -173,7 +223,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
         onChange={(e) => seekTo(Number(e.target.value) / 1000)}
         disabled={failed}
       />
-      {!inline && <span className="pp-player-time" aria-hidden>{inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : resumeAt ? fmt(resumeAt) : "0:00"}</span>}
+      {!inline && <span className="pp-player-time" aria-hidden>{loading ? "يُحمَّل" : inIntro ? "مقدّمة…" : duration ? `${fmt(progress * duration)} / ${fmt(duration)}` : resumeAt ? fmt(resumeAt) : "0:00"}</span>}
       <span className="pp-player-vol">
         <button type="button" className="pp-player-mute" onClick={() => changeVolume(volume ? 0 : lastVol.current)} aria-label={volume ? "كتم الصوت" : "إعادة الصوت"}>
           <svg viewBox="0 0 24 24" aria-hidden>
@@ -195,7 +245,7 @@ export function WorkPlayer({ sources, title, credit, creditHref, intro, inline }
         ? <a className="pp-player-credit" href={creditHref} target="_blank" rel="noopener noreferrer">{failed ? "تعذّر التشغيل، افتح التسجيل في كومنز" : credit}</a>
         : <span className="pp-player-credit">{failed ? "تعذّر التشغيل" : credit}</span>}
       {intro && <audio ref={introRef} preload="none" src={intro} data-work-audio />}
-      <audio ref={ref} preload="none" data-work-audio onError={() => setFailed(true)}>
+      <audio ref={ref} preload="none" data-work-audio onError={() => { if (!loadingRef.current) setFailed(true); }}>
         {sources.map((s) => <source key={s.src} src={s.src} type={s.type} />)}
       </audio>
     </span>

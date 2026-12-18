@@ -32,8 +32,9 @@ const csp = [
   "font-src 'self' data:",
   // تسجيلات الأعمال الموسيقية في صفحات الأعلام من ويكيميديا كومنز
   "media-src 'self' blob: https://upload.wikimedia.org",
+  // تسجيلات كومنز تُجلب كاملة بطلب واحد قبل تشغيلها (src/lib/whole-audio.ts)، و
   // حالة الجو في لوحة الساعة: الموقع التقريبي (geojs) والطقس (Open-Meteo) من المتصفّح مباشرة
-  `connect-src 'self' https://get.geojs.io https://api.open-meteo.com${authConnect}${isDev ? " ws:" : ""}`,
+  `connect-src 'self' https://get.geojs.io https://api.open-meteo.com https://upload.wikimedia.org${authConnect}${isDev ? " ws:" : ""}`,
   "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",

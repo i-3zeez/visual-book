@@ -46,7 +46,11 @@ export default async function HistoryPage() {
           ))}
         </nav>
 
-        <h2 className="hx-timeline-title" id="timeline">الخطّ الزمني</h2>
+        <nav className="atlas-links hx-timeline-links" id="timeline" aria-label="أقسام التاريخ">
+          {liveSections().map((x) => <Link key={x.id} href={historyHref(x.id)} className="btn">{x.name}</Link>)}
+          <Link href="/history#timeline" className="btn btn-primary" aria-current="page">الخطّ الزمني</Link>
+        </nav>
+        <h2 className="hx-timeline-title">الخطّ الزمني</h2>
         <p className="hx-timeline-lead">من ألواح سومر إلى يومنا: الفتوحات الإسلاميّة، والمعارك الفاصلة، والثورات، وقيام الدول. اختر عصراً أو نوعاً، وانتقل من كل حدث إلى مدينته وأعلامه وموضعه على الخريطة.</p>
         <HistoryFilters counts={counts} />
 

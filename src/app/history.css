@@ -115,3 +115,6 @@
 .hx-sub { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; color: var(--muted); font-weight: 400; }
 .hx-card-mono { display: grid; place-items: center; width: 7.5rem; height: 7.5rem; border-radius: calc(var(--radius) * 0.8); background: var(--surface-2); color: var(--accent); font-family: var(--font-display); font-size: 3rem; }
 .hx-entry .like-btn { margin-top: 0.6rem; }
+
+/* شريط أقسام التاريخ فوق «الخطّ الزمني» أيضاً (طلبه 18 ديسمبر)، والرابط #timeline يقف عنده */
+.hx-timeline-links { margin-top: calc(40 * var(--u)); scroll-margin-top: calc(var(--header-h, 64px) + calc(16 * var(--u))); }

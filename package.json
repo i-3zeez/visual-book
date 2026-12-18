@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Visual Book — منصة قراءة مرئية للكتب الأدبية العربية: نص أصلي، لوحات فنية، وإلقاء صوتي متزامن.",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "next dev",
     "build": "npm run validate && npm run i18n && next build",

@@ -11,7 +11,7 @@ import type { Session, SupabaseClient } from "@supabase/supabase-js";
  */
 
 export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+export const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
 export const authEnabled = !!(SUPABASE_URL && SUPABASE_KEY);
 /** أزرار الدخول الاجتماعي المفعّلة في Supabase، مثل "google,apple" */
 export const SOCIAL = (process.env.NEXT_PUBLIC_AUTH_PROVIDERS ?? "")

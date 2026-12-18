@@ -10,6 +10,7 @@ import "./side-motifs.css";
 import { THEME_BOOTSTRAP } from "@/lib/theme-script";
 import { SCROLL_TOP_ON_RELOAD } from "@/lib/scroll-script";
 import { BackgroundMusic } from "@/components/BackgroundMusic";
+import { VisitStats } from "@/components/VisitStats";
 import { TouchFx } from "@/components/TouchFx";
 import { QuickNav } from "@/components/QuickNav";
 import { VersionWatch } from "@/components/VersionWatch";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Translator />
         </LangRoot>
         <BackgroundMusic />
+        <VisitStats />
         <QuickNav />
         <CursorGlow />
         <ScrollMemory />

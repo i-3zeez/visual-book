@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { brand } from "@/components/BrandText";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "كلمة المؤسّس",
   description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.",
   alternates: { canonical: "/founder" },
+  ...shareMeta({ title: "كلمة المؤسّس", description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.", path: "/founder" }),
 };
 
 /** نصّ الكلمة كما كتبها المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

@@ -7,11 +7,13 @@ import { bookOfWeek } from "@/lib/book-of-week";
 import { CONTINENT_NAMES, cityImageUrl, cityReportHref, citySchedule, getCityReports } from "@/lib/city-of-week";
 import { weekIndex, weekRangeLabel, weekStart } from "@/lib/week";
 import "@/app/weekly.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "أرشيف مختارات مَرقوم",
   description: "كل مُدن الأسبوع وكتب الأسبوع التي اختارتها مَرقوم، بتواريخ عرضها، مع البحث والتصفية بالدولة والقارّة والسنة.",
   alternates: { canonical: "/weekly" },
+  ...shareMeta({ title: "أرشيف مختارات مَرقوم", description: "كل مُدن الأسبوع وكتب الأسبوع التي اختارتها مَرقوم، بتواريخ عرضها، مع البحث والتصفية بالدولة والقارّة والسنة.", path: "/weekly" }),
 };
 
 /** الأسابيع القادمة المحمولة في الصفحة (يكشفها المتصفّح حين يحين وقتها بلا إعادة بناء) */

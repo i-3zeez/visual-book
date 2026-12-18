@@ -9,10 +9,12 @@ import { toCard } from "@/lib/people-view";
 import { arabicNumber } from "@/lib/text";
 import { HALLS } from "@/lib/museum-halls";
 import "../people.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "المتحف الثقافي",
   description: "موسوعة ثقافية تفاعلية تربط المبدع بعصره وبيئته وأعماله: سير، خرائط رحلات، شروح أبيات، لوحات مستوحاة، وشبكة علاقات موثّقة.",
+  ...shareMeta({ title: "المتحف الثقافي", description: "موسوعة ثقافية تفاعلية تربط المبدع بعصره وبيئته وأعماله: سير، خرائط رحلات، شروح أبيات، لوحات مستوحاة، وشبكة علاقات موثّقة.", path: "/museum" }),
 };
 
 

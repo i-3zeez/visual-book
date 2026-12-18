@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { OG_IMAGES } from "@/lib/og";
+import { shareMeta } from "@/lib/og";
 import { Flag } from "@/components/Flag";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${a.title} — مجلّة مَرقوم الشهرية`,
     description: a.dek,
-    openGraph: { type: "article", images: OG_IMAGES },
+    ...shareMeta({ title: `${a.title} — مجلّة مَرقوم الشهرية`, description: a.dek, type: "article", path: `/magazine/${p.issue}/${p.article}` }),
   };
 }
 

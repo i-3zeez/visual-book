@@ -20,6 +20,7 @@ import {
   yearLabel,
 } from "@/lib/on-this-day-types";
 import "@/app/on-this-day.css";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ day: string }> };
 
@@ -34,11 +35,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isDayKey(day)) return {};
   const items = getDay(day);
   const names = items.filter((x) => x.person).slice(0, 4).map((x) => x.person!.name).join("، ");
-  return {
-    title: `في مثل هذا اليوم: ${dayLabel(day)}`,
-    description: `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى والعالم${names ? `: ${names}` : ""}.`,
-    alternates: { canonical: `/on-this-day/${day}` },
-  };
+  const title = `في مثل هذا اليوم: ${dayLabel(day)}`;
+  const description = `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى والعالم${names ? `: ${names}` : ""}.`;
+  return { title, description, alternates: { canonical: `/on-this-day/${day}` }, ...shareMeta({ title, description, path: `/on-this-day/${day}` }) };
 }
 
 function Name({ it }: { it: DayItem }) {

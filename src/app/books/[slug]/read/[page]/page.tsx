@@ -5,6 +5,7 @@ import { getBook, getBookSlugs, getPage } from "@/lib/books";
 import { Reader } from "@/components/Reader";
 import { LegacyRedirect } from "@/components/LegacyRedirect";
 import { legacyEntries, legacyPageId } from "@/lib/legacy-pages";
+import { bookShareImage, shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ slug: string; page: string }> };
 
@@ -24,7 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, page: id } = await params;
   const [book, page] = await Promise.all([getBook(slug), getPage(slug, id)]);
   if (!book || !page) return book ? { title: book.title, robots: { index: false } } : {};
-  return { title: `${page.scene?.title ?? `صفحة ${page.number}`} — ${book.title}` };
+  const title = `${page.scene?.title ?? `صفحة ${page.number}`} — ${book.title}`;
+  return { title, ...shareMeta({ title, description: book.description, image: bookShareImage(slug), imageAlt: `غلاف ${book.title}`, type: "book", path: `/books/${slug}/read/${id}` }) };
 }
 
 export default async function ReadPage({ params }: Props) {

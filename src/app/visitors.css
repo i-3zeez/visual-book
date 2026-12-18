@@ -254,3 +254,23 @@
   .vs-write-ctas { width: 100%; }
   .vs-write-ctas .vs-cta.btn-primary { flex: 1 1 100%; }
 }
+
+/* ——— إحصاءات الزوّار في /admin (SiteStats) ——— */
+.st-panel { margin: 0 auto calc(32 * var(--u)); padding: calc(20 * var(--u)); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); border-radius: calc(12 * var(--u)); background: var(--surface); }
+.st-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: calc(12 * var(--u)); }
+.st-head h2 { margin: 0; font-size: 1.4rem; }
+.st-range { display: flex; gap: calc(6 * var(--u)); }
+.st-range button { font: inherit; padding: calc(4 * var(--u)) calc(12 * var(--u)); border-radius: calc(8 * var(--u)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); background: transparent; color: inherit; cursor: pointer; }
+.st-range button.on { background: color-mix(in srgb, var(--accent) 16%, transparent); font-weight: 700; }
+.st-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(12 * var(--u)); margin: calc(18 * var(--u)) 0; text-align: center; }
+.st-nums b { display: block; font-size: 1.9rem; color: var(--accent); }
+.st-nums span { font-size: .95rem; opacity: .8; }
+.st-bars { display: flex; align-items: flex-end; gap: 2px; height: calc(110 * var(--u)); padding-bottom: 2px; border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); direction: ltr; }
+.st-bars span { flex: 1; min-height: 2px; background: color-mix(in srgb, var(--accent) 70%, transparent); border-radius: 2px 2px 0 0; }
+.st-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(calc(260 * var(--u)), 1fr)); gap: calc(18 * var(--u)); margin-top: calc(20 * var(--u)); }
+.st-list h3 { margin: 0 0 calc(8 * var(--u)); font-size: 1.1rem; }
+.st-list ol { list-style: none; margin: 0; padding: 0; }
+.st-list li { display: flex; justify-content: space-between; gap: calc(10 * var(--u)); padding: calc(3 * var(--u)) 0; border-bottom: 1px dashed color-mix(in srgb, var(--accent) 18%, transparent); font-size: .95rem; }
+.st-list li a, .st-list li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-note { margin: calc(16 * var(--u)) 0 0; font-size: .85rem; opacity: .7; }
+@media (max-width: 640px) { .st-nums b { font-size: 1.4rem; } }

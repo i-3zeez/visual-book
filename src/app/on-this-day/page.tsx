@@ -4,10 +4,12 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { GoToToday } from "@/components/OnThisDay";
 import { MONTHS } from "@/lib/on-this-day-types";
 import "@/app/on-this-day.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "في مثل هذا اليوم",
   description: "قسم يتجدّد يومياً: مواليد الأدباء والفنانين ورحيلهم، وذكرى صدور الكتب، والعروض الأولى للأعمال الموسيقية، والأحداث الثقافية.",
+  ...shareMeta({ title: "في مثل هذا اليوم", description: "قسم يتجدّد يومياً: مواليد الأدباء والفنانين ورحيلهم، وذكرى صدور الكتب، والعروض الأولى للأعمال الموسيقية، والأحداث الثقافية.", path: "/on-this-day" }),
 };
 
 /** الصفحة ثابتة؛ المتصفح ينقل الزائر إلى يومه بتوقيت الرياض */

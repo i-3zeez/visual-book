@@ -14,6 +14,7 @@ import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
 import "../sciences.css";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ branch: string }> };
 export const dynamicParams = false;
@@ -25,10 +26,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const id = (await params).branch;
-  const f = getField(id);
-  if (f) return { title: `${f.name} — المعارف والعلوم`, description: f.intro };
-  const b = getBranch(id);
-  return b ? { title: `${b.name} — المعارف والعلوم`, description: b.intro } : {};
+  const x = getField(id) ?? getBranch(id);
+  if (!x) return {};
+  const title = `${x.name} — المعارف والعلوم`;
+  return { title, description: x.intro, ...shareMeta({ title, description: x.intro, path: `/sciences/${id}` }) };
 }
 
 /** صفحة قسم من الأقسام الخمسة: وصفه ومقدّمته وبطاقات فروعه */

@@ -9,7 +9,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "شروط الاستخدام",
   description: "شروط استخدام منصّة مَرقوم: الاستخدام المشروع، الحسابات، السلوك العام، المحتوى، والأنظمة المعمول بها.",
-  alternates: { canonical: "/terms" },
   ...shareMeta({ title: "شروط الاستخدام", description: "شروط استخدام منصّة مَرقوم: الاستخدام المشروع، الحسابات، السلوك العام، المحتوى، والأنظمة المعمول بها.", path: "/terms" }),
 };
 

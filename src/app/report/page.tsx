@@ -8,7 +8,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "الإبلاغ عن محتوى",
   description: "أبلغ إدارة منصّة مَرقوم عن محتوى ينتهك الحقوق أو فيه خطأ أو إساءة.",
-  alternates: { canonical: "/report" },
   ...shareMeta({ title: "الإبلاغ عن محتوى", description: "أبلغ إدارة منصّة مَرقوم عن محتوى ينتهك الحقوق أو فيه خطأ أو إساءة.", path: "/report" }),
 };
 

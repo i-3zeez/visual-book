@@ -12,7 +12,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "أرشيف مختارات مَرقوم",
   description: "كل مُدن الأسبوع وكتب الأسبوع التي اختارتها مَرقوم، بتواريخ عرضها، مع البحث والتصفية بالدولة والقارّة والسنة.",
-  alternates: { canonical: "/weekly" },
   ...shareMeta({ title: "أرشيف مختارات مَرقوم", description: "كل مُدن الأسبوع وكتب الأسبوع التي اختارتها مَرقوم، بتواريخ عرضها، مع البحث والتصفية بالدولة والقارّة والسنة.", path: "/weekly" }),
 };
 

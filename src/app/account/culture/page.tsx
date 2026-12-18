@@ -9,7 +9,6 @@ import "../../visitors.css";
 export const metadata: Metadata = {
   title: "الهوية الثقافية",
   description: "كتبي، اقتباساتي، أعلامي، مواضيعي المُفَضَّلة، ومشاركاتي في مَرقوم.",
-  alternates: { canonical: "/account/culture" },
   robots: { index: false, follow: false },
 };
 

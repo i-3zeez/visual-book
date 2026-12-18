@@ -10,7 +10,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "سياسة الخصوصيّة",
   description: "كيف تجمع منصّة مَرقوم البيانات الشخصيّة وتستخدمها وتحميها، وحقوق المُستَخدِم فيها.",
-  alternates: { canonical: "/privacy" },
   ...shareMeta({ title: "سياسة الخصوصيّة", description: "كيف تجمع منصّة مَرقوم البيانات الشخصيّة وتستخدمها وتحميها، وحقوق المُستَخدِم فيها.", path: "/privacy" }),
 };
 

@@ -8,7 +8,6 @@ import "../visitors.css";
 export const metadata: Metadata = {
   title: "الهوية الشخصية",
   description: "حسابك في مَرقوم: صورتك واسم عرضك وبريدك وتاريخ ميلادك.",
-  alternates: { canonical: "/account" },
   robots: { index: false, follow: false },
 };
 

@@ -7,7 +7,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "كلمة المؤسّس",
   description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.",
-  alternates: { canonical: "/founder" },
   ...shareMeta({ title: "كلمة المؤسّس", description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.", path: "/founder" }),
 };
 

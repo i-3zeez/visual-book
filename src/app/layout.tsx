@@ -23,6 +23,7 @@ import { SameLinkReload } from "@/components/SameLinkReload";
 import { TocSpy } from "@/components/TocSpy";
 import { NavProgress } from "@/components/NavProgress";
 import { Translator } from "@/components/Translator";
+import { LangLinks } from "@/components/LangLinks";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://marqom.net"),
@@ -31,7 +32,6 @@ export const metadata: Metadata = {
   applicationName: "مَرقوم",
   // Google Search Console (بادئة https://marqom.net)، طلب المالك 18 ديسمبر
   verification: { google: "qfuJeaWmJ3rDY0WjSCrnf2reuVEokYyIAlS8bmkc9BY" },
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ar_SA",
@@ -65,6 +65,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
           <Translator />
         </LangRoot>
+        <LangLinks />
         <BackgroundMusic />
         <VisitStats />
         <QuickNav />

@@ -9,7 +9,6 @@ import "../../visitors.css";
 export const metadata: Metadata = {
   title: "استكمال القراءة",
   description: "الكتب التي فتحتها ولم تُكملها، كلٌّ من حيث توقّفت.",
-  alternates: { canonical: "/account/continue" },
   robots: { index: false, follow: false },
 };
 

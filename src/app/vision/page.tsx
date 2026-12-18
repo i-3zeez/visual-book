@@ -9,7 +9,6 @@ import { shareMeta } from "@/lib/og";
 export const metadata: Metadata = {
   title: "رؤية المنصّة",
   description: "رؤية منصّة مَرقوم ورسالتها وأهدافها وفلسفتها في الثقافة والعلوم.",
-  alternates: { canonical: "/vision" },
   ...shareMeta({ title: "رؤية المنصّة", description: "رؤية منصّة مَرقوم ورسالتها وأهدافها وفلسفتها في الثقافة والعلوم.", path: "/vision" }),
 };
 

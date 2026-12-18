@@ -8,6 +8,7 @@ import { ShelfBrowser, SubShelfSections } from "@/components/SubShelf";
 import { SHELVES, getShelf } from "@/lib/shelves";
 import { ShelfSortBar } from "@/components/ShelfSort";
 import { WriteInvite } from "@/components/WriteInvite";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ shelf: string }> };
 
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const shelf = getShelf((await params).shelf);
-  return shelf ? { title: shelf.name, description: shelf.description } : {};
+  return shelf ? { title: shelf.name, description: shelf.description, ...shareMeta({ title: shelf.name, description: shelf.description, path: `/shelves/${shelf.id}` }) } : {};
 }
 
 export default async function ShelfPage({ params }: Props) {

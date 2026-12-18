@@ -4,6 +4,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { SubmitForm } from "@/components/SubmitForm";
 import { ShareGlyph } from "@/components/ShareGlyph";
 import "@/app/visitors.css";
+import { shareMeta } from "@/lib/og";
 
 const PAGES = {
   reflection: {
@@ -38,7 +39,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = PAGES[(await params).kind as keyof typeof PAGES];
-  return page ? { title: page.title, description: page.lead } : {};
+  return page ? { title: page.title, description: page.lead, ...shareMeta({ title: page.title, description: page.lead, path: `/share/${(await params).kind}` }) } : {};
 }
 
 export default async function SharePage({ params }: Props) {

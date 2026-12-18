@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { WriteInvite } from "@/components/WriteInvite";
-import { OG_IMAGES } from "@/lib/og";
+import { shareMeta } from "@/lib/og";
 
 const DESC = "اكتب خاطرتك أو مقالك أو قصيدتك، وتُنشر في «أقلام الأعضاء» بعد مراجعتها.";
 
-export const metadata: Metadata = { title: "اكتب", description: DESC, openGraph: { title: "اكتب", description: DESC, images: OG_IMAGES } };
+export const metadata: Metadata = { title: "اكتب", description: DESC, ...shareMeta({ title: "اكتب", description: DESC, path: "/write" }) };
 
 /** «اكتب» من قائمة حساب العضو: يختار نوع ما يكتبه ثم ينتقل لنموذجه */
 export default function WritePage() {

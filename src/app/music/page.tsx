@@ -9,10 +9,12 @@ import { getAllPeople, schoolHref, getAllSchools } from "@/lib/people";
 import { toCard } from "@/lib/people-view";
 import "../people.css";
 import "../music.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "الموسيقى — أعلام الموسيقى الكلاسيكية",
   description: "سير أعلام الموسيقى الكلاسيكية من الباروك إلى القرن العشرين: نشأتهم وحياتهم وقوائم أعمالهم وما تميّزوا به.",
+  ...shareMeta({ title: "الموسيقى — أعلام الموسيقى الكلاسيكية", description: "سير أعلام الموسيقى الكلاسيكية من الباروك إلى القرن العشرين: نشأتهم وحياتهم وقوائم أعمالهم وما تميّزوا به.", path: "/music" }),
 };
 
 /** العصور الموسيقية بحسب سنة الميلاد تقريباً */

@@ -6,6 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/SiteHeader";
 import { ShelfBrowser, SubShelfContent, SubShelfNav } from "@/components/SubShelf";
 import { SHELVES, STATIC_TABS, getSubShelf, type ShelfDef } from "@/lib/shelves";
 import { ShelfSortBar } from "@/components/ShelfSort";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ shelf: string; sub: string }> };
 
@@ -18,7 +19,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { shelf, sub } = await params;
   const found = getSubShelf(shelf, sub);
-  return found ? { title: found.sub.name, description: found.sub.description } : {};
+  return found ? { title: found.sub.name, description: found.sub.description, ...shareMeta({ title: found.sub.name, description: found.sub.description, path: `/shelves/${shelf}/${sub}` }) } : {};
 }
 
 export default async function SubShelfPage({ params }: Props) {

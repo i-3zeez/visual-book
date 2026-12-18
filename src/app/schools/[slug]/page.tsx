@@ -10,6 +10,7 @@ import { toCard } from "@/lib/people-view";
 import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../people.css";
+import { shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -20,7 +21,9 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = await getSchool((await params).slug);
-  return s ? { title: `${s.name} — المتحف الثقافي`, description: s.summary } : {};
+  if (!s) return {};
+  const title = `${s.name} — المتحف الثقافي`;
+  return { title, description: s.summary, ...shareMeta({ title, description: s.summary, image: s.image?.commons ? commonsImage(s.image.commons, 1200) : undefined, imageAlt: s.image?.caption, path: `/schools/${s.slug}` }) };
 }
 
 export default async function SchoolPage({ params }: Props) {

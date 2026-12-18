@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader, SocialList } from "@/components/SiteHeader";
 import { PolicySign } from "@/components/PolicyNav";
 import "../owner.css";
+import { shareMeta } from "@/lib/og";
 
 export const metadata: Metadata = {
   title: "تواصل معنا",
   description: "راسل إدارة منصّة مَرقوم: مقترحات، استفسارات، تعاون وشراكات، مشكلات تقنية، تصحيح المعلومات، الحقوق والخصوصية.",
   alternates: { canonical: "/contact" },
+  ...shareMeta({ title: "تواصل معنا", description: "راسل إدارة منصّة مَرقوم: مقترحات، استفسارات، تعاون وشراكات، مشكلات تقنية، تصحيح المعلومات، الحقوق والخصوصية.", path: "/contact" }),
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

@@ -14,6 +14,7 @@ import { getPersonLinker } from "@/lib/person-links";
 import { linkPeople } from "@/components/PeopleText";
 import "../../account.css";
 import { workNoun } from "@/lib/work-noun";
+import { bookShareImage, shareMeta } from "@/lib/og";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,7 +24,9 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const book = await getBook((await params).slug);
-  return book ? { title: book.title, description: book.description } : {};
+  if (!book) return {};
+  const title = book.author ? `${book.title} — ${book.author}` : book.title;
+  return { title: book.title, description: book.description, ...shareMeta({ title, description: book.description, image: bookShareImage(book.slug), imageAlt: `غلاف ${book.title}`, type: "book", path: `/books/${book.slug}` }) };
 }
 
 export default async function BookPage({ params }: Props) {

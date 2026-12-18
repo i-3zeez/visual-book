@@ -8,7 +8,6 @@ import "../atlas.css";
 export const metadata: Metadata = {
   title: "الخريطة الثقافية",
   description: "اختر بلداً من خريطة العالم واكتشف أبرز أعلامه في الأدب والفِكر واللوحات الفنية والموسيقى.",
-  alternates: { canonical: "/map" },
 };
 
 export default async function MapPage() {

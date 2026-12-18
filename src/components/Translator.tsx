@@ -290,6 +290,13 @@ function title() {
   const en = parts.map((x) => tr(x) ?? x).join(" · ");
   // العنوان العربي محفوظ ليعود عند التبديل إلى العربية بلا إعادة تحميل (setLang)
   if (en !== t) { (window as unknown as { __vbArTitle?: string }).__vbArTitle = t; document.title = en; }
+  // وصف الصفحة يقرؤه قوقل في النسخة الإنجليزية (?lang=en) ويعرضه تحت العنوان في نتائج البحث
+  document.head.querySelectorAll<HTMLMetaElement>('meta[name="description"], meta[property="og:title"], meta[property="og:description"]').forEach((m) => {
+    const v = m.content;
+    if (!v || !AR.test(v)) return;
+    const en = v.split(" · ").map((x) => tr(x) ?? x).join(" · ");
+    if (en !== v && !AR.test(en)) m.content = en;
+  });
 }
 
 /** القواميس الطويلة (السِيَر والعلوم واللوحات…) مقسّمة بالقسم: لا تُحمَّل إلا في صفحاته */

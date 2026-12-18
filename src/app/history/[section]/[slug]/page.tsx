@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { section, slug } = await params;
   const e = getEntry(section, slug);
   const s = historySection(section);
-  return e && s ? { title: `${e.name} — ${s.name}`, description: e.summary, alternates: { canonical: historyHref(section, slug) } } : {};
+  return e && s ? { title: `${e.name} — ${s.name}`, description: e.summary } : {};
 }
 
 function Figure({ img, alt, note }: { img: HistoryImage; alt: string; note?: string }) {

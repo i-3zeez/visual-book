@@ -14,7 +14,6 @@ import "../history.css";
 export const metadata: Metadata = {
   title: "التاريخ والحضارات",
   description: `${HISTORY_DESC} الحضارات والمدن التاريخيّة، وخطّ زمني للفتوحات والمعارك والثورات وقيام الدول، مربوطاً بالأعلام والكتب والخريطة.`,
-  alternates: { canonical: "/history" },
 };
 
 export default async function HistoryPage() {

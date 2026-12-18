@@ -37,7 +37,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `في مثل هذا اليوم: ${dayLabel(day)}`,
     description: `ما حدث في ${dayLabel(day)} في تاريخ الأدب والفن والموسيقى والعالم${names ? `: ${names}` : ""}.`,
-    alternates: { canonical: `/on-this-day/${day}` },
   };
 }
 

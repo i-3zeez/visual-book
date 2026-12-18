@@ -8,7 +8,6 @@ import "../owner.css";
 export const metadata: Metadata = {
   title: "رؤية المنصّة",
   description: "رؤية منصّة مَرقوم ورسالتها وأهدافها وفلسفتها في الثقافة والعلوم.",
-  alternates: { canonical: "/vision" },
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

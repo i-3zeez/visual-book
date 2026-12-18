@@ -8,7 +8,6 @@ import "../owner.css";
 export const metadata: Metadata = {
   title: "عن مَرقوم",
   description: "مَرقوم منصّة ثقافيّة ومَعرفيّة رقميّة مُستقلّة، تُعنى بالعلوم والأدب والفنون والمَعرفة الإنسانيّة: رسالتها ومبادئها وسياساتها.",
-  alternates: { canonical: "/about" },
 };
 
 type Block = string | { list: string[] };

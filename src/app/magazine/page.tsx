@@ -10,7 +10,6 @@ import { MagIssuePicker } from "@/components/MagIssuePicker";
 export const metadata: Metadata = {
   title: "مجلّة مَرقوم الشهرية",
   description: "مجلّة ثقافية تصدر أول كل شهر: فنون وأعلام ووقائع من حول العالم، وحكايات غريبة وماتعة، وتحقيقات موثّقة المصادر.",
-  alternates: { canonical: "/magazine" },
 };
 
 export default async function MagazinePage() {

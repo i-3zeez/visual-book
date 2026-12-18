@@ -7,7 +7,6 @@ import "../owner.css";
 export const metadata: Metadata = {
   title: "الإبلاغ عن محتوى",
   description: "أبلغ إدارة منصّة مَرقوم عن محتوى ينتهك الحقوق أو فيه خطأ أو إساءة.",
-  alternates: { canonical: "/report" },
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

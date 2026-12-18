@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!e) return {};
   const title = `${e.title} — ${getBranch(branch)!.name}`;
   const description = e.summary.replace(/\[\[|\]\]/g, "");
-  return { title, description, alternates: { canonical: `/sciences/${branch}/${slug}` }, openGraph: { title, description, type: "article", images: OG_IMAGES } };
+  return { title, description, openGraph: { title, description, type: "article", images: OG_IMAGES } };
 }
 
 export default async function ScienceEntryPage({ params }: Props) {

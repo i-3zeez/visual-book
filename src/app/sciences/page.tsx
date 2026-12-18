@@ -9,7 +9,6 @@ import "./sciences.css";
 export const metadata: Metadata = {
   title: "المعارف والعلوم",
   description: "أقسام المعارف والعلوم في مَرقوم: الفلسفة والفكر، وعلوم اللغة والدلالة، والعلوم الإنسانيّة والاجتماعيّة، والعلوم السياسيّة والاقتصاديّة، والعلوم الطبيعيّة والتطبيقيّة، بفروعها وموادّها المربوطة بسير الأعلام.",
-  alternates: { canonical: "/sciences" },
 };
 
 export default function SciencesPage() {

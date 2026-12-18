@@ -10,7 +10,6 @@ import "../atlas.css";
 export const metadata: Metadata = {
   title: "الأطلس الزمني للثقافة",
   description: "اختر حقبة أو سنة واكتشف مَن عاصر مَن من الأدباء والرسّامين والموسيقيين، والأحداث التاريخية التي عاشوها.",
-  alternates: { canonical: "/atlas" },
 };
 
 export default async function AtlasPage() {

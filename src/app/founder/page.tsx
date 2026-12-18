@@ -6,7 +6,6 @@ import "../owner.css";
 export const metadata: Metadata = {
   title: "كلمة المؤسّس",
   description: "كلمة عبدالعزيز الدوسري (أبو سعود)، مؤسّس منصّة مَرقوم، عن فكرتها ورسالتها.",
-  alternates: { canonical: "/founder" },
 };
 
 /** نصّ الكلمة كما كتبها المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

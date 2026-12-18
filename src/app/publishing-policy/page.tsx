@@ -8,7 +8,6 @@ import "../owner.css";
 export const metadata: Metadata = {
   title: "سياسة النشر",
   description: "ضوابط نشر أعمال الأعضاء في منصّة مَرقوم: الأصالة، المحتوى، الحقوق، الذكاء الاصطناعي، المراجعة، والتعديل والحذف.",
-  alternates: { canonical: "/publishing-policy" },
 };
 
 /** نصّ الصفحة كما كتبه المؤسّس حرفياً، بعلامات ترقيمه وتشكيله */

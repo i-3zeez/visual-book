@@ -39,7 +39,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${r.name} — مدينة الأسبوع`,
     description: r.tagline,
-    alternates: { canonical: cityReportHref(r.id) },
     openGraph: { title: `${r.name} — مدينة الأسبوع في مَرقوم`, description: r.tagline, images: OG_IMAGES, type: "article" },
   };
 }

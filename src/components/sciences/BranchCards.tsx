@@ -9,7 +9,7 @@ const ICONS: Partial<Record<BranchId, ReactNode>> = {
   "political-philosophy": "♛", "philosophy-of-science": "⌬", "philosophy-of-language": "❡",
   pragmatics: "❞", prosody: "♫", phonetics: "◉", "human-geography": "⌖", finance: "¤",
   geopolitics: "⊕", "international-relations": "⚑", "political-thought": "♜", "strategic-studies": "♞", economics: "◎", law: "§",
-  astronomy: <AstroIcon />, physics: <CradleIcon />, chemistry: <FlaskIcon />, biology: <DnaIcon />, earth: <MountainIcon />, medicine: <MedIcon />,
+  astronomy: <AstroIcon />, physics: <CradleIcon />, chemistry: <FlaskIcon />, biology: <DnaIcon />, plants: <LeafIcon />, earth: <MountainIcon />, seas: <WaveIcon />, medicine: <MedIcon />,
 };
 
 /** رموز خطّية ذهبيّة بلون النص (لا تتحوّل إلى رموز تعبيريّة ملوّنة في الجوال) */
@@ -59,6 +59,13 @@ function DnaIcon() {
 }
 function AstroIcon() {
   return <Line><path d="M22 5a15 15 0 1 0 13 22a12 12 0 1 1 -13 -22z"/><path d="M30 8Q30.9 12.1 35 13Q30.9 13.9 30 18Q29.1 13.9 25 13Q29.1 12.1 30 8z"/></Line>;
+}
+/** فرعا «عالم النبات» و«البحار والمحيطات» (18 ديسمبر 2026): ورقة بعروقها، وموجة فوق موجتين */
+function LeafIcon() {
+  return <Line><path d="M33 5C14 5 6 14 7 27c0 2 .5 4 1 5c14 1 25-8 25-27z"/><path d="M5 37L26 12M13 29l-1-7M18 23l-1-7M13 29l7 0M18 23l7-1" strokeWidth="1.6"/></Line>;
+}
+function WaveIcon() {
+  return <Line><path d="M3 14c4-6 9-6 12-1c2 3 5 3 6 0c-3-1-3-6 1-7c5-1 9 3 11 8"/><path d="M3 24c3-3 6-3 8.5 0s5.5 3 8.5 0s6-3 8.5 0s5.5 3 8.5 0"/><path d="M3 32c3-3 6-3 8.5 0s5.5 3 8.5 0s6-3 8.5 0s5.5 3 8.5 0"/></Line>;
 }
 function MountainIcon() {
   return <Line><path d="M2 35L16 9l8 13l4-5l10 18z"/><path d="M11 18l3 2l2-3l3 3l2-1" strokeWidth="1.6"/></Line>;

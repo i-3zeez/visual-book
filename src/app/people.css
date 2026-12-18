@@ -378,6 +378,10 @@ a.pp-work-title { color: var(--accent); border-bottom: 1px solid currentColor; }
 .pp-player-btn svg { width: 1.05rem; height: 1.05rem; fill: currentColor; }
 .pp-player-btn svg path { transform: translateX(-1px); }
 .pp-player-btn:hover, .pp-player[data-playing] .pp-player-btn { background: var(--accent); color: var(--accent-ink); transform: scale(1.08); box-shadow: 0 0 0 calc(4 * var(--u)) color-mix(in srgb, var(--accent) 22%, transparent); }
+/* أثناء تحميل التسجيل كاملاً: حلقة تدور حول الزر */
+.pp-player-btn { position: relative; }
+.pp-player[data-loading] .pp-player-btn::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid transparent; border-top-color: var(--accent); animation: pp-load-spin .8s linear infinite; }
+@keyframes pp-load-spin { to { transform: rotate(1turn); } }
 .pp-player-btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
 .pp-player { flex-wrap: wrap; }
 /* شريط التقديم والترجيع ومستوى الصوت: شريط ذهبي يمتلئ من اليمين، ومقبض دائري يُسحب باللمس والفأرة */

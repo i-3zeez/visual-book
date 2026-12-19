@@ -286,7 +286,7 @@ grant execute on function public.site_stats(integer) to authenticated;
 
 -- ——— سجلّ الزيارات (19 ديسمبر): مكان الزائر (دولة ومدينة من خدمة Netlify) وجهازه ونظامه ومتصفّحه ووقت الزيارة ———
 -- بلا عنوان IP ولا كوكيز ولا معرّف للزائر: سطر واحد لكل زيارة (أول صفحة في الجلسة)، يُحذف بعد 400 يوم.
--- يكتبه netlify/functions/visit.mjs عبر log_visit، ويقرؤه المالك فقط عبر site_stats.
+-- يكتبه netlify/functions/visit/visit.mjs عبر log_visit، ويقرؤه المالك فقط عبر site_stats.
 create table if not exists public.visit_log (
   id bigint generated always as identity primary key,
   at timestamptz not null default now(),

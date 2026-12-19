@@ -9,7 +9,7 @@ import { SUPABASE_URL, SUPABASE_KEY, authEnabled } from "@/lib/auth";
  * (الصفحة، مصدر الزيارة إن كانت أول صفحة في الجلسة، نوع الجهاز، اللغة) إلى track_view في Supabase،
  * وهي تزيد عدّاداً يومياً فقط. المالك يرى الملخّص في /admin. جهاز المالك لا يُحسب (vb:no-stats).
  * العدّاد يذهب من المتصفّح إلى Supabase مباشرة؛ وأول صفحة في الجلسة تمرّ أيضاً بدالّة Netlify
- * (netlify/functions/visit.mjs) لتسجيل الدولة والمدينة ونظام الجهاز ومتصفّحه ووقت الزيارة، بلا IP.
+ * (netlify/functions/visit/visit.mjs) لتسجيل الدولة والمدينة ونظام الجهاز ومتصفّحه ووقت الزيارة، بلا IP.
  */
 const VISIT_KEY = "vb:visit";
 

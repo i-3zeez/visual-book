@@ -4,7 +4,9 @@
  * ثم يرسلها إلى log_visit في Supabase. لا يُحفظ عنوان IP ولا أي معرّف للزائر.
  * المسار: /.netlify/functions/visit (خارج Next.js حتى لا يُسحب محتوى الموقع إلى الدالّة).
  */
-const env = (k) => (globalThis.Netlify?.env?.get(k) ?? process.env[k] ?? "");
+import built from "./env.mjs";
+
+const env = (k) => (globalThis.Netlify?.env?.get(k) || process.env[k] || "");
 
 function osOf(ua) {
   if (/iPhone|iPad|iPod/.test(ua)) return "iOS";
@@ -35,10 +37,10 @@ function browserOf(ua) {
 
 export default async (req, context) => {
   if (req.method !== "POST") return new Response(null, { status: 405 });
-  const url = env("NEXT_PUBLIC_SUPABASE_URL"), key = env("NEXT_PUBLIC_SUPABASE_ANON_KEY");
-  if (!url || !key) return new Response(null, { status: 204 });
+  const url = env("NEXT_PUBLIC_SUPABASE_URL") || built.url, key = env("NEXT_PUBLIC_SUPABASE_ANON_KEY") || built.key;
+  if (!url || !key) return new Response(null, { status: 204, headers: { "x-visit": "noenv" } });
   const ua = req.headers.get("user-agent") ?? "";
-  if (/bot|crawl|spider|headless|lighthouse|preview/i.test(ua)) return new Response(null, { status: 204 });
+  if (/bot|crawl|spider|headless|lighthouse|preview/i.test(ua)) return new Response(null, { status: 204, headers: { "x-visit": "bot" } });
   let b = {};
   try { b = await req.json(); } catch { /* */ }
   const s = (v, n) => (typeof v === "string" ? v.slice(0, n) : "");
@@ -55,15 +57,18 @@ export default async (req, context) => {
     p_region: s(geo.subdivision?.name, 80),
     p_tz: s(geo.timezone, 60) || s(b.tz, 60),
   };
+  let out = "ok";
   try {
-    await fetch(`${url}/rest/v1/rpc/log_visit`, {
+    const r = await fetch(`${url}/rest/v1/rpc/log_visit`, {
       method: "POST",
       headers: { "Content-Type": "application/json", apikey: key, Authorization: `Bearer ${key}` },
       body: JSON.stringify(body),
       signal: AbortSignal.timeout(6000),
     });
+    if (!r.ok) { out = `rpc-${r.status}`; console.error("[visit] rpc", r.status, await r.text()); }
   } catch (e) {
+    out = "error";
     console.error("[visit] log failed", e);
   }
-  return new Response(null, { status: 204, headers: { "Cache-Control": "no-store" } });
+  return new Response(null, { status: 204, headers: { "Cache-Control": "no-store", "x-visit": out } });
 };

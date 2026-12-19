@@ -6,7 +6,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "dev": "next dev",
-    "build": "npm run validate && npm run i18n && next build",
+    "build": "npm run validate && npm run i18n && node scripts/write-function-env.mjs && next build",
     "i18n": "node scripts/build-i18n.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",

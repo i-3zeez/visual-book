@@ -1871,14 +1871,14 @@ html:is([data-theme], :not([data-theme])) .mood-listen a[target="_blank"][href^=
 body:not(:has(.reader))::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: var(--accent);
-  --mash-sides: linear-gradient(to right, #000 0, #000 max(calc(40 * var(--u)), calc(50% - calc(760 * var(--u)))), transparent max(calc(110 * var(--u)), calc(50% - calc(600 * var(--u)))), transparent min(calc(100% - calc(110 * var(--u))), calc(50% + calc(600 * var(--u)))), #000 min(calc(100% - calc(40 * var(--u))), calc(50% + calc(760 * var(--u)))), #000 100%);
+  --mash-sides: linear-gradient(to right, #000 0, #000 max(calc(40 * var(--u)), calc(50% - calc(760 * var(--u)))), transparent max(calc(130 * var(--u)), calc(50% - calc(580 * var(--u)))), transparent min(calc(100% - calc(130 * var(--u))), calc(50% + calc(580 * var(--u)))), #000 min(calc(100% - calc(40 * var(--u))), calc(50% + calc(760 * var(--u)))), #000 100%);
   -webkit-mask: var(--mashrabiya) center top / calc(56 * var(--u)) calc(56 * var(--u)), var(--mash-sides);
   -webkit-mask-composite: source-in;
   mask: var(--mashrabiya) center top / calc(56 * var(--u)) calc(56 * var(--u)), var(--mash-sides);
   mask-composite: intersect;
-  opacity: 0.14;
+  opacity: 0.34; /* أوضح بطلبه (19 ديسمبر) مثل الزخارف الجانبية: كان 0.14 */
 }
-[data-theme="dark"] body:not(:has(.reader))::before { opacity: 0.11; }
+[data-theme="dark"] body:not(:has(.reader))::before { opacity: 0.38; }
 .hero::after { content: none; }
 @media (max-width: 760px) { body::before { display: none; } }
 

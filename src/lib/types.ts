@@ -110,6 +110,8 @@ export interface Page {
    * في وضع الإنجليزية (طلب المالك 13 ديسمبر 2026). فقراته تقابل فقرات text واحدة بواحدة.
    */
   textEn?: string;
+  /** عنوان الفصل بالإنجليزية (يظهر بدل chapter في وضع الإنجليزية) */
+  chapterEn?: string;
   scene?: {
     title: string;
     description: string;

@@ -1,5 +1,9 @@
 [
 [
+"^صورة تخيّ?لية لـ?(.+)$",
+"Imagined portrait of $1"
+],
+[
 "^المجلد الثاني، القسم الأول، الفصل (\\d+)$",
 "Volume Two, Part One, chapter $1"
 ],

@@ -177,6 +177,9 @@ function wholeElement(el: Element): boolean {
   if (n < 2 || n > 60) return false;
   // عنصر فيه كتل (لوحة الساعة: الوقت واليوم والطقس، أو «الهجري/الميلادي») يُترجم جزءاً جزءاً، لا يُدمج سطراً واحداً
   if (el.closest("[data-i18n-parts]")) return false;
+  // كتل متجاورة بلا نصّ مباشر بينها (أرقام المتحف، «الوفاة» وتاريخها): كل كتلة تُترجم وحدها، لا تُلصق سطراً واحداً
+  const direct = Array.from(el.childNodes).some((c) => c.nodeType === 3 && (c.nodeValue ?? "").trim());
+  if (!direct && Array.from(el.children).filter((c) => (c.textContent ?? "").trim()).length >= 2) return false;
   const nodes: Text[] = [];
   const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
     acceptNode: (t) => (t.parentElement?.closest(INLINE_WIDGET) && el.contains(t.parentElement.closest(INLINE_WIDGET)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),

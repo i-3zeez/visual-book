@@ -283,3 +283,69 @@ begin
 end $$;
 revoke all on function public.site_stats(integer) from public;
 grant execute on function public.site_stats(integer) to authenticated;
+
+-- ——— سجلّ الزيارات (19 ديسمبر): مكان الزائر (دولة ومدينة من خدمة Netlify) وجهازه ونظامه ومتصفّحه ووقت الزيارة ———
+-- بلا عنوان IP ولا كوكيز ولا معرّف للزائر: سطر واحد لكل زيارة (أول صفحة في الجلسة)، يُحذف بعد 400 يوم.
+-- يكتبه netlify/functions/visit.mjs عبر log_visit، ويقرؤه المالك فقط عبر site_stats.
+create table if not exists public.visit_log (
+  id bigint generated always as identity primary key,
+  at timestamptz not null default now(),
+  path text not null default '/',
+  ref text not null default '',
+  device text not null default '',
+  os text not null default '',
+  browser text not null default '',
+  lang text not null default 'ar',
+  country text not null default '',
+  city text not null default '',
+  region text not null default '',
+  tz text not null default ''
+);
+create index if not exists visit_log_at on public.visit_log (at desc);
+alter table public.visit_log enable row level security;
+-- لا سياسات: لا قراءة ولا كتابة مباشرة
+
+create or replace function public.log_visit(p_path text, p_ref text, p_device text, p_os text, p_browser text,
+                                            p_lang text, p_country text, p_city text, p_region text, p_tz text)
+returns void language plpgsql volatile security definer set search_path = '' as $$
+begin
+  insert into public.visit_log (path, ref, device, os, browser, lang, country, city, region, tz)
+  values (left(coalesce(p_path, '/'), 200), left(coalesce(p_ref, ''), 80),
+          case when p_device in ('mobile', 'tablet', 'desktop') then p_device else '' end,
+          left(coalesce(p_os, ''), 30), left(coalesce(p_browser, ''), 30),
+          case when p_lang = 'en' then 'en' else 'ar' end,
+          upper(left(coalesce(p_country, ''), 2)), left(coalesce(p_city, ''), 80),
+          left(coalesce(p_region, ''), 80), left(coalesce(p_tz, ''), 60));
+  if random() < 0.01 then
+    delete from public.visit_log where at < now() - interval '400 days';
+  end if;
+end $$;
+revoke all on function public.log_visit(text, text, text, text, text, text, text, text, text, text) from public;
+grant execute on function public.log_visit(text, text, text, text, text, text, text, text, text, text) to anon, authenticated;
+
+-- ملخّص المالك مع الأماكن والأنظمة والمتصفّحات وساعات الزيارة وآخر الزيارات
+create or replace function public.site_stats(p_days integer default 30)
+returns json language plpgsql stable security definer set search_path = '' as $$
+declare
+  since date := (now() at time zone 'Asia/Riyadh')::date - greatest(1, least(p_days, 366)) + 1;
+  since_ts timestamptz := (since::timestamp at time zone 'Asia/Riyadh');
+begin
+  if (select auth.uid()) is distinct from 'd8e3c946-ad68-47b7-a2fa-0721795ecaa4'::uuid then
+    raise exception 'not allowed';
+  end if;
+  return json_build_object(
+    'days', coalesce((select json_agg(d order by d.day) from (select day, sum(views) views, sum(visits) visits from public.page_stats where day >= since group by day) d), '[]'::json),
+    'pages', coalesce((select json_agg(d) from (select path, sum(views) views from public.page_stats where day >= since group by path order by 2 desc limit 30) d), '[]'::json),
+    'refs', coalesce((select json_agg(d) from (select ref, sum(visits) visits from public.page_stats where day >= since and visits > 0 group by ref order by 2 desc limit 15) d), '[]'::json),
+    'devices', coalesce((select json_agg(d) from (select device, sum(visits) visits from public.page_stats where day >= since and visits > 0 group by device order by 2 desc) d), '[]'::json),
+    'langs', coalesce((select json_agg(d) from (select lang, sum(views) views from public.page_stats where day >= since group by lang order by 2 desc) d), '[]'::json),
+    'countries', coalesce((select json_agg(d) from (select country, count(*) visits from public.visit_log where at >= since_ts group by country order by 2 desc limit 40) d), '[]'::json),
+    'cities', coalesce((select json_agg(d) from (select city, country, count(*) visits from public.visit_log where at >= since_ts and city <> '' group by city, country order by 3 desc limit 40) d), '[]'::json),
+    'os', coalesce((select json_agg(d) from (select os, count(*) visits from public.visit_log where at >= since_ts group by os order by 2 desc) d), '[]'::json),
+    'browsers', coalesce((select json_agg(d) from (select browser, count(*) visits from public.visit_log where at >= since_ts group by browser order by 2 desc) d), '[]'::json),
+    'hours', coalesce((select json_agg(d order by d.h) from (select extract(hour from at at time zone 'Asia/Riyadh')::int as h, count(*) visits from public.visit_log where at >= since_ts group by 1) d), '[]'::json),
+    'recent', coalesce((select json_agg(d) from (select at, path, ref, device, os, browser, lang, country, city, region, tz from public.visit_log where at >= since_ts order by at desc limit 200) d), '[]'::json)
+  );
+end $$;
+revoke all on function public.site_stats(integer) from public;
+grant execute on function public.site_stats(integer) to authenticated;

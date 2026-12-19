@@ -274,3 +274,13 @@
 .st-list li a, .st-list li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .st-note { margin: calc(16 * var(--u)) 0 0; font-size: .85rem; opacity: .7; }
 @media (max-width: 640px) { .st-nums b { font-size: 1.4rem; } }
+.st-hours, .st-recent { margin-top: calc(22 * var(--u)); }
+.st-hours .st-bars { height: calc(80 * var(--u)); }
+.st-hour-axis { display: flex; justify-content: space-between; direction: ltr; font-size: .8rem; opacity: .7; margin-top: calc(4 * var(--u)); }
+.st-hour-axis i { font-style: normal; }
+.st-table-wrap { overflow-x: auto; }
+.st-recent table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.st-recent th { text-align: start; font-weight: 700; padding: calc(6 * var(--u)); border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); white-space: nowrap; }
+.st-recent td { padding: calc(6 * var(--u)); border-bottom: 1px dashed color-mix(in srgb, var(--accent) 18%, transparent); white-space: nowrap; }
+.st-recent td a { display: inline-block; max-width: calc(220 * var(--u)); overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
+.st-more { margin-top: calc(10 * var(--u)); font: inherit; padding: calc(4 * var(--u)) calc(14 * var(--u)); border-radius: calc(8 * var(--u)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); background: transparent; color: inherit; cursor: pointer; }

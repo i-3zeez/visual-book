@@ -199,6 +199,11 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
           <div className="rt-flag-slot"><BookmarkTag slug={slug} pageId={pageId} /></div>
           {page.chapter && <div className="chapter">{page.chapter}</div>}
           <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
+          {!page.textEn && (
+            <p className="text-en-missing" lang="en" dir="ltr" data-i18n-skip="">
+              The English translation of this page is on its way. Switch to Arabic to read it now.
+            </p>
+          )}
           {page.textEn && (
             <div className="text text-en" lang="en" dir="ltr" data-i18n-skip="">
               {page.textEn.split(/\n\s*\n/).map((p, i) => <p key={i} className={/\n/.test(p) ? "verse" : undefined}>{p}</p>)}

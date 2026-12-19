@@ -19,7 +19,7 @@ const INDIC = /[٠-٩۰-۹]/g;
 const HAS_INDIC = /[\u0660-\u0669\u06F0-\u06F9]/;
 // الرسوم (svg) تُترجَم نصوصها (أسماء الأماكن في خرائط الرحلات، تسميات الشبكة) عُقدةً عُقدة بلا دمج
 const SKIP = new Set(["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA", "CODE", "PRE"]);
-const ATTRS = ["aria-label", "title", "placeholder", "alt"];
+const ATTRS = ["aria-label", "title", "placeholder", "alt", "data-label"];
 
 const westDigits = (s: string) => s.replace(INDIC, (c) => String((c.charCodeAt(0) & 0xf) % 10));
 // المقابل اللاتيني المضمَّن بعد العنوان (« · ⁨Safini Marra⁩») ليس في مفاتيح القاموس، فيُحذف قبل البحث

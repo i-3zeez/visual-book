@@ -262,13 +262,15 @@ export const MOTIFS = {
   "international-relations": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(80 36) rotate(0) scale(0.9)'><path d='M-28 -4 L-16 -8 L-4 0 L4 -6 L16 -10 L28 -4 M-16 -8 L-20 8 M16 -10 L20 6 M-4 0 C0 4 6 4 8 0 M-10 4 L-2 10 M-4 8 L2 12'/></g><g transform='translate(40 116) rotate(0) scale(0.9)'><path d='M-12 22 V-22 M12 22 V-22'/><path d='M-12 -20 H-28 V-6 H-12 M12 -20 H28 V-6 H12'/></g><g transform='translate(120 116) rotate(0) scale(0.9)'><circle r='14'/><ellipse rx='6' ry='14' opacity='.6'/><path d='M-26 8 C-20 -24 20 -24 26 8' stroke-dasharray='2 3'/><circle cx='-26' cy='8' r='2.4'/><circle cx='26' cy='8' r='2.4'/></g></g></svg>",
   // الدراسات الاستراتيجيّة (اختاره ٦)
   "strategic-studies": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(44 40) rotate(0) scale(0.8)'><path d='M-14 22 H14 M-10 18 H10 L6 2 C12 -2 10 -12 0 -12 C-10 -12 -12 -2 -6 2Z M0 -12 V-24 M-5 -19 H5'/></g><g transform='translate(116 80) rotate(0) scale(0.8)'><circle cx='-11' cy='8' r='9'/><circle cx='11' cy='8' r='9'/><path d='M-18 2 L-14 -16 H-6 L-4 0 M18 2 L14 -16 H6 L4 0 M-4 -6 H4'/></g><g transform='translate(50 126) rotate(0) scale(0.8)'><circle cx='-18' cy='14' r='4'/><path d='M-14 12 C-4 4 -10 -6 2 -8 C10 -10 12 -16 18 -18 M12 -20 L18 -18 L16 -12'/><path d='M12 8 L18 14 M18 8 L12 14 M-20 -14 L-14 -8 M-14 -14 L-20 -8' /></g></g></svg>",
+  // علم النفس (اختاره ١٠ من الجولة ٣: Ψ وقلب ودفتر)
+  "psychology": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(44 40) rotate(0) scale(0.8)'><path d='M-16 -18 C-16 4 -8 8 0 8 C8 8 16 4 16 -18 M0 -22 V22 M-8 22 H8'/></g><g transform='translate(116 80) rotate(0) scale(0.8)'><path d='M0 16 C-20 2 -22 -12 -12 -16 C-6 -18 -2 -14 0 -10 C2 -14 6 -18 12 -16 C22 -12 20 2 0 16Z'/></g><g transform='translate(50 126) rotate(0) scale(0.8)'><rect x='-16' y='-20' width='32' height='40' rx='2'/><path d='M-10 -20 V-24 M-2 -20 V-24 M6 -20 V-24'/><path d='M-10 -8 H10 M-10 0 H10 M-10 8 H4' opacity='.6'/><path d='M14 18 L26 -6 L30 -4 L18 20Z'/></g></g></svg>",
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
 export const FIELD_OF = {
   sciences: ["natural"],
   language: [],
-  humanities: ["psychology", "sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],
+  humanities: ["sociology", "anthropology", "cultural-studies", "archaeology", "human-geography"],
   politics: [],
 };
 

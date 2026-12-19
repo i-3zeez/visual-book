@@ -197,7 +197,8 @@ export function Reader({ slug, bookTitle, page, pageId, index, total, prevId, ne
         <article className={`page-text${page.form === "verse" ? " verse" : ""}`} aria-label={`نص الصفحة ${index + 1}`} data-has-en={page.textEn ? "" : undefined}>
           {/* الفاصل بعد وضعه: ورقة لاصقة أعلى يسار الصفحة (الزر نفسه أسفل الصفحة بجانب «اقتباس») */}
           <div className="rt-flag-slot"><BookmarkTag slug={slug} pageId={pageId} /></div>
-          {page.chapter && <div className="chapter">{page.chapter}</div>}
+          {page.chapter && <div className="chapter" data-has-chen={page.chapterEn ? "" : undefined}>{page.chapter}</div>}
+          {page.chapterEn && <div className="chapter chapter-en" lang="en" dir="ltr" data-i18n-skip="">{page.chapterEn}</div>}
           <div ref={textRef} className="quote-zone"><PageText text={page.text} activeIndex={-1} /></div>
           {!page.textEn && (
             <p className="text-en-missing" lang="en" dir="ltr" data-i18n-skip="">

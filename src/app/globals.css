@@ -2545,6 +2545,9 @@ html[data-lang="en"] .page-text[data-has-en] .text-en { display: block; }
 html[data-lang="en"] .page-text[data-has-en] :is(.quote-zone, .notes) { display: none; }
 /* صفحة لم تُترجم بعد: لا يظهر أي عربي في وضع الإنجليزية (طلبه 19 ديسمبر)، بل ملاحظة قصيرة */
 .text-en-missing { display: none; }
+.chapter-en { display: none; }
+html[data-lang="en"] .page-text[data-has-en] .chapter-en { display: block; }
+html[data-lang="en"] .page-text .chapter[data-has-chen]:not(.chapter-en) { display: none; }
 html[data-lang="en"] .page-text:not([data-has-en]) :is(.quote-zone, .notes, .chapter) { display: none; }
 html[data-lang="en"] .page-text:not([data-has-en]) .text-en-missing { display: block; text-align: center; font-style: italic; opacity: 0.8; margin: 2.5rem auto; max-width: 28em; }
 

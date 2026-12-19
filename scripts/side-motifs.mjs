@@ -272,13 +272,15 @@ export const MOTIFS = {
   "archaeology": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(80 36) rotate(0) scale(0.9)'><path d='M-22 -22 L-12 -12 M-14 -10 L-10 -14 M-11 -11 L-2 -2'/><path d='M-4 -4 L4 -10 L22 22 L-10 4Z'/><path d='M0 -6 L14 14' opacity='.5'/></g><g transform='translate(40 116) rotate(0) scale(0.9)'><path d='M-6 -22 H6 M-5 -22 C-5 -14 -4 -12 -8 -8 C-20 2 -18 16 -6 22 H6 C18 16 20 2 8 -8 C4 -12 5 -14 5 -22'/><path d='M-8 -8 C-16 -12 -18 -2 -14 2 M8 -8 C16 -12 18 -2 14 2'/></g><g transform='translate(120 116) rotate(0) scale(0.9)'><path d='M-10 22 V-10 L-4 -16 L2 -8 L10 -14 V22 M-14 22 H14 M-4 -10 V22 M4 -10 V22' /></g></g></svg>",
   // الجغرافيا البشريّة (اختاره ٨)
   "human-geography": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(80 36) rotate(0) scale(0.9)'><circle r='16'/><ellipse rx='7' ry='16' opacity='.6'/><path d='M-16 0 H16' opacity='.6'/><path d='M12 -6 C4 -14 6 -24 14 -24 C22 -24 24 -14 16 -6 L14 -2Z'/><circle cx='14' cy='-17' r='2.5'/></g><g transform='translate(40 116) rotate(0) scale(0.9)'><path d='M-24 -16 L-8 -20 L8 -16 L24 -20 V16 L8 20 L-8 16 L-24 20Z M-8 -20 V16 M8 -16 V20'/><path d='M-18 10 C-10 4 -4 10 2 0 C6 -6 12 -2 16 -10' stroke-dasharray='2 3'/></g><g transform='translate(120 116) rotate(0) scale(0.9)'><path d='M-30 20 V4 H-22 V-6 H-14 V20 M-14 20 V-14 H-4 V20 M-4 20 V0 C-4 -8 6 -8 6 0 V20 M6 20 V-20 M6 -20 V-26 M10 20 V-8 H20 V20 M20 20 V6 H28 V20 M-32 20 H32'/></g></g></svg>",
+  // علم الاجتماع (اختاره ٧ من الجولة ٣: جماعة وهرم المجتمع وشبكة ناس)
+  "sociology": "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='#000' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(80 36) rotate(0) scale(0.9)'><g transform='translate(-14 4) scale(0.9)'><circle cy='-10' r='5'/><path d='M-9 12 C-9 -1 9 -1 9 12'/></g><g transform='translate(14 4) scale(0.9)'><circle cy='-10' r='5'/><path d='M-9 12 C-9 -1 9 -1 9 12'/></g><g transform='translate(0 0) scale(1.1)'><circle cy='-10' r='5'/><path d='M-9 12 C-9 -1 9 -1 9 12'/></g></g><g transform='translate(40 116) rotate(0) scale(0.9)'><path d='M0 -22 L24 20 H-24Z M-6 -12 H6 M-11 -2 H11 M-17 8 H17' opacity='.9'/></g><g transform='translate(120 116) rotate(0) scale(0.9)'><circle cx='0' cy='-16' r='6'/><circle cx='-18' cy='10' r='6'/><circle cx='18' cy='10' r='6'/><path d='M-3 -11 L-15 5 M3 -11 L15 5 M-12 10 H12' opacity='.6'/><circle r='3'/></g></g></svg>",
 };
 
 // كل فرع خارج «الطبيعية» يأخذ زخرفة قسمه الكبير
 export const FIELD_OF = {
   sciences: ["natural"],
   language: [],
-  humanities: ["sociology"],
+  humanities: [],
   politics: [],
 };
 

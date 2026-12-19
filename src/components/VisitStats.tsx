@@ -8,7 +8,8 @@ import { SUPABASE_URL, SUPABASE_KEY, authEnabled } from "@/lib/auth";
  * إحصاءات الزوّار بلا كوكيز ولا عنوان IP ولا معرّف للزائر: كل تنقّل يُرسل
  * (الصفحة، مصدر الزيارة إن كانت أول صفحة في الجلسة، نوع الجهاز، اللغة) إلى track_view في Supabase،
  * وهي تزيد عدّاداً يومياً فقط. المالك يرى الملخّص في /admin. جهاز المالك لا يُحسب (vb:no-stats).
- * لا يستهلك دوالّ Netlify: الطلب يذهب للمتصفّح إلى Supabase مباشرة.
+ * العدّاد يذهب من المتصفّح إلى Supabase مباشرة؛ وأول صفحة في الجلسة تمرّ أيضاً بدالّة Netlify
+ * (netlify/functions/visit.mjs) لتسجيل الدولة والمدينة ونظام الجهاز ومتصفّحه ووقت الزيارة، بلا IP.
  */
 const VISIT_KEY = "vb:visit";
 
@@ -63,7 +64,18 @@ export function VisitStats() {
         body,
       }).catch(() => {});
     }, 800);
-    return () => clearTimeout(t);
+    // سطر واحد لكل زيارة (أول صفحة في الجلسة) مع المكان والنظام والمتصفّح ووقت الزيارة: سجلّ visit_log
+    const t2 = first ? setTimeout(() => {
+      let tz = "";
+      try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone ?? ""; } catch { /* */ }
+      void fetch("/.netlify/functions/visit", {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ path: decodeURI(pathname), ref: refOf(), device: deviceOf(), lang: document.documentElement.lang === "en" ? "en" : "ar", tz }),
+      }).catch(() => {});
+    }, 900) : undefined;
+    return () => { clearTimeout(t); if (t2) clearTimeout(t2); };
   }, [pathname]);
   return null;
 }
